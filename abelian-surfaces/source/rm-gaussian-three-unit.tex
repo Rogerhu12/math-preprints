@@ -1,0 +1,181 @@
+\begin{proposition}\label{prop:rm-gaussian-three-unit}
+Suppose $K=\mathbf Q(i)$, $A$ has good supersingular reduction
+at $3$, and the real multiplication field is $E=\mathbf Q(\sqrt m)$, with
+$m>1$ squarefree. If the residual plane over $K$ is reducible over
+$\overline{\mathbf F}_3$,
+then one of the following holds:
+\begin{enumerate}
+\item $A$ is potentially good at $2$ and the specialized
+real multiplication on the geometric good special fibre
+extends to an action of $E(i)$ up to isogeny; the special
+fibre has $2$-rank zero;
+\item $E=\mathbf Q(\sqrt2)$ and at some rational prime
+$q\ne3$ with $q\equiv3\pmod8$, $A$ has potentially good
+reduction and the geometric good special fibre admits an
+action of $\mathbf Q(\zeta_8)$ extending $E$.
+\end{enumerate}
+In particular, if $m\ne2$ the original plane is automorphic
+whenever $A$ is potentially toric at two, or has potentially
+good reduction there of positive $2$-rank. All odd primes other than three may have
+arbitrary reduction.
+\end{proposition}
+
+The two tame characters at the prime above three are constrained
+by a global unit relation. Combining this relation with the
+possible fourth roots in inertia reduces the problem to the
+previous irreducibility and positive-rank criteria.
+
+\begin{proof}
+Suppose $s^{\rm ss}=\alpha\oplus\beta$. At the inert prime
+over $3$ the two tame inertia characters are $\theta_2$ and
+$\theta_2^3$ by the computation after
+Theorem~\ref{thm:rm-imaginary-split-three-supersingular}.
+Label $\alpha$ by $\theta_2$. Both global characters take
+values in $\mathbf F_9^\times$: ninth-power coefficient
+Frobenius preserves their unordered pair and fixes each
+individual inertia character, which distinguishes the pair.
+Let $\sigma\in G_{\mathbf Q}$ act nontrivially on $K$ and
+write $\nu$ for its nonidentity action on $E$. The conjugate
+of the plane at $\lambda$ is the plane at $\nu\lambda$,
+with coefficients transported by $\nu$. This follows on
+lattices by reducing the semilinear Galois action and taking
+semisimplification. Thus also label the constituents of the
+plane at $\nu\lambda$ by $\alpha',\beta'$; up to ordering
+and an automorphism of the finite coefficient field these are
+the transported $\alpha^\sigma,\beta^\sigma$.
+
+Use local reciprocity to view the local restrictions
+$\alpha_w$ as characters of $K_w^\times$. Global reciprocity
+on the unit $i$ gives $\prod_w\alpha_w(i)=1$; the complex
+place contributes one. The factor at three has order four.
+Indeed $\theta_2$ corresponds on residue units of
+$\mathbf F_9$ to a faithful character, and the residue of $i$
+has order four. At a rational prime $q\ne3$ split as
+$w\,\sigma w$, the order of $\alpha_{\sigma w}(i)$ equals
+that of $\alpha'_w(i)$: one may replace $i$ by $i^{-1}$,
+apply a coefficient automorphism, or exchange the constituents,
+since they are inverse on local units by their unramified
+determinant. If $\nu\lambda=\lambda$, the order is consequently
+the same as that of $\alpha_w(i)$.
+
+If $\nu\lambda\ne\lambda$, consider the two values
+$\alpha_w(i),\alpha'_w(i)$ at the same place. In the finite
+$2$-group image of inertia under the pair of characters,
+lift the value of $\operatorname{rec}_{K_w}(i)$ from a pro-$2$
+Sylow. If one of the values has order four, the place is
+potentially good: a toric uniformization would give just signs
+as inertial eigenvalues on its $E$-lines. The lift then acts
+on the geometric good special fibre by a finite-order
+automorphism $J$ commuting with $E$. On the chosen plane one
+eigenvalue is a primitive fourth root, by injectivity of
+reduction on $2$-power roots. As in
+Proposition~\ref{prop:rm-dyadic-three-inertia} the one field
+factor $E(i)$ already exhausts $E[J]$. Thus $J^2=-1$ on the
+entire special fibre. Both eigenvalues on the other plane
+have order four, proving that $\alpha'_w(i)$ has order four
+if and only if $\alpha_w(i)$ does. In all coefficient cases
+the two contributions at $w,\sigma w$ are either both signs
+or both primitive fourth roots. Their product is a sign.
+
+At an inert odd $q\ne3$ put $w\mid q$. The cyclic residue
+unit group $\mathbf F_{q^2}^\times$ has order divisible by
+eight and the image of $i$ has order four. Thus $i$ is a
+square in $\mathcal O_{K_w}^\times$, by Hensel's lemma.
+If $\alpha_w(i)$ has order four, the image of this unit group
+contains an element of order eight. The character has
+$2$-power order, so is trivial on the principal units at
+this odd $q$. As $\alpha$ takes values in $\mathbf F_9^\times$,
+its order is at most eight. If $16\mid q^2-1$, the residue
+of $i$ is already a fourth power, contradicting this bound.
+Consequently $v_2(q^2-1)=3$, and inertness $q\equiv3\pmod4$
+gives $q\equiv3\pmod8$.
+
+Lift a generator of this order-eight inertia character from
+a pro-$2$ Sylow. A potentially toric place has only sign
+inertial eigenvalues on its rational toric and period lattices
+over $K$, as in Proposition~\ref{prop:rm-dyadic-three-inertia}.
+The chosen place is thus potentially good. On its geometric
+good special fibre inertia gives an automorphism $J$ commuting
+with $E$. Its action in characteristic zero has $2$-power
+order and a primitive eighth root as an eigenvalue, since
+reduction at $3$ is injective on $2$-power roots. The
+degree-four bound for $E[J]$ in the same proposition forces
+$E[J]=\mathbf Q(\zeta_8)$, with $E=\mathbf Q(\sqrt2)$.
+This gives the second alternative whenever an inert odd place
+contributes a fourth root of order four.
+
+Otherwise all contributions outside two and three, taken in
+conjugate pairs at the split primes, are signs. The factor at
+two must then have order four. Its inertia image under $\alpha$
+contains an element of that order. Lifting from a pro-$2$
+Sylow as before gives potential good reduction and a
+finite-order inertia automorphism with eigenvalue of order
+four. The corresponding special-fibre algebra is $E(i)$,
+as asserted. In both alternatives the inertia
+automorphism preserves the specialized rational polarization,
+so Rosati acts on the resulting field as complex conjugation.
+If $m\not\equiv7\pmod8$, neither $\mathbf Q(i)$ nor
+$\mathbf Q(\sqrt{-m})$ splits at $2$. By
+Lemma~\ref{lem:rm-cm-action-positive-rank}, the special fibre
+therefore has $2$-rank zero.
+
+To handle $m\equiv7\pmod8$ use also the outer inertia at two.
+Write $k=\mathbf Q_2$, $k'=k(i)$ and $\eta$ for the character
+of $k'/k$. The element $-1$ is not a norm: an element of
+$k'^\times$ of norm $-1$ would be a unit of
+$\mathbf Z_2[i]$, but the sum of two integral squares cannot
+be $-1$ modulo four. Hence
+$\eta(\operatorname{rec}_k(-1))=-1$. Write
+$\operatorname{Ver}:G_k^{\rm ab}\longrightarrow G_{k'}^{\rm ab}$
+for the transfer. Functoriality of local class field theory for
+inclusion $k^\times\hookrightarrow k'^\times$ yields, by
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Milne,
+\emph{Class Field Theory}, version 4.03, Chapter III, Lemma~3.2}
+applied to $k'/k$ inside a finite Galois extension of $k$ cutting
+out $\alpha|_{G_{k'}}$ and its conjugate,
+\[
+ (\alpha\circ\operatorname{Ver})(\operatorname{rec}_k(-1))
+       =\alpha_2(-1)=\alpha_2(i)^2=-1 .
+\]
+The image of inertia under the pair of characters
+$(\eta,\alpha\circ\operatorname{Ver})$ is a finite $2$-group
+and contains $(-1,-1)$ since $-1$ is a unit. Choose $h$ in
+a pro-$2$ Sylow of inertia mapping to this pair. It lies
+outside $G_{k'}$, so its transfer to the abelianization of
+the index-two subgroup is $h^2$, by the two-coset transfer
+formula. Thus $\alpha(h^2)=-1$; also $\beta(h^2)=-1$ since
+the determinant is unramified at two. The actual inertia
+action has finite $2$-power order on the subgroup generated
+by $h$. The element $h^2$ is $E_\lambda$-linear and on the
+residual plane has both eigenvalues $-1$. Their lifts, being
+$2$-power roots of unity, again equal $-1$. Semisimplicity
+gives $h^2=-1$ on the characteristic-zero plane. If $\lambda$
+is the only prime over three in $E$, this is the entire
+rational Tate module viewed over $E_\lambda$. If there are two
+primes above three, the element $h\notin G_K$ exchanges their
+two planes; since $h$ commutes with $h^2$, the square also
+equals $-1$ on the other plane. Specialization at good reduction after
+extension now gives an automorphism $j$ of the geometric good
+fibre with $j^2=-1$, conjugating $E$ by its nonidentity
+automorphism. The relations give a unital embedding of the
+quaternion algebra $(E,-1)$ into its rational endomorphisms,
+by simplicity of that algebra. Here $(E,-1)$ denotes the
+quaternion algebra generated by $E$ and such a $j$ over
+$\mathbf Q$.
+
+When $m\equiv7\pmod8$, $-m$ is a square in $\mathbf Q_2$,
+so $E\otimes\mathbf Q_2=\mathbf Q_2(i)$. The norm calculation
+just given implies that $(E,-1)\otimes\mathbf Q_2$ is a
+division quaternion algebra. For example its standard norm
+form is $N_{k'/k}(x)+N_{k'/k}(y)$, which is anisotropic by
+the calculation. If the $2$-rank were positive, the rational
+\'etale Tate module of the fibre would be a nonzero module
+over this division algebra. Its $\mathbf Q_2$-dimension
+would be a positive multiple of four, whereas the $2$-rank of
+an abelian surface is at most two. This gives $2$-rank zero
+also in this case. Under the asserted
+conditions the residue is absolutely irreducible, and
+Theorem~\ref{thm:rm-imaginary-split-three-supersingular}
+gives the weight-zero cusp form on $K$ at every coefficient
+prime, with its quadratic induction on $\mathbf Q$.
+\end{proof}

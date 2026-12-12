@@ -1,0 +1,390 @@
+\subsection{Two toric flags with identical transverse cocycles}
+\label{subsec:asmp-two-toric-flags}
+
+Use the cohomological convention of
+Section~\ref{sec:odd-rm-toric-chart}. Let $K/\mathbf Q_2$ have
+degree $g$ and suppose the reduction is split totally toric,
+with both real multiplication planes defined over $K$.
+Enlarge the coefficient field $E$ to split the multiplication
+algebra. The trivial subspace $U$ of the toric uniformization
+is the direct sum of one line in each plane. Indeed $U$ is the
+inertia-fixed subspace: an inertia element with nontrivial
+cyclotomic value acts on the quotient by a scalar different
+from one. Thus the two idempotents preserve $U$. Neither
+symplectic plane can be contained in $U$ since it is isotropic.
+Choose the complementary vectors separately in the two planes,
+dual to the chosen basis of $U$. In the notation of
+Proposition~\ref{prop:odd-rm-toric-donor} the symmetric
+cocycle and its valuation have the form
+\[
+        Y=\operatorname{diag}(Y_1,Y_2),\qquad
+        N_0=\operatorname{diag}(n_1,n_2),\qquad n_1n_2\ne0.
+\]
+Here valuation means the Kummer valuation on cohomology; it
+vanishes on coboundaries. Write $V_1,V_2$ for the two original
+planes and $X$ for the off-diagonal part of the symplectic Lie
+algebra relative to them. Fix $t$ with $t^2=-n_2/n_1$, after
+a further finite coefficient extension. The lines $L_\pm$
+are spanned in $U$ by $(1,\pm t)^{\mathrm t}$. Their annihilator
+rows $({\mp}t,1)$ are the two isotropic rows for $N_0$.
+
+\begin{proposition}\label{prop:asmp-smooth-toric-flags}
+At either flag $L_\pm\subset U$, consider framed representations
+of fixed multiplier $\varepsilon^{-1}$ together with a stable
+isotropic flag consisting of a line in a Lagrangian, such that
+the two graded characters on the Lagrangian are unramified
+and the symplectic middle of the line is crystalline with
+filtration degrees zero and one. The analytic germ with this
+Artin condition is smooth of dimension $10+4g$. Both germs
+contain the same family of old split representations, each
+with the corresponding continued isotropic line.
+\end{proposition}
+
+A moving isotropic flag gives coordinates for the two unramified
+characters and the successive extension cocycles. The crystalline
+condition on the middle term constrains one entry of the
+symmetric extension matrix. Lifting that entry and then the
+remaining cocycles across small extensions gives smoothness and
+the tangent dimension.
+
+\begin{proof}
+Use a local section of the symplectic change of frame over
+the flag variety. In coordinates a moving Lagrangian near $U$
+is the graph of a symmetric matrix into the opposite Lagrangian,
+and a line in it has one additional slope coordinate. The
+lower unipotent graph matrix followed by a change of basis
+on the plane and its inverse transpose on the dual gives the
+section. Thus the flag takes four independent parameters.
+In its adapted frame, write the representation as
+\[
+ \begin{pmatrix}I&Z(h)\\0&I\end{pmatrix}
+ \begin{pmatrix}R(h)&0\\0&\varepsilon(h)^{-1}R(h)^{-\mathrm t}\end{pmatrix},
+ \qquad
+ R(h)=\begin{pmatrix}\delta_1(h)&u(h)\\0&\delta_2(h)\end{pmatrix}.
+\]
+The symmetric cochain $Z$ is a cocycle for the action
+$Z\mapsto\varepsilon(h)R(h)ZR(h)^{\mathrm t}$.
+The ratio-normalized entry $u/\delta_2$ is a cocycle for
+$\delta_1/\delta_2$. The $(2,2)$ coordinate $Z_{22}$ is
+therefore a cocycle for $\varepsilon\delta_2^2$ and describes
+the middle extension. In this frame write $N_{ij}$ for the
+central valuation entries. They satisfy $N_{22}=0$ and
+$N_{12}\ne0$.
+
+Here are details on the analytic equations. Restrict the
+central representation to an open normal subgroup on which
+the image in an invariant lattice is trivial modulo a uniformizer.
+Use its maximal pro-two quotient, retaining the finite cosets.
+The quotient of this open subgroup is finitely generated:
+its continuous homomorphisms to $\mathbf F_2$ are the square
+classes of a finite extension of $\mathbf Q_2$ by Kummer theory.
+Those are finite, by the valuation and the logarithm on a
+sufficiently deep unit subgroup. Lifts of a basis of the
+elementary abelian quotient generate topologically, since a
+proper closed subgroup would have proper image in a finite
+two-group and be contained there in a subgroup of index two.
+The kernel of the pro-two quotient is characteristic, so the
+resulting extension by the finite coset group is defined.
+All nearby framed representations over finite local $E$-algebras
+factor through it: the subgroup in question maps into an
+extension of a pro-two group by a compact subgroup of the
+matrices congruent to one modulo a nilpotent ideal. The
+successive additive quotients of the latter are pro-two.
+Thus use finitely many generator matrices and impose the
+relations of this profinite presentation on a small closed
+polydisc. The profinite words in the open subgroup evaluate
+analytically: the generator matrices there are congruent to
+one modulo a topologically nilpotent constant in the integral
+Tate algebra. Modulo each power of that constant their generated
+group is finite, since products truncate in the finitely many
+differences from one and the coefficient ring of constants
+has finite residue quotients. The inverse limit evaluates
+words continuously and uniformly. The finite coset
+multiplications and conjugations add finitely many relations.
+These equations generate an ideal in a Noetherian Tate algebra.
+They impose multiplication exactly, including on Artin points.
+The flag equations and the unramified character equations are
+analytic in the same coordinates; an unramified character near
+one is parametrized by its Frobenius value using binomial
+powers on the unramified pro-two quotient.
+
+For the crystalline equation use
+\cite[Theorem~5.3.14]{ASMBellovin15} on the resulting affinoid:
+the middle is free of rank two in the chosen frame and its
+action is continuous. The weight interval is bounded by the
+two fixed graded characters, with the sign reversed if using
+the Hodge--Tate rather than filtration convention. The quotient
+in that theorem tests all finite Artin points. The graded
+characters have distinct fixed filtration degrees, so
+crystallinity gives precisely the specified filtration.
+
+Write $\delta_2=\operatorname{unr}(1+b)$. The linear lifts
+constructed in the proof of
+Proposition~\ref{prop:odd-rm-toric-hyperbolic} from valuation-zero
+cocycles to cocycles for $\varepsilon\delta_2^2$ provide $g+1$
+analytic cocycles. Indeed $Z^1(K,E(1))$ has dimension $g+2$
+by Kummer theory and the one-dimensional space of coboundaries;
+valuation has rank one. These lifts, including the coboundary,
+remain linearly independent over the parameter algebra after
+shrinking, by a nonzero minor of finitely many evaluations.
+Every linear combination over an Artin base in this germ gives
+a crystalline extension. To see this, first put the coefficients
+in a polydisc around their central values. The universal
+extension on the product with the $b$-disc is crystalline at
+every field point by that construction. Its crystalline ideal
+from the cited theorem vanishes identically: the polydisc is
+reduced and its field points detect functions. Factorization
+through this quotient proves the assertion on nilpotent
+thickenings as well.
+
+Conversely the lifts generate all permitted $Z_{22}$. Across a
+small surjection of local Artin $E$-algebras with kernel $I$
+annihilated by the maximal ideal, lift the coefficients of the
+expression on the quotient. Subtract the resulting extension
+from the given one by Baer difference; the difference cocycle
+takes values in $I$. Its extension is crystalline as an
+$E$-representation because it is a subquotient of the direct
+sum of the two crystalline extensions. After the common
+unramified twist, its subspace formed by the $I$-part of the
+submodule and an $E$-lift of the scalar quotient generator
+is stable: the quotient character can be made trivial by this
+twist and the cocycle is $I$-valued. Projection by each linear
+functional on $I$ thus gives a crystalline Kummer class, hence
+one of valuation zero. The central basis supplies exactly these
+corrections, since the maximal ideal kills $I$. Induction on
+the length proves generation.
+
+Now lift an arbitrary flag deformation over such a small
+surjection. Lift the flag and the two unramified characters.
+The obstruction for $u/\delta_2$ is in $I\otimes H^2(K,E)$,
+which vanishes by local Tate duality as $H^0(K,E(1))=0$.
+Lift $Z_{22}$ by the preceding basis construction. For provisional
+lifts of the other two entries the cocycle defects are continuous
+two-cocycles in two copies of $I\otimes E(1)$: associativity
+gives the cocycle equation and on the kernel the plane action
+is the identity. Their classes can be cancelled by varying
+$\delta_1$ and the upper entry of $R$ by unramified infinitesimals
+$a\ell$ and $x\ell$ respectively, with $\ell$ a nonzero
+unramified additive character. These variations preserve
+$Z_{22}$ and the already lifted representation $R$ remains
+multiplicative since its central value is the identity.
+The variation of the symmetric action is
+$R' Z+Z(R')^{\mathrm t}$ times the cyclotomic factor.
+The two defect classes therefore change, up to the same
+nonzero normalization and overall sign, by
+\[
+               \begin{pmatrix}
+                   2N_{11}&2N_{12}\\ N_{12}&0
+               \end{pmatrix}\binom{a}{x}.
+\]
+Here cup product against $\ell$ is valuation by local
+reciprocity, as in the proof of
+Proposition~\ref{prop:odd-rm-toric-tangent}. The determinant
+is $-2N_{12}^2\ne0$. After killing the two classes, subtract
+one-cochains whose differentials are the remaining defects.
+This gives an actual lift with the flag and crystalline middle.
+
+For the tangent dimension, the flag contributes four, the
+characters two, the upper extension $g+1$, and at fixed $R$
+the symmetric cocycles $3(g+2)-1$. The last subtraction
+is the valuation equation on the middle. The independent two
+obstructions on $R$ just computed give
+\[
+             4+2+(g+1)+3(g+2)-1-2=10+4g.
+\]
+There is no quotient by changes of basis. Formal smoothness
+and this tangent dimension imply analytic smoothness here.
+Explicitly choose defining equations with linearly independent
+differentials spanning the conormal space and use the analytic
+implicit function theorem. In the remaining coordinates any
+nonzero relation has least degree $m\ge2$; the identity map
+modulo degree $m$ could not lift modulo degree $m+1$, since a
+correction of degree $m$ cannot change the first nonzero term.
+This contradicts the lifting property. Finally, on the old
+split family the two simple roots of the valuation quadratic
+vary analytically by the implicit function theorem, and
+$Z_{22}$ for each has zero valuation. These provide the two
+asserted sections of the flag condition.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-identical-toric-cross}
+There is a subspace of $H^1(K,X)$ of codimension at most $2g+3$
+whose classes have the following property. A single prescribed
+representative of each class is the off-diagonal logarithmic
+derivative of actual tangent vectors in both smooth flag germs.
+The two graded characters on $U$ can be stationary to first
+order on both. The diagonal derivatives need not agree.
+\end{proposition}
+
+The two isotropic flags give two tangent descriptions of the same
+split toric point. Comparing their off-diagonal entries in a
+common symplectic frame produces a deformation with the same
+prescribed crossed component. The coincidence is an assertion
+about the evaluated representation tangents on both charts.
+
+\begin{proof}
+In the original basis let $f:G_K\to E$ be an additive character
+such that
+\[
+                      f\cup[Y_1]=f\cup[Y_2]=0 .
+\]
+This leaves a space of dimension at least $g-1$, since
+$H^1(K,E)$ has dimension $g+1$ by local class field theory
+and $H^2(K,E(1))$ has dimension one. For $z=t$ or $-t$
+define
+\[
+                 R'_z=f\begin{pmatrix}-z&1\\-z^2&z\end{pmatrix}.
+\]
+Its image is in the line $(1,z)^{\mathrm t}$ and its kernel
+contains that line. Thus it gives a first-order action
+$R=1+\eta R'_z$, $\eta^2=0$, preserving the chosen flag with
+unchanged graded characters. Its two off-diagonal entries
+are independent of the sign of $z$.
+
+Write $Z=Y+\eta Z'_z$. Differentiation of the identity
+\[
+ Z(hk)=Z(h)+\varepsilon(h)R(h)Z(k)R(h)^{\mathrm t}
+\]
+gives the inhomogeneous equation
+\[
+ \begin{aligned}
+ Z'_z(hk)-Z'_z(h)-\varepsilon(h)Z'_z(k)
+   =\varepsilon(h)\bigl(R'_z(h)Y(k)+Y(k)R'_z(h)^{\mathrm t}\bigr).
+ \end{aligned}
+\]
+All three obstruction classes vanish by the two cup conditions.
+The off-diagonal equation is literally the same for both signs:
+its right side is
+$\varepsilon(h)f(h)(Y_2(k)-t^2Y_1(k))$.
+Take a common solution in that entry and allow addition of any
+one common member of $Z^1(K,E(1))$. The other two entries
+can be solved separately. In the full representation the
+derivative multiplied on the right by the inverse central
+matrix is
+\[
+ \begin{pmatrix}
+ R'_z&Z'_z-R'_zY-Y(R'_z)^{\mathrm t}\\
+ 0&-(R'_z)^{\mathrm t}
+ \end{pmatrix}.
+\]
+This follows by differentiating the unipotent factor and
+conjugating the diagonal derivative by the original unipotent.
+Since $Y$ is diagonal, projection to the blocks between
+$V_1$ and $V_2$ gives exactly the same $X$-valued cocycle
+for both signs.
+
+The crystalline middle may still impose a valuation condition.
+Change the flag line separately to $(1,z+\eta w)^{\mathrm t}$.
+This does not change the fixed-frame representation. It does
+not affect the stability or the characters to first order,
+since the central plane action is trivial. With second column
+$(0,1)^{\mathrm t}$ the second row of the inverse basis matrix
+is $(-z-\eta w,1)$. The valuation of the middle cocycle thus
+changes by $\eta\,2n_1zw$, the derivative of
+$n_1z^2+n_2$. Since $n_1z\ne0$, one can cancel its entire
+first-order valuation for each sign. The middle character
+derivatives are zero, so the central crystalline basis in the
+proof of Proposition~\ref{prop:asmp-smooth-toric-flags} identifies
+this with exactly the required Artin condition.
+
+Choose the common solutions linearly by first choosing them
+on a basis of the allowed $f$'s. The resulting space of common
+cross cocycles has dimension at least
+$(g-1)+(g+2)=2g+1$: the upper off-diagonal entry of $R'_z$
+recovers $f$, and for $f=0$ the added symmetric entry is
+recovered directly. Passage to classes loses at most
+$4-h^0(K,X)$. In fact
+\[
+             h^1(K,X)=4g+h^0(K,X).
+\]
+The trace pairing is nondegenerate on $X$: with skew adjoint
+off-diagonal blocks the two trace contributions are equal
+by adjunction, and the pairing between rectangular matrices
+is perfect. Hence $X^\vee\simeq X\simeq\operatorname{Hom}(V_1,V_2)$
+as local modules. Each $V_i$ is a nonsplit extension of
+$E(-1)$ by $E$, because $n_i\ne0$. A map $V_1\to V_2(1)$
+must kill the trivial line, as $V_2(1)$ has no invariant:
+the only possible nonzero one would split the quotient $E$.
+It then factors through $E(-1)$, absent among the constituents
+of $V_2(1)$. Thus $H^0(K,X^\vee(1))=0$ and the local
+Euler characteristic and duality formulas
+\cite[Chapter~I, Theorems~2.1 and~2.8]{MilneADT} give the
+display. The codimension is at most
+$4g+h^0-(2g+1-4+h^0)=2g+3$. Finally conjugating both
+representations and their flags by the same infinitesimal
+symplectic frame $1+\eta Z$, $Z\in X$, adds
+$Z-\operatorname{Ad}(\rho_0)Z$ to each derivative.
+This realizes every representative of the common class.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-toric-shared-ground}
+Suppose the field of definition of the real multiplication is
+$\mathbf Q(i)$ or $\mathbf Q(\sqrt{-2})$, and the potential
+toric rank at two is positive. There are simultaneous local
+fields and a global nonzero cross class on the initial totally
+real solvable Galois field of
+Proposition~\ref{prop:asmp-cross-common-field}, with zero
+localizations at all old odd places and the common lifts of
+Proposition~\ref{prop:asmp-identical-toric-cross} at every
+dyadic place. The joint image, auxiliary kernel and
+logarithm conclusions of
+Proposition~\ref{prop:asmp-cross-common-field} and
+Lemma~\ref{lem:asmp-cross-log-span} apply to this class.
+\end{corollary}
+
+The two flagged local germs and their common crossed tangent
+involve only finitely many field and precision choices. These can
+be imposed simultaneously at the initial places and transported
+to places that split in later extensions. This preserves both
+possible flag choices over the same ground.
+
+\begin{proof}
+Over a field of semistable reduction defining the endomorphisms,
+the real multiplication field acts on the rational character
+space of the torus, by extension of endomorphisms to the
+N\'eron model and restriction to the maximal torus. The action
+is unital on a nonzero space, hence faithful. Its dimension is
+a positive multiple of two and at most two, so there is no
+abelian quotient. Take the prescribed normal local field $H_2$
+also splitting the torus and containing the dyadic completion
+of the endomorphism field. Make the other local preparations
+as in Proposition~\ref{prop:asmp-cross-common-field}, enlarging
+by unramified extensions until
+\[
+    [H_2:\mathbf Q_2]\ge2,\qquad
+    \frac{3}{[H_2:\mathbf Q_2]}+
+       \sum_{p\ {\rm old\ odd}}\frac{8}{[H_p:\mathbf Q_p]}<1 .
+\]
+Apply Proposition~\ref{sp:exact} and let $d=[F_0:\mathbf Q]$,
+$s_2$ and $s_o$ be the numbers of places over two and over
+the old odd primes. The global Euler calculation in
+Proposition~\ref{prop:imrm-cross-tangent} uses only the real
+interchange, the four-dimensional coefficient module and its
+ramification set. These hypotheses hold here too: total
+reality forces interchange since the endomorphism field is
+imaginary, and the old set includes two and every bad prime.
+The lower bound is $3d$. Vanishing at the old odd places
+costs at most $8s_o$ by the same local formula. At two the
+preceding proposition costs at most $2d+3s_2$ in total.
+The difference is at least $d-3s_2-8s_o>0$. Choose a nonzero
+class in this simultaneous kernel, and fix its actual cocycle.
+At odd places choose local coboundary primitives; at real places
+averaging gives the primitives since coefficients have
+characteristic zero. At two the preceding proposition supplies
+both lifts with the same cross representative. The finitely
+many resulting tangent vectors and primitives can be made
+arbitrarily small by one common nonzero power of two.
+
+The image argument in
+Proposition~\ref{prop:asmp-cross-common-field} starts with the
+joint compact group of this class, the original action and the
+radical restriction. Finite detection requires only continuity,
+and preservation of local data uses the identical prescribed
+normal completions of the two ground fields. Both conditions
+hold here. The pure auxiliary image uses the same geometric
+theorems and the second derived group, independently of the
+reduction type at two. Finally the logarithm lemma uses
+nonvanishing and the two inequivalent planes, which persist
+after every finite restriction. This proves the stated
+conclusions for the toric ground.
+\end{proof}

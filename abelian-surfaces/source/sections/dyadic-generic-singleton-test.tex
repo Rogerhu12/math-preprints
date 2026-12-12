@@ -1,0 +1,229 @@
+\section{Excluding a single shift at scalar weight two}
+\label{dgs:section}
+
+Fix the arithmetic chart at the point of the original surface in
+Theorem~\ref{dbr:return}. Let \(Y\) denote a sufficiently small
+polydisc in its smooth old and free arithmetic coordinates.
+In the potentially good case the unpowered root may additionally
+require a finite monic cover. A point of this cover, or a common
+finite-extension lift to a character space, always lies over
+the indicated point of \(Y\). The Taylor coordinates used on
+the coefficient diagrams are pulled back by the actual arithmetic
+map on \(Y\).
+
+\begin{proposition}\label{dgs:arithmetic}
+There is a determining open on \(Y\) with the following property
+at every dyadic place. The conventional four-dimensional
+semistable return \(\Phi\) has roots of distinct squares.
+After transport round the residue cycle, at every labelled
+embedding the degree-one Hodge plane satisfies
+Lemma~\ref{lem:asmp-five-directions}. In particular it is
+complementary to every plane spanned by two distinct return
+eigenlines. These assertions depend only on the underlying
+framed arithmetic representation. They hold simultaneously for
+every lift to the retained finite unpowered cover and for every
+ordered refinement occurring above any of these points.
+\end{proposition}
+
+Simplicity of the selected return and transversality of its Hodge
+filtration are open conditions on the original local
+deformations. The crystalline and the two toric cases provide
+points where the relevant incidence tests hold together.
+Independence of the old coordinates then gives a determining set
+on the arithmetic base.
+
+\begin{proof}
+In toric rank zero the ring supplied by
+Theorem~\ref{dbc:occupied} retains the full framed crystalline
+old ring before adjoining its monic root. The independence of
+its closing Frobenius matrix and its labelled Lagrangian planes
+is the situation of Corollary~\ref{cor:asmp-independent-flag-open}.
+That corollary gives the squared discriminant test and the
+five exterior tests jointly, even when all four roots coincide
+at the origin. A simple root above the determining open
+selects an actual eigenline. The plane test was imposed for
+all pairs of eigenlines before this selection.
+
+For rank one, Lemma~\ref{dtr:old} identifies the unmarked old
+chart with the full fixed-type semistable germ. Its two isolated
+extreme lines at the original point have returns \(1,q\), where
+\(q\) is the residue cardinality. Monodromy links these extremes.
+The rank-two middle has determinant \(q\), has zero monodromy,
+and its return roots have complex absolute value \(\sqrt q\)
+at the original point, by
+Proposition~\ref{prop:asmp-toric-one-reading}.
+The squared-root separation in
+Proposition~\ref{prop:asmp-full-toric-germ} applies here
+also when the two middle roots agree. Indeed the proof fixes
+the extreme transitions and changes only the closing matrix
+on this symplectic middle by \(\mathrm{SL}_2\). If the middle
+matrix has a nonzero off-diagonal entry, multiplication by
+the opposite elementary unipotent varies its trace. Otherwise
+multiplication by \(\operatorname{diag}(1+t,(1+t)^{-1})\)
+varies its trace since its diagonal entries are nonzero.
+At fixed determinant the forbidden equalities of squares
+remove finitely many trace values. The monodromy relation on
+the two extreme lines is unaffected. Thus the exact first
+reading \(1\) of Theorem~\ref{dtr:occupied} persists along
+these directions.
+
+In rank two use the tuple of hyperbolic orders actually reached
+in Theorem~\ref{dto:occupied}. Its unit coordinate at a place
+is \(S=1+b_v\). The four return roots are \(S,S^{-1},qS,q/S\).
+Their squares are distinct for \(S^4\ne1\) since \(S\) is a
+unit. The chart agrees on completions with the full unmarked
+semistable germ by Proposition~\ref{prop:asmp-full-toric-germ};
+using only its divisor \(b_v=0\) would remove this separation.
+
+For both positive toric ranks the second conclusion of this
+same proposition supplies the five-direction test at \emph{all}
+labels on the old germ. In its proof the labelled filtration
+variables are independent symmetric graph coordinates after
+adjoining period frames. On the fraction field of the return
+coordinates the open of Lemma~\ref{lem:asmp-five-directions}
+is nonempty in each Lagrangian Grassmannian. The product of
+its determinant sections remains nonzero in the completed
+chart, independently of period frames, and is the expansion
+of a section of its actual analytic period bundle. This uses
+the full semistable germ in both ranks, without varying the
+filtration of a fixed geometric surface. Across the dyadic
+places the nonzero sections are on independent old factors.
+The relative arithmetic equations were solved with an invertible
+minor in the other coordinates in
+Theorem~\ref{thm:asmp-genuine-common-chart}. Thus their product
+on \(Y\) is nonzero. Each smaller open subball meets its
+nonvanishing locus in points over finite extensions, by the
+one-variable identity theorem in successive coordinates.
+Such points determine the functions on \(Y\), also after
+geometric extension of the coefficient field: one can take
+a polydisc over a finite splitting field in the nonvanishing
+locus and a product of convergent infinite one-variable grids
+in that polydisc. Finally neither the return nor any labelled
+plane is changed by lifting the point on a finite parameter
+cover and extending its field of definition.
+\end{proof}
+
+\begin{theorem}\label{dgs:exclude}
+Take the unshifted scalar-two column and all singleton columns
+of Proposition~\ref{dqc:diagram}, with the finite unit phases
+and the ordered translations on that diagram. Use the reduced
+finite images on the original weight windows of
+Proposition~\ref{dom:reduced}. Suppose their actual local
+spin families, with their pairings, full ordered rank-one
+parameters and determining high flags, are those of
+Theorem~\ref{dho:deep}. At each determining arithmetic point
+\(y\) as in Proposition~\ref{dgs:arithmetic}, take any
+unshifted lift \(x\) of Theorem~\ref{dib:window} for the finite
+tests of Proposition~\ref{dmt:identify}, including the unpowered
+readings of Proposition~\ref{don:ordered}.
+For that unshifted lift the last Sen row is onto at each
+label and on every local Artin thickening. With the tensor
+comparison of Theorem~\ref{dtj:tensor} and the geometric image
+of Corollary~\ref{dqc:image}, its analytic quotient is nonzero
+on a literal simultaneous character vector of horizontal
+eigenvalue \(-3\) at all the labels. No singleton column
+has the same character on the common tests, with its own-to-common
+torus action as in \eqref{dqc:shift}.
+\end{theorem}
+
+The fourth covector on the unshifted column is saturated on the
+determining arithmetic locus. A singleton shift changes the
+algebraic character of its exterior-square period at the
+specified label. The resulting morphism contradicts the
+transverse filtration condition for the same local
+representation, irrespective of the unchosen middle ordering.
+
+\begin{proof}
+Write \(\mathcal D\) for a single rank-four factor. At a
+character identified with the arithmetic system, the conventional
+cohomological factor is twisted by \(\varepsilon^{-2}\).
+Its filtration numbers are \(2,2,3,3\). A twist multiplies the
+return by a common nonzero scalar and does not change its
+eigenlines or the high plane. The local systems and alternating
+pairings at \(x\), and at any further column with the same
+common tests, are identified with those of \(y\) by
+Proposition~\ref{dmt:identify}. In particular the comparisons include
+the actual local group elements. A finite choice of lift
+of uniformizer roots in Proposition~\ref{don:ordered} does
+not alter the arithmetic plane.
+
+The torus character rule can be checked on the compact
+root \(\alpha=t_1/t_2\) of Lemma~\ref{ao:ordinary}.
+At the one shifted label \(\tau\), the ratio in
+\eqref{dqc:shift} is \(\tau(\alpha)^{-1}\). On the four
+spin cocharacters \((1,1,u),(u,1,u),(1,u,u),(u,u,u)\)
+in coordinates \((t_1,t_2,\nu)\), its exponents are
+\(0,-1,+1,0\), respectively. Thus the unshifted algebraic
+character exponents \((-2,-2,-3,-3)\) become
+\((-2,-3,-2,-3)\) there. They are unchanged at the other
+embeddings. Dividing the resulting full character by its
+own algebraic part cancels the same algebraic ratio on every
+torus element, including on a uniformizer. The fourth
+character on the singleton is unchanged, including its
+finite unit phase. The third and fourth labelled filtration
+numbers sum to five at \(\tau\), in place of six on the
+unshifted column. This computation uses the action before
+passing to powers of positive operators.
+
+The unshifted fourth morphism exists by
+Theorem~\ref{dor:compact}. Its target is a locally algebraic
+rank-one parameter with fourth filtration number three at
+each label and smooth unit character of finite image. For a
+finite target inertia character, extend its unit character to
+the multiplicative group by giving a fixed uniformizer value
+one. The abelian extension cut out by this finite character
+is totally ramified: its inertia image is the whole quotient
+by local reciprocity. Pass to this extension as in the proof of
+Proposition~\ref{prop:asmp-singleton-wedge}. This preserves the
+linear return, and all prolonged labelled filtrations are scalar
+extensions of the original ones. The original source is
+semistable. By the semistable filtered-module comparison in
+Corollary~\ref{cor:asmp-singleton-monodromy}, any fourth map
+then becomes a filtered Frobenius row, subject also to the
+monodromy equation. The space of these rows has dimension at most one
+because a row is determined on one residue factor and every
+return root there is simple. The existing row is nonzero on
+the high plane at each label: a high plane contained in an
+eigenrow kernel would have all its two-row minors involving
+that eigenrow equal to zero. Hence the row is onto on every
+filtration step. The semistable equivalence takes this strict
+surjection to a surjection of the associated Robba modules
+after restriction. Surjectivity descends: the resulting
+surjection of \(B\)-pairs is tested on the two period modules,
+which are unchanged on forgetting the larger Galois group.
+Corollary~\ref{cor:asmp-unshifted-last-row} and
+Theorem~\ref{dor:compact} therefore give the actual relative
+row on the original coefficient factor; its nonzero Sen entry
+at every label is a unit throughout the local completion.
+The factor at \(y\) is de Rham and its residue Sen operators
+are semisimple. Proposition~\ref{dor:quotient} now gives the
+asserted literal vector with nonzero quotient value, using
+the full finite coefficient factor with its multiplicity module.
+
+To exclude a singleton it suffices to use its two-form,
+so no middle ordering has to be chosen at \(y\).
+If the common character occurred on the \(\tau\)-column,
+apply Theorem~\ref{dor:compact} to its own reduced finite
+image. Its determining flag set supplies a nonzero alternating
+row \(m\) on \(\wedge^2\mathcal D\) with target
+\(\mathcal L_3\mathcal L_4\), vanishing on the inverse
+pairing line. Its restriction to the primitive part \(P\)
+is nonzero: that line splits off \(\wedge^2\mathcal D\),
+as the contraction of its generator is \(\pm2\) after a
+trivialization of the multiplier. After removing finite
+target inertia as above this yields a nonzero filtered
+Frobenius morphism from \(P\) to a line, also in the
+two cases of nonzero monodromy. Its row is nonzero on every
+residue factor by the invertibility of the Frobenius transport.
+At the prolonged shifted embedding its target has zero
+filtration in degree six. But \(\wedge^2H_\tau\subset
+\operatorname{Fil}^6 P\), and its generator is cyclic
+for the linear return on the five-dimensional \(P\)
+by Proposition~\ref{dgs:arithmetic}. A Frobenius eigenrow
+annihilating that generator annihilates its first four return
+translates and is zero. This contradiction is independent of
+the smooth middle order. It applies to each singleton on the
+same determining open, including in toric rank one with
+arbitrary ordinary or supersingular good elliptic quotient.
+\end{proof}
+

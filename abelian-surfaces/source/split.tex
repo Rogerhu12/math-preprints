@@ -1,0 +1,405 @@
+\section{Two distinct geometric elliptic factors without complex multiplication}
+\label{sec:split-noncm}
+
+The two primitive idempotents of
+$\operatorname{End}^0_{\overline{\mathbb Q}}(A)
+\simeq\mathbb Q\times\mathbb Q$ determine the field over which the
+elliptic factors separate. This section constructs the factors over that
+field and identifies the automorphic representation over $\mathbb Q$.
+Write $G_F=\operatorname{Gal}(\overline{\mathbb Q}/F)$ for a number
+field $F\subset\overline{\mathbb Q}$, and put
+$V_\ell(B)=H^1_{\mathrm{\acute et}}(B_{\overline{\mathbb Q}},
+\overline{\mathbb Q}_\ell)$ for an abelian variety $B/F$.
+
+\subsection{The idempotents and their fields of definition}
+The following construction produces an isogeny in both directions and
+identifies the action of $G_{\mathbb Q}$ on its factors.
+
+\begin{lemma}\label{lem:split-projectors}
+Let $A/\mathbb Q$ be an abelian surface with geometric endomorphism
+algebra $D\simeq\mathbb Q\times\mathbb Q$. Let $e_1,e_2$ be its two
+primitive idempotents. The field $F$ over which both are defined is
+either $\mathbb Q$ or a quadratic field. There exist elliptic subvarieties
+$C_1,C_2\subset A_F$ for which addition induces an $F$-isogeny
+$C_1\times C_2\longrightarrow A_F$. Each $C_i$ has geometric
+endomorphism algebra $\mathbb Q$, and there is no nonzero geometric
+homomorphism between them. If $[F:\mathbb Q]=2$, its nonidentity
+automorphism exchanges $C_1$ and $C_2$.
+\end{lemma}
+
+\begin{proof}
+The relations are $e_1+e_2=1$, $e_i^2=e_i$, and $e_i e_j=0$ for
+$i\ne j$. Choose $m>0$ clearing both denominators and set $u_i=m e_i$.
+The geometric integral endomorphism ring is torsion-free. Indeed, if
+$[n]f=0$ with $n>0$, the image of the connected variety $A$ is contained
+in $A[n]$, a finite \'etale group in characteristic zero by
+\cite[Theorem~8.2]{MilneAV}. Since $f(0)=0$, this forces $f=0$.
+Thus the relations on the $u_i$ obtained by clearing denominators hold
+as equalities of morphisms.
+
+An algebra automorphism of $D$ permutes its two primitive idempotents,
+and acts trivially if it fixes both. The resulting homomorphism
+$G_{\mathbb Q}\to S_2$ has open kernel. In fact the graphs and defining
+maps of the two $u_i$ have finitely many algebraic coefficients, hence
+they are defined over a common finite Galois extension $L/\mathbb Q$.
+Let $F$ be the fixed field of the kernel. The subgroup
+$\operatorname{Gal}(L/F)$ fixes both $u_i$. Its invariance condition is
+exactly the equality of the two pullbacks of each map over $L\otimes_F L$,
+since this algebra is a product of copies of $L$ indexed by
+$\operatorname{Gal}(L/F)$. Descent of morphisms along the faithfully flat
+finite extension $L/F$ gives $u_i\in\operatorname{End}_F(A_F)$
+\cite[Lemma~35.35.11]{Stacks}. Conversely, every field of definition
+of either $e_i$ fixes $e_i$ and $1-e_i$, so contains $F$. This action
+also gives $[F:\mathbb Q]\leq 2$.
+
+Let $C_i$ be the image of $u_i$ with its reduced structure. It is a
+closed connected subgroup since $A_F$ is proper and geometrically
+connected. It is geometrically reduced since $F$ is perfect, and it is
+smooth since the smooth locus of a reduced group variety over a perfect
+field is dense and its geometric translates cover the group.
+Thus $C_i$ is an abelian subvariety. Write $j_i:C_i\hookrightarrow A_F$
+for inclusion and $v_i:A_F\to C_i$ for $u_i$ with codomain its image.
+By $u_i^2=m u_i$ and $u_j u_i=0$ one has
+$u_i j_i=[m]j_i$ and $u_j j_i=0$ when $j\ne i$.
+Each $C_i$ has positive dimension since $u_i\ne0$.
+
+Define $s:C_1\times C_2\to A_F$ by addition and set
+$d=(v_1,v_2):A_F\to C_1\times C_2$. The identities just obtained give
+\[
+  s d=[m]_{A_F},\qquad d s=[m]_{C_1\times C_2}.
+\]
+Multiplication by $m$ on each of these abelian varieties is surjective
+with finite kernel by \cite[Theorem~8.2]{MilneAV}. Consequently $s$ and
+$d$ are both surjective, and their respective kernels are contained in
+the $m$-torsion of their domains. They are isogenies. In particular,
+$\dim C_1+\dim C_2=2$, so both have dimension one.
+
+Over $\overline{\mathbb Q}$ the inverse to $s$ in the isogeny category
+is $d/m$. Conjugation by $s$ identifies the two coordinate projectors
+with $e_1,e_2$, since $s\operatorname{pr}_i(d/m)=u_i/m$ when
+$\operatorname{pr}_i$ is the projector onto the $i$th coordinate.
+The matrix entry $\operatorname{Hom}^0(C_j,C_i)$ consequently identifies
+with $e_i D e_j$. These corners are zero for $i\ne j$ and equal to
+$\mathbb Qe_i$ for $i=j$. This excludes both complex multiplication
+and a geometric isogeny between the factors. If $F$ is quadratic, the
+nontrivial automorphism exchanges $u_1,u_2$, and therefore exchanges
+their images.
+\end{proof}
+
+\subsection{Weil restriction and its polarization}
+When the idempotents are exchanged, their sum descends as a Weil
+restriction. Keeping track of its descent datum also produces a principal
+polarization on a member of the rational isogeny class.
+
+\begin{proposition}\label{prop:split-weil}
+In the quadratic case of Lemma~\ref{lem:split-projectors}, write $K=F$,
+let $\sigma$ generate $\operatorname{Gal}(K/\mathbb Q)$, and set $C=C_1$.
+Then $A$ is $\mathbb Q$-isogenous to
+$R=\operatorname{Res}_{K/\mathbb Q} C$. The surface $R$ admits a
+principal polarization over $\mathbb Q$.
+\end{proposition}
+
+\begin{proof}
+The functor $T\mapsto C(T\times_{\mathbb Q} K)$ is representable by
+\cite[\S7.6, Theorem~4]{BLR90}. The field extension is finite locally
+free of degree two, and every finite set of points of the projective
+curve $C$ is contained in an affine open. Indeed in a projective embedding
+a $K$-hyperplane can avoid such a set, since $K$ is infinite and each
+point to be avoided excludes a proper linear subspace of its dual
+coordinate space. The intersection of the complement with $C$ is affine.
+For a $K$-scheme $T$ the decomposition $K\otimes_{\mathbb Q}K
+\simeq K\times K$ shows that the representing scheme satisfies
+\[
+  R_K=C\times C^\sigma .
+\]
+The descent datum conjugates the factors and interchanges their
+positions. The functor gives $R$ a group law, and the displayed
+product over $K$ makes it a smooth geometrically connected proper group
+of dimension two.
+
+Identify $C^\sigma$ with $C_2$ inside $A_K$. The adjunction defining
+$R$ sends $v_1:A_K\to C$ to a rational homomorphism $a:A\to R$.
+Its two components after base change are $v_1$ and $v_1^\sigma=v_2$ by
+the product description, so $a_K=d$. Also $s(x,y)=j_1(x)+j_2(y)$
+is compatible with conjugation and the interchange of the factors:
+conjugation exchanges the two inclusions and addition is commutative.
+Descent of morphisms \cite[Lemma~35.35.11]{Stacks} along $K/\mathbb Q$
+gives $b:R\to A$ with $b_K=s$. The two identities of
+Lemma~\ref{lem:split-projectors} descend to $ba=[m]_A$ and $ab=[m]_R$.
+They prove surjectivity of $a,b$ and contain their kernels in the
+finite $m$-torsion, also over $\mathbb Q$.
+
+Write $0$ and $0^\sigma$ for the origins on the two curves. On $R_K$
+the effective Cartier divisor
+\[
+ D_0=(\{0\}\times C^\sigma)+(C\times\{0^\sigma\})
+\]
+is fixed by the descent datum, which interchanges its two summands.
+Thus its ideal subsheaf of $\mathcal O_{R_K}$ has an actual descent
+datum: the two pullbacks agree inside the pullback of $\mathcal O_R$.
+By effective descent of quasi-coherent modules and their inclusions
+\cite[Proposition~35.5.2]{Stacks}, the ideal descends along the finite
+faithfully flat map $R_K\to R$. It defines a Cartier divisor on $R$:
+being an invertible ideal is faithfully flat local. The associated
+line bundle restricts over $K$ to the exterior product of the origin
+line bundles. Its third power gives the product of the plane cubic
+embeddings followed by the Segre embedding. It is therefore ample
+geometrically and defines a polarization on $R$. Its geometric kernel
+can be calculated directly. For a pair $(x,y)$ the translated bundle
+tensored with the inverse of the original one is the exterior product
+of the degree-zero bundles belonging to $(-x)-(0)$ and
+$(-y)-(0^\sigma)$. If this product is trivial, its restrictions to
+the two origin slices are trivial. A divisor $(P)-(0)$ with $P\ne 0$
+on an elliptic curve cannot be principal: its defining function would
+give a degree-one map from the smooth projective curve of genus one
+to $\mathbb P^1$, hence an isomorphism to a curve of genus zero.
+Thus $x=y=0$. An isogeny in characteristic zero is separable, so its
+degree is the number of points in its geometric kernel. The polarization
+has degree one and is principal over $\mathbb Q$. All maps arose from
+the idempotents, group laws and origins, so the argument applies to every
+polarization type of $A$.
+\end{proof}
+
+\subsection{Automorphic representations and their realizations}
+The geometric isogenies now give direct sums or induction on Galois
+representations. The corresponding Hecke polynomials will specify how
+the unitary automorphic normalization recovers weight-one cohomology.
+Throughout this section a unitary representation $\Pi$ of degree four
+has weight-one normalization $\Pi\otimes|\det|^{-1/2}$ for its
+parameters. Equivalently, in the convention that applies a final twist
+$|\det|^{(1-n)/2}$ in degree $n$, the input of degree four is
+$\Pi\otimes|\det|$, since $1+(1-4)/2=-1/2$.
+
+\begin{lemma}\label{lem:split-local-induction}
+Let $K/F$ be a quadratic extension of number fields, and let $\tau$
+be a unitary cuspidal representation of $\mathrm{GL}_m(\mathbb A_K)$.
+Write $\Pi=\operatorname{AI}_{K/F}\tau$. At each finite place $v$
+of $F$, for any real $t$ one has
+\[
+ L_v(s,\Pi_v|\det|_v^t)
+  =\prod_{w\mid v}L_w(s,\tau_w|\det|_w^t).
+\]
+The same formula holds for the local factors of an induced global
+$\ell$-adic representation at places of residue characteristic
+different from $\ell$.
+\end{lemma}
+\begin{proof}
+Write $\operatorname{rec}_v$ for local Langlands, with a uniformizer
+corresponding to geometric Frobenius under local reciprocity.
+Henniart's local--global induction theorem
+\cite[Theorem~5 and \S1.12]{Henniart12} applies to the cyclic
+extension and to the unitary cuspidal input. The parameter of $\Pi_v$
+is the direct sum over $w\mid v$ of the induced Weil--Deligne
+parameters of $\tau_w$. At split places these inductions are from the
+local field to itself. The norm character of $W_{F_v}$ restricts to
+the norm character of $W_{K_w}$, so twisting commutes with this formula.
+
+For a local extension of residue degree $f$, Frobenius cycles the $f$
+inertia-orbits on the cosets of $W_{K_w}$ in $W_{F_v}$. In a
+Weil--Deligne parameter $(r,N)$ the Euler polynomial uses
+$(\ker N)^{I_w}$. In the induced parameter the kernel of monodromy
+is the sum of the translates of $\ker N$. Conjugation can rescale
+$N$ but preserves its kernel. On each inertia-orbit an invariant
+vector is determined by its value on one coset, fixed by the
+stabilizing inertia subgroup. Thus there are $f$ copies of
+$(\ker N)^{I_w}$ cyclically permuted by geometric Frobenius.
+Its $f$-th power on one copy acts by geometric Frobenius at $w$.
+The cyclic block has determinant $\det(1-X^f r(\operatorname{Frob}_w)
+\mid(\ker N)^{I_w})$ for $1-X\operatorname{Frob}_v$. Since
+$q_v^f=q_w$, evaluating at $X=q_v^{-s}$ gives the formula.
+For an induced $\ell$-adic representation use the orbits on embeddings
+above $v$ and the same computation directly on inertia invariants.
+\end{proof}
+
+\begin{lemma}\label{lem:split-infinity}
+Let $K/\mathbb Q$ be quadratic. Set $\eta(z)=z/|z|$ on
+$W_{\mathbb C}=\mathbb C^\times$ and
+$D=\operatorname{Ind}_{W_{\mathbb C}}^{W_{\mathbb R}}\eta$.
+Suppose that a unitary cuspidal representation $\tau$ of
+$\mathrm{GL}_2(\mathbb A_K)$ has parameter $D$ at both real places
+when $K$ is real, or that at its complex place its parameter and the
+conjugate parameter together contain two copies each of $\eta$ and
+$\eta^{-1}$ when $K$ is imaginary. Then
+$\Pi=\operatorname{AI}_{K/\mathbb Q}\tau$ has real parameter
+$D\oplus D$, and $\Pi|\det|$ is $C$-algebraic.
+\end{lemma}
+\begin{proof}
+By \cite[Theorems~3(i) and~4]{Henniart12}, the
+base change of $\Pi$ equals $\tau\boxplus\tau^\sigma$, and its
+local parameter at every place is the restriction of that of $\Pi$.
+If $K$ is real, each real completion is $\mathbb R$, and this gives
+$D\oplus D$. If $K$ is imaginary, the restriction to $W_{\mathbb C}$
+is $2\eta\oplus2\eta^{-1}$. An element $j\in W_{\mathbb R}$
+over complex conjugation interchanges the two isotypic spaces.
+A basis of the $\eta$-space, together with its translates by $j$,
+therefore exhibits two copies of $D$. The relation $j^2=-1$
+determines $j$ on the translates. On $W_{\mathbb C}$ the exponents
+of $\eta$ and $\eta^{-1}$ are $(1/2,-1/2)$ and $(-1/2,1/2)$.
+Twisting by $|\det|$ adds $(1,1)$ because the complex norm
+is $z\bar z$. Both exponent pairs are now integral after subtracting
+$(3/2,3/2)$, the $C$-algebraicity criterion for degree four.
+\end{proof}
+
+\begin{theorem}\label{thm:split-noncm}
+Suppose that $A/\mathbb Q$ satisfies the hypotheses of
+Lemma~\ref{lem:split-projectors}. If $F=\mathbb Q$, the automorphic
+source is the isobaric sum of the two weight-two elliptic sources on
+$\mathrm{GL}_2(\mathbb A_{\mathbb Q})$. If $F=K$ is quadratic, the
+source is the cuspidal automorphic induction to
+$\mathrm{GL}_4(\mathbb A_{\mathbb Q})$ of the elliptic source over $K$.
+For every prime $\ell$, the respective realizations over $\mathbb Q$ are
+\[
+  V_\ell(C_1)\oplus V_\ell(C_2),\qquad
+  \operatorname{Ind}_{G_K}^{G_{\mathbb Q}}V_\ell(C).
+\]
+Each is isomorphic to $V_\ell(A)$ in its indicated case. In
+Definition~\ref{def:modularity} the list consists of the two unitary
+weight-two representations in the first case, and the single
+$C$-algebraic representation $\pi_1=\Pi|\det|$ in the second,
+where $\Pi$ is the unitary induction. The equality of finite
+$L$-functions includes every bad prime.
+\end{theorem}
+
+\begin{proof}
+For any of these varieties $B$, its integral first geometric
+cohomology is canonically the dual of $T_\ell B$, functorially with
+Galois action, by \cite[Theorem~15.1(a) and Remark~15.5]{MilneAV}.
+The theorem applies over the algebraically closed field
+$\overline{\mathbb Q}$ of characteristic zero for every $\ell$.
+It identifies first cohomology of a product with the direct sum,
+because the torsion of a product and its inverse limit are products.
+Multiplication by $m$ acts by $m$ on $V_\ell$. The pullbacks of the
+paired isogenies above are therefore isomorphisms, with inverse
+$m^{-1}$ times pullback by the other map, also when $\ell$ divides $m$.
+
+In the case $F=\mathbb Q$, both factors and their inclusions are
+rational. Pullback by $s$ thus gives a $G_{\mathbb Q}$-equivariant
+isomorphism to the stated direct sum. Theorem~A of
+Breuil--Conrad--Diamond--Taylor \cite{BCDT01} applies to each $C_i$
+because it is an elliptic curve over $\mathbb Q$. It gives weight-two
+cuspidal eigenforms and hence unitary cuspidal representations $\pi_i$
+on $\mathrm{GL}_2(\mathbb A_{\mathbb Q})$. In the notation of the
+introduction to \cite{BCDT01}, conditions (2) and (4) of modularity
+give the weight-two form with the elliptic Euler factors and the
+realization on the Tate modules. Dualizing gives $V_\ell(C_i)$ in the
+cohomological convention. For the two cuspidal inputs of degrees two
+over the same number field, the Langlands isobaric sum theorem in the
+form \cite[Theorem~1.2.10]{Ramakrishnan08} gives
+$\Pi=\pi_1\boxplus\pi_2$ on $\mathrm{GL}_4(\mathbb A_{\mathbb Q})$.
+The theorem gives the product formula for partial standard $L$-functions
+with any finite set of places omitted. Removing one further prime and
+dividing the two identities gives the product of the local factors at
+that prime. In particular the Hecke polynomial at a common unramified
+prime is the product of the two degree-two Hecke polynomials. The
+realization just computed is the direct sum of the two corresponding
+cohomological representations for every $\ell$.
+
+Suppose next that $F=K$ is quadratic. In $V_\ell(R)$ the pullback by
+the first projection over $K$ identifies a $G_K$-subspace $U$ with
+$V_\ell(C)$. Any lift $t\in G_{\mathbb Q}$ of $\sigma$ exchanges $U$
+with the subspace from the other projection. Their direct sum is
+$V_\ell(R)$ by the product calculation. The induced representation
+maps into $V_\ell(R)$ by $g\otimes u\mapsto g u$. This is well-defined
+since $gh\otimes u=g\otimes hu$ for $h\in G_K$, and it is
+$G_{\mathbb Q}$-equivariant. The two coset summands map bijectively onto
+$U$ and $tU$, proving it is an isomorphism. Composing with $a^*$ gives
+the claimed isomorphism to $V_\ell(A)$. For a rational prime $p$,
+the decomposition group $G_{\mathbb Q_p}$ acts on the two cosets
+through its action on the embeddings $K\hookrightarrow
+\overline{\mathbb Q}_p$. Its orbits correspond to $w\mid p$ and
+the stabilizer of an embedding inducing $w$ is $G_{K_w}$, after fixing
+the embedding into $\overline{\mathbb Q}_p$. Applying the same map
+$g\otimes u\mapsto gu$ on each orbit gives
+\[
+ V_\ell(A)|_{G_{\mathbb Q_p}}\simeq
+ \bigoplus_{w\mid p}\operatorname{Ind}_{G_{K_w}}^{G_{\mathbb Q_p}}
+             (V_\ell(C)|_{G_{K_w}}).
+\]
+In this formula the summand at each $w$ uses the conjugate inclusion
+associated to its chosen embedding. This is an identity of local Galois representations also for ramified
+and bad primes and for $p=\ell$.
+
+If $K$ is real, the hypotheses of Freitas--Le Hung--Siksek
+\cite[Theorem~1]{FLHS15} are precisely that the field be real quadratic
+and the curve be elliptic over it. Their modularity statement gives a
+parallel-weight-two Hilbert cuspidal eigenform with rational eigenvalues
+and the compatible system of $C$ on Tate modules. Dualizing gives the
+realizations on $V_\ell(C)$. If $K$ is imaginary, Theorem~1.1 of the
+public preprint \cite{OpenAI26IQ} applies to the elliptic curve $C/K$.
+It gives an isobaric representation of weight zero and trivial central
+character with the stated $H^1$ realization for every $\ell$ and every
+coefficient isomorphism $\overline{\mathbb Q}_\ell\simeq\mathbb C$.
+The archimedean unitary parameter has characters $z/|z|$ and
+$\bar z/|z|$. The same theorem gives cuspidality since $C$ has no
+complex multiplication by Lemma~\ref{lem:split-projectors}. In either
+case denote the unitary cuspidal representation by $\pi_C$.
+
+To see that $\pi_C^\sigma\not\simeq\pi_C$, consider a finite place
+$w$ of $K$ outside the bad places of $C,C^\sigma$ and the ramified
+places of both automorphic representations. Conjugation transports the
+residue field and reduction of $C$ at $\sigma^{-1} w$ to those of
+$C^\sigma$ at $w$. The Hecke polynomial of $\pi_C^\sigma$ at $w$
+therefore gives the elliptic polynomial of $C^\sigma$ with the same
+normalization as $\pi_C$ gives that of $C$. An isomorphism between
+the two representations would give identical elliptic local factors
+at almost every place of $K$. Faltings's isogeny criterion
+\cite[\S5, Korollar~2, (iii)$\Rightarrow$(i)]{Faltings83} would then
+make the two elliptic curves over the number field $K$ isogenous over
+$K$, contrary to the vanishing of their geometric homomorphism space.
+
+The extension $K/\mathbb Q$ is cyclic of prime degree two and $\pi_C$
+is a unitary cuspidal representation of degree two, in particular an
+input induced from cuspidal in the sense of
+\cite[Chapter~III, Definition~4.1]{AC89}. Chapter~III, Theorem~6.2
+of \cite{AC89} gives its automorphic induction $\Pi$ of degree four.
+The orbit under the cyclic group has size two, as just proved.
+Chapter~III, Theorem~4.2(e) and Lemma~6.4 of \cite{AC89} then identify
+the induced representation as cuspidal.
+
+For clarity, let $p$ be unramified in $K$, of good reduction at every
+$w\mid p$ for $C$, and outside the ramification of the automorphic
+data. Write $q_w=\#k_w$ and
+\[
+  P_w(T)=1-(1+q_w-\#C(k_w))T+q_wT^2 .
+\]
+For $\ell\ne p$ this is $\det(1-T\operatorname{Frob}_w
+\mid V_\ell(C))$ for geometric Frobenius. It is the polynomial of the
+unitary Satake matrix multiplied by $q_w^{1/2}$. If $p$ splits as
+$w w'$, Frobenius preserves both coset summands, with polynomials $P_w$
+and $P_{w'}$. If $p$ is inert, choose a geometric Frobenius lift $g$
+at $p$ as coset representative. On $U\oplus gU$, using $g$ to identify
+the second copy with $U$, its matrix is
+$\left(\begin{smallmatrix}0&g^2|_U\\1&0\end{smallmatrix}\right)$.
+The square $g^2$ represents geometric Frobenius at $w$, so the
+determinant of $1-Tg$ is $P_w(T^2)$. For almost all $p$ these are also the polynomials
+in the unramified induction rule
+\cite[Chapter~III, Definition~6.1 and formulas (6.1)--(6.2)]{AC89}
+after multiplying the unitary Satake matrix at $p$ by $p^{1/2}$:
+in the inert case squaring that scalar gives $p=q_w^{1/2}$.
+For an arbitrary finite prime $p$, choose $\ell\ne p$. If $K$ is
+real, the definition preceding \cite[Theorem~1]{FLHS15} includes the
+Hasse--Weil $L$-function. More precisely, \cite[\S1, equation~(1)]{Skinner09}
+at each $w\mid p$ identifies the Frobenius-semisimplified
+Weil--Deligne parameter of the Hilbert Galois representation with
+$\operatorname{rec}_w(\pi_{C,w}|\det|_w^{-1/2})$. The field is
+totally real, both real components are discrete series of weight two
+and their unitary central characters have exponent zero, with the
+required even parity. The representation in that normalization is
+$V_\ell(C)$, by its good Frobenius polynomials and
+Lemma~\ref{lem:dense-traces}. If $K$ is imaginary, the same
+Weil--Deligne identification at every $w\nmid\ell$ is part of
+\cite[Theorem~1.1]{OpenAI26IQ}. Lemma~\ref{lem:split-local-induction}
+therefore gives
+\[
+ L_p(s,H^1(A))=\prod_{w\mid p} L_w(s,H^1(C))
+             =L_p(s,\Pi_p|\det|_p^{-1/2}).
+\]
+At infinity $\pi_C$ has parameter $D$ at both real places or
+$\eta\oplus\eta^{-1}$ at the complex place, in the notation of
+Lemma~\ref{lem:split-infinity}. That lemma gives the $C$-algebraicity
+of $\pi_1=\Pi|\det|$. The final degree-four twist satisfies
+$\pi_1|\det|^{-3/2}=\Pi|\det|^{-1/2}$, so these are precisely
+the factors in Definition~\ref{def:modularity}. The realization at
+each coefficient prime is the global induction already constructed,
+including its restriction to the decomposition group at that prime.
+\end{proof}

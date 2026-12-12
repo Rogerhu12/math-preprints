@@ -1,0 +1,532 @@
+\section{The other endomorphism types}
+\label{sec:extra-endomorphisms}
+
+This section specifies the automorphic data for the thirty-two Galois
+types other than $\mathbf A$ and $\mathbf B[C_2]$. The classification
+and the automorphic existence theorems used here are external results.
+The purpose of keeping the individual constituents is to identify the
+same representation over $\mathbf Q$ at every prime, including the
+finite twists and repeated constituents. The argument applies to an
+arbitrary abelian surface and uses no restriction on its polarization.
+
+\subsection{The exhaustive list and its representations}
+
+Write $D=\operatorname{End}^0_{\overline{\mathbf Q}}(A)$ and let
+$K_A$ be the field on which every geometric endomorphism is defined.
+The Galois type is the real algebra $D\otimes_{\mathbf Q}\mathbf R$
+together with the action of $\operatorname{Gal}(K_A/\mathbf Q)$.
+Theorem~4.3 of \cite{ASMPFKRS}, with the rational-field restrictions
+in Proposition~4.11 and the fixed algebras in Table~8, gives the list
+in Table~\ref{tab:extra-types}.
+The entries in that table are the group names used in the cited
+classification. In particular,
+$G_{3,3}=\operatorname{SU}(2)\times\operatorname{SU}(2)$ and
+$G_{1,3}=\operatorname U(1)\times\operatorname{SU}(2)$; $N$ denotes
+their normalizers in $\operatorname{USp}(4)$. The symbols $E_n$,
+$J(\cdot)$, $C_{n,m}$, $D_{n,m}$, $O_1$, $F_{ac}$, and $F_{a,b}$
+in the table refer to the explicitly defined groups of
+\cite[Section~3 and Table~8]{ASMPFKRS}.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}p{.09\linewidth}p{.33\linewidth}p{.30\linewidth}p{.18\linewidth}@{}}
+\toprule
+Type & Reducible over $\overline{\mathbf Q}_\ell$ &
+Irreducible, potentially abelian & Quadratic induced type\\
+\midrule
+$\mathbf B$ & $G_{3,3}$ & &\\
+$\mathbf C$ & $N(G_{1,3})$ & &\\
+$\mathbf D$ & $F_{a,b}$ & $F_{ac}$ &\\
+$\mathbf E$ & $E_1$, $E_2$, $E_3$, $E_4$, $E_6$, $J(E_1)$ &
+& $J(E_2)$, $J(E_3)$, $J(E_4)$, $J(E_6)$\\
+$\mathbf F$ &
+$J(C_2)$, $J(C_4)$, $J(C_6)$, $C_{2,1}$, $C_{6,1}$, $D_{2,1}$, $D_{3,2}$, $D_{4,2}$, $D_{6,2}$ &
+$J(D_2)$, $J(D_3)$, $J(D_4)$, $J(D_6)$, $J(T)$, $J(O)$, $D_{4,1}$, $D_{6,1}$, $O_1$ &\\
+\bottomrule
+\end{tabular}
+\caption{The thirty-two types treated in this section.}
+\label{tab:extra-types}
+\end{table}
+
+There are eighteen entries in the first column of representations,
+ten in the second, and four in the last. Adding
+$\operatorname{USp}(4)$ and $N(G_{3,3})$, which represent
+$\mathbf A$ and $\mathbf B[C_2]$, gives the thirty-four rational
+Galois types. The classification does not assume that the
+Sato--Tate equidistribution conjecture is known. It classifies
+endomorphism algebras and their finite Galois actions.
+
+\begin{proposition}
+\label{extra:three-kinds}
+For every surface represented in Table~\ref{tab:extra-types}, one
+of the following alternatives holds, independently of the
+coefficient prime.
+\begin{enumerate}
+\item Its first cohomology is a direct sum of two odd regular
+two-dimensional compatible systems over $\mathbf Q$, allowing a
+repeated system.
+\item Its first cohomology is irreducible as a representation
+of $G_{\mathbf Q}$ over $\overline{\mathbf Q}_\ell$ and
+becomes a sum of characters after a finite Galois extension.
+\item For a quadratic field $L/\mathbf Q$, a two-dimensional odd
+regular compatible system $s$ over $\mathbf Q$, and a fixed
+finite-order character $\psi$ of $G_L$, it is
+\[
+ s_\ell\otimes
+       \operatorname{Ind}_{G_L}^{G_{\mathbf Q}}\psi_\ell^{-1}
+ \simeq
+ \operatorname{Ind}_{G_L}^{G_{\mathbf Q}}
+       (s_\ell|_{G_L}\otimes\psi_\ell^{-1}).
+\]
+Here $L$ is the induction field, and need not equal $K_A$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+The classification by these representation shapes is the first
+paragraph of the proof of
+\cite[Theorem~10.2.1]{ASMPBCGP25}. Its inputs are precisely an
+abelian surface over $\mathbf Q$ and its geometric endomorphisms;
+it imposes neither a principal polarization nor a condition at a
+prime. Table~\ref{tab:extra-types} sorts its nonexceptional
+types by this classification.
+In its reducible cases the cited paragraph gives odd, regular,
+two-dimensional compatible constituents. In the potentially
+abelian cases the geometric CM decomposition makes the image
+abelian after the endomorphisms and the factors have been defined.
+In the last cases the construction in
+\cite[Proposition~9.2.1, proof]{ASMPBCGP21}
+and the corresponding paragraph of
+\cite[Theorem~10.2.1]{ASMPBCGP25} gives the stated system $s$
+and finite character $\psi$ over the original group
+$G_{\mathbf Q}$.
+
+The second displayed equality is the tensor identity for
+finite-index induction. It can be checked without a descent
+argument: the map
+\[
+ g\otimes(v\otimes z)\longmapsto gv\otimes(g\otimes z)
+\]
+from
+$\overline{\mathbf Q}_\ell[G_{\mathbf Q}]
+ \otimes_{\overline{\mathbf Q}_\ell[G_L]}
+ (s_\ell|_{G_L}\otimes\psi_\ell^{-1})$
+to
+$s_\ell\otimes\operatorname{Ind}_{G_L}^{G_{\mathbf Q}}\psi_\ell^{-1}$
+respects the $G_L$ relations and intertwines the left actions.
+On each of the two cosets it is an isomorphism, hence it is an
+isomorphism on the direct sum.
+\end{proof}
+
+\subsection{The eighteen reducible types}
+
+\begin{proposition}
+\label{extra:reducible}
+Each type in the reducible column of Table~\ref{tab:extra-types}
+has two weight-two cuspidal $\operatorname{GL}_2/\mathbf Q$
+sources, with multiplicities included. The two sources give
+the full compatible system at every prime.
+For $E_1$ and $C_{2,1}$ the same irreducible two-dimensional
+system occurs twice. For the other entries the two
+two-dimensional systems are distinct.
+A potentially abelian two-dimensional constituent is the
+induction of an algebraic Hecke character from an imaginary quadratic
+field, which is part of the data.
+\end{proposition}
+\begin{proof}
+If $A$ is not simple over $\mathbf Q$, it has a nonzero proper
+abelian subvariety over $\mathbf Q$, necessarily of dimension one.
+Proposition~12.1 of \cite{ASMPMilneAV}, applied over this perfect
+field to that subvariety, supplies a complementary subvariety and
+an isogeny from their product to $A$. The complement also has
+dimension one. Thus the two factors are elliptic curves defined
+over $\mathbf Q$. Each elliptic curve is of
+$\operatorname{GL}_2$-type, so
+\cite[Corollary~10.2(i)]{ASMPKW} gives its weight-two modular
+source. Pullback by the isogeny identifies the two rational
+systems at every prime.
+
+Suppose instead that $A$ is simple over $\mathbf Q$. The fixed
+algebras in \cite[Table~8]{ASMPFKRS} show, in every reducible
+entry, that $\operatorname{End}^0_{\mathbf Q}(A)$ contains a
+quadratic number field. Indeed the possible fixed real
+algebras in this column are
+$\mathbf R\times\mathbf R$, $\mathbf C$, and
+$M_2(\mathbf R)$. Simplicity makes the rational endomorphism
+algebra a division algebra. In the first two cases it is a
+quadratic field. In the last it is a quaternion division
+algebra; any noncentral element generates a quadratic
+subfield, since its reduced characteristic polynomial has
+degree two. A repeated root would make it scalar in a
+division algebra of characteristic zero.
+Thus $A$ has dimension two and an action by a field of degree
+two, exactly the $\operatorname{GL}_2$-type hypothesis of
+\cite[Corollary~10.2(i)]{ASMPKW}. That theorem applies over
+$\mathbf Q$ and gives the modular abelian variety and its
+weight-two constituents. The realization of this modular
+abelian variety on first cohomology supplies one compatible
+system for every embedding of its coefficient field. The
+isogeny in that conclusion identifies these with the
+cohomology of $A$ at every prime.
+
+The multiplicities are fixed by the commuting algebra.
+Faltings's endomorphism theorem
+\cite[Satz~4]{Faltings}, applied over $\mathbf Q$, and
+semisimplicity \cite[Satz~3]{Faltings} identify the commutant
+on first cohomology with
+$\operatorname{End}^0_{\mathbf Q}(A)^{\mathrm{op}}
+ \otimes\overline{\mathbf Q}_\ell$.
+For a semisimple representation $\bigoplus_i W_i^{m_i}$
+with pairwise nonisomorphic irreducible $W_i$, this
+commutant is $\prod_iM_{m_i}(\overline{\mathbf Q}_\ell)$:
+an intertwiner between two distinct simple modules is zero,
+and on one simple module it is scalar by Schur's lemma.
+The fixed algebra is a full matrix algebra of degree two
+exactly in the entries $E_1$ and $C_{2,1}$.
+Their commutant is $M_2$, hence $m_1=2$.
+For every other entry it becomes a product of two copies
+of $\overline{\mathbf Q}_\ell$, giving two distinct
+constituents of multiplicity one. Proposition~\ref{extra:three-kinds}
+already identifies their dimensions as two.
+
+Finally take a constituent which is potentially abelian.
+It is irreducible and de Rham with two different Hodge--Tate
+weights. A finite-image representation times a character
+has only one Hodge--Tate weight after a finite extension,
+so this possibility is excluded. All hypotheses of
+\cite[Lemma~10.2.4]{ASMPBCGP25} hold. Its second alternative
+therefore writes the constituent as the induction of an
+algebraic Hecke character from a quadratic field.
+In the notation of Lemma~10.2.3 of the same source this has
+$a=1$, $b=2$. Part~(3) of that lemma says that the induction
+field contains an imaginary CM field. A quadratic field with
+this property is imaginary quadratic.
+The field and character, including its finite-order part, are
+retained. To check the coefficient primes, take the number
+field of the modular rank-two constituent already constructed
+above and the field of values of the Hecke character. Embed
+both into $\overline{\mathbf Q}_p$ using the isomorphism at
+the prime used in the lemma, and take their compositum $E$.
+At each common good rational prime the two quadratic
+Frobenius polynomials have equal images in
+$\overline{\mathbf Q}_p$, hence are equal in $E[T]$.
+Both rank-two systems are semisimple; finite induction of the
+character is semisimple by the averaging argument in
+Lemma~\ref{sys:quadratic-irreducible}.
+Proposition~\ref{sys:two-compatible} now identifies the
+theta-series system and the named modular constituent for
+every embedding of $E$ and every coefficient prime.
+\end{proof}
+
+\subsection{The ten irreducible potentially abelian types}
+
+The multiplicities on a splitting field are especially
+important in this case. A geometrically CM elliptic square
+has two distinct characters of multiplicity two, whereas
+a geometrically simple quartic CM surface has four
+characters of multiplicity one.
+
+\begin{proposition}
+\label{extra:pa}
+Each type in the potentially abelian column of
+Table~\ref{tab:extra-types} has fixed automorphic data,
+realizing $V_\ell(A)$ for every $\ell$.
+For $F_{ac}$ the data may be taken to be an algebraic
+Hecke character of a quartic CM field and two successive
+quadratic inductions. For each of the nine remaining
+entries, the data retain a two-dimensional multiplicity
+representation; they can be written in the form
+\[
+ U_\ell\otimes
+ \operatorname{Ind}_{G_F}^{G_{\mathbf Q}}\chi_\ell,
+\]
+where $F$ is imaginary quadratic, $\chi$ is an algebraic
+Hecke character of $F$, and $U$ is a fixed finite-image
+two-dimensional representation of $G_{\mathbf Q}$.
+The original finite twists are included in $U$ and $\chi$.
+\end{proposition}
+\begin{proof}
+Fix a coefficient prime $p$ temporarily and set
+$r=V_p(A)$. A rational polarization gives a nondegenerate
+alternating pairing on its rational realization, whatever
+the degree of the polarization. Its multiplier on first
+cohomology is the inverse cyclotomic character and takes
+the value $-1$ at complex conjugation.
+The representation is continuous and de Rham at $p$:
+apply \cite[Corollary~1.8]{ASMPScholzeHodge} to the proper
+smooth analytification of $A_{\mathbf Q_p}$, with the constant
+$\mathbf Q_p$ local system. The local field is discretely
+valued, complete, and has perfect residue field, as required
+there. Its Hodge--Tate decomposition is
+$H^1(A,\mathcal O_A)\otimes\mathbf C_p
+\oplus H^0(A,\Omega_A^1)\otimes\mathbf C_p(-1)$.
+Both spaces have dimension two, so the weights, with
+$\mathbf Q_p(-1)$ of weight one, are $0,0,1,1$.
+It is irreducible in the indicated column of the table.
+It becomes abelian over a finite Galois field where
+all CM factors and endomorphisms are defined.
+Its Hodge--Tate multiset is $\{0,0,1,1\}$, so it is not
+finite up to twist: over a field killing the finite
+image such a twist would have just one repeated
+Hodge--Tate weight. These are exactly the three
+additional hypotheses of
+\cite[Lemma~10.2.5]{ASMPBCGP25}, in addition to its
+continuity, irreducibility, and de Rham hypotheses.
+That lemma proves automorphy.
+
+The data in its proof have the following concrete shape.
+By \cite[Lemma~10.2.3]{ASMPBCGP25}, over a finite Galois
+splitting field there are $b$ distinct characters
+$\chi_i$, each of multiplicity $a$, where $ab=4$ and
+$b>1$. The Galois group acts transitively on them.
+The $\chi_i$-isotypic subspace is an actual representation
+of its stabilizer, not merely a projective
+representation. Induction from that stabilizer is
+$r$ over $G_{\mathbf Q}$.
+
+For $F_{ac}$ the classification
+\cite[Section~4.3, including Proposition~4.4]{ASMPFKRS} gives a geometrically
+simple surface with quartic CM by a cyclic quartic field
+$M$, with its endomorphisms defined over $M$.
+The four distinct embeddings of $M$ act on the
+four-dimensional cohomology with one-dimensional
+eigenspaces. Each eigenspace is stable under $G_M$,
+and $G_{\mathbf Q}$ acts transitively on them.
+The four $G_M$ characters are distinct. Indeed,
+\cite[Satz~4]{Faltings} identifies their commutant with
+$\operatorname{End}^0_M(A)\otimes\overline{\mathbf Q}_p
+ =M\otimes\overline{\mathbf Q}_p
+ =\overline{\mathbf Q}_p^{\,4}$.
+Two equal characters would supply off-diagonal
+intertwiners between their eigenspaces and enlarge that
+commutant. This also works after any finite extension
+on which every endomorphism is defined.
+Thus $a=1$, $b=4$, and the character on one eigenspace
+is the $p$-adic realization of an algebraic Hecke
+character $\theta$ of $M$, by the same external lemma.
+The original representation is
+\[
+ r\simeq
+ \operatorname{Ind}_{G_M}^{G_{\mathbf Q}}\theta_p
+ =
+ \operatorname{Ind}_{G_{M^+}}^{G_{\mathbf Q}}
+ \left(\operatorname{Ind}_{G_M}^{G_{M^+}}\theta_p\right).
+\]
+The two extensions in this expression are quadratic.
+Chapter~III, Theorem~6.2 of \cite{ASMPAC} constructs the
+two corresponding automorphic inductions.
+Let $\sigma$ generate $\operatorname{Gal}(M/\mathbf Q)$.
+For the first induction, $\theta$ and $\theta^{\sigma^2}$
+are distinct, so Chapter~III, Lemma~6.4 of \cite{ASMPAC}
+gives a cuspidal representation over $M^+$.
+Its conjugate has, on restriction of its Galois parameter
+to $G_M$, the constituents
+$\{\theta^\sigma,\theta^{\sigma^3}\}$, whereas the original
+has $\{\theta,\theta^{\sigma^2}\}$.
+All four characters are distinct, so these multisets are
+unequal. Equality of the two automorphic representations
+would imply equality of their good local polynomials and
+then equality of the two semisimple Galois representations
+by Proposition~\ref{sys:frobenius}, a contradiction.
+The same cuspidality criterion therefore applies at the
+second induction.
+
+In the other nine entries the geometric type is
+$\mathbf F$: over an algebraic closure the surface is
+isogenous to the square of a CM elliptic curve.
+Over a field defining the isogeny and CM, its first
+cohomology is $\chi_1^{\oplus2}\oplus\chi_2^{\oplus2}$
+with $\chi_1\ne\chi_2$. The two characters are distinct
+because they have different CM Hodge types.
+Here $b=2$ and the stabilizer field is quadratic.
+On either two-dimensional isotypic subspace the
+projective image is finite, since a finite-index
+subgroup acts by scalars. The finite-image lifting
+argument in the proof of
+\cite[Lemma~10.2.3]{ASMPBCGP25}, applied to that
+stabilizer representation, makes it finite up to
+twist. It therefore falls in the finite-up-to-twist
+branch of the proof of
+\cite[Lemma~10.2.5]{ASMPBCGP25}.
+That branch yields an imaginary quadratic $F$ and
+an equality over the original group
+$r\simeq U_p\otimes\operatorname{Ind}_{G_F}^{G_{\mathbf Q}}\chi_p$
+with $U$ finite-image and $\chi$ algebraic Hecke.
+The lemma supplies automorphy of this expression:
+it treats an induced $U$ by induction and a
+noninduced $U$ by its odd two-dimensional Artin
+source. Its oddness argument is used only in that
+noninduced branch. If $\pi_U$ is the source so obtained,
+normalized so its good local parameters are those of the finite
+representation $U$, let $\chi^{\rm coh}$ denote the Hecke character
+with local parameters equal to the cohomological Galois character
+$\chi_p$. This specifies the reciprocity convention:
+at an unramified place the parameter of $\chi^{\rm coh}$
+on geometric Frobenius is the image of
+$\chi_p(\operatorname{Frob})$ in $\mathbf C$.
+The automorphic operations in cohomological normalization are
+\[
+ \Pi^{\rm coh}=
+ \operatorname{AI}_{F/\mathbf Q}
+ \bigl(\operatorname{BC}_{F/\mathbf Q}(\pi_U)
+              \otimes\chi^{\rm coh}\bigr).
+\]
+The base change and induction are those of
+\cite[Chapter~III, Theorems~4.2 and~6.2]{ASMPAC}.
+The representation used in the rank-four convention of
+\cite[Definition~1.8.25]{ASMPBCGP25} is
+$\pi_4=\Pi^{\rm coh}\otimes|\det|^{3/2}$; its twist
+by $|\det|^{-3/2}$ is exactly the parameter just displayed.
+This convention preserves the algebraic Hecke character
+and its finite-order factor without an unspecified Tate twist.
+The finite representation $U$, including its scalar
+character, is retained in the Galois description.
+
+For completeness, this induction is cuspidal.
+Put $W=U_p|_{G_F}\otimes\chi_p$.
+Its induction is the irreducible representation $r$.
+If $W$ had a proper subrepresentation, its induction
+would be a proper subrepresentation of $r$; induction
+is an exact direct sum over the two cosets. Thus $W$
+is irreducible, and Lemma~\ref{sys:quadratic-irreducible}
+gives $W\not\simeq W^c$.
+The base change of $\pi_U$ is cuspidal: otherwise the
+quadratic base-change theorem would express it as a
+sum of two Hecke characters, whose Galois realizations
+would contradict the irreducibility of $W$, by
+Proposition~\ref{sys:frobenius}.
+Its twist by $\chi^{\rm coh}$ is not isomorphic to its
+conjugate, since equality would likewise identify
+$W$ and $W^c$ through their good Frobenius polynomials.
+Chapter~III, Lemma~6.4 of \cite{ASMPAC} proves the claim.
+
+All these data can be fixed independently of the
+coefficient prime. A finite-group representation in characteristic
+zero has a realization over a number field. Indeed averaging a
+projection over the finite group proves semisimplicity of its
+regular representation over $\overline{\mathbf Q}$. The algebra
+decomposition proved in Lemma~\ref{sys:characters} then decomposes
+the group algebra into full matrix factors over
+$\overline{\mathbf Q}$. Scalar extension to
+$\overline{\mathbf Q}_p$ preserves these factors and gives all
+simple representations there. Only finitely many algebraic
+matrix entries are needed for a given finite representation;
+they generate a number field.
+An algebraic Hecke character has its realizations
+at all finite places of a number field of values.
+Take a common such field for $U$, $\chi$, or $\theta$.
+Direct sum, tensor with a finite representation, and
+finite-index induction then produce a compatible
+system with those fixed data. It is semisimple:
+on a finite-index normal subgroup all constituents
+here are characters, and an invariant projection
+can be averaged over the finite quotient to make
+it invariant under the original group.
+The equality with $r$ is an equality over
+$G_{\mathbf Q}$ at the chosen prime $p$.
+Proposition~\ref{sys:all-primes} identifies the
+resulting system with $V_\ell(A)$ at every prime.
+\end{proof}
+
+\subsection{The four nonabelian quadratic induced types}
+
+\begin{proposition}
+\label{extra:twisted}
+For each of $J(E_2)$, $J(E_3)$, $J(E_4)$, $J(E_6)$ there are
+a quadratic field $L$, a weight-two cuspidal
+$\operatorname{GL}_2/\mathbf Q$ representation $\sigma$,
+and a finite-order Hecke character $\psi$ of $L$
+such that
+\[
+ V_\ell(A)\simeq
+ \operatorname{Ind}_{G_L}^{G_{\mathbf Q}}
+       (\rho_{\sigma,\ell}|_{G_L}\otimes\psi_\ell^{-1})
+ \quad\text{for every }\ell .
+\]
+The corresponding automorphic operations are quadratic
+base change, twisting by $\psi^{-1}$, and quadratic
+automorphic induction.
+\end{proposition}
+\begin{proof}
+Apply the third alternative of
+Proposition~\ref{extra:three-kinds}. The two-dimensional
+system $s$ there is odd and irreducible over
+$\mathbf Q$ and regular, as asserted in
+\cite[Theorem~10.2.1, proof]{ASMPBCGP25}.
+Its finite twist $\psi$ has Hodge--Tate weight zero.
+Restriction to a number field preserves the
+Hodge--Tate multiset at each embedding, and
+finite-index induction takes the multisets from
+the embeddings above it. Since the resulting
+four-dimensional system has weights $0,0,1,1$,
+the regular rank-two system $s$ has weights $0,1$.
+The second paragraph of the proof of
+\cite[Theorem~10.2.1]{ASMPBCGP25} supplies modularity
+of this precise system $s$, using
+\cite[Theorem~10.1(i)]{ASMPKW}.
+This applies the cited external result to the classified
+surface. The construction of the auxiliary rank-two
+representation and its weights is in the $\mathbf E[D_n]$
+paragraph of \cite[Proposition~9.2.1, proof]{ASMPBCGP21}.
+The two weights $0,1$ force classical weight two and
+zero Tate shift; a finite Dirichlet twist is absorbed
+in the modular form. Denote its fixed automorphic
+representation by $\sigma$.
+
+Quadratic base change exists by Chapter~III,
+Theorem~4.2 of \cite{ASMPAC}. Twisting it by the
+finite character $\psi^{-1}$ is again automorphic.
+Chapter~III, Theorem~6.2 then provides quadratic
+automorphic induction, with its prescribed good
+local parameters. The Galois operations are exactly
+those in the displayed formula. In the present
+types the representation over $\mathbf Q$ is
+irreducible. Consequently the rank-two representation
+over $L$ is irreducible and not isomorphic to its
+conjugate: a proper subrepresentation over $L$ would induce
+a proper subrepresentation over $\mathbf Q$, and
+Lemma~\ref{sys:quadratic-irreducible} excludes
+isomorphism with its conjugate.
+If the automorphic base change were noncuspidal,
+the quadratic base-change theorem would express it
+as a sum of two Hecke characters. Their Galois
+characters and Frobenius compatibility would make
+the rank-two Galois representation reducible, by
+Proposition~\ref{sys:frobenius}. It is therefore
+cuspidal. Equality of its twist with its conjugate
+would, by the same polynomial comparison, identify
+the two conjugate Galois representations. Hence
+they are inequivalent as automorphic representations.
+Chapter~III, Lemma~6.4 of \cite{ASMPAC} proves
+cuspidality of the final induction.
+
+The modular form, the finite character, and the
+quadratic field are now fixed. Their Galois
+realizations are compatible at every coefficient
+place. They agree with $V_\ell(A)$ over the original
+group at one place by the construction in
+Proposition~\ref{extra:three-kinds}. Semisimplicity
+and Proposition~\ref{sys:all-primes} give the stated
+identity at every place.
+\end{proof}
+
+\begin{remark}
+If unitary local parameters of a rank-two source
+$\tau$ are put in cohomological normalization by
+$\tau\otimes|\det|^{-1/2}$, the induced rank-four
+parameter uses the same twist $-1/2$ of
+$\Pi=\operatorname{AI}(\tau)$. To write it in the
+rank-four convention of
+\cite[Definition~1.8.25]{ASMPBCGP25}, take
+$\pi_4=\Pi\otimes|\det|$; then
+$\pi_4\otimes|\det|^{-3/2}
+ =\Pi\otimes|\det|^{-1/2}$.
+The norm character restricts compatibly in a
+quadratic extension, which proves the equality
+of normalized induced parameters.
+The global induction theorem just cited specifies
+almost all local parameters. If parameters at
+every finite place are required, the additional
+local compatibility theorem is
+\cite[Theorem~5, Section~1.14]{ASMPHenniart}.
+\end{remark}

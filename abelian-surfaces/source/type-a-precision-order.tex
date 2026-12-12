@@ -1,0 +1,151 @@
+\begin{lemma}\label{lem:derived-dyadic-depth}
+Write $\Gamma_a=\ker(\operatorname{Sp}_4(\mathbf Z_2)\to
+\operatorname{Sp}_4(\mathbf Z/2^a))$ for $a\ge3$. Its closed
+commutator subgroup contains $\Gamma_{2a+1}$. If a continuous
+representation of a profinite group has image containing $\Gamma_a$
+and one restricts it to the kernel of a continuous homomorphism to a group of
+topological derived length $r$, the restricted image contains
+$\Gamma_{2^r(a+1)-1}$.
+\end{lemma}
+\begin{proof}
+In the symplectic Lie algebra write $H(X)$ for
+$\operatorname{diag}(X,-X^t)$, $U(Y)$ for the single upper-right
+block $Y$ and $V(Z)$ for the single lower-left block $Z$, where
+$Y,Z$ are symmetric. One has $[U(Y),V(Z)]=H(YZ)$ and
+$[H(X),U(Y)]=U(XY+YX^t)$, with the analogous negative-transpose
+formula in the lower-left block. In the first formula use
+$Y=E_{ii}$ and $Z=E_{ii}$ or $E_{ij}+E_{ji}$ to span every
+$H(E_{ij})$. In the second formula $Y=E_{jj}$ and $X=E_{ij}$
+give each off-diagonal symmetric unit and twice each diagonal unit.
+Thus integral brackets span a module containing twice the entire
+integral Lie algebra.
+
+For integral Lie matrices $X,Y$ the exponential series of $2^aX$
+and $2^aY$ converge and preserve the alternating form. Their group
+commutator is $1+2^{2a}[X,Y]\pmod {2^{2a+2}}$: the second and
+higher terms of either exponential have valuation at least $2a-1$,
+and in the difference of the two ordered products all contributions
+involving one of them have valuation at least $3a-1\ge2a+2$.
+Multiplication by the remaining inverses does not affect the
+asserted digit. Products of commutators therefore give all the
+possible first digits of $\Gamma_{2a+1}$ inside the closed derived
+group. The identification of these digits with the reduction of
+the Lie algebra follows either by expanding the symplectic equation
+or by taking the logarithm at these depths. Squaring transports each
+such digit to the next layer. Approximating successively at all
+depths proves the first inclusion by closedness. Images of compact
+groups commute with taking closed derived subgroups. Iterating the
+first inclusion and solving $a_{j+1}=2a_j+1$ proves the second.
+\end{proof}
+
+\begin{proposition}\label{prop:donor-depth-before-precision}
+Let $\rho$ be an open-image dyadic symplectic similitude representation
+of $G_{\mathbf Q}$ on a polarized integral lattice, possibly nonself-dual.
+Fix a number field $T$ and rational symplectic coordinates. Let
+$\mathcal P$ be the union of the fields
+$\mathbf Q(\mu_{2^j},2^{1/2^j})$. There is a depth $t_0$ depending
+only on $\rho$, $T$ and the coordinates such that
+$\rho(G_{T\mathcal P})\supset\Gamma_{t_0}$.
+
+Fix $t\ge t_0$, $N>t$, a finite list $X_i\in\Gamma_t$ and an
+open normal subgroup $H'$ of $\operatorname{Gal}(\mathcal P/\mathbf Q)$.
+Choose a finite Galois label $\theta$ on $G_T$ including the action
+on $\mathcal P^{H'}$. For a donor $B/E$ with $E\supset T$ write
+$\sigma$ for its representation. Bars denote reductions on the
+respective lattices at finite depths sufficient to determine both
+matrices modulo $2^N$ in rational coordinates. Suppose that the
+image of $G_E$ under $(\theta,\bar\rho,\bar\sigma)$ contains
+\[
+ \{(\theta(g),\bar\rho(g),\overline{\rho(g)}_{\!B}):g\in G_T\}
+ \quad\text{and}\quad\{(1,1,\bar u):u\in U\},
+\]
+where the subscript $B$ denotes reduction on the donor lattice,
+assumed defined for the transported matrices, and $U$ is an open
+subgroup of the symplectic group preserving that lattice. The donor
+may depend on the finite data.
+
+For each $i$ there is a based prime of $E$ outside any given
+finite set, unramified for the finite data, with both matrix
+readings equal to $X_i$ modulo $2^N$ and radical reading in $H'$.
+For $b\ge3$ with $\Gamma_b\subset U$, the image under $\bar\sigma$ of
+\[
+ G_{E\mathcal P}\cap\ker\theta\cap\ker\bar\rho
+\]
+contains the reduction of $\Gamma_{4b+3}$. This second bound is
+uniform for donors with a common $U$.
+\end{proposition}
+
+The first commutator bound supplies diagonal elements before the
+choice of donor. A second bound, applied inside the finite image,
+measures the independent directions for the chosen $U$.
+
+\begin{proof}
+The image of $G_T$ has finite index in the original open image,
+since $T$ is fixed and finite over $\mathbf Q$. It is compact, hence
+closed and open in that image. Choose $a\ge3$ so that
+$\Gamma_a\subset\rho(G_T)$. Conjugating by a fixed matrix $P$
+loses at most $u+v$ digits if $2^uP$ and $2^vP^{-1}$ are integral,
+by applying them to the difference of the matrices. In particular
+the cost for the original lattice is fixed.
+The radical extension is abelian over its cyclotomic subextension:
+the ratios of conjugate radicals to the given radicals define
+characters there and jointly separate automorphisms. The cyclotomic
+group itself is abelian. The radical quotient of $G_T$ thus has
+derived length at most two. Lemma~\ref{lem:derived-dyadic-depth}
+gives $t_0=4a+3$. For each $i$ lift $X_i$ to $g_i\in G_{T\mathcal P}$
+on the original side. Its radical label is trivial. The diagonal
+inclusion supplies the corresponding triple in the finite image
+over $E$. Apply Chebotarev, \cite[Theorem~8.31]{MilneANT}, to the
+finite Galois extension of $E$ cut out by the three finite maps.
+At a prime in the given conjugacy class choose a place above it
+to specify the actual representative. One may avoid all primes
+of bad reduction of $B$ and any other finite exceptional set.
+
+Set $D=G_E\cap\ker\theta\cap\ker\bar\rho$. Its image under
+$\bar\sigma$ contains $\bar U$. The second closed derived subgroup
+of $D$ lies in $D\cap G_{\mathcal P}$ by the metabelian calculation.
+Its image contains the second derived subgroup of $\bar U$, since
+commutators lift to commutators. Reducing the two successive
+inclusions of Lemma~\ref{lem:derived-dyadic-depth} for $\Gamma_b$
+therefore gives the claimed reduction of $\Gamma_{4b+3}$.
+
+If $E,B,\theta,U$ are fixed and the independent inclusion holds
+at arbitrarily high simultaneous precisions, the independent
+conclusion also holds with $\rho,\sigma$ in place of their reductions.
+For each $x\in\Gamma_{4b+3}$ the conditions $\bar\rho(g)=1$ and
+$\bar\sigma(g)=\bar x$ define nonempty nested closed sets in the
+compact group $G_{E\mathcal P}\cap\ker\theta$ along a cofinal
+increasing sequence of precisions. A point in their intersection
+satisfies $\rho(g)=1$ and $\sigma(g)=x$.
+\end{proof}
+
+At a final dyadic completion $K$ one may correct the preceding
+finite radical readings to exact triviality without consuming this
+depth. Choose $H'$ inside the image in the radical Galois group of
+$G_K\cap\ker(\rho\bmod 2^N)$, taking its core over all the finitely
+many chosen embeddings. This is open: the radical Galois group is
+pro-$2$ and its local decomposition group at two is the whole group.
+Indeed every nontrivial quadratic subfield of a pro-$2$ extension of
+$\mathbf Q$ unramified outside $2$ has discriminant $-4,8$ or $-8$,
+and is ramified at $2$. Any proper closed subgroup of a pro-$2$ group
+lies in an open subgroup of index two, by passage to a finite
+quotient. Thus even the inertia at two has full image in this
+particular radical group. Given finite local $K$, finite-index
+subgroups have open radical image, as asserted. Multiply any chosen
+based representative by a local element with inverse radical reading
+and original matrix congruent to one. The resulting element is a
+Galois element in the exact radical kernel; the selected primes
+continue to satisfy their finite radical readings. A good Frobenius
+acts on the cyclotomic tower by its norm, or its inverse, so cannot
+itself be in this exact kernel. If a fixed donor or additional finite
+labels must also be preserved, take the intersection of their local
+finite-depth kernels when forming the open subgroup above. When the
+radical label is required before choosing the donor, this joint
+correction is available if the local specifications already identify
+the two matrix readings on the whole decomposition group to the
+requested precision (up to conjugacy). In that case every original
+local kernel element lies in the donor kernel to that precision.
+The same assertion holds for a varying family satisfying these whole
+local frame equations. Conjugation preserves identity modulo
+$2^N$; a frame congruent to one modulo two also preserves the first
+nonzero matrix digit modulo $2^{t+1}$.

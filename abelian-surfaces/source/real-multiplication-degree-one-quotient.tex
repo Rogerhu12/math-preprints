@@ -1,0 +1,158 @@
+\subsection{The degree-one proper class detected by a Hecke quotient}
+\label{sec:odd-rm-proper-coinvariants}
+
+Work at the original tame level with a finite scalar-weight coherent
+line, its canonical extension and the prescribed finite central signs.
+Use the actual open--closed triangles of the Hodge--Tate Bruhat
+stratification and a common exact finite-slope cut for which the
+groups under consideration are finite dimensional. Use the
+generalized character on the derived good correspondences at the
+chosen Frobenius-dense set. Over a splitting coefficient field $k$
+project onto that primary on the whole diagram. Indeed the commuting
+image on the finite list of finite-dimensional groups is Artinian;
+for each unwanted character choose one distinguishing good test and
+take the resulting joint projector. All computations below take
+place at this fixed arithmetic point. For an application on a marked
+component the projector for the required finite scalar signs is
+also retained.
+
+Set $P_i=\bigoplus_{\ell(w)=i}H^i_{w,\mathrm{can}}(\mathcal L)$ on
+this cut, and let
+\[
+              P_0\xrightarrow{d_0}P_1\xrightarrow{d_1}P_2
+              \tag{1}
+\]
+be the first two actual Cousin differentials. The second sum includes
+one length-two factor and also two distinct length-one factors, when
+the ground has more than one label. The arrows include the signs of
+the full support diagram.
+
+\begin{lemma}\label{lem:odd-rm-proper-cousin-one}
+The kernel of $d_0$ is the proper $H^0$ on the selected primary.
+There is a natural injection
+\[
+             \ker(d_1)/\operatorname{im}(d_0)
+               \ \lhook\joinrel\longrightarrow\
+             H^1_{\mathrm{proper,can}}(\mathcal L).
+             \tag{2}
+\]
+\end{lemma}
+
+\begin{proof}
+The Cousin spectral sequence has
+$E_1^{i,j}=\bigoplus_{\ell(w)=i}H^{i+j}_{w,\mathrm{can}}(\mathcal L)$.
+The canonical lower support bound places it in $i,j\ge0$.
+For the finite-slope comparison these are the spectral sequence of
+\href{https://arxiv.org/html/2502.20645v1#S4.SS6}{Boxer--Calegari--Gee--Pilloni,
+Proposition 4.6.13} and the bound of their Theorem 4.6.58, with the
+same product support diagram as for
+Proposition~\ref{prop:scalar-two-taylor-return}. The row $j=0$
+begins with (1). After $d_1$ on the spectral sequence, the terms
+in bidegrees $(0,0),(1,0)$ have no incoming or outgoing
+differentials: an outgoing $d_r$ for $r\ge2$ has negative second
+coordinate and an incoming one has negative first coordinate.
+The finite decreasing filtration on $H^1$ has $F^2H^1=0$.
+Its $F^1$ is therefore exactly the term in (2).
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-proper-coinvariant}
+Let $t$ be any common Hecke operation minus its scalar at the
+selected character, acting on the finite terms of (1).
+Write $M[t]=\ker(t|M)$, $M/t=M/tM$, and set
+\[
+               h=\dim_k\ker(P_0/t\longrightarrow P_1/t).
+\]
+Then
+\[
+     \dim_k H^0_{\mathrm{proper,can}}(\mathcal L)
+       +\dim_k H^1_{\mathrm{proper,can}}(\mathcal L)
+           \ \ge\ h-\dim_k P_2[t].                             \tag{3}
+\]
+In particular, a surviving class in the indicated Hecke quotient
+suffices if the length-two group has no such $t$-torsion.
+The eigenvector may occur in either of the two proper degrees.
+\end{proposition}
+
+\begin{proof}
+Write $K=\ker d_0$, $B=\operatorname{im}d_0$,
+$C=P_1/B$, and $Z=\ker(C\to P_2)$. From the surjection
+$P_0\to B$, right exactness gives
+$\dim\ker(P_0/t\to B/t)\le\dim(K/t)$.
+Apply the two-term free $k[t]$-resolution of $k=k[t]/(t)$ to
+$0\to B\to P_1\to C\to0$. Its exact sequence gives
+\[
+          C[t]\longrightarrow B/t\longrightarrow P_1/t .
+\]
+Finally $C[t]\to P_2[t]$ has kernel $Z[t]$. Combining yields the
+sharper bound $h\le\dim(K/t)+\dim Z[t]+\dim P_2[t]$.
+Lemma~\ref{lem:odd-rm-proper-cousin-one} gives (3).
+\end{proof}
+
+If only the composite $P_0\xrightarrow{d_0}P_1\xrightarrow{i}A$
+is available on the quotient, let $i$ be the actual injection on
+this primary before quotienting, with finite-dimensional cokernel
+$L$. This applies to the two geometric comparison injections
+when their composite has been identified on the same cut.
+Replacing $h$ in (3) by
+\[
+       \dim\ker(P_0/t\longrightarrow A/t)-\dim L[t]
+\]
+gives a valid lower bound. Indeed
+$\ker(P_1/t\to A/t)$ is an image of $L[t]$ by the same
+two-term resolution. A nonzero horizontal image in $P_0/t$
+killed by $i d_0$ thus contributes to the test with an explicit
+cost for the possible failure of injectivity on the quotient.
+The dimension of the actual kernel of $P_1/t\to A/t$ may be
+used in place of this cost. For a second injection the successive
+costs add. An ordinary subcalculation in which the comparisons
+are isomorphisms has zero cost at these arrows.
+
+For arbitrary common Hecke coinvariants there is a useful
+special case. If $P_2=0$ on the chosen primary, and both proper
+degrees vanish, then $d_0$ is an isomorphism by (2). Every
+functor on the Hecke modules carries it to an isomorphism. Thus
+a nonisomorphism after quotienting by the full Hecke maximal
+ideal already proves proper occurrence. The same argument works
+when the proper part is computed directly by two adjacent finite
+terms in any degrees, without a bound on the amplitude of the
+coinvariant functor. This gives a genuine application to the
+ordinary two-term complex in
+\href{https://arxiv.org/html/2502.20645v1#S4.SS10}{Boxer--Calegari--Gee--Pilloni,
+Proposition 4.10.3}. There, on the Siegel threefold, the
+ordinary canonical coefficient $(1,1;-w)$ is computed in
+degrees two and three by the finite-coefficient map from the
+length-two to the length-three stratum. Proposition 4.10.6
+identifies both finite terms with the corresponding analytic
+terms in that ordinary cut. Thus it suffices to detect a
+nonisomorphism of this actual map after a Hecke quotient. Its
+analogue for the $(2,2)$ subcanonical line uses the corresponding
+dual diagram. Applying this two-term computation to a general
+restriction of scalars or an arbitrary finite slope requires its
+own support comparison.
+
+There is also a direct dual witness for (2). A vector $u\in P_1$
+and a functional $\lambda\in P_1^\vee$ such that
+$d_1u=0$, $d_0^\vee\lambda=0$, and $\lambda(u)\ne0$ give an
+actual proper class in degree one. In the presence of an
+identified equivariant local duality one can represent $\lambda$
+by a class with the opposite support and the dual character.
+The two annihilation tests concern the actual neighboring
+restrictions. A perfect pairing on a single stratum verifies
+only the nondegeneracy of its own evaluation.
+
+The length-two contribution in (3) can be attained. Take the
+following complex of $k[t]$-modules in degrees zero, one and two:
+\[
+      k[t]/(t)\xrightarrow{1\mapsto t} k[t]/(t^2)
+                 \xrightarrow{\bmod\,t} k[t]/(t).
+\]
+It is exact and identifies with its reversed $k$-linear dual:
+pair the middle term by taking the coefficient of $t$ in the
+product and pair the two end terms by multiplication. The
+differentials are adjoint. On coinvariants the first arrow has
+a one-dimensional kernel, exactly $\dim P_2[t]$ in this example.
+Thus a free choice of proper degree or comparison with the dual
+alone does not justify discarding the length-two term. For the
+general arithmetic window one must evaluate either (3), the exact
+two arrows of (1), or the displayed dual pairing on its original
+finite-coefficient primary.

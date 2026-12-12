@@ -1,0 +1,381 @@
+\section{Partial Levi actions on the ordinary coefficient complex}
+\label{olo:section}
+
+Put $C=\mathbf C_2$ and choose $E\subset C$ containing every
+dyadic embedding of $F$. Use the full marked tower of
+Section~\ref{mct:section} and its common-similitude Hodge type
+charts. On a given chart write $\mathcal X$ for the toroidal
+tower and $P_\mu\backslash G_*$ for its right flag variety.
+Write $H$ for the moving Levi action on
+$\mathcal O^{\rm la}_{\mathcal X}$, with right derivative on
+the tower functions. Write $\Theta^{\rm hor}$ for the
+linear Levi action on the analytic coefficient \emph{on the flag}
+of \cite[Definition~3.2.25]{BCGP25}. All numbering of that
+reference in this section is from the 241-page author revision.
+
+\begin{lemma}\label{olo:diagonal}
+For every linear central element $z$ of the Hodge Levi on a
+common chart, the canonical coefficient isomorphism
+\[
+ \operatorname{VB}^0(\mathcal C^{\rm la})
+       \simeq\mathcal O^{\rm la}_{\mathcal X}
+\]
+carries $\operatorname{VB}^0(\Theta^{\rm hor}(z))$ to $-H(z)$.
+The identification holds on the locally analytic structure
+sheaf before global sections and finite slope. It also holds
+for the corresponding cuspidal ideal.
+\end{lemma}
+
+Evaluation at the identity identifies the diagonal invariants of
+a small compact group with the coefficient germs on the marked
+flag. In that model a moving Levi element has zero vector field
+on the flag base, and its remaining action is computed in the
+coefficient fibre. This identifies its horizontal differential
+and preserves the cusp ideal.
+
+\begin{proof}
+The map of sheaves, including the cusp assertion, is
+\cite[Theorem~4.5.16(4)]{BCGP25}. The particular endomorphism of this map can be computed as follows. At a flag $x$ and in the group germ
+coordinate $h$, the three actions of
+\cite[\S3.2.37 and Definition~3.2.41]{BCGP25} send a function
+to its values at $(g^{-1}h,x)$, $(hg,x)$ and $(h,xg)$, respectively.
+Their infinitesimal actions are denoted by $*_1,*_2,*_3$.
+The integrated action used in the small-compact descent is the
+integration of the specified Lie action $*_1+*_3$. The full
+group action in that definition differentiates to
+$*_1+*_2+*_3$. Its additional linear $*_2$ commutes with
+$*_1+*_3$. The coefficient $\mathcal C^{\rm la}$ is the
+subsheaf killed by the moving unipotent radical for the first
+action $*_1+*_3$.
+
+On a chart above a sufficiently small compact group the
+diagonal invariants in the germ model are identified by
+evaluation at $h=1$. Its inverse sends a locally analytic
+section $b$ on the tower to its orbit map $h\mapsto h b$.
+Indeed $g((g^{-1}h)b)=hb$. In this description the flag
+variable in the coefficient is evaluated on the period map;
+its change under $g$ is exactly the third action above. The
+moving-unipotent equations are respected because this radical
+kills the locally analytic structure sheaf, as in
+\cite[proof of Theorem~4.5.16(4)]{BCGP25}.
+Right translation of the orbit variable differentiates under
+evaluation to the actual coefficient Lie action. This checks
+the additional $*_2$ as well.
+
+A representative of $z$ in the moving parabolic at
+$x=P_\mu g$ is $\operatorname{Ad}(g^{-1})z$, modulo the
+moving radical. Its vector field on the flag base is zero.
+Write a local lift as $\sum f_j(x)X_j$ with $X_j$ constant Lie
+elements. Differentiate the diagonal invariance equation at
+$1$ for each $X_j$, multiply by $f_j(\pi_{\rm HT})$, then
+sum. The $*_3$ anchor term is zero, and the $*_1+*_3$ term on
+the germ coefficient equals the negative of the derivative on
+the tower factor. The former is precisely the image of $z$ in
+the enveloping algebra of the moving Levi acting horizontally;
+the latter is $H(z)$. The coefficients $f_j$ are applied after
+differentiation in each term, as in the linear Lie algebroid
+action. A change of lift adds an element of the moving
+unipotent radical. The equality is thus independent of the
+lift. It agrees on full scalar elements with the inversion
+in \cite[Lemmas~3.2.43 and 3.5.3]{BCGP25} and the central
+comparison in \cite[Theorem~4.4.4 and Lemma~4.4.5]{aoLanPan}.
+The explicit derivative on a group power series is bounded
+after a fixed shrinking of its analytic radius: termwise
+differentiation multiplies its coefficients by ordinary
+integers, and finitely many bounded analytic multipliers
+occur on a fixed affinoid chart. Thus these identities of
+analytic germs give the same continuous maps at the locally
+analytic limit. The cusp ideal is stable on all these charts;
+alternatively tensor with the smooth cusp ideal in the
+cuspidal formula of Theorem~4.5.16(4).
+\end{proof}
+
+\begin{lemma}\label{olo:centres}
+Suppose that the exact full compact central character descends
+on the chosen effective marked branch, as it does for the donor.
+Let $J_\tau$ be the identity scalar in factor $\tau$ and
+$J=\sum_\tau J_\tau$. If the raw exact character
+$\Omega$ has differential $c_\tau$ at $J_\tau$, put
+$c_*=\sum_\tau c_\tau$. In the common Lie algebra set
+\[
+ h_\tau=\mu_\tau-J_\tau/2,\qquad
+             \widetilde\mu_\tau=h_\tau+J/(2d).
+\]
+The operator from the actual full tower $\Theta_\tau=-H(\mu_\tau)$
+is represented on its exact-character common charts by
+\begin{equation}
+ \Theta^{\rm hor}(\widetilde\mu_\tau)
+       -\tfrac12(c_\tau-c_*/d)\operatorname{id}.
+ \label{olo:central-formula}
+\end{equation}
+At the original parallel character $c_\tau=2$ and $c_*=2d$.
+Its $\tau$ operator is exactly $\Theta^{\rm hor}(\widetilde\mu_\tau)$.
+\end{lemma}
+\begin{proof}
+For the two flag conventions simultaneously conjugate both the
+parabolic and its Levi element by the long symplectic Weyl
+representative $w_0$. The right-equivariant identification
+$P_\mu g\mapsto(w_0P_\mu w_0^{-1})w_0g$ gives the same moving
+element $\operatorname{Ad}(g^{-1})z$. It interchanges
+$\operatorname{diag}(t,t,1,1)$ and
+$\operatorname{diag}(1,1,t,t)$ at the base flag. The derivative
+of the multiplier is $2$ on a scalar identity, so $h_\tau$ is
+derived and $\widetilde\mu_\tau$ has common multiplier $1/d$.
+All divisions occur over $E$. By
+Lemma~\ref{mct:partial-horizontal}, on the full tower the
+horizontal scalar derivatives equal the actual translation
+derivatives. The derived Levi action is respected on the
+neutral-component comparison by
+\cite[Proposition~6.2.7 and Lemma~6.2.10]{aoLanPan}; changes
+of marked representatives transport the moving element.
+Consequently $H(h_\tau)$ has the same value on the paired
+charts, while the actual values of $H(J_\tau)$ and $H(J)$ are
+$c_\tau$ and $c_*$. Substitution into Lemma~\ref{olo:diagonal}
+gives \eqref{olo:central-formula}. For the donor the character
+on deep full scalars is the square of the norm, with zero
+derivative on its locally constant factor. The last assertions
+follow. In particular the common scalar has its full derivative
+$2d$. The sum of the $\widetilde\mu_\tau$ is the actual common
+Hodge cocharacter and the sum of the scalar corrections is zero.
+\end{proof}
+
+\subsection{The exact center and the Galois action on the marked complex}
+
+The comparison retains the same coefficient complex as follows. On a sufficiently small effective compact scalar
+group take logarithmic coordinates. If $\mathfrak k$ is the Lie
+algebra of the closure of the scalar arithmetic units, then
+$\operatorname{Tr}(\log u)=\log \operatorname{Norm}(u)=0$ for
+deep such units; thus the trace annihilates $\mathfrak k$.
+The diagonal line injects into the effective quotient since
+its trace is multiplication by $d$ over $\mathbf Q_2$. After
+shrinking lattices there is a direct product of the diagonal
+compact scalar $Z_c$ with an effective trace-zero factor $Z'$,
+with all original cosets retained as in
+Proposition~\ref{mct:branches}. This calculation needs no
+assumption on the rank of the closure of global units.
+
+On the marked neutral-component induction of
+\cite[Lemma~6.2.3, Remark~6.2.5 and Proposition~6.2.6]{aoLanPan}
+the scalar variable acts by right translation on
+$C^{\rm la}(Z,W)$; $W$ includes the neutral pieces and
+their level identifications. For the exact trace-zero slice
+of Section~\ref{ov:section} the $Z'$ functions are constant.
+Keep the common center in the Lie cochains. More explicitly,
+if the inducing module has central Lie character $\eta$ and
+$\Omega_0$ is any local algebraic or analytic integration of
+$\eta$, its central Koszul differentials on the remaining
+variables are $\partial_j-\eta_j$. Writing $f=\Omega_0 b$
+identifies them with $\partial_j$ on $b$. On a finite union
+of small coordinate discs the one-variable primitive divides
+the $n$th coefficient by $n+1$. Its norm is bounded after
+shrinking the radius since $|1/(n+1)|_2\leq n+1$.
+The resulting primitives in successive variables, or the
+homogeneous Euler contraction for positive form degree,
+contract the positive cohomology after such a shrinking.
+Thus degree zero consists of locally constant functions
+times $\Omega_0$. Natural Hom with the auxiliary integrated
+source action $\Omega_0$ sees the smooth ratio
+$\Omega/\Omega_0$. In the convention of
+Lemma~\ref{ov:lie}, the external $-\lambda$ twist on the
+source fixes the highest generator; this restores the
+corresponding source factor when reading a compact character
+on Hom. In either presentation the actual target section
+of exact raw weight is $f(z)=\Omega(z)w$. Evaluation at
+the identity identifies these sections with $W$ on each
+retained label. Selection of a smooth character after this
+Koszul computation is exact: a smooth lift has a finite
+orbit under the relevant compact stabilizer, where the
+finite average is defined in characteristic zero. The
+primitive is in the central variable alone. It commutes
+with maps on $W$ and with the moving derived Levi center,
+as does evaluation at the identity.
+
+Only the effective scalar directions act through these
+translation variables. If the full Lie algebra is used
+without quotient by $\mathfrak k$, central directions
+acting trivially on both source and target give additional
+factors $\bigwedge^j\mathfrak k^\vee[-j]$ in its Koszul
+complex. If a direction acts trivially on the target and
+nontrivially on the source, its two-term factor is instead
+contractible. The effective complex and the exact $Z'$
+slice used here are those of Lemma~\ref{ov:lie} and
+Proposition~\ref{ov:comparison}; neither introduces those
+extra zero-action factors.
+
+\begin{lemma}\label{olo:reciprocity}
+For the raw exact parallel character, after restriction to a
+common open decomposition subgroup of the original dyadic
+Galois group, the marked neutral comparison retains the
+original semilinear Galois action on the coefficient complex.
+The common scalar compensation on neutral pieces is removed
+by multiplying by $\Omega(s(g))^{-1}$, where
+$s(g)=\exp(\log\varepsilon_2(g)/2)$ is the deep common scalar.
+\end{lemma}
+
+Reciprocity translates the component labels by the cyclotomic
+multiplier, while pullback on functions translates them in the
+opposite direction. On a sufficiently small open subgroup the
+multiplier has a square root $s(g)$, so a scalar translation restores
+the neutral component. Undoing this translation on the prescribed
+character contributes $\Omega(s(g))^{-1}$ on both sides of the
+comparison.
+
+\begin{proof}
+The multiplier of the reflex cocharacter is diagonal. With
+geometric reciprocity the component \emph{point} $c$ goes to
+$c\,j(\varepsilon_f(g))$, where $j$ is this diagonal map
+on finite ideles. This follows from \cite[(59), (64) and
+Theorem~13.6]{oloMilne}. For the convention, an idele equal
+to a prime $\ell$ there and $1$ elsewhere has unit-class
+representative $\ell^{-1}$ away from $\ell$, as for geometric
+Frobenius on the corresponding roots of unity. On one open
+normal subgroup the tame component is trivial at all the fixed
+levels. Intersect also with the subgroup fixing the coefficient
+embeddings and require $\varepsilon_2(g)\in1+2^{m+1}\mathbf Z_2$
+with $m\ge2$ large enough for every common scalar subgroup.
+Then $s(g)\in1+2^m\mathbf Z_2$ is a continuous homomorphism,
+its multiplier as a scalar matrix is $s(g)^2=\varepsilon_2(g)$,
+and the indicated point translation holds at every dyadic depth.
+
+On functions the original cohomological pullback has the
+inverse translation. Therefore $T_{s(g)}\rho(g)$ preserves
+the same neutral component, for $T_s$ the right scalar
+translation on functions. The original Galois action commutes
+with these translations, so this compensation gives an
+action. The marked maps $[x,h]\mapsto[x,hc_i]$ are maps
+of the canonical tower followed by the indicated Hecke
+translations, hence respect the original action on the full
+family by \cite[Theorem~13.6 and Remark~13.8]{oloMilne}.
+They also commute with the common scalar. They thus intertwine
+the compensated actions on neutral branches and on their
+transported finite sum, including its original residual
+idempotent. On $f(z)=\Omega(z)w$, undoing $T_{s(g)}$
+multiplies by $\Omega(s(g))^{-1}$ on both sides. The same
+identity holds on the coefficient complex by the natural
+central contraction and source maps just described. After
+shrinking once more to kill the finite smooth factor one has
+$\Omega(s(g))=s(g)^{2d}=\varepsilon_2(g)^d$. Thus the
+correction involves the raw target character, even if the
+intermediate Hom was expressed with the smooth ratio.
+Finite open restriction preserves the infinitesimal
+arithmetic Sen operator, since both sufficiently small
+cyclotomic elements and their powers give the same logarithm
+quotient. This comparison concerns the global completed
+coefficient object. It assigns no independent Galois action
+to the individual period supports.
+\end{proof}
+
+\begin{theorem}\label{olo:complex}
+On the marked comparison for a fixed Verma source
+$M=M(\mathfrak g_*)_\lambda(-\lambda)$ and its exact effective
+central character, the global pre-finite-slope comparison
+\begin{equation}
+ R\operatorname{Hom}_{\mathfrak g_*}
+     \bigl(M,R\Gamma(\mathrm{Sh},\mathbf Q_2)^{\rm la}\bigr)
+       \otimes_E C
+ \ \simeq\
+ R\Gamma\bigl(\mathcal X,\operatorname{VB}^{\rm red}
+                                    (\operatorname{Loc}(M))\bigr)
+ \label{olo:global}
+\end{equation}
+intertwines, for each $\tau$, the endomorphism induced by
+$-H(\mu_\tau)$ on the original effective full-group coefficients
+and the operator \eqref{olo:central-formula} on the right.
+Implicit in \eqref{olo:global} are extension of coefficients
+from $\mathbf Q_2$ to $E$ in the Hom and the same finite sum
+of marked common charts with its transported idempotent, and
+the same exact compact-character operation after effective
+central reduction on both sides. On the donor of
+Proposition~\ref{oc:partial-sen}, use its actual full-tower
+normalization $\tau=\iota\circ\sigma^{-1}|_F$ for the factor
+$r^\sigma$, with the local decomposition group restricted to
+fix the splitting coefficient field. On the entire corresponding
+primary that proposition calibrates the \emph{individual}
+left-hand operators as the arithmetic Sen operators of those
+factors, each tensored with the identity on its spectator factors.
+This calibration, with its actual Artin multiplicity space,
+is the hypothesis for the arithmetic reading of each geometric
+operator in this theorem.
+For the cuspidal construction use compactly supported completed
+cohomology on the left and tensor with the smooth cusp ideal on
+the right. The assertion is functorial in the specified source
+maps and is an equality of morphisms on the global complexes.
+\end{theorem}
+
+On each common chart the period comparison identifies the
+infinitesimal action for each labelled linear element. It
+commutes with the extra right action in the Chevalley--Eilenberg
+differential, so it passes through derived Hom from the Verma
+coefficient. The effective center comparison then transports the
+individual horizontal operators to the global marked complex.
+
+\begin{proof}
+For a common chart the underlying geometric comparison is
+\cite[Theorem~4.7.1 and its proof, pp.~105--106]{BCGP25}
+for a Hodge type Shimura variety. Its proof first uses their
+Theorem~4.4.1 to identify the locally analytic completed
+complex over $C$ with derived analytic sections of the locally
+analytic structure sheaf. At this first step use the actual
+moving action on that sheaf: the moving derived-Levi action
+on completed coefficients is its action through these
+locally analytic sections, as constructed in
+\cite[\S\S4.4 and 6.1, Proposition~6.2.7]{aoLanPan}.
+The total arithmetic Sen comparison in
+\cite[Theorem~4.5.19]{BCGP25} by itself identifies the
+sum over the labels. Lemma~\ref{olo:diagonal} gives the
+coefficient identity for each linear element separately.
+
+For the next step the Chevalley--Eilenberg differential on
+$\mathcal C^{\rm la}$ uses the extra right $*_2$ action.
+The moving horizontal endomorphism is equivariant for this
+action: the moving coefficients depend on the flag variable,
+and right translation of the germ variable commutes with left
+translation and flag pullback. On evaluation, $*_2$ is the
+usual target Lie action. Terms coming from brackets or from
+the Verma source operate on their exterior or source factors;
+the operator just compared is postcomposition on the target
+factor. It therefore commutes with the finite cochain
+differentials and comparisons. For a Verma source one may
+equivalently induce the finite free Borel resolution by
+$U(\mathfrak g_*)$, which is free as a right
+$U(\mathfrak b_*)$-module by PBW. This uses the same external
+$B$-action convention as the given localized module. More
+generally the proof of the cited theorem uses the terms
+$M^{c\vee}\otimes\mathcal C^{\rm la}\otimes
+\bigwedge^i\mathfrak g_*^\vee$; its flatness and
+Theorem~4.5.16(4) give their images with
+$\mathcal O^{\rm la}_{\mathcal X}$ in the middle. The
+structural augmentation defining reduced coefficient descent
+is \cite[Definition~4.5.13 and Remark~4.5.14]{BCGP25}.
+The horizontal action is structural-linear after descent:
+it annihilates the flag anchor and the smooth tower functions.
+Thus these coefficientwise identifications commute with that
+augmentation and with all differential maps. The same
+statements hold with the smooth cusp ideal, on which the
+infinitesimal action is zero. Applying global sections to the
+identifications gives \eqref{olo:global} with the individual
+operators. It also gives the comparison for the bounded total
+complex for finitely many stipulated Verma source maps,
+contravariantly in those maps.
+
+The full-to-common passage is the effective central computation
+above on the marked charts; the derived horizontal operators
+are compatible with this passage, and Lemma~\ref{olo:centres}
+accounts for \emph{every} scalar direction. Canonical marked
+pullbacks and traces commute with the linearized maps on the
+same finite diagrams by their equivariance, so a transported
+global residual idempotent preserves the identity. The
+comparison retains the original open local Galois action by
+Lemma~\ref{olo:reciprocity}. After the concentration and
+canonical finite evaluation of Proposition~\ref{ov:comparison},
+the original endomorphisms on its entire global primary are
+therefore those of Proposition~\ref{oc:partial-sen}.
+On that primary Proposition~\ref{oc:partial-sen} identifies
+each with the arithmetic Sen endomorphism of its labelled
+rank-four factor, identity on the multiplicity space,
+including nilpotent Artin coefficients. The local equality
+of operators was proved before that evaluation. Additive
+derived operations on the same specified global comparison
+preserve it wherever the marked localization maps identify the
+simultaneous generalized $(-2)_\tau$ primary.
+\end{proof}

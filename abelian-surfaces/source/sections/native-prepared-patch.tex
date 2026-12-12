@@ -1,0 +1,266 @@
+\subsection{Ordinary support for the prepared residual system}
+\label{sec:asm-prepared-patch}
+
+Use the field $F$, marking and set $R$ of
+Theorem~\ref{thm:asm-prepared-source}, including a prescribed old
+set there if necessary. Write $\bar r$ for the dual of the
+restricted marking. Use $S$ for the union of $R$, the places over
+three and the places over the neat prime $l$. The latter carry
+principal congruence level. Put $d=[F:\Q]$, $s=\#S$. In the
+notation of Section~\ref{sec:native-simultaneous-patch}, $\Sigma$
+will now mean the power series ring of that section. Write
+$\xi$ for the restrictions of the first two ordered Galois
+characters to the torsion in the local unit groups at three.
+Take all $\xi$ reducing to the trivial characters, over one
+coefficient DVR containing their values, the fifth roots of unity
+and all values of the old characters below.
+
+\begin{theorem}\label{thm:asm-prepared-patch}
+With multiplier $\epsilon_3^{-1}$ the actual ordinary Betti
+modules at this level give the simultaneous patches of
+Theorem~\ref{thm:native-simultaneous-patch} and
+Corollary~\ref{cor:native-common-frame-all-orders} for all these
+$\xi$. Use the trivial old character at $R$ for the conclusion
+on support. Every point of every resulting ordinary local
+product, with every choice of the free presentation coordinates,
+belongs to support. For each $\xi$ the reduced augmented ring is
+the reduced original global ring with these recorded characters.
+A characteristic-zero point of that global ring occurs in the
+original ordinary module with its good Frobenius coefficients.
+\end{theorem}
+
+The ordinary module is formed before taking characters of the
+tame or Taylor deck groups. Cohomological concentration and the
+freeness of the lifted cellular chains permit strict augmentation
+at each Taylor level. Keeping the same good Hecke matrices on
+compact and ordinary cohomology identifies the local characters
+as well as the deformation action after patching.
+
+\begin{proof}
+The image contains $\Sp_4(\mathbf F_3)$ by the intersection
+condition of Theorem~\ref{thm:asm-prepared-source}. Complex
+conjugation has multiplier minus one, so the image is the full
+similitude group. At three the trivial residual multiplier forces
+$\mu_3\subset F_v$, hence $F\ne\Q$. All places of ramification
+of $\bar r$ are in $S$, by good reduction of the marked surface
+elsewhere. Choose a rational prime $r$ as in
+Theorem~\ref{thm:native-three-middle-concentration}, away from
+all these levels. Its soluble normal-closure hypothesis holds
+since $F$ is Galois. Keep hyperspecial level there throughout.
+Choose $q$ at least half the dimension of the group tested in
+Theorem~\ref{thm:native-three-two-tests}, large enough also that
+$g=2q-4d+s-1\ge0$. Take the sets $Q_n$ of that theorem avoiding
+the places over $r$ and the first $n$ places in a fixed enumeration.
+Corollary~\ref{cor:native-three-presentation} gives the
+unrestricted presentations with these $g$ variables.
+
+At $w\in R$ use the two three-primary residue coordinates
+$a/b,ab/c$ on the Iwahori torus, and at $w\in Q_n$ use
+$a^2/c,b^2/c$. Denote the product groups by $H_R,\Delta_n$.
+Their restrictions to the derived torus have exponent determinants
+two and four, respectively. Thus the product map is onto, and it
+kills all local scalars. At the coarser levels the adjoint
+arithmetic stabilizers are trivial by Lemma~\ref{lem:asm-neat-tame}
+and finiteness of the stabilizers on the compactification as in
+Proposition~\ref{prop:native-regular-betti-sources}. In particular
+the levels are still neat before specifying a three-level or
+the old and Taylor characters. Projecting a stabilizer to the
+adjoint space therefore leaves only global scalars, which are
+ineffective on these decks. This gives the Cartesian covers and
+independent deck actions.
+
+Here is the coefficient check for ordinary control. First remove
+the fixed integral similitude twist of
+Proposition~\ref{prop:native-regular-betti-sources}. On the
+full levels the resulting residual system still contains the
+derived group, since the twist is scalar and the derived group
+is perfect. Its concentration holds at every required finite
+level. One may use the same $r$, since a scalar twist leaves
+all eigenvalue ratios unchanged. The ray class torsor argument
+in that proposition gives the concentration on the adjoint
+levels with trivial coefficients. Restore the twist when
+returning to the full tower.
+
+On these adjoint spaces every finite coefficient module needed
+in Proposition~\ref{prop:native-full-torsion-control} is trivialized
+by an effective finite normal cover leaving the level at $r$
+unchanged. Indeed the finite stages of its measure coefficients
+are given by the finite root and torus congruences at three,
+and the finite tame labels factor through the displayed decks.
+For a finite lattice quotient one takes the kernel of its continuous
+finite action and a normal congruence subgroup inside it. After
+removing the fixed twist the scalar action is trivial. Write
+$B$ for the finite deck group of such a cover and $k$ for the
+residue field. Lift the cells to get a bounded complex of finite
+free $k[B]$-modules. All good correspondences used for localization
+are away from this varying level, so their lift acts in the
+homotopy category of $k[B]$-complexes. Choose a good polynomial
+equal to one at the prescribed residual system, acting as its
+projector on the finite total homology. Such a polynomial exists
+by the Chinese remainder theorem, including when the system is
+absent upstairs. Represent it by a chain map and take an eventually
+idempotent factorial power on this finite complex. The complementary
+summand cannot acquire the specified system under a coefficient
+change, since the polynomial acts nilpotently there.
+
+On the selected summand the homology is concentrated in degree
+$3d$. The group algebra is self-injective by the perfect pairing
+given by the identity coefficient of a product. Split off exact
+pairs from the top by projectivity of the last term and from the
+bottom by injectivity of the first term. This leaves a projective
+module in degree $3d$. In particular tensor or equivariant Hom
+with any residual module for $B$ preserves concentration. Each
+good operator minus its prescribed value is nilpotent up to
+homotopy on this summand, since it is nilpotent on its one
+homology module. This identifies the primary after the change.
+On the localized boundary the selected residual homology
+vanishes in every degree. The bounded complex of projectives
+therefore splits into exact pairs: the surjection onto its
+last nonzero term splits by projectivity, and its kernel is
+again projective. Removing this pair and descending through
+the degrees gives a contraction over the group ring. Both
+tensor and equivariant Hom preserve this contraction.
+Filtration by powers of the coefficient uniformizer and the
+localized long exact sequences give the assertion for all the
+finite precisions. This argument concerns precisely the
+congruence coefficient systems just described.
+
+Apply Proposition~\ref{prop:native-full-torsion-control} before
+any three-primary character quotient. At the base tame level the
+class of Theorem~\ref{thm:asm-prepared-source} shows that the
+rank is positive. Its scalar weight $2+n$ gives the dominant
+coefficient with $a_\tau=b_\tau=n-1$ after removing the fixed
+twist. This use of control requires dominance only. To identify
+the prime-to-three component, the increment $n=2k_0t$ in
+Proposition~\ref{prop:native-ordinary-betti-entry} may be taken
+divisible by every $q_v-1$ for $v\mid3$, by taking $t$ through
+multiples of their product tending to zero three-adically.
+Equivalently, the first two unit readings in
+Proposition~\ref{prop:native-ordered-ordinary-incidence} are
+\[
+ \Psi_1=\epsilon_{F_v}\omega_s^{-1},\qquad
+ \Psi_2=\omega_r^{-1}\omega_s .
+\]
+The norm on the torsion units is trivial since its image lies
+in the torsion of $1+3\mathbf Z_3$. The exponent determinant
+is $-1$. The two residual readings must be trivial, since each
+graded character of a paired flag reduces to a constituent of
+the trivial residual local representation. One can see this
+by intersecting the flag with a stable lattice and reducing the
+saturated filtration. On prime-to-three torsion this determines
+one component. On the remaining torsion all choices are obtained
+uniquely, and the free variables change by an integral torus
+automorphism with the indicated fixed twist. Hence all the
+$\xi$ in the statement are quotients of one free ordinary module.
+The order of the two readings matters.
+
+At $Q_n$ select one symplectic ordering of the four nontrivial
+fifth roots in each residue chamber. The projector commutes with
+the tame deck and the ordinary operators. Its image is free over
+the weight and three-group algebra, since that algebra is local
+and the image is finite projective. By
+Proposition~\ref{prop:native-taylor-augmentation} its trivial
+Taylor quotient is the original module with the remaining actions.
+Here the roots are distinct, the norm is one modulo three and
+the Weyl orbit is free. At $R$ the trivial character quotient
+likewise recovers Iwahori level by the lifted cells. Thus the
+rank at every ordered level is positive and independent of $n$.
+
+For the common matrix action take first the full compact dual
+$C_n$ with $H_R$ retained and the same Taylor chamber. Its
+freeness over the group algebra of a small derived pro-three
+compact $K$ and both decks follows from
+Corollary~\ref{cor:native-three-compact-projectivity} and
+the full-center calculation of
+Proposition~\ref{prop:native-regular-betti-sources}.
+Write $T_n$ for its closed good algebra, and $T_n^{\rm ord}$
+for the closed algebra generated by the same good operators
+on the ordinary family, without adjoining any new weights.
+There is a continuous surjection
+\[
+                         T_n\longrightarrow T_n^{\rm ord}.
+\]
+Indeed now take the strictly dominant regular grid of the proof
+of Proposition~\ref{prop:native-ordered-ordinary-incidence}, with
+all finite characters. Each of its arithmetic ordinary systems
+is in the full finite-level capture by moment control. A smaller
+normal three-level trivializes its finite smooth type and pullback
+in characteristic zero is injective by trace divided by degree.
+The full compact capture computes the resulting algebraic
+cohomology by the equivariant cellular model. Thus these
+eigencharacters evaluate continuously on $T_n$: evaluation
+modulo a fixed precision on a stable lattice uses a finite
+three-level quotient. They separate $T_n^{\rm ord}$ by
+semisimplicity of the good action and the integral grid argument
+of the same proposition. Both images in the product of the
+rings of integers of these eigencharacters are compact, and
+both are the closure of the image of the same good polynomials.
+This proves the surjection and also $C_n\ne0$.
+
+By Proposition~\ref{prop:native-regular-betti-sources} and
+Lemma~\ref{lem:captured-good-hecke-realization} choose one
+representation over $T_n$ and use its image on the ordinary
+module. The regular captures used for this step are cuspidal,
+with $k_\tau=a_\tau+3\ge l_\tau=b_\tau+3>2$, equal parity
+and center $|\cdot|^2$. Their spin representations are absolutely
+irreducible: an invariant proper subspace after finite extension
+would reduce by lattice intersection to a proper nonzero
+residual subspace. Hence \cite[Theorem~2.7.1(2)--(4)]{BCGP21}
+gives the full Frobenius-semisimplified local comparison, de Rham
+property at three and purity required in the ordered incidence
+proof. That proof applies to the chosen image representation:
+on each capture it has the prescribed representation by its
+good polynomials, and conjugation transports the incidence
+scheme. This gives the raw ordinary equations and the recorded
+characters on the entire integral ordinary model.
+
+Corollary~\ref{cor:native-ordered-taylor-action} identifies
+the two diamonds with the square roots of the product and
+quotient of the ordered inertia characters. At $w\in R$ choose
+a residue character $h_w$ of order nine, possible since
+$q_w\equiv1\pmod9$. Use $h_w,h_w^2$ for the comparison
+character $\chi$ there. Their exponents $1,2,-1,-2$ are
+distinct modulo nine. Corollary~\ref{cor:native-old-character-comparison}
+gives the two old equations on the respective full compact
+quotients. They hold on the ordinary quotients as well by
+the same regular grid detection with the specified old character.
+All the corresponding matrices, deck readings and positive
+operators have been chosen before either specialization. Their
+reductions therefore agree as operators on the common reduced
+module. This does not compare different ordinary local rings
+by identifying their characteristic-zero points.
+
+Finally use strict Taylor augmentation on $C_n$. The map of
+good algebras onto $T_0$ is surjective even though the good
+operators at $Q_n$ were omitted upstairs. The characteristic
+polynomial of every omitted Frobenius in the base representation
+is a limit of the retained polynomials, by continuity and
+Chebotarev applied to each finite quotient. The image is compact.
+The comparison of unframed representations in
+Proposition~\ref{prop:native-taylor-augmentation} permits one
+strict symplectic change of basis after augmentation. Lift it
+to $T_n$ by lifting a symplectic basis as in
+Section~\ref{sec:native-simultaneous-patch}. Make this choice
+before projecting to the ordinary action or any finite character.
+Adjoin the $11s-1$ free frame parameters on this common
+presentation. Their zero quotient with trivial Taylor diamonds
+now has the chosen base matrix action. The recorded ordinary
+coordinates descend as well, since they are computed by the
+retained torus and positive operators.
+
+The local factors at $l$ are formally smooth of relative
+dimension ten by Lemma~\ref{lem:asm-neat-tame}. At three the
+raw factors satisfy Theorem~\ref{thm:native-ordinary-integral}
+by triviality and the containment of $\mu_3$. At $R$ the
+multiplier is unramified, trivial residually, and the two old
+problems have exactly the data of
+Proposition~\ref{prop:native-old-full-support}. This verifies
+the local and all three finite-level hypotheses of
+Theorem~\ref{thm:native-simultaneous-patch}. Its construction
+with Corollary~\ref{cor:native-common-frame-all-orders} proves
+the simultaneous assertions. For the last assertion pull an
+original point back through the augmented surjection. It lies
+in the support just proved. The fiber after augmentation is
+unchanged there and is the fiber of the original module by
+strict descent. Frobenius coefficients specialize with it.
+\end{proof}

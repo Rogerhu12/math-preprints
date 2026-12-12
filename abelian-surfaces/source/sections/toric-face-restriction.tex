@@ -1,0 +1,236 @@
+\section{Restriction to a toric face with all normal roots}
+\label{tf:section}
+
+Work over $C=\mathbf C_2$ and put $\Lambda=\mathbf F_2$.
+Identify $\mu_2$ with $\Lambda$ by its generator $-1$.
+All the Kummer classes below use this choice. Write
+$\epsilon$ for the projection from the Kummer-\'etale site
+to the ordinary \'etale site.
+
+\subsection{Removing intrinsic divisors}
+
+Let $V$ be smooth with a strict normal crossings divisor $D$.
+Write $V^i$ for its divisorial log space. Adjoin to this log
+structure the log structures of $k$ line bundles with zero
+sections, amalgamating the units, and denote the result
+by $V^a$. This is the local description on an intersection
+of components of an ambient strict normal crossings divisor.
+The $k$ line bundles are the restrictions of the line bundles
+of the containing components. The other components supply $D$.
+
+\begin{lemma}\label{tf:partial}
+Let $j:U\hookrightarrow V$ remove a union of components of
+$D$ and give $U$ the restricted structures. The unit
+\[
+ \Lambda_{V^a}\longrightarrow Rj^a_*\Lambda_{U^a}
+\]
+on the Kummer-\'etale site is an isomorphism. It is natural
+for restriction to a smaller open of this kind and for maps
+of such pairs.
+\end{lemma}
+
+Compute both maps first on the open torus. Their character
+formulas extend to logarithmic sections and agree on overlaps, so
+composition can be checked before descending from local
+coordinates.
+
+\begin{proof}
+For the intrinsic structures put $T=V-D$. Both maps from
+$T$ to $U^i$ and $V^i$ satisfy
+\cite[Example~2.3.17 and Lemma~4.6.5]{ibDLLZ} since the
+ambient varieties are smooth, the divisors have normal
+crossings and two is invertible on the rigid spaces. Their
+two unit isomorphisms and transitivity of direct image
+give the assertion for $j^i$.
+
+On a chart trivializing the normal line bundles let
+$t_1,\ldots,t_k$ be their log generators and
+$e:V^a\to V^i$ the forgetful morphism. Pullback by $e$
+followed by cup product with the indicated, increasing
+ordered Kummer classes defines a morphism
+\[
+ \bigoplus_{J\subseteq\{1,\ldots,k\}}
+ R\epsilon_{i,*}\Lambda[-|J|]\longrightarrow
+ R\epsilon_{a,*}\Lambda,\qquad
+ b_J\longmapsto e^*b_J\smile\prod_{j\in J}[t_j].
+\]
+The notation means the sum of these maps. It is an isomorphism:
+on cohomology sheaves \cite[(4.4.28) and Lemma~4.4.29]{ibDLLZ}
+identify it with the exterior algebra decomposition for
+$\overline{\mathcal M}_{V^i}^{\mathrm{gp}}/2\oplus\Lambda^k$.
+The spaces are locally noetherian and fine saturated, and the
+additional coordinates are never units. The same construction
+on $U$ is the restriction, including the classes $[t_j]$.
+After $R\epsilon_{a,*}$ the assertion on this chart therefore
+follows from its intrinsic version by taking the finite
+direct sum of the displayed shifts. This calculation does
+not split a nontrivial normal line bundle globally.
+
+To detect the original cone, repeat the calculation on a
+basis of Kummer-\'etale objects. Locally take simultaneous
+$m$th roots of the intrinsic coordinates and normal
+generators, followed by strict \'etale localization. These
+objects suffice by \cite[Proposition~4.1.6(1),(3),(4) and
+Remark~4.1.18]{ibDLLZ}. Indeed on a free sharp chart $P$ any
+Kummer extension of sharp fine saturated monoids embeds in
+$\frac1m P$ for $m$ killing the finite group quotient.
+An element has a positive multiple in $P$ and sharp
+saturation gives torsion-free groupifications, so this
+embedding is injective. Unit factors in the choice of lifts
+can be rooted \'etale locally since $m$ is invertible. This
+refines the standard covers by the ones just specified.
+
+The root of a zero coordinate has equation $s^m=0$. On such
+a test $W$ pass to its strict reduction for computing the
+direct images under $\epsilon$. Indeed
+\cite[Lemma~4.5.4]{ibDLLZ} applies to the strict closed
+immersion of the reduction, with the two vertical morphisms
+forgetting all log structure and inducing identities on the
+underlying rigid spaces. The ordinary \'etale sites are
+equivalent under this nilpotent thickening. Locally an
+\'etale chart is a system of equations with invertible
+Jacobian on an open. Lifting the coefficients retains
+invertibility of the determinant, and a lift of a solution
+over a square-zero ideal has a unique correction obtained
+by applying the inverse Jacobian to the negative error.
+Iterating along the powers of the nilpotent ideal proves
+unique lifting of morphisms. The local lifts consequently
+glue, and coverings are detected on the same underlying
+points. This also works on the open in question. Thus the
+calculation of sections of the two terms on $W$ reduces to
+that on its strict reduction, including the restriction map.
+The reduced root chart is smooth with divisorial intrinsic
+coordinates the new roots and with the $k$ normal generators
+still present. This follows in the local coordinate model
+of \cite[Example~2.3.17]{ibDLLZ} by substituting a power for
+each coordinate. The previous cup product computation
+therefore gives an isomorphism on derived sections on every
+such test. Restriction of the direct image of the open to
+a test computes the direct image of its inverse image,
+by localization of the site. Sheafifying the cohomology of
+these sections detects the cone. Finally the unit is
+defined by restriction of sections, so nested restrictions
+compose and the maps are natural under pullback of pairs.
+\end{proof}
+
+\subsection{The restriction morphism}
+
+Let $B$ be a smooth algebraic variety over $C$, let
+$T$ be a split torus with character group $M$ of rank $r$,
+and let $a:\mathcal T\to B$ be a $T$-torsor. Use the
+analytifications, with trivial log structure on the base.
+For a smooth rational fan $\Sigma$ in the dual lattice let
+\[
+ X=\mathcal T\times^T X(\Sigma),\qquad
+ Z_\sigma=\mathcal T\times^T\overline{O(\sigma)},\qquad
+ p:X\to B,\quad p_\sigma:Z_\sigma\to B .
+\]
+Here $O(\sigma)$ is the orbit of $\sigma\in\Sigma$ and the
+bar denotes its closure. Give $X$ its divisorial log
+structure and $Z_\sigma$ the entire induced structure.
+The assertions below are local on $B$ in the \'etale
+topology and also apply to tori split by an \'etale base
+change, with $M$ the character sheaf.
+
+\begin{proposition}\label{tf:restriction}
+The canonical maps
+\[
+ Ra_{\mathrm{\acute et},*}\Lambda
+   \ \xleftarrow{\ \sim\ }\ Rp_{\mathrm{k\acute et},*}\Lambda
+   \ \longrightarrow\ R p_{\sigma,\mathrm{k\acute et},*}\Lambda
+\]
+are isomorphisms. The degree $j$ cohomology sheaves are
+$\bigwedge^j(M/2M)$ with the indicated choice of roots of
+unity. The maps are compatible with torus torsor maps
+extending to the indicated pairs, subdivisions and
+restriction to smaller closed faces.
+\end{proposition}
+
+On a trivializing open the restriction is a Koszul cohomology
+calculation with the normal logarithmic directions included. Its
+functorial filtration globalizes the local description of each
+graded piece.
+
+\begin{proof}
+Over a trivializing open the first object is computed by
+the Kummer classes of characters. Here is a verification
+that includes the residue characteristic. On the algebraic
+$\mathbf G_m$ over $C$ the only cohomology groups with
+coefficients $\Lambda$ are $\Lambda$ in degrees zero and
+one. Connectedness gives degree zero. The square Kummer
+sequence in degree one gives the units modulo squares,
+since $C[t,t^{-1}]$ is a principal ideal domain and
+has trivial Picard group. These units give the generator
+$t$, as $C^\times$ is divisible. The vanishing in higher
+degrees is \cite[Theorem~59.83.10(2)]{OLStacks} applied
+to an affine separated curve over the algebraically closed
+field $C$.
+
+For the projection $\mathbf G_m\times S\to S$ with $S$
+smooth over $C$, smooth base change
+\cite[Theorem~59.89.2]{OLStacks} applies to the quasi-compact
+separated structural morphism of $\mathbf G_m$, along
+$S\to\operatorname{Spec}C$, with torsion of order two
+invertible over $C$. Hence the unit and the class of $t$
+give an isomorphism from $\Lambda\oplus\Lambda[-1]$
+to the derived direct image on this product. Iterating
+on $S$ equal to a trivializing open times a smaller torus
+gives the basis of products of the distinct coordinates.
+The square of each generator vanishes by pullback from
+$\mathbf G_m$, so the ring is exterior also in characteristic
+two. Analytification preserves this calculation by
+\cite[Proposition~3.16]{plcBH}. The schemes are of finite
+type over the spectrum of the affinoid field $C$, the
+coefficients are constructible and the projections are
+compactifiable using products of projective lines. The
+compatibilities used are those for pullback, tensor product
+and ordinary derived direct image. The square-root torsors
+analytify to the same Kummer classes.
+
+For $X$ the first arrow is an isomorphism by
+\cite[Lemma~4.6.5]{ibDLLZ}. Smoothness of the fan gives
+charts of a smooth toroidal pair by completing the primitive
+ray generators of each cone to a basis. On $Z_\sigma$,
+Lemma~\ref{tf:partial} removes all the intrinsic boundary
+divisors. The result is the open orbit bundle with the
+normal log structure still present. To compute its map
+over the trivializing open of $B$, write $k=\dim\sigma$.
+Choose a basis $m_1,\ldots,m_r$ of $M$ dual to a completion
+of the primitive rays spanning $\sigma$. The orbit in
+this chart has $k$ zero coordinates and $r-k$ invertible
+coordinates, with the former retained as log generators.
+The direct sum calculation with $\epsilon$ in the proof of
+Lemma~\ref{tf:partial}, with trivial intrinsic log structure
+on the open orbit, gives one copy of the ordinary orbit
+complex shifted by $-|J|$ for every subset $J$ of the $k$
+normal coordinates. The calculation with the remaining
+$r-k$ torus coordinates gives a basis of the resulting
+cohomology sheaves, indexed by all subsets of the $r$
+coordinates.
+
+Each $m_i$ defines a section of the groupification of
+the ambient toric log structure over the trivializing
+open. Indeed on every cone chart it is a quotient of
+monomials regular on that chart, and these quotients
+agree on overlaps. Its log Kummer class on $X$ maps under
+the first restriction to the ordinary coordinate class.
+Under restriction to the orbit it maps to the normal
+class for $i\le k$ and the invertible coordinate class
+for $i>k$. This follows by pulling back the torsor of
+roots of the log section. Thus the second arrow induces
+the indicated basis isomorphism in every degree. This
+argument uses the actual maps from $X$, including when
+a character has a pole along the face.
+
+Changing the torsor section multiplies each character by
+a base unit. Its Kummer class changes by a class pulled
+back from $B$, which vanishes in the relative degree-one
+sheaf as the unit admits square roots \'etale locally.
+A change of basis acts by the corresponding integral
+matrix on the Kummer classes. Therefore the identifications
+of cohomology sheaves glue. The derived maps themselves
+were restrictions throughout. The commutative diagrams of
+the torus open, the toroidal space and the closed faces
+give the asserted compatibilities, without choosing a
+global splitting of the derived direct image.
+\end{proof}

@@ -1,0 +1,183 @@
+\section{A test on the rational three-division field}
+\label{sec:rm-three-field}
+
+This test uses the action on the original four-dimensional torsion
+space. In particular it does not require identifying a real
+multiplication order in its endomorphism ring. The coefficient
+field and the endomorphism field will again be denoted by $E$
+and $K$, respectively.
+
+\begin{theorem}\label{thm:rm-three-field}
+Let $A/\Q$ have real quadratic geometric endomorphism algebra $E$
+with quadratic field of definition $K$. Put
+\[
+ L=K(\zeta_3),\qquad G=\Gal(\Q(A[3])/\Q),\qquad
+ G_L'=\Gal(L(A[3])/L)\subseteq G.
+\]
+Unless the two weight-two sources over $K$ and their induction
+over $\Q$ exist as in Corollary~\ref{cor:rm-finite-parameters},
+all of the following hold:
+\begin{enumerate}
+\item $G$ has a normal Sylow three-subgroup $P$.
+The quotient $G/P$ has exponent dividing eight.
+\item The image $D$ of $G_L'$ in $G/P$ and the order of $G/P$
+satisfy the bounds in the table, where $C_m$ is cyclic of order $m$.
+\[
+\begin{array}{c|c|c}
+ 3\text{ in }E & D\text{ embeds in} & |G/P|\text{ divides}\\ \hline
+ \text{split}& C_4\times C_4 &64\\
+ \text{inert}& C_8 &32\\
+ \text{ramified}& C_4 &16
+\end{array}
+\]
+In fact $G/P$ modulo $D$ is a quotient of $\Gal(L/\Q)$.
+\item If $P$ is nontrivial, $A[3]$ has a nonzero proper
+$G_{\Q}$-invariant subspace over $\mathbf F_3$.
+\end{enumerate}
+The same conclusions are necessary for every surface in the
+rational isogeny class, even though the groups $G$ can change.
+\end{theorem}
+
+A lattice stable under the maximal order makes the residual
+planes visible. Comparing semisimplifications through successive
+changes of lattice then transfers the restrictions on the finite
+group to every surface in the isogeny class.
+
+\begin{proof}
+Let $H=G_L$ and $U=G_K$. First pass to the maximal order lattice
+of Proposition~\ref{prop:rm-maximal-polarization}. For each
+$\lambda\mid3$ let $s_\lambda$ denote the reduction of its covariant
+Tate plane over $E_\lambda$, with residue field $k_\lambda$.
+By Proposition~\ref{prop:rm-blocks}, its determinant on $U$ is the
+mod-three cyclotomic character $\omega$, trivial on $H$.
+If any $s_\lambda|_H$ is absolutely irreducible, so is its dual.
+For real $K$, Proposition~\ref{prop:rm-small-residue} applies:
+the residue cardinality is three or nine. For imaginary $K$ and
+residue cardinality three, use
+Proposition~\ref{prop:rm-imaginary-small-residue}; for cardinality
+nine, three is inert in $E$ and Theorem~\ref{thm:rm-cm-nine}
+applies. In each case Proposition~\ref{prop:rm-frobenius} and
+Corollary~\ref{cor:rm-finite-parameters} give the stated sources
+and induction. Hence assume from now on that every $s_\lambda|_H$
+is reducible over $\overline{\mathbf F}_3$.
+
+For each $\lambda$ its two composition characters on $H$ are
+$\theta,\theta^{-1}$. When $k_\lambda=\mathbf F_3$, cubing the
+values preserves this unordered pair of characters, because the
+representation is defined over the prime field. Consequently
+$\theta^3=\theta$ or $\theta^3=\theta^{-1}$ as characters, and
+$\theta^4=1$. This proves the bound on each split or ramified
+residual plane.
+
+Suppose three is inert. Choose $u\in G_\Q\setminus U$. The
+maximal order lattice is stable for the full semilinear action,
+and $u$ acts on its coefficient residue field by cubing. Thus
+the characters of $h\mapsto s_\lambda(uhu^{-1})$ on $H$ are
+$\theta^3,\theta^{-3}$. There is one sign $e\in\{1,-1\}$ with
+$\theta(uhu^{-1})=\theta(h)^{3e}$ for all $h\in H$.
+Now $u^2\in H$ since $\Gal(L/\Q)$ has exponent at most two.
+Applying the identity twice shows that $\theta=\theta^9$.
+This argument uses no lift of order two outside $U$, and in
+particular works for real $K$. For the underlying four-dimensional
+space over $\mathbf F_3$ the other two characters are
+$\theta^3,\theta^{-3}$, by extending scalars along the second
+embedding of $\mathbf F_9$. The image of $H$ on the four
+composition characters is therefore cyclic of order dividing
+eight.
+
+In the split case the two residue planes contribute independently
+at most two cyclic factors of order four. In the ramified case
+the filtration by the maximal ideal of
+$\mathcal O_{E_\lambda}/3$ has two successive quotients;
+multiplication by a uniformizer identifies them as $U$-modules
+because $U$ acts linearly over the order. There is only one
+pair of characters, repeated twice. This proves the claimed
+embeddings for the image of $H$ on the semisimplified restriction.
+
+Here are the lattice and restriction details needed to interpret
+this calculation over $\Q$. Two stable full $\mathbf Z_3$-lattices
+in the same rational representation can be scaled so that one
+is contained in the other, say $M\subset N$. With $C=N/M$ there
+is an exact sequence
+\[
+ 0\longrightarrow C[3]\longrightarrow M/3M
+ \longrightarrow N/3N\longrightarrow C/3C\longrightarrow0.
+\]
+The first map sends a class represented by $x\in N$ to $3x$
+modulo $3M$. It is injective since $N$ is torsion-free, and
+its image is $(M\cap3N)/3M$. The kernel and cokernel of
+multiplication by three on $C$ have the same composition factors:
+subtract those of $3C$ from those of $C$ using first the kernel
+and then the cokernel sequence. Every simple factor here is
+killed by three, since the modules are finite of three-power
+order. Thus the reductions of $M,N$ have identical composition
+factors, also after extension to $\overline{\mathbf F}_3$.
+An isogeny over $\Q$ identifies the rational Tate spaces, so this
+applies to the original lattice and every isogenous one.
+
+Write $V=A[3]\otimes_{\mathbf F_3}\overline{\mathbf F}_3$ and
+let $B$ be the image of $G$ on its semisimplification as a
+$G$-module. Restriction of a simple $G$-module to a normal
+subgroup is semisimple: the translates of any simple submodule
+for that subgroup are simple and their sum is a nonzero
+$G$-submodule, hence the whole space. A maximal direct sum among
+these translates exhausts the sum, since a simple submodule
+meeting it nontrivially is contained in it. Apply this to $G_L'$.
+The restriction of $V^{\mathrm{ss}}$ is exactly the semisimple
+module calculated above. Its image $D$ is normal in $B$ and
+$B/D$ is a quotient of $\Gal(L/\Q)$. In particular $B$ is a
+two-group with the indicated order bounds. The kernel of
+$G\to B$ acts by upper unitriangular matrices in a basis adapted
+to a composition series of $V$. The entries of this finite group
+belong to some finite field of characteristic three, over which
+the upper unitriangular group has three-power order. This kernel
+is therefore the normal Sylow subgroup $P$.
+
+It remains to improve the exponent bound from sixteen to eight
+in the inert case. Take $g\in G_\Q$ and put $h=g^2\in H$.
+If $g\notin U$, the trace of $s_\lambda(h)$ is fixed by cubing:
+$g$ centralizes $h$ and acts semilinearly with coefficient
+automorphism the cube map. Its determinant is one. A quadratic
+polynomial over $\mathbf F_3$ with constant term one has roots
+of order dividing four: the roots either lie in $\mathbf F_3$
+or are inverse under cubing. Thus the image of $h$ in $D$ has
+order dividing four. For $g\in U$, an eigenvalue $x$ of
+$s_\lambda(g)$ satisfies $x^{16}=1$ since $x^2$ occurs on $H$.
+If $x\notin\mathbf F_9$ its other eigenvalue is $x^9$, whence
+$x^{10}=\omega(g)$ and $x^{20}=1$. Then $x^4=1$, contrary to
+$x\notin\mathbf F_9$. So $x^8=1$ for both eigenvalues, giving
+the same bound for the image of $h$. In every case $g^8$ acts
+trivially on $V^{\mathrm{ss}}$. In the split and ramified cases
+this already followed from $g^2\in H$ and the exponent-four
+bound on $D$.
+
+Finally let $P\ne1$. Its orbits on the underlying finite set
+$A[3]$ have sizes one or multiples of three. The fixed subspace
+has cardinality divisible by three, and contains zero, so is
+nonzero. It is proper by faithfulness of the action of $G$ on
+$A[3]$, and stable under $G$ by normality of $P$.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-three-field-tests}
+Under the hypotheses on $A,E,K$ in
+Theorem~\ref{thm:rm-three-field}, any one of the following
+conditions implies the full automorphic description in that theorem:
+\begin{enumerate}
+\item $G$ has two distinct Sylow three-subgroups, or its order
+has a prime factor greater than three.
+\item $A[3]$ is irreducible over $\mathbf F_3$ and $3\mid |G|$.
+\item At some rational prime $v\ne3$ of good reduction the
+Frobenius polynomial on the covariant Tate module, reduced modulo
+three, has an irreducible factor of degree greater than two.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+The first two alternatives contradict the normality, order and
+fixed-space conclusions, respectively. For the last, a stable
+Tate lattice gives the characteristic polynomial of the actual
+torsion action by reduction, and a composition series preserves
+characteristic polynomials by block triangularity. Every eigenvalue
+on $V^{\mathrm{ss}}$ is an eighth root of unity by the theorem,
+hence lies in $\mathbf F_9$. Its minimal polynomial over
+$\mathbf F_3$ has degree at most two, giving the contradiction.
+\end{proof}

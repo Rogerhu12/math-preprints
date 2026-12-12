@@ -1,0 +1,364 @@
+\section{Ordered flags on determining high-weight slices}
+\label{dho:section}
+
+Keep the full arithmetic windows of Theorem~\ref{dft:action},
+with their finite adelic components, unitary centre and
+ordered characters. Write $s$ for the representation there.
+This section uses fixed regular weights with independently
+shrunk Taylor discs. A single residual law for the whole
+weight family is unnecessary.
+
+\begin{lemma}\label{dho:gap}
+Fix $v\mid2$. Suppose a semistable system on the indicated
+ordered sheet has the labelled degrees $-h_{\tau,i}$
+and linear Frobenius return polynomial with roots
+\[
+       \Phi_i=\delta_i(\pi)
+              \prod_{\tau\mid v}\tau(\pi)^{-h_{\tau,i}}
+                         \qquad(1\le i\le4).
+\]
+Assume $|v_2(\delta_i(\pi))|\le C_v$ and
+$h_{\tau,i}-h_{\tau,i+1}>4e_v C_v+2$ for all adjacent
+indices. Then the system is crystalline. The ordered
+Frobenius flag has successive labelled degrees $-h_{\tau,i}$
+and gives a saturated flag with the indicated ordered
+characters in the associated Robba module. Its first line
+is isotropic and its second plane is Lagrangian.
+\end{lemma}
+
+Separation of the smooth valuations first forces simple Frobenius
+roots and zero monodromy. Comparing Newton and Hodge degrees
+determines the labelled filtration on the successive subspaces. The
+resulting ordered characters specify a saturated flag, and the
+pairing identifies its orthogonal steps.
+
+\begin{proof}
+Each $\tau(\pi)$ has valuation $1/e_v$. Thus the adjacent
+smooth valuations increase by more than
+$f_v(4e_v C_v+2)-2C_v\ge f_v$. This gives distinct roots,
+with no ratio $Q_v$ or $Q_v^{-1}$. Since monodromy would
+map a return eigenspace to one with eigenvalue divided by
+$Q_v$, it is zero. On one residue factor order the eigenlines
+as indicated, and transport their prefixes around the residue
+factors by Frobenius. They return to themselves by construction.
+
+Use the weak admissibility inequality in the normalization
+of Proposition~\ref{prop:odd-rm-first-period-jet}, multiplying
+both numbers by $f_v$. For the rank-$i$ prefix the scaled
+Newton number is
+\[
+  \sum_{k\le i}v_2(\Phi_k)
+       =-\frac1{e_v}\sum_{\tau\mid v}\sum_{k\le i}h_{\tau,k}
+                 +\sum_{k\le i}v_2(\delta_k(\pi)).
+\]
+The scaled Hodge number is the sum of the induced degrees
+over the embeddings divided by $e_v$. At each embedding
+these degrees form a subset of the original degrees since
+the filtration is induced by intersection. Their least
+possible sum is given by the first $i$ indices. Any different
+choice anywhere increases the scaled number by more than
+$4 C_v$, exceeding the available error. This contradicts
+the inequality bounding the Hodge number by the Newton
+number. All prefixes therefore have their specified degrees.
+Taking successive quotients with the quotient filtration
+gives the ordered individual degrees.
+
+The paired products $\Phi_1\Phi_4=\Phi_2\Phi_3=Q_v^5$
+and distinct valuations show that the first two lines
+pair trivially and the third prefix is the orthogonal of
+the first. Apply the exact tensor construction
+\cite[Theorems~A, C(2) and \S II.2.6]{csBer} as in
+Proposition~\ref{cs:membership} to these filtered
+Frobenius modules with zero monodromy, taking each induced
+and quotient filtration. Each rank-one factor has return
+$\Phi_i$ and degrees $-h_{\tau,i}$, so its character is
+$\operatorname{unr}(\Phi_i)\prod_{\tau\mid v}x_\tau^{h_{\tau,i}}$
+in this convention. This identifies both the value on
+$\pi$ and the compact part. The rank-one modules are free,
+so the flag is saturated and each step splits as a module
+map. Tensor compatibility gives the stated orthogonality.
+\end{proof}
+
+\begin{proposition}\label{dho:period}
+Fix one deep weight $t$ of Proposition~\ref{dia:deep}
+satisfying the gap inequalities of Lemma~\ref{dho:gap}
+at every dyadic place. On some open Taylor ball about zero
+at $t$ every finite-extension character of the acting
+algebra has semistable local systems of the specified
+labelled type and the four smooth return roots of that
+lemma.
+\end{proposition}
+
+The relations cutting out semistable periods can be expressed in
+the universal determinant ring of the dyadic decomposition groups
+with extra matrix generators. At finite level the ordered Hecke
+operators satisfy these relations on the selected residual
+constituents to arbitrarily high precision. Taking the convergent
+limit on a fixed Taylor ball gives the period conditions for
+every field-valued character there.
+
+\begin{proof}
+At $z=0$ the assertion follows from
+Lemma~\ref{don:terminal} and Proposition~\ref{don:ordered}.
+Indeed all the old systems have invertible $D_4,D_{10}$
+by Theorem~\ref{dft:action}, and their actual matrices
+are the old spin attachments by the trace coordinates in
+Lemma~\ref{dsf:matrix}. Apply Lemma~\ref{dho:gap} there.
+In particular each ordered character on this old fibre is
+regular. By Lemma~\ref{dom:translation} the ordered
+action there is semisimple, and the entire spherical and
+ordered fibre is a sum of ordinary character spaces.
+There are finitely many old characters at this fixed
+weight. After a finite extension, separate them by a
+single linear combination and lift its primary idempotents
+over a small $z$-ball as in Lemma~\ref{dsf:matrix}.
+This operation is at $t$, independently of the eventual
+choice of $z$. Work at one old character at a time.
+
+Form the profinite free product
+\[
+       \Pi=\left(\widehat{*}_{v\mid2}G_{F_v}\right)
+                          \widehat{*}\ \widehat{\mathbb F}_{16}
+\]
+where the last factor is free profinite on the sixteen
+basis words of the Gram test $D_4$. On the old character
+take the local groups in their genuine global frame and
+send the letters to the chosen matrices. On the smaller
+Taylor neighbourhood the same prescription gives an
+integral representation of $\Pi$ at every finite-extension
+point after one constant change of basis on this factor.
+Here are the details of the lattice assertion. At the
+old character take a lattice stable under the compact old
+group image and express it by a matrix over a finite
+extension. In this basis all local generator matrices and
+their inverses and all letters and their inverses are
+integral there. The local groups have finite sets of
+topological generators by Theorem~2.1 of
+\href{https://www.math.tau.ac.il/~jarden/Articles/paper121.pdf}
+{Jarden--Shusterman}. For each of these finitely many entries
+the difference from its value at the old character has
+all eigenvalues zero at $z=0$ as a coefficient operator
+on this factor. Its characteristic polynomial makes all
+eigenvalues have norm less than one on a smaller disc:
+make every lower coefficient have norm less than one
+and compare with the leading term at a root of norm at
+least one. This works simultaneously for the finite list.
+Thus every specialization preserves the same lattice
+bounds and has the same reduction on generators. Local
+continuity extends these assertions to each local group.
+The universal property into the profinite integral matrix
+group now gives the representation of $\Pi$. Its joint
+residual determinant law is fixed on this factor. The
+lattice choice and the residual law may depend on $t$
+and on the old character.
+
+Use the joint elimination following
+Proposition~\ref{prop:projective-local-periods} for this
+residual law, $p=2$, $d=4$, the given local fields and
+the same sixteen letters. Apply the contravariant period
+test to the dual if needed to read the covariant
+$D_{\rm st}(s)$; inversion of the group matrices and
+duality preserve the determinant test. The Hodge type
+at this fixed weight lies in one fixed bounded interval,
+and the coefficient field may be enlarged to contain all
+embeddings. The equations impose equality of the four
+elementary return coefficients at every place with
+variables $U_{v,j}$. The enlarged Gram determinant is
+invertible on the selected factor. Consequently the equations of
+the proper image suffice for the actual representations,
+including their extensions. The equations can be written
+\[
+                     F_k(X,U)\in\mathcal O[[X]][U]
+\]
+with finitely many $X_i$ equal to characteristic
+coefficients of finite words of $\Pi$ minus fixed lifts
+of their residues.
+
+For the last assertion, the continuous universal determinant
+ring here is complete local Noetherian by the construction
+in Section~\ref{sec:projective-local-periods}. Characteristic
+coefficients on group words determine the full law, also
+over dual numbers. To see this, modulo any fixed total
+degree, factor $1+\sum t_i g_i$ into factors $1+c t^I g$
+by successively correcting each positive homogeneous degree
+using the group basis of the remaining error. Each correction
+changes only that degree and higher ones. Applying the
+multiplicative law gives all coefficients on finite sums,
+without any division. Finite products in the local factors
+and letters are dense, so continuity suffices. A relative
+cotangent functional annihilating the centered word
+coefficients would thus give the constant dual-number
+deformation. Hence finitely many such coefficients span
+the relative cotangent space. Together with the coefficient
+uniformizer they generate the maximal ideal by Nakayama;
+successive approximation in its powers gives the asserted
+power series presentation. The proper image equations
+lift to it after a fixed denominator is cleared.
+
+At each finite level use for $U_{v,j}$ the elementary
+symmetric expressions of Proposition~\ref{don:ordered}
+in the smooth values at this fixed weight. They are
+central in the Iwahori algebra and act by scalars on the
+individual interior constituents, including at repeated
+parameters. Their denominators are bounded in terms of
+the weight and these finitely many expressions, independently
+of the moving level. In fact translation inverses in the
+Iwahori algebra are finite rational combinations of double
+cosets by the quadratic relations for simple reflections
+and the invertibility of length-zero elements. The algebraic
+coefficient and all the dyadic cosets in this finite list
+are fixed. Use the same central correspondences on the
+algebraic comparison at $t$.
+
+For clarity, select the required residual law separately
+on the finite pools. For each other law occurring there
+choose one characteristic coefficient of a finite word
+distinguishing it from the chosen one. Such a word exists
+by the preceding product argument. Subtract its prescribed
+residue lift and denote the result by $X'_j$. Over a common
+finite residue extension of cardinality $q'$ the product
+\[
+                         \prod_j(1-(X'_j)^{q'-1})
+\]
+is one at the selected residue and zero at each unwanted
+one. Raise this product to a sufficiently high power of
+two. It tends to one on the selected systems and zero
+elsewhere, since positive-valuation elements tend to
+zero under powering and successive squaring of $1+a$
+increases $v_2(a)>0$ by at least $\min(1,v_2(a))$.
+Use the old systems as well in the finite list. All
+residue lifts needed for the differences are from the
+fixed coefficient field of the selected old law. Denote
+the resulting integral polynomial at stage $n$ by $e_n$.
+Its good probes can be chosen so that it tends to the
+identity at the specified old character by the same
+old comparison as in Lemma~\ref{dft:old}, now at $t$.
+
+Here are the precision and truncation details for an
+equation $F_k$. For the finite pool choose the precision
+$m_n$ of Proposition~\ref{dot:linear}, increased for the
+lattice changes between the interior and the split discrete
+summands and for the fixed range of monomials in $U$.
+At the selected terminals the $X_i$ have norm less than
+one. Pick truncation degrees $l_n\ge n$ sufficiently large
+for every true selected terminal of trivial unitary
+central character with nonzero Gram, so
+the truncations vanish to this increased precision by
+Lemma~\ref{don:terminal} and the defining period equations.
+Multiply by the Gram determinant to include the other
+selected terminals. At unwanted terminals the truncations
+are bounded by the fixed $U$ denominator, since all
+centered variables are integral there. Choose $e_n$ to
+the increased precision. Choose all the good probes with
+the same extra precision for true characteristic values
+on every constituent of this central summand. For integral
+scalar inputs evaluation
+of any integral polynomial changes by at most the maximum
+of their errors: subtract the two evaluations of a monomial
+one factor at a time and apply the ultrametric inequality.
+This bound is independent of degree. Thus the operations
+\[
+              Z_C\,e_n D_{4,n} F_k^{(<l_n)}(X_n,U_n)
+\]
+with $Z_C=\sum_{c\in C}[c]$ satisfy the lattice congruence
+of Proposition~\ref{dot:linear} after the fixed clearing
+factor. Indeed $Z_C$ maps the entire interior lattice into
+its intersection with the trivial unitary central summand,
+as proved after Corollary~\ref{dot:tests}. Residual
+separation by $e_n$ alone would not remove characters of
+two-power order. They commute with the markings and graph equations
+on the uncompressed complexes, since they are good operations
+and fixed dyadic central correspondences. The proposition
+kills their action on every Taylor order at $t$.
+On the indicated central summand $Z_C$ equals $|C|$ on
+that entire order. Divide by this scalar over the coefficient
+field before passing from truncations to the series.
+
+The resulting zero identity on the convergent slice gives
+the full series equation there, as follows. Every sequence
+of integral good polynomials has a uniform bound as a
+single operation before compression, by the integral
+correspondences and the bounded comparison in the proof
+of Theorem~\ref{dia:action}. Multiplication by any of the
+fixed $U$ monomials costs only the preceding fixed bound.
+One can include all these commuting sequences in the
+image algebra. A character of the original algebra extends
+to the larger image at a finite-dimensional fibre: its
+simultaneous eigenspace is nonzero and stable under the
+larger commuting algebra, so a common eigenline exists
+after splitting. On the specified old factor $eD_4$ is
+a unit after shrinking, by the old calculation for the
+selector. The finitely many $X_i$ have absolute values
+bounded by a common $\eta<1$ on all the characters there,
+by shrinking in the characteristic polynomial estimate
+above. For fixed $l$ write the terms of degrees at least
+$l$ as
+\[
+              \sum_{|I|=l} X^I B_{I,n,l}(X,U)
+\]
+by assigning each monomial to one divisor of degree $l$.
+The coefficient polynomials have the same integral
+bounds and the same finite range of $U$ degrees. Their
+moving readings, also after including the selector and
+Gram factor, are bounded independently of $l,I$. Factoring
+the fixed monomials is legitimate on the marked complexes
+and hence on each Taylor order. The sum of the tails on
+any extended character has absolute value at most
+$C\eta^l$ with $C$ independent of $l$. The head reads
+the exact finite head of the actual word variables, since
+$l_n\ge n$. Letting $l$ increase and cancelling $eD_4$
+proves every $F_k=0$ at every point on this smaller slice.
+
+The projective period test now gives the claimed Hodge
+conditions and equality of the elementary coefficients
+on the actual system in its joint frame. The finitely
+many old factors cover a common smaller ball. The
+assertion uses only field-valued tests for the period
+condition.
+\end{proof}
+
+\begin{theorem}\label{dho:deep}
+On each window of Theorem~\ref{dft:action} the finite
+commutative image is reduced. At every dyadic place
+the actual local spin family and the four ordered parameters
+satisfy the determining flag hypothesis of
+Theorem~\ref{dor:compact}, simultaneously on each factor.
+\end{theorem}
+\begin{proof}
+First check the smooth character at the old dyadic level.
+The refinement in Lemma~\ref{dib:two} starts with a Siegel
+parahoric invariant, so the smooth torus character on
+compact units is trivial. In the change of central
+coefficient the restriction of $\xi_2$ to these units is
+the algebraic norm of the multiplier, since the finite
+absolute value is one. At a shifted vertex the additional
+unit character is the restriction of the algebraic
+character $\lambda_J-\lambda$ by Proposition~\ref{don:ordered}.
+Removing the algebraic character of that vertex cancels
+both contributions. Thus the deep algebraic comparisons
+are on the unramified smooth sheet at every vertex. This
+is the unit condition used in the Iwahori calculation.
+
+The ordered uniformizer readings are analytic units on
+the finite window. Bound their valuations in absolute
+value by $C_v$ using both their matrices and their inverse
+matrices in the finite free model. The grid of
+Proposition~\ref{dia:deep} permits gaps exceeding
+$4e_v C_v+2$ at all labels, simultaneously with separation
+of the total sums. At $z=0$ every occurring character
+satisfies both Gram tests by Theorem~\ref{dft:action},
+has the actual old interior interpretation by
+Proposition~\ref{dia:deep}, and has distinct dyadic spin
+values by Lemma~\ref{dho:gap} and the old period comparison
+at the start of Proposition~\ref{dho:period}. Hence
+Proposition~\ref{dom:reduced} applies. For each such weight
+use the smaller Taylor ball of Proposition~\ref{dho:period}.
+Its characters have the asserted saturated flags by
+Lemma~\ref{dho:gap}. They determine the entire algebra
+by the last assertion of Proposition~\ref{dom:reduced}.
+The paired products of the rank-one characters equal
+the multiplier on units and uniformizers by
+Proposition~\ref{don:ordered}. These are precisely the
+hypotheses needed for the simultaneous incidence over
+the original finite algebra.
+\end{proof}

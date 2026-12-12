@@ -1,0 +1,348 @@
+\section{Return to fixed tame level for a surface with scalar endomorphisms}
+\label{dbr:section}
+
+For a surface with geometric endomorphism ring $\mathbf Z$, the
+high-weight approximation must return to one fixed tame level
+with the original unpowered dyadic readings. The argument
+propagates Betti characteristic polynomials from the auxiliary
+surface and then identifies the regular packet members at that
+level.
+
+\begin{theorem}\label{dbr:return}
+Let $A/\mathbf Q$ be an abelian surface with
+$\operatorname{End}_{\overline{\mathbf Q}}A=\mathbf Z$.
+There exist a totally real solvable Galois field $F/\mathbf Q$,
+one fixed neat tame level over $F$, and Siegel parahoric level
+at two with the following properties.
+\begin{enumerate}
+\item There are regular holomorphic cuspidal systems of parallel
+scalar weights $k_j\to+\infty$ with $k_j\to2$ two-adically,
+all at this fixed level. On the unitary central-trivial
+sheet, using the fixed-multiplier good normalization of
+Proposition~\ref{prop:odd-rm-donor-galois}, the good spin
+polynomials converge at every place outside one fixed finite
+set to those of $H^1(A_F)$.
+\item The individual unpowered Siegel readings converge
+simultaneously, after the star unit conversion of
+Proposition~\ref{prop:odd-rm-dyadic-period-slice}. In the
+good case they give the chosen crystalline return roots of
+slope at most $1/2$ in residue-cardinality units. In the two
+positive toric ranks they give one. In particular the full
+positive translation has bounded slopes.
+\item The joint good and star-normalized dyadic character
+at the limit occurs in the actual bounded-slope scalar-two
+distribution cohomology of the full-similitude old level
+of Proposition~\ref{prop:odd-rm-occupied-terminal}.
+\end{enumerate}
+The assertion allows an arbitrary initial polarization and
+arbitrary original binary and ternary images.
+\end{theorem}
+
+The reduction type at two determines the finite cover on which
+the chosen Siegel readings are analytic. A norm from this cover
+carries the characteristic-polynomial estimates on a donor ball
+to the original fibre. The middle-degree and Gram operators then
+place the resulting regular characters in the interior and select
+the simple packet in which the archimedean members can be
+replaced.
+
+\begin{proof}
+Use the polarization reduction to $(1,2^{a_0}m)$ and work
+with the polarized order throughout. Passing through a
+rational isogeny preserves the rational Tate modules,
+hence both the good readings and the period polynomials:
+a reverse isogeny composed with the first is multiplication
+by a nonzero integer, invertible over each coefficient field.
+Choose the local extension at two giving split semistable
+reduction. Its toric rank is zero, one or two because the
+abelian quotient and torus have dimensions summing to two.
+In rank zero prescribe the roots after choosing this
+completion. In positive rank retain the split torus. All
+dyadic places have the transported local data since the
+original variety is rational and the global field will be
+Galois.
+
+Take the geometric pair, Taylor system and the actual Betti
+source of Theorem~\ref{dba:approach}, with the additional
+local data of the applicable occupation theorem:
+\begin{enumerate}
+\item In rank zero take Theorem~\ref{dbc:occupied}.
+The cover $Y$ over the unrefined chart is the product
+of monic root algebras of Theorem~\ref{dcy:occupied}.
+Its degree is the product of the full multiplicities.
+\item In rank one take Theorem~\ref{dtr:occupied}.
+The unpowered value is one on this chart. Take the
+identity cover.
+\item In rank two take the Betti alternative of
+Theorem~\ref{dto:occupied}, with the actual orders reached
+on that source. Its hypotheses on the approximants and
+stabilized readings are supplied by
+Theorem~\ref{dba:approach}. Take the identity cover on
+that chart, with the unpowered values $1+b_v$.
+\end{enumerate}
+In all three cases one has a strictly enlarged domain $X^+$
+of Theorem~\ref{thm:asmp-genuine-common-chart}, an original
+point $o$ over $u=0$, a donor point over $u=1$, and a finite
+locally free cover $Y\to X^+$ with just one geometric point
+over each of these marked points. Both are unramified at the
+moving slots. The effective map $z$ to the open unit
+polydisc vanishes at these points. On a closed polydisc
+arbitrarily close to the donor there is a section of $Y$
+with simultaneous Betti occurrence. The dimensions here
+are those of the selected charts; neither the projection to
+the $z$-space nor its differential is assumed surjective.
+
+\smallskip
+\noindent\emph{Functions on the enlarged domain.}
+Fix the stabilization filter and the middle and central
+operators of Theorem~\ref{dba:approach}. At a fixed good
+place outside the excluded set take the characteristic
+coefficients of the corresponding based arithmetic
+Frobenius matrix on this chart. This is defined by tracing
+the fixed word in the finite-stage based presentations and
+passing to the same stabilized jets. The place can be
+omitted from the moving lists eventually. The matrix action
+on inertia is then trivial, and a change of decomposition
+embedding conjugates the matrix. In the covariant
+arithmetic convention these coefficients read the
+geometric polynomial on $H^1$. The unramified spherical
+readings use also the fixed similitude. They are obtained
+from the coefficients and the similitude by the integral
+spherical normalization in
+Proposition~\ref{prop:odd-rm-donor-galois}. In particular
+one can test the spin coefficients themselves: on the
+dual torus the first is the spin character, the second is
+the character of its exterior square, the third is the
+first times the similitude and the fourth is its square.
+The spherical operators for these characters are integral
+at two since the residue cardinality is odd, by the
+triangular Satake calculation with leading unit in the
+proof of Theorem~\ref{dzb:boundary}. The centre is
+specified separately.
+
+The same based evaluation works for the middle discriminant
+word and the sixteen-by-sixteen Gram products. In the middle
+operator the fixed split-prime ratio factor uses all primes
+over that rational prime. Its denominators are units because
+the determinant of Frobenius is the square of its fixed
+similitude. For the moving discriminant use the stabilized
+Frobenius sequence for $D_n$ of
+Proposition~\ref{prop:odd-rm-finite-middle}. For the Gram
+products take the actual lifted products of the sixteen
+fixed words as in Proposition~\ref{prop:odd-rm-donor-galois}.
+On the occupied part these functions are the corresponding
+good readings by the finite-jet identities of that proposition.
+The residual projector reads one there by construction and
+at the original point by equality of the determinant laws
+in Theorem~\ref{dba:approach}. Use the constant function
+one for this factor on the interpolation domain, and the
+order of the finite central group for its trivial-character
+sum. This defines analytic functions $x$ and $G$ with the
+required values on the occupied section and at the two
+marked ends. It does not require interpolation of polynomials
+of increasing degree for the residual projector off its
+prescribed block.
+
+For a dyadic place let $R_v$ be the tautological root or
+the indicated analytic value in the above list. Its
+star reading at scalar two is
+\[
+ B_v=\left(\frac{\operatorname{Nm}_{F_v/\mathbf Q_2}
+                        (\varpi_v)}{Q_v}\right)^{-1}R_v ,
+ \qquad Q_v=\#k(v).
+\]
+This follows from the exponent $h=k-3$ in
+Proposition~\ref{prop:odd-rm-dyadic-period-slice}.
+With $2=\varpi_v^{e_v}\eta_v$, put
+\[
+ U_*=\prod_{v\mid2}
+       \operatorname{Nm}_{F_v/\mathbf Q_2}(\eta_v)^{-1}
+       B_v^{e_v}.
+\]
+Here and in applications of this theorem the \emph{full}
+control operator on the Betti side is taken in the rational
+normalization of Proposition~\ref{prop:odd-rm-old-refinements}:
+\[
+ U_{\rm rat}=c(k)U^\star_{t(2)},\qquad
+ c(k)=\prod_{v\mid2}\operatorname{Nm}(\eta_v)^{k-3}.
+\]
+Indeed the fixed splitting sends $t_v(2)$ to $t_v(\eta_v)$
+under compact projection. The star-to-raw multiplier on
+the latter element is one. Its group action is trivial on
+the parahoric invariants; if a marking is still present one
+keeps its transport before descent. Thus the unscaled full
+star reading on the occupied scalar-two line is
+$\prod B_v^{e_v}$. The extra factor $c(2)$ gives $U_*$,
+which equals $\prod R_v^{e_v}$ since
+$\operatorname{Nm}(\eta_v)=Q_v^{e_v}/\operatorname{Nm}(\varpi_v)^{e_v}$.
+For example for $\varpi=\sqrt{6}$ in $\mathbf Q_2(\sqrt{6})$
+one has $Q=2$, $e=2$, $\operatorname{Nm}(\varpi)=-6$
+and $\eta=1/3$. The individual reading is $-R/3$, the
+full star reading $R^2/9$ and the rational reading $R^2$.
+
+To make this convention simultaneously on the tower,
+multiply the full cochain operator at every level by
+the same weight unit $c(k)$, including in its product
+with the graph and middle operators. It and its inverse
+are power bounded on the chosen small weight disc by
+the character calculation in
+Proposition~\ref{prop:odd-rm-old-refinements}. They act
+through the coefficient ring and commute with the
+differentials, deck actions, specialization and augmentation.
+Consequently each identity comparing two levels persists,
+and each coefficient of index $j$ of a reciprocal
+characteristic polynomial or Fredholm series is multiplied
+by $c(k)^j$: for finite matrices substitute $c(k)T$ for
+$T$, then take coefficientwise limits. This preserves
+the norm bounds, the slope cutoff and the primary factors
+under that substitution. In particular a summand and its
+projector are unchanged, with its full eigenvalue multiplied
+by $c(k)$. The same calculation applies in the group rings
+before augmentation, so it also carries the graph
+coefficient identities to this convention. The individual
+unpowered tests $B_v$ are unchanged.
+Retain any common fixed
+scalar used to make the translation integral in the
+Betti tower, multiplying $U_*$ by that same scalar.
+Let $a_i$ denote the coefficient of $1$ in the graph
+polynomial at the $i$-th Taylor slot in
+Lemma~\ref{dbc:conventions}. Set
+\[
+          a=8^q U_* x^M G\prod_{i=1}^q(1+a_i).
+\]
+Here $M$ is the fixed exponent of
+Proposition~\ref{prop:odd-rm-graph-middle}. This is the
+reading of its complete operator $V$ on the occupied
+section by Lemma~\ref{dbc:conventions} and the joint
+period identities. At both marked points all $a_i=1$,
+and $x,G$ are nonzero by Theorem~\ref{dba:approach}.
+Every $R_v$ is nonzero there. Thus $a$ is nonzero
+there, with one value over $o$, even in a nonreduced
+crystalline fibre.
+
+The functions can be used in the integral norm convention
+of Proposition~\ref{prop:odd-rm-occupied-terminal}.
+Here are details concerning the strict enlargement.
+The based matrix words converge there with a uniform
+bound by Proposition~\ref{prop:asmp-strict-integral-order}
+and Theorem~\ref{thm:asmp-genuine-common-chart}, after
+the allowed shrinking of the enlargement. For each
+good coefficient one can in any event multiply its
+operator and its reading by a fixed nonnegative power
+of two to have norm at most one there. The same holds
+for the individual $B_v$. There are only finitely many
+factors in $a$ and it is analytic on a finite affinoid
+cover. If needed multiply $G$ by a fixed power of two
+so that $\|a\|\le1$ on that cover. This rescales the
+complete operator on all levels by a nonzero constant,
+does not change the chosen spectral summand after
+rescaling its cutoff and preserves the tail inequalities
+by multiplying the reciprocal coefficient of degree
+$i$ by that constant to power $i$. Each test operator
+with such an extra scaling remains integral on the
+prescribed lattices. All scalings are fixed before
+the tests and can be undone on joint characters.
+
+\smallskip
+\noindent\emph{Propagation to the old fibre.}
+Choose the occupied closed polydisc $U_0$ sufficiently
+close to the donor that $z(U_0)$ lies in the common
+ball of Propositions~\ref{prop:odd-rm-graph-coefficients}
+and~\ref{prop:odd-rm-positive-weight-window}, and that
+the value of $a$ has constant finite valuation on its
+section. Indeed $z$ vanishes at the donor and the
+unpowered coordinates of any selected section near
+it tend to their common marked value. For the crystalline
+cover this follows also from the factors in
+Lemma~\ref{dcy:monic} by shrinking towards the single
+root in the donor fibre. The fixed functions in $x,G$
+are nonzero at the donor. Shrink to one common positive
+radius and take the first coordinate of the centre
+closer to $1$ than each of the distances $d_i$ in
+Theorem~\ref{thm:analytic-propagation}, if there are
+holes. This theorem gives the uniform positive propagation
+exponent from $U_0$ to $o$ for norm-one functions on
+$X^+$. For a finite flat cover of degree $m$ the test
+uses the norm on the base: only one occupied section
+is needed and the length of the fibre at $o$ is $m$.
+The endpoint inequality in
+Proposition~\ref{prop:odd-rm-endpoint-test} thus uses
+a tail slope greater than $m v_2(a(o))/\theta$ after
+this ball has been fixed. Such slopes are available
+on the same ball by
+Proposition~\ref{prop:odd-rm-graph-coefficients}.
+
+The hypotheses of
+Proposition~\ref{prop:odd-rm-occupied-terminal}
+now hold for the Betti graph. In particular the joint
+character on the section acts on its actual weight-two
+graph cohomology. A coherent character alone would not
+verify this condition. Its conclusion gives the joint
+character in bounded-slope old distribution cohomology.
+For every finite list it also gives true old regular
+characters approaching the specified readings and with
+complete $V$-value tending to $a(o)\ne0$. Enumerate the
+fixed good coefficient tests, include all the dyadic
+ones in each list, and at step $j$ require error at
+most $2^{-j}$ on the first $j$ tests after undoing
+their fixed scalings. Select from the resulting sequence
+a weight above all prior weights and congruent to two
+modulo $2^j$, also requiring the error on $V$ to be at
+most $2^{-j}$. The original lift has only one possible
+geometric value for every reading. This yields a single
+sequence for all places and a uniform bound for the
+slopes of the rational move since its limiting value
+is nonzero.
+
+\smallskip
+\noindent\emph{The regular constituents.}
+Discard a finite initial segment so that the $V$-value
+never vanishes. At strict augmentation
+$C_+=2^q$ on the surviving untwisted hyperspecial
+summand by Proposition~\ref{prop:odd-rm-graph-coefficients}.
+At each fixed high weight the middle operator kills the
+old boundary. Indeed its approximants annihilate all
+specified boundary cohomology modulo arbitrarily high
+powers of two by
+Proposition~\ref{prop:odd-rm-full-finite-middle}, with
+this fixed level and lattice among the finite tests.
+On the finite cellular complex the integral cohomology
+modulo $2^n$ injects into cohomology with reduced
+coefficients by the coefficient exact sequence.
+Hence the limiting action on the finitely generated
+integral group is zero. The approached character with
+nonzero $x$ is therefore in the interior. The
+characteristic-zero discrete realization and the good
+attachments proved in
+Proposition~\ref{prop:odd-rm-donor-galois} apply at this
+regular algebraic weight with trivial unitary centre.
+The central sum forces this centre and the nonzero Gram
+factor excludes every proper parameter: in a basis
+adapted to a proper invariant subspace all the matrices
+are block triangular and their linear span has dimension
+less than sixteen. The trace Gram determinant would
+vanish. Thus the parameter is simple generic with
+cuspidal degree-four transfer.
+
+At every real place its two discrete-series parameters
+of distinct positive weights are those of the regular
+scalar infinitesimal character, by the archimedean
+argument in the same proposition. Keep all the finite
+members and choose the holomorphic discrete series at
+each real place. The centralizer of the simple spin
+parameter is scalar, so the component group in
+\cite[Theorem~7.4.1]{GeeTaibi19} is trivial. The
+similitude and central character are unchanged. This
+multiplicity formula for the simple generic parameter
+places the chosen tensor in the discrete spectrum, and
+the cuspidal simple transfer gives cuspidality as in
+Theorem~\ref{ws:native-return}. The finite eigenvectors
+therefore have exactly the old good and unpowered
+dyadic readings already obtained. This proves all three
+assertions.
+\end{proof}
+
+The distribution character and the holomorphic regular
+sequence describe separate outputs. In particular the
+weight-two distribution assertion does not by itself
+put that character in proper coherent cohomology.

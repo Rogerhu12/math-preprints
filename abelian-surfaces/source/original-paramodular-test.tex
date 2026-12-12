@@ -1,0 +1,365 @@
+\section{A finite Jacobi criterion at a fixed paramodular level}
+\label{sec:asmp-original-paramodular-test}
+
+Let \(A/\mathbf Q\) be an abelian surface and let \(N\geq1\). Choose
+a finite set \(S\) of rational primes containing the divisors of \(N\)
+and the primes of bad reduction of \(A\). At \(p\notin S\) write
+\[
+ P_p(A,X)=1-a_pX+b_pX^2-pa_pX^3+p^2X^4 .
+\]
+This is \(\det(1-X\operatorname{Frob}^{\rm geom}_p\mid H^1_{\rm
+\acute et}(A_{\overline{\mathbf Q}},\mathbf Q_\ell))\) for \(\ell\ne p\).
+The coefficients \(a_p,b_p\) are integers; the reciprocal pairing of
+the four Frobenius eigenvalues is induced by a polarization. The
+polarization degree need not be prime to \(\ell\): its pairing is
+perfect on rational Tate modules.
+
+Use the degree-two paramodular group \(K(N)\) in the coordinates of
+H.~Aoki, T.~Ibukiyama and C.~Poor, \emph{Formal series of Jacobi
+forms}, arXiv:2412.18746v1, Theorem~9.6 and Corollary~1.2
+(\url{https://doi.org/10.1515/crelle-2026-0022}).
+Put
+\[
+ t(n,r,m)=\begin{pmatrix}n&r/2\\r/2&Nm\end{pmatrix},\qquad
+ {\cal X}_N=\{t(n,r,m)>0:n,m\in\mathbf Z_{>0},\ r\in\mathbf Z\}.
+\]
+A tuple of Jacobi cusp forms \(\phi_m\in J^{\rm cusp}_{2,Nm}\)
+defines the coefficient function \(c(t(n,r,m))=c(n,r;\phi_m)\),
+where the latter is the coefficient of \(e^{2\pi i(n\tau+rz)}\).
+Declare \(c(t)=0\) for positive definite rational symmetric \(t\)
+outside \({\cal X}_N\). No coefficient at a missing positive index
+in a truncated tuple is declared zero. Take \(\phi_0=0\). Fix
+\(\epsilon\in\{1,-1\}\). The weight-two Fricke relation is
+\begin{equation}\label{eq:asmp-jacobi-fricke}
+ c(n,r;\phi_m)=\epsilon\,c(m,-r;\phi_n)
+ \qquad (m,n\geq1,\ r\in\mathbf Z).
+\end{equation}
+Indeed, for \(F_N=N^{-1/2}\left(\begin{smallmatrix}0&1\\-N&0
+\end{smallmatrix}\right)\) the map \(t\mapsto F_NtF_N^{\,t}\)
+interchanges \(n,m\) and changes \(r\) to \(-r\). Equation~(1)
+of Aoki--Ibukiyama--Poor uses \(r\) on both sides and a factor
+\((-1)^k\) on the right. The two expressions agree by Jacobi parity
+\(c(n,-r;\phi)=(-1)^k c(n,r;\phi)\). Coefficients with \(r^2\geq4Nmn\) vanish
+by the Jacobi cusp condition.
+
+Here are coefficient formulas for the two good Hecke operators.
+Use the published version of A.~Brumer, A.~Pacetti, C.~Poor,
+G.~Tornar\'ia, J.~Voight and D.~S.~Yuen, \emph{On the paramodularity
+of typical abelian surfaces}, Algebra Number Theory \textbf{13}
+(2019), 1145--1195, equations (4.2.3), (4.2.8), (4.2.12) and
+(4.2.15)--(4.2.18). The coset lists in this version are on
+pp.~1166--1167. Write \(t[U]=U^ttU\) and \(e(x)=\exp(2\pi i x)\).
+For \(p\notin S\) let
+\[
+ g_1=\operatorname{diag}(1,1,p,p),\qquad
+ g_2=\operatorname{diag}(1,p,p^2,p),\qquad s_1=p,\quad s_2=p^2 .
+\]
+For \(i=1,2\), use the representatives of
+\(K(N)\backslash K(N)g_iK(N)\) in the published equations
+(4.2.8) and (4.2.12), respectively. Write this finite list as
+\({\cal R}_i\). Every representative is of the shape
+\(h=\left(\begin{smallmatrix}A_h&B_h\\0&D_h\end{smallmatrix}\right)\)
+and has similitude \(s_i\). Fix the residue parameters in these lists
+once. When selecting integral representatives modulo a power of \(p\),
+one can preserve their prescribed \(p\)-adic cosets and arrange their
+off-diagonal parameters to vanish modulo \(N\) by the Chinese
+remainder theorem: coset membership is open at \(p\), and \(p\nmid N\).
+The two lists have respective lengths
+\((p+1)(p^2+1)\) and \(p(p+1)(p^2+1)\), by (4.2.14).
+For \(t\in{\cal X}_N\) set
+\[
+ X_{i,h}(t)=s_i^{-1}D_h tD_h^t,\qquad
+ u_{i,h}(t)=\frac{s_i}{(\det D_h)^2}
+           e\bigl(\operatorname{tr}( X_{i,h}(t)B_hD_h^{-1})\bigr).
+\]
+Define two operators on the coefficient array by
+\begin{align}
+ (H_pc)(t)&=\sum_{h\in{\cal R}_1}u_{1,h}(t)c(X_{1,h}(t)),
+ \label{eq:asmp-jacobi-tp}\\
+ (L_pc)(t)&=\sum_{h\in{\cal R}_2}u_{2,h}(t)c(X_{2,h}(t)).
+ \label{eq:asmp-jacobi-lp}
+\end{align}
+These are finite formulas on an array before it is known to be a
+modular form. In the first formula on a form the coset
+decomposition (4.2.8) gives
+\[
+ a(pt)+\sum_{j\bmod p}a\left(p^{-1}t\left[
+ \begin{smallmatrix}1&0\\j&p\end{smallmatrix}\right]\right)
+ +a\left(p^{-1}t\left[\begin{smallmatrix}p&0\\0&1\end{smallmatrix}\right]\right)
+ +p\,a(t/p),
+\]
+where \(a\) denotes its Fourier coefficient function.
+Here the parameter \(j\) occurs in the lower left of the
+matrix inside the brackets. This placement agrees with
+Poor--Schmidt--Yuen, (17) below, and corrects the transpose
+in the printed formula (4.2.9) of Brumer et al.
+
+To verify both formulas, the classical normalization in weight \(k\)
+on a coset representative \(h\) is
+\(s_i^{2k-3}\det(D_h)^{-k}f((A_hZ+B_h)D_h^{-1})\).
+This is the classical slash written explicitly after (17) of
+C.~Poor, R.~Schmidt and D.~S.~Yuen, \emph{Paramodular forms of
+level 16 and supercuspidal representations}, \S3.2. The similitude
+identity \(A_h^tD_h=s_i I_2\) gives
+\[
+ (A_hZ+B_h)D_h^{-1}
+    =s_iD_h^{-t}ZD_h^{-1}+B_hD_h^{-1}.
+\]
+The term with frequency \(X\) therefore contributes to the
+frequency \(s_iD_h^{-1}XD_h^{-t}\) with phase
+\(e(\operatorname{tr}(XB_hD_h^{-1}))\). For a specified output
+frequency \(t\) the unique possible input is \(X_{i,h}(t)\).
+The weight-two scalar is \(s_i(\det D_h)^{-2}\). Summing over
+the cosets proves the formulas on holomorphic forms; the uniqueness
+of the input proves finite dependence for arbitrary arrays as well.
+The identities of coefficients can be read on a common
+finite-index lattice of translations for all the terms, since
+each of the finitely many changes of frequency is rational.
+A positive definite \(t\) gives positive definite inputs.
+An input in \({\cal X}_N\) uses exactly one Jacobi form,
+and other inputs contribute zero.
+
+For clarity, in (4.2.8) the four families have sizes
+\(1,p,p^2,p^3\). The first has \(D=I_2\) and gives \(p\,a(t/p)\).
+The second has \(D=\operatorname{diag}(p,1)\), with \(B_{11}=i\)
+the only possibly nonzero entry of \(B\). Its phase exponent is
+\(i n\), and summing its \(p\) copies cancels the factor \(1/p\).
+In the third family
+\[
+ D=\begin{pmatrix}1&-i\\0&p\end{pmatrix},\qquad
+ B=\begin{pmatrix}0&0\\0&b\end{pmatrix}.
+\]
+Then \(X=p^{-1}t[D^t]\) has lower right entry \(pNm\), so the
+phase exponent is \(bNm\). Summing over \(b\) again cancels
+\(1/p\), and \(j=-i\) gives the asserted lower left entry.
+Finally \(D=pI_2\) gives \(X=pt\). The exponent
+\(\operatorname{tr}(tB)\) is integral for every integral
+symmetric \(B\), and the \(p^3\) terms cancel \(p^{-3}\).
+These computations use only the frequency convention fixed
+above.
+
+The two required scalar equations at \(t\) are
+\begin{equation}\label{eq:asmp-jacobi-good}
+ (H_pc)(t)=a_p c(t),\qquad
+ p(L_pc)(t)+(p+p^{-1})c(t)=b_pc(t).
+\end{equation}
+In fact Brumer et al., (4.2.15)--(4.2.18), identify the second
+spin coefficient in weight \(k\) as
+\(p\,a_{1,p^2}+p^{2k-5}(1+p^2)\), where \(a_{1,p^2}\)
+is the eigenvalue of \(T_1(p^2)\). At \(k=2\) this gives the
+second row in \eqref{eq:asmp-jacobi-good} and the reciprocal
+cubic and quartic terms are \(-p a_pX^3+p^2X^4\).
+
+For \(d\geq1\), let \(V_d\) be the following complex vector space.
+In \(\prod_{m=1}^{d}J^{\rm cusp}_{2,Nm}\), impose
+\eqref{eq:asmp-jacobi-fricke} for \(m,n\leq d\). Also impose
+\eqref{eq:asmp-jacobi-good} for \(p\leq d\), \(p\notin S\) and
+\(t=t(n,r,m)\in{\cal X}_N\) with \(n,m\leq d\), whenever all the
+valid coefficient indices needed for that equation have third
+coordinate at most \(d\). The two rows may be included separately.
+For fixed \(d\), the bound \(r^2<4Nmn\) leaves only finitely many
+\(r\)'s at each such pair. The spaces of Jacobi cusp forms have
+finite dimension. Thus \(V_d\) is specified by finitely many linear
+conditions on a finite-dimensional space. Restriction to the first
+\(d\) terms maps \(V_{d+1}\) into \(V_d\); as \(d\) increases, every
+row at every \(p\notin S\) is eventually imposed.
+
+\begin{theorem}\label{thm:asmp-finite-jacobi}
+For fixed \(A,N,S,\epsilon\), the following are equivalent.
+\begin{enumerate}
+\item There is a nonzero
+\(f\in S_2(K(N))^\epsilon\) that is an eigenform for the good
+Hecke operators outside \(S\), with arithmetic spin Euler
+polynomial \(P_p(A,X)\) for every \(p\notin S\).
+\item The spaces \(V_d\) are nonzero for arbitrarily large \(d\).
+\end{enumerate}
+One can replace fixed \(N,\epsilon\) in the second condition by
+choices from a fixed finite list, provided the same finite \(S\)
+is used. Then the first condition holds for a pair in that list.
+\end{theorem}
+
+\begin{proof}
+The Fourier--Jacobi coefficients of a form in the first condition
+belong to the specified Jacobi cusp spaces by Aoki--Ibukiyama--Poor,
+Lemma~3.2. They satisfy the Fricke identities and all the Hecke rows
+by the coefficient formulas. Every truncation containing a nonzero
+coefficient is therefore nonzero.
+
+For the converse put \(d_0=\lceil N/3\rceil\). The proof of
+Corollary~1.2 of Aoki--Ibukiyama--Poor, following their Lemma~9.7,
+shows that in weight \(k\) the projection of the full Fricke
+truncations from \(d+1\) to \(d\) is injective for \(d\geq Nk/6\).
+Here that assertion includes both Fricke signs and \(k=2\).
+Their truncations allow a term of index zero and all holomorphic
+Jacobi forms. Setting the index-zero term to zero and taking the
+cuspidal subspaces embeds the present Fricke truncations in theirs:
+at \(m=0\) or \(n=0\) the extra relations have both sides zero.
+The restrictions \(V_{d+1}\to V_d\) are consequently injective
+for \(d\geq d_0\).
+
+Identify each such \(V_d\) with its image in \(V_{d_0}\). These
+images form a decreasing sequence. Nonvanishing at an unbounded
+set of depths makes every image nonzero. Their dimensions attain
+a minimum, after which all the images are the same nonzero subspace.
+A nonzero vector in this stable image has a unique preimage at each
+depth \(d\geq d_0\), and uniqueness gives compatibility. Its
+components \(\phi_m\) satisfy every Fricke identity and every good
+Hecke row by eventual inclusion. Theorem~9.6 of Aoki--Ibukiyama--Poor
+gives a unique nonzero weight-two paramodular cusp form of Fricke
+sign \(\epsilon\) having these coefficients. By
+\eqref{eq:asmp-jacobi-tp}--\eqref{eq:asmp-jacobi-good}, the
+differences between its two Hecke translates and the prescribed
+scalar multiples have all Fourier coefficients zero. Uniqueness
+of the Fourier expansion gives the eigenvalue equations and then
+(4.2.18) gives the asserted Euler polynomial. For a finite list,
+some pair occurs for unbounded \(d\), so the fixed-pair result
+applies.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-jacobi-congruences}
+For each \(d\) the rows defining \(V_d\) have a matrix over a number
+field, in bases of the indicated characteristic-zero Jacobi spaces.
+After clearing denominators, \(V_d\ne0\) is equivalent to nonzero
+kernel in reductions of that matrix at infinitely many prime ideals.
+It is also equivalent to the existence, at a fixed prime ideal,
+of primitive solutions modulo arbitrarily large powers of that ideal.
+The number field, matrices and primes in these descriptions may be
+chosen separately for each \(d\).
+\end{corollary}
+
+A rational basis for the Jacobi cusp space puts the equations at a
+fixed depth over a number field. After clearing denominators, a
+nonzero maximal minor obstructs both kinds of congruence tests. A
+vector in a characteristic-zero kernel can instead be scaled to give
+primitive reductions.
+
+\begin{proof}
+For fixed index \(I>0\) and weight two, the monomials of the
+appropriate bidegree in \(E_4,E_6,\phi_{-2,1},\phi_{0,1}\) give a
+finite basis of the weak Jacobi space. This follows from
+M.~Eichler and D.~Zagier, \emph{The Theory of Jacobi Forms},
+Theorem~9.4; for the rational Fourier coefficients of these Jacobi
+generators see V.~Gritsenko and H.~Wang, \emph{Graded rings of
+integral Jacobi forms}, equations (2.1)--(2.2). The cusp space is
+cut out by the vanishing of every coefficient with
+\(4In-r^2\leq0\). These are rational linear conditions in this
+basis. Their linear span in the rational dual of the finite
+monomial space is generated by finitely many of the conditions.
+Gaussian elimination therefore gives a basis of the cusp space
+with rational Fourier coefficients. At a fixed depth the factors
+\(e(\operatorname{tr}(XB_hD_h^{-1}))\) that occur are finitely many
+roots of unity. The other row entries are rational. Thus a number
+field \(E_d\) suffices for the full matrix, and one common nonzero
+integer clears its denominators.
+
+Let \(b\) be the number of columns of the resulting integral matrix
+\(M\). If \(b=0\), all three nonvanishing tests fail. For \(b>0\),
+full column rank gives a nonzero \(b\)-row minor \(\Delta\).
+At primes not dividing \(\Delta\) the reduction remains injective.
+For a prime ideal \(\lambda\), write \(v=v_\lambda(\Delta)\).
+Applying the adjugate of that minor to a solution modulo
+\(\lambda^s\) forces every coordinate to be divisible locally by
+\(\lambda^{s-v}\) for \(s>v\), contrary to primitivity. If the
+column rank is smaller than \(b\), take a nonzero kernel vector
+over \(E_d\). Clearing its denominators gives a vector with nonzero
+reduction at all but finitely many primes; scaling over the discrete
+valuation ring at a chosen prime gives an exact integral solution
+with at least one unit coordinate. Its reductions work at every
+precision. Thus the tests use the reduction of the specified
+characteristic-zero Jacobi matrix and require precisely the claimed
+nonvanishing.
+\end{proof}
+
+For \(\operatorname{End}_{\overline{\mathbf Q}}A=\mathbf Z\),
+either condition of Theorem~\ref{thm:asmp-finite-jacobi} supplies
+a source over \(\mathbf Q\). To identify its type, take a nonzero
+simultaneous eigenvector also at the finitely many primes \(p\in S\) with \(p\nmid N\), in the space with the specified
+eigenvalues outside \(S\). The unramified operators preserve this
+space and commute. A commuting family of complex linear maps on
+a nonzero finite-dimensional space has a common eigenvector:
+restrict to a proper eigenspace of a nonscalar map and induct on
+dimension, stopping if all maps are scalar. At one \(p\notin S\)
+the reciprocal roots have absolute value \(p^{1/2}\) by the Weil
+bounds. Brumer et al., Proposition~4.3.2, applied with \(k=2\),
+gives type (G), and their \S4.3 identifies the associated cuspidal
+representation. For this fixed general-type
+source, A.~Weiss, \emph{On the images of Galois representations
+attached to low weight Siegel modular forms}, Theorem~3.3(i),(ii),
+supplies semisimple realizations at every coefficient prime. In
+the weight-two convention of Section~\ref{sec:general-type-comparison}
+the arithmetic Frobenius trace on Weiss's representation is the
+eigenvalue \(a_p\); dualizing gives this same trace at geometric
+Frobenius. The integer \(a_p\) is fixed by every coefficient
+embedding. Chebotarev and Brauer--Nesbitt identify the resulting
+semisimple representation with \(H^1_{\rm\acute et}(A)\) for
+each \(\ell\), since their traces agree outside \(S\cup\{\ell\}\)
+and the latter is semisimple by Faltings. Lemma
+\ref{lem:general-type-local-monodromy} then supplies the finite-place
+comparisons including the monodromy operator. More precisely, for
+a fixed finite place \(q\) take \(\ell\ne q\). Weiss's
+Theorem~3.3(iv) supplies the semisimplified Weil comparison there.
+The geometric Weil--Deligne representation of the abelian variety is
+pure; the general-type local packet is generic. These are exactly the
+two inputs to the monodromy argument of Boxer--Calegari--Gee--Pilloni,
+Remark~1.8.20, using their equation (1.8.21) and Gan--Takeda's main
+theorem (vii), as proved in Lemma~\ref{lem:general-type-local-monodromy}.
+Their Theorem~1.8.17 itself requires ordinarity at the coefficient
+prime. Here Weiss provides the comparison before the monodromy
+argument, so no ordinary prime is required.
+
+\begin{corollary}\label{cor:asmp-conductor-jacobi}
+Suppose \(\operatorname{End}_{\overline{\mathbf Q}} A=\mathbf Z\)
+and write \(N_A\) for its conductor. A holomorphic general-type source
+over \(\mathbf Q\) of scalar weight two with the central character
+and full finite-place parameter comparisons of
+Section~\ref{sec:general-type-comparison} exists if and only if
+at level \(N_A\), for at least one of the two Fricke signs, the
+corresponding \(V_d\) are nonzero for unbounded \(d\).
+\end{corollary}
+
+\begin{proof}
+The preceding implication, applied with \(N=N_A\), proves sufficiency.
+For necessity, use the unitary normalization of the general-type
+packet. Its central character is then trivial: the weight-two
+algebraic convention has central character \(|\cdot|^2\), and
+unitarizing removes this norm factor. The two normalizations agree
+on paramodular subgroups where the similitude is a unit.
+For each prime \(q\), Boxer--Calegari--Gee--Pilloni,
+\emph{Modularity theorems for abelian surfaces}, Proposition~7.5.1
+(1)--(3), gives a unique generic member of the local packet, whose
+newvector space is one-dimensional and whose paramodular exponent
+is the conductor of its local parameter. The full finite-place
+comparison identifies this exponent with the exponent of \(q\) in
+\(N_A\): an unramified norm twist does not alter the inertia action
+or the kernel of monodromy in the conductor formula. This uses
+parts (1)--(3) of the proposition, which apply to general type in
+weight two. At almost every \(q\) the newvector is spherical.
+
+Keep the original holomorphic archimedean member and select these
+generic members at all finite places. Stability of a general-type
+packet, in \S1.8.22 of the same paper, places this restricted tensor
+product in the cuspidal spectrum with multiplicity one. The product
+of its local newlines and the scalar holomorphic lowest-weight
+line gives a nonzero classical cusp form of paramodular level
+\(N_A\). This is the adelic-to-classical construction detailed in the
+proof of Lemma~10.3.1 of Boxer--Calegari--Gee--Pilloni,
+\emph{Abelian surfaces over totally real fields are potentially
+modular}, after the packet with the matching parameters has been
+obtained. The Fricke normalizer preserves this line, since it
+normalizes the level group and preserves the scalar weight.
+Its square acts as the identity in \(S_2(K(N_A))\); hence the line
+has one of the two signs. The good Hecke parameters are unchanged,
+so Theorem~\ref{thm:asmp-finite-jacobi} proves necessity.
+\end{proof}
+
+For a prescribed pair \(N,\epsilon\) the equivalence in
+Theorem~\ref{thm:asmp-finite-jacobi} concerns forms at that level
+and sign. At the conductor the converse just proved may use a
+different member of the global packet at a bad place, and supplies
+the sign of its newline. It imposes no requirement that the original
+representation have a paramodular vector at a prescribed bad
+place, or that both signs work. An arbitrary surface of type A
+still requires a proof of arithmetic nonvanishing in the spaces at
+unbounded depth. Neither the linear algebra nor the passage from
+formal Jacobi forms to classical forms establishes that assertion.
+

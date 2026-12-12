@@ -1,0 +1,377 @@
+\section{The geometric operators on the arithmetic Iwahori jets}
+\label{dij:section}
+
+Use the ordinary cohomological window of Theorem~\ref{dib:window}
+and the local continuous arithmetic action of Theorem~\ref{dia:action}.
+Work over the finite definition field $L$ splitting the labelled flag.
+Write $E$ for the coefficient field, $C=\widehat{\overline L}$,
+$L_\infty=L(\mu_{2^\infty})$, and
+$C_*=(\varprojlim_s\prod_{\mathcal U}\mathcal O_C/2^s)[1/2]$.
+The scalar action on $C_*$ is coordinatewise. Take the unshifted
+Borel column at its prescribed compact phase, all positive odd
+markings, the all-plus graph and the original finite cuts. For a
+finite Borel weight thickening $B$ and the graph quotient
+$Z_b=E[z]/(z)^b$ denote its actual middle cohomology by $M_{B,b}$.
+The coefficients and the chart algebra may be extended together to
+a finite splitting field.
+
+\begin{theorem}\label{dij:jets}
+On $C_*\otimes_E M_{B,b}$ there are canonical commuting labelled
+endomorphisms $\Theta_\tau$ compatible with the coefficient maps.
+At each label they satisfy the quartic with the four right-flag roots
+$h_{\tau,j}$ of Proposition~\ref{dia:deep}, evaluated in $B$.
+Writing $S$ for the actual arithmetic Sen endomorphism after scalar
+extension, they satisfy
+\[
+ [S,\Theta_\tau]=0,\qquad
+ \left(S-\sum_\tau\Theta_\tau\right)^b=0 .
+\]
+At $b=1$ they are the original horizontal endomorphisms on the
+whole old weight thickening. At a deep algebraic weight the
+comparison is that of
+Proposition~\ref{prop:deep-borel-arithmetic-sen-face}, including
+its action on the entire graph quotient. On the fixed column
+weights of the compact resolution the augmentation to the old
+geometric support diagram carries its canonical finite-line inclusion,
+top exterior projection and first-face maps with their given signs.
+The construction admits derived change to finite coefficient modules;
+on the finite free middle window this is ordinary scalar change.
+In the arithmetic comparison the pairing of the two radius
+models on the finite nonzero factor is evaluation after taking
+the right character. Only the opposite-root variables require
+a radius transition invertible on this factor.
+\end{theorem}
+
+Marked arithmetic cochains and the period cochains of the flag
+admit a common comparison at each finite coefficient order. The
+right Lie action identifies the labelled operators on this
+diagram, while cyclotomic descent identifies their sum on its
+residue. The filtration by coefficient order bounds the power of
+the remaining difference.
+
+\begin{proof}
+Use three cochain diagrams. The first uses the actual marked usual
+arithmetic cochains with the locally analytic regular function
+coefficient and its right Lie character complex. The second uses
+the same full group functions with the structural period coefficient.
+For the third, on the product flag impose the left moving Siegel
+radical invariance on the germ coefficient before taking unreduced
+structural descent. In each case the deformed right character and
+its compact phase are the same. There are maps from the first and
+third diagrams to the second: constant functions into the period
+sheaf, and inclusion of the invariant germs into full group germs.
+The second map does not require a horizontal endomorphism on a full
+arithmetic cochain. First verify these maps on the finite diagrams,
+then use inverses.
+
+Take first a dyadic torsion precision, a finite compact marking
+and one function radius. Marked lifts give the left regular action
+on functions, with the commuting right action. Pairing a marked
+lift with evaluation of a function recovers the ordinary arithmetic
+coefficient. In the dual distribution description a transport is
+transposed with inverse translation and reversed span. Transposing
+back gives the original cohomological map on this same marked
+tower. In particular there is no complementary cohomological
+degree or duality twist in this pairing. The distinct
+compact-to-ordinary comparison, when used, is the map of the two
+support conditions in Proposition~\ref{prop:odd-rm-marked-primitives}.
+For an integral analytic ball modulo $2^s$ a sufficiently small
+translation subgroup acts trivially. Restriction to smaller balls
+factors at this precision through the finite span of finitely many
+monomials and their translates: after recentering, a term of
+output degree $j$ acquires a factor of norm at most $\rho^j$ for
+some $\rho<1$. Thus the finite local-system primitive map just
+cited defines the first comparison also on the function germs.
+The finite sums compare in both directions at successive radii,
+with composites the genuine restrictions. One takes the precision
+limit followed by the germ colimit. This construction permits the
+finite regular markings to be evaluated before either limit.
+
+To check the pairing on a finite nonzero return factor,
+first perform the right character operation on the
+arithmetic model. The two radius arguments involved here
+apply to different coordinates. On a regular marked cell
+use the Iwahori product of an opposite unipotent ball
+and a right Borel orbit, subdividing and retaining the finite
+cosets. At a fixed weight jet the inducing character is
+locally analytic with coefficients in a finite-dimensional
+Artin algebra. Multiplication by its inverse untwists the
+right character complex in the orbit variable, identifying
+it with analytic de Rham cochains there as at the start of
+Section~\ref{sec:old-borel-algebraic-control}. In coordinates
+this identification evaluates forms on the invariant frame;
+the brackets in the differential are exactly the bracket
+terms of the Lie complex. Integration from the centre in
+one normalized orbit variable divides its degree-$n$ term
+by $n+1$. On a strictly smaller ball the resulting factor
+is bounded by $(n+1)\rho^n$ for a fixed $\rho<1$, after
+recentering. Iterating in each variable gives the homotopy
+to evaluation in that variable in degree zero, with the
+usual exterior signs. Hence on germs the positive degrees
+are exact and degree zero is locally constant along the orbit.
+Taking the prescribed smooth compact invariants is exact:
+average a lift over its finite orbit in characteristic zero.
+This leaves functions of the opposite roots with the
+original compact character restored. The calculation uses
+only finite coefficient extensions and finite cell matrices
+at this order; the same formulas commute with every Artin
+reduction. It provides the opposite-root radius models on
+the arithmetic side, without asserting that a positive
+translation contracts a torus.
+
+Between two
+successive analytic stages write $j$ for restriction to smaller
+balls. A sufficiently high power of the strict translation in
+Theorem~\ref{dib:window} factors through a map $u$ in the reverse
+direction. Indeed all the opposite root coordinates contract,
+so on every chart the translated argument lies in one of the
+smaller balls even when the input varies on the larger ball.
+The compact character factors are analytic there after the
+fixed initial shrinking. The composites $uj$ and $ju$ are
+the same power at the two radii. On the chosen finite factor
+they are invertible, so $j$ has inverse $(uj)^{-1}u$ there.
+The transposed identities hold on the distribution rows.
+In particular the pairing used here requires no reflexivity
+of an infinite Banach space. On a chart, restriction after
+recentring is a norm limit of finite sums of coefficient
+functionals times monomials, with the degree-$n$ tail bounded
+by a constant times $\rho^n$. Its double transpose therefore
+has image in the original function space, which is complete
+in the coefficient norm. On the finite factor restriction
+is invertible, so evaluation identifies that factor with the
+dual of the transposed finite factor. These identities pass
+through the finite matrices of the cellular terms, as well as
+their fixed projector and coefficient maps.
+
+More precisely, use the same dyadic and odd marked torsors on the
+two sides of the primitive map. On their trivializations trace is
+the sum of the actual lifted sheets. Scalar inclusion commutes
+with these sums and their pullbacks on every common refinement.
+At every finite precision the finite-level primitive cone is killed
+in cohomology by the diagonal almost ideal
+$\mathfrak m_C$, for the ordinary support as well as the full
+boundary complex. Products in modules, filtered colimits and finite
+cones preserve almost acyclicity since $\mathfrak m_C^2=\mathfrak m_C$.
+The Milnor sequence for the precision limit gives the same assertion
+there. Inverting $2$ kills this error. The marked primitive map
+therefore survives formation of both graph Koszul complexes, the
+fixed finite Weyl projection and coefficient triangles, with the
+same Hecke spans. This is the integral calculation in
+Proposition~\ref{prop:odd-rm-marked-primitives}. The additional
+cyclotomic nerve and group germs are taken on the unreduced
+diagrams of Proposition~\ref{prop:scalar-two-geometric-face};
+for a fixed precision the former uses locally constant partitions,
+and the latter use restriction to subballs with the
+fixed-precision monomial bound above. If a cyclotomic
+coordinate is resolved by analytic functions, the same
+restriction bound applies there. Neither the torus nor a
+cyclotomic coordinate requires an inverse to restriction
+from the strict positive translation. The two-sided
+factorization by $u$ concerns only the opposite-root model
+of the arithmetic character factor. At the old level the resulting
+full group comparison is precisely
+Rodr\'iguez Camargo's primitive/locally analytic comparison
+\cite[Theorem~6.2.6, (6.7)--(6.8), and the models
+(6.12)--(6.13)]{senRCL}. Passing from the germ near the identity
+to functions on the actual compact uses its finitely many cosets
+at each radius and their translates. This preserves the right
+Lie action. Taking its finite character complex therefore
+preserves the comparison. The old finite spectral cut commutes
+with it because it is implemented by the same correspondence on
+all three models.
+
+For the second arrow apply the cyclotomic functor
+$\mathcal S$ of Section~\ref{sec:scalar-two-geometric-face} to the
+three diagrams. It uses left translation for descent and leaves
+right differentiation $\partial$ in $\log\epsilon$ as an
+endomorphism. On the third diagram put
+$D=\partial-\sum_\tau\Theta'_\tau$, where the prime denotes
+the horizontal action on the moving invariant germ. At the old
+level its exterior grade $i$ is the reduced term tensored with
+the smooth logarithmic forms of degree $i$ and twist $(-i)$.
+Here is the point of retaining all degrees. The left radical
+acts trivially on this coefficient, while right Lie cochains keep
+their exterior arguments. The left cohomology on a logarithmic
+chart is cup product with the coordinate classes of
+$\mathbf Z_2(1)^{3[F:\mathbf Q]}$. The action on their dual
+exterior power gives the twist $(-i)$. The right character
+differential, including its nilpotent $B$-part, commutes with
+this left calculation. The difference $D$ on that grade is
+therefore exactly $-i$ over the entire $B$. These are the exterior
+calculation, arithmetic normalization and degree-zero orbit-function
+map in Proposition~\ref{prop:scalar-two-geometric-face}. In
+particular the generalized zero part maps isomorphically to the
+reduced realization by the canonical augmentation; on it $D=0$.
+On the full Borel column the composite of its degree-zero inclusion
+with the inclusion in full group germs is the full locally analytic
+orbit-function comparison of Boxer--Calegari--Gee--Pilloni,
+Theorems~4.5.16(4) and~4.7.1 of the authors' version
+\cite{BCGP25}. The first of these is Theorem~4.5.20(4)
+in arXiv:2502.20645v1. Indeed on each group chart
+it takes a radical-invariant section to the same orbit function
+evaluated at the identity; applying the right character complex
+uses this very map. This identifies the map itself. For the
+supported vertices the natural derived augmentation, used on the
+same resolution of the extension, identifies the restricted maps
+of Proposition~\ref{prop:old-first-face-geometric-square}.
+
+At the marked stages use derived pullback to the period chart
+before taking the right Lie complex. On a group-action face the
+coefficient map is inverse action followed by pullback; the
+group law is exactly its compatibility on double faces.
+Traces act on the other marking and the finite fixed set of
+dyadic frame changes is the one in Proposition~\ref{mct:marked-transport}.
+For an added split germ variable take finite sums of its monomials
+after shrinking at each precision. The matching equivariant
+germ, its exterior projections, support cones and derived roofs
+are the constructions of
+Proposition~\ref{prop:old-first-face-geometric-square}.
+Consequently the arrows being compared already exist on the
+whole coefficient extension. This applies on unshifted Borel
+columns for all weight orders. The singular-vector differential
+of a compact resolution is used at its specified column weights.
+
+At the augmentation of the odd graph use the genuine marked
+coinvariant trace and positive Weyl sum. Their restriction--trace
+composite on the old term has scalar the spherical index (with
+bounded limit $8^q$ for $q$ odd auxiliary slots). Rescaling here
+is in characteristic zero. On every diagram and its morphisms
+this gives the same old summand, with all component labels.
+The graph operations are derived; in a regular marked row their
+monomial layers are copies of that augmentation tensored with
+the corresponding monomial space. On the integral torsor the
+regular sheaf is locally free over its deck group, giving the
+actual coefficient triangles, as in
+Proposition~\ref{prop:scalar-two-geometric-face}. Taking the
+strict cut uses a telescope on the diagram. The generalized
+zero part on the third diagram may likewise be computed as the
+fiber of the map to the $D$-telescope. On a Taylor quotient of
+order $b$, $\prod_{i=0}^{3[F:\mathbf Q]}(D+i)^b$ kills its
+cohomology and the factors are relatively prime over $E$. This
+fiber thus takes the generalized zero part exactly on the
+coefficient long exact sequences. The two comparison maps,
+and evaluation of the full orbit functions after scalar extension,
+are isomorphisms on every old monomial layer by the preceding
+calculations. Their cones stay zero by these triangles. Explicitly,
+writing $\mathcal P$ for the third diagram and $\mathcal A$ for
+the first after extension to structural scalars, this gives on
+the finite cut
+\[
+ C_*\otimes_{L_\infty}
+ H^j(\mathcal S\mathcal P)_{D\text{-gen }0}
+ \ \simeq\
+ C_*\otimes_{L_\infty} H^j(\mathcal S\mathcal A)
+ \ \xrightarrow{\ \mathrm{ev}\ }\ C_*\otimes_E H^j_{\rm arith}.
+\]
+The first isomorphism uses the common full structural target.
+The old finite-cut evaluation and its bounded constant-field
+descent are the calculation of
+Proposition~\ref{prop:scalar-two-geometric-face}. $D^b=0$ on
+this generalized part. Its exponent is independent of $B$ because
+the grade calculation concerned the entire weight thickening.
+The isomorphism proves spanning by the evaluated orbit functions
+at each joint order.
+
+To identify the labelled operators through this comparison,
+keep the marked moving frame and the exact compact central
+character. The single-label cocharacter is compensated by
+subtracting its local scalar half and adding $1/(2[F:\mathbf Q])$
+times the sum of all labelled scalars, as in
+Proposition~\ref{prop:common-multiplier-partial-sen}.
+The Weyl-center calculation there uses inverse translation on the
+right and hence the antipode in the Harish--Chandra character.
+It applies termwise to the left-invariant germ. For the deformation
+over $B$, compute the right central character by PBW projection
+on the induced highest-weight generator. The augmented, induced
+finite Chevalley--Eilenberg resolution is a free resolution over
+the enveloping algebra with coefficients in $B$: its filtered
+associated graded is the ordinary Koszul resolution for the Borel
+generators. A central element less its character is zero on the
+quotient and null-homotopic on this resolution by lifting through
+its free terms. The homotopy uses finite matrices of enveloping
+algebra operators; differentiating a germ with these matrices
+only requires shrinking its radius. It commutes with the left
+action. Thus the four-factor relation of that proposition applies
+on cohomology with these very coefficients. The right compact
+smooth character is taken by its exact projection. On the marked
+charts the partial maps are these same left maps, so the two
+comparisons transport their commuting quartics. At augmentation
+they give exactly the original labelled actions. At a deep weight
+the further morphism into this full germ is the matrix coefficient
+$\ell\mapsto(i\mapsto \ell(i v_\kappa))$ on each marked lift.
+Thus it is the same comparison, with the same outside character,
+as in Proposition~\ref{prop:deep-borel-arithmetic-sen-face}.
+
+Finally the evaluated right translations satisfy the orbit identity
+for each varying arithmetic element. In homogeneous cochains the
+simultaneous inner change of all the vertices is homotopic to the
+identity by the alternating prism inserting successively the old
+and changed vertex. Each insertion is an integral map, uniformly
+in the deck change, and acts independently of the graph marking.
+At a fixed cyclotomic analytic radius the translations at torsion
+precision depend on a finite quotient; thus after the product
+they are translation by the ultralimit. Right translation on the
+additional analytic variable is an analytic germ after shrinking,
+and differentiation on its coefficients commutes with evaluation.
+To check this last passage on cohomology, keep the new variable
+in the comparison diagrams. On a smaller rescaled ball its
+power series is a restricted sum of coefficient rows. The
+bounded lifting argument of
+Proposition~\ref{prop:scalar-two-geometric-face} takes cycles
+in one stage of an old comparison cone to primitives in one
+later stage, with norm at most a fixed multiple of the cycle
+norm. Apply this bound to each coefficient. The primitives
+still tend to zero, so the cone remains acyclic on the
+restricted sum. The finite coefficient triangles give the
+same conclusion at the specified weight and Taylor orders.
+The finite arithmetic target consequently receives convergent
+vector-valued series. Differentiation in a variable of radius
+$r$ has norm at most $r^{-1}$, so the evaluation identity
+for polynomial truncations passes to these series. This
+calculation concerns the actual orbit representatives, whose
+values span after scalar extension.
+The cyclotomic derivative comparison of
+Proposition~\ref{dce:derivative} therefore identifies $\partial$
+on these spanning evaluations with $S$, for the local action of
+Theorem~\ref{dia:action}. The geometric endomorphisms commute with
+$\partial$ before evaluation. The asserted commutations and the
+bound on their total follow on the whole finite module.
+
+For a finite-length module obtained by coefficient change use its
+finite free resolution over the regular original formal coordinate
+ring. Reductions of that resolution to powers of the maximal ideal
+recover the given module as a derived inverse limit. Its positive
+Tor systems are pro-zero by Artin--Rees applied to the images
+of its finite differentials. Indeed a boundary lying in a high
+power of a free term is the differential of an element in any
+prescribed lower power once the former is large enough. Finite
+sums, cones and the common comparison maps give the resulting
+derived tensor compatibility. Equivalently one can use the
+actual coefficient triangles for successive small extensions.
+On the shrinking of Theorem~\ref{dib:window} the middle term is
+finite free in its single degree, so its pullback has precisely
+the stated ordinary middle cohomology.
+\end{proof}
+
+\begin{corollary}\label{dij:total}
+On the common analytic ball of Theorem~\ref{dia:action}, after
+the shrink used there for the Sen matrix and on the chosen
+weight sheet, the following monic identity holds, also after
+specialization to any joint coefficient jet:
+\[
+                    \prod_{\mathbf i}
+                      \left(S-\sum_\tau h_{\tau,i_\tau}\right)=0 .
+\]
+\end{corollary}
+\begin{proof}
+At each determining deep weight Proposition~\ref{dia:deep}
+gives an actual Hodge--Tate comparison on the whole order-$b$
+Taylor coefficient and the displayed list of eigenvalues. Its
+Sen operator is semisimple there on the underlying geometric
+vector space. The displayed product, with no Taylor-dependent
+exponent, annihilates at every order $b$. Each coefficient in
+the Taylor expansion of the analytic matrix on the left vanishes
+at every such deep weight and is therefore identically zero by
+the determining grid of Proposition~\ref{dia:deep}. Separatedness
+of the Taylor expansion proves the identity on the analytic ball.
+\end{proof}

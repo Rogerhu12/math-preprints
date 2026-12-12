@@ -1,0 +1,444 @@
+\section{Integral geometric partial Frobenius}
+\label{gf:section}
+
+Let $F$ be totally real and let
+$G=\operatorname{Res}_{F/\mathbf Q}\operatorname{GSp}_4$.
+Let the odd rational prime $q\ne3$ split completely in $F$.
+Fix a geometric prime above $q$ and a geometric Frobenius lift.
+At $q$ fix the product of the hyperspecial stabilizers of the
+standard self-dual lattices. Vary sufficiently small compact open
+neat levels away from $q$. Write $X_K$ for the geometric generic fiber.
+Use finite $3$-primary local systems obtained by descent from a
+finite level marking in this tower. In particular the cover
+trivializing the coefficients also has level $K_q$ at $q$.
+Equivalently, a finite coefficient module is trivialized by
+such a cover and its descent datum is the action
+of the effective deck group. The marking cover is defined over
+the reflex field $\mathbf Q$. The coefficients carry the arithmetic
+descent from that cover, so their geometric Frobenius action is
+specified. This includes reductions of the
+standard algebraic local systems used in Section~\ref{ct:section}.
+
+Call a level $K$ suitable if $\Delta_0(K)$ in
+\cite[A3.9]{ctNek} is trivial and the moduli problems in A3.5 are
+schemes. By A3.10 such levels are cofinal among the away-$q$
+levels. The next lemma specifies
+ the moduli interpretation needed before applying
+comparison at such a level. In the notation of A3.5--A3.7
+write $M_{\alpha,K^q}$ for a marked covering scheme, $\alpha$
+for its ideal label and $\Delta$ for the effective action of
+totally positive units modulo squares of the scalar units
+in the level. Use the groups
+\[
+ U_F=(\widehat{\mathcal O}_F^{(q)})^\times,\qquad
+ U_0=(\widehat{\mathbf Z}^{(q)})^\times,\qquad J=K^q .
+\]
+Let $G^*\subset G$ be the group with common multiplier, and
+let $t_b$ scale one Lagrangian block by $\alpha b$ away from $q$.
+
+\begin{lemma}\label{gf:pieces}
+At a suitable level each covering scheme maps to its
+quotient by $\Delta$ as a finite \'etale torsor. Before this quotient,
+$M_{\alpha,K^q}$ is the disjoint union over
+$b\in U_F/(U_0\nu(J))$ of open and closed PEL models
+for the trace form with common multiplier, hyperspecial
+level at $q$ and level
+$J_b=t_b J t_b^{-1}\cap G^*(\mathbf A_f^{(q)})$
+away from $q$, using fixed representatives $b$.
+In particular there is an integral comparison between
+geometric generic and special fibers for constant
+$\mathbf Z/3^m$ coefficients on the full quotient.
+It is natural for changes of marking and compatible with
+the map from compactly supported to ordinary cohomology.
+\end{lemma}
+
+\begin{proof}
+The integral model is the disjoint union of the quotients
+$M_{\alpha,K^q}/\Delta$ of A3.5--A3.7. The group $\Delta$ acts freely
+on the geometric connected components of the generic fiber.
+It acts freely on the geometric special fiber as well. Indeed,
+one can extend the local field to split the finitely many generic
+components. The flat smooth model remains regular. Its irreducible
+components are disjoint, meet the generic fiber, and are the
+closures of its generic components. An element moving each generic
+component therefore fixes no special point.
+The map onto the quotient by the finite constant group is a
+finite \'etale torsor.
+
+For the integral comparison on the covering moduli space,
+write the prime-to-$q$ level pair as $(\eta,u)$, with
+$u\in(\widehat{\mathcal O}_F^{(q)})^\times$ and
+\[
+ \langle\eta x,\eta y\rangle_\lambda
+                 =\operatorname{Tr}_{F/\mathbf Q}
+                             (\alpha u\langle x,y\rangle_F).
+\]
+This formula uses coordinates in the prime-to-$q$ Tate line.
+Choose a generator $e$ of that line at a geometric point.
+It extends over the strict henselization since all the
+prime-to-$q$ roots of unity form finite \'etale systems there.
+Intrinsically the multiplier in the formula is $eu$. Replacing
+$e$ by $ea$ with $a\in U_0$ replaces $u$ by $a^{-1}u$.
+An element $k\in J$ replaces $(\eta,u)$ by
+$(\eta k,u\nu(k))$. Compactness implies $\nu(J)\subset U_F$,
+since the valuation maps have discrete torsion-free target.
+Consequently the label
+\[
+                    [u]\in U_F/(U_0\nu(J))
+\]
+is well defined over the arithmetic base. Indeed Galois transport
+of $e$ changes it by an element of $U_0$. This finite quotient
+indexes open and closed pieces, since the label is locally
+constant on the marking torsor and invariant under descent.
+Each piece may contain several geometric connected components:
+the quotient for geometric components in \cite[A3.9]{ctNek}
+is $U_F/\nu(J)$ before dividing by the global units.
+
+For a representative $b$ of a label, choose the marking in its
+$J$-orbit so that $u=bu_0$ with $u_0\in U_0$. Write $z=eu_0$.
+Choose $t_b$ of multiplier $\alpha b$ by scaling one Lagrangian
+block of the prime-to-$q$ symplectic space. Then
+$\theta=\eta t_b^{-1}$ has pairing $z$ times the trace of the
+standard alternating form. Its level is
+\[
+       J_b=t_bJt_b^{-1}\cap G^*(\mathbf A_f^{(q)}),\qquad
+       G^*=\{g\in G:\nu(g)\in\mathbf G_m\}.
+\]
+Indeed two choices of the normalized marking differ by a $k\in J$
+with $\nu(k)\in U_0$, equivalently by $t_b k t_b^{-1}\in J_b$
+on the new marking. Conversely a common-multiplier marking
+$(\theta,z)$ returns $(\theta t_b,bz)$ in intrinsic coordinates.
+If only the prime-to-$q$ rational polarization class is given,
+first choose a representative. For its rational adelic pairing
+multiplier $v$ in Tate coordinates, replace the polarization by
+its multiple by
+\[
+                      \prod_{\ell\ne q}\ell^{-\operatorname{ord}_\ell(v)}.
+\]
+This positive rational $q$-unit is the unique scalar making all
+the away-$q$ valuations zero. Changing the representative by a
+positive rational $q$-unit changes the scalar by its inverse.
+Changing $e$ leaves the valuations unchanged. The resulting
+multiplier in the Tate line is the generator $z$. Both inverse
+maps preserve the abelian scheme up to prime-to-$q$ isogeny,
+the endomorphisms, and the isomorphisms respecting the data.
+They commute with Galois transport since the map on generators
+is $bz\leftrightarrow z$ and $b,t_b$ are fixed adelic scalars
+and matrices. Thus the identification descends from the strict
+henselization.
+
+Here are the integral data for the common-multiplier PEL model.
+The order is $\mathcal O_F$ with identity involution, and the
+determinant condition of A3.5 specifies Lie rank two at every
+embedding. At $q$ the trace pairing on the fixed lattice is
+perfect since $q$ splits completely. Away from $q$ take a
+$J$-stable $\mathcal O_F$-lattice $L$ and use $t_bL$ for $J_b$.
+Such an $L$ is obtained by summing the finitely many translates
+of a fixed lattice under the compact group $J$. Together with
+the lattice at $q$ this gives the completion of a global lattice
+by intersection with $F^4$. A positive integer prime to $q$
+clears the denominators of the trace form on that lattice.
+Scale the form and the polarization by this same integer.
+
+For precision, to use actual abelian schemes choose the
+representative whose prime-to-$q$ Tate lattice is
+$\theta(t_b L)$. This lattice is invariant under monodromy by
+the level condition. To obtain it, multiply the lattice by the
+inverse of a positive integer prime to $q$ so that it contains
+the original Tate lattice. Their quotient is a finite subgroup
+of prime-to-$q$ torsion, defined over the base by the invariance.
+Quotient the abelian scheme by that subgroup and use the inverse
+scaling in the rational identification. This gives the prescribed
+lattice. Any prime-to-$q$ quasi-homomorphism preserving the
+lattices is integral: after clearing a denominator $n$ prime to
+$q$, the resulting homomorphism kills the full $n$-torsion,
+as is seen on the Tate lattices modulo $n$. It therefore factors
+through multiplication by $n$. This argument applies to the
+order action, the scaled polarization with its integral pairing,
+and both directions of the isomorphisms. Positivity is preserved
+by the isogeny and the positive scaling. Passing back to the
+prime-to-$q$ isogeny class and undoing the scaling inverts this
+description.
+
+The unit action also descends on the entire collection of
+pieces. For $\epsilon\in\mathcal O_{F,+}^\times$ choose $b'$,
+$k\in J$ and $a\in U_0$ such that
+$\epsilon b\nu(k)=b'a$. The action is
+\[
+ (\theta,z,\lambda)\longmapsto
+       (\theta t_b k t_{b'}^{-1},az,\epsilon\lambda).
+\]
+The marking change has multiplier $a/\epsilon$ and the
+polarization contributes $\epsilon$. A different $k$ changes
+the new marking by $J_{b'}$. In particular this action includes
+both the permutation of the labels and the Tate-line action.
+
+Let $\Lambda=\mathbf Z/3^m$. For a smooth PEL model $Y$ at $q$
+there is a natural derived comparison
+\[
+                R\Gamma(Y_{\bar\eta},\Lambda)
+                     \simeq R\Gamma(Y_{\bar s},\Lambda).
+\]
+Here $\bar\eta$ and $\bar s$ denote geometric generic and closed
+points of the local base. For clarity, the torsion-coefficient
+argument is as follows. On the proper toroidal compactification
+with open immersion $j$, the local charts in
+\cite[Corollary~2.4]{gfLS} have the form of a toroidal embedding
+times an unchanged base. Thus \cite[Lemma~5.10]{gfLS} gives
+$R\Psi Rj_{\bar\eta,*}\Lambda\simeq
+ Rj_{\bar s,*}R\Psi\Lambda$.
+The same lemma gives $j_{\bar s,!}R\Psi\Lambda\simeq
+R\Psi j_{\bar\eta,!}\Lambda$. Proper base change for the
+compactification and smooth base change on $Y$ give the displayed
+comparison and its compactly supported version. They are compatible
+with the natural map from compactly supported to ordinary cohomology. This is the constant case
+of \cite[Corollary~5.20, Theorem~6.1]{gfLS}. In the notation of its
+Proposition~3.4 the constant system uses the identity in the zeroth
+tensor power. The computation works for every $m$.
+All these comparison arrows are the natural nearby-cycle
+morphisms. In particular they are functorial for the change of
+markings \cite[Remarks~5.35, 5.41]{gfLS}.
+Cohomological descent along the above $\Delta$-torsor now gives
+the same comparison for the full model at a suitable level.
+In degree $n$ its \v{C}ech nerve consists of copies of the covering
+space indexed by $\Delta^n$. The comparison is an equivalence on
+every term and respects the face and degeneracy maps. This uses
+integral descent even when $3$ divides $|\Delta|$.
+
+\end{proof}
+
+\begin{proposition}
+\label{gf:integral}
+For every $w\mid q$ there is an integral endomorphism
+$\varphi_w$ of $H^j(X_K,\mathcal V)$ for all such levels and
+coefficient systems. These operators commute with each other,
+their product is geometric Frobenius at $q$, and their inverses
+are integral. They commute with changes of finite coefficients,
+level pullback, level trace and Hecke correspondences away from
+$q$ with a specified equivariant map between the pulled-back
+marking modules at a common refinement. They therefore act integrally on
+\[
+ \varprojlim_m\ \varinjlim_{K^q}
+           H^j(X_{K_qK^q},\mathcal V_m)
+\]
+for any compatible system of such coefficients and levels, with
+the same product and inverse relations. On characteristic-zero
+classical eigenspaces in ordinary cohomology with the field,
+level and standard algebraic coefficients of
+Section~\ref{ct:section}, suppose that every $w\mid q$ lies
+outside the finite set $S$ defining the eigenspace. Then
+$\varphi_w$ is annihilated by the corresponding quartic $p_w$
+of that section. The same integrality, functoriality and limit
+assertions hold
+for compactly supported cohomology and for its natural map to
+ordinary cohomology. The assertion about these quartics
+requires neither of the monodromy or weight separation hypotheses
+of Theorem~\ref{ct:isotypy}.
+\end{proposition}
+
+\begin{proof}
+At a suitable level transport operators on the special
+fiber by Lemma~\ref{gf:pieces}. The operators themselves
+can be defined on the quotient independently of the
+representatives of its pieces.
+
+On the special fiber put $A'=A/\ker(F_A)[w]$, with quotient
+$f_w:A\to A'$. The multiplier of the new marking deserves
+attention. Choose $c_0\in F^\times$ totally positive, with
+valuation one at $w$ and zero at the other places over $q$,
+by weak approximation. For the label $\alpha$ take $\alpha'$
+representing the class of $c_0^{(q)}\alpha$ in A3.7 of
+\cite{ctNek}, where the superscript denotes the away-$q$ idele.
+Multiplying $c_0$ by a totally positive element which is a unit
+at every place over $q$, choose $c$ with
+$c^{(q)}\alpha/\alpha'$ a unit everywhere away from $q$.
+This is exactly the equivalence relation on the labels.
+Use the polarized quotient of A3.12, with
+\[
+ f_w^*\lambda'=c\lambda,\qquad \eta'=f_w\circ\eta,\qquad
+ \alpha' u'=c^{(q)}\alpha u .
+\]
+In fact the first two identities force the third. The pairing
+on $\eta'x,\eta'y$ is the pairing for $c\lambda$ on
+$\eta x,\eta y$. Its trace expression has coefficient
+$c^{(q)}\alpha u$ by the self-adjoint $F$-action. The standard
+alternating form represents every scalar and the trace pairing
+is nondegenerate. This is the multiplier equality following
+(A.3.12.1) in \cite[p.~1231]{ctNek}, with the pairing convention
+of A.3.5. For the full Frobenius it gives $u'=qu$ as in A.3.11.
+
+With both labels fixed, any other admissible $c$ differs by
+a totally positive global unit: the quotient has valuation zero
+at every finite place. It multiplies $\lambda'$ and $u'$ by
+that same unit, precisely the action divided out in A3.5.
+The construction respects the source unit action for the same
+reason. Forgetting level commutes with it. Translating the
+marking by $g$ multiplies its pairing coefficient by $\nu(g)$,
+which commutes with multiplication by $c^{(q)}$. Normalizing
+the final label in either order changes the two resulting
+polarizations and marking multipliers by at most a common
+totally positive unit, by the valuation argument just given.
+For different $w$ the kernels belong to different direct
+factors of the $q$-divisible group, so successive quotients
+commute. Their product is the quotient by $\ker(F_A)$. The
+product of the normalizing scalars has valuation one at every
+place over $q$. Its away-$q$ class returns to $\alpha$, since
+$q^{(q)}$ is an away-$q$ unit and the quotient of the product
+by $q$ is a unit above $q$. Multiplying the successive marking
+equalities with the same initial and final label shows that
+the product is a unit at all places away from $q$ as well.
+It therefore differs from $q$ by a totally positive global unit. The product on the unit
+quotient is exactly the Frobenius of A3.11 on all labels.
+Pullback followed by the preceding comparison
+therefore gives integral endomorphisms on generic cochains at
+suitable levels. Their product acts by geometric Frobenius.
+Each partial morphism is a finite universal homeomorphism.
+Indeed let $f=\varphi_w$ on the special fiber over $\mathbf F_q$
+and $h$ be the product of the other morphisms. Both $fh$ and $hf$
+are absolute Frobenius there. Since $hf$ is finite and $h$ is
+separated, $f$ is proper by its graph factorization. Its geometric
+fibers are finite since those of $hf$ are finite. Hence $f$ is
+finite. It is universally injective because $hf$ is, and it is
+surjective because $fh$ is. Thus pullback also gives the proper
+pullback on compact supports and commutes with the map to ordinary
+cohomology. All comparisons are natural on the diagram of suitable
+levels.
+
+It suffices for descent to use a single finite normal cover at
+a time. In fact suitable levels normal in $K^q$ are cofinal.
+Inside any given open subgroup of $K^q$ take a suitable $V$ by
+\cite[A3.10]{ctNek} and put $U=\bigcap_{g\in K^q}gVg^{-1}$.
+Only finitely many distinct conjugates occur since $V$ has finite index. The
+prime-to-$q$ marking at the smaller level is still representable:
+over a marked object at level $V$ its refinements are the finite
+\'etale sheaf of cosets of $U$ in the marking torsor. For the
+component stabilizer, \cite[A3.9]{ctNek} gives
+\[
+ \Delta_0(K_qU)=
+ \frac{\mathcal O_{F,+}^{\times}\cap\nu(K_qU)}
+      {(\mathcal O_F^\times\cap K_qU)^2}.
+\]
+Every scalar belonging to $V$ belongs to all its conjugates.
+Consequently the denominator is unchanged on passing from $V$
+to $U$. The numerator can only decrease and always contains the
+denominator. Hence $\Delta_0(K_qU)=1$ as required. This argument
+uses the normal core inside a fixed group; an arbitrary smaller
+level need not retain the same scalar units.
+
+Write $Y=X_{K_qU}$. On the geometric generic fiber $Y\to X_K$
+is a finite \'etale torsor under
+$\Gamma=K^q/(UC)$, where $C$ is the closure of the away-$q$
+projection of $Z_G(\mathbf Q)\cap K$. To check the stabilizer
+on the complex uniformization, a rational element fixing a point
+and preserving its level lies in a conjugate of $K$ at the finite
+places. Its adjoint action is compact at every real place because
+it fixes the symmetric-domain point. Its adjoint eigenvalues are
+therefore algebraic units with all conjugates of absolute value
+one. They are roots of unity. Neatness forces them to be one,
+and real compactness gives semisimplicity of this adjoint element.
+The rational element is central. Central rational elements in the
+level act trivially, which gives the displayed quotient. The same
+finite cover description holds after change of algebraically
+closed characteristic-zero base field.
+
+For a marking coefficient $\mathcal V$ take $U$ small enough to
+trivialize it. Let $M$ be the resulting constant finite abelian
+$3$-group with its descent action. The
+\v{C}ech nerve of this cover in degree $a$ is the disjoint
+union of copies of $Y$ indexed by $\Gamma^a$. Thus for ordinary
+cohomology and for compact supports the required complex is
+\[
+ R\Gamma\bigl(\Gamma,R\Gamma_{\star}(Y,M)\bigr),
+ \qquad \star=\varnothing\ \text{or}\ c .
+\]
+Indeed the augmented resolution by the finite pushforwards
+from this nerve is exact on geometric stalks: choosing a sheet
+gives an extra degeneracy contracting the augmented complex.
+The pushforwards are exact and proper. Taking sections with
+either support condition gives the asserted first-quadrant
+totalization, with the natural map between the two, and the
+face maps are the group cochain maps with the coefficient
+action included. This proves descent without dividing by
+$|\Gamma|$.
+
+The marking translations of $K^q$ act on the suitable model.
+An element acting trivially on its generic fiber acts trivially
+on the model by flatness and separatedness. Hence these actions
+factor through $\Gamma$ also on the special fiber. The
+comparison maps above are maps of diagrams for these translations:
+the specialization morphisms are natural in the marked scheme,
+and (A3.12.1) commutes with the marking changes as morphisms of
+moduli problems. In particular one can apply the comparison
+termwise to the group nerve, with the coefficient action on
+each face. The comparison for $M$ follows from that for cyclic
+groups by finite direct sums; naturality in coefficient maps
+makes it independent of a cyclic decomposition. Partial
+pullbacks therefore act on the totalization and satisfy the
+commutation and product formulas there. The descent action on
+$M$ is exactly the one specified by the marking cover over
+$\mathbf Q$, so the product includes the prescribed arithmetic
+action on the coefficients.
+
+For independence of the cover, apply the same construction
+to a suitable normal subgroup contained in the intersection
+of any two choices. Its nerve maps to both nerves by forgetting
+markings and mapping their deck groups. The two induced maps
+on totalizations are the canonical isomorphisms furnished by
+the augmentations and intertwine the partial pullbacks. The same
+argument over a level inclusion uses a suitable normal refinement
+inside the smaller level, normal in the larger one. Translations
+are handled by conjugating levels, which leaves both the scalar
+intersection and the multiplier subgroup unchanged. This proves
+compatibility with pullback and translation.
+
+For a finite level trace, first trivialize
+its finite set of sheets by a common normal marking cover.
+On its \v{C}ech diagram the trace is the sum over these sheets.
+In every degree the endomorphism commutes with this sum, and it
+commutes with the sheet permutations in the face maps. Descent
+gives compatibility with the original trace. This argument also
+applies to coefficient morphisms inserted in a Hecke
+correspondence. Since total Frobenius is invertible, the inverse of
+$\varphi_w$ is the product of the other partial operators times
+inverse total Frobenius. All maps thus obtained are integral.
+Taking direct and then inverse limits preserves these identities.
+
+Finally, at a fixed level take a stable lattice for the
+standard algebraic coefficients and use its reductions. The
+finite-coefficient groups in each degree are finite. On their
+product, one minus the transition shift is surjective. Indeed
+any finite initial segment of the equations can be solved by
+backward substitution, and compactness of the product of finite
+sets gives a simultaneous solution. Thus the cokernel term in
+the cohomology of the homotopy inverse limit vanishes, leaving
+the inverse limit of the cohomology groups.
+Extending scalars gives the continuous characteristic-zero
+cohomology. At a suitable level the resulting comparison
+is exactly the specialization used in \cite[A5.5, A5.11]{ctNek}.
+The calculation in Section~\ref{ct:section} gives the quartic for
+each geometric operator there. For a general initial level pull
+back to a suitable finite cover, chosen once for this $q$ with
+unchanged hyperspecial level. Pullback commutes with the geometric
+operations and with the original spherical Hecke at $q$, and is
+injective since its composite with trace is multiplication
+by the positive covering degree. At the suitable level the
+partial operators commute with the spherical action at $q$ by
+the commutative Levi Hecke calculation of
+\cite[A5.5, A5.11]{ctNek} used in Section~\ref{ct:section}.
+The pullback of the commutator at the original level is
+therefore zero. Injectivity gives commutation there in
+characteristic zero. Together with compatibility away from
+$q$ this proves preservation of the exact eigenspace.
+Every $w\mid q$ is outside
+$S$, so the source eigenvalues of the spherical operators at
+$w$ are specified and remain unchanged on the image of pullback.
+The operator polynomial therefore specializes to the same
+$p_w$ there. Injectivity gives its vanishing at the original
+level.
+\end{proof}
+
+The construction acts on the full restriction-of-scalars variety.
+A partial isogeny can change the component of the
+common-rational-multiplier PEL cover. Using its action on another
+cohomological object therefore requires an identification that
+retains the induced permutation of components.

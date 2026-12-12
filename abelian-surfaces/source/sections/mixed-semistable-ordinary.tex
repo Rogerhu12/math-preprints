@@ -1,0 +1,345 @@
+\section{Three-adic support with ordinary and crystalline places}
+\label{mso:section}
+
+Use the prepared global ring and the completed patch of
+Theorem~\ref{thm:asm-prepared-patch} and
+Proposition~\ref{prop:asm-full-compact}. Write $\mu=\varepsilon_3^{-1}$.
+Keep all four spin characters in the original inverse-reverse
+normalization of Theorem~\ref{thm:asm-original-jacquet}.
+
+\begin{theorem}\label{mso:mixed}
+Partition the places of $F$ over three as $U\sqcup V$. At $u\in U$
+take the ordinary image $R^\triangle_u$ of
+Theorem~\ref{thm:native-ordinary-integral}, with both recorded
+characters trivial on the torsion subgroup of the local units
+and with the whole multiplier $\mu$ fixed. Use its actual ordered
+graded characters
+\[
+       (\psi_1,\psi_2,\mu/\psi_2,\mu/\psi_1).
+\]
+At $v\in V$ take a geometric component of the framed crystalline
+space of type $(0,0,1,1)$ with that multiplier, together with
+the sorted character attached to any stable self-dual flag as in
+Theorem~\ref{thm:asm-original-jacquet}. Then the product of
+these spaces of ordered parameters is contained in the completed
+Jacquet support over every selected old component and every free
+presentation coordinate. At an original global lift satisfying
+these conditions, unramified outside $S$ and with unipotent
+inertia at $R$, the original completed cohomology contains a
+locally analytic Jacquet eigenvector with precisely those
+characters and its original good Frobenius polynomials.
+\end{theorem}
+
+The ordinary factors carry ordered characters on the image
+itself. Their normalizations will give geometrically irreducible
+covers. The crystalline factors retain their chosen components. Regular sorted points in their
+product lie in Jacquet support. Closedness and specialization to
+the augmented global deformation then give support for the
+prescribed mixed representation.
+
+\begin{proof}
+The argument uses the trivial residual local
+representation in the chosen frames, as furnished by the
+preparation. All fields of definition of the finitely many
+components and points may be included in one finite extension
+of the coefficient field. At $u\in U$ choose two unramified
+characters $a,b$ trivial on reduction. The four lines
+\[
+             a,\quad b,\quad\mu/b,\quad\mu/a
+\]
+give a paired crystalline diagonal in the original frame.
+Choose $a(\varpi_u),b(\varpi_u)$ sufficiently close to one
+and outside the finitely many equations making the ratios of
+two return eigenvalues equal to $1,q_u,q_u^{-1}$, just as in
+Proposition~\ref{prop:asm-root-seeds}. The first two ordered
+characters have filtration degree zero at every embedding.
+Hence this \emph{one ordering} of the ordinary diagonal has
+actual graded parameter equal to its sorted parameter,
+including on $\varpi_u$. At $v\in V$ choose a nonresonant
+paired diagonal on the specified component by the same
+proposition. For each choice of one of its eight orderings at
+each $v$, keep the displayed order at the places $u$. Choose
+a smooth old point on each selected component by
+Lemma~\ref{lem:asm-old-regular}, and the same free coordinates
+for every ordering.
+
+To apply Proposition~\ref{prop:native-sorted-companions}, first
+allow \emph{all} symplectic orderings also at $U$. Thus the
+auxiliary list has $8^{\#U+\#V}$ entries, since the first line
+can be any of the four and the second either of the two outside
+its paired block. For each ordering the coordinate flag is
+stable and self-dual. Its first two characters, followed by their reverse $\mu$-duals, give a
+point of the raw ordinary image with the original frame. All four
+characters reduce to one, including $\mu$ on the prepared field.
+Thus the restrictions of the first two to torsion units give one
+of the labels $\xi$ of Theorem~\ref{thm:asm-prepared-patch}.
+Apply that theorem with the trivial old character at $R$. Its
+support contains the whole raw component for each such label,
+with the same old points and free coordinates. The Cartesian
+covers, finite-coefficient concentration and simultaneous matrix
+actions are those verified in its proof. Proposition~\ref{prop:asm-full-compact}
+uses those same levels and lifts for the full group and identifies
+the ordinary moments with the algebraic captures, preserving the
+positive translations. Hence Proposition~\ref{prop:native-sorted-companions}
+gives all sorted readings on the original completed Jacquet
+modules. Now retain only the displayed order at $U$, whose
+first two unramified characters have trivial torsion label,
+and all eight orders at each $v\in V$.
+
+Here is the neighborhood argument of
+Proposition~\ref{prop:native-flag-propagation} at each retained
+tuple. Choose a connected regular weight-and-patch affinoid
+with ring $A$ and a finite Fredholm factor containing the
+specified joint eigenvalue. The corresponding module $M$ is
+finite projective over $A$ before imposing the weight. Let
+$B\subset\operatorname{End}_A(M)$ be the image of the commuting
+coordinates of the ambient space, including $A$. This is a finite
+$A$-module, since $A$ is Noetherian. The faithful action here
+is that of $B$ on $M$. No action of each reduced branch on
+$M$ is required. Indeed $A$ is a domain, and every nonzero
+element of $A$ acts injectively on the endomorphism module
+and thus on $B$. Every minimal prime of $B$ is the annihilator
+of a nonzero element of $B$, so contracts to zero in $A$.
+By integrality each reduced branch therefore dominates the
+base and has dimension
+$D=11s-1+2q_{\rm TW}+2[F:\mathbf Q]$.
+The same argument applies after completion at the base point:
+flatness preserves the inclusion in a matrix algebra and the
+factor at the selected tuple is a direct summand of the finite
+completed algebra. Take a reduced branch through the tuple.
+Its parameter lies in the fixed-multiplier trianguline ambient
+by the deep regular hyperspecial captures. The completion of that
+ambient, times the old and free coordinates, is a domain of
+dimension $D$ by Theorem~\ref{cs:local},
+Proposition~\ref{prop:asm-root-seeds} and
+Lemma~\ref{lem:asm-products-arc}. Hence the closed image of
+the branch has zero ideal there. Faithful flatness of
+completion gives a whole supported neighborhood in this
+ambient. The dimension argument has been used only at the
+chosen nonresonant crystalline tuples.
+
+The map at the ordinary factors has the following explicit description.
+Let $X_u$ be the analytic generic fiber of $R^\triangle_u$.
+Its normalization can be used as a geometrically irreducible
+cover. In fact the complete excellent ring in
+Theorem~\ref{thm:native-ordinary-integral} is a domain after
+every finite coefficient extension. Its finite normalization
+is local (the finite algebra over a complete local ring splits
+as a product of local rings and it is a domain). The generic
+fiber of this normal complete local ring is connected by
+\cite[Situation~7.3.1 and Lemma~7.3.5]{TypeA-DeJongPoints}.
+It is normal and hence irreducible. Finite normalization
+commutes on the generic fiber with finite coefficient
+extensions: after inversion of three these are finite
+separable scalar extensions, preserving normality and
+birationality, and normalization is finite on the formal
+models. Equivalently the analytic comparison is made on
+affinoids as in Proposition~\ref{prop:asm-root-seeds}, using
+the finite-module comparison before passing to the generic
+fiber. This gives geometric irreducibility as in
+\cite[Theorem~7.16]{ASMDucrosRoots}. The normalization maps
+onto $X_u$; one can use lying-over for the corresponding
+finite rings on affinoids.
+
+There is a morphism to the framed local representation and
+character spaces given by the four \emph{ordered ordinary}
+characters. It takes values in the reduced symplectic
+trianguline space. To verify this statement, at a closed
+point the proper incidence scheme defining the image has
+a point above it after finite scalar extension
+(the set-theoretic image of a proper map is closed and
+equals the support of its scheme-theoretic image). The
+stable symplectic flag gives a genuine saturated
+triangulation by the exact tensor functor from Galois
+representations to \'etale $(\varphi,\Gamma)$-modules.
+For parameters in the regular locus this is in the defining
+locus of \cite[\S7]{csCMQ}. Such points are analytically
+Zariski dense on the normalization. To see this, exclude all
+root ratios which are algebraic or cyclotomic times algebraic
+for the four displayed positions. There are countably many
+excluded character equalities. Each is proper even after
+scalar extension: the character-coordinate map has a
+section by Theorem~\ref{thm:native-ordinary-integral}, and on
+its unramified polydisc every such ratio varies by a
+nonconstant monomial in two free variables. Thus each
+equality cuts out a proper closed analytic subset of the
+irreducible space. In any nonempty analytic open take a smooth
+closed point, extend the coefficient field to its residue
+field, and take a sufficiently small closed ball in smooth
+coordinates on its rational points. No such closed subset
+contains an open subball, by the analytic identity theorem
+and geometric irreducibility. The rational ball is a complete
+metric space, so the Baire theorem supplies a regular point
+there. The trianguline ideal consequently vanishes
+identically on the reduced normalization. This argument neither
+requires a saturated Galois flag varying through the entire
+image nor specializes a filtration through a collision.
+
+Let $X$ now be the product of these ordinary normalizations,
+the chosen crystalline components at $V$, the selected
+reduced old components and the free patch ball. It is
+geometrically irreducible and reduced, using
+\cite[Corollary~8.4]{ASMDucrosRoots} as in the proof of
+Proposition~\ref{prop:native-flag-propagation} (in
+characteristic zero reduced factors are geometrically reduced).
+Form the finite locally free ordered-root cover $\pi:Z\to X$
+\emph{only at $V$}, of rank $8^{\#V}$. On the cover use the
+sorted parameter at $V$ and the ordinary map just constructed
+at $U$. Let $\mathcal I$ be the image in $\mathcal O_Z$ of
+the pulled-back ideal of the completed Jacquet support.
+Choose an arbitrary lift to each ordinary normalization of
+its diagonal above. At the resulting base seed, every point
+of the finite fiber of $\pi$ has one of the previously tested
+orderings. The cover is \'etale there by the distinct roots.
+The supported trianguline neighborhoods and reducedness of
+$Z$ in these neighborhoods therefore give
+$(\pi_*\mathcal I)_x=0$ at this base point $x$.
+Pair the inclusion $\pi_*\mathcal I\to\pi_*\mathcal O_Z$
+with the full dual of the latter finite locally free module.
+The resulting ideal of $\mathcal O_X$ vanishes in a
+neighborhood of $x$, hence everywhere since $X$ is reduced
+and irreducible. Locally apply the dual basis to see
+$\mathcal I=0$. This proves support at all points of the
+product, including all old points and repeated roots in
+the crystalline factors. Lying-over removes the ordinary
+normalizations from the statement.
+
+For the original lift use the map to the original global
+ring in Lemma~\ref{lem:augmented-global-hecke}; this fixes
+all the free coordinates and annihilates the Taylor and frame
+augmentation ideal. Nakayama on the finite module and
+duality of its nonzero Fredholm factor give a simultaneous
+eigenvector. The calculation
+$\Pi_\infty[\mathfrak a]=\Pi_0$ and left exactness of the
+Jacquet functor on the closed kernel are precisely the last
+two paragraphs of the proof of
+Theorem~\ref{thm:asm-original-jacquet}. They use only the
+original good Galois map, strict augmentation and the nonzero
+torus readings, all retained here. This gives the assertion
+in original cohomology.
+\end{proof}
+
+\begin{corollary}\label{mso:toric}
+In Corollary~\ref{cor:asm-potentially-good-three} allow each
+three-adic place of $L$ independently to have one of the
+following types after finite extension:
+\begin{enumerate}
+\item good reduction;
+\item split semistable reduction of toric rank two;
+\item split semistable reduction of toric rank one, with an
+ordinary elliptic curve as the good abelian quotient of its
+Raynaud extension.
+\end{enumerate}
+There is a solvable totally real Galois preparation with the
+same required intersection, and $H^1(B_F)$ has an original
+Jacquet eigenvector at the prepared level with its good
+Frobenius polynomials. At the first type use any sorted
+stable crystalline flag. At the other types use the original
+ordinary flag constructed below, with labelled filtration
+degrees $(0,0,1,1)$ at every embedding.
+\end{corollary}
+
+For split semistable reduction the Raynaud filtration identifies
+the fixed lattice and the good abelian quotient. In toric rank
+two it gives a fixed plane, and in rank one the ordinary elliptic
+quotient supplies the additional unramified line. These flags
+permit the semistable places to be combined with the crystalline
+places over the same solvable field.
+
+\begin{proof}
+In the first application of Corollary~\ref{sp:relative} in
+Theorem~\ref{thm:asm-prepared-source}, include the local normal
+closures giving the specified types, together with the
+finite unramified extensions splitting the torus and period
+lattice. The latter lattices are twisted constant over the
+local integers. Their actions factor through finite
+unramified quotients by
+\cite[Definition~2.4(2) and the preceding description of the
+two character lattices]{dsoGunton}. Indeed a connected
+component of the splitting finite \'etale cover of the local
+integers is the ring of integers of an unramified extension.
+Its inertia group is the original inertia group, so this
+group acts trivially on each lattice.
+Take all conjugates over the rational local field as in that
+preparation. Their finite normal compositum is solvable by
+the local inertia calculation of Section~\ref{sp:section}.
+In the second application of Corollary~\ref{sp:relative}
+take $S=S_0$ as in Theorem~\ref{thm:asm-prepared-source},
+including the rational primes below all the old places away
+from three, and $T=\{3\}$. The sets are disjoint since the
+ordinary auxiliary surface has good reduction at three.
+The comparison field is $F_0M$. Hence $F\cap F_0M=F_0$
+and $F\cap M=F_0\cap M=L$, preserving the full residual
+image. Every place of $F_0$ above three splits completely
+in $F$, so the prescribed local data and trivial residual
+action there persist. At the old places away from three
+use the unipotent-inertia check of
+Corollary~\ref{cor:asm-potentially-good-three}. The original rational polarization
+gives the required perfect paired three-adic lattice after
+removal of its scalar three-power by
+Lemma~\ref{lem:native-nonprincipal-local}.
+
+Put $K=F_u$ at either semistable type, and take cohomology
+over $E$. With $T,\widetilde B,C,Y$ the split torus, the
+Raynaud extension, its good abelian quotient, and the split
+period lattice for $B_K$, respectively, the covariant
+Tate modules satisfy
+\[
+\begin{split}
+ 0&\longrightarrow V_3(\widetilde B)\longrightarrow V_3(B_K)
+            \longrightarrow Y\otimes\mathbf Q_3\longrightarrow0,\\
+ 0&\longrightarrow X_*(T)\otimes\mathbf Q_3(1)
+            \longrightarrow V_3(\widetilde B)
+            \longrightarrow V_3(C)\longrightarrow0 .
+\end{split}
+\]
+The first sequence is the inverse limit of
+\cite[Propositions~2.11 and~2.14]{dsoGunton}: at level $3^n$
+the last term is $Y/3^nY$, and the transition maps on the
+torsion are multiplication by three. For the second sequence
+take torsion of the semiabelian extension on geometric
+points; multiplication by $3^n$ on the split torus is
+surjective. All transition maps on the finite kernels are
+surjective. Dualizing the rational sequences gives the actual
+filtration inside $H^1_{\rm et}(B_{\overline K},E)$.
+
+In rank two the subspace $Y^\vee\otimes E$ is a fixed
+plane. In rank one take its fixed line and the inverse image,
+inside the dual filtration, of the unramified line in
+$H^1_{\rm et}(C_{\overline K},E)$. That line is the dual of
+the Tate module of the \'etale quotient of the good ordinary
+elliptic curve's $3$-divisible group, of height one, by
+the connected--\'etale sequence over the local integers
+\cite[\S2.2, (4)]{Tate67}. Both cases give a
+stable plane whose determinant is unramified. It is
+isotropic: its alternating pairing would otherwise be a
+nonzero map from its determinant to $\mu$, whose restriction
+to inertia has infinite image. Choose any line of the fixed
+plane in rank two, or the period line already specified in
+rank one. Its perpendicular completes a stable self-dual
+flag, and the two first graded characters are unramified.
+Intersect with the original paired lattice if an integral
+flag is wanted. Intersections with rational subspaces are
+saturated over the coefficient DVR, so the successive
+graded lines are free and have the prescribed characters.
+They all reduce to one by the local marking. The last two
+characters are the reversed paired duals twisted by $\mu$.
+Thus these are points on precisely the ordinary sheets of
+Theorem~\ref{mso:mixed}. Good reduction supplies its crystalline
+factors by the comparison already used in
+Corollary~\ref{cor:asm-potentially-good-three}.
+
+At a positive toric rank the Tate module is semistable with
+nonzero monodromy: the torus persists after finite extension,
+and the good-reduction criterion is
+\cite[Corollary~5.5]{dsoGunton}. The construction at that
+place retains its original extension class. In split toric
+rank two, for example, the ordered graded characters are
+$(1,1,\mu,\mu)$, giving repeated Weil readings. The
+nonresonant crystalline diagonals used in the proof were
+points of the varying ordinary image. At a rank-one place
+with supersingular elliptic quotient the connected--\'etale
+argument supplies no unramified middle line. The theorem
+there can be used only if an appropriate stable flag is
+obtained by an additional argument.
+\end{proof}

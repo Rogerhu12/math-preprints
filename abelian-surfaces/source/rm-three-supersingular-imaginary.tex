@@ -1,0 +1,98 @@
+\subsection{Good supersingular reduction at three over an imaginary field}
+
+\begin{theorem}\label{thm:rm-imaginary-split-three-supersingular}
+Let $K$ be the imaginary quadratic endomorphism-definition
+field of a genuine real multiplication surface $A/\mathbf Q$.
+Suppose $A$ has good supersingular reduction at three.
+If $3$ splits in $K$, a single weight-zero cuspidal
+representation of $\mathrm{GL}_2(\mathbf A_K)$ realizes the
+specified plane at every coefficient prime, and its quadratic
+automorphic induction realizes the four-dimensional system.
+This applies to $K=\mathbf Q(\sqrt{-2})$ with arbitrary
+polarization, arbitrary real multiplication field $E$, and
+arbitrary reduction away from three. If $3$ is inert in $K$,
+the same conclusion holds whenever the mod-three plane is
+absolutely irreducible on $G_K$ itself.
+\end{theorem}
+
+The splitting of three in $K$ determines the residue degree
+at the places where a putative global character is tested on
+inertia. Once irreducibility on the cyclotomic subgroup is
+known, the residue degree in $E$ determines which lifting
+result gives a source over $K$.
+
+\begin{proof}
+Write $s$ for the semisimplified reduction of the covariant
+plane at a prime of $E$ over $3$ and
+$\omega=\bar\epsilon_3$, so $\det s=\omega$.
+At a place $v\mid3$, the completion $K_v$ is unramified over
+$\mathbf Q_3$. An unramified one-dimensional constituent of
+the local reduction is impossible. Indeed on a maximal-order
+isogenous model take the finite flat uniformizer kernel of the
+local divisible group. A generic stable line has a finite flat
+schematic closure and the quotient is finite flat. If needed,
+first extend the finite coefficient field, which replaces the
+group scheme by a direct sum as $\mathbf F_3$-module scheme.
+The finite flat model of an unramified constituent is \'etale
+by full faithfulness over this unramified base
+\cite[Corollary~3.3.6(1)]{Raynaud74}.
+An \'etale subgroup gives a nonidentity geometric special-fibre
+point, and so does an \'etale quotient, since a finite
+faithfully flat quotient is surjective on geometric points.
+The $3$-rank of a supersingular abelian surface is zero.
+Supersingularity is unchanged by isogenies and finite extension
+of the residue field.
+
+At a split prime, if $s$ were reducible over $\overline{\mathbf F}_3$ on $G_K$, its two
+constituent characters would restrict to characters of
+$G_{\mathbf Q_3}$. Each is trivial on wild inertia, and its
+tame inertial character is fixed by the cube map, since it
+extends to the decomposition group. Its values on inertia are
+therefore in $\{1,-1\}$. Tame inertia has a unique nontrivial
+quadratic character, namely $\omega$, and the two characters
+have product $\omega$ there. Exactly one is unramified, which
+contradicts the preceding paragraph. Thus $s$ is absolutely
+irreducible on $G_K$ in the split case.
+
+Now in either the split or inert case suppose $s$ is absolutely
+irreducible on $G_K$ and reducible on $G_{K(\zeta_3)}$.
+The latter normal subgroup leaves exactly two lines invariant:
+a unique such line would be globally stable, whereas a scalar
+restriction would leave an eigenline of an element generating
+the cyclic quotient stable globally. The full projective image
+preserves the pair, with diagonal subgroup fixing
+$K(\zeta_3)$. Both the diagonal ratio group and the scalar
+subgroup have order prime to three. The entire linear image
+therefore has order prime to three. At each $v\mid3$ the
+linear inertia image is cyclic tame. Take a generator $g$ of
+this entire image. It interchanges the two lines since
+$K_v(\zeta_3)/K_v$ is ramified quadratic. Also
+$\det s(g)=\omega(g)=-1$. A matrix interchanging two lines
+has trace zero, so the characteristic polynomial of this
+generator is $X^2-1$. Thus the entire inertia image has order
+two, with eigencharacters $1$ and $\omega$. Its distinct
+invariant and sign spaces are preserved by the local
+decomposition group, which normalizes inertia. The first gives
+an unramified local constituent, again impossible. This proves
+absolute irreducibility on $G_{K(\zeta_3)}$.
+
+Use Proposition~\ref{prop:rm-imaginary-small-residue} if the
+residue field at $\lambda$ is $\mathbf F_3$, and
+Theorem~\ref{thm:rm-cm-nine} if it is $\mathbf F_9$; the latter
+case means precisely that $3$ is inert in $E$. These results
+give the specified realization on $K$ at all coefficient
+primes, and Corollary~\ref{cor:rm-induction} gives the
+quadratic induction assertion.
+\end{proof}
+
+If $3$ is inert in $K$ and the plane is globally reducible,
+the two local inertial characters at good supersingular
+reduction are $\theta_2$ and $\theta_2^3$, up to exchanging
+them, for a fundamental character of niveau two.
+Indeed each character is fixed by the ninth-power map.
+Its finite flat model and the unramified base allow, by
+\cite[Corollary~3.4.4]{Raynaud74}, precisely the possible
+exponents $0,1,3,4$ modulo $8$, with base-three digits zero or
+one. Their sum must be $4$ modulo $8$ because
+$\omega=\theta_2^4$. An exponent zero gives an unramified
+constituent. The remaining pair is $1,3$.

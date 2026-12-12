@@ -1,0 +1,634 @@
+\section{Marked common-similitude charts on the original dyadic tower}
+\label{mct:section}
+
+Let $F$ be totally real, $G_1=\operatorname{Res}_{F/\mathbf Q}
+\operatorname{GSp}_4$, $G_*=\nu^{-1}(\mathbf G_m)$ for the
+diagonal multiplier, and $G^{\rm der}=\operatorname{Res}_{F/\mathbf
+Q}\operatorname{Sp}_4$. Work with the parallel Siegel datum
+and the connected symmetric domain $X^+$ in which all signs are
+positive. All components in the full finite-level variety will
+be retained. Put $R_2=\mathcal O_F\otimes\mathbf Z_2$ and let
+$E_F=\mathcal O_F^\times$, with $E_F^+$ its totally positive
+subgroup. For a level, membership of a unit means membership as
+a scalar matrix, unless a multiplier is specified.
+
+\begin{lemma}\label{mct:square-tower}
+Given an integral neat tame level $K^2_{\rm init}$ and a finite
+set of its hyperspecial odd factors to be preserved, one can fix
+a single tame level $K^2\subset K^2_{\rm init}$, preserving these
+factors, with the following property. Set
+\[
+ D_m=\ker(\operatorname{Sp}_4(R_2)\to
+                 \operatorname{Sp}_4(R_2/2^mR_2)),\qquad m\ge2.
+\]
+For any open subgroup $U_m\subset 1+4R_2$ of scalar units and
+$K=K^2(U_m I_4)D_m$, one has
+\begin{equation}
+ E_F^+\cap\nu(K)=(E_F\cap K)^2 .
+ \label{mct:square-equality}
+\end{equation}
+The equality persists for every conjugate of $K$ and every
+intersection $K\cap gKg^{-1}$. Taking $U_m=1+2^m R_2$ gives
+a cofinal sequence of dyadic levels. One may also shrink using
+any cofinal lattice filtration inside the initial logarithm lattice.
+\end{lemma}
+
+Two applications of the unit congruence lemma impose tame congruences
+on global units away from the protected places. The first puts
+possible scalar roots in the domain of the dyadic logarithm, and the
+second forces each admissible multiplier to be a square of such a
+unit. Uniqueness of the deep dyadic square root gives the claimed
+equality and also permits a matrix sufficiently close to the identity
+to be divided by its scalar factor.
+
+\begin{proof}
+For any finite-index subgroup $A\subset E_F$ and finite set $S$
+of finite places, a compact open subgroup of the unit ideles
+away from $S$ cuts $E_F$ inside $A$. Choose $n$ with $E_F^n
+\subset A$. Apply the Chevalley lemma in \cite[Lemma~2.1]{mctTaylor}
+to $S$ together with all infinite places. If a global unit is an
+$n$th power of an $S$-unit, its root has valuation zero also at
+every omitted finite place, hence is a global unit. This gives
+the stated form excluding the prescribed places.
+
+Use this fact away from two and the protected places first with
+$A=E_F\cap(1+4R_2)$. By shrinking principal matrix levels at
+the finitely many new congruence places, arrange that the scalar
+units $E_0=E_F\cap K^2_0$ have dyadic images in $1+4R_2$.
+The group $E_0^2$ has finite index in $E_F$, by the unit theorem.
+Use the same lemma again to get an away-from-two unit subgroup
+$V^2$ with $E_F\cap V^2\subset E_0^2$, leaving the protected
+factors unrestricted. Take $K^2=K^2_0\cap\nu^{-1}(V^2)$.
+
+The logarithm and exponential are inverse on $1+4R_2$ and $4R_2$,
+also in ramified factors: the series converge componentwise for
+absolute two-adic valuation at least two and preserve these ideals.
+Each square has a unique root in $1+4R_2$. For a totally positive
+unit in $\nu(K)$, its tame conditions give $u=e^2$ with $e\in
+E_0$. At two it is $w^2$ with $w\in U_m$. Uniqueness gives
+$e_2=w$. At tame level the scalar $e$ belongs to $K^2_0$ and
+has multiplier $u\in V^2$. This proves membership of $e$ in $K$.
+The reverse inclusion follows by taking the multiplier of a scalar.
+Centrality preserves $E_F\cap K$ under conjugation and intersection
+with a conjugate, and the multiplier of the intersection is
+contained in $\nu(K)$. This proves the assertion on intermediate
+levels. Finally, squaring carries $1+2^mR_2$ onto $1+2^{m+1}R_2$.
+Dividing a matrix congruent to the identity modulo $2^{m+1}$ by
+the unique deep square root of its multiplier puts it in $D_m$.
+This proves cofinality. More generally any open logarithm lattice
+contains a sufficiently small $2^jR_2$, giving the final assertion.
+\end{proof}
+
+The tame refinement in this lemma is made once. It can be taken
+normal in $K^2_{\rm init}$ by taking its finite core: central
+scalar intersections do not change upon any of these conjugations,
+and the multiplier subgroup only shrinks. If a characteristic-zero
+source is prescribed at the old tame level, retain its pullback
+and the old-level projection when working at the refinement.
+In a smooth tame representation this is the idempotent
+$|H|^{-1}\sum_{h\in H}h$, $H=K^2_{\rm init}/K^2$, with a single
+denominator independent of the dyadic depth. Indeed it projects
+the refined level invariants exactly onto the old invariants.
+Alternatively take the refined tame level as the specified level
+from the outset. The integral component identifications below
+involve no such projection at the prime two.
+
+\begin{proposition}\label{mct:branches}
+After this tame refinement there is a cofinal dyadic tower with the
+following description. Let $\mathfrak k$ be the $\mathbf Q_2$-span
+of the logarithms of the tame scalar units inside $1+4R_2$. Choose
+a complement $\mathfrak z'$ to $\mathfrak k$ in the trace-zero
+subspace of $F\otimes\mathbf Q_2$. A sufficiently small scalar group
+in the original tower is a direct product $C\times Z_c\times Z'$,
+where $C$ is in the closure of the tame scalar units, $Z_c$ is on
+the diagonal $\mathbf Q_2$-line, and $Z'$ has Lie algebra
+$\mathfrak z'$. All initial finite cosets are retained. Index the
+full geometric components at this one fixed initial level by $a$.
+The part over each $a$ at deeper level $n$ has a compatible
+finite-level decomposition
+\begin{equation}
+ X_{a,n}\ \simeq\
+    \coprod_{z'\in Z'/Z'_n}Y_{a,n};
+ \label{mct:component-product}
+\end{equation}
+here $Y_{a,n}$ is a family of actual common-similitude connected
+charts including every label for $Z_c/Z_{c,n}$. Changes of finite
+level and the maps in \eqref{mct:component-product} are maps of the
+marked varieties. The stabilizer of this family in $Z'$ is exactly
+$Z'_n$.
+\end{proposition}
+
+The full similitude tower separates into components indexed by
+the finite ideles. Computing the stabilizer of a component
+identifies the subgroup by which the scalar action must be
+divided at each level.
+
+\begin{proof}
+The component labels of the full variety are
+$F_+^\times\backslash\mathbf A_{F,f}^\times/\nu(K)$ by
+\cite[\S3.2, Lemma~3.2.2]{BCGP21}. Fix a representative $c$ in
+$G_1(\mathbf A_f)$. The matched common chart has stabilizer
+$G_*(\mathbf Q)^+\cap cKc^{-1}$ on $X^+$, and the full chart has
+stabilizer $G_1(\mathbf Q)^+\cap cKc^{-1}$. The map of connected
+quotients has deck group
+\[
+ (E_F^+\cap\nu(K))/(E_F\cap K)^2
+\]
+by \cite[Lemmas~3.2.2--3.2.3]{BCGP21}; the scalar denominator
+acts trivially on the domain. Lemma~\ref{mct:square-tower} therefore
+gives an isomorphism on every matched geometric component. These
+are the natural maps of quotients. For an away Hecke intermediate level the scalar intersection at
+tame places is still $E_t=E_F\cap K^2$, since scalar matrices commute with
+the translating element. The multiplier group can shrink there,
+but any $e\in E_t$ remains a scalar in that intermediate level,
+so that the same component and finite-stabilizer calculation
+applies to it. The global polarization labels can still
+have nontrivial orbits: the deck calculation was for the stabilizer
+of a \emph{single} geometric component. Work with the full groupoid
+of labels or choose one representative in each orbit together with
+its marked transition maps. One can use \cite[Proposition~3.3.9 and
+Lemmas~3.3.12--3.3.13]{BCGP21} for the marked descriptions. The
+infinite hybrid quotient with $G_*(\mathbf Q)$ on the left and all
+of $G_1(\mathbf A_f)$ on the right indexes these choices. The
+finite-level full Shimura variety uses its finite component set.
+
+For the dyadic calculation put $E_t=E_F\cap K^2$ as scalar units,
+and let $\bar E_t$ be the closure of their dyadic images; they are
+already in $1+4R_2$. The logarithm of $\bar E_t$ is a closed
+$\mathbf Z_2$-submodule of a free finite-rank lattice, hence is a
+lattice in its span $\mathfrak k$. Its trace is zero: a global unit
+has norm $\pm1$, whose two-adic logarithm is zero. The diagonal
+line is transverse because the trace of $x\in\mathbf Q_2$ is
+$[F:\mathbf Q]x$. Choose small lattices in $\mathfrak k$, that
+line, and $\mathfrak z'$, taking the first in $\log\bar E_t$.
+Exponentiating their direct sum gives a finite-index open subgroup
+$U=C\times Z_c\times Z'$ of $1+4R_2$, with
+$U\cap\bar E_t=C$. This uses the actual unit closure and requires
+no hypothesis on its rank. Use dyadic levels
+$U_nD_{m+n}$ with $U_n=C^{2^n}Z_c^{2^n}(Z')^{2^n}$ and $m\ge2$
+fixed, starting at $n=0$. Write $Z_{c,n}=Z_c^{2^n}$ and
+$Z'_n=(Z')^{2^n}$. These product levels are cofinal.
+
+At depth $n$ the stabilizer in $U$ of any fixed full component,
+for the action by scalar translation, is $C U_n$.
+Indeed $z\in U$ fixes the label precisely when its idele, equal to
+$z^2$ at two and $1$ elsewhere, is a totally positive rational
+element times an element of $\nu(K^2)U_n^2$. Its valuations show
+that the rational element is a unit, and the proof of
+\eqref{mct:square-equality} at the tame places gives it the form
+$e^2$ with $e\in E_t$. Uniqueness of the dyadic square root shows
+$z\in e_2 U_n$ (or its inverse under the opposite component
+convention), hence $e_2\in U$. Conversely any $e_2U_n$ with
+$e\in E_t$ and $e_2\in U$ stabilizes the component. In the finite
+quotient $U/U_n$ the image of $E_t\cap U$ equals that of
+$\bar E_t\cap U=C$ by density and openness of $U$. This proves
+the asserted equality, including finite index. In fact $C$ acts trivially
+on the full underlying tower. For an actual scalar unit $e\in E_t$,
+the right dyadic action of $e_2$ differs from the rational scalar
+$e$ by a tame scalar in $K^2$, and $e$ acts trivially on $X^+$.
+Passing to the finite quotient at each level proves the assertion
+for its closure. Conversely the intersection of $C U_n$ over all
+$n$ is $C$, so no further element of $U$ can act trivially on all
+these finite-level components. The fiber of the
+component label map from depth $n$ to depth zero is a single
+$U$-orbit: the two multiplier levels differ precisely by
+$U^2/U_n^2$. Its labels are consequently the product
+$Z_c/Z_{c,n}\times Z'/Z'_n$.
+
+For each $a$ choose a dyadic-compatible base branch by using the
+same representative $c$ of its initial label at every depth.
+The $Z_c$ translates of its connected component have actual
+common charts by the first paragraph, and form $Y_{a,n}$; the
+diagonal scalar belongs to $G_*(\mathbf Q_2)$. The remaining
+labels are their $Z'$ translates. Translation by $z'\in Z'_n$
+belongs to the actual level and acts identically on the space.
+Thus representatives modulo $Z'_n$ give identical finite-level
+translations, also after transition to any shallower level.
+This proves \eqref{mct:component-product} and its compatibility,
+and the component calculation gives the claimed exact stabilizer.
+The same dyadic lattices and stabilizer apply to any further
+tame refinement that retains the same group of global scalar
+units $E_t$. Indeed its multiplier group is smaller, while every
+$e\in E_t$ is still a scalar at the new level. The two implications
+in the stabilizer calculation are therefore identical. Its
+initial component labels must still be taken at the new level
+and can increase in number. For a refinement changing $E_t$,
+perform the closure calculation at its actual scalar subgroup.
+\end{proof}
+
+\begin{proposition}\label{mct:marked-transport}
+Use the square levels above and one finite list of good away-from-two
+correspondences on the original full tower. Include their
+intermediate levels, their source and target component orbits,
+and all finite polarization and frame labels. On the common charts
+their matrices give the original pullback--coefficient-transport--sum
+trace operators on the full marked diagram. This holds also for
+the Hodge--Tate pullback of a torus-equivariant coefficient on the
+flag variety, restricted to any union of Bruhat strata or to its
+germ of neighborhoods, and for the natural localization maps
+between these objects. Use the original integrated action on the
+coefficient, with trivial action of the ineffective scalar units
+(on a parallel even algebraic center this is automatic).
+For traces on a toroidal coefficient diagram use canonical or
+subcanonical coefficients, their locally projective Banach pullbacks
+as specified below, or a coefficient supplied with the corresponding
+fan-change equivalences and compatible trace on each leg.
+\end{proposition}
+
+A diagonal section of the similitude identifies the coefficient
+spaces on different components. Keeping track of the change of
+section makes the comparison compatible with the arrows and
+reduces the finite diagram to finitely many choices.
+
+\begin{proof}
+The diagonal section $s(b)=\operatorname{diag}(b,b,1,1)$ of the
+multiplier in the standard symplectic basis allows diagonal
+representatives of all full component labels. For an initial
+representative $c$ the common chart map on the corresponding
+Shimura variety is
+\[
+   [x,h]\longmapsto [x,hc],\qquad
+   K_{*,c}=G_*(\mathbf A_f)\cap cKc^{-1}.
+\]
+On fixed connected components it is the map in
+Proposition~\ref{mct:branches}. The maps before choosing an
+individual geometric component are the canonical maps of Shimura
+data followed by a finite Hecke translation, as in
+\cite[\S3.2]{BCGP21}. Passage to geometric components makes no
+claim of individual rationality of a chosen geometric branch. The full canonical
+finite-level correspondence carries its descent data. The supported
+Hodge--Tate diagrams below are formed over $\mathbf C_2$; their
+construction asks for no action of arbitrary global Galois elements
+on their individual analytic support germs.
+
+For the marked description let $\eta_1$ be the full Tate frame and
+$\eta_2$ the frame of the polarization line. The tuple formulas in
+\cite[Proposition~3.3.9 and \S\S3.3.10--3.3.13, 3.6.1--3.6.2]{BCGP21}
+give
+\[
+ [g]:(\lambda,\eta_1,\eta_2)\longmapsto
+       (\lambda,\eta_1g,\eta_2\nu(g)),\qquad
+ a:(\lambda,\eta_1,\eta_2)\longmapsto
+       (a\lambda,\eta_1,a\eta_2)
+\]
+for full change of level and totally positive polarization
+rescaling, respectively. In a common chart the rank-four frame is
+$\eta_1=\eta_*c$. These identities can be taken on the generic
+fiber: at an auxiliary odd prime split in $F$ which is prime to
+the finite data, the marked moduli formulas give them for all
+the prescribed dyadic levels as prime-to-that-prime levels.
+They are formulas for the canonical generic-fiber diagrams and
+therefore base change to $\mathbf C_2$. No good reduction of the
+chosen integral model at two is required. A square scalar unit
+which is a natural identity on the underlying moduli acts on a
+parallel algebraic central character of even weight by an even
+power of its global norm, hence by one. Additional smooth labels
+use their given effective descent on the original coefficient.
+
+Use right flag coordinates $P\backslash G$. A Hodge--Tate
+subspace whose coordinates in $\eta_*$ are $L_*$ has coordinates
+$c_2^{-1}L_*$ in $\eta_1$. Equivalently
+\[
+ \pi_{{\rm HT},{\rm full}}=\pi_{{\rm HT},*}\,c_2
+\]
+in the right flag coordinates, since the right period point of a
+torsor point $xP$ is $Px^{-1}$; see \cite[\S4.4.10 and
+Remark~4.4.11]{mctHigherColeman}. In particular an away arrow
+and a polarization-rescaling arrow leave the dyadic part of the marked rank-four frame $\eta_1$
+unchanged. For the two common presentations this says
+$\pi_{{\rm HT},j}=\pi_{{\rm HT},i}c_{i,2}c_{j,2}^{-1}$.
+One may initially retain $cg$ as a representative on an away
+arrow, so $(cg)_2=c_2$. Replacing representatives by diagonal
+ones uses the actual marked overlap; the two dyadic representatives
+are diagonal. This calculation uses all finite labels through
+which the overlap is made.
+
+On chart $c$ a coefficient $\mathcal F$ thus has expression
+$\pi_{{\rm HT},*}^* R_{c_2}^*\mathcal F$, with $R$ right
+translation on the flag variety. The parabolics and the flag
+varieties for the full and common groups have the same derived
+flag. The diagonal torus preserves each cell $P\backslash PwB$
+and its finite unions. It takes neighborhoods cofinally to
+neighborhoods, so it also preserves the germs of supports.
+Pullbacks of coefficients, natural restriction or extension maps,
+and the maps in the successive localization triangles therefore
+give the same diagram under marked overlap. For a map of
+coefficients with the original torus linearization this is its
+ordinary naturality applied to $R_{c_2}$; no change of linearization
+or Weyl permutation is made. In particular a horizontal operator
+defined on these coefficient torsors by a Cartan element $H$ is
+transported to the operator for $\operatorname{Ad}(c_2)H=H$:
+differentiate the torus translation in the displayed flag square.
+For an arrow between different coefficient lines it is the whole
+arrow, including both line transports, that is conjugated. This
+also explains the compatibility for a finite linearized
+Levi--BGG diagram once its coefficient maps are given.
+
+For a toroidal diagram choose compatible cone decompositions and a
+common refinement for the finite list of arrows by
+\cite[\S\S3.5--3.6]{BCGP21}. The common inclusion induces an isomorphism of adjoint
+groups. Proposition~4.4.42(1)--(2) of
+\cite{mctHigherColeman} therefore gives a finite map on the
+toroidal compactifications for the induced fans, including after
+the Hecke level translations. On each matched connected component
+it is an isomorphism on the dense open by
+\eqref{mct:square-equality}. The compactified map on this component
+is finite birational onto a normal toroidal compactification, hence
+an isomorphism. It identifies the boundary ideals and their
+incidence maps. This use of parts (1)--(2) needs no normal-subgroup
+assumption on the levels.
+For the extended Hodge--Tate map one uses the logarithmic
+Hodge--Tate sequence on the toroidal tower
+\cite[\S4.4.8--4.4.11]{mctHigherColeman}. The change of frame
+acts on this sequence and on the polarization line by the two
+displayed tuple formulas, and induces the same right-flag
+identity. Thus the formulas also apply to inverse images of
+boundary labels and to the canonical/subcanonical comparison
+whenever these are terms of the marked diagram.
+
+Finally restrict the original finite correspondence to the
+open-and-closed source and target components. Pullback is
+restriction to its source and the trace is the sum over all its
+branches, with the original coefficient transport. Decomposition
+by components consequently expresses this operation as a matrix,
+whose rows and columns run over the retained labels. This statement on
+a toroidal coefficient diagram uses the actual trace for each leg
+and its compatibility with the fan-change comparisons. In general
+a single common fan does not make all legs finite flat
+\cite[Remarks~5.2.8 and 5.3.6]{mctHigherColeman}.
+For the canonical and subcanonical coefficients, use the fan for
+each finite trace leg and compare the other fans by the
+$R\pi_*$-isomorphisms of \cite[Theorem~4.1.8 and \S4.2.2]{mctHigherColeman}.
+The equalities of sheaf maps are the ones on the dense interior:
+after the fan comparison their targets are locally free, so this
+determines them everywhere. The same argument applies on a fixed
+quasi-compact affinoid for a coefficient pulled back under fan
+change that is locally a direct summand of $c_0$ of the structure
+sheaf (respectively its cusp ideal). Indeed take the finite
+affinoid acyclic cover and the augmented \v{C}ech complexes for
+the structural $R\pi_*$ comparison there. Exactness gives closed
+images because the images are kernels, and the open mapping
+theorem gives uniformly bounded lifts from each image. Applied
+coordinatewise such lifts send null sequences to null sequences,
+so the corresponding $c_0$ complexes remain exact. A given
+projector passes this assertion to its direct summand. Uniqueness
+of the extensions of the actual trace is checked coordinatewise
+in these torsion-free sheaves on each leg. More generally for any
+other coefficient this argument is used only with its specified
+fan-change equivalences and compatible trace maps. With
+quasi-compact source and target opens and quasi-compact complements
+of the supports on both sides, \cite[Lemma~5.2.6]{mctHigherColeman}
+represents this operation using finite \v{C}ech complexes of
+projective Banach modules. Recombining the entries recovers the original operator;
+no division by an orbit size is involved. A list closed under
+the endpoints and overlaps of these particular correspondences
+suffices, since their powers are compositions of the resulting
+endomorphisms on the original diagram. A full good eigencharacter
+uses the full algebra of such operators, even when its image on
+a fixed finite-dimensional diagram is generated by a finite subset.
+\end{proof}
+
+\begin{corollary}\label{mct:exact-slice}
+On the tower of Proposition~\ref{mct:branches}, at each fixed
+initial component label the extra $Z'$ acts by translation on its
+own profinite factor. For a coefficient pulled back on this factor,
+the exact $Z'=1$ subspace is the common family, and the diagonal
+center $Z_c$ and the initial finite labels still act. The same
+description with evaluation against the prescribed character holds
+for an exact smooth $Z'$-character. On the resulting finite
+Hecke-stable diagrams a genuine characteristic-zero primary is
+carried by the same finite sum traces.
+\end{corollary}
+
+The component decomposition gives an explicit finite-level
+formula for the prescribed scalar character. Taking the limit
+with all initial components retained identifies the required part
+of the tower and the supported maps on it.
+
+\begin{proof}
+At level $n$, \eqref{mct:component-product} identifies sections or
+cochains with functions on $Z'/Z'_n$ valued in the corresponding
+common family. Transitions are pullback of the component labels
+and the genuine level maps internally. At finite coefficient
+precision, direct limit gives locally constant functions with
+values in the common tower: a locally constant function on a
+compact profinite group has finite image, and both its finite
+partition and its finitely many values occur at one common level.
+Passing to the specified coefficient-adic completion gives
+continuous functions; the same evaluation works on their
+locally analytic subspace. A translation-invariant function is
+constant and is recovered by evaluation at $1$; an exact-character
+function is determined by the same value multiplied by its character
+for the right-translation convention. A translation of its argument
+thus contributes that character, including its finite part.
+Parallel algebraic central weights vanish infinitesimally on
+$Z'$ by the trace-zero construction, and the finite part of any
+specified smooth character can either be retained or killed on a
+deep subgroup while keeping its old finite cosets. More explicitly,
+if an original trace-zero subgroup $Z'_{\rm old}$ is prescribed,
+choose the new $Z'$ within it by shrinking the lattices in the same
+Lie subspaces. On the $Z'$-character space, the operators
+$\xi(h)^{-1}h$ for $h\in Z'_{\rm old}$ factor through the finite
+group $Z'_{\rm old}/Z'$. Taking its invariants recovers the exact
+old character. Over characteristic zero the sum of these operators
+divided by that fixed group order realizes the projection; this
+index can be even. Retaining all the initial components in this
+calculation is essential since the finite group can permute them.
+The corresponding projection for an old tame level commutes with
+the central operations. Throughout, the common center $Z_c$ has
+its original action. This describes the actual exact-character
+subspace of the original representation.
+It leaves any calculation of derived invariants or of Lie algebra
+cohomology to the corresponding derived functor.
+
+For clarity, on any fixed finite-dimensional simultaneous
+cohomology diagram with the specified commuting Hecke operations,
+take the image of their algebra on the direct sum of its vertices.
+It is a finite-dimensional commutative algebra. After finite
+coefficient extension it is the product of its local Artin
+factors. The idempotent for the desired character commutes with
+every arrow since the marked operators commute with those arrows.
+Equivalently choose a linear combination of a finite set of
+actual operators separating the finitely many residue characters
+(the excluded combinations lie in finitely many hyperplanes),
+and use polynomial Chinese remaindering on sufficiently large
+powers of its distinct linear factors. This preserves the whole
+local primary including its nilpotents. If one works in a
+derived diagram, the same argument applies to a given finite
+commutative algebra acting there, by splitting its idempotents;
+a finite-dimensional cohomological projector alone supplies only
+a projector on that cohomology. This establishes the asserted
+transport on its stated finite objects, without positing an action
+on arbitrary support germs from an action on completed cohomology.
+\end{proof}
+
+
+\begin{lemma}\label{mct:finite-spectral-label}
+Fix one bounded finite diagram of these marked coefficient complexes,
+with their natural coefficient and support arrows, and the
+fan-change equivalences and traces just specified. Form the
+positive dyadic operator $T$ and the away operators as natural
+morphisms of this diagram, using the finite marked correspondences
+and common \v{C}ech roofs. Use one local spectral polynomial for
+$T$ selecting compatible Fredholm factors at its vertices, and
+take the original normalization on each vertex. Assume that its coefficient map for $T$ is constructed
+from the marked dyadic isogeny and frames and that its support
+pairs and projective Banach models satisfy the hypotheses of
+\cite[Lemmas~2.4.6 and 5.2.6]{mctHigherColeman}. On a fixed
+coefficient fiber with finite-dimensional cohomology of the
+Fredholm factors, each simultaneous good-Hecke primary is a
+derived direct summand on this same diagram.
+\end{lemma}
+
+A finite list of spherical operators separates the required
+systems. Localization by polynomials in these operators preserves
+the maps between the terms and keeps the finite labels fixed
+throughout.
+
+\begin{proof}
+Choose finitely many spherical double cosets separating the finite
+set of different simultaneous residue characters on the indicated
+fiber; then choose a linear combination $H$ separating them as in
+Corollary~\ref{mct:exact-slice}. Use the actual finite correspondences
+to define this operator on all vertices before projection.
+For a summand $h$ away from two and the chosen positive element $t$
+at two, the intermediate level for the first changes only the tame
+factor and the one for the second only the dyadic factor. The
+marked common refinement imposes both level conditions. Right
+translations by $h$ and $t$ commute there, and $h$ leaves the
+dyadic frame and its coefficient map unchanged. The two finite
+coset sums over the independent factors in either order coincide.
+The index converting sum and average in the dyadic operation is
+also unchanged on a translated chart: conjugating its compact
+unipotent $N$ by $c_2$ preserves $[N:tNt^{-1}]$ since $c_2$
+and $t$ commute. Thus $H$ and the originally normalized $T$
+commute on the full marked frame diagram. On compactifications
+use the fan-change equivalences and compatible traces for each
+leg as above. The finite, flat base-change formula is used on
+the Cartesian frame diagram of independent level changes;
+\cite[Lemma~5.2.10]{mctHigherColeman} requires Cartesianity.
+After extending the trace comparisons, take a common finite
+\v{C}ech refinement for all vertices, arrows and both composites.
+The refinements are natural roofs of diagrams, with vertexwise
+quasi-isomorphic backward arrows. These arrows are inverted
+in the derived category of diagrams. The ordinary alternating
+\v{C}ech refinement homotopy is natural in the coefficients
+and bounded, since it is a finite sum of restrictions.
+Consequently $HT=TH$ there. Vertexwise endomorphisms with no
+such compatible roofs would not give this conclusion.
+
+Here are details for making the local Fredholm object on that
+one diagram, working at the indicated coefficient fiber. Take
+the fiber of the natural map from the diagram $M$ to its
+telescope $M[1/q(T)]=\operatorname{hocolim}(M
+\xrightarrow{q(T)}M\xrightarrow{q(T)}\cdots)$. This
+construction is made in the derived category of diagrams of
+coefficient vector spaces, with its natural $T$-action. It
+commutes with evaluation at each vertex. On a given local
+Fredholm factor a power of $q(T)$ is zero; on its complement
+$q(T)$ is invertible, by \cite[Proposition~6.1.11 and
+Remark~6.1.16]{mctHigherColeman} for the chosen local compact
+operator. The telescope at the vertex is consequently the
+complement and its fiber is the desired local factor. The
+resulting fiber diagram is bounded. A uniform power of $q(T)$
+kills its cohomology because the list of vertices is finite.
+The truncation argument below then shows a power is zero as
+a morphism of the diagram. In the defining triangle the
+connecting map from the telescope to the shifted fiber
+commutes with $q(T)$; it vanishes since $q(T)$ is invertible
+on the source and nilpotent on the target. The triangle thus
+splits. The natural action of the actual $H$ preserves the
+spectral fiber by commutation. On the resulting bounded diagram a
+polynomial $p(H)=\prod_i(H-h_i)^{m_i}$ kills all cohomology;
+choose $m_i$ larger than the sizes of the corresponding generalized
+blocks on all vertices. If the cohomological range is $[a,b]$,
+then $p(H)^{b-a+1}=0$ in the bounded derived category of the
+diagram. Indeed functorial truncation gives its finite filtration
+by degrees. The composite of $p(H)$ with the projection to
+$H^b[-b]$ vanishes by naturality, so $p(H)$ factors through
+$\tau_{\le b-1}$. It commutes with the inclusion of that
+truncation via its own restriction. Induction on the range gives
+the asserted exponent. Cohomology
+and truncation are taken on the actual diagram, objectwise.
+Polynomial Chinese remaindering for the distinct scalars $h_i$
+now gives the required idempotent as a polynomial in this one
+derived operator $H$. At each vertex it selects exactly the
+entire corresponding simultaneous good-Hecke primary. This
+argument uses the fixed local Fredholm model and carries every
+given finite tame and compact-character label along its maps.
+\end{proof}
+\begin{lemma}\label{mct:partial-horizontal}
+Extend scalars to a dyadic coefficient field containing all
+embeddings $\tau:F\hookrightarrow\overline{\mathbf Q}_2$; put
+$d=[F:\mathbf Q]$. At the base Siegel flag let $\mu_\tau$ denote
+the differential of $t\mapsto\operatorname{diag}(t,t,1,1)$ in
+the $\tau$ factor only, $J_\tau$ the scalar identity matrix in
+that factor, and $J=\sum_\sigma J_\sigma$. Write $H$ for the
+horizontal infinitesimal Levi action in the right-translation
+convention, and $\Theta_\tau=-H(\mu_\tau)$. On the original
+locally analytic space with exact parallel scalar character
+$\Omega$, after passage to the marked common tower, one has
+\begin{equation}
+ \Theta_\tau=-H\left(\mu_\tau-\tfrac12J_\tau+
+                              \tfrac1{2d}J\right).
+ \label{mct:partial-projection}
+\end{equation}
+This holds if on deep dyadic scalars $\Omega$ is a power of
+the norm times a locally constant character. It holds also on
+the trace-zero slice of the original tower in
+Corollary~\ref{mct:exact-slice}. The operator $H(J)$ is kept.
+\end{lemma}
+
+Split the scalar differential by embedding and compute the
+induced action on a chart. The coefficient contribution has to be
+carried through the projection as well, which fixes the common
+sign after localization.
+
+\begin{proof}
+Writing $e_\tau$ for the $\tau$th idempotent in the split scalar
+algebra, $d\nu(\mu_\tau)=e_\tau$ and $d\nu(J_\tau)=2e_\tau$.
+The argument of $H$ on the right has every multiplier coordinate
+equal to $1/d$, and so is in the common-similitude Lie algebra.
+It is in the center of the corresponding Siegel Levi. The
+difference between the two arguments is the full-group central
+element $Z=J_\tau/2-J/(2d)$, whose scalar coordinates have sum
+zero.
+
+On the original tower the horizontal action $H(Z)$ equals the
+infinitesimal action $dR(Z)$ of actual translation. In fact the
+central-action comparison in \cite[Theorem~4.4.4 and
+Lemma~4.4.5]{aoLanPan} identifies the infinitesimal action of
+$Z(U(\mathfrak g))$ on the locally analytic structure sheaf with
+the horizontal action of its image in $Z(U(\mathfrak m))$.
+Here $\mathfrak g$ is the full Lie algebra, $\mathfrak m$ the
+Siegel Levi and $\mathfrak n$ its unipotent radical. The map is
+projection to $U(\mathfrak g)/\mathfrak n U(\mathfrak g)$, on
+which $U(\mathfrak m)$ embeds by PBW. A scalar linear element
+$Z$ already belongs to $\mathfrak m$, hence maps to itself.
+Equivalently the half-sum shift in (4.4.3) of that paper is zero
+on $Z$: every radical root restricts trivially to full scalars.
+This is equality of operators on the sheaf. It passes to the
+localized coefficient diagrams by equivariance, i.e. one includes
+the differential of the coefficient character on both sides if
+the sheaf is tensored by such a line. It passes to locally
+analytic completed cohomology with these same actions. In both
+actions the derivative is that of $f(x\exp(tZ))$ in right
+translation coordinates; the sign defining $\Theta_\tau$ is
+applied afterwards.
+
+On vectors with exact character $\Omega$, $dR(Z)=d\Omega(Z)$.
+The derivative of a norm power is a multiple of the sum of the
+scalar coordinates and a locally constant character has zero
+derivative. Thus $d\Omega(Z)=0$. Equally, the trace-zero space
+is the direct sum of $\mathfrak k$ and $\mathfrak z'$ from
+Proposition~\ref{mct:branches}. The former acts trivially on the
+effective tower (and on a descending parallel coefficient); the
+latter acts trivially on the exact $Z'=1$ slice. These statements
+hold on all generalized multiplicities for the other commuting
+operators since the center here is fixed exactly. Formula
+\eqref{mct:partial-projection} follows by linearity. The marked
+charts conjugate by diagonal elements, which fix both sides of
+the displayed Lie algebra identity. The common central term is
+therefore present on every chart with the same sign.
+\end{proof}
+

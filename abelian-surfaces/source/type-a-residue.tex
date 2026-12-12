@@ -1,0 +1,37 @@
+\begin{lemma}[A nonzero edge kernel at the closed point]
+\label{lem:edge-kernel-specialization}
+Let $(R,\mathfrak m,k)$ be a complete noetherian local domain with
+fraction field $K$. For every $j\geq 1$ let $u_j:P_j\to Q_j$ be a
+map of complexes of $R/\mathfrak m^j$-modules, compatibly with
+transition from $j+1$ to $j$. Suppose there are commuting diagrams
+of exact triangles for $X=P,Q$ of the form
+\[
+ X_1\otimes_k(\mathfrak m^j/\mathfrak m^{j+1})
+        \longrightarrow X_{j+1}\longrightarrow X_j
+        \longrightarrow
+        \big(X_1\otimes_k(\mathfrak m^j/\mathfrak m^{j+1})\big)[1],
+\]
+on whose first terms the vertical map is $u_1\otimes 1$. Suppose
+$H^{-1}(Q_1)=0$. If the induced map
+\[
+ (\varprojlim_j H^0(P_j))\otimes_R K
+  \longrightarrow (\varprojlim_j H^0(Q_j))\otimes_R K
+\]
+has nonzero kernel, then $H^0(u_1)$ has nonzero kernel.
+\end{lemma}
+
+\begin{proof}
+The long exact sequences give $H^{-1}(Q_j)=0$ by induction, since
+tensor product with the graded piece over $k$ is exact. Suppose
+$H^0(u_1)$ were injective. Assume inductively that $H^0(u_j)$ is
+injective and take an element in the kernel at order $j+1$. Its
+reduction at order $j$ is zero, so it lifts from some
+$y\in H^0(P_1)\otimes_k(\mathfrak m^j/\mathfrak m^{j+1})$.
+Its image under $H^0(u_1)\otimes 1$ maps to zero in $H^0(Q_{j+1})$.
+The map from the first target term into $H^0(Q_{j+1})$ is injective
+by $H^{-1}(Q_j)=0$. Thus $(H^0(u_1)\otimes 1)y=0$, whence $y=0$
+by the assumed residue injectivity. The map is therefore injective
+at every order. Inverse limits preserve injections, and localization
+at the nonzero elements of the domain is flat. This contradicts the
+given kernel over $K$.
+\end{proof}

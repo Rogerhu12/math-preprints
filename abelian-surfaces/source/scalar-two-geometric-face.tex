@@ -1,0 +1,1382 @@
+\subsection{The cyclotomic projection of the geometric first-face diagram}
+\label{sec:scalar-two-geometric-face}
+
+Let $F$ be the Hilbert--Siegel ground, $n=3[F:\mathbf Q]$, and use the
+effective common-similitude group and the labelled horizontal operators
+of Section~\ref{sec:common-multiplier-sen}. Fix the original tame
+level, toroidal compactification up to subdivision, ordered nonzero
+dyadic cut and compact torus characters. All coefficients are rational
+before extension to $C=\mathbf C_2$ over a sufficiently large finite
+extension $L/\mathbf Q_2$. Put $L_\infty=L(\mu_{2^\infty})$,
+$H=G_{L_\infty}$ and $\Gamma=G_L/H$, with parameter $\chi$.
+A finite weight thickening $B$ means the quotient by a power of the
+weight maximal ideal at the specified column weight. Its Galois and
+left group actions are trivial. Its right infinitesimal and integrated
+character actions are the actual deformed ones.
+
+When the original arithmetic variety has full similitudes, keep
+its actual positive levels at the odd Taylor places. The
+common-similitude calculation below is on its marked dyadic
+charts. At the original tame level use
+Propositions~\ref{mct:branches} and~\ref{mct:marked-transport}
+and the exact central character of Corollary~\ref{mct:exact-slice}.
+In the Taylor diagram every new local level contains the same
+scalar units: its effective diamond coordinates are trivial on
+scalars. Intersecting the old level with it therefore leaves the
+scalar-unit group unchanged and can only shrink its multiplier
+group. The square equality of Lemma~\ref{mct:square-tower} thus
+continues to hold, also in the indicated conjugate intersections,
+since all old central squares still occur. Keep all the refined
+component labels. Each leg of an odd finite marking is represented
+by pullback and the sum over the actual lifted sheets on these
+charts. A translation changes the full markings at the odd slot;
+its change of dyadic chart is precisely the frame transport of
+Proposition~\ref{mct:marked-transport}. This description uses the
+two spin translation operators of the full group on the union of
+the charts. They need not be individual cocharacters of the common
+group supported at a single place. An extra effective trace-zero
+central direction at two is evaluated at the prescribed exact
+character as in Corollary~\ref{mct:exact-slice}. On the regular
+function model its right Lie cochains are the analytic de Rham
+complex in that coordinate, after untwisting the character;
+integration on smaller balls gives its degree-zero orbit functions.
+The finite compact character is then imposed on those functions.
+This argument does not require a maximal-rank closure of the global
+units. Arithmetic descent below is on the original full marked
+complexes over the finite definition field. Passing to an individual
+geometric chart is only used to calculate their coefficient maps.
+
+For a geometric complex $M$ with descent to $L$, form
+\[
+ {\cal S}(M)=\mathop{\rm colim}_{h}
+ R\Gamma_{\rm cts}\bigl(G_L,M\widehat\otimes_{\mathbf Q_2}
+                   {\cal C}^{\rm an}_h(\Gamma,\mathbf Q_2)\bigr).
+ \tag{1}
+\]
+Here the functions are analytic on the finitely many balls of a
+fixed radius. The descent action translates them on the left. Right
+translation commutes with this action and differentiation in
+$\log\chi$ defines $\partial$. On a degree-zero invariant its orbit
+function is $t\mapsto t v$ with $v$ fixed by $H$; in particular
+$\partial$ on a cyclotomic twist by $1$ has eigenvalue $1$. The
+$L_\infty$-scalar $a$ acts as the locally constant function
+$t\mapsto t(a)$. Write
+\[
+                   D=\partial-\sum_\tau\Theta_\tau .
+ \tag{2}
+\]
+The $\Theta_\tau$ act on the left-radical-invariant coefficient
+\emph{before} geometric descent. Thus (2) is defined on the original
+unreduced geometric diagram independently of a Galois realization of
+an eigenpacket.
+
+\begin{proposition}\label{prop:scalar-two-geometric-face}
+Use the unreduced geometric realizations of the right Lie presentations,
+compact shifts and supported endpoint maps of
+Proposition~\ref{prop:old-first-face-geometric-square}. At the original
+tame level the generalized zero part of (2), followed by extension
+from $L_\infty$ to $C$, is canonically the reduced geometric
+realization. The comparison respects restriction to the supported
+pair, both minimal projections, their comparison on the finite
+line, and the connecting maps. On unshifted Borel columns and their
+minimal projections this holds for every $B$. The compact resolution
+and singular-vector arrows are taken at their specified column weights.
+
+On a finite-order marked geometric diagram take the genuine derived
+coefficient filtration in the Taylor variables, of length $a$, whose
+successive quotients are the original tame-level diagrams on its
+monomial pieces. Use the same assertion with the actual old summand
+when the augmentation maps give a summand. On the resulting
+unreduced cohomologies,
+\[
+                 \left(\prod_{i=0}^{n}(D+i)\right)^{a}=0,\qquad
+                 D^{a}=0\quad\hbox{on the generalized zero part}.       \tag{3}
+\]
+The integer $a$ is independent of the order of $B$. The canonical
+generalized-zero projection is an exact operation on the coefficient
+triangles and the restricted first-face diagram. At the residue its
+comparison with the reduced diagram gives the actual finite-line
+map and boundary map with their original normalizations. For an
+all-plus graph the assertion uses the augmentation through the marked
+deck trace and the spherical Weyl sum. It also applies to a
+positive-diamond localization whose actual augmentation factors
+through old copies, on the summand specified by that factorization.
+
+The comparison includes bounded families of old cochains
+modulo families of norm tending to zero along the fixed
+ultrafilter. One takes this quotient at a fixed Banach
+stage before taking the colimit over stages. In particular,
+for each fixed stage and degree in a comparison cone
+with acyclic colimit over a countable sequence of Banach
+complexes, all cycles there have primitives in a common later
+stage with norm at most a constant times the original
+cycle norm. The same assertion applies to continuous
+functions on each fixed power of a profinite group.
+\end{proposition}
+
+Descent of a right Lie coefficient complex gives a cyclotomic
+operator on the unreduced geometric complex. Inverting the
+operator on its nonzero primary leaves a zero primary identified
+with the reduced coefficients. Applying the same decomposition to
+the restriction and projection maps identifies the boundary
+morphism at the residue.
+
+\begin{proof}
+First fix the coefficients for the calculation.
+With $\mathfrak u^0$ the moving Siegel radical on the flag, the left
+coefficient of the Borel and Siegel right Lie complexes is
+\[
+ {\cal C}^{\rm la}=
+  ({\cal O}_{G,e}\widehat\otimes{\cal O}_{\rm Fl})
+                         ^{\mathfrak u^0_{\rm left}} .
+\]
+In a moving parabolic frame multiplication gives coordinates along
+the radical and complementary coordinates. Left radical invariants
+in the group germ are the functions in the latter coordinates;
+the positive-degree de Rham cohomology in the former vanishes by
+integration on smaller balls. The right Lie exterior coefficients
+are constant for this left action. On the closed and adjacent strata
+one has the corresponding Levi coefficient, its algebraic twists or
+the restricted right Lie presentation. Each term is a germ system
+of rational Banach free sheaves or direct summands on a chart,
+integrated on smaller compact balls and killed by $\mathfrak u^0$
+on the left. Evaluation and restriction of a finite line respect
+that structure. Open supports are computed by taking the same
+restriction cones on the strict-neighborhood systems as for the
+original comparison. In particular a derived endpoint morphism is
+realized on its coefficient diagram, before applying a cohomology
+functor.
+
+At fixed weight order a right torus character is its finite
+Taylor polynomial with coefficients in $B$, times its given smooth
+and algebraic factors. After shrinking the torus ball it is an
+integrated action. The right Chevalley--Eilenberg differentials
+include the nilpotent weight operators. The underlying left terms
+are the preceding terms tensored with finite-dimensional rational
+coefficient spaces. Changing the right differential leaves the
+left radical and its action on these terms unchanged. All the
+differentials that occur are morphisms for the left horizontal
+action, including exterior-argument terms in an equivariant
+presentation.
+
+Write $VB(T)$ for unreduced descent of such a coefficient term $T$.
+The cohomology sheaves have the natural description
+\[
+ {\cal H}^i VB(T)=VB^0(T)\otimes_{{\cal O}^{\rm sm}}
+                       \Omega^i_{\rm sm}(\log)(-i)
+                     \qquad(0\le i\le n).                            \tag{4}
+\]
+The geometric formula and its cup product are
+\href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni, Theorem 4.5.4(2), (4.5.13)}. Here the forms carry
+their finite-level rational structure. To check the arithmetic
+normalization, take a logarithmic toric chart and its tower of
+dyadic roots of the coordinates. Its geometric translation group
+is $\Lambda=\mathbf Z_2(1)^n$. After decompletion the radical-trivial
+term has zero geometric Lie derivative: the geometric Sen map on
+the regular germ is the left moving radical action, and the
+right exterior factors have trivial left action. On a sufficiently
+small open subgroup the decompleted analytic action in these
+directions is therefore locally constant. Computing on the toric
+monomials, a nontrivial root character has a generator difference
+of inverse norm at most $2$ in at least one coordinate, so its
+Koszul complex contracts. The invariant column contributes the
+exterior algebra of the continuous coordinate homomorphisms on
+$\Lambda$. Thus (4) is multiplication of invariant sections by cup
+with the unit Kummer classes, followed, at a fixed finite quotient,
+by characteristic-zero descent. Under $G_L$ these homomorphisms
+transform by $\chi^{-1}$ on each factor. The unit identification
+with logarithmic forms is the logarithmic Hodge--Tate comparison
+of \href{https://arxiv.org/abs/1803.05786}{Diao--Lan--Liu--Zhu,
+Sections 3.1--3.3}. This computation checks the inverse Tate twist
+also on boundary charts. The cup description is intrinsic and
+commutes with pullback, and with correspondence traces by the
+projection formula on a common refinement. A coefficient endomorphism
+$\Theta_\tau$ acts only on $VB^0(T)$ in (4).
+
+For rational $T$, the arithmetic Sen operator on $VB^0(T)$ is the
+horizontal action of the Hodge cocharacter by
+\href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni, Theorem 4.5.4(4) and Theorem 4.5.20(9)}.
+The sum of the chosen common-similitude lifts is precisely that
+cocharacter. On the rational differential bundle on the finite
+chart the arithmetic derivative is zero, and on the inverse twist
+in (4) it is $-i$. Consequently on (4), including its coefficient
+restriction and the differential between right Lie terms,
+\[
+                         D=-i\cdot 1.                                \tag{5}
+\]
+The computation applies to the cochains (1) for the following reason.
+
+On the old charts the finite-stage Sen frames in the proof of
+\href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni, Theorem 4.5.4(1),(4), from (4.5.12) through (4.5.16)}
+give summands of orthonormalizable Banach modules over a finite-level
+affinoid. For the arithmetic frame use the relative decompletion
+of \href{https://arxiv.org/abs/2205.02016}{Rodr\'iguez Camargo,
+Theorem 2.4.4} on the toric and cyclotomic tower on a small chart.
+Here one first decompletes for the geometric translation group.
+Since the geometric derivative vanishes, the decompleted term at
+a sufficiently deep root level $m$ is precisely the invariant module
+for $2^m\Lambda$: in its analytic frame that subgroup has zero
+logarithms, and the nontrivial monomial columns computed in (4)
+have no invariants. The cyclotomic group normalizes $2^m\Lambda$,
+so it preserves this module. Its scalar ring is the finite root-level
+chart over $\widehat L_\infty$.
+\href{https://arxiv.org/abs/2209.01057}{Rodr\'iguez Camargo,
+\emph{Locally analytic completed cohomology}, Section 7.3,
+Lemma 7.3.1} gives the cyclotomic Sen theory on this ring,
+including rational localizations and finite \'etale changes
+of the initial toric chart. Apply the Banach decompletion theorem a
+second time to this action, as in that section; part (3) gives
+concentration of derived locally analytic vectors in degree zero.
+The required smallness holds for the rational analytic germ stages:
+on the group unit ball each coordinate substitution for an element
+of a sufficiently small subgroup differs from the original one by
+a fixed positive valuation. The same bound holds on every integral
+monomial and on their restricted sum. The finitely many algebraic
+and Artin coefficient matrices satisfy the same estimate after
+shrinking. One way to preserve the small frame under descent from the compact
+dyadic torsor is the following. Work over the perfectoid chart
+with all two-power roots of the toric parameters, including
+unit parameters, over the completed cyclotomic base. Take
+$K$ pro-two by a fixed level change. Each effective finite
+frame torsor for $K/K_j$, with $K_j$ open normal, is finite
+\'etale here. Indeed its normalization is Kummer \'etale by
+\cite[Proposition~4.2.1]{ibDLLZ}, and the inertia indices divide
+powers of two, removed by these roots. If all prime-to-two
+Kummer roots were included as well, first take invariants for
+their deck group: on smooth torsion coefficients each finite
+orbit is averaged with an odd denominator, so invariants are
+exact, with norm bound one at every precision. The monomial
+calculation above is on the remaining two-power tower.
+
+Write $R\to S$ for the affinoid algebra of such a finite torsor.
+By \cite[Theorem~7.9(iii)]{TypeA-Perfectoid}, $S^\circ$ is
+almost finite \'etale over $R^\circ$, with the same assertion
+after finite \'etale base change. Here circles denote
+power-bounded elements. In particular the trace ideal
+$J=\operatorname{Tr}_{S/R}(S^\circ)$ becomes the unit ideal
+almost after extension to $S^\circ$: the base-changed cover
+splits as a product by the torsor identity, and the trace
+there is the sum. To descend the bound, for any scalar $\xi$
+of positive valuation write $\xi=\sum_i a_i b_i$ with
+$a_i\in J$ and $b_i\in S^\circ$. Take the degree-$[K:K_j]$
+norm of this equality. The coefficients of the norm polynomial
+in the $a_i$ are integral, since after pullback they are sums
+of products of conjugates of the $b_i$ and the cover is
+surjective. Thus $\xi^{[K:K_j]}\in J$. The base has scalars
+of arbitrarily small positive valuation, so dividing a trace
+preimage by this power gives $x_j$ of trace one and norm at
+most $2^\delta$ for any fixed $\delta>0$, independently of $j$.
+Use the $K$-stable integral norm. For an upstairs basis vector $v$
+with $\sup_{g\in K}\|gv-v\|\le2^{-c}$, average
+$\sum_{g\in K/K_j}g(x_jv)$ using chosen lifts. The result is within
+$2^{\delta-c}$ of $v$. If $K_j$ moves $v$ by at most
+$2^{-\delta-c'}$, permuting the representatives shows that $K$
+moves this average by at most $2^{-c'}$. Continuity allows any
+$c'>c$ for this fixed vector. Iterate with $0<\delta<c/2$ and
+$c'$ increasing by one at each stage. The resulting $K$-invariant
+columns are uniformly within $2^{-c/2}$ of the original orthonormal
+columns. They give a bounded change of basis with bounded inverse
+by a geometric series, also for a restricted sum. The arithmetic
+and toric actions still preserve the new frame modulo a fixed
+positive valuation because they are isometries and preserve the
+old frame to that accuracy. Finite averaging projectors may be
+applied after this calculation. This is the relatively analytic
+Banach condition used in
+the proof of (4.5.6). Passing to the zero geometric Lie part as in
+(4) leaves a frame over the cyclotomic completion of the finite
+chart. A further sufficiently small cyclotomic subgroup acts
+analytically in a frame over a finite cyclotomic stage. This is
+the arithmetic Sen frame of the cited theorem, with other geometric
+coordinates now at finite level. Chart and coefficient indices may
+increase. The frame is used only to compute the canonical
+inclusion of orbit functions and its derivative.
+
+Here are details of the cyclotomic cochain calculation. On an
+orthonormal frame above the cyclotomic completion the $H$ calculation
+is coordinatewise Tate acyclicity
+$R\Gamma(H,C)=\widehat L_\infty[0]$. This applies to a restricted
+sum of copies of $C$: the open mapping theorem on the Banach space
+of scalar continuous cocycles supplies primitives bounded by a
+fixed multiple of the cocycle norm in each positive degree. Hence
+a null sequence of scalar cocycles has a null sequence of primitives.
+Continuous functions from a compact space into a restricted sum
+have uniformly vanishing tails. The same holds for summands,
+including the Banach function factor in (1).
+
+In the remaining procyclic calculation, a bounded inverse
+permits the radius of analytic functions in (1) to be fixed
+first. Over $L_m^0=\mathbf Q_2(\mu_{2^m})$, $m\ge2$, the powers
+$\xi^j$, $0\le j<2^s$, of a primitive root at depth $m+s$
+are an integral basis of the deeper cyclotomic level. Indeed the
+extension is totally ramified of degree $2^s$ with uniformizer
+$\xi-1$ and the monomial change of basis is integral unitriangular.
+The coefficient sup norm differs from the field norm by at most
+a factor $2$, by testing powers of $2$ on the integral lattices.
+The projection to the constant monomial is the normalized trace.
+A generator $\gamma$ of $1+2^m\mathbf Z_2$ acts by a permutation
+of the remaining monomials times roots in $L_m^0$. If $j>0$, put
+$v=v_2(j)<s$. The orbit of its exponent modulo $2^s$ has length
+$l=2^{\max(0,s-m-v)}$. Since
+$v_2(\chi(\gamma)^l-1)=m+v_2(l)$, the action of $\gamma^l$ on
+this monomial multiplies by a nontrivial root of unity. Its
+difference from one has norm at least $1/2$. The geometric-series
+formula for $(\gamma-1)^{-1}$ therefore gives a bound independent
+of $m,s$ on the trace complement. These coordinate projections and
+inverses pass to the completed tower. For a fixed finite $L$, enlarge
+the initial cyclotomic stage to contain the intersection and use a
+finite basis of $L$ over that intersection. The basis remains
+independent over the completed cyclotomic tower: any algebraic
+element over $\mathbf Q_2$ in that completion belongs to some
+finite stage by Krasner approximation, and one can first replace
+$L$ by a finite Galois extension. The coordinate norms on the
+resulting finite-dimensional completed extension are equivalent,
+with uniform constant for all later cyclotomic stages.
+
+At fixed analytic radius choose $m$ still larger so that the
+action on the function ball, and the analytic action matrix on the
+decompleted frame, differ from identity by less than the reciprocal
+of this uniform bound. Coefficients of that frame are over a fixed
+finite level; thus the trace decomposition commutes with that matrix.
+A Neumann series removes the complementary summand in the two-term
+continuous cohomology for $\gamma$. On the finite-level summand
+the analytic orbit change of frame, on each small coset, conjugates
+the diagonal action to translation in the function variable. After
+subdividing the balls, $\gamma-1$ for translations is its step times
+the derivative times an invertible power series in the scaled
+derivative. The norm of the scaled derivative can be made smaller
+than the convergence radius of $(\exp X-1)/X$ and its inverse.
+The derivative has a primitive on a strictly smaller ball by
+termwise integration, since the denominator of the coefficient of
+degree $j$ is $j+1$. Applying this on the finitely many cosets and
+using restriction followed by the finite transfer proves vanishing
+of higher cyclotomic cohomology in the germ limit. Degree zero
+is the space of analytic orbit functions of the decompleted
+frame. Evaluation at $1$ recovers the original coefficient after
+completed scalar extension at a fixed frame level; right
+differentiation is its arithmetic Sen operator. In particular
+(5) is a cochain identity on the degree-zero orbit-function models
+of the exterior grades, independent of all choices of local frame.
+Finite descent over $L$ acts on the natural comparison, rather
+than on the choice of frame.
+
+For an original bounded right complex use its double complex with
+the geometric descent. Filter by canonical truncation in the
+geometric descent direction on each coefficient term before
+totalization. The filtration and restriction maps are functorial.
+It has $n+1$ steps by (4). On the associated term of index $i$,
+after (1), the operator $D+i$ vanishes by (5). The same is true
+after the fixed \v Cech restrictions, finite support cones and
+the torus character complexes, using their actual restriction
+maps. Thus $\prod_{i=0}^n(D+i)$ annihilates cohomology, and
+the zero primary has $D=0$. A derived endpoint morphism need
+not have been a map of a chosen double-complex filtration. To
+check it, use the natural map in the derived category
+\[
+       VB(T)\longrightarrow
+       VB(T)\otimes^L_{VB({\cal O}_{\rm Fl})}{\cal O}^{\rm sm}
+                              =VB^{\rm red}(T).
+ \tag{6}
+\]
+This is the augmentation of \href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni, Definition 4.5.17}.
+For radical-trivial terms (6) on degree zero is the identity, and
+$VB^{\rm red}(T)=VB^0(T)[0]$ by Remark 4.5.18 of that work.
+Consequently (6) induces an isomorphism from the zero primary
+to the reduced realization. One can also use the canonical
+degree-zero inclusion into unreduced descent and then (6);
+their composite on $VB^0$ is the identity. The map (6) is
+natural on the entire derived category and can be applied to
+any common resolution of the first-face morphism. It identifies
+the restricted finite-to-analytic inclusion and its boundary
+map themselves, without a choice of scalar or splitting. On the
+full, unrestricted group-germ column the composite of this
+zero-degree inclusion with the map into full group coefficients
+is the ordinary orbit-function realization: explicitly,
+$VB^0({\cal C}^{\rm la})={\cal O}^{\rm la}
+={\cal O}^{\rm Rla}$ in the proof of
+\href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni, Theorem 4.5.20(4)}. Its application here is at the
+original tame level, on the common diagram that carries the
+right Lie action.
+
+Passage to a finite cut and to bounded families requires that
+(5) survive the marking construction. A nonzero old spectral
+cut for an operator $U$ can be realized by
+\[
+ \operatorname{fib}\bigl(K\longrightarrow
+             \mathop{\rm colim}_{P(U)}K\bigr),
+ \tag{7}
+\]
+when $P(U)$ is nilpotent on the chosen generalized summand and
+invertible on its complement. Indeed the direct limit vanishes
+on the former and is unchanged on the latter, so the long exact
+sequence gives that summand in every degree. Use the actual compact
+correspondence and iterated finite cuts, or the finite-dimensional
+primary decomposition on its image. On the old flag strata, the
+extra coefficient in (4) is the finite algebraic Levi module
+$\bigwedge^i(\mathfrak u^0)^\vee$. Tensoring a Levi module in
+category $\mathcal O$ with it preserves that category: the tensor
+product is finitely generated (use the coproduct successively on
+a finite basis), has finite weight spaces, and its positive Borel
+action is locally finite. The old compact calculation in
+\href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni, Corollary 3.5.20, Theorems 4.6.45, 4.6.58 and 4.7.2}
+therefore gives finite-dimensional cohomology on the indicated
+cut also for these grades. Use the finite support triangles for
+the adjacent pair. For the weight thickenings, finiteness follows
+inductively by coefficient triangles; (5) was computed directly
+over $B$.
+
+The diagrams can be computed by countably many Banach stages,
+shrinking for a fixed finite list of intersections, support radii
+and operators. The following bound justifies using their actual
+cochain maps on bounded families. In an acyclic colimit of Banach
+complexes take cycles $Z_r$ in a fixed Banach stage. Since the
+colimit is acyclic, $Z_r$ is the union, over later stages $s$,
+of images of the Banach spaces
+\[
+ \{(x,y)\in Z_r\times K_s^{j-1}: \ \iota_{rs}x=dy\}.
+\]
+Include countably many integer-radius balls in these spaces. By
+Baire the closure of one image contains a ball; taking differences
+gives a ball at zero. Lift elements of that ball with successive
+errors smaller by a factor $2$ in the \emph{original} cycle norm.
+The scaled lifts converge in that one later Banach space, and give
+a primitive of norm at most a fixed multiple of the cycle norm.
+In a bounded sequence that is a cycle only modulo null sequences,
+first lift the differential, which is a true cycle of norm tending
+to zero, by this argument. Subtracting these small lifts gives
+true cycles, with bounded primitives after one further stage.
+It follows by using cones that a fixed quasi-isomorphism remains
+one after bounded sequences modulo null sequences along the fixed
+filter, with the stage colimit taken last. The proof works for
+continuous functions on each fixed profinite nerve power: approximate
+a map into the cycle space by locally constant maps and sum the
+bounded lifts of the geometrically decreasing errors. It also
+works for restricted direct sums by the uniform bound on their
+entries.
+
+For a complex with finite cut cohomology include representatives
+of a finite basis in the equation for $(x,y)$. The same bound now
+gives the cohomology coordinates and a primitive for the residual
+boundary. Uniqueness of cohomology coordinates ensures that a
+true boundary has all coordinates zero. Applying this in two
+neighboring degrees corrects almost-cycles and gives the completed
+geometric scalar extension for bounded families. Applying the same
+argument to (1) first over $L$ is legitimate: old cut cohomology
+there is finite over $L_\infty$. Indeed taking first the cohomology
+of the old complex in the continuous cochains computes continuous
+functions valued in its finite cohomology by the preceding
+bounded lifting argument. The ordinary finite-dimensional Sen
+frame and the cyclotomic calculation above identify the result
+after (1) by evaluation, with scalar extension to $C$. Before
+extension its coordinates belong to $L_\infty$. Over $L$ there
+is a \emph{countable} exhaustion by finite-dimensional coordinate
+spaces. Include these finite spaces among the choices of representatives
+in that same Baire argument; it gives one finite-dimensional
+coordinate space and one bound at each fixed stage. Its bounded
+coordinates have ordinary ultralimits in finite extensions of $L$.
+Thus for bounded moving copies of the old level the evaluation
+is still the natural isomorphism after extension to the complete
+geometric coefficient field of the bounded quotient. This proves
+the asserted compatibility of (6) on the old marked residue, without
+interchanging algebraic tensor products with an unrestricted product
+of Banach spaces.
+
+Finally use the coefficient filtration on the genuine positive
+torsor, on the \emph{unreduced} period cochains including the
+arithmetic nerve in (1). At fixed torsion precision the deck labels
+on a common chart form a free regular orbit. The coefficient
+lattices on it are pulled back. Consequently the finite Taylor
+coefficient filtration gives coefficient triangles before taking
+cohomology, also on overlaps and their common trace resolutions.
+For graph coordinates one uses the given regular graph rows: their
+monomial coefficients are free copies of the row at augmentation,
+not distinct characteristic-zero characters of the deck group.
+The two verification steps for the old residue act on each term.
+On a positive-diamond localization with maps $\alpha,\beta$ and
+invertible $\beta\alpha$, the maps $\alpha,\beta$ identify its
+telescope with that of $\alpha\beta$ on the old copies. On a
+finite cut the latter is the stable-image summand. On the all-plus
+graph instead take marked coinvariants, their trace to the Iwahori
+level, and the positive Weyl sum there. That sum is restriction
+after trace at augmentation. Trace after restriction has scalar
+the spherical index, whose value in the bounded limit is $8^q$
+for $q$ split genus-two slots. It is invertible in characteristic
+zero, so rescaling the same trace gives the inverse to restriction
+onto that summand. Both descriptions use maps of covers, commute
+with the constant-field nerve and every coefficient map of the
+supported pair, and retain their evident action on each monomial
+quotient. This calculation concerns only systems having those
+specified markings and augmentation maps.
+
+One can compute (1) in this procedure before the bounded product,
+at each analytic stage and torsion precision. Translation by a
+sufficiently small subgroup is trivial on an integral function ball
+at a given precision. Restriction to strictly smaller balls at that
+precision factors through finitely many monomials, because degree
+$j$ in the new variable has a factor of norm at most $\rho^j$
+for a fixed $\rho<1$. The same calculation applies to the right
+derivative with one fixed radius decrease and a stage-dependent
+fixed denominator. Thus it defines (2) on the actual germ
+complexes. The additional continuous nerve vertices use finite
+locally constant partitions at torsion precision and the preceding
+uniform lifting argument on the old pieces. Marking filtration,
+finite cones, the comparison on a fixed finite diagram and its
+coefficient triangles can all be taken before these last colimits.
+
+Every Taylor layer now has the old cohomological annihilator
+$P(D)=\prod_{i=0}^n(D+i)$, for the \emph{entire} chosen weight
+thickening. Induction by the long exact sequences shows that
+$P(D)^a$ annihilates cohomology on a length-$a$ Taylor quotient.
+In characteristic zero the factors $(D+i)^a$ are pairwise coprime,
+so their Bezout projectors on cohomology are exact on the coefficient
+long exact sequence. Equivalently realize the generalized zero part
+by the homotopy fiber in (7) with $P(U)$ replaced by $D$. This is
+a functor on complexes with that endomorphism and on their triangles;
+the invertibility of $D$ on the complementary cohomology gives the
+same primary projection. Its image is killed by $D^a$. The computation
+on weight coefficients preceding (4) is why there is no factor
+in this exponent depending on Borel weight length. It also shows
+why one should keep the full nilpotent generalized-zero complex on
+a marked thickening. Coefficient triangles identify its old layers;
+they need not split at the thickening. Applying this functor to the
+first-face identity already proved on the whole unreduced coefficient
+diagram gives the same identity on the selected pieces. At the
+residue, (6) identifies its boundary arrow with the reduced
+canonical boundary arrow, as asserted.
+\end{proof}
+
+This comparison supplies the geometric projection and the Taylor-order
+bound. The map from a particular arithmetic Betti family to the
+full unreduced period realization, and occurrence of the prescribed
+Galois system on that family, require their own comparisons.
+
+Here is the coefficient diagram for the next comparison.
+Let $\mathbb V=\mathbb V_\kappa^\vee$ be the algebraic
+cohomological local system, $V$ its defining representation
+and $P_\mu=M_\mu N_\mu$ the Hodge--Tate parabolic of the
+canonical group. Use weights defining this representation
+on the canonical quotient. On the grid through scalar two
+take $c_\tau=2$ at every label. The derived coordinate sum
+at each label is even and stays even under root increments,
+so this central lift has the required parity separately at
+every label. The central character on the product is the
+square of the norm, or its inverse for the dual. It kills
+the norm-one central torus. A congruence for the sum over
+all labels alone would not ensure this lift. Write $\mathfrak u=\operatorname{Lie}N_\mu$,
+$A_j=\mathcal O(N_\mu)_{\le j}$ with $A_j=0$ for $j<0$,
+and $\mathcal H$ for Hodge--Tate pullback of the parabolic
+bundles. The Siegel radical is a vector group, acting on
+polynomials by translation. Put
+\[
+ \mathcal P_j^r=\mathcal H\bigl(
+  A_{j-r}\otimes V\otimes\bigwedge^r\mathfrak u^\vee
+  \bigr)
+\]
+with the polynomial de Rham differential. Let $\mathcal L^r$
+be the coherent bundle of Levi Lie cochains
+$V|_{M_\mu}\otimes\bigwedge^r\mathfrak u^\vee$ with its
+indicated Tate twists. Write $\nu_{\rm per}$ for the
+projection from the geometric pro-Kummer \'etale site to
+the \'etale site of the toroidal pair. The maps to be compared
+are the inclusion of constants and the orbit map
+$w\mapsto(u\mapsto\exp(u)w)$ on the coefficient of each form.
+
+\begin{proposition}\label{prop:deep-borel-arithmetic-sen-face}
+Keep the ordinary all-plus tower on all its canonical components,
+effective dyadic marking, and normalized positive torus action. Use
+a strict bounded window on which the old ordinary and compactly
+supported Borel comparisons agree. Fix a sufficiently deep integral
+algebraic weight $\kappa$ on the given compact character sheet, as
+in Lemma~\ref{lem:old-borel-classical-control}. At this weight on
+the entire Taylor quotient of order $a$, the comparison from the
+arithmetic Borel cut to the generalized-zero geometric cut can be
+made through the actual algebraic local system. In detail the diagram
+\[
+ R\nu_{{\rm per},*}(\widehat{\mathbb V}\otimes\widehat{\mathcal O})
+   \ \longrightarrow\ R\nu_{{\rm per},*}\mathcal P_j^\bullet
+   \ \longleftarrow\ \mathcal L^\bullet
+\]
+is defined at each fixed sufficiently large $j$ on the marked
+levels. The right arrow is adjoint to the map on pulled-back
+coherent sections. The two arrows have lattice bounds independent of
+the auxiliary level, commute with the actual pullbacks and
+traces, and induce a single comparison equivariant for
+every varying tuple of arithmetic elements. The left
+arrow is a quasi-isomorphism at fixed $j$. The right
+arrow induces one after taking the filtered colimit in
+$j$ on the order-$a$ diagram. No common bound as
+$j\to\infty$ is asserted. Under this comparison
+$\partial$ on the full cohomology of the cut is semisimple. The action of the varying arithmetic elements on this finite-dimensional
+algebraic cut is induced through $G_L^{\mathcal U}\to G_L$ by a
+continuous representation of $G_L$, and $\partial$ is its arithmetic
+Sen operator after extension to geometric coefficients. Suppose further that the
+four labelled roots $h_{\tau,j}$ of each geometrical quartic are
+distinct and all sums $H_{\mathbf j}=\sum_\tau h_{\tau,j_\tau}$
+are distinct at this weight. On the entire Taylor jet,
+\[
+ S=\sum_\tau\Theta_\tau,\qquad
+ \Theta_\tau=\sum_{\mathbf j} h_{\tau,j_\tau}
+        \prod_{\mathbf k\ne\mathbf j}
+               \frac{S-H_{\mathbf k}}{H_{\mathbf j}-H_{\mathbf k}} .
+                                                                    \tag{8}
+\]
+Here $S$ is the descended arithmetic Sen operator. These
+denominators are used only at the fixed separating regular weight.
+\end{proposition}
+
+At a deep algebraic weight the highest-vector moment map and the
+Lie-cochain realization place the arithmetic and coherent classes
+in a common period complex. Its filtration gives the Hodge
+eigenvalues of the total operator. Semisimplicity at that weight
+and interpolation at the distinct eigenvalues identify the
+corresponding face projectors.
+
+\begin{proof}
+Choose a highest vector $v_\kappa$ in $V_\kappa$. Dual to the
+moment $[i]\mapsto i v_\kappa$, the coefficient map is the matrix
+coefficient $\ell\mapsto(i\mapsto\ell(i v_\kappa))$ into full
+analytic germs. The right Borel acts through the character of
+$v_\kappa$, giving the map of the algebraic coefficient to the
+right Borel Lie complex. The finite torus character is imposed on
+both sides, first at its kernel and then by its idempotent. This
+map on the genuine dyadic marking is also the empty-Weyl edge
+in the finite algebraic BGG resolution of
+Lemma~\ref{lem:old-borel-classical-control}: its highest-vector
+generator maps to $v_\kappa$. In the normalization of that lemma,
+averaging on $N_0$ and restoring the full character gives
+$\kappa(t)[N_0:tN_0t^{-1}]^{-1}$ times the unnormalized classical
+sum. These are the actual ordered operators, including their unit
+character.
+
+Make this map twice on the same marked tower, once with arithmetic
+coefficients and once with the structural period coefficients of the
+full group germs. In between is the primitive map for the finite
+algebraic local system $\mathbb V=\mathbb V_\kappa^\vee$. Both
+composites compute the same matrix coefficient times the included
+scalar. They commute with pullbacks and sums of sheets, also on
+a common normal refinement. The finitely many lattice denominators
+in the coefficient polynomial are fixed by $\kappa$. At the old
+tame level the moment map on the full bounded cut is the isomorphism
+of the cited control lemma. The structural group-germ version gives
+the same edge under the original orbit-function isomorphism of
+\href{https://arxiv.org/html/2502.20645v1}{Boxer--Calegari--Gee--Pilloni,
+Theorems 4.5.20(4) and 4.7.1}. The primitive map at the original
+level is the logarithmic primitive comparison of
+\href{https://arxiv.org/abs/1912.09836}{Diao--Lan--Liu--Zhu,
+Theorem 6.2.1(2)}, first for finite local coefficients on the
+proper log smooth toroidal pair and then on the lattice reductions
+by successive extensions. Their Corollary 4.6.7 compares ordinary
+cohomology of the open with cohomology of its tame Kummer local
+system on that pair.
+
+These arrows exist on marked cochains before the Taylor operations.
+On each old monomial quotient all three are the stated original maps
+after scalar extension. Apply (7) for the strict bound and take the
+other finite commuting cuts. The coefficient triangles of the preceding
+proof show that all three comparisons are isomorphisms on the full
+Taylor quotient. For the geometric source use the inclusion of
+left-radical-invariant germs into the full structural group germs.
+On the generalized zero part at augmentation its composite with
+degree-zero orbit functions is the original full-germ isomorphism,
+as checked after (6). The same triangles give its isomorphism at
+order $a$, with (1) and after evaluation and scalar extension.
+
+To calculate the arithmetic derivative on this algebraic-coefficient
+comparison use the parabolic coefficient bundles just
+defined. By
+\href{https://arxiv.org/abs/2209.01057}{Rodr\'iguez Camargo,
+Theorem 4.2.1, Proposition 5.1.3 and Theorem 5.1.4},
+$\mathcal H(V)$ is $\widehat{\mathbb V}\otimes\widehat{\mathcal O}$
+for $V$ defining $\mathbb V$,
+$\mathcal H(\bigcup_j A_j)$ is $\mathcal O C_{\log}$, and
+$\mathcal H(\mathfrak u^\vee)$ is
+$\Omega^1(\log)(-1)$ after structural extension. In degree $r$
+take the finite polynomial complex
+\[
+     \mathcal H\bigl(A_{j-r}\otimes V\otimes
+                                \bigwedge^r\mathfrak u^\vee\bigr).
+                                                                    \tag{9}
+\]
+Its differential is polynomial de Rham differentiation with constant
+$V$ factor. Constants give a quasi-isomorphism to (9) at fixed $j$:
+on positive total polynomial-plus-form degree $m\le j$, contraction
+with the Euler field divided by $m$ is a homotopy. The contraction
+proves exactness and need not be an equivariant morphism.
+
+A second arrow to (9) comes from coherent sections of the bundles
+of the Levi Lie-cochain complex
+$V|_{M_\mu}\otimes\bigwedge^r\mathfrak u^\vee$ with their Tate
+twists. In degree $r$ it is
+\[
+                      w\longmapsto (u\longmapsto\exp(u)w).
+                                                                    \tag{10}
+\]
+The exponential acts on $V$, with the forms constant. Translation
+by $a$ acts on the values by $\exp(a)$ and substitutes $u-a$ in
+the argument, proving radical equivariance. The map is Levi
+equivariant. Since the radical commutes, differentiating (10)
+gives the Lie-cochain differential. Choose $j$ at least the maximum
+polynomial degree of this algebraic representation plus
+$\dim\mathfrak u$. An opposite Kodaira--Spencer sign is accommodated
+by multiplication by $(-1)^r$ in degree $r$. The coherent complex
+splits by total Tate weight because its differential is Levi
+equivariant. Apart from these twists, its coefficient bundles and
+maps descend to the fixed finite definition field on the union of
+all components. Taking the true positive markings and traces
+preserves this descent.
+
+To check the level and coefficients in this calculation, fix
+$j,\kappa$ and choose integral lattices on finitely many minor
+charts of the flag. On each chart one can choose the minor of maximal
+absolute value and perform Gaussian elimination with integral entries.
+The finite polynomial tensors, exterior factors, differential and
+(10) have bounded denominators on these charts. For coherent terms
+one can first use tensors of the full integral Hodge bundle of the
+semiabelian family. The labelled idempotents and Schur projectors
+are fixed rational tensor maps and cost only a fixed denominator.
+Prime-to-two isogenies identify the integral dyadic Hodge lattices,
+and the period map is unchanged by tame changes of marking.
+One must also compare the flag lattices with the original
+coherent and local-system lattices. On the fixed quasi-compact
+toroidal level take a finite cover by quasi-compact
+pro-Kummer charts on which these lattices have frames,
+using the dyadic marking for the local system. Refine by the
+flag minor charts. In those frames the rational period
+identifications in both directions are finite matrices over
+$\widehat{\mathcal O}^+[1/2]$. On a quasi-compact chart each
+entry has a bounded denominator, by taking a finite subcover
+of local presentations. Take the largest bound for both
+directions and all these frames. Changing a marking by the
+fixed compact group is bounded on the chosen lattices.
+Pullback of the matrices keeps this bound, since it sends
+power-bounded functions to power-bounded functions. Together
+with the integral isogeny identification this gives one
+bound on both legs at every auxiliary level.
+On a common normal covering the pullbacks and trace calculations
+are pullback and sum of sheets; before reduction the coherent trace
+is the coset sum on the invariants description of the normal cover.
+This formula commutes with (9) and (10). Use the descended total
+coefficient on the effective central quotient. Thus these are
+maps on the same marked diagrams, not maps of the vector spaces
+at individual automorphic characters. A finite-index dyadic level
+change to fix a lattice costs only its fixed index.
+
+For integral period coefficients use
+Lemma~\ref{lem:period-fan-change} on the actual opens.
+Indeed the characteristic-zero toroidal pair here is smooth
+after refinement. Take all roots of the boundary parameters
+and a perfectoid cover of the remaining smooth coordinates,
+including the dyadic markings trivializing the coefficient.
+The finite auxiliary covers are tame changes of marking as in
+Proposition~\ref{prop:actual-log-positive-torsor}; the same
+divisible exponent lattice is obtained on their Kummer charts.
+A chart above a flag minor can be restricted to a rational
+open. The lemma compares derived integral sections on that
+open with those on its \emph{actual inverse image}. In its
+two-coordinate subdivision the square of the modification,
+its centre and the inverse image of the centre remains a
+pushout of $v$-sheaves after this restriction. On the restricted
+centre the two discs with all roots still have integral
+Laurent difference map split by the signs of the exponents.
+Consequently the pullback is an almost isomorphism on this
+basis and on its intersections. This argument is needed even
+if a monomial calculation is available on the original chart.
+
+In the minor frames each term of (9), with its chosen lattice,
+is a finite sum of these structure modules. The flag on a
+refinement is the pullback of the marked flag. Hence the
+comparison applies to those terms in the same frames on the
+inverse images. It is natural for matrices of functions in the
+frames, so it respects changes of frame, the two differentials
+and the cleared arrows. Passing to a finite complex and
+descending on the basis preserve the almost comparison.
+The annihilator is the same ideal of positive valuation at all
+auxiliary levels, also modulo $2^m$; extensions cost no change
+of this ideal since it is idempotent. The only additional
+scalars needed here clear the fixed coefficient denominators.
+In particular no flatness of a map of integral rings of
+rational opens is used.
+
+For the coherent bundles there is also an affine toric
+calculation before passage to period sheaves. On a cone
+$\sigma$ take the subdivision by maximal cones $\sigma_h$.
+In the affine \v Cech complex the summand of character $m$
+at an intersection indexed by $J$ occurs when $m$ is
+nonnegative on $\bigcap_{h\in J}\sigma_h$. When $m$ is
+nonnegative on $\sigma$ the augmented complex is the full
+augmented simplex. Otherwise the missing simplices form the
+nerve of the closed convex polyhedra
+$\sigma_h\cap\{m=-1\}$ covering the nonempty convex slice
+$\sigma\cap\{m=-1\}$. This nerve has the cohomology of a
+point: triangulate compatibly with the finitely many faces
+and take the double complex of chains on intersections.
+The augmented row at each simplex is exact since the
+members containing it form a simplex. Each nonempty
+intersection is convex, so the other filtration computes
+the nerve homology. Thus the relative simplex cochains
+of allowed entries are acyclic. These finite integral
+cochain complexes split by lifting bases of the free
+images to the preceding terms. The resulting contractions
+have norm at most one on integral monomial sums, uniformly
+in the subdivision. They extend to the completed restricted
+sums since the coefficients tend to zero off finite sets.
+This is the toric calculation on the original affine chart.
+For algebraic strict \'etale chart changes, tensor the affine
+complex with the flat chart algebra: the inverse images of
+its affine intersections are precisely the affine base
+changes. A pulled-back vector bundle is locally free on
+the base, so the same calculation applies to it. The
+comparison morphisms are the canonical augmentations and
+compose under further refinements, independently of the
+chosen splittings. These coherent calculations and the
+integral period comparison above give the common fan
+comparisons for each finite diagram of spans.
+
+At the old level the direct image of
+$\widehat{\mathbb V}\otimes\mathcal O C_{\log}$ has no higher
+cohomology sheaves and its degree-zero direct image is a vector
+bundle of rank $\dim V$, by
+\href{https://arxiv.org/abs/1803.05786}{Diao--Lan--Liu--Zhu,
+Proposition 3.3.3, with $Z=X$}. The group exponential in (10)
+identifies the coherent bundle with this direct image. Indeed,
+after structural extension on a lifted chart and passage to the
+polynomial torsor the matrix is $\exp(u)$, with inverse
+$\exp(-u)$. A singular fiber downstairs would remain singular
+there, which contradicts this inverse. Tensoring by the finite
+free logarithmic forms gives the assertion in every degree.
+Filtered polynomial colimits commute here with the old direct
+image on quasi-compact quasi-separated charts: compute cohomology
+on the quasi-compact basis with finite covers and finite
+hypercover skeleta in a fixed cohomological degree. Thus the
+coherent-to-polynomial comparison is an isomorphism on the old
+cohomology after the filtered colimit in $j$. At each \emph{fixed}
+$j$ the old cohomology is finite, since the polynomials filter
+by finite Levi bundles and the logarithmic direct images of the
+unit are finite locally free in the bounded range $0,\ldots,n$.
+The bounded-cochain argument used in (7) therefore identifies
+that finite $j$ comparison at a Taylor monomial layer with the
+scalar extension of the old comparison. Alternatively compute with
+integral torsion reductions in this argument on the fixed charts.
+A fixed scalar of positive valuation kills an almost-zero cone in
+every precision; the Milnor exact sequence costs at most its square.
+
+Take each fixed-$j$ comparison on the marked order-$a$ diagram and
+\emph{then} the filtered colimit over $j$ in characteristic zero.
+The cone of (10) after this colimit vanishes on each of the finitely
+many Taylor layers by the old calculation. Its full cone vanishes
+by the coefficient triangles. Constants in (9) were already a
+quasi-isomorphism on these layers for every fixed $j$. The resulting
+identification is therefore on the full algebraic Taylor cohomology.
+This is a \emph{single} comparison respecting all varying elements of
+$G_L$ simultaneously, for the following reason. Here the order of the two operations matters.
+For fixed $j$ choose one scalar $2^{b_j}$ clearing all
+map denominators on the finitely many types of charts above.
+To read a rational map on an integral input modulo $2^m$
+one can use its cleared map modulo $2^{m+b_j}$ and then
+divide. In particular, changing a lift of the input by
+$2^{m+b_j}$ changes the output by a multiple of $2^m$.
+For a prescribed Taylor order include the finitely many
+projector denominators as well. Since pullback and summation
+over a finite fibre preserve integral lattices, the number of
+sheets does not enter this precision loss. At each index, fixed
+$j$ and fixed torsion precision, the primitive inclusion, constant
+polynomials and (10) are genuine maps of sheaves with descent over
+$L$, including the indicated canonical twists. Thus their maps on
+common resolutions intertwine every $g\in G_L$. Use all components;
+if a fan chart is permuted, keep its translates in the common chart
+diagram or the colimit over common fan refinements. On a normal
+cover pullback and trace are precomposition and sum over its lifts.
+Permuting the lifts commutes with this sum. Thus the same cochain
+maps commute with any varying choice $g_s$ at each index. This
+property passes through torsion reductions, their ultraproduct,
+coefficient triangles, the projectors on the marked graphs, and
+the filtered polynomial colimit. The argument with the monomial layers
+was used to prove that the \emph{given arrows} become isomorphisms;
+equivariance comes from these arrows before that argument. Inverting
+the quasi-isomorphisms in this common zigzag therefore gives one
+equivariant comparison of total cohomology, without choosing
+splittings of a Galois filtration.
+On the coherent side all monomial layers and arrows are obtained
+from the indicated fixed-field complexes and then by scalar
+extension. The comparison of this scalar extension with coherent
+cochains carrying geometric scalars is an isomorphism on the
+residue by proper coherent base change, hence on the entire graph
+by the same triangles. It follows that the algebraic Taylor
+cohomology after extension to the bounded geometric field $C_*$
+is a direct sum of spaces $C_*(i)$, with multiplicities given by
+the cohomologies of the coherent weight complexes. This conclusion
+uses the cochain splitting of the coherent Lie differential by weight;
+the Taylor residue alone would only give a filtration by these twists.
+
+To check the derivative with (1), one can apply the same
+constant-field nerve throughout the preceding zigzag. On the
+coherent side work over $L$ before extending scalars: the
+cyclotomic calculation on a fixed Tate twist is the scalar
+calculation in the preceding proof, tensored with the actual
+fixed-field coefficients. Uniform scalar primitives in each
+precision and stage work on restricted sums in an orthonormal
+basis of a completed coefficient lattice over the discrete
+valuation ring; such a basis is obtained by lifting a basis
+modulo a uniformizer. Alternately the resulting natural comparison
+with (1) is the old comparison at each Taylor monomial, hence
+an isomorphism on each entire coherent weight complex by its
+coefficient triangles. Right differentiation there equals $i$ on
+the whole $i$th twist. This proves the asserted semisimplicity
+and matches the normalized derivative through the common maps.
+
+Continuous arithmetic descent holds at this fixed weight and
+Taylor order, as follows. The ordinary algebraic graph cohomology before scalar
+extension is a finite-dimensional space $M$ over a finite coefficient
+field $E\subset L$. Finiteness follows by the Taylor coefficient
+triangles from the old finite-level algebraic cohomologies. Its
+abstract linear action $\rho$ of $G_*=G_L^{\mathcal U}$ is the one
+on actual geometric \'etale cochains: at each finite marking the group
+acts on geometric test objects by base change and on local systems by
+descent. The normalized sum over lifts and the graph equations commute
+with this action. The equality of the ordinary algebraic realization
+with its Betti model is used on the underlying coefficients; arithmetic
+acts on the \'etale model. Restrict afterwards to the common
+Hecke window.
+
+For a bounded family $x_s\in C$ the norm on the quotient field is
+$|[x_s]|=\lim_{\mathcal U}|x_s|$ in the real line. It vanishes
+precisely on the discarded null families. In particular a nonzero
+class has a representative bounded away from zero on a large set,
+giving its inverse. Each $g_s$ preserves the norm on $C$, so every
+$g_*\in G_*$ acts isometrically on $C_*$. Write
+$r:G_*\to G_L$ for the profinite ultralimit. The sequence of
+cyclotomic values represents the diagonal element $\chi(rg_*)$,
+since $\mathbf Z_2^\times$ is compact. Choose a single matrix $P$
+for the preceding simultaneous equivariant isomorphism in a fixed
+$E$-basis of $M$ and a basis on each coherent twist. The action
+in the latter coordinates is entrywise Galois action followed
+by diagonal multipliers $\chi(rg_*)^i$, all of norm one. Hence
+\[
+        \|\rho(g_*)\|_{\sup}\leq
+                    \|P\|_{\sup}\|P^{-1}\|_{\sup}
+                  \quad\hbox{for every }g_*\in G_* .
+\]
+Indeed $g_*P$ has the same entrywise sup norm as $P$. All entries
+of $\rho(g_*)$ lie in $E$. The span over $\mathcal O_E$ of all
+translates of an initial full lattice is a stable lattice: it
+contains the initial one and is contained in one fixed fractional
+multiple of it.
+
+The absolute Galois group of the finite local field $L$ is
+topologically finitely generated, by
+\href{https://www.math.tau.ac.il/~jarden/Articles/paper121.pdf}
+{Jarden--Shusterman, Theorem 2.1}. For a positive integer $m$ its
+power subgroup $G_L^m$ is open and every element in it is a product
+of a uniformly bounded number of $m$th powers by
+\href{https://ems.press/content/serial-article-files/29598}
+{Nikolov--Segal, \emph{Powers in finite groups}, Corollaries 1--2}.
+For any finite target of exponent $m$ and any $g_*\in G_*$, the
+family $g_s r(g_*)^{-1}$ belongs to $G_L^m$ on a large set.
+Choose its bounded-length power decompositions, padding by identity
+elements, coordinate by coordinate. The resulting product of
+$m$th powers in $G_*$ has trivial image in the target. Hence every
+abstract group homomorphism to this target factors through $r$ and has continuous
+restriction to $G_L$. Apply this to each finite congruence quotient
+of automorphisms of the stable $\mathcal O_E$-lattice. Separation
+gives continuous descent of $\rho$ itself. The lattice bound may
+depend on $\kappa$ and $a$.
+
+Finally check the identification of the derivative with Sen on the
+original representation. Let
+$W=C\otimes M(-i)$ on a fixed coefficient embedding. A varying
+invariant period in $C_*\otimes_C W$ is represented by a bounded
+family $w_s$ with
+$\lim_{\mathcal U}\sup_{g\in G_L}\|g w_s-w_s\|=0$.
+Indeed otherwise a violating element could be chosen independently
+at each index. The action through ultralimit on the matrix factor
+equals its entrywise action on bounded families by continuity and
+compactness of $G_L$. The spaces $H^0(G_L,W)$ and
+$H^1_{\rm cts}(G_L,W)$ are finite over $L$, for example by
+\href{https://arxiv.org/abs/0905.2151}{Ohkubo, Theorem 0.1}
+applied to the finite-dimensional Sen module. Add cocycle
+representatives of a basis of $H^1$ to the map from $W$ onto
+coboundaries. This enlarged continuous map surjects onto the
+Banach space of one-cocycles, hence is open. For a coboundary
+the cohomology coordinates are zero. The coboundary of $w_s$
+therefore has a primitive tending to zero, and $w_s$ differs
+by a null family from a bounded family in the finite-dimensional
+space $H^0(G_L,W)$. It has an ultralimit in that space. Thus the
+invariant periods of the indicated twists are genuine periods and
+form a basis after extension, since their determinant is nonzero
+over $C_*$. The Tate twist $i$ has arithmetic Sen operator $i$,
+which is precisely the right derivative on its orbit functions.
+This identifies the two operators on every cohomological
+multiplicity, including nilpotent Taylor coefficients.
+
+Finally the partial operators commute with this derivative, since
+they act on the coefficient before the constant-field nerve.
+Their labelled quartics are identities on the full coefficient
+complex in cohomology: the right central character acts on the
+highest vector, and its difference from this scalar is null
+homotopic on the free right Lie resolution. In detail,
+use the induced Chevalley--Eilenberg resolution with terms
+\[
+ U(\mathfrak g)\otimes\bigwedge^i\mathfrak b\otimes E_\kappa .
+\]
+The difference has zero augmentation, so on each free
+generator in degree zero choose a lift to degree one. In
+degree $i$ subtract the already chosen homotopy applied
+after the differential. The result lands in cycles by the
+chain map identity, hence lifts to degree $i+1$ by exactness.
+These choices can have torus degree zero. Indeed the
+differential and the difference preserve the root grading
+on enveloping and exterior monomials, and a preimage of a
+homogeneous cycle may be replaced by its homogeneous part
+of the same degree. The common character on $E_\kappa$
+cancels in these Hom spaces. The resulting finite matrices
+act by right differentials, commuting with the left
+coefficient and the marking maps. Compute the scalar action
+on Lie cohomology before taking smooth compact invariants,
+which are exact in characteristic zero. Thus the
+Harish--Chandra calculation of
+Section~\ref{sec:common-multiplier-sen} applies with the full
+compact characters and the entire Taylor coefficient. At the present regular weight the split
+quartics have distinct roots, so all $\Theta_\tau$ and their
+commuting sum are semisimple even on the nonreduced Taylor
+quotient, considered as a vector space over the coefficient
+field. Their sum and the semisimple $\partial$ commute. Their
+difference is nilpotent by (3), and is also semisimple; it
+therefore vanishes. Lagrange interpolation at the distinct
+$H_{\mathbf j}$ proves (8).
+\end{proof}
+
+The bound from the pure Tate basis may depend on $\kappa,a$. The
+next estimate uses the integral complex to obtain a common radius.
+The construction of a prescribed arithmetic point on the window
+and the divisibility needed to evaluate (8) at a singular weight
+enter separately.
+
+\begin{proposition}\label{prop:marked-uniform-sen-action}
+Use the same positive finite Taylor torsors and the unprojected
+integral graph, now with the full regular marking of a fixed small
+effective dyadic compact $U$. On a genuine strict finite-slope
+one-degree arithmetic window of its all-plus graph, in an analytic
+weight chart through the original cut, the varying arithmetic
+action has matrices on one joint weight and Taylor polydisc. Its
+coefficients of total Taylor order $j$ have denominator at most
+$2^{c+sj}$ for constants $c,s$ on a fixed smaller weight ball,
+uniformly in the arithmetic word. More precisely, before
+passage to the finite model the combined positive-sign
+and Weyl projector at $q$ slots has coefficient norm at
+most $2^{2j+4q}$ in total degree $j$, on the integral
+regular marking. The comparison needed for that bound
+uses the unprojected marked tower and is compatible with
+its trace and pullback maps at every finite precision.
+Over a finite local coefficient
+field the action of $G_L^{\mathcal U}$ on a still smaller joint
+polydisc factors through a norm-continuous action of $G_L$.
+\end{proposition}
+
+Finite marked torsors allow an integral comparison of the
+geometric and arithmetic cochains before projecting to a slope
+summand. The binomial series for the positive idempotents bounds
+the denominator in each Taylor degree. Transport between the
+resulting finite complexes gives a bound independent of the
+Galois element and hence a common disc of continuity.
+
+\begin{proof}
+Both comparisons take place \emph{before} the spectral cut. Let
+$\Lambda=\mathcal O_E[[U]]$ for a finite local coefficient field
+$E\subset L$. Use the regular local system on the marked
+ordinary cochains, or its transpose with both spans reversed
+when using the dual model. At finite depth use the regular local system
+$(\mathcal O_E/\pi^m)[I/I_m]$, with $I_m$ a cofinal sequence
+of normal subgroups of the effective Iwahori $I$ contained in
+$U$. Projection of the group ring sends every lift to its lower
+lift, i.e. trace on the corresponding functions. Use completed
+free modules over $\mathcal O_E[[U]]$ on the inverse limit,
+retaining the finitely many cosets of $I/U$. Start with the
+unprojected graph $Q$.
+The following parts of its construction are integral. At finite
+precision the cochain entries of a positive torsor are products
+over free deck orbits with pulled-back stalks. Its markings,
+the two commuting diamonds per slot, integral affine translations,
+and the coefficient morphisms are therefore integral. At a slot
+the graph uses the integral free quadratic sign algebra on $1,a$
+with $a^2=1$ modulo $(z)$; this is the norm-one graph of the
+spin tuple. The $2q$ graph equations on the residue are the
+regular variables $Y_i-(a_v-1)$ after a unimodular change of
+effective diamond coordinates. The commuting constants $a_v-1$
+have square zero modulo $(2,z)$, so translation by them and its
+inverse are defined on the completed power series ring. The
+Koszul rows are consequently exact in positive homological
+degrees on the residue. Successive division in the complete filtration generated by $\pi,z$ and the augmentation
+ideal of $U$ lifts the zero-degree free bases and exactness
+in positive degrees. More explicitly, correct a proposed cycle
+by a primitive of its leading homogeneous degree, and iterate;
+to lift a relation among the degree-zero leading terms subtract
+the next Koszul boundary first. The corrections raise the filtration
+and converge. This gives pro-free models for the graph rows,
+including the regular dyadic marking, with integral coefficient
+maps. At this stage pro-free means completed for the joint topology
+of the coefficient maximal ideal, including the augmentation of
+$U$. An integral continuous matrix may involve sums converging in
+this topology which do not converge in the Banach norm of measures.
+For a coefficient bound, first take the actual composite on the
+finite quotients and its adic limit. A limit of entries in
+$2^h\Lambda$ remains there, since this ideal is closed in the
+compact completed group ring. Thus a composite of integral maps
+is integral, and coefficient losses for maps with denominators add.
+A pro-free expansion in $z$ has continuous integral coefficient
+extraction, by reduction to each finite quotient. In particular
+the cochain differential and integral Weyl maps have integral
+coefficient maps at every Taylor order. On substituted diagrams
+the geometric series below converge in the coefficient bound.
+Only the resulting finite matrices need be evaluated in the
+Banach norm of measures.
+At every fixed jet this is also the calculation with the
+substitution $z=2^s Z$: adjoin the finite $Z$ monomials before
+taking the Koszul complex and use its filtration by $Z$. Its
+successive quotients are the same original rows. This avoids
+requiring flatness of the substitution of truncated rings.
+
+The comparison of unprojected \'etale and Betti cochains is integral.
+Use first the ordinary smooth open on each finite marking and each
+finite coefficient quotient. Fix an embedding of the algebraic
+closure of the number field in $\mathbf C$. The varieties are
+separated and of finite type, and the local systems have finite
+abelian stalks killed by a power of two. In characteristic zero
+this torsion is invertible. Invariance under the extension of
+algebraically closed fields and comparison with the analytic
+site therefore apply by
+\cite[Expos\'e~XVI, Corollary~1.6 and Theorem~4.1]{pfSGA}.
+
+Here is a simultaneous cochain description. On the geometric
+algebraic variety take the point resolution with all maps from
+$\operatorname{Spec}\mathbf C$ over the number field, allowing
+all embeddings of its algebraic closure. They detect every
+stalk: the residue fields at scheme points are finitely generated
+over the algebraic closure and admit embeddings in $\mathbf C$.
+This family is preserved by the arithmetic action. The first
+resolution functor sends a sheaf to the product of the direct
+images of its stalks at these points. Iteration gives the
+cosimplicial resolution: evaluation is the unit, and evaluation
+of a family at its specified point gives the counit. It is a
+resolution since evaluation at each point gives a split
+augmentation. Its terms are acyclic for global sections: resolve
+each stalk by injectives and take the product of their point
+direct images. That product functor is right adjoint to the
+exact family of stalk functors, is exact by the formula for
+sections as products over lifts of points, and gives products
+of the stalk resolutions on global sections.
+
+On the analytic manifold take all its ordinary points. Restrict
+families to the chosen embedding and evaluate the algebraic
+stalk at the corresponding analytic point. Iterating these maps
+gives the comparison of resolutions: both taking a constant
+family and evaluation at a point commute with this restriction.
+For a finite \'etale map, above each test point take every
+lift. Pullback repeats the value at the base point, and trace
+sums the values on the finite fibre with the coefficient
+identifications. This description at a stalk follows by
+splitting the finite cover over a strictly local base, or on a
+small analytic neighborhood. The same indexed sums apply at
+each iteration, since lifts in a fibre product are pairs of
+lifts over the same point. These formulas respect composition,
+including the change of level in a correspondence.
+
+Compare the analytic resolution with singular cochains by
+applying it termwise to the sheafified singular cochains with
+local coefficients. On contractible coordinate balls that
+complex resolves the local system. The comparison from global
+singular cochains uses restriction to small simplices: for any
+open cover, iterated barycentric subdivision of each simplex
+makes it small, and the prism homotopy between subdivision
+and the identity is supported in that simplex. Induction on
+the faces, subdividing a simplex further than its already
+treated faces and adding the intervening face prisms, gives a
+chain inverse up to homotopy to the small-chain inclusion.
+To see that these comparisons compute the same global
+cohomology, use the cover by open stars of a locally finite
+triangulation of the manifold. Nonempty finite intersections
+are contractible. In the alternating cover complex of small
+singular cochains the augmented rows are exact: for each
+simplex they are the augmented cochains of the simplex on
+the cover members containing its image. A choice of one
+member contracts that complex. On each intersection both
+singular cochains and the point resolution of the sheafified
+complex have cohomology equal to the constant local fibre
+in degree zero only, and the comparison induces the identity
+there. For the point resolution the augmented cover rows
+are likewise exact, now taking the simplex of cover members
+at each point. The two first-quadrant double complexes
+therefore give the claimed comparison on global cochains.
+All lifts
+of a simplex restrict to the full set of lifts of each face.
+The comparison arrows, which use restriction and evaluation,
+commute with the finite sums; no choices of subdivisions enter
+these arrows. Ordinary geometric
+\'etale cochains retain the varying Galois action; the Betti
+comparison makes no arithmetic action on simplices. These maps
+of cochain diagrams are quasi-isomorphisms integrally on the
+finite torsion systems. Ultraproduct at a fixed quotient is exact;
+the compatible reduction maps are surjective on the flat marked
+rows, so the derived inverse limit gives the same integral
+comparison. Applying finite totalizations to the graph Koszul
+columns, including the substituted ones just described, preserves
+it. Thus every varying arithmetic element acts on the unprojected
+Betti graph in the integral derived category. Bounds on this
+action do not involve a separate choice of comparison for each
+word.
+
+This gives two comparison maps between the all-plus complex
+and a finite complex, with uniform bounds. On the integral graph
+the product of finite Weyl groups acts by its actual action:
+in the simple reflection square the extra coroot sum tends to
+zero on every fixed diamond jet. Indeed if a residual coroot
+generator has order $2^m$, its sum is $(Q_v-1)2^{-m}$ times the
+sum of its $2^m$ powers. In the local generator-minus-one
+coordinate the degree-$j$ coefficient of the latter sum is
+$\binom{2^m}{j+1}$. For bounded $m$ the prefactor tends to zero;
+for unbounded $m$ this binomial tends to zero at each fixed $j$.
+Also $Q_v\to1$ in the dyadic topology. The length-additive
+and braid relations are the integral correspondence identities.
+Let $p_W$ be the Weyl average of denominator $8^q$. The
+commuting sign elements $a_v$ are Weyl invariant and
+$a_v^2-1\in(z)$. Their positive idempotents are
+\[
+ e_{v,+}=\tfrac12\left(1+
+       a_v\sum_{k\ge0}\binom{-1/2}{k}(a_v^2-1)^k\right),
+ \qquad e=p_W\prod_v e_{v,+}.                                    \tag{11}
+\]
+The series is finite at each order and is the inverse square
+root with constant term one. Its $k$th coefficient is
+$(-1)^k4^{-k}\binom{2k}{k}$. Consequently each coefficient
+of total order $j$ in $e$ has norm at most $2^{2j+4q}$:
+the sum of the indices $k$ in (11) is at most $j$, and the
+$2^q8^q$ denominator is fixed. This is an estimate for the
+actual integral pro-free matrices, independent of their ranks;
+finite sums and products have the ultrametric maximum bound.
+
+On the polydisc $z=2^s Z$, increasing $s$ makes $\|e-e_0\|$
+arbitrarily small, where $e_0=e(0)$. The isomorphism
+$J=e e_0+(1-e)(1-e_0)$ intertwines $e_0$ and $e$, since
+$J-1=(e-e_0)(2e_0-1)$ has norm less than one. Its inverse is
+the convergent geometric series. At the origin use only the
+all-positive sector. After the marked trace to the Iwahori,
+write $R$ for restriction from hyperspecial to Iwahori level
+and $T$ for trace back to hyperspecial level. As in the
+augmentation calculation above, $RT$ is the Weyl sum and
+$TR=8^q$ in the bounded limit. Thus $R$ and $8^{-q}T$
+are inverse between the old orbital cochains and the
+indicated summand on the original cochain diagram.
+For their cellular comparison take an ordered finite triangulation
+of the old Borel--Serre core, with the chosen relative pairs
+when required, and lift its cells to the universal cover. The
+cell chains embed as part of the free singular chain basis. Their
+quotient is exact and bounded below, with free terms over the
+deck group ring. It contracts integrally: by induction the
+surjection onto the next cycles splits, since the preceding
+cycles are projective starting in the lowest degree. A deformation
+retraction onto the core can equally be used before taking its
+cells. Applying equivariant coefficient maps to these splittings
+has norm at most one; each lifted generator is sent to a finite
+sum of integral group-ring terms and all group elements preserve
+the regular lattice. Apply the contraction at every old finite dyadic marking before
+taking the ultraproduct. The old finite cellular terms modulo
+any fixed finite marking and precision are finite sets, so their
+bounded ultraproduct is those very terms. The old singular terms
+need no such identification; their contraction is given by the
+same integral cochain maps at each index. Passing to the inverse
+limit on the cellular side therefore gives the finite cellular
+complex over $\Lambda$. A graded $z$-section is first chosen
+over the small uniform $U$. If equivariance for $I$ is needed,
+average its conjugates over $I/U$ with the fixed denominator
+$[I:U]$. Its constant reduction is identity, so its inverse is
+constructed successively in $z$. A product contributing in
+degree $j$ in this inverse has at most $j$ factors of positive
+degree. The fixed averaging loss per factor contributes at most
+another constant times $j$, absorbed by increasing $s$ once.
+Equivalently all estimates can first be made on $U$ and the
+finite action restored by the genuine coset maps after compression. It supplies bounded
+maps $i_0,r_0,H_0$ from the old comparison, with
+$r_0 i_0=1$ and complementary identity null homotopic by $H_0$.
+One can use the ordinary side with its marking or the dualized
+maps with reversed spans. Their only nonintegral constants come
+from the fixed old comparison and the finite Weyl and sign
+denominators.
+
+On $e_0$ the transported differential $J^{-1}dJ$ differs from
+$d_0$ by $\delta$ tending to zero in operator norm as $s$ grows:
+the integral coefficient matrix $d-d(0)$ is $O(2^{-s})$, and
+$J-1$ tends to zero. Take $s$ with $\|H_0\delta\|<1$ and
+$\|\delta H_0\|<1$. Reduce a split contraction to the side conditions
+$H_0i_0=r_0H_0=H_0^2=0$ on its contractible complement. The two
+perturbed maps and the new finite differential are
+\[
+ i=(1+H_0\delta)^{-1}i_0,\qquad
+ r=r_0(1+\delta H_0)^{-1},\qquad
+ d_{\rm fin}=d_{\rm cell}+r_0\delta(1+H_0\delta)^{-1}i_0 .
+\]
+They give a contraction by the identities
+$d_0\delta+\delta d_0=-\delta^2$ and
+$(1+\delta H_0)\delta=\delta(1+H_0\delta)$.
+Reinsert $J,J^{-1}$ and the inclusion and projection of $e$.
+All maps are bounded on this single ball independently of jet
+order. On truncated substituted rings their operator matrices
+have one fixed denominator. This estimate only uses the true
+positive summand at the origin; it puts no condition on the
+other sign sectors.
+
+For each $g_*$ now place its integral derived endomorphism of
+the unprojected complex between these two fixed maps. Multiplying
+by one common $2^c$ makes the resulting endomorphism integral
+at every truncated order. To see this at chain level, absorb
+the fixed differential denominator of $d_{\rm fin}$ in the
+finite term lattices by successive fixed rescalings by degree.
+The resulting complex is bounded and finite free over
+$\Lambda[Z]/(Z)^a$. Every integral derived endomorphism out of
+it admits an integral chain representative. These representatives
+need not commute, or be chosen compatibly, on the chains; the
+induced maps on the given cohomology window satisfy composition
+and coefficient restriction because the original maps do.
+Upon applying the character operation, integral compact group
+measures act boundedly on each fixed smaller distribution radius:
+the compact group acts by bounded substitutions, and integration
+has the same bound. In a truncated monomial basis convolution
+in $Z$ still has maximum norm. Passage to the finite-slope window
+uses fixed bounded maps on a smaller joint ball: the resolvent
+on a strict separating annulus gives its Riesz projector; the
+coprime finite Hecke factors give the further projectors; the
+invertible minors splitting its contractible pairs at the
+one-degree point remain invertible on the smaller ball. Inclusion
+and retraction by these minors and their inverses have one
+bound on all reductions. It follows that the resulting matrices
+on the true one-degree window have Gauss coefficients uniformly
+bounded in $Z$, for all group elements and Taylor orders.
+Returning to $z$ gives $2^{c+sj}$ in degree $j$, enlarging $c$
+for these final fixed maps.
+
+Here is the final topological step, which also explains the role
+of the finite coefficient field. After shrinking the Taylor
+radius once more the compatible matrices converge on the resulting
+closed ball with uniformly vanishing tails. Matrix multiplication
+and the group law hold by separatedness of the finite orders.
+Restrict \emph{every} free weight and Taylor radius strictly once
+more. The bounded family of resulting matrices is totally bounded in
+the Gauss norm: coefficients above degree $h$ are uniformly
+$O(\rho^h)$ for some $\rho<1$, and each of the finitely many
+remaining coefficients ranges in a compact ball in $E$. If the
+window is projective, first choose a fixed finite basis after
+the allowed local shrink. Inverses have the same bounds, since
+they also come from group elements. The closure is a compact
+topological matrix group; limits of inverses exist along
+subsequences and give inverses to all limit matrices. It is
+profinite: the ambient nonarchimedean Banach matrix group has a
+basis of open subgroups at the identity, and their intersections
+with the compact group have finite index. Taking the finite core
+gives open normal subgroups. Applying the bounded-width argument
+from the preceding proposition to its finite quotients now gives
+the asserted factorization and norm continuity. On this finite
+free analytic window relative arithmetic Sen is consequently
+defined with its usual functorial specialization, for example by
+\href{https://doi.org/10.1007/s00029-025-01045-6}{Dospinescu--Pa\v sk\=unas--Schraen,
+\emph{Infinitesimal characters in arithmetic families}, Section 3}.
+The hypothesis of a genuine finite-slope one-degree window enters
+in the spectral compression and the use of a fixed finite basis.
+\end{proof}
+

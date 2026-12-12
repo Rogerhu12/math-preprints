@@ -1,0 +1,213 @@
+\section{Scalar geometric endomorphisms and arbitrary polarization}
+\label{dac:section}
+
+The finite-slope class attached to the original surface must have
+a nonzero image on the proper holomorphic face. The rank of the
+closed quotient, the singleton exclusions and the original Taylor
+edges establish this before solvable descent returns the section
+to $\mathbf Q$.
+
+\begin{theorem}\label{dac:main}
+Let $A/\mathbf Q$ be an abelian surface with
+$\operatorname{End}_{\overline{\mathbf Q}}(A)=\mathbf Z$.
+There is a holomorphic cuspidal representation of
+$\operatorname{GSp}_4(\mathbf A_{\mathbf Q})$ of weight
+$(2,2)$ with cuspidal spin transfer realizing
+$H^1_{\rm et}(A_{\overline{\mathbf Q}},
+\overline{\mathbf Q}_\ell)$ for every prime $\ell$.
+In the algebraic normalization the finite local parameters
+agree, including monodromy. No condition is imposed on the
+rational polarization type or the images on $A[2]$ and $A[3]$.
+\end{theorem}
+
+The distribution character at the original surface lies in a
+finite sum of Iwahori eigenspaces. Deep weights determine the
+rank of the minimal geometric quotient, and the semistable period
+lines exclude the adjacent singleton contributions on a
+determining set. Taylor specialization then yields a proper
+holomorphic section to which solvable descent applies.
+
+\begin{proof}
+Choose an ample invertible sheaf defined over $\mathbf Q$
+by a projective embedding. Apply the isogeny reduction of
+Proposition~\ref{pol:squarefree}. In either possible parity
+of the last polarization divisor, composition with a
+reverse isogeny is multiplication by an integer invertible
+over every $\mathbf Q_\ell$. Thus the pullback identifies
+the entire rational systems, also on the local groups.
+Conjugation identifies the geometric endomorphism algebras.
+An order containing $1$ in $\mathbf Q$ is $\mathbf Z$ since
+all of its elements are integral over $\mathbf Z$. Consequently
+the scalar endomorphism hypothesis persists.
+
+Use the field $F$, level and arithmetic domain of
+Theorem~\ref{dbr:return}. The two changes of surface in that
+construction have different roles. The ternary marking
+concerns the auxiliary surface of Theorem~\ref{nd3:pair}.
+At three its local conditions allow positive toric rank
+after semistable extension, or good reduction with at least
+one unit root. They do not require two unit roots in the
+good case. Corollary~\ref{cr3:unit} returns the
+source to its input field, so its applications on the two
+comparison fields do not enlarge the fixed dyadic diagram.
+The passage from that auxiliary surface to $A$ uses the
+marked Betti comparison of Theorem~\ref{dba:approach}.
+In particular the old spherical character at the target is
+that of $A_F$. The split semistable toric rank at a dyadic
+place is constant across the dyadic places by transport
+under $\operatorname{Gal}(F/\mathbf Q)$. Ranks zero, one
+and two use respectively Theorems~\ref{dbc:occupied},
+\ref{dtr:occupied} and~\ref{dto:occupied}. Keep the entire
+first-root cover in rank zero, the constant first reading
+in rank one and the variable first readings in rank two.
+
+Let $Y$ now denote the small \emph{base} polydisc of
+Theorem~\ref{dbn:nearby} about the original point $o$,
+with the resulting map $z$ to the effective Taylor variables.
+One has $z(o)=0$. Theorem~\ref{dib:window} gives simultaneous
+characters over this disc, after choosing a lift at each
+point. Keep the entire finite sum of compatible old
+primaries, on the fixed unitary central-trivial sheet.
+The nonzero middle test in that theorem can be inverted on
+these factors after shrinking. Include in the common tests
+the finite list of Proposition~\ref{dmt:identify} and the
+ordered torus generators with their unit phases. These are
+simultaneous choices by Theorems~\ref{dbn:nearby}
+and~\ref{dib:window}. All subsequent shrinkings can be made
+on finitely many windows about their marked centres since
+the graph map is continuous at $o$.
+
+The verification of the first condition of
+Proposition~\ref{prop:scalar-two-taylor-return} requires
+the geometric quotient prior to weight specialization.
+By Proposition~\ref{dqc:diagram} the actual columns for
+all subsets of labels are perfect and their nonzero old
+primaries are concentrated in degree $3[F:\mathbf Q]$.
+They admit locally free middle models on their own weight
+windows. The common tests intertwine the fixed-weight
+arrows with the change of outside parameter
+\eqref{dqc:shift}. For each Borel term use the comparison
+in the proof of Theorem~\ref{dij:jets} in that term's own
+weight variables and compact phase. Indeed the marked
+cochains, one-degree cut and compatible right coefficient
+action for that term are supplied by
+Proposition~\ref{dqc:diagram}. The singular-vector maps
+are used only at the specified tuple of weights. As in the
+proof of Theorem~\ref{dft:action}, the jet identities give
+analytic partial operators by Corollary~\ref{dij:total}
+and Proposition~\ref{dfd:recover}. Apply
+Theorems~\ref{dft:action} and~\ref{dtj:tensor} on each
+nonzero column.
+Write $B$ for its finite coefficient image, $V$ for the
+middle module and $d=[F:\mathbf Q]$. In the resulting
+decomposition $V=(B^4)^{\otimes_B d}\otimes_B L$, each
+partial operator acts by the corresponding single-slot
+Sen matrix.
+
+Here are details of the rank calculation on these windows.
+At a determining deep weight of
+Proposition~\ref{dia:deep}, on every Taylor truncation,
+the quartic $\prod_{j=1}^4(X-h_{ij})$ annihilates the
+partial operator at label $i$ by Theorem~\ref{dij:jets}.
+Its roots have pairwise invertible differences at that
+weight. Work in the image acting on the truncation.
+The matrix on the rank-four slot satisfies the same
+quartic since its entries act on copies of the multiplicity
+module and that module is faithful over the image.
+On each local factor the four interpolation projectors
+give projective summands of the free module of rank four.
+Their residue ranks are all one by the old character
+calculation of Theorem~\ref{dft:action} and
+Lemma~\ref{don:terminal}. They are thus free of rank one
+on this Artin factor: a lift of a residue basis generates
+by Nakayama, the surjection splits, and the complementary
+summand has zero residue. Hence the characteristic polynomial
+itself equals the given quartic on the truncation. This
+tests coefficients in the actual image even when the
+truncation has nilpotents. The difference of each coefficient
+from its asserted value acts by a matrix on $V$ vanishing
+at every such weight to every Taylor order. Each Taylor
+coefficient vanishes by determination in weight, so the
+difference acts by zero and is zero in $B$.
+Away from collisions the same projectors therefore have
+locally constant rank one on each slot. At generic old
+weight the simultaneous fourth projection has parameter
+rank $\operatorname{rk}(L)=\operatorname{rk}(V)/4^d$,
+as is also seen by splitting the finite generic fibre
+into local factors and applying the rank-one calculation.
+
+Corollary~\ref{dqc:image} now gives exactly the free formal
+quotient of this rank, with its injection into the geometric
+target on all finite coefficient substitutions.
+Proposition~\ref{dor:quotient} supplies the analytic quotient
+with those completions. Its hypotheses on weight differences
+hold since the two independent derived variables at each
+label allow the regular weights just used. Specialize to
+the fixed weights and pull back along $z$. The short exact
+sequence ending in the locally free quotient is locally
+split as a sequence of parameter modules and hence remains
+exact. In particular the arrow on the unshifted column
+is the required $q$, with fourth horizontal value $-3$
+by Proposition~\ref{don:ordered}.
+
+For the second condition of the return proposition use
+the determining set of Proposition~\ref{dgs:arithmetic}.
+Its construction permits every lift retained above. At each
+point choose one unshifted character as in
+Theorem~\ref{dib:window}. A matching character on common
+tests in any singleton would extend to its full commuting
+image after scalar extension. Indeed its simultaneous
+eigenspace is nonzero by taking the last nonzero radical
+power on its primary, and is stable under the remaining
+commuting operators. A simple submodule for their joint
+finite commutative image over a splitting field is a line.
+Proposition~\ref{dmt:identify} therefore compares the
+actual paired local systems on every proposed match. The
+reducedness and the determining flags on each weight
+window follow from Theorem~\ref{dho:deep}, which applies
+to the full tensor windows just constructed. Thus
+Theorem~\ref{dgs:exclude} excludes every such match and
+gives on the chosen unshifted character a vector $v$ with
+$q(v)\ne0$ and $(\Theta_\tau+3)v=0$ for all $\tau$.
+This is a literal vector in the required generalized
+primary. These tests on $Y$ do not require simple roots at
+$o$.
+
+For the third condition, use the finite edge, two-cell
+restrictions and coefficient triangles of
+Proposition~\ref{dqc:diagram} on the same pulled-back jets.
+Its square compares the actual finite inclusion with the
+analytic edge just identified, and its first-face maps
+apply to the same horizontal operators. Its augmentation
+removes the markings on every term, including those
+restriction maps. This gives the old diagram with its
+original spherical primary. The three conditions of
+Proposition~\ref{prop:scalar-two-taylor-return} are proved.
+It gives a nonzero section in the proper canonical
+scalar-two space at finite dyadic level. This is the
+full-similitude diagram of Theorem~\ref{dbr:return}.
+On the finite-dimensional old primary a last nonzero
+radical power gives a simultaneous spherical eigenvector.
+Passage to the geometric coefficient field in testing
+nonvanishing is harmless: a simultaneous kernel in the
+finite space is cut out by finitely many linear equations
+since the operators span a finite-dimensional space, and
+matrix rank is unchanged by field extension.
+
+Finally the conversion in Section~\ref{don:section} retains
+the full finite centre. On the trivial unitary sheet
+$\pi_u\otimes|\nu|$ has central character $|\cdot|_F^2$
+since the similitude of a scalar is its square. The good
+polynomials in the tensor calculation are those of
+$H^1(A_F)\varepsilon^{-2}$ by Lemma~\ref{dft:old}.
+Geometric Frobenius at a good place of norm $q_v$ acts
+on this twist by the additional factor $q_v^2$.
+Dividing each root by $q_v^2$ gives precisely the
+cohomologically normalized polynomial of $H^1(A_F)$.
+The section therefore satisfies all hypotheses of
+Corollary~\ref{cor:type-a-classical-criterion}: the ground
+field is totally real and already Galois solvable, and the
+geometric endomorphism ring is scalar. That corollary gives
+one source over $\mathbf Q$ with the asserted realizations
+at every prime and the stated finite local compatibility.
+\end{proof}

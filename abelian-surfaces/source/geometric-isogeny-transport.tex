@@ -1,0 +1,156 @@
+\section{Transport within a geometric isogeny class}
+\label{sec:asmp-geometric-transport}
+
+A geometric isogeny identifies rational Tate modules only after
+the field of definition of the isogeny is taken into account. The
+descent data on its conjugates determine how an automorphic
+realization transports within the geometric isogeny class.
+
+\begin{proposition}\label{prop:asmp-geometric-transport}
+Let $A,B$ be abelian surfaces over $\mathbf Q$ isogenous over
+$\overline{\mathbf Q}$. Suppose $M=\End^0_{\overline{\mathbf Q}}(A)$
+is $\mathbf Q$ or a real quadratic field, and
+$\End^0_{\mathbf Q}(A)=\mathbf Q$.
+The surfaces have the same endomorphism field $K$. There is a
+continuous character $\eta:G_K\to\{1,-1\}$, invariant under
+$G_{\mathbf Q}$, such that over $K$ the cohomology of $B$ is
+that of $A$ twisted by $\eta$, compatibly with the $M$-action,
+at every coefficient prime.
+
+If $M=\mathbf Q$ take $\psi=\eta$. Otherwise $\eta$ extends to
+a character $\psi:G_{\mathbf Q}\to\mu_4$, and for either choice
+of extension and every $\ell$,
+\[
+                        V_\ell(B)\simeq V_\ell(A)\otimes\psi .
+\]
+An extension of order at most two exists unless both $-1$
+is a norm from $M$ and $K$ embeds in a cyclic quartic extension
+of $\mathbf Q$. In particular it exists when $K$ is imaginary.
+\end{proposition}
+
+Conjugation by a geometric isogeny first identifies the two
+commutative endomorphism algebras with their Galois actions. The
+discrepancy between the isogeny and each of its conjugates is then a
+multiplicative cocycle. Its restriction to the endomorphism field and
+its value on a lift of the nontrivial automorphism determine the
+possible twists.
+
+\begin{proof}
+A geometric isogeny $u:A\to B$ is invertible in the rational
+isogeny category by the multiplication identity in
+Lemma~\ref{lem:isogeny-invariance}. Conjugation by $u$
+identifies the two endomorphism algebras. Another choice
+differs by right multiplication by an element of $M^\times$,
+which acts trivially by conjugation since $M$ is commutative.
+The identification is therefore Galois equivariant. The
+kernels of the actions agree, also on the integral orders
+since each spans its rational algebra. By
+Lemma~\ref{lem:endomorphism-field}, $K=\mathbf Q$ in the
+first case and $K$ is quadratic in the second.
+
+Write $g(u)=u c_g$ for $c_g\in M^\times$. Then
+$c_{gh}=c_g g(c_h)$. The function $g\mapsto c_g$ is locally
+constant with finite image since $u$ is defined over a number
+field. Its restriction to $G_K$ is a homomorphism with finite
+image in a real field, hence takes values in $\{1,-1\}$.
+This gives $\eta$, and the cocycle identity gives
+$c_{ghg^{-1}}=g(c_h)=c_h$ for $h\in G_K$. On cohomology
+the relation
+\[
+        g_A u^* g_B^{-1}=g(u)^*=c_g^*u^*
+\]
+proves the asserted twist over $K$, including the individual
+$M$-eigenplanes.
+
+In the quadratic case choose $s\in G_{\mathbf Q}\setminus G_K$.
+For either square root $v$ of $\eta(s^2)$, set
+$\psi(h)=\eta(h)$ and $\psi(sh)=v\eta(h)$ for $h\in G_K$.
+Invariance permits moving elements of $G_K$ past $s$ in the
+multiplication law, and $v^2=\eta(s^2)$ handles the product
+of two elements outside $G_K$. The two extensions differ by
+the sign character of $K$. The two $M$-eigenplanes are
+interchanged by $s$. Each whole module is induced from either
+plane: send $1\otimes w$ to $w$ and $s\otimes w$ to $sw$.
+The images give the two direct summands and the rule for
+$s^2$ gives equivariance. Tensoring induction by a character
+of the full group gives induction of the restricted twist,
+by the map $g\otimes(w\otimes z)\mapsto(g\otimes w)\otimes gz$.
+This proves the formula for either $v$, in any algebraically
+closed coefficient field of characteristic zero.
+
+The obstruction is exactly $\eta(s^2)=-1$. In that case
+$c_s s(c_s)=-1$ is a norm from $M$, and $\psi$ has order
+four with square the sign character of $K$. The field of
+its kernel is a cyclic quartic extension containing $K$.
+When $K$ is imaginary one can take complex conjugation for
+$s$, with square one.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-geometric-principal}
+Under these hypotheses, if $\psi$ may be chosen of order at
+most two, then the rational isogeny class of $A$ has a
+principally polarized member if and only if that of $B$
+does. In particular in the geometric scalar case and in the
+real multiplication case with imaginary endomorphism field,
+failure of the rational principal-polarization criterion
+excludes even a geometric isogeny to a Jacobian of a
+genus-two curve defined over $\mathbf Q$.
+\end{corollary}
+\begin{proof}
+In the scalar case $g(u)=u\psi(g)$. In the quadratic
+coefficient case replace $u$ by $ua$ with $a\in M^\times$
+so that this also holds for $s$. Indeed put
+$z=c_s/\psi(s)$, so $z s(z)=1$. If $z\ne-1$ then
+$a=1+z$ satisfies $a/s(a)=z$. If $z=-1$ take any nonzero
+trace-zero element. This replacement preserves the relation
+on $G_K$. Clear a rational denominator to obtain an isogeny,
+which is possible since every nonzero element of $M$ is
+invertible.
+
+Suppose $B$ has a rational isogeny to a principally polarized
+surface $C$. Compose with the resulting $u$ to get a geometric
+isogeny $w:A\to C$ satisfying $g(w)=\psi(g)w$.
+Its kernel is a rational finite subgroup scheme: in
+characteristic zero it is finite \'etale and its geometric
+points form a Galois-stable set. The quotient $C'=A/\ker w$
+is therefore defined over $\mathbf Q$, with a geometric
+isomorphism $j:C'\to C$ satisfying $g(j)=\psi(g)j$ by
+surjectivity of the quotient map. If $\lambda$ is the rational
+principal polarization of $C$, the principal polarization
+$j^\vee\lambda j$ of $C'$ is Galois invariant since the
+two signs cancel. It descends to $\mathbf Q$ as a morphism
+by the same graph descent as in
+Lemma~\ref{lem:endomorphism-field}. This produces the required
+principal member. For the reverse implication use a positive
+integral multiple of $u^{-1}$, which obeys the same sign
+identity. A genus-two Jacobian over $\mathbf Q$ has its
+canonical principal polarization, proving the last assertion.
+\end{proof}
+
+For the automorphic sources in the real multiplication case
+one only needs the sign $\eta$ over $K$. Twist the two-dimensional
+source there by the corresponding finite Hecke character.
+In the geometric scalar case twist the Siegel source by the
+character of the similitude corresponding to $\psi$. These
+characters exist by
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}
+{Milne, \emph{Class Field Theory}, Chapter~V, Theorem~3.5}
+applied to the abelian extension of degree at most two cut
+out by the relevant character. The characters are their
+own inverses, so either reciprocity convention gives the
+same quadratic factor. Multiplication of an automorphic
+function by a character of its determinant or similitude
+preserves its vanishing unipotent integrals since both maps
+are trivial on unipotent radicals. It leaves the holomorphic
+weight unchanged since the character is trivial on the
+connected archimedean group. At an unramified place each
+standard two-dimensional parameter or spin parameter acquires
+the same scalar twist in every entry. In the Siegel case
+the spin entries for a Borel character $(\alpha,\beta,\gamma)$
+are $\gamma,\alpha\gamma,\beta\gamma,\alpha\beta\gamma$,
+and a similitude twist multiplies $\gamma$ by the twist.
+Thus the good polynomials match the twisted cohomology at
+every coefficient prime. The induced description over
+$\mathbf Q$ follows from the explicit induction isomorphism,
+including when $\psi$ has order four.
+

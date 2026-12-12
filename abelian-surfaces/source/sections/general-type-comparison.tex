@@ -1,0 +1,180 @@
+\section{A fixed Siegel source at every coefficient prime}
+\label{sec:general-type-comparison}
+
+For geometric endomorphism ring $\mathbb Z$, the required source is a
+holomorphic representation of scalar weight two. At this weight the
+existence of a Galois realization at an arbitrary coefficient prime
+requires a low-weight construction. The following comparison uses such
+a construction and keeps the covariant and cohomological conventions
+separate.
+
+\begin{lemma}\label{lem:one-prime-all-primes}
+Let $A/\mathbb Q$ be an abelian surface with
+$\End_{\overline{\mathbb Q}}(A)=\mathbb Z$. Let $\pi^u$ be a
+unitary cuspidal representation of $\GSp_4(\mathbb A_{\mathbb Q})$
+with holomorphic archimedean component of weight $(2,2)$ and finite
+order central character $\chi$. Suppose that its spin transfer to
+$\GL_4$ is cuspidal. For each place $\lambda\mid\ell$ of its Hecke
+field $E$, write $\tau_\lambda$ for the spin representation in
+\cite[Theorem~3.3]{Weiss22} and define
+$\rho^H_{\pi^u,\lambda}=\tau_\lambda^\vee$.
+If for one place $\lambda_0\mid p$ there is an isomorphism
+\[
+       \rho^H_{\pi^u,\lambda_0}\simeq V_p(A),
+\]
+then $\chi$ is trivial and, for every $\lambda\mid\ell$,
+\[
+       \rho^H_{\pi^u,\lambda}\simeq V_\ell(A).
+\]
+\end{lemma}
+
+Comparing duals fixes the Frobenius convention and the possible
+finite central twist. Once this twist has been determined at one
+coefficient prime, the common good polynomials identify the
+realizations at all the others.
+
+\begin{proof}
+Put $U_\ell=T_\ell(A)\otimes_{\mathbb Z_\ell}
+\overline{\mathbb Q}_\ell$, so $V_\ell(A)=U_\ell^\vee$.
+The cuspidal transfer assumption excludes both CAP and endoscopic
+representations. The base field is $\mathbb Q$ and the weight is
+$(k,2)$ with $k=2$. These are all the hypotheses of
+\cite[Theorem~3.3]{Weiss22}; it constructs a continuous semisimple
+$\tau_\lambda$ for every place of $E$.
+
+A rational polarization gives
+$U_p\simeq U_p^\vee\otimes\varepsilon_p$.
+Parts~(ii) and~(iii) of the cited theorem give
+$\tau_{\lambda_0}\simeq\tau_{\lambda_0}^\vee
+\otimes\chi_p\varepsilon_p$, where $\chi_p$ is the finite
+Galois character associated with $\chi$. Dualizing the assumed
+isomorphism and comparing these two identities gives a nonzero
+intertwiner $T:U_p\longrightarrow U_p\otimes\chi_p$.
+Let $L/\mathbb Q$ be the finite extension cut out by $\chi_p$.
+As all geometric endomorphisms of $A$ are integral scalars,
+$\End_L^0(A)=\mathbb Q$. Faltings's endomorphism theorem
+\cite[\S5, Satz~4]{Faltings83}, applied to the abelian variety
+$A/L$, identifies the commutant of $G_L$ on $U_p$ with
+$\overline{\mathbb Q}_p$. Thus $T$ is a nonzero scalar.
+Its intertwining identity for $g\in G_{\mathbb Q}$ is
+$T U_p(g)=\chi_p(g)U_p(g)T$, and cancellation gives
+$\chi_p(g)=1$. The finite Hecke character $\chi$ is therefore
+trivial by class field theory.
+
+At every prime $q$ where $\pi^u$ is unramified, part~(ii) of
+Weiss's theorem specifies an element $a_q\in E$ whose image is
+the trace of $\tau_\lambda(\operatorname{Frob}_q)$ for every
+$\lambda$ not above $q$. Here the arithmetic Frobenius convention
+is used on $U_\ell$ and $\tau_\lambda$. At every good prime of
+$A$ its trace on $U_\ell$ is a rational integer $b_q$ independent
+of $\ell\ne q$. For all common good primes $q\ne p$, the
+one-prime hypothesis gives $\iota_{\lambda_0}(a_q)=b_q$.
+The coefficient embedding is injective and fixes $\mathbb Q$, so
+$a_q=b_q$ as an equality in $E$. Consequently the traces of
+$U_\ell$ and $\tau_\lambda$ agree at all but finitely many
+unramified Frobenius classes for every $\lambda\mid\ell$.
+
+The trace-density proof of Proposition~\ref{sys:frobenius} applies
+with arithmetic Frobenius as well, since inversion preserves the
+density assertion. Both representations are semisimple, the
+geometric one by \cite[\S5, Satz~3]{Faltings83} and the automorphic
+one by the theorem just applied. Lemma~\ref{sys:characters} gives
+$U_\ell\simeq\tau_\lambda$. Dualizing proves the result.
+\end{proof}
+
+In the weight-two algebraic normalization used in
+\cite[\S1.8]{BCGP25}, put
+$\pi=\pi^u\otimes|\nu|$, where $\nu$ is the similitude.
+Its central character is $|\cdot|^2$, since $\nu(zI)=z^2$.
+The cohomological spin realization of this normalization is the
+representation $\rho^H_{\pi^u,\lambda}$ in the lemma. A global
+Galois isomorphism identifies its local Galois representations and
+their Weil--Deligne representations, including monodromy. Equality
+with local Langlands parameters uses local--global compatibility in
+addition; a semisimplified comparison alone does not determine the
+monodromy operator.
+
+\begin{lemma}\label{lem:general-type-local-monodromy}
+Let $A/\mathbb Q$ be an abelian surface. Let $\pi$ be a general-type
+holomorphic cuspidal representation of
+$\GSp_4(\A_{\Q})$ of weight $(2,2)$, in the normalization with central
+character $|\cdot|^2$, and let $\Pi$ be its spin transfer.
+If its cohomologically normalized spin polynomials agree with those
+of $H^1(A)$ at almost all primes, then at every finite prime $q$
+\[
+ \WD_q(H^1(A))\simeq
+ \rec_{\Q_q}\bigl(\Pi_q\otimes|\det|^{-3/2}\bigr).
+\]
+\end{lemma}
+
+An auxiliary coefficient prime identifies the semisimple Weil
+action. The monodromy comparison then reduces to locating the
+nilpotent operator in the corresponding orbit, using purity and
+the general-type local parameter.
+
+\begin{proof}
+Fix $q$ and choose an auxiliary prime $\ell\ne q$.
+In the notation of \cite[\S4, Theorem~4.14 and (4.19), arXiv
+version]{Mok14arXiv}, the archimedean parameters are
+$(w;m_1,m_2)=(-2;1,0)$. They give the holomorphic limit of discrete
+series and satisfy $w+1\equiv m_1+m_2\pmod2$. General type provides
+the required simple generic global parameter.
+Over $\mathbb Q$ the semisimplified local--global comparison is
+unconditional by \cite[Theorem~3.3(iv) and its proof]{Weiss22}.
+Mok's equation states that comparison in the geometric
+Frobenius convention of his Notation~1.4. The resulting semisimple
+global representation has the spin parameters of $\pi\otimes|\nu|^{-3/2}$ at unramified
+primes. Its traces therefore agree with those of $H^1(A)$ outside a
+finite set. Chebotarev density and semisimplicity identify the two
+global representations. Equation (4.19) identifies the semisimple
+Weil representations at $q$. Since the multipliers also agree, they
+can be identified in $\GSp_4(\mathbb C)$: for a semisimple Weil
+module, two perfect alternating forms with a given multiplier are
+conjugate by a Weil-linear automorphism. Indeed, pair dual isotypic
+summands and apply the classification of nondegenerate symmetric
+and alternating forms to the multiplicity spaces of the self-dual
+summands.
+
+The monodromy argument of \cite[Remark~1.8.20]{BCGP25} can be made explicit as follows.
+Write $r$ for the common semisimple Weil representation, and
+$\mathfrak g=\mathfrak{sp}_4(\mathbb C)$. For a character $\eta$ of
+the Weil group put
+$\mathfrak g_\eta=\{X:\operatorname{Ad}(r(w))X=\eta(w)X
+\text{ for every }w\}$. The possible monodromy operators form the
+vector space $\mathfrak g_{|\cdot|}$. Each such operator is
+nilpotent: conjugation by Frobenius multiplies all its eigenvalues
+by $q^{-1}$, and a finite nonzero spectrum cannot be invariant under
+that multiplication. For such an operator $N$, the
+differential of conjugation by the centralizer of $r$ is
+\[
+ \mathfrak g_1\longrightarrow\mathfrak g_{|\cdot|},
+ \qquad X\longmapsto [X,N].
+\]
+The trace pairing identifies the dual of its cokernel with
+$\{Y\in\mathfrak g_{|\cdot|^{-1}}:[Y,N]=0\}$.
+Here the Weil module is semisimple, so the invariant trace form
+pairs the two opposite character spaces perfectly and is
+nondegenerate on $\mathfrak g_1$. Consequently a zero cokernel
+places $N$ in the unique open orbit in this vector space.
+
+On the automorphic side this vanishing is precisely the regularity
+of the adjoint local $L$-factor at $s=1$. The spin transfer is
+cuspidal and globally generic for $\GL_4$, so its local packets on
+$\GSp_4$ are generic as in \cite[\S1.8.22 and
+Remark~1.8.20]{BCGP25}. Part~(vii) of the main theorem of
+\cite{GT11} applies. On the geometric side,
+\cite[Proposition~2.8.1]{BCGP21} gives purity of weight one.
+Any element of the dual cokernel would define a morphism of
+Weil--Deligne modules $D\to D(1)$ for $D=\WD_q(H^1(A))$.
+Such a morphism preserves the monodromy filtration centered at
+zero. The Frobenius eigenvalues on $\operatorname{gr}_j D$ have
+weight $1+j$, whereas all weights of $M_jD(1)$ are at most $j-1$.
+Taking the generalized Frobenius eigenspaces in each filtration
+step shows that the morphism is zero. This is the purity argument
+in \cite[Lemma~1.4(1),(4) and its proof]{TY07}. The two monodromy
+operators thus lie in the same open orbit. The spin embedding
+identifies the automorphic parameter with that of
+$\Pi_q\otimes|\det|^{-3/2}$ by \cite[\S1.8.22]{BCGP25}.
+Strict compatibility of $H^1(A)$ at $q$, including its monodromy,
+makes the result independent of the auxiliary prime.
+\end{proof}

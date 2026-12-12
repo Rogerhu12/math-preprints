@@ -1,0 +1,405 @@
+\subsection{A rational residual extension at a prime of good reduction}
+
+Retain the notation of Proposition~\ref{prop:rm-blocks}.
+An extension of a residual representation to $G_{\mathbf Q}$ in this
+subsection is a linear representation over a finite extension of
+$\mathbf F_p$. Finite flat group schemes use the covariant convention.
+
+\begin{lemma}\label{lem:rm-flat-ordinary}
+Let $F/\mathbf Q_p$ have absolute ramification index $e<p-1$.
+For $i=1,2$ let $U_i$ be a two-dimensional crystalline representation
+of $G_F$ over a finite extension $C_i/\mathbf Q_p$. Suppose that
+$U_i^\vee$ has determinant $\epsilon_p^{-1}$ and labelled
+Hodge--Tate weights $0,1$ at every embedding. Assume that stable
+lattices in the $U_i$ give isomorphic residual representations after
+extending their residue fields. The duals $U_1^\vee,U_2^\vee$ are
+then either both potentially ordinary of weight zero or both
+nonordinary after every finite extension.
+\end{lemma}
+
+The Barsotti--Tate groups attached to the two lattices allow their
+residual representations to be compared as finite flat group schemes.
+Full faithfulness identifies the presence of geometric points in
+their special-fiber uniformizer torsion. The connected--\'etale
+sequence translates that condition into an unramified quotient of the
+Tate module, and connectedness rules out such a quotient even after
+finite extension.
+
+\begin{proof}
+For a stable $\mathcal O_{C_i}$-lattice $T_i$, the integral
+Barsotti--Tate equivalence \cite[Theorem~2.2.1]{LiuBT13} gives a
+$p$-divisible group $H_i/\mathcal O_F$ with covariant Tate module
+$T_i$, including the $\mathcal O_{C_i}$-action by full faithfulness.
+The weight convention in that reference assigns weight one to
+$\mathbf Q_p(1)$. If $\varpi_i$ is a uniformizer, its action on
+$H_i$ is an isogeny because a power is $p$ times a unit.
+Its kernel is finite flat, with generic fibre
+$\varpi_i^{-1}T_i/T_i\simeq T_i/\varpi_iT_i$. Tensor each kernel
+over its residue field with a common finite residue field.
+On underlying group schemes this amounts to taking a finite direct
+sum, using a basis of the larger field. Raynaud's full faithfulness
+\cite[Corollary~3.3.6(1)]{Raynaud74} extends the generic isomorphism
+and its inverse. Thus the two special fibres either both have a
+nonzero geometric point of $\varpi_i$-torsion or neither does.
+
+The connected--\'etale sequence of $H_i$, as in
+\cite[\S2.2, (4)]{Tate67}, has nonzero \'etale quotient exactly when
+this special-fibre torsion is nonzero. Indeed its positive-height
+\'etale quotient has a nonzero $\varpi_i$-kernel, while the connected
+part has only its identity as a geometric point. Over the algebraic
+closure of the residue field the connected--\'etale sequence splits.
+The resulting unramified quotient of $U_i$ then has $C_i$-dimension
+one, since an unramified representation has only weight zero.
+Its dual gives an unramified line in $U_i^\vee$ whose quotient
+is $\epsilon_p^{-1}$ times an unramified character. This is
+ordinarity of weight zero. Conversely potential ordinarity gives,
+after finite extension, an unramified one-dimensional quotient of
+$U_i$, by the inertia characters in the definition of weight-zero
+ordinarity. The image lattice in this quotient is the Tate module
+of an \'etale $p$-divisible group. Full faithfulness extends the
+nonzero quotient map into this group. If $H_i$ had connected
+geometric special fibre, its finite layers would remain connected
+over the extended valuation ring and would have no nonzero map to
+an \'etale group. This proves the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-good-cyclotomic}
+Suppose $A/\mathbf Q$ has good reduction at an odd prime $p$, $K$ is
+quadratic, and the covariant residual summand $s$ is absolutely
+irreducible over $G_K$. If $p\ge5$, its restriction to
+$G_{K(\zeta_p)}$ is absolutely irreducible. If $p=3$ and that
+restriction is reducible, then at every $v\mid3$ the inertia
+representation is the direct sum $1\oplus\bar\epsilon_3$ and the
+characteristic-zero summand is ordinary of weight zero in the
+cohomological convention.
+\end{lemma}
+
+Good reduction first restricts ramification of the endomorphism
+field. The possible inertia characters of finite flat groups then
+constrain the effect of adjoining the cyclotomic roots and
+determine when an ordinary quotient is forced.
+
+\begin{proof}
+For $\ell\ne p$, good reduction makes $I_p$ act trivially on
+$T_\ell A$, hence on the faithfully acting endomorphism algebra.
+Thus $K_v/\mathbf Q_p$ is unramified and
+$K\cap\mathbf Q(\zeta_p)=\mathbf Q$. Put $H=G_{K(\zeta_p)}$.
+If $s|_H$ is reducible, an $H$-stable line cannot be unique since
+$H$ is normal and $s$ is irreducible. If $H$ acts by scalars, a
+lift of a generator of the cyclic quotient $G_K/H$ has a common
+eigenline with $H$. Thus $H$ has exactly two invariant lines, and
+$G_K$ interchanges them. Its image in this basis consists of
+diagonal and antidiagonal matrices over a finite field and has order
+prime to $p$. The permutation character cuts out the unique quadratic
+intermediate extension of $K(\zeta_p)/K$, ramified at every $v\mid p$
+because $K_v$ is unramified over $\mathbf Q_p$. Thus wild inertia
+acts trivially and a generator of the cyclic tame inertia image acts
+antidiagonally. It has projective order two.
+
+The local covariant summand is crystalline of Barsotti--Tate weights,
+since it is a summand of the Tate module of an abelian scheme.
+A stable coefficient lattice therefore gives a $p$-divisible group
+with coefficient action, as in Lemma~\ref{lem:rm-flat-ordinary}.
+Its uniformizer torsion gives the actual residual representation.
+By \cite[Corollary~3.4.4]{Raynaud74}, each tame character of this
+finite flat representation over the absolutely unramified valuation
+ring has only digits zero and one in fundamental characters.
+Choose a common niveau $f$ divisible by the original niveaux.
+Passing to that niveau repeats a digit string: an exponent at
+niveau $d\mid f$ is multiplied by $(p^f-1)/(p^d-1)$. For a fixed
+fundamental character at niveau $f$, the exponents $a,b$ of both
+characters can thus be chosen in $[0,(p^f-1)/(p-1)]$. Projective
+order two implies $a-b\equiv(p^f-1)/2\pmod{p^f-1}$. For $p\ge5$
+this contradicts the bound. For $p=3$ equality forces the two
+exponents to be the endpoints of the interval, giving the two
+characters $1,\bar\epsilon_3$. Prime-to-three inertia makes their
+sum direct.
+
+After a finite unramified extension of $K_v$ killing the images of a
+lift of Frobenius under $s$ and $\bar\epsilon_3$, the entire residual representation is this direct
+sum; enlarge the residue coefficient field if needed. Its unique
+finite flat model by \cite[Corollary~3.3.6(1)]{Raynaud74} is a
+direct sum of the constant and multiplicative group schemes with
+coefficients. Its geometric special fibre therefore has nonzero
+uniformizer torsion points. These points remain nonzero over the
+algebraic closure of the original residue field. The connected--\'etale
+argument of Lemma~\ref{lem:rm-flat-ordinary} gives an unramified
+quotient of the original covariant representation at each $v\mid3$.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-small-good}
+Under the respective residue-field hypotheses in
+Propositions~\ref{prop:rm-small-residue} and
+\ref{prop:rm-imaginary-small-residue}, suppose $A/\mathbf Q$ has good
+reduction at $p$ and $s$ is absolutely irreducible over $G_K$.
+For $p\ge5$ the conclusions of those propositions hold. They also
+hold at $p=3$ if at some $v\mid3$ the cohomological summand is
+nonordinary or $s|_{I_v}\not\simeq1\oplus\bar\epsilon_3$.
+\end{corollary}
+
+\begin{proof}
+Lemma~\ref{lem:rm-good-cyclotomic} gives absolute irreducibility on
+the cyclotomic subgroup in each case.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-reducible-good-ordinary}
+Suppose $K$ is real quadratic, $A/\mathbf Q$ has good reduction
+at an odd prime $p$, and $s^{\rm ss}$ is a sum of two characters
+of $G_K$. Suppose either that $s^{\rm ss}$ admits an
+$\mathbf F_p$-model or that $p$ splits in $K$. The cohomological
+summand is ordinary of weight zero at every $v\mid p$.
+\end{lemma}
+
+\begin{proof}
+In the first case coefficient Frobenius preserves the unordered pair
+of global characters. At a real complex conjugation their values
+are $1,-1$ by oddness, so Frobenius preserves each character separately.
+Both are $\mathbf F_p$-valued. In the second case every completion at
+$p$ is $\mathbf Q_p$. A tame inertia character extending to its
+decomposition group is fixed by the $p$-power map, so again the two
+inertia characters have values in $\mathbf F_p^\times$.
+
+Take an actual reduction of a stable coefficient lattice and enlarge
+coefficients to define a stable line. The two local one-dimensional
+constituents are finite flat: inside the uniformizer kernel of the
+$p$-divisible group of the lattice take the schematic closure of the
+generic line and its finite flat quotient. The local field at $p$ is
+unramified by the good reduction of $A/\mathbf Q$. Raynaud's digit
+bound for a niveau-one character
+\cite[Corollary~3.4.4]{Raynaud74} says each of the inertial
+characters is $1$ or $\bar\epsilon_p$. Their product is
+$\bar\epsilon_p$, which is nontrivial. Thus exactly one constituent
+has trivial inertia. Its finite flat model is \'etale, by uniqueness
+of the model and the existence of the \'etale model for an unramified
+representation. Whether this constituent is the subgroup or the
+quotient, the geometric special fibre of the entire uniformizer kernel
+has nonidentity points. In the quotient case the finite faithfully flat
+map is surjective on points over the algebraically closed residue
+field. Extending the coefficient residue field only replaces the finite
+flat group by a direct sum and therefore preserves this test.
+Now the connected--\'etale sequence of the original $p$-divisible
+group has nonzero \'etale quotient, by the proof of
+Lemma~\ref{lem:rm-flat-ordinary}. It gives a rank-one unramified
+quotient in characteristic zero, hence an ordinary line of the required
+weight on cohomology. This argument also treats nonsplit residual
+extensions.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-real-good}
+Suppose $K$ is real quadratic and $A/\mathbf Q$ has good reduction
+at $p\ge5$. Each of the following hypotheses suffices for the
+existence of a parallel-weight-two cuspidal Hilbert eigenform over $K$
+realizing the given summand at every coefficient prime.
+\begin{enumerate}
+\item $p=5$ or $7$ and the residual semisimplification has an
+$\mathbf F_p$-model. This holds in particular if $p$ splits or
+ramifies in $E$.
+\item $p$ ramifies in $E$.
+\item The residual semisimplification is reducible and either it
+has an $\mathbf F_p$-model or $p$ splits in $K$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+When the residual semisimplification is reducible, the third case and
+the corresponding alternatives in the first two cases follow from
+Lemma~\ref{lem:rm-reducible-good-ordinary} and
+\cite[Corollary~1.2.2]{DT26}. Indeed $p$ is unramified in the abelian
+totally real field $K$, and the characteristic-zero representation is
+irreducible, of inverse cyclotomic determinant, finitely ramified and
+ordinary of weight zero.
+
+If the residue is absolutely irreducible, apply
+Lemma~\ref{lem:rm-good-cyclotomic}. In the first case the actual
+$\mathbf F_p$-model of the cohomological residue $s^\vee=\bar r$
+is totally odd, so \cite[Theorem~2.5]{AKT21}
+gives a weight-zero residual modular witness over $K$. Its coefficient
+field before this descent can be larger. Theorem~2.3 of the same paper
+then gives the desired lift as in Proposition~\ref{prop:rm-small-residue}.
+In the second case the real coefficient field $E$ is ramified at $p$,
+so Proposition~\ref{prop:rm-ramified-coefficients} now applies.
+Comparison of Frobenius polynomials gives the assertion at every prime
+in all cases.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-rational-good-seed}
+Suppose that $K/\mathbf Q$ is quadratic and that $A/\mathbf Q$ has
+good reduction at an odd prime $p$. Let $r$ be a $\lambda$-adic
+cohomological summand, $\lambda\mid p$ in $E$. Suppose that
+$s=\bar r^\vee$ is absolutely irreducible over $G_K$ and extends
+to an odd representation $S$ of $G_{\mathbf Q}$. If $p=3$, assume
+also that $s|_{G_{K(\zeta_3)}}$ is absolutely irreducible. At $p=3$
+this last assumption follows if inertia has niveau-two characters
+$\omega_2,\omega_2^3$, or if its wild image is nontrivial.
+Then one weight-zero cuspidal automorphic representation of
+$\mathrm{GL}_2(\mathbf A_K)$ realizes the specified summand at
+every coefficient prime. Its automorphic induction realizes
+$V_\ell(A)$ over $\mathbf Q$ for every $\ell$.
+\end{proposition}
+
+The cyclotomic restriction test leaves a local finite flat
+extension class to check before applying the residual criterion.
+Tracking its valuation under the local extension gives the
+required condition over the original field.
+
+\begin{proof}
+Lemma~\ref{lem:rm-good-cyclotomic} proves that $p$ is unramified in
+$K$ and $K\cap\mathbf Q(\zeta_p)=\mathbf Q$. It also gives all the
+asserted cyclotomic irreducibility implications. In particular
+$\det S|_{I_p}=\bar\epsilon_p|_{I_p}$.
+
+The representation $s$ has an $\mathbf F_p$-model. Only the case
+where $p$ is inert in $E$ needs proof. The residue field then is
+$k=\mathbf F_{p^2}$. On the $E_\lambda$-space the action of an
+element $g$ outside $G_K$ is semilinear for the nontrivial
+coefficient automorphism. Summing the finite orbit of an
+$\mathcal O_{E_\lambda}$-lattice gives one stable under $G_{\mathbf Q}$.
+Its reduction shows that $s^g$ is isomorphic to $s^{(p)}$, the
+coefficient Frobenius conjugate. Since $s$ extends, $s^g\simeq s$.
+An intertwiner for this isomorphism can be chosen over $k$ by
+base change for the linear equations defining the intertwining space.
+By Schur's lemma its semilinear square is scalar, in $\mathbf F_p^\times$
+since it commutes with the semilinear intertwiner. Surjectivity of the
+norm $k^\times\to\mathbf F_p^\times$ permits a rescaling to square
+one. Galois descent for vector spaces gives the asserted model.
+
+The local representation $S|_{G_{\mathbf Q_p}}$ is finite flat.
+Indeed, choose a finite coefficient field $k'$ defining $S$ and the
+residual identifications below. Over $\overline{\mathbf Q}_p$ the
+covariant four-dimensional representation is the induction of
+$r^\vee$ by Proposition~\ref{prop:rm-blocks}. The induced lattice
+reduces to $\operatorname{Ind}_{G_K}^{G_{\mathbf Q}}s$, isomorphic
+to $S\oplus(S\otimes\eta_K)$, where $\eta_K$ is the quadratic
+character of $K$. Independence of the semisimplified reduction
+from the lattice identifies these with the constituents of
+$A[p]\otimes_{\mathbf F_p}k'$. A filtration realizing $S$ as a
+subquotient in this last module gives a finite flat model over
+$\mathbf Z_p$. Take schematic closures of its two subgroups in the
+corresponding product of the good-reduction model of $A[p]$.
+Over a discrete valuation ring these finite closures are flat;
+their quotient by the smaller finite flat subgroup is finite flat.
+The $k'$-action also extends, by uniqueness of the closures.
+
+The inertia and weight calculation with these
+coefficients is as follows. Let $\omega=\bar\epsilon_p|_{I_p}$. The tame
+characters in the semisimplification of $S|_{I_p}$ have niveau at
+most two since arithmetic Frobenius permutes them by the $p$-th
+power. Raynaud's bound \cite[Corollary~3.4.4]{Raynaud74} over the
+strict henselization of $\mathbf Z_p$ gives digits zero or one
+in the fundamental characters. The semisimple possibilities with
+product $\omega$ are therefore
+\[
+       \{1,\omega\},\qquad \{\omega_2,\omega_2^p\},
+       \qquad \omega_2^{p+1}=\omega .
+\]
+In the second case wild inertia is trivial: its fixed space is
+nonzero and stable under the decomposition group, which exchanges
+the two inertia characters. This is Serre weight two. In the first
+case the representation has an inertia-stable line and after finite
+unramified extension the two characters extend as $1,\omega$ there.
+Take the closure of such a line and the quotient after enlarging the
+coefficient field if necessary. By Raynaud's uniqueness they are
+the constant and multiplicative group schemes with coefficients,
+in one order. An extension of the multiplicative group by the \'etale
+group splits by the connected--\'etale sequence. In the opposite
+order each coordinate of the extension comes from a Kummer unit:
+pull back along the elements of a basis of the constant group and
+push out along the coordinate maps of the multiplicative group.
+Each resulting $\mu_p$-torsor over the valuation ring is classified
+by a unit modulo $p$-th powers. The extension used here is
+unramified, so its ramification index is one. Under Kummer
+restriction the valuation of a class is consequently unchanged
+modulo $p$. A class becoming a unit class after this extension
+already has valuation divisible by $p$ over the original field;
+dividing its representative by a $p$-th power makes it a unit
+there. Thus the original extension, and not just its unramified
+restriction, is split or \emph{peu ramifi\'ee} in Serre's weight
+recipe. This is the
+proof of \cite[\S2.8, Propositions~3--4]{Serre87}, with the
+coefficient coordinates retained, and again gives weight two.
+
+For real $K$ Proposition~\ref{prop:rm-ramified-coefficients} now
+applies to the given linear extension, after dualizing. For
+imaginary $K$ and $p=3,5$ apply
+Proposition~\ref{prop:rm-imaginary-small-residue} using the
+$\mathbf F_p$-model established above. It remains to treat
+imaginary $K$ and $p\ge7$. Here $\det S=\bar\epsilon_p$ on
+$G_{\mathbf Q}$: their quotient is trivial on $G_K$, and the only
+nontrivial possibility, $\eta_K$, is odd while the quotient is even.
+
+Apply the refined Serre theorem \cite[I, \S9, Theorem~9.1]{KW09}
+with hypothesis (H) supplied by \cite[p.~587]{KisinBT2}.
+Here the weight calculation above is needed in addition to
+qualitative modularity \cite[Theorem~0.2]{KisinSurvey05}.
+The prime-to-$p$ conductor and calculated weight give a characteristic-zero
+cuspidal eigenform $f/\mathbf Q$ of weight two and level prime to
+$p$ realizing $S$ in the covariant convention. Its nebentype
+$\chi$ has trivial reduction since $\det S=\bar\epsilon_p$, hence
+has $p$-power order. Its inverse has a square root in the cyclic
+group generated by $\chi$. Twisting by this square root preserves
+the residue and keeps the level prime to $p$, and makes the
+nebentype trivial. The newform's covariant representation is crystalline
+at $p$: the weight-two Eichler--Shimura construction realizes it in
+the Tate module of a modular Jacobian of level prime to $p$, which
+has good reduction there. Its cyclic base change $\pi$ to $K$ is
+cuspidal by \cite[Chapter~III, Theorem~4.2]{AC89}. In the noncuspidal
+case its two character constituents would give a reducible
+semisimplification over $K$, contradicting the absolute irreducibility
+of $s$. The weight is zero in the cohomological normalization and
+the central character is trivial. The unramified parameters and
+Chebotarev identify $r_\iota(\pi)$ with the dual Galois
+representation of $f$ restricted to $K$.
+
+Now $r$ is crystalline at all $v\mid p$ since $A$ has good
+reduction (equivalently apply \cite[Theorem~2.2.1]{LiuBT13} to its
+$p$-divisible group and take the rational summand). The labelled
+weights are $0,1$. The reductions of $r$ and $r_\iota(\pi)$ are
+isomorphic on $G_K$; global residual absolute irreducibility makes
+these actual lattice reductions isomorphic, also on each local
+group, before any local semisimplification.
+Lemma~\ref{lem:rm-flat-ordinary} therefore matches potential
+ordinarity at every $v\mid p$. The base change is unramified at
+these places and has zero monodromy. The dual of $s$ is decomposed
+generic by \cite[Lemma~6.2.2]{CN23}. The residual determinant
+has order $p-1$ on $G_K$, since $K\cap\mathbf Q(\zeta_p)=\mathbf Q$.
+Thus the order-three determinant exception in \cite[Theorem~5.2(5)]{CN23}
+cannot occur; part (4) concerns $p=5$. The determinant,
+ramification and Hodge--Tate conditions verified above and in
+Proposition~\ref{prop:rm-blocks} now give all the hypotheses of
+\cite[Theorem~5.2]{CN23}. It proves automorphy of $r$ over $K$.
+Proposition~\ref{prop:rm-frobenius} and comparison of characters
+at the good places identify all coefficient primes. The induction argument of
+Corollary~\ref{cor:rm-induction} then applies to this cuspidal
+source $\tau$ over $K$. With $\tau$ in the unitary weight-zero
+normalization, the C-algebraic rank-four source is
+$\operatorname{AI}_{K/\mathbf Q}(\tau)\otimes|\det|$. Its
+normalized local parameters and its compatible Galois system give
+the stated induction over $\mathbf Q$.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-good-polarization-prime}
+Choose the representative $B$ with maximal real multiplication
+and squarefree polarization $(1,D)$ of
+Proposition~\ref{prop:rm-maximal-polarization}. Let $p\mid D$
+be odd, suppose $B$ has good reduction at $p$, and suppose its
+covariant residual $\lambda$-summand $s$ is absolutely irreducible
+on $G_K$. The conclusions of
+Proposition~\ref{prop:rm-rational-good-seed} hold for $B$, and hence
+for the rational compatible system of $A$, under the additional
+cyclotomic condition there at $p=3$.
+No assumption on the existence of a principally polarized
+representative in the isogeny class is required for this conclusion.
+\end{corollary}
+
+\begin{proof}
+The prime $p$ ramifies in $E$ by
+Proposition~\ref{prop:rm-maximal-polarization}.
+Proposition~\ref{prop:rm-residual-parity} supplies the actual
+linear representation $T_pB/\lambda T_pB$ of $G_{\mathbf Q}$,
+with determinant $\bar\epsilon_p$ because $p\mid D$.
+Its restriction to $G_K$ is $s$, so it is the odd extension
+required by Proposition~\ref{prop:rm-rational-good-seed}.
+The rational isogeny $A\to B$ identifies every rational Tate
+module, and therefore every cohomological realization, as in
+Lemma~\ref{sys:isogeny}.
+\end{proof}

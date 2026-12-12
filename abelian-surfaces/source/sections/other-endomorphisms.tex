@@ -1,0 +1,504 @@
+\section{Two-dimensional sources and potentially abelian cohomology}
+\label{sec:other-endomorphisms}
+
+For the Galois types other than \(A\) and \(B[C_2]\), the modularity
+theorem of Boxer--Calegari--Gee--Pilloni applies directly over
+\(\mathbb Q\). This section describes the sources for each such type and
+relates one choice of sources to every coefficient prime. The notation
+\(H_\ell(A)\) and geometric Frobenius normalization are as in
+Section~\ref{sec:geometrically-split}.
+
+The Galois type of Proposition~\ref{prop:exhaustive-cases} records the action of the Galois group of the endomorphism
+field on the real algebra of geometric endomorphisms. Here the
+representation-theoretic classification in the proof of
+\cite[Theorem~10.2.1]{BCGP25}, also described in
+\cite[\S9.2, Proposition~9.2.1 and its proof]{BCGP21}, takes the
+following form over \(\overline{\mathbb Q}_\ell\).
+\begin{itemize}
+\item In types \(B[C_1], C, E[C_n]\) and the reducible cases of \(D,F\),
+\(H_\ell(A)\) is the direct sum of two irreducible rank-two
+representations over \(\mathbb Q\).
+\item In type \(E[D_n]\) there is a quadratic induction whose two
+rank-two constituents over the quadratic field are twists of one
+another. They remain irreducible over every finite extension.
+\item In the remaining cases of \(D,F\), \(H_\ell(A)\) is irreducible
+and its image becomes abelian over a finite extension.
+\end{itemize}
+These alternatives are independent of \(\ell\). The symbols \(C_n\)
+and \(D_n\) denote the cyclic and dihedral groups in the Galois-type
+classification. In the first alternative, a constituent can occur twice.
+
+The following table locates each source in the classification. The symbols
+in its middle column are the \emph{Sato--Tate group labels} of
+Fit\'e--Kedlaya--Rotger--Sutherland \cite[Theorem~4.3 and Table~8]{FKRS12}.
+Using those labels distinguishes, for example, the two types in
+family $\mathbf E$ with component group $C_2$. The types realizable
+over $\mathbb Q$ are precisely the starred types of that theorem.
+The groups $G_{3,3}$ and $N(G_{1,3})$ denote respectively the entries
+$\mathrm{SU}(2)\times\mathrm{SU}(2)$ and
+$N(\mathrm{U}(1)\times\mathrm{SU}(2))$ in its list.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.08\linewidth}p{.45\linewidth}p{.37\linewidth}@{}}
+Family & Sato--Tate groups over $\mathbb Q$ & Source on $G_{\mathbb Q}$\\
+\hline
+$\mathbf B$ & $G_{3,3}$ & two distinct rank-two systems\\
+$\mathbf C$ & $N(G_{1,3})$ & two distinct rank-two systems\\
+$\mathbf D$ & $F_{a,b}$ & two distinct rank-two systems\\
+             & $F_{ac}$ & induced CM character\\
+$\mathbf E$ & $E_1$ & one rank-two system twice\\
+             & $E_2,E_3,E_4,E_6,J(E_1)$ & two distinct rank-two systems\\
+             & $J(E_n),\ n=2,3,4,6$ & quadratic induction of a twist\\
+$\mathbf F$ & $C_{2,1}$ & one rank-two system twice\\
+             & $J(C_2),J(C_4),J(C_6),C_{6,1}$ & two distinct rank-two systems\\
+             & $D_{2,1},D_{3,2},D_{4,2},D_{6,2}$ & two distinct rank-two systems\\
+             & $J(D_n),\ n=2,3,4,6$ & irreducible, potentially abelian\\
+             & $J(T),J(O),D_{4,1},D_{6,1},O_1$ & irreducible, potentially abelian
+\end{tabular}
+\end{center}
+
+
+There are eighteen reducible types, four quadratic induced types, and
+ten irreducible potentially abelian types in the table.
+
+\subsection{Transport of a fixed source}
+
+Fix a reference prime \(\ell_0\) and an isomorphism
+\(\iota_0:\overline{\mathbb Q}_{\ell_0}\simeq\mathbb C\).
+For an algebraic Hecke character \(\theta\), write
+\(\theta_\iota\) for its \(\ell\)-adic realization via
+\(\iota:\overline{\mathbb Q}_\ell\simeq\mathbb C\), in the convention that
+\(\iota\theta_\iota(\operatorname{Frob}_w)=\theta_w(\varpi_w)\)
+at unramified places away from \(\ell\). This equality uses the
+algebraic normalization of the character on ideles. To construct the
+realization, write the archimedean component as \(h(x_\infty)\) times
+a finite sign character, where \(h\) is the algebraic monomial in the
+embeddings of the field. Let \(h_\iota\) be the same monomial evaluated
+on the \(\ell\)-components through the embeddings transported by
+\(\iota^{-1}\). On an idele \(x\) put
+\[
+  x\longmapsto
+   \iota^{-1}\!\left(\theta(x)/h(x_\infty)\right)h_\iota(x_\ell).
+\]
+The quotient inside the parentheses is algebraic. Indeed the finite
+unit values have finite image, and taking a ray class power of a
+finite idele reduces its value to the value of the algebraic monomial
+on a principal element, up to a finite unit value and a sign. The
+displayed character is continuous, trivial on principal ideles by
+cancellation of the two monomials, and trivial on the connected
+archimedean component. Global class field theory therefore gives the
+claimed Galois character. Evaluation on a uniformizer at a place
+away from \(\ell\) gives the asserted Frobenius value. For a finite
+image representation \(T\) in characteristic zero, \(T_\iota\) denotes
+its scalar extension using a model over \(\overline{\mathbb Q}\).
+Such a model exists since a finite group has a split semisimple group
+algebra over \(\overline{\mathbb Q}\). A classical weight-two
+cuspidal eigenform contributes the cohomologically normalized
+\(r_\iota(\tau)\) of its unitary automorphic representation \(\tau\)
+as in \cite[\S1, (1)]{Skinner09}.
+
+\begin{lemma}\label{lem:other-transport}
+Let \(A/\mathbb Q\) be an abelian surface. Fix a representation
+\(M_\iota\) constructed from these three kinds of sources by direct
+sums, restriction to finite extensions, finite-index induction, and
+tensor products with characters or finite image representations.
+If \(M_{\iota_0}\simeq H_{\ell_0}(A)\) as
+\(G_{\mathbb Q}\)-representations, then
+\(M_\iota\simeq H_\ell(A)\) for every \(\ell,\iota\).
+\end{lemma}
+
+The operations on the constituent systems preserve semisimplicity
+and transport the good Frobenius data. Checking these two
+properties separately makes it possible to compare the resulting
+sums at an arbitrary coefficient prime.
+
+\begin{proof}
+First consider semisimplicity. Restriction of an irreducible
+representation to a normal subgroup of finite index is semisimple, since
+the sum of its simple submodules is nonzero and is stable under the
+whole group. A representation whose restriction to such a subgroup
+is semisimple is itself semisimple, since averaging a subgroup-equivariant
+projection onto an invariant subspace over the finite quotient gives a
+projection equivariant for the full group. Passing to a normal subgroup
+contained in all conjugates of any given finite-index subgroup now
+proves the same assertions needed for arbitrary finite-index restriction
+and induction. Indeed, the restriction of an induction to this normal
+subgroup is the direct sum of the conjugate restrictions. Tensoring
+with a character preserves semisimplicity. After restriction to the
+kernel of a finite image representation, tensoring with it becomes
+a direct sum of copies. These observations apply because the modular
+Galois representations are semisimple, characters are one-dimensional,
+and representations of finite groups in characteristic zero are semisimple.
+
+Away from the ramification of the finitely many fields and sources,
+good Frobenius polynomials of the sources have algebraic coefficients
+independent of \(\ell,\iota\) after transport to \(\mathbb C\).
+For the modular form these are its Hecke polynomials, for a character
+they involve its value on a uniformizer, and for a finite image
+representation they are characteristic polynomials of finite group
+elements. Restriction raises Frobenius to the local residue degree.
+Under a tensor product the eigenvalues are the pairwise products,
+and a direct sum multiplies the polynomials \(\det(1-T\operatorname{Frob})\).
+For an induction from a number field \(K\) to \(\mathbb Q\), the latter
+polynomial at an unramified \(p\) is
+\[
+ \prod_{w\mid p}\det(1-T^{f(w/p)}\operatorname{Frob}_w\mid U),
+\]
+where \(U\) denotes the inducing representation. Indeed, Frobenius
+cycles through the cosets indexed by each orbit of length \(f(w/p)\)
+and its return map is Frobenius at \(w\). These formulas prove
+independence for \(M_\iota\).
+
+At \(\iota_0\) the resulting polynomial equals the rational polynomial
+of \(H^1(A)\) at every prime outside a finite set. The latter is
+independent of the coefficient prime by \cite[Proposition~2.8.1]{BCGP21}.
+Thus the two semisimple systems meet the common-polynomial criterion
+of Lemma~\ref{lem:all-prime-comparison} at every \(\iota\).
+This proves the asserted isomorphism.
+\end{proof}
+
+\subsection{Rational rank-two constituents}
+
+\begin{proposition}\label{prop:other-rational-pieces}
+In the reducible alternative there are two weight-two cusp forms over
+\(\mathbb Q\), with unitary representations \(\tau_1,\tau_2\), such that
+\[
+ H_\ell(A)\simeq r_\iota(\tau_1)\oplus r_\iota(\tau_2)
+ \quad\text{for every }\ell,\iota .
+\]
+Each form occurs with the multiplicity of its irreducible Galois
+constituent. A potentially abelian constituent has the more precise
+description as a quadratic induction of an algebraic Hecke character
+of an imaginary quadratic field.
+\end{proposition}
+
+The projectors onto the two constituents give a direct way of checking
+the hypotheses of weight-two modularity. Complex conjugation exchanges
+the two Hodge spaces in each constituent, and the Hodge filtration
+determines its two Hodge--Tate weights.
+
+\begin{proof}
+Use the reference prime \(\ell_0=2\). Faltings's endomorphism theorem
+\cite[\S5, Satz~4]{Faltings83}, applied to \(A/\mathbb Q\) and dualized,
+identifies the commutant on \(H_2(A)\) with the opposite of
+\(\operatorname{End}_{\mathbb Q}^0(A)\otimes\overline{\mathbb Q}_2\).
+Choose two complementary primitive idempotents in this commutant. They
+may be chosen over a number field splitting
+\(\operatorname{End}_{\mathbb Q}^0(A)\) by taking diagonal matrix units
+in its matrix factors. The reducible alternative
+gives two simple summands counted with multiplicity. Semisimplicity
+identifies the images of these projectors with those two irreducible
+two-dimensional representations.
+
+Each rational endomorphism preserves the Hodge decomposition on the
+complex Betti cohomology and commutes with the involution \(c\) induced by
+complex conjugation on the real variety. The complex-linear extension
+of this involution interchanges the subspaces \(H^{1,0}\) and \(H^{0,1}\).
+These properties persist for every scalar extension of an endomorphism
+projector. Consequently on the two-dimensional Betti image of either
+projector the two Hodge subspaces have equal dimensions, hence dimension
+one each. There \(c\) has eigenvalues \(+1,-1\), since it interchanges
+the two lines and squares to the identity. Betti--étale comparison
+carries the action of this involution and of the projectors to the
+corresponding actions on \(H_2(A)\). In particular the determinant of
+each constituent at complex conjugation is \(-1\).
+
+The filtered de Rham realization of each projector has graded pieces of
+dimension one in degrees 0 and 1 by the same Hodge computation. The de
+Rham comparison theorem \cite[Corollary~1.8]{Scholze13} applies to the
+smooth proper variety \(A_{\mathbb Q_2}\) and is functorial for its
+endomorphisms. It gives a de Rham representation with weights
+\(\{0,1\}\) on each image. Both representations are continuous and
+are unramified outside 2 and the finitely many primes of bad reduction,
+as summands of the abelian variety's compatible system
+\cite[Proposition~2.8.1]{BCGP21}. This verifies irreducibility, oddness, finite ramification and the
+regular de Rham condition in \cite[Theorem~1.1]{OpenAIFM26} for each
+two-adic constituent. This gives a
+classical cuspidal eigenform up to a Tate twist. To convert conventions explicitly, let \(V_f\) be
+the arithmetic realization in \cite[\S2]{OpenAIFM26}, with
+\(\det V_f=\nu_f\epsilon_2^{k-1}\) for nebentypus \(\nu_f\)
+and cyclotomic character \(\epsilon_2\). The weights of
+\(V_f(m)\) are \(-m,1-k-m\). Their difference and their larger
+member give \(k=2\) and \(m=-1\). The wedge pairing then identifies
+\[
+ V_f(-1)\simeq V_f^\vee\otimes\nu_f
+       \simeq V_{f\otimes\nu_f^{-1}}^\vee .
+\]
+The dual on the right is the cohomological realization of the
+primitive form associated with \(f\otimes\nu_f^{-1}\), because its geometric
+Frobenius roots are the arithmetic Frobenius roots on the undualized
+module. These are the two weight-two forms used at \(\iota_0\). Skinner's formula \cite[\S1, (1)]{Skinner09}
+applies to each weight-two form, with its finite-order nebentypus.
+It supplies the realizations at every prime. Lemma~\ref{lem:other-transport}
+identifies their direct sum with \(H_\ell(A)\).
+
+At the reference prime two isomorphic constituents have the same good
+Hecke polynomials. Strong multiplicity one
+\cite[Theorem~4.4]{JS81} identifies their cuspidal representations.
+Conversely equal forms give isomorphic constituents. This proves
+the multiplicity assertion. If a constituent is potentially abelian,
+it cannot be finite up to a character twist, since after killing a finite
+image its two Hodge--Tate weights would agree. Lemmas~10.2.3 and
+10.2.4 of \cite{BCGP25} apply to this irreducible de Rham representation.
+They express it as an induction of an algebraic Hecke character from
+a quadratic field containing a CM field, hence from an imaginary
+quadratic field. The induction of this character and the corresponding modular
+form have identical good Frobenius polynomials at the reference prime.
+Those polynomials are algebraic and independent of the coefficient prime.
+Comparison of the two semisimple realizations as in
+Lemma~\ref{lem:other-transport} gives the same constituent at every prime.
+\end{proof}
+
+\subsection{Quadratic induction with twist-equivalent constituents}
+
+\begin{proposition}\label{prop:other-dihedral}
+In type \(E[D_n]\) there exist a quadratic field \(K\), a finite order
+character \(\psi\) of \(G_K\), and a classical weight-two cuspidal
+representation \(\tau\) over \(\mathbb Q\) such that
+\begin{align*}
+ H_\ell(A)
+ &\simeq r_\iota(\tau)\otimes
+       \operatorname{Ind}_{G_K}^{G_{\mathbb Q}}\psi_\iota^{-1}\\
+ &\simeq \operatorname{Ind}_{G_K}^{G_{\mathbb Q}}
+       \bigl(r_\iota(\tau)|_{G_K}\otimes\psi_\iota^{-1}\bigr)
+ \qquad\text{for every }\ell,\iota .
+\end{align*}
+The corresponding unitary representation over \(\mathbb Q\) is the
+cuspidal quadratic automorphic induction of
+\(\operatorname{BC}_{K/\mathbb Q}(\tau)\otimes\psi^{-1}\), where characters
+on the automorphic side are identified by reciprocity.
+\end{proposition}
+
+Removing a finite character from one plane gives a
+two-dimensional problem over the rational field. After descending
+that plane, restore the character under induction and compare the
+two conjugates to determine cuspidality.
+
+\begin{proof}
+Use the structural assertion for \(E[D_n]\) in the proof of
+\cite[Theorem~10.2.1]{BCGP25}. Its projective descent, detailed in
+\cite[proof of Proposition~9.2.1]{BCGP21}, gives a quadratic \(K\), a
+fixed finite order \(\psi\), and a rank-two irreducible odd regular
+weakly compatible system \(S\) over \(\mathbb Q\). Its restriction to
+\(G_K\), twisted by \(\psi^{-1}\), is the strongly irreducible
+constituent whose induction is \(H_\ell(A)\). The oddness of the
+descended system is part of that descent theorem, including when
+the quadratic field is imaginary. At the prime 2 the constituent over
+\(K\) is de Rham since it is a direct summand of the restriction of
+\(H_2(A)\). Its weights belong to \(\{0,1\}\). Regularity of \(S\) and
+the finite order of \(\psi\) give the two weights \(0,1\) for \(S\)
+at 2. The system is de Rham by weak compatibility and is unramified
+outside finitely many places. Its 2-adic member is irreducible, since
+its restriction to \(G_K\) is irreducible. Theorem~1.1 of
+\cite{OpenAIFM26} now produces a weight-two \(\tau\) with this
+2-adic member, by the weight calculation in the preceding proposition.
+
+The projection formula gives the two descriptions in the statement.
+For instance on the inducing module
+\(g\otimes(s\otimes t)\mapsto gs\otimes(g\otimes t)\)
+identifies the induced restriction-twist with the tensor product.
+The structural assertion gives the resulting equality with \(H_2(A)\).
+Lemma~\ref{lem:other-transport} then proves it for every \(\ell,\iota\).
+
+For the automorphic construction, \(\tau\) has unitary central character
+and \(K/\mathbb Q\) is cyclic. Its base change is cuspidal. Indeed
+by \cite[Théorème~1]{Henniart12}, failure of cuspidality would give a
+self-twist of \(\tau\) by the quadratic character \(\eta_{K/\mathbb Q}\).
+Good Frobenius polynomials and semisimplicity would give the same
+self-twist on the two-adic representation \(s\). An intertwiner of
+\(s\) with \(s\otimes\eta_{K/\mathbb Q}\) commutes with \(G_K\) and
+therefore is scalar by irreducibility over \(K\). No nonzero scalar can
+intertwine the opposite actions of an element outside \(G_K\).
+Finite order twisting preserves cuspidality. The twisted base change
+has as its Galois realization over \(K\) the displayed restricted and
+twisted system, by local base change
+\cite[Théorème~4]{Henniart12}, Skinner's comparison away from \(\ell\),
+and class field theory. Its two conjugates over \(K\) are distinct.
+Otherwise the two-adic inducing representation and its conjugate would
+have identical good Frobenius polynomials and hence be isomorphic.
+An irreducible representation of an index-two normal subgroup that is
+isomorphic to its conjugate extends to the whole group over an
+algebraically closed field of characteristic zero. Indeed for a coset
+representative \(t\), a conjugating intertwiner \(P\) satisfies
+\(P^2=\lambda s'(t^2)\) for a scalar \(\lambda\), by Schur's lemma
+applied to the inducing representation \(s'\). Rescaling \(P\) by a
+square root of \(\lambda^{-1}\) gives the extension. Its two extensions
+differing by \(\eta_{K/\mathbb Q}\) would split the induction, contrary
+to irreducibility of \(H_2(A)\) in this type. Henniart's Théorèmes~2,
+3 and~5 \cite{Henniart12} therefore give a cuspidal induction over
+\(\mathbb Q\) and identify its finite local parameters. Twisting its
+unitary normalization by \(|\det|\) gives the rank-four representative
+as in Theorem~\ref{thm:split-automorphy}.
+\end{proof}
+
+\subsection{Irreducible potentially abelian cohomology}
+
+\begin{proposition}\label{prop:other-potentially-abelian}
+Suppose \(H_{\ell_0}(A)\) is irreducible and becomes abelian over a
+finite Galois extension of \(\mathbb Q\). It has one of the following
+descriptions, with data fixed for all \(\ell,\iota\).
+\begin{enumerate}
+\item It is induced from an algebraic Hecke character of a quartic
+field \(L\) in a tower \(\mathbb Q\subset K\subset L\) of quadratic
+extensions. Thus \(H_\ell(A)\simeq
+\operatorname{Ind}_{G_L}^{G_{\mathbb Q}}\theta_\iota\).
+\item There are an imaginary quadratic field \(K\), an algebraic
+Hecke character \(\theta\) of \(K\), and an irreducible finite image
+two-dimensional representation \(T\) of \(G_{\mathbb Q}\) such that
+\[
+ H_\ell(A)\simeq T_\iota\otimes
+      \operatorname{Ind}_{G_K}^{G_{\mathbb Q}}\theta_\iota .
+\]
+Here \(T\) is either induced from a finite order character of a
+quadratic field or comes from a weight-one cuspidal representation
+over \(\mathbb Q\).
+\end{enumerate}
+Over a sufficiently large finite Galois field the distinct characters
+occur in a single orbit, with multiplicity one for four distinct
+characters and multiplicity two for two distinct characters.
+\end{proposition}
+
+The symplectic pairing and the two Hodge--Tate weights verify the
+hypotheses of the four-dimensional potentially abelian modularity
+lemma. Its character-orbit description yields either induction in two
+quadratic steps or a finite image factor multiplying an induced Hecke
+character. Both constructions give Galois realizations at every prime.
+
+\begin{proof}
+Take \(\ell_0=2\), permitted by the independence of the alternatives
+above. A polarization of \(A/\mathbb Q\) gives on \(H_2(A)\) a perfect
+alternating pairing with values in \(\overline{\mathbb Q}_2(-1)\).
+Indeed the polarization is an isogeny to the dual, so the induced
+pairing on rational Tate modules is perfect even if 2 divides its
+degree. The dual pairing has the asserted coefficient line. The similitude
+character is the inverse cyclotomic character and takes \(c\) to
+\(-1\). The representation is de Rham with weights \(0,0,1,1\)
+by \cite[Proposition~2.8.1 and Definition~2.8.2]{BCGP21}. On a finite
+extension a finite image representation becomes trivial, and a twist
+of it becomes scalar. Such a restriction would have only one
+Hodge--Tate weight at an embedding, whereas the weights of \(H_2(A)\)
+remain \(0,0,1,1\) under restriction. Thus \(H_2(A)\) is not finite
+up to twist. Irreducibility and potential abelianness are the present
+hypotheses, so all hypotheses of \cite[Lemma~10.2.5]{BCGP25} hold.
+
+For clarity, apply the constructions of
+\cite[Lemmas~10.2.3--10.2.5 and their proofs]{BCGP25} at this one
+coefficient prime. Choose a finite Galois field \(J/\mathbb Q\) over
+which the image is abelian. Lemma~10.2.3 writes the restriction as
+\(\bigoplus_{i=1}^b\chi_i^{\oplus a}\), with \(ab=4\), a transitive
+orbit of distinct characters, and \(b>1\). Its eigenspace for \(\chi_1\)
+is an irreducible representation \(V\) of \(G_{J_1}\), where \(J_1\)
+is the fixed field of the stabilizer of \(\chi_1\). It has dimension
+\(a\), and \(H_2(A)=\operatorname{Ind}_{G_{J_1}}^{G_{\mathbb Q}}V\).
+The multiplicity \(a\) is the dimension of this eigenspace.
+
+When \(b=4\), \(V\) is the realization of an algebraic Hecke character
+\(\theta\) of \(L=J_1\) of nonparallel infinity type. Lemma~10.2.3
+shows that \(L\) contains a CM field. If that field has degree two,
+take it for \(K\). If its degree is four it is \(L\) itself, and its
+maximal real subfield supplies the required quadratic \(K\).
+This proves the first formula at 2. The two successive inductions
+of \(\theta\) are quadratic automorphic inductions by
+\cite[Théorèmes~2, 3 and~5]{Henniart12}, first from \(L\) to \(K\)
+and then to \(\mathbb Q\). One can apply these theorems to the unitary
+normalization and then restore the norm twist. At either step equality
+with the Galois conjugate of the inducing datum would split that
+two-adic induction by the index-two argument of
+Proposition~\ref{prop:other-dihedral}, making \(H_2(A)\)
+reducible. Thus both steps are cuspidal.
+
+When \(b=2\), the stabilizer field \(J_1=K\) is quadratic. In the
+first alternative in the proof of \cite[Lemma~10.2.5]{BCGP25},
+Lemma~10.2.4 expresses \(V\) as the induction of an algebraic
+character \(\theta\) from a quadratic extension \(L/K\).
+Transitivity of induction gives the first formula, and the same
+irreducibility argument gives cuspidality in both quadratic steps.
+In the other alternative, the proof of Lemma~10.2.5 gives a finite
+image representation \(T\) of \(G_{\mathbb Q}\) and an algebraic Hecke
+character \(\theta\) over \(K\) such that
+\[
+  V\simeq T_{\iota_0}|_{G_K}\otimes\theta_{\iota_0}.
+\]
+To see that \(K\) is imaginary, suppose it were real and let
+\(u\) be a totally positive unit of norm one, of infinite order,
+which is \(1\) modulo the finite conductor of \(\theta\).
+Its two real images are \(u_1,u_1^{-1}\). Triviality on \(u\)
+gives \(u_1^{h_1-h_2}=1\) for the two algebraic exponents
+\(h_1,h_2\), so they are equal. Removing a norm power then leaves
+a finite order character of a ray class group. The norm power
+extends to \(\mathbb Q\), so the induced representation would be
+finite up to twist, contradicting its two Hodge--Tate weights. Irreducibility of
+\(V\) implies irreducibility of \(T|_{G_K}\) and of \(T\).
+The proof of Lemma~10.2.5 further shows that if \(T\) is not itself
+induced then its determinant is odd and it is modular of weight one.
+This is the use of the odd similitude in that lemma. In the induced
+case a finite order character of the quadratic inducing field supplies
+the automorphic representation of \(T\) by quadratic automorphic
+induction. In both cases let \(\tau_T\) be the resulting unitary
+representation, normalized to match the finite image Artin parameter
+at unramified places. The product--induction formula gives the second
+formula at 2. On the automorphic side the operations are quadratic base
+change of \(\tau_T\) to \(K\), twisting by \(\theta\), and induction
+back to \(\mathbb Q\). Irreducibility of \(T|_{G_K}\) gives cuspidal
+base change by the self-twist argument above. Irreducibility of
+\(H_2(A)\) gives cuspidal induction by the conjugate-constituent
+argument. Both arguments use only the good Frobenius polynomials.
+
+The Hecke characters and the finite group representation just chosen
+are defined with algebraic coefficients. Applying
+Lemma~\ref{lem:other-transport} to the applicable formula proves it
+for every \(\ell,\iota\). On \(G_J\) the same character decomposition
+also holds at every \(\ell\). Two algebraic Hecke characters have
+distinct realizations if they have different unramified Frobenius
+values at even one place. Distinct characters at the reference
+prime differ on some good Frobenius by density. Lemma~10.2.3 identifies
+the \(\chi_i\) themselves with realizations of algebraic Hecke
+characters of \(J\). Comparing the restricted cohomology with the sum
+of these fixed character realizations on good Frobenius classes of
+\(G_J\) proves the same decomposition there at every coefficient
+prime, with each multiplicity equal to \(a\).
+\end{proof}
+
+\subsection{Finite local parameters}
+
+For each of the three alternatives, the preceding constructions
+specify an automorphic representation in the normalization in which
+its unramified parameter has the eigenvalues of geometric Frobenius
+on \(H^1(A)\). Denote the resulting isobaric representation by
+\(\mathcal P\). For example, the reducible case uses the isobaric sum
+of \(\tau_i\otimes|\det|^{-1/2}\), and the last proposition induces
+the Hecke characters in their algebraic normalization. The weight-one
+Artin factor is used with its finite image normalization.
+
+To compare at all places, apply \cite[Theorem~10.2.1 and
+Definition~1.8.25]{BCGP25} to \(A/\mathbb Q\). Its only type exclusions
+are \(A\) and \(B[C_2]\), and each of the cases treated in this section
+belongs to its complementary list. It gives cuspidal factors
+\(\pi_i\) of degrees \(n_i\) whose local parameters, after the twists
+\(|\det|^{(1-n_i)/2}\), give the full geometric Weil--Deligne
+parameter at every finite prime. The isobaric sum of those twists and
+\(\mathcal P\) have equal unramified parameters almost everywhere by
+the constructions at the reference prime. Uniqueness of isobaric
+decomposition and strong multiplicity one \cite[Theorem~4.4]{JS81}
+identify these two global representations. Equivalently, one may twist
+both by \(|\det|^{1/2}\) to apply unitary isobaric uniqueness.
+Indeed the Satake roots of every constituent at good primes then
+have absolute value one by purity of \(H^1(A)\). For a Hecke character
+of \(\mathbb Q\), its absolute value is a power \(|\cdot|^t\):
+the norm-one idele class group is compact, and a continuous homomorphism
+from a compact group to \(\mathbb R_{>0}\) is trivial. Applied to
+each cuspidal central character, its good-prime values force \(t=0\).
+Every constituent in this common twist therefore has unitary central character.
+For every finite \(p\) and every coefficient prime
+\(\ell\) the source just specified has parameter
+\[
+ \operatorname{rec}_{\mathbb Q_p}(\mathcal P_p)
+     \simeq \iota\operatorname{WD}_p(H_\ell(A))^{\mathrm{F\text{-}ss}}.
+\]
+Here independence at \(p=\ell\) uses strict compatibility of the
+abelian variety \cite[Proposition~2.8.1]{BCGP21}. In an irreducible
+rank-four case the representative in Definition~1.8.25 is
+\(\mathcal P\otimes|\det|^{3/2}\). The Galois realizations above use
+only the two-dimensional forms, algebraic characters and finite image
+representations explicitly attached to the surface.

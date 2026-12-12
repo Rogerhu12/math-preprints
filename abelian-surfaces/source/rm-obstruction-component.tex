@@ -1,0 +1,50 @@
+\begin{proposition}\label{prop:rm-obstruction-component}
+Under the hypotheses on $p,D,S$ at the beginning of
+Lemma~\ref{lem:rm-obstruction-inertia}, suppose that for a
+prime $q\ne p$ there is a finite extension $L$ of $K_w$,
+$w\mid q$, over which $B$ has split purely toric reduction.
+Let $\Phi_{B/L}$ be the geometric component group of its
+N\'eron special fibre. If $p\nmid\#\Phi_{B/L}$, then the
+summand has a single parallel-weight-two cuspidal realization
+over $K$ at every coefficient prime. The reduction of $A$ at
+$p$ is arbitrary.
+\end{proposition}
+
+\begin{proof}
+Write $T$ for the split torus of dimension two in the
+special fibre and $L^{\rm nr}$ for the maximal unramified
+extension. Reduction identifies
+\[
+  B[p](L^{\rm nr})=B[p](\overline L)^{I_L}
+           \ \simeq\ T[p](\overline{k}_L).
+\]
+Indeed, smoothness over the strict henselization gives
+surjectivity of reduction from the N\'eron points, its formal
+kernel is uniquely $p$-divisible since $p\ne q$, and the
+component group has order prime to $p$. The identification
+is equivariant for the $\mathcal O_E$-action, which is defined
+over $L$. The cocharacter lattice of $T$ has rational rank one
+over $E$, so its $p$-adic completion is a free rank-one
+$\mathcal O_{E_\lambda}$-module. Hence
+$T[\lambda](\overline{k}_L)$ has $\mathbf F_p$-dimension one.
+On the generic fibre $B[\lambda]$ has dimension two and is
+isomorphic over $G_L$ to $S$, by multiplication by a local
+uniformizer in $T_pB/pT_pB$ and $p\mathcal O_{E_\lambda}=\lambda^2$.
+Taking $\lambda$-torsion in the displayed isomorphism shows
+that $S^{I_L}$ has dimension one.
+
+Inertia acts unipotently on the prime-to-$q$ Tate module
+by semistable reduction, and hence on $S$. Its image on $S$
+thus contains a nonidentity unipotent matrix $u$, of order $p$.
+Put $H=G_{K(\zeta_p)}$, a normal subgroup of index dividing
+$2(p-1)$ in $G_{\mathbf Q}$. Taking any lift of $u$ and
+raising it to $[G_{\mathbf Q}:H]$ gives a nonidentity unipotent
+in $S(H)$. If $S|_H$ had an invariant line over
+$\overline{\mathbf F}_p$, it would be the unique eigenline
+of that matrix. Normality would then make the line
+$G_{\mathbf Q}$-invariant, contradicting the absolute
+irreducibility of $S$. The cyclotomic irreducibility just proved
+gives the assertion by
+Proposition~\ref{prop:rm-ramified-coefficients} for real $K$
+and Corollary~\ref{cor:rm-prescribed-polarization} for imaginary $K$.
+\end{proof}

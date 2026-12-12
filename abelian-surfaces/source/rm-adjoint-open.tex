@@ -1,0 +1,343 @@
+\section{Tensor comparison away from a reducible adjoint specialization}
+\label{sec:asmp-away-adjoint}
+
+The standard and the adjoint determinants have different
+uses. Suppose, for example, that a four-dimensional system at
+the centre is induced from a two-dimensional system, with the two
+symplectic planes irreducible and inequivalent on the inducing
+subgroup. The full group acts irreducibly if it exchanges the
+planes. Indeed every nonzero submodule contains one of the
+two simple constituents on restriction, and hence contains
+both. The standard matrix span is then full by the
+independent-tuple argument of Lemma~\ref{dom:old}.
+But in the symplectic Lie algebra the block-diagonal subspace
+of dimension six and the off-diagonal subspace of dimension
+four are both invariant, even under the exchange. Thus the
+adjoint span has dimension at most \(6^2+4^2=52\), and every
+adjoint determinant of size one hundred vanishes. This section
+allows precisely this behavior at the centre.
+
+Use the polydisc, notation and group homomorphisms of
+Sections~\ref{dsf:section}, \ref{dfd:section}
+and~\ref{dtj:section}. In particular \(A\) is the coordinate
+algebra in \(w,z\), \(V\) is finite free of rank \(m>0\) over
+\(A\), and \(B\subset\operatorname{End}_A(V)\) is the actual
+finite commutative coefficient algebra. After extension to
+\(C=\mathbf C_2\) take the finite coefficient image on the
+extended module. Write \(W=B^{4^d}\) for the tensor model,
+\(R(g)\) and \(\widehat R(g)\) for the two group actions,
+\(S_i\) for the individual operators on \(W\), \(S\) for
+the total arithmetic operator on \(V\), and \(\Theta_i\)
+for the individual operators on \(V_C\). The \(S_i\) on
+different slots commute. Put \(n=4^d\).
+
+\begin{theorem}\label{thm:asmp-away-adjoint}
+Assume the following data.
+\begin{enumerate}
+\item The spin matrices exist on the polydisc, with
+\(D_4\) a unit. For one choice of adjoint basis candidates
+with determinant \(D_{10}\), the group identities of
+Lemma~\ref{lem:asmp-group-tests}, multiplied by
+\(D_4D_{10}D\), hold for every list of tensor group words.
+Here \(D\) is the trace Gram determinant for that list.
+\item The operator \(S\) and the labelled \(\Theta_i\)
+satisfy Proposition~\ref{dfd:recover}, including \(P(S)=0\).
+All these operators commute with the coefficient image.
+The slot matrices are infinitesimal similitudes and their
+size-four traces are \(\sum_j h_{i,j}\) over the full
+coefficient image.
+\item At every finite-extension base point the actions on
+the finite coefficient spaces for the specified local Galois
+group are continuous. The analytic matrices \(S,S_i\)
+specialize to the corresponding arithmetic Sen operators on the
+actual modules, including each Artin image of \(B\) at such
+a point. For \(S_i\) the size-four module is taken over this
+image. At a determining set of \(E\)-valued weights \(t\)
+the sums \(H_u(t)\) are pairwise distinct. At \((t,0)\) all
+residue characters of the actual image have the four roots
+\(h_{i,j}(t)\) in slot \(i\).
+\end{enumerate}
+Let \(x\) be a geometric point of the finite coefficient space
+where \(D_{10}(x)\ne0\). Suppose each slot operator is
+nonscalar there and the spin representation has infinite
+projective image. On the principal open of \(x\) specified below in the
+coefficient space over \(C\) there is an action of the full
+matrix algebra of the tensor model on \(V_C\), taking
+\(R(g)\) to \(\widehat R(g)\) and \(S_i\) to \(\Theta_i\).
+Here and below the modules on this space are obtained by
+coefficient localization. In particular the statement holds
+on the complete local ring and all its Artin quotients. It
+does not require \(D_{10}\) to be nonzero at the original
+central character.
+\end{theorem}
+
+Separate the labelled roots around each determining weight before
+taking finite Taylor quotients. Recovering the matrix action with
+its determinant factors retained gives identities which
+specialize wherever the adjoint determinant remains a unit.
+
+\begin{proof}
+Fix a determining weight \(t\). Choose radii so small that
+the four discs around the roots at each slot are disjoint
+and every choice of one root in each disc gives tensor sums
+in disjoint discs around the \(H_u(t)\). This follows from
+the ultrametric inequality and the finite list of nonzero
+differences. On a sufficiently small \(z\)-polydisc about
+zero, for this fixed \(t\), every residue polynomial of
+each slot has one root in each prescribed disc.
+
+For the last assertion it is not necessary to choose analytic
+branches of the finite coefficient map. For a coefficient of
+one slot characteristic polynomial, subtract its specified
+value at \((t,0)\) and view the difference as a matrix on
+\(V_C\). At zero it is nilpotent, since it vanishes on
+all the characters of the finite image. Its \(m\)-th power
+therefore tends to zero in norm as \(z\to0\). Each character
+of the image at \((t,z)\) occurs on the module, since a
+nonzero factor idempotent cannot act by zero in the image.
+The absolute values of the character values of the difference
+raised to the \(m\)-th power are bounded by the matrix norm
+of that power. This gives uniform closeness of the polynomial
+coefficients. At each of the four simple roots of the initial
+polynomial, expand the perturbed polynomial as
+\(a_0+a_1 X+\cdots+a_4 X^4\) in the displacement variable.
+The absolute value of \(a_1\) stays fixed and nonzero, the
+higher coefficients are bounded and \(a_0\) tends to zero.
+For a small enough closed disc of radius \(r\) the maximum
+of \(|a_j/a_1|r^{j-1}\) for \(j\ge2\) is less than one.
+Once \(|a_0/a_1|\le r\), the fixed-point equation
+\(X=-a_0/a_1-\sum_{j\ge2}(a_j/a_1)X^j\) has a unique solution
+there by contraction. The four solutions account for the degree.
+
+Take any \(E\)-valued \(z\) in that small polydisc, and let
+\(T\) be one local Artin factor of the actual coefficient
+image at \((t,z)\), after splitting over a finite extension.
+First suppose \(D_{10}\) is a unit in \(T\).
+The residue projective image is infinite because the four
+local Sen roots are distinct. Lemma~\ref{lem:asmp-abstract-adjoint} and
+Lemma~\ref{lem:asmp-local-operator} give group words with
+Gram determinant a unit on this factor. Indeed the local
+actions are defined over a finite extension, the tensor sums
+of the nearby roots are still pairwise distinct, and the
+adjoint span gives the required irreducibility on each
+finite-index subgroup. For that list cancel \(D_4D_{10}D\).
+The unit, product and generator identities give the full
+matrix action on the factor, with its group action, just as
+in the first part of Theorem~\ref{dtj:tensor}.
+
+Here the four roots in each slot were only known to be
+close to the prescribed ones. To identify them exactly, take
+\(L=E_{11}V_T\), where \(V_T\) denotes the corresponding
+summand. The matrix units identify the module with
+\(T^n\otimes_T L\). As \(T\) acts faithfully, the action
+of \(M_n(T)\) is faithful, by multiplying by matrix units
+on both sides. The local action on the first factor gives
+the original local action on this tensor, with trivial
+action on \(L\). The tensor and quotient logarithm calculation
+in the proof of Theorem~\ref{dtj:tensor} therefore identifies
+the image of \(\sum_i S_i\) with \(S\). Its hypotheses here
+are continuity of the local actions at the chosen point,
+compatibility with the actual coefficient image, and the
+group intertwining just proved. In particular
+\(P(\sum_i S_i)=0\) by faithfulness, also after scalar
+extension to \(C\).
+
+Over the residue field this forces every sum of the nearby
+roots to equal its prescribed \(H_u(t)\), by the disjoint
+discs. Over the Artin algebra after scalar extension, the
+simple roots lift and split the four slots into lines:
+at each successive radical power correct a root by minus
+its polynomial value divided by the derivative, and use
+the interpolation idempotents for the lifted roots. These
+idempotents give lines because they split a free module
+and have residue rank one. In the equation \(P=0\) on
+any tensor of the lines all factors but the prescribed one
+are units. Thus the sum is exactly \(H_u(t)\) on the
+whole Artin factor. Changing one index shows that all
+four differences between actual and prescribed roots in a
+given slot are the same. Their sum is zero by the trace
+hypothesis, so each difference vanishes. The interpolation
+in Proposition~\ref{dfd:recover} now gives the equality of
+the image of \(S_i\) with \(\Theta_i\), even on this
+possibly nonreduced factor.
+
+It remains to transport these calculations to a point where
+the sums can coincide. Fix any list \(M_a\), \(1\le a\le n^2\),
+of words in \(R(g)\) and \(S_i\), and write \(\widehat M_a\)
+for the words in the corresponding operators on \(V_C\).
+Let \(G_{ab}=\operatorname{tr}(M_aM_b)\), let \(D'=\det G\),
+and use the linear expression
+\[
+ \Phi(X)=\sum_{a,b}\widehat M_a
+           \operatorname{adj}(G)_{ab}\operatorname{tr}(M_bX).
+\]
+Test the following expressions on matrix units \(X,Y\)
+and individual generators \(Z=R(g),S_i\):
+\[
+ \Phi(1)-D'I,\qquad
+ \Phi(X)\Phi(Y)-D'\Phi(XY),\qquad
+ \Phi(Z)-D'\widehat Z .
+\]
+Multiply each by \((D_{10}D')^m\), with \(m\) the rank of
+the whole coefficient module over the base. At each \((t,z)\)
+just considered these products vanish. On a factor on which
+both determinants are units, \(\Phi/D'\) is the already
+constructed action by expansion in the trace-dual basis.
+On any other factor \(D_{10}D'\) acts nilpotently on a
+space of dimension at most \(m\) and its \(m\)-th power
+kills the factor. This bound concerns specializations at
+ordinary field-valued base points, with the full finite
+Hecke image retained. In particular it is independent of
+any order of thickening in the \(z\) variables.
+
+Each multiplied defect is an analytic matrix in \(w,z\).
+For each \(t\) it vanishes on the \(E\)-points of a possibly
+\(t\)-dependent open \(z\)-ball. Its \(z\)-coefficients
+therefore vanish at \(t\): in one variable a first nonzero
+term dominates all subsequent terms sufficiently close to
+zero, and the several-variable assertion follows by fixing
+all but one variable successively. Determination in \(w\)
+gives zero for every coefficient. If determination is stated
+over \(E\) alone, apply it after every bounded \(E\)-linear
+functional \(C\to E\); these separate points by the
+extension argument in Theorem~\ref{dtj:tensor}.
+
+At the specified \(x\) the mixed span in
+Lemma~\ref{lem:asmp-abstract-adjoint} gives one list with
+\(D'(x)\ne0\). Indeed \(D_{10}(x)\ne0\), projective
+infinitude gives the full connected derived image on
+finite-index subgroups, and each slot matrix is a nonscalar
+infinitesimal similitude. The product \(D_{10}D'\)
+is invertible in a neighborhood of \(x\) on the coefficient
+space. Cancel its power there. The displayed identities
+for that list say exactly that \(\Phi/D'\) is a unital
+matrix action with the required generator images. Matrix
+units give the tensor decomposition as above. The identities
+remain true after arbitrary coefficient change, since they
+are equalities of module endomorphisms. No unit was required
+on a component through the centre on which \(D_{10}\)
+vanishes identically.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-away-adjoint-primary}
+At an unshifted arithmetic lift \(x\) in
+Theorem~\ref{thm:asmp-away-adjoint}, assume the fixed
+weight is scalar two and that the actual canonical quotient
+has kernel the saturation of
+\(\sum_i(\Theta_i-h_{i,4})V_C\) on the weight window as
+in Corollary~\ref{dqc:image}. Suppose near \(x\) each slot
+has a split last row with eigenvalue \(h_{i,4}\), its
+characteristic polynomial is the labelled quartic, and
+the slot Sen operators are semisimple at the residue of \(x\).
+Then on the primary at \(x\) there is a vector of simultaneous
+horizontal eigenvalue \(-3\) with nonzero image in the actual
+canonical quotient. Here the primary is taken in the fibre
+over the weight and auxiliary parameters. The finite
+coefficient algebra in that fibre is allowed to be nonreduced.
+\end{corollary}
+
+The tensor of the last rows gives a split quotient before
+specializing the coefficients. In the local Artin factor, a nonzero
+element annihilated by the radical removes the errors in the
+eigenvector equations. Its image under the row tensor detects the
+required vector even on a nonreduced fibre.
+
+\begin{proof}
+Work at the local coefficient ring at \(x\), retaining the
+independent variable weights. Write \(V_C=W\otimes L\) there.
+The tensor of the last rows, followed by the identity of
+\(L\), is a split quotient onto \(L\) and kills every
+\((\Theta_i-h_{i,4})V_C\). The module \(L\) is torsion-free
+over the base: it is a summand of a localization of the
+original base-free module, and localization preserves
+injectivity of multiplication by nonzero base functions.
+After inverting the product of the within-slot root
+differences, the four interpolation idempotents in each
+slot split it into eigenlines. The last row is an
+isomorphism on the fourth line, since it is onto and
+kills the other three. On every other tensor summand at
+least one \(\Theta_i-h_{i,4}\) is invertible. Thus the kernel
+of the tensor quotient is exactly the saturation of the stated
+sum: for one inclusion clear powers of the product of
+differences, and for the reverse use torsion-freeness of \(L\).
+Saturation commutes with coefficient localization, since
+clearing the finitely many denominators of any expression
+in the localized sum gives the required multiple in the
+initial module. This identifies the actual quotient including
+its map before specialization.
+
+In the fibre at the given base point, take the local summand
+selected by \(x\). It is nonzero: the support of the finite
+faithful module over the coefficient image is the entire
+spectrum, and Nakayama's lemma applies at \(x\). Its
+multiplicity module is therefore nonzero. Choose a nonzero
+element of the last nonzero radical power times this module.
+On each residue slot choose a \(-3\)-eigenvector sent to
+one by the last row. Such a vector exists by semisimplicity,
+since the row kills the other eigenspaces and is onto.
+Tensor arbitrary lifts of those vectors with the chosen
+element. All errors in the eigenvector equations are in
+the radical and hence kill that element. The row tensor
+takes this vector to the nonzero chosen element. The
+identification of the quotient before specialization now
+proves the claim.
+\end{proof}
+
+\subsection{Application to a real multiplication window}
+\label{sec:asmp-rm-window-application}
+
+The calculation gives the tensor assertion of
+Proposition~\ref{rwr:open} without using reducedness of the
+image on the determining fibres. In fact take its weight
+window as constructed in Proposition~\ref{rwr:window},
+and choose the adjoint words at \(x\), without changing the
+standard words at the centre. The spin system and unit
+\(D_4\) on the window are given by the first paragraph of the
+proof of Proposition~\ref{rwr:window}. The group identity
+hypothesis is precisely the transfer with uncancelled
+\(D_4D_{10}D_n\) in Proposition~\ref{rwr:open}. This
+transfer precedes the tensor assertion. The scalar multiplier
+\(\varepsilon^{-5}\) gives determinant \(\varepsilon^{-10}\),
+so the trace of each slot operator is \(-10\) over the
+coefficient ring itself by the determinant differentiation
+in Section~\ref{dtj:section}. The two independent weight
+directions do not change this sum. The total polynomial
+identity and geometric interpolation on the whole module
+are Corollary~\ref{dij:total} and
+Proposition~\ref{dfd:recover}, applied to the joint diagram
+of Proposition~\ref{dqc:diagram}.
+
+For the specialization assumption, the local actions on
+the arithmetic module are norm-continuous by
+Theorem~\ref{dia:action}; on the spin matrices the local
+continuity argument in Theorem~\ref{dft:action} uses only
+\(D_4\). The individual slot operators are formed on the
+spin modules themselves. Restriction to any finite coefficient
+image commutes with these constructions by the functorial
+cyclotomic logarithm argument of Theorem~\ref{dtj:tensor}:
+the map to a specialization intertwines the local actions
+and hence the logarithms, and the same is true after
+projecting onto any finite primary. At the determining
+weights at augmentation the roots are the four labelled
+algebraic weights by Lemma~\ref{rwr:old} and the ordered
+comparison in Proposition~\ref{rwr:window}. Those weights
+separate all sums. This verifies the hypotheses of
+Theorem~\ref{thm:asmp-away-adjoint} on the ordinary
+and the shifted columns with their respective weights.
+
+At a point satisfying the simple-return and plane conditions,
+the proof of Theorem~\ref{dgs:exclude} gives the split
+last rows before taking the scalar-two fibre. For the quartic
+condition of Corollary~\ref{cor:asmp-away-adjoint-primary},
+the slot characteristic polynomial equals its labelled
+quartic on the open just used. Indeed the difference of
+each coefficient on the two sides, acting on \(V_C\) and
+multiplied by \(D_{10}^m\), vanishes at the \((t,z)\) in
+the proof of Theorem~\ref{thm:asmp-away-adjoint}: it is
+zero on the factors with invertible determinant by the
+lifted-root calculation, and the multiplier kills the
+remaining factors. The same analytic argument and faithfulness
+give the identity on the open. Thus the actual fourth
+quotient admits the asserted literal horizontal lift at
+each such point. This use of the open does not extend the
+matrix action to a point with deficient adjoint span.

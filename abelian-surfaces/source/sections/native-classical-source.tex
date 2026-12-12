@@ -1,0 +1,129 @@
+\section{A holomorphic source from a classical Hecke character}
+\label{ncs:section}
+
+Let $K$ be totally real, $L/K$ a finite totally real solvable
+Galois extension, and $D/K$ an abelian surface with
+$\operatorname{End}_L^0(D)=\mathbf Q$. Write
+$\rho_{D,\ell}=H^1_{\acute et}(D_{\overline K},
+\overline{\mathbf Q}_\ell)$ and use geometric Frobenius, so
+$\epsilon_\ell(\operatorname{Frob}_v)=q_v^{-1}$. In the ordinary
+application the hypothesis below concerns the classical coherent
+Levi bundle of weight $(1,1;-2)$ at every embedding of $L$.
+The algebraic factor $(1,1;2)$ is assumed already removed from
+the original character. Retain its full finite smooth central
+character on this classical cohomology.
+
+\begin{proposition}\label{ncs:native-classical}
+On a smooth proper toroidal compactification of the full
+$\operatorname{Res}_{L/\mathbf Q}\operatorname{GSp}_4$ Shimura
+variety, at one neat finite level, suppose a nonzero simultaneous
+primary occurs in canonical or subcanonical coherent cohomology
+of the parallel bundle $(1,1;-2)$ in some degree. Its smooth
+central character is $|\cdot|_{\mathbf A_L}^2$. For a good place
+$v$ write $T_{v,0},T_{v,1},T_{v,2}$ for the double cosets of
+\cite[\S2.4.7]{BCGP21}. Put $q=q_v$ and abbreviate $T_i=T_{v,i}$.
+Fix one coefficient prime $\ell_0$. Suppose that at every $v$
+outside one finite set containing the places over $\ell_0$, this
+primary's spherical character takes the polynomial
+\[
+ P_v(X)=X^4-\frac{T_1}{T_0}X^3+
+ \left(\frac{qT_2}{T_0^2}+\frac{q^3+q}{T_0}\right)X^2
+ -\frac{q^3T_1}{T_0^2}X+\frac{q^6}{T_0^2}
+\]
+to the characteristic polynomial of
+$(\rho_{D,\ell_0}\epsilon_{\ell_0}^{-2})(\operatorname{Frob}_v)$
+over $L$. Then $D_L$ and $D$ each have a fixed holomorphic
+cuspidal source of parallel weight $(2,2)$, with cuspidal
+degree-four transfer. Over both fields the representation of
+Mok in the normalization of Theorem~\ref{ws:native-return}
+realizes $H^1(D)$ at every coefficient prime.
+\end{proposition}
+
+A simultaneous eigenvector in the specified primary gives an isobaric
+spin transfer after twisting away the smooth central character.
+Rescaling the spherical polynomial by its scalar Hecke eigenvalue and
+passing to unitary normalization identifies each good Euler factor
+with the required twist of the surface's Frobenius polynomial. This
+matching allows the return theorem to be applied over both fields.
+
+\begin{proof}
+A nonzero primary of the finite-dimensional commutative Hecke
+image contains a simultaneous eigenvector: take the last nonzero
+power of the maximal ideal acting on the primary. This keeps the
+specified scalar action of the center. Work over $\mathbf C$ using
+the number-field model and characteristic-zero base change, or a
+field isomorphism $\overline{\mathbf Q}_{\ell_0}\cong\mathbf C$.
+The good Frobenius polynomials of the surface have rational
+coefficients. Twisting the smooth finite action by $|\nu|_L^{-1}$,
+where $\nu$ is the similitude, kills the full center since
+$\nu(zI_4)=z^2$. The algebraic central weight is parallel and
+even. Corollary~\ref{cor:full-similitude-proper-spin}, including
+its coefficient-line twist, therefore supplies an automorphic
+isobaric representation $\Pi_L$ of $\operatorname{GL}_4(\mathbf
+A_L)$ with the unitarily normalized good spin parameters of the
+specified character. The corollary applies to the algebraic
+coefficient in the proposition in every cohomological degree.
+
+To identify these parameters, the polynomial of the \emph{full}
+spherical character in \cite[(2.4.8)]{BCGP21} is
+\[
+ Q_v(X)=X^4-T_1X^3+
+       (qT_2+(q^3+q)T_0)X^2-q^3T_0T_1X+q^6T_0^2 .
+\]
+The scalar double coset $T_0$ is invertible, and termwise
+comparison gives $P_v(X)=T_0^{-4}Q_v(T_0X)$. The central
+character gives $T_0=q^{-2}$. If $\alpha$ is an eigenvalue of
+$\rho_{D,\ell_0}(\operatorname{Frob}_v)$, the corresponding
+root of $P_v$ is $q^2\alpha$ and hence the root of $Q_v$ is
+$\alpha$, with its multiplicity. Formula (2.4.8) is the spin
+polynomial for the extra twist $|\nu|^{-3/2}$ of the initial
+spherical character. The unitary normalization instead uses
+$|\nu|^{-1}$, whose ratio to this twist is $|\nu|^{1/2}$.
+It multiplies each of these roots by $q^{-1/2}$. Consequently
+\[
+ L_v(s,\Pi_L)
+  =\det(1-q^{-s-1/2}\rho_{D,\ell_0}(\operatorname{Frob}_v))^{-1}
+\]
+at every specified $v$ outside a possibly enlarged finite set,
+independently of its residue degree over $\mathbf Q$. This is precisely \eqref{ws:matching-D}. Apply
+Theorem~\ref{ws:native-return} first to the identity extension
+of $L$ and the surface $D_L$, then to $L/K$ and the surface
+$D/K$. Its endomorphism, field and matching hypotheses have all
+been verified. This gives the two fixed sources and their
+all-prime identifications.
+\end{proof}
+
+\begin{lemma}\label{ncs:central-character}
+In Proposition~\ref{ncs:native-classical} it suffices that the
+smooth central character be $|\cdot|^2\xi$, with $\xi$ a
+finite-order Hecke character of $L$, provided that the residual
+representation at $\ell_0$ is absolutely irreducible on each
+subgroup of $G_L$ of index at most two. The latter condition
+holds when the residual image contains the deleted permutation
+$A_5(b)$ in characteristic two.
+\end{lemma}
+\begin{proof}
+Use reciprocity to view $\xi$ as a Galois character in the chosen
+coefficient field. At a good Frobenius $g$ the operator $T_0$
+has value $q^{-2}\xi(g)$. The fourth elementary symmetric
+function of the roots of $P_v$ is $q^6T_0^{-2}$, and the third
+is $q^3T_0^{-1}$ times the first. On
+$\rho_{D,\ell_0}\epsilon_{\ell_0}^{-2}$ the corresponding
+similitude is $q^5$ and the determinant is $q^{10}$ by
+polarization. Comparing the fourth functions gives $\xi^2=1$;
+comparing the third gives
+$(\xi(g)-1)\operatorname{tr}\rho_{D,\ell_0}(g)=0$.
+These are continuous character identities on $G_L$ by
+Chebotarev. If $\xi$ were nontrivial, the absolutely irreducible
+characteristic-zero representation and its $\xi$-twist would have
+identical traces and hence be isomorphic. The intertwiner would
+be scalar on restriction to $\ker\xi$, by absolute residual
+irreducibility there and Schur's lemma in characteristic zero.
+A scalar intertwiner and invertibility of the image of an element
+outside $\ker\xi$ contradict $\xi(g)=-1$. Thus the full finite
+character $\xi$ is trivial. In the final assertion an index-two
+subgroup has image normal of index at most two in the residual
+image. Its intersection with the perfect group $A_5(b)$ contains
+that entire group, which acts absolutely irreducibly by
+Lemma~\ref{og:a5}.
+\end{proof}

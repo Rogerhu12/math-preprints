@@ -1,0 +1,346 @@
+\section{Arithmetic action on the full dyadic Betti weight window}
+\label{dia:section}
+
+Let $\mathfrak W$ be the full compact Borel weight chart of
+Theorem~\ref{dib:window}, with the exact central character
+and the actual positive Taylor graph. Keep a nonzero old
+generalized primary on which the moving test $x$ is invertible.
+Take the finite coefficient field $E$ large enough for the
+characters and finite rank decompositions in use. After shrinking,
+write $V$ for the finite free module in the single middle degree
+on the joint weight and Taylor polydisc. Take the cohomological
+realization; on the regular marking model defined by transposing
+ordinary cochains, dualize the finite window back and reverse
+the two legs of each span. In particular one keeps the positive
+Taylor summand that gave $V$.
+
+\begin{theorem}\label{dia:action}
+The varying geometric Galois actions from the marked finite
+stages induce an actual Hecke-commuting action on $V$. Its
+matrix coefficients are analytic on a common smaller joint
+polydisc. At every finite weight and Taylor order these are
+the actions induced on the very marked complexes and on their
+retained cohomology. For each fixed local definition field
+$L/\mathbf Q_2$ and based decomposition group in use, the
+action of the ultraproduct $G_L^{\mathcal U}$ factors through
+the profinite ultralimit to a norm-continuous action of $G_L$.
+This holds on all the geometric components with their
+prescribed arithmetic transport. Its arithmetic Sen operator
+is functorial under specialization and under equivariant
+maps of these actual local families.
+\end{theorem}
+
+Ordinary marked \'etale cochains carry the arithmetic action
+before the positive projection. Rescaling the Taylor parameters
+controls the denominators introduced by that projection and by
+passage to a finite complex. On a smaller disc the resulting
+matrices are totally bounded, which identifies their local word
+limits with a continuous Galois action.
+
+\begin{proof}
+Use the ordinary finite-level geometric \'etale cochains with
+the full positive marking and the regular effective dyadic
+local system. Pullback of the geometric test objects and
+descent of the local system give the Galois action on these
+cochains. Pullback and trace at a finite marking commute
+with it: on a common normal refinement trace is the sum over
+lifts, and a Galois element permutes the lifts. This applies
+also to an independently chosen element at each stage.
+Keep the union of permuted components, and make all the
+dyadic frame changes as in Propositions~\ref{mct:branches}
+and~\ref{mct:marked-transport}. The finite central character
+and the exact central restriction of Corollary~\ref{mct:exact-slice}
+are preserved; the positive Taylor quotients retain all
+central units. Thus the calculation descends to the required
+marked common-similitude coefficient. The arithmetic action
+belongs to the geometric \'etale realization. The Betti
+finite cellular complex is used to take its finite module
+model with the comparison maps; no Galois action on a chosen
+singular simplex is required.
+
+That the cohomology action just constructed has one analytic radius
+follows from the pre-spectral marked comparison and
+the coefficient estimates in
+Proposition~\ref{prop:marked-uniform-sen-action}. Its
+one-degree-window premise holds by Theorem~\ref{dib:window}.
+At finite precision and finite dyadic marking the ordinary
+\'etale-to-classical comparison with finite local coefficients
+is natural for all the actual pullbacks, translations and
+traces. Use a common resolution before the graph operation.
+The comparison on the underlying coefficients is the
+integral comparison of finite marked diagrams in the proof
+of the cited proposition. Fixed coefficient quotients,
+finite Koszul totalizations, and the exact ultraproduct
+therefore compare the two realizations with their maps.
+On the finite free marked terms the reduction maps are
+surjective, so passage up the marking and coefficient towers
+has no first derived inverse limit. In particular each varying
+Galois element gives an integral derived endomorphism of
+the unprojected graph. Group multiplication and all the
+commuting Hecke operations are interpreted on that graph.
+
+It is important to rescale the central Taylor variables
+$z=2^s Z$ before imposing the graph and its finite
+coefficient quotient $(Z)^b$. At each precision the added
+truncated $Z$-monomials are finite free. The two Koszul
+presentations used in Lemma~\ref{dib:capture}, filtered by
+their monomial degree, compare the resulting quotient with
+the pre-spectral marked construction: on every graded piece
+they compare the original old complexes, so coefficient
+triangles give the result on the entire finite quotient.
+This argument also computes the maps between the successive
+quotients. It does not require flatness of the truncated
+rescaling map. The same comparisons hold first for each
+finite weight quotient and then jointly in both directions.
+
+In the graded integral graph over the regular group ring
+$\Lambda=\mathcal O_E[[U]]$, coefficient extraction in $z$
+preserves its lattice. The all-positive sign and finite
+Weyl projector has coefficient of order $h$ bounded by
+$2^{2h+4q}$, by the binomial coefficients of its inverse
+square roots and the fixed Weyl denominator. Conjugating
+to its value at the origin and perturbing the old cellular
+contraction gives comparison maps from the positive graph
+to a bounded finite free complex $P$ of group-ring modules
+and back. Their coefficients, those of its differential
+and those of transfer homotopies are bounded by
+$2^{c_0+c_1 h}$ for constants independent of the truncation
+and the choice of arithmetic element. These are the actual
+regular marking estimates recalled in Lemma~\ref{dib:capture}.
+For example the inverse of a series with constant term one
+uses at most $h$ positive-degree factors in its term of
+order $h$. Composite integral maps preserve their adic
+lattices, which can equally be checked on each finite marking
+quotient. After $s>c_1$ is chosen these comparison maps
+have one fixed denominator, also on all truncated rings.
+
+Place the true integral derived action of each varying element
+between the two comparison maps, inserting the same chosen
+idempotent. They commute with that idempotent in the derived
+category. Successive fixed rescalings by cochain degree put
+the differential of $P$ in an integral lattice. After
+multiplication by one fixed $2^c$ the composite on $P$
+at order $b$ has an integral chain representative, since
+the source is bounded projective over $\Lambda[Z]/(Z)^b$.
+The purpose of this choice is a common norm bound; the
+representatives need not form a system of strict group
+homomorphisms on chains. Their cohomology actions are
+compatible in $b$, satisfy the group law and preserve Hecke
+by construction. Integration of integral compact measures
+on the fixed smaller analytic distribution radius is
+bounded; on a truncated monomial basis the norm of convolution
+remains bounded independently of $b$. On the common
+finite-slope window the Riesz projector, the additional
+primary projector and the contractions eliminating the other
+degrees use a fixed finite list of bounded maps on a smaller
+ball. Thus in a basis of $V$ the coefficients at Taylor
+order $h$ are bounded by $2^{c'+s h}$ in the original $z$
+variables, uniformly in the arithmetic element and the
+order of truncation. This proves compatibility with the
+finite-coefficient actions and convergence on a common
+smaller Taylor radius. Inverse elements satisfy the same
+bound, and the identities for multiplication follow by
+separatedness of the coefficient quotients.
+
+Shrink all weight and Taylor radii strictly once more.
+The family of matrices is now totally bounded in the
+Gauss norm: high-degree tails are uniformly geometrically
+small, and the finitely many lower coefficients belong to
+compact balls in $E$. Completeness, and the identical
+bound for inverses, give a compact matrix group as its
+closure. It is profinite, since intersections with the open
+matrix congruence subgroups have finite index, and their
+finite cores are normal. For a finite quotient of this
+image of exponent $m$ restrict to $G_L^{\mathcal U}$.
+The absolute Galois group of a finite local field of
+characteristic zero is topologically finitely generated,
+by Jarden--Shusterman, \emph{The absolute Galois group of
+a $p$-adic field}, Theorem~2.1. Its subgroup of $m$th
+powers is open and every member is a product of a bounded
+number of such powers, by Nikolov--Segal,
+\emph{Powers in finite groups}, Corollaries~1--2. If
+$(g_i)$ has ultralimit $g$, then $g_i g^{-1}$ is in
+this open subgroup on an ultrafilter-large set. Decomposing
+there with the uniform bound and padding by identities
+expresses its class in the ultraproduct as a product of
+$m$th powers. It has trivial image in the finite quotient.
+The restricted action therefore factors through $g$ on
+every finite quotient, and its restriction to the diagonal
+$G_L$ is continuous because the indicated power subgroup
+is open. This proves the simultaneous local norm-continuous
+descent. Relative Sen and specialization can now be applied
+to the locally free finite-field-defined analytic representation
+as in Dospinescu--Pa\v sk\=unas--Schraen,
+\emph{Infinitesimal characters in arithmetic families},
+\S3, also after geometric extension of coefficients. For a
+general varying global group element the action used in
+finite word tests remains its original stage action; the
+strong-completeness argument here concerns the fixed
+local decomposition groups.
+\end{proof}
+
+\begin{proposition}\label{dia:deep}
+The old weight ball has a determining set of arbitrarily
+deep regular algebraic specializations on the prescribed
+finite compact character sheet. At these weights the full
+bounded Borel comparison with the algebraic-coefficient
+graph, the compact-to-ordinary comparison on the selected
+$x\ne0$ part, and the generalized-zero structural comparison
+are isomorphisms on every finite Taylor quotient. On these
+quotients the descended local action is Hodge--Tate over the
+common local definition field and the total arithmetic Sen
+operator is semisimple on the underlying finite coefficient
+vector space after geometric scalar extension. The individual
+labelled horizontal operators are determined there by this
+total operator and their labelled quartics. These assertions
+respect the generalized Hecke factors and their coefficient maps.
+\end{proposition}
+
+Varying the integral exponents independently gives deep algebraic
+weights on the prescribed compact character sheet with all
+required gaps. Moment control and the coefficient filtration
+identify the analytic and algebraic complexes on each Taylor
+quotient at those weights. Distinct sums of the labelled roots
+then separate the arithmetic Sen eigenspaces.
+
+\begin{proof}
+In a splitting field take independent coordinates for the two
+derived directions at each embedding $\tau$, fixing the
+common centre and its finite phase. For dominant integral
+weights $a_\tau>b_\tau>0$ as in
+Proposition~\ref{prop:old-extreme-hodge-rank}, write
+$(A_\tau,B_\tau)=(-b_\tau,-a_\tau)$ for the right-flag
+coordinates and $c$ for the common mean of the central lifts.
+The four roots in the compensated common-centre convention are
+\[
+ \tfrac12\big(
+ -A_\tau-B_\tau-c,\ 
+ -2+A_\tau-B_\tau-c,\ 
+ -4-A_\tau+B_\tau-c,\ 
+ -6+A_\tau+B_\tau-c\big).
+\]
+In particular the fourth root is $(-6-a_\tau-b_\tau-c)/2$.
+Write $h_{\tau,i}$ for these roots and
+$H_{\mathbf i}=\sum_\tau h_{\tau,i_\tau}$ for the
+$4^{[F:\mathbf Q]}$ sums. For distinct tuples $\mathbf i$ and
+$\mathbf j$ the difference is a nonconstant affine linear
+function of the derived coordinates: at a label where they
+differ, the coefficient sign pairs differ. Avoid all these
+differences and the individual root differences. This choice
+keeps the effective central character fixed.
+
+In the logarithmic chart at the algebraic original weight
+take sufficiently deep congruences on the two integer
+exponents at each label. Multiples of the finitely many
+residue and torsion orders and a sufficiently large power
+of two preserve the compact phases and parity and stay in
+the character ball. On its free derived torus coordinates
+logarithmic differentiation gives an invertible linear
+change from these exponents to labelled coordinates over $E$,
+since the embeddings split $F_v\otimes_{\mathbf Q_2}E$.
+Such integer weights with both simple-root differences
+arbitrarily large in the ordinary ordering are dense in
+the $2$-adic exponent lattice: in every finer integral
+congruence box first choose $b_\tau$ large and then choose
+$a_\tau-b_\tau$ large. One can avoid all the finitely many
+proper affine hyperplanes above as well. Indeed the permitted
+large integer lattice in each box is Zariski dense in its
+affine space by successive use of infinite arithmetic rays.
+A convergent series vanishing on these weights vanishes on
+the exponent lattice by continuity and then identically by
+the one-variable identity theorem in each variable. The same
+argument holds for coefficients in a complete extension
+of $E$. Thus one can impose the depth required for a uniform
+slope cutoff and still determine functions on the full
+derived weight ball. This uses the two independent weight
+directions at each embedding.
+
+At such $\kappa$ apply Lemma~\ref{lem:old-borel-classical-control}
+on the old fibre. The strict slope, compact units, centre and
+averaging are those of Lemmas~\ref{dib:two} and~\ref{dib:capture}.
+At these sufficiently deep weights, the moment comparison
+identifies the entire generalized primary with the finite-level
+one for the smooth character obtained after dividing by the
+algebraic character, including its values on the noncompact
+positive translations. Use the genuine map on the original
+marked cochains before the strict cut, together with its
+dual matrix-coefficient map and the primitive comparison
+of the same algebraic local system. The marked squares are
+the ones in Proposition~\ref{prop:deep-borel-arithmetic-sen-face}.
+On the old $x\ne0$ summand the compact-to-ordinary map has
+zero cone by the boundary annihilation of
+Propositions~\ref{prop:odd-rm-finite-middle}
+and~\ref{prop:odd-rm-full-finite-middle}. The monomial
+layers of an order-$b$ Taylor quotient are the old marked
+diagrams tensored with the graded monomial spaces. The
+same old comparison applies to each. The cochain maps exist
+on the entire quotient and commute with the markings. The
+coefficient triangles and the compatible strict spectral
+cuts therefore prove the isomorphisms on the entire quotient,
+with its reduction maps. Arbitrary finite local Taylor
+coefficient algebras are handled by using their finite
+maximal-ideal filtration and the same maps with derived
+coefficients.
+
+For the arithmetic derivative use the full Taylor-order
+assertion of
+Proposition~\ref{prop:deep-borel-arithmetic-sen-face}.
+Its proof compares the actual local system with the
+logarithmic period diagram at every finite marking. To
+recall why semisimplicity holds on the entire Taylor module,
+take the polynomial filtration of the Siegel Hodge--Tate
+radical and the logarithmic polynomial complex in that
+proof. The constant inclusion and the map
+$w\mapsto(u\mapsto\exp(u)w)$ from the Levi Lie complex
+are defined on the same marked diagrams, with bundle
+descent and genuine Tate twists. They commute with
+pullback, finite-sheet trace and each varying arithmetic
+action. One takes the Taylor jet at fixed polynomial
+degree and then the filtered colimit in characteristic
+zero, checking the resulting comparison on the finitely
+many old monomial layers. This gives a simultaneous
+equivariant comparison on the whole cohomology. The coherent
+complex splits by total Tate weight: its differential
+preserves that weight and its untwisted terms descend
+to the fixed field. The invariant-period argument in the
+cited proposition descends the bounded varying period
+basis to genuine $G_L$-periods of the action in
+Theorem~\ref{dia:action}. Thus the total arithmetic Sen
+endomorphism $S$ is semisimple on the underlying coefficient
+vector space after geometric extension. Here the equivariant
+comparison on the entire coefficient algebra supplies the
+splitting also when weights repeat.
+
+The labelled commuting $\Theta_\tau$ satisfy their split
+quartics on this full quotient. At a separating weight
+they are semisimple and commute with the constant-field
+derivative. The difference of their sum and this derivative
+is nilpotent on the generalized-zero complex by
+Proposition~\ref{prop:scalar-two-geometric-face}. The
+derivative is $S$ and is semisimple as just proved. The
+commuting difference is consequently zero. With the
+finite coefficient algebra and its Hecke action retained,
+Lagrange interpolation gives
+\[
+ \sum_\tau\Theta_\tau=S,\qquad
+ \Theta_\tau=
+ \sum_{\mathbf i} h_{\tau,i_\tau}
+    \prod_{\mathbf j\ne\mathbf i}
+        \frac{S-H_{\mathbf j}}{H_{\mathbf i}-H_{\mathbf j}} .
+\]
+These identities are functorial for intertwiners of the local
+actions defined over finite coefficient fields, also after
+geometric extension. The denominators are nonzero scalars
+at this deep weight; an identity to be extended across a
+collision is first multiplied by their product.
+
+An identity of analytic matrix functions at a fixed deep
+weight verified on every Taylor jet holds on the smaller
+Taylor disc there, by injection into its completion at
+the origin. Testing its Taylor coefficients at the
+determining weights gives the analogous identity on the
+joint ball. This applies to functions already analytic
+there, or to their cleared identities. The terminal tests
+are made at the finite marked stages with the same words
+and operators before passage to the graph.
+\end{proof}

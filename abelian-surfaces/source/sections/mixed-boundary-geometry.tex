@@ -1,0 +1,804 @@
+\section{The marked mixed strata of the supported toroidal boundary}
+\label{mbo:section}
+
+Use the common-similitude group $G_*$ and the marked family of
+Section~\ref{mct:section}. Put $p=2$. Fix a split odd good prime
+$q$ with initial hyperspecial subgroup $K_q=G_*(\mathbf Z_q)$
+and take a neat level away from $q$. Work on the characteristic-zero
+canonical models and, for the period maps, over $\mathbf C_p$.
+The log structure on a closed face will be either its intrinsic
+toroidal structure or the structure induced from the original ambient
+compactification. The choice is specified in each case.
+
+\begin{proposition}\label{mbo:mixed-map}
+For a proper maximal rational cusp parabolic $P$ write $W$ for its
+unipotent radical, $U$ for the central weight $-2$ subgroup, and
+$V=W/U$. At compatible levels and fans there are marked morphisms
+\begin{equation}
+ Z_{\sigma,K}\xrightarrow{f_{\sigma,K}}Y_{h,K}^{\rm tor}
+ \label{mbo:proper-map}
+\end{equation}
+from the compactified mixed stratum of a labelled cone $\sigma$
+to the lower pure compactification. They are proper. The intrinsic
+open of $Z_{\sigma,K}$ is a torus torsor over an abelian torsor
+over the pure open, with torus divided by the subtorus of $\sigma$.
+In the original symplectic frame write $I$ for the isotropic
+subspace of this cusp. On the whole closed face of the dyadic tower
+the period maps satisfy
+\begin{equation}
+ \left.\pi_{\rm HT}^{G_*}\right|_{Z_{\sigma,\infty}}
+ =j_I\,\pi_{\rm HT}^{h}\,f_{\sigma,\infty},\qquad
+ j_I(M)=\{x\in I^\perp:x\bmod I\in M\}.
+ \label{mbo:ht-map}
+\end{equation}
+Use this expression at every embedding after splitting the
+coefficient-field action. The formulas commute with marked
+restrictions to further degenerations.
+\end{proposition}
+
+The product markings identify the subspace in the geometric flag
+arising from the boundary. A calculation in the corresponding
+frame gives the period map, and density extends it to the full
+chart.
+
+\begin{proof}
+At the cofinal product levels of \cite[(4.1.1)--(4.1.7)]{mbHZone}
+the mixed canonical datum is a torus torsor over the quotient by
+$U$. Quotient by $V$ gives the pure datum; on the product chart
+the intervening family is an abelian scheme after a choice of
+origin. The torus character lattice has its actual arithmetic action.
+By the proof of \cite[Proposition~3.1.1, pp.~57--58]{HarrisZuckerIII},
+applying Pink's Corollary~7.17 there, the labelled closed cone
+stratum is the toroidal compactification of the connected mixed
+datum after quotient by the span of the cone. The lower fans can
+be chosen compatible, giving \eqref{mbo:proper-map}. This complete
+mixed compactification is proper; the graph into its product with
+the separated target is closed, which gives properness of $f$.
+Take finite unions over the level labels. The full inverse image of
+the pure open may still contain toric boundary.
+
+The toric, middle and outer terms of the filtered torsion of the
+polarized $1$-motive give $I$, $I^\perp/I$ and the outer lattice
+in the original level frame. This is the filtration of
+\cite[Appendix~A.1, (A.1.B), and Theorem~A.4(2)--(4)]{mbPilloniStroh}.
+It respects the endomorphisms and polarization, so the marked pure
+quotient is the one occurring in \eqref{mbo:proper-map}. In the
+period flag the toric and outer terms give the two fixed steps.
+The remaining subspace modulo $I$ is the lower Hodge--Tate
+subspace, giving $j_I$ on the open mixed chart. This is the
+boundary factorization in the proof of
+\cite[Theorem~4.4.35, pp.~77--79]{mctHigherColeman}, on the
+completion at the compatible cusp label, with the normalization
+of the Siegel models for the Hodge type subdatum as in its
+\S4.4.29. These characteristic-zero constructions also apply
+when the coefficient field of the PEL datum is ramified at $p$.
+
+Here is a check on the entire intrinsic open, including points
+whose specialization in an integral model is on a smaller
+stratum. The extended pro-Kummer-\'etale Hodge--Tate sequence
+and period torsor are constructed on the toroidal space in
+\cite[\S\S4.4.8--4.4.11]{mctHigherColeman}. At a point of
+the intrinsic open defined over a finite extension $k/\mathbf Q_p$,
+enlarge $k$ to split the toric and constant lattices and to
+choose the normal chart. On its geometric log point choose
+compatible formal roots of each normal generator. Acting on
+coefficients by $G_k$ and fixing these generators gives a
+section of the logarithmic fundamental group over $G_k$: the
+root-of-unity factors in a change of frame retain their
+cyclotomic action. In the pulled-back Hodge--Tate sequence the
+plane $L$ is the Lie space tensored with $\mathbf C_p(1)$ and the
+quotient is the untwisted cotangent term tensored with $\mathbf C_p$.
+Both algebraic vector spaces are defined over $k$. By
+\cite[Theorem~2.2.7]{mbTateSen},
+$\operatorname{Hom}_{\mathbf C_p,G_k}(\mathbf C_p(1),\mathbf C_p)=0$.
+The toric term maps to zero in the quotient by $L$, and $L$
+maps to zero in the constant outer lattice. Hence $I\subset
+L\subset I^\perp$ in the marked geometric coordinates. In the
+pure quotient, $L/I$ maps to zero in the quotient by the lower
+Hodge--Tate plane for the same reason. The equal dimensions give
+the asserted inverse image. Changing the normal roots transports
+these data by log inertia on both markings. Ordinary finite or
+infinite frame changes likewise preserve the equality of the
+transported subspaces. Points over finite extensions are dense
+on every finite-level mixed open defined over a finite extension:
+in a smooth \'etale chart approximate the coordinates by
+$\overline{\mathbf Q}_p$ and lift near the point by \'etaleness;
+the quasi-finite fiber over these coordinates consists of points
+defined over finite extensions. Thus the verification on the
+intrinsic open in the tower has no specialization restriction.
+
+For the extension across the rest of the closed face, use a
+rational fan and its pullbacks at principal levels first. Level
+changes in the mixed charts are finite: on the middle factor one
+has level change and isogenies, and a finite-index change of toric
+lattice makes each new monomial integral over the old chart
+ring. The central group is given by matrices $1+B$ with $B^2=0$
+and linear polarization and endomorphism conditions. Thus under
+deep principal congruence the central lattice at a fixed cusp
+is $p^n$ times a fixed lattice. This permits the same smooth fan
+in the rescaled lattice. Take all branches over each initial label.
+On this system the finite levels and their intrinsic opens have
+surjective transition maps. The preimage of the intrinsic open
+is the intrinsic open. Every nonempty quasi-compact open of the
+spatial inverse limit contains a nonempty inverse image of a
+finite-level open, by \cite[Lemma~11.22]{mbDiamonds}. Such an
+open meets the dense intrinsic open, and the point lifts through
+the tower there by surjectivity and compactness of the nonempty
+finite geometric fibers. Hence equality on the intrinsic open
+extends to the closed face: the equalizer is closed in diamonds
+by separatedness of the flag variety, and a full-support closed
+subdiamond is the whole diamond, as can be checked on strictly
+totally disconnected tests using \cite[Proposition~5.3,
+Corollary~5.5(i), Definition~5.6 and the proof of
+Proposition~10.10]{mbDiamonds}. The equality pulls back to any
+further fan refinement. For $I\subset I'$ the subspace formula
+gives $j_Ij_{I'/I}=j_{I'}$. The two marked quotient maps are the
+nested mixed maps of \cite[(1.5.5)--(1.5.9)]{HarrisZuckerIII}.
+There is a compatible integral description at quasi-parahoric
+initial level: \cite[Theorem~5.28, Proposition~5.29 (5.18) and
+Corollary~5.31]{mbMaoWu} construct the logarithmic shtuka and
+its marked restriction to the strata, with the conjugation by the
+cusp representative in the boundary diagram. Their Lemma~5.10
+(5.9) and Proposition~5.33 give the maps to the lower pure
+quotient. Here the assertion for general principal levels is the
+characteristic-zero frame and density argument just given.
+\end{proof}
+
+\begin{corollary}\label{mbo:supports}
+For an ambient period open $\mathcal U$ and a closed support
+$\mathcal S\subset\mathcal U$ put $\mathcal U_h=j_I^{-1}\mathcal U$
+and $\mathcal S_h=j_I^{-1}\mathcal S$. On the labelled closed
+face the two opens in the support pair are the full inverse
+images under $f_{\sigma,\infty}$ of the lower period opens
+specified by $\mathcal U_h$ and $\mathcal U_h\setminus\mathcal S_h$.
+This holds for each neighborhood in a dagger presentation.
+\end{corollary}
+\begin{proof}
+Apply \eqref{mbo:ht-map} to each open. On either full preimage
+ordinary derived direct image computes sections over the
+corresponding lower open. The fiber of restriction from the
+first to the second gives sections with support, naturally for
+refinement and intersection; take the prescribed neighborhood
+limits afterwards. On the formal models on which
+\cite[Theorem~4.4.35(3)--(4)]{mctHigherColeman} constructs
+the integral modifications, use its identification of the
+pullbacks of the $J_{K_p}$ ideals on the completion and of the
+$I_{1,K_p}$ ideals after the first modification. These assertions
+compare the actual blowup ideals. No finite-type properness of
+$f_{\sigma,\infty}$ is used.
+\end{proof}
+
+\subsection{Deck action and all normal characters}
+
+At $q$ take integral coordinates adapted to the marked cusp. Set
+\begin{align*}
+ K_q(m)&=\ker(K_q\to G_*(\mathbf Z/q^m)),&
+ W_0&=W(\mathbf Q_q)\cap K_q,\\
+ W_m&=W(\mathbf Q_q)\cap K_q(m),&
+ C_m&=W_0/W_m .
+\end{align*}
+The ordered positive root coordinates filter $C_m$ by additive
+subquotients of $\mathbf Z/q^m$. In particular $C_m$ is a finite
+$q$-group, so over $\Lambda_s=\mathbf Z/p^s$ the averaging idempotent
+$e_m=|C_m|^{-1}\sum_{w\in C_m}w$ is defined. The argument applies this
+projector to complexes with the actual $C_m$-action.
+
+\begin{lemma}\label{mbo:deck}
+At a product level with $q$-factor $K_q(m)$, the deck action
+of $C_m$ is over the same lower pure variety. It translates the
+abelian torsor by torsion points and its action above each such
+translation is equivariant for the structural torus. It fixes the
+original cone and the labels of the normal divisors containing
+that cone. The projectors commute with change of dyadic level and
+are carried into one another under arithmetic relabelling.
+\end{lemma}
+\begin{proof}
+Right level change is defined because $K_q(m)$ is normal in $K_q$.
+In the mixed datum $W$ maps to the identity in the pure group, acts
+on $W/U=V$ by translation and centralizes $U$. To make the abelian
+displacement explicit, on a connected chart a prescribed finite
+level displacement in $W(\mathbf A_f)$ can be represented by a
+rational element: match the vector coordinates of $V$ modulo the
+open lattice by additive approximation, lift them using ordered
+root coordinates, and then match the remaining coordinates in the
+central vector group $U$ by the same approximation. In the abelian
+quotient the translation has $q$-power order since its image is
+in $C_m$. Equivalently, in the polarized $1$-motive of
+\cite[Appendix~A.1--A.4]{mbPilloniStroh} take level $p^nq^m$.
+Its Chinese remainder decomposition is canonical. The element
+changes the $q^m$ frame, fixes the entire $p^n$ frame and fixes
+the lower pure quotient. The possible lifts of the abelian
+translation on the torus torsor differ by torus translations.
+This gives the finite theta action without requiring the full
+abelian scheme to act on a chosen Poincar\'e bundle.
+
+Conjugation on $U$ is trivial, so the action fixes the character
+lattice, cone and its marked rays. This extends the action to the
+torus embedding and its compactified mixed maps on compatible
+fans. A component at a deeper degeneration need not be individually
+fixed. A change of cusp representative transports all these maps.
+In the integral coordinates of a stabilized level the arithmetic
+action normalizes $W_m$ and $W_0$, so it preserves the full finite
+sum $e_m$. The $p$-level maps commute with this action at $q$.
+\end{proof}
+
+Proposition~\ref{smc:structural} gives the intrinsic torus and
+abelian logarithmic comparison on the \emph{proper} intrinsic
+compactification in \eqref{mbo:proper-map}. For a
+finite $q$-group translating its abelian torsor, acting
+equivariantly on the torus torsor and fixing its lattice, the
+complement of the averaging projector in $Rf_*^{\rm k\acute et}
+\Lambda_s$ is zero. The cited result at $s=1$ suffices,
+since successive short exact coefficient sequences and projection
+give the assertion for every $s$. Lemma~\ref{mbo:deck} verifies
+the group-theoretic and geometric hypotheses on the actual mixed
+row. The following proposition passes from this intrinsic comparison to the
+supported ambient-log tower.
+
+\begin{proposition}\label{mbo:ambient}
+The ambient-log object
+$Rf_{\sigma,K,*}^{\rm k\acute et}\Lambda_s$ has zero
+$(1-e_m)$-summand, including on the further boundary of the closed
+mixed piece. With the intrinsic power-bounded structural quotient
+$\mathcal O^+/p^s$ on this same ambient-log space the complementary
+summand is almost zero. Both conclusions respect the marked
+arithmetic descent.
+\end{proposition}
+
+Retain the logarithmic directions normal to the closed face and
+compute their contribution by a Koszul resolution. Combining this
+resolution with the almost comparison gives the ambient boundary
+term with its exterior factors.
+
+\begin{proof}
+On an ordered face label write $B$ for the normal divisors through
+the face. The map $\rho$ from the ambient-induced log structure
+to the intrinsic one forgets precisely these normal directions.
+In a strict normal crossings chart the normal parameters vanish
+identically on the face; its remaining boundary parameters give
+the intrinsic log chart. After trivializing their normal line
+bundles and taking the full Kummer system in the intrinsic
+directions, the additional root frames in each normal coordinate
+have geometric inertia $\widehat{\mathbf Z}(1)$. This follows
+by adjoining compatible $r$th roots: at order $r$ two choices of
+frame differ by $\mu_r$, and the strict \'etale neighborhoods on
+each root chart form the remaining topology
+\cite[Proposition~4.1.6 and Remark~4.1.18]{ibDLLZ}.
+This calculation includes the log of a coordinate identically
+zero. Prime-to-$p$ factors have exact invariants on $\Lambda_s$
+by averaging, and the standard resolution by the operators
+$\gamma_b-1$ in the completed group algebra of
+$\mathbf Z_p(1)^B$ gives
+\[
+ R^j\rho_*\Lambda_s=
+ \bigwedge\nolimits^j(\Lambda_s^{B})(-j).
+\]
+Indeed this completed group algebra over $\Lambda_s$ is a power
+series ring with variables $\gamma_b-1$; these form a regular
+sequence with quotient $\Lambda_s$. Applying $\operatorname{Hom}$
+to its Koszul resolution on the trivial module gives the stated
+exterior powers with their natural action. Units changing a
+local choice of roots translate the frame and act trivially on
+this cohomology. The calculation glues with the permutation action
+on labelled normal directions. It does not split the derived object;
+the extension maps from the normal line bundles are retained.
+
+On the label cover these exterior powers are constant on the
+fibers over $Y_h$. By the finite locally constant projection
+formula the intrinsic comparison kills the complementary summand
+on each row of the relative Leray spectral sequence for
+$f_{\sigma,K}\rho$. Its finite filtration in every degree then
+gives the same assertion for the ambient structure, since taking
+the image of an idempotent is exact. The descent maps of the
+label nerve all preserve $e_m$ by Lemma~\ref{mbo:deck}; apply
+derived sections there to a zero complementary summand.
+For $s=1$ apply Theorem~\ref{plc:relative} to this proper fs
+log rigid morphism. The comparison is natural for the group action
+over the lower base, hence kills the same complement almost for
+$\mathcal O^+/p$. Induction gives the result for $s>1$ using the
+structural reduction sequence (the structural ring has no
+$p$-torsion) and idempotence of the almost ideal.
+\end{proof}
+
+\subsection{The closed tower at fixed precision}
+
+\begin{lemma}\label{mbo:nilpotent}
+On the ambient-log tower above a closed intersection one may use
+the strict pullback at each finite level, then its reduction with
+the same induced log structure. The Kummer-\'etale constant
+complexes are identified, and the integral structural quotients
+modulo $p^s$ are identified up to almost isomorphism after
+direct image from the reduction. These identifications are natural
+in the full frame nerves.
+\end{lemma}
+
+For a compatible cone the change of level has an explicit
+description by roots of the normal parameters. Separating the
+resulting nilpotent thickening allows the comparison to be made
+on reduced charts with compatible transition maps.
+
+\begin{proof}
+Fix a finite level change and a compatible cone. On the ambient
+compactification the full-level cover at a deeper principal level
+is Kummer-\'etale. On the non-toric part of the $1$-motive
+this is finite \'etale level change and an isogeny in characteristic
+zero. On the torus embedding it is the finite root change for a
+finite-index lattice and the same rational cone.
+\cite[Appendix~A.2 and Theorem~A.4]{mbPilloniStroh} gives the
+marked charts, with the character lattice and the lower levels.
+The same description applies to the endomorphism-equivariant
+charts: after roots trivialize the torus part, the remaining
+finite choice is the compatible full frame of the filtered
+symplectic module preserving the given endomorphisms. It is a
+finite \'etale sheaf in characteristic zero. One can also check
+the Kummer assertion by diagonalizing the isogeny on the
+structural torus lattices and using the finite Kummer chart
+criterion in \cite[Definition~4.1.2]{ibDLLZ}. Locally the unit
+factors in monomial formulas acquire their required roots by an
+\'etale extension. All level maps here use a pulled-back fan,
+before any separate refinements for Hecke traces.
+
+Strict pullback to an original closed intersection preserves finite
+Kummer-\'etaleness by \cite[Proposition~4.1.14]{ibDLLZ}. It can
+produce an equation $s^a=0$ over the marked equation $t=0$.
+Its reduction is the union of the actual labelled closed faces over
+the original one, separated on their label charts. The reduction
+is \emph{strict} with the pulled-back log structure, including
+the generator for $s$. Strict nilpotent thickenings induce
+equivalences of the Kummer-\'etale sites. Here this can be
+checked on a monoid chart: after a standard finite root change
+on the thickening the corresponding root chart downstairs is its
+strict nilpotent base change, since its kernel is generated by
+the original nilpotent ideal. The ordinary \'etale sites on
+the two charts are equivalent. In affinoid coordinates rational
+localizations lift along a nilpotent quotient, and in a standard
+\'etale presentation the Jacobian lifting criterion lifts maps
+uniquely through successive square-zero ideals, giving ordinary
+\'etale invariance locally (cf.\ \cite[Tags 03SI and 04DZ]{OLStacks}).
+Apply this to each root order and to its frame Isom charts.
+Standard Kummer and strict \'etale covers generate the site by
+\cite[Remark~4.1.18]{ibDLLZ}, so the equivalences with their
+descent data give the asserted equivalence. In particular the
+normal root frame has not disappeared on reduction.
+
+For the strict closed immersion $i$ of the reduction the preceding
+equivalence gives $Ri_*\mathbf F_p=\mathbf F_p$. Apply
+Theorem~\ref{plc:relative} to the finite proper morphism $i$:
+the comparison identifies the structural quotient mod $p$ on
+the thickening almost with $Ri_*(\mathcal O^+_{\rm red}/p)$.
+Induct on $s$ with the reduction sequences. The argument compares
+the quotient via its structural map and uses neither an
+identification of the uncompleted rational rings of a thickening
+and its reduction nor a choice of nullhomotopies.
+\end{proof}
+
+\begin{proposition}\label{mbo:continuity}
+Keep $m$ fixed and take the complete labelled system of principal
+$p$-levels above a face. The conclusion of
+Proposition~\ref{mbo:ambient} for the integral structural quotient
+holds relatively at infinite $p$-level. More precisely, above
+a quasi-compact quasi-separated lower basis test the fixed
+precision comparison uses the full inverse image in the marked
+tower, including all branches over the given label. The
+cohomology of the uncompleted structural quotient on that inverse
+image is computed by the filtered colimit on the full finite
+tests, even if their transition maps are not onto. This
+identification is natural for changes of presentation and for
+maps between these tests. The complementary summand
+of the derived $p$-adic completion is almost zero, hence becomes
+zero on inverting $p$.
+\end{proposition}
+
+First work at a fixed integral precision and use cofinality of
+the lower tower to compare sections. The bounds for the
+complementary summand allow it to be removed after passage to
+rational coefficients.
+
+\begin{proof}
+Use first a fixed $\mathcal O^+/p^s$. In the lower pro-Kummer-\'etale
+tower take a quasi-compact quasi-separated basis test represented
+by finite-stage Kummer-\'etale tests. Such presentations exist
+by \cite[Definition~5.1.1 and Proposition~5.1.5]{ibDLLZ}:
+one takes an initial quasi-compact chart and then the successive
+finite Kummer-\'etale covers, including the lower principal
+levels. Write $S_i$ for its stages; allow both test depth and level
+to increase. Over a level $n$ through which $S_i$ factors, form
+the full fs pullback of $S_i$ to the closed face at $n$. These tests can be used
+for the computation in the pro-Kummer-\'etale site of the
+initial ambient-log closed face. Indeed first use the strict
+pullbacks of the level covers to this face. If the lower projection
+is written on its reduction, lift the test from the reduction
+through the strict nilpotent equivalence of Lemma~\ref{mbo:nilpotent}.
+This lifts a Kummer-\'etale object, not a morphism from a
+nonreduced thickening to a pure model. Full faithfulness of
+reduction and the commutative marked mixed maps give the
+transition maps of the lifted tests. After an initial
+quasi-compact localization their transitions are finite
+Kummer-\'etale: a deeper level cover is finite Kummer-\'etale,
+as is a deeper test, and imposing agreement of the two lower
+frames is pullback of the diagonal of the finite lower cover.
+This diagonal is open and closed in the fs fiber product, as is
+seen after trivializing the finite cover on the Kummer-\'etale
+site. Finite presentation need only be checked after the same
+strict nilpotent equivalence, or on its trivializing cover.
+All finite stages are quasi-compact and quasi-separated by
+properness over a quasi-compact test. To obtain the surjections
+required by \cite[Definition~5.1.1(2)]{ibDLLZ}, replace each
+stage by its stable image from all deeper stages. Indeed the
+image of each transition is open by Kummer-\'etaleness and
+closed by finiteness. The given quasi-compact locally noetherian
+rigid space has finitely many connected components: a finite
+affinoid cover has finitely many affinoid connected components.
+The filtered intersections of the open-and-closed images at
+that stage therefore stabilize at a deep finite stage. For any
+two stages realize both stable images at one common deeper
+stage. This proves that the transitions of the stable images
+are surjective. Inclusions and eventual factorizations through
+them induce mutually inverse isomorphisms of pro-objects. Thus
+their cohomology colimits agree with those of the full tests,
+on which the relative comparisons were made. This process
+preserves the $C_m$ action. To see naturality, consider an arrow
+of systems and represent its map to a fixed target stage at
+some source stage. Pass to a later target stage realizing the
+stable image at the fixed stage, then to a common source stage
+representing both maps and their compatibility. The map on that
+source stage factors through the stable image at the target.
+Since it is an open and closed subspace, this factorization is
+unique. Restriction to the stable source images thus represents
+the original arrow, and two representatives agree after common
+refinement. The same argument for the identity between two
+presentations gives the asserted independence. No summands
+indexed by preimages are discarded in a finite-level trace.
+The corresponding limit
+is a quasi-compact quasi-separated pro-Kummer-\'etale object
+by \cite[Proposition~5.1.5]{ibDLLZ}. The construction uses the
+whole inverse image of the test in the tower.
+
+Write $U=\varprojlim U_{n,i}$ for this object in the
+pro-Kummer-\'etale site and $v$ for projection to the
+Kummer-\'etale site at the initial face. For
+$B_s=\mathcal O^+/p^s$ on that initial site,
+\cite[Proposition~5.1.6]{ibDLLZ} gives, in every degree $j$,
+\[
+ H^j(U_{\rm prok\acute et},v^{-1}B_s)
+   =\mathop{\rm colim}_{n,i} H^j((U_{n,i})_{\rm k\acute et},B_s).
+\]
+The sheaf on a finite Kummer-\'etale test here is its own
+structural quotient, by the slice description of the site.
+The uncompleted pro-Kummer-\'etale integral structure is $v^{-1}$
+of the finite-site structure by \cite[Definition~5.4.1(1)]{ibDLLZ}.
+At this fixed precision it agrees almost with the completed
+quotient by Lemma~\ref{ib:complete}. The replacement of the
+strict finite tests by the actual reduced mixed diagram also
+uses only the almost equivalence of Lemma~\ref{mbo:nilpotent}.
+
+At each pair $(n,i)$, Proposition~\ref{mbo:ambient} kills
+$(1-e_m)$ almost on the derived sections on the full inverse
+image. This follows by evaluating derived direct image on the
+lower test; bounded below derived sections preserve almost zero
+by the finite filtration in each degree and idempotence of the
+almost ideal. All comparison maps are equivariant, and filtered
+colimits are exact. This proves the assertion on the lower
+basis, hence relatively, without exchanging completion and
+change of level. The computation may equally be made on the
+full normal-root and frame nerves: for fixed total degree $j$
+their connective descent complexes only require the simplicial
+degrees through $j+1$. This uses no acyclicity of the individual
+finite covers. Now take $R\!\varprojlim_s$. On basis tests the
+derived limit is the fiber of the difference map on products;
+products of almost zero modules are almost zero. This is the
+derived completion of Lemma~\ref{ib:complete} and
+Proposition~\ref{ib:descent}. Rationalization consequently
+kills the complementary summand.
+\end{proof}
+
+\subsection{The coefficient cone and parabolic induction at the auxiliary prime}
+
+Consider the actual coefficient pulled back from the period flag,
+on all its translated component charts. For an integral model use
+the completed locally orthonormalizable presentation and its
+isometric descent data as in Lemma~\ref{ib:complete}. First
+work on the full lower dyadic frame before taking $K_p$-descent.
+This suffices for the $C_m$ assertion at every precision because
+$C_m$ fixes that entire frame. On a lower
+trivializing frame its reduction mod $p^s$ is almost a direct sum
+of structural quotients. This frame is available on the
+lower test because of \eqref{mbo:ht-map}; on a translated chart
+one pulls back the translated coefficient. For such a lower
+coefficient the preceding structural argument also applies to
+its pullback. On each trivializing quasi-compact test, and its
+quasi-compact full mixed preimages, cohomology commutes with the
+filtered colimit of finite subsums: the coherent-site criterion of
+\cite[Tag 0739]{OLStacks} applies using
+\cite[Proposition~5.1.5]{ibDLLZ}. Descent along the lower frame
+retains all its transition functions. More generally a specified
+lower coefficient projection formula gives the same conclusion.
+Operations on the resulting relative zero summand include
+restriction to the two opens of Corollary~\ref{mbo:supports},
+the fiber of restriction, the indicated limits over
+neighborhoods and the compact dyadic descent. These functors
+are additive, and the $q$ action commutes with them. The compact
+dyadic descent is derived and retains its own cohomology.
+This calculation on the frame tower does not require descent
+of the coefficient from the lower finite level. For the later
+central action, Proposition~\ref{lfc:lower} will supply the
+finite-$K_p$ lower pullback at precision $p$.
+Where the degree-zero rational coefficient is taken, use the
+given canonical inclusion into derived coefficient descent and
+its retraction on the prescribed bundle under the hypotheses of
+\cite[Theorem~4.5.4(2), formula (4.5.13) in version~1]{ASMPBCGP25},
+with the comparison for pullback to the closed diagram.
+Averaging that
+retraction over $C_m$ makes it $C_m$-equivariant. This transfers
+the rational complement assertion to that summand. It asserts
+no reduction mod $p$ of a rational retraction.
+
+\begin{lemma}\label{mbo:snc}
+At finite smooth toroidal level, the cone of the inclusion of the
+cuspidal coefficient into the full coefficient is computed by the
+alternating diagram of nonempty closed boundary intersections.
+This holds for locally projective Banach coefficients in the actual
+structural presentation, for their specified filtered colimits,
+and for bounded complexes of these. The diagrams may be restricted
+to the marked support pairs before taking their sections with
+support.
+\end{lemma}
+
+The quotient by the cusp ideal is the structure sheaf of the reduced
+boundary, and the normal crossings equations resolve it by the
+alternating intersections of its branches. Uniformly bounded lifts on
+affinoid charts preserve exactness for null sequences and hence for
+locally projective Banach summands. The labelled intersections and
+their restriction maps then give the same resolution after descent
+and passage to sections with support.
+
+\begin{proof}
+Write $D=\bigcup D_i$ for the reduced normal crossings divisor,
+using an \'etale chart that separates branches if needed. The
+sequence $0\to\mathcal O(-D)\to\mathcal O\to\mathcal O_D\to0$
+is followed by the resolution
+\[
+ 0\longrightarrow\mathcal O_D\longrightarrow
+ \bigoplus_i\mathcal O_{D_i}\longrightarrow
+ \bigoplus_{i<j}\mathcal O_{D_i\cap D_j}\longrightarrow\cdots .
+\]
+For parameters $t_1,\ldots,t_r$, the initial quotient is by
+their product. Adding the last divisor uses the exact sequence
+for a union of two closed subschemes, since
+$(t_1\cdots t_{r-1})\cap(t_r)=(t_1\cdots t_r)$:
+$t_r$ is a nonzerodivisor modulo the product, by the regular
+parameter property and successive cancellation. Apply the same
+argument to their intersection in $D_r$. Induction gives the
+displayed alternating resolution, with the orientation sign
+on reordering the labels.
+
+On an affinoid coordinate chart each finite module, kernel and
+quotient in this sequence has its strict Banach topology. The
+open mapping theorem gives a uniform bound for lifts along each
+surjection onto its closed image. Coordinatewise bounded lifts
+therefore preserve null sequences and prove exactness on
+$c_0$-modules, including for the one-equation cusp ideal and
+the regular sequences defining the intersections. Local projective
+summands and the prescribed exact filtered colimits inherit the
+resolution. Its length is bounded by the ambient dimension, even
+as the number of labels changes. Use the full labelled nerve
+with alternating orientation to descend the calculation.
+Under a ramified level change a lower reduced cusp ideal pulls
+back to a subideal of the new reduced cusp ideal; one uses that
+natural inclusion in making the maps of the cusp/full cones.
+On the intersections the corresponding restrictions are to all the
+faces above the original one. All equalities so obtained are
+local sheaf equalities and persist on restriction to the actual
+period opens. Apply derived sections, fibers of restrictions,
+the finite totalization in the coefficient degree, and a
+specified functorial finite-slope summand to these same diagrams.
+\end{proof}
+
+\begin{proposition}\label{mbo:induced}
+Let $J=G_*(\mathbf Q_q)$ and write $P_q=P(\mathbf Q_q)=M_qN_q$.
+Filter the full boundary diagram by rational boundary rank. For
+each proper maximal type and each of its away-$q$ cosets the
+associated $q$-tower row is smooth unnormalized induction
+$\operatorname{Ind}_{P_q}^{J}C_P$. Here $C_P$ includes the
+cone labels, incidence maps, arithmetic stabilizers and
+restrictions to deeper strata of that row. The object at
+hyperspecial level is its derived $K_q$-invariants.
+On the \emph{inducing} complex $C_P$ the group $N_q$ acts
+trivially on the cohomology of the constant
+$\Lambda_s$ row and on the cohomology of the rational completed
+coefficient row just constructed. At precision $p$ the
+corresponding integral structural assertion holds in the almost
+category. Here induction includes the action of nonintegral
+elements at $q$ by comparison of subdivided fans, and the level
+invariants refer to the full log frame nerve, including the
+possibly ramified normal coordinates.
+\end{proposition}
+
+Decompose the cone complex into orbits with their stabilizers and
+describe the coefficient action on each term. The integral
+construction makes the comparison valid at the coefficient prime
+before taking the rational summand.
+
+\begin{proof}
+Use the actual cone complex modulo $P(\mathbf Q)^+$ in
+\cite[(4.1.1)--(4.1.10)]{mbHZone}, together with
+\cite[(3.2.4)--(3.2.8)]{HarrisZuckerIII}. A simplex and its
+adelic marking determine a cusp rational parabolic and a chain
+of its specializations. Filter the alternating complex by
+the rank of the smallest rational boundary component containing
+its open stratum, with the order chosen so that specialization
+preserves the filtration. In the associated graded keep precisely
+the incidence arrows of the same rank. An incidence across ranks
+survives as an attachment between the successive filtered terms.
+Equivalently use flags of incident cones in barycentric subdivision;
+the last stratum of a flag records the type, and forgetting it is
+the attaching map if the type changes. In genus two the proper
+maximal cusps correspond to isotropic lines and planes; the
+intervening flags have the nested parabolic stabilizer. The
+finite filtration includes their relative incidence terms.
+The boundary and coefficient complexes in
+Lemma~\ref{mbo:snc} have exactly these labels and maps. No
+finite-rank coherent-cohomology formula is being applied to an
+infinite-rank coefficient.
+
+Fix a representative of the adelic label away from $q$. With
+the remaining right $q$-coordinate $g\in J$, changing the
+adapted parabolic frame acts on $g$ on the left by $P_q$ and
+acts on the original mixed row by the same change of frame.
+Indeed in the adelic diagrams just cited an arrow is given by
+a rational cusp change preserving the parabolic type, together
+with a level change; retaining the $P_q$-coordinate in the
+inner $P$-level quotient and then the outer $J$-coordinate
+is the identification
+$(p,g)\mapsto pg$. Its ambiguity is exactly
+$(p,g)\sim(ph^{-1},hg)$ for $h\in P_q$. The rational arithmetic
+left quotient and all cone arrows act on the inner datum, hence
+survive this identification. At an open compact $K'\subset J$
+the marked row is consequently indexed by
+$P_q\backslash J/K'$. This is finite by compactness of the
+parabolic flag space. On $g$ the row has its original
+$P_q\cap gK'g^{-1}$ level. The supported coefficients and all
+incidence arrows restrict from the same row because away level
+change preserves the dyadic frame, with marked overlaps as in
+Proposition~\ref{mct:marked-transport}. Thus after smooth direct
+limit in $K'$ the sections are exactly the smooth functions with
+the relation $\phi(hg)=h\phi(g)$, including the differentials.
+To obtain the action for every element of $J$, allow compatible
+fan refinements as well as level changes. Here is the comparison
+on the rank filtration. Refine a smooth fan at one level and
+fix an old cone $\sigma$. Each new cone $\tau$ whose relative
+interior is in the relative interior of $\sigma$ has a proper
+map of the corresponding closed piece to the old piece. On
+the relative complexes over the same pure base with the entire
+induced log structure, pullback gives an isomorphism for the
+constant coefficient. To check it, remove from the lower
+compactification its boundary and from each mixed piece its
+full inverse image. The latter is a union of intrinsic boundary
+components: the lower boundary equation on a toroidal chart
+pulls back to a monomial, and its generic value on these
+faces is nonzero. Lemma~\ref{tf:partial} identifies the
+original constant complex with the direct image after this
+partial removal, retaining the other normal directions.
+It therefore suffices to compare over the lower pure open:
+compose the two open inclusions with the mixed maps and use
+the composition rule for derived direct image. Over the
+abelian torsor there both relative objects and their map
+are identified, by Proposition~\ref{tf:restriction}, with
+the direct image from the same original open torus torsor.
+This gives the canonical isomorphism, compatible with face
+restrictions and further refinements. At precision $p$ this
+argument is for the constant coefficient; the equivariant
+primitive comparison of Theorem~\ref{plc:relative} transports
+the resulting maps over the pure base to the structural
+coefficient almost. Higher precisions follow by successive
+extensions; the fixed-precision tower comparison, the lower
+projection on its trivializing frames, and completion apply
+as above.
+
+For detail on incidence, additionally filter the subdivided
+complex by the dimension of the old cone containing the
+relative interior of a new cone. At fixed $\sigma$, take the
+slice of $\sigma$ at height one for a strictly positive
+linear form on its span. Its polytope is a closed ball of
+dimension $\dim\sigma-1$. The new nonzero cones in the relative
+interior give the oriented relative cellular cochains of this
+ball modulo its boundary, with the common relative complex
+just calculated as coefficient. Indeed the term for a
+$t$-dimensional cone is in incidence degree $t-1$, and all
+restriction maps within this fixed old cone are the canonical
+identifications above. The relative cellular complex has a
+single cohomology group, its orientation line in degree
+$\dim\sigma-1$. Subdivision respects the original orientation
+line with multiplicity one: the relative fundamental chain is
+the signed sum of the oriented top-dimensional cells; evaluation
+on this chain gives the comparison of cochains. This argument
+also works modulo two. More explicitly, evaluation of cochains
+on the subdivided oriented chains of \emph{all} original
+faces is a chain map. The equality of their oriented boundaries
+includes exactly the attaching maps along the old faces;
+for coefficients use the inverses of the canonical relative
+identifications in the derived category. Equivalently perform
+this calculation on the natural incidence diagram before
+taking its finite totalization. Its comparison on each
+associated old-cone piece is the orientation calculation just
+made, hence it is an equivalence on every rational-rank piece.
+All orientation lines and their arithmetic actions are retained.
+Composed subdivisions give the same comparison because
+subdividing a fundamental chain twice gives the chain of its
+composite subdivision. A finite collection of changes of
+level or representatives can consequently be made on a common
+refinement, with no invariant fan assumed for all of $J$.
+In particular a nonintegral $q$-element transports a fan from
+one marked $q$-level to another; going through any common
+refinement identifies the rank complexes, with composition
+as above. This gives the full $P_q$ action on the inducing
+row, including the contracting cocharacter used below.
+
+Smooth induction is exact here by the compact big-cell partition
+argument of Lemma~\ref{sob:constant}. If the stabilizer of a
+flag is $R_q\subset P_q$, use induction in stages; induction
+from $R_q$ to $P_q$ remains inside $C_P$. In particular the
+groups $\Delta_0,\Delta_1$ of the cited adelic description
+retain their arithmetic cochains. There is no assertion of
+trivial action by unipotents of the linear Levi of a smaller flag.
+
+Finite-level descent proceeds as follows. At normal principal $q$-level
+the full ambient frame cover on compatible pulled-back fans is
+finite Kummer-\'etale, as in Lemma~\ref{mbo:nilpotent}.
+It is Galois with the level quotient: over the interior any two
+full frames differ by a unique element of that quotient, using
+the neat level to remove residual stabilizers. The same identity
+of the two-frame product with the disjoint union of deck graphs
+extends on the ambient log charts. In fs coordinates its toric
+part is the disjoint union indexed by the roots of unity relating
+two frames, by \cite[Proposition~4.1.6]{ibDLLZ}; the abelian
+and lattice frames are finite \'etale. Equivalently these
+finite Kummer covers become finite sets on a trivializing root
+chart, where the interior calculation detects every component.
+Their strict pullback to a closed intersection is again a
+Galois cover on the Kummer-\'etale site. A ramified power map on
+coarse reduced closed faces alone would give the wrong nerve.
+For actual reductions use all the equivalences and structural
+comparisons of Lemma~\ref{mbo:nilpotent}. In the full nerve the
+$a$th term over a reference frame is indexed by $a$ successive
+frame differences. Its augmentation is exact locally by inserting
+that frame; it therefore computes the derived invariants of the
+finite quotient, with the same dyadic support pair throughout.
+
+The tail $K_q(m)$ is pro-$q$, and on smooth $p$-primary
+coefficients its invariants are exact by averaging through finite
+$q$-groups. Taking the smooth direct limit, a vector fixed by
+$K_q(m)$ is already fixed in a sufficiently deep finite stage:
+represent it at some normal principal level, where the finite
+quotient acts, and impose the finitely many equality conditions
+at one common deeper level. Together with the preceding descent
+this identifies its derived $K_q(m)$-invariants with the object
+at $m$. Then take derived invariants for $K_q/K_q(m)$, equivalently
+for $K_q$ on the tower. The finite quotient at this last step
+can have even order. This calculation retains its full bar
+complex and gives the original level with its sum Hecke action.
+It applies to the integral structural diagram up to almost
+isomorphism and to its rational completed coefficient with the
+actual smooth $q$ action. For the rational degree-zero coefficient,
+finite group invariants are exact in characteristic zero and
+commute with taking degree zero of the compatible descent.
+
+Finally at each finite stage the complement of $e_m$ vanishes
+on the relative row by Proposition~\ref{mbo:ambient} and, for
+the completed coefficient, by Proposition~\ref{mbo:continuity}.
+The inclusions of supports, all arithmetic groupoids and arrows
+of the derived filtration commute with the indicated projectors
+on their transported labels. Thus $N_q\cap K_q=W_0$ acts
+trivially on the indicated cohomology. A cocharacter of the split
+Levi center strictly contracting $N_q$ can be taken in the
+derived symplectic group by clearing denominators in the sum
+of the coweights of the omitted roots. Ordered root coordinates
+show that the negative conjugates of $W_0$ exhaust $N_q$.
+The actual $P_q$ action transports triviality to these conjugates.
+Lemma~\ref{sob:constant} therefore applies to this $N_q$
+hypothesis; its additional central unipotence hypothesis for
+the spherical exclusion is a separate assertion on the same
+inducing cohomology. In particular one first uses any
+characteristic-$p$ exclusion on the actual integral derived
+object at precision $p$, before taking its rational retract.
+\end{proof}

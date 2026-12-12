@@ -1,0 +1,352 @@
+\section{Residual representations at three}
+\label{ft:section}
+
+Write $V=\mathbf F_3^4$ in the ordered basis
+$e_1,e_2,f_1,f_2$, with
+$\langle e_i,f_j\rangle=\delta_{ij}$.
+Put $S=\operatorname{Sp}(V)$ and
+$\overline S=S/\{1,-1\}$.
+For $u\in V$ and $a\in\mathbf F_3$ set
+\[
+ T_u(a)v=v+a\langle v,u\rangle u.
+\]
+The two cross terms in
+$\langle T_u(a)v,T_u(a)w\rangle$ cancel,
+so $T_u(a)\in S$.
+
+\begin{lemma}\label{ft:finite-group}
+The group $S$ has order $51840$, is perfect,
+and acts absolutely irreducibly on $V$.
+Its linear span in $\operatorname{End}_{\mathbf F_3}(V)$
+is the full matrix algebra.
+The projective group $\overline S$ is simple.
+\end{lemma}
+
+The count of symplectic bases gives the group order.
+Transvections then control invariant subspaces and normal
+subgroups, allowing the conclusion about the projective quotient
+to be proved without a classification of finite simple groups.
+
+\begin{proof}
+An ordered symplectic basis is obtained by
+choosing $e_1\ne0$ in $80$ ways, then $f_1$
+with $\langle e_1,f_1\rangle=1$ in $27$ ways,
+then $e_2\ne0$ in the orthogonal complementary
+plane in $8$ ways, and finally $f_2$ with
+$\langle e_2,f_2\rangle=1$ in $3$ ways.
+There is a unique symplectic map between two
+such bases. Thus $|S|=80\cdot27\cdot8\cdot3$.
+
+First the transvections generate $S$.
+If $v,w\ne0$ and $\langle v,w\rangle\ne0$,
+then
+\[
+ T_{w-v}(\langle v,w\rangle^{-1})v=w.
+\]
+If the pairing is zero, choose $z$ outside
+$v^\perp\cup w^\perp$. Two hyperplanes
+cannot cover $V$, because each has $27$
+elements and $54<81$. Two transvections
+then send $v$ to $z$ and $z$ to $w$.
+Consequently a product of transvections
+can change the first vector of any
+symplectic basis to $e_1$.
+Suppose the vector paired with $e_1$ is $v$ with
+$\langle e_1,v\rangle=1$. If
+$\langle v,f_1\rangle\ne0$, the preceding
+formula sends $v$ to $f_1$ with a
+transvection in a direction in $e_1^\perp$,
+which fixes $e_1$. If that pairing is zero
+and $v\ne f_1$, choose $z$ in the affine
+space $\langle e_1,z\rangle=1$ outside
+the two subsets
+$\langle v,z\rangle=0$ and
+$\langle z,f_1\rangle=0$.
+Each excluded subset has $9$ elements:
+the relevant linear functional is
+nonconstant on this affine space, since
+neither $v$ nor $f_1$ is proportional
+to $e_1$. The space has $27$ elements,
+so such a $z$ exists. Both directions
+$z-v$ and $f_1-z$ belong to $e_1^\perp$.
+The two corresponding transvections
+fix $e_1$ and send $v$ to $f_1$.
+If $v=f_1$ no operation is needed.
+
+The remaining map preserves the
+orthogonal symplectic plane.
+Transvections in that plane can send
+its first basis vector to $e_2$, by
+the same two-hyperplane argument in
+two dimensions (two lines have at
+most $5<9$ elements). A symplectic
+map fixing $e_2$ sends $f_2$ to
+$f_2+b e_2$; the transvection $T_{e_2}(b)$
+sends this vector to $f_2$. This
+proves generation.
+
+Let $E_{ij}$ denote a matrix unit and put
+$X=E_{12}-E_{43}$ and $Y=E_{14}+E_{23}$.
+The matrices $1+aX$ and $1+bY$ are
+symplectic. They satisfy
+$X^2=Y^2=0$, $XY=E_{13}$ and
+$YX=-E_{13}$, with all triple products
+zero. Hence
+\[
+ [1+aX,1+bY]=1+2abE_{13}.
+\]
+As $2$ is invertible in $\mathbf F_3$,
+all the transvections in direction
+$e_1$ belong to $[S,S]$.
+Transitivity on nonzero vectors
+conjugates them to all transvections.
+Their generation just proved gives
+$[S,S]=S$.
+
+If $W\ne0$ is an invariant subspace
+of $V\otimes_{\mathbf F_3}k$ for any
+extension field $k/\mathbf F_3$,
+take $0\ne w\in W$ and $u\in V$
+with $\langle w,u\rangle\ne0$.
+Then $T_u(1)w-w$ is a nonzero multiple
+of $u$, so $u\in W$. Transitivity
+puts every vector of $V$ in $W$;
+therefore $W=V\otimes k$.
+
+The linear span of $S$ is an algebra,
+since products of its spanning
+matrices again belong to $S$.
+Differences of transvections and the
+identity put
+$E_{13},E_{24},E_{31},E_{42}$ in it.
+Using the directions $e_1+e_2$ and
+$f_1+f_2$ and subtracting the individual
+directions also puts $E_{14}+E_{23}$
+and $E_{32}+E_{41}$ in it.
+Products of the first four matrix
+units give all $E_{ii}$. Multiplying
+by them separates the latter two
+sums into their four matrix units.
+Finally the products
+\[
+ E_{13}E_{32},\quad E_{24}E_{41},\quad
+ E_{31}E_{14},\quad E_{42}E_{23}
+\]
+are respectively $E_{12},E_{21},E_{34},E_{43}$.
+This supplies all sixteen matrix units.
+
+For completeness, $\overline S$ acts
+faithfully and primitively on the
+$40$ lines in $V$. A linear map fixing
+every line is scalar: first use the
+four coordinate lines to make it
+diagonal, then the lines through
+$e_i+e_j$ to make all diagonal entries
+equal. Its symplectic scalars are
+$\{1,-1\}$, proving faithfulness.
+The stabilizer of a line $\ell$
+has three orbits: $\ell$, the other
+$12$ lines in $\ell^\perp$, and the
+$27$ lines outside $\ell^\perp$.
+For the second orbit, extend a basis
+of the isotropic plane spanned by
+$\ell$ and the chosen line to a
+symplectic basis. For the third,
+rescale its generator to pair to one
+with a fixed generator of $\ell$
+and extend that symplectic pair.
+Maps between these bases establish
+the asserted transitivity on each
+orbit. A block containing $\ell$
+is a union of these stabilizer orbits.
+Its possible sizes are $1,13,28,40$,
+and a block size divides $40$.
+Only $1$ and $40$ are possible.
+
+The image $U_\ell$ of the order-three
+transvection group in direction $\ell$
+is normal in its stabilizer: conjugation
+replaces a generator $u$ of $\ell$
+by $c u$, with $c^2=1$.
+Its conjugates generate $\overline S$.
+If a nontrivial normal subgroup $N$
+of $\overline S$ is given, its orbits
+are blocks. Faithfulness excludes
+singleton orbits, so $N$ is transitive.
+Thus $\overline S=N\overline S_\ell$.
+In $\overline S/N$ all conjugates of
+$U_\ell$ have the same image, since
+conjugation can be performed by an
+element of $\overline S_\ell$.
+They generate that quotient, which
+is therefore abelian. But
+$\overline S$ is perfect, as a
+quotient of $S$, so the quotient
+is trivial. Hence $N=\overline S$.
+\end{proof}
+
+\begin{proposition}\label{ft:persistence}
+Let $K$ be a number field and let
+$\bar r:G_K\to\operatorname{GSp}_4(\mathbf F_3)$
+be continuous with image containing $S$.
+For every finite Galois solvable extension
+$F/K$, its image on $G_F$ still contains $S$.
+If $F$ is totally real and the multiplier
+is the mod-three cyclotomic character
+or its inverse, the image on $G_F$
+is the full $\operatorname{GSp}_4(\mathbf F_3)$.
+
+Suppose instead that $K/\mathbf Q$
+has solvable normal closure, that $\bar r$
+is a linear representation of $G_K$,
+and that its projectivization is the
+restriction of a surjection
+\[
+ P:G_{\mathbf Q}\longrightarrow
+                       \operatorname{PGSp}_4(\mathbf F_3).
+\]
+Then $\bar r(G_K)$ contains $S$, with
+no assumption that $\bar r$ extends
+linearly to $G_{\mathbf Q}$.
+\end{proposition}
+\begin{proof}
+In the first assertion put
+$H=\bar r(G_K)$ and $H_F=\bar r(G_F)$.
+The latter is normal, and $H/H_F$
+is a quotient of the solvable group
+$\operatorname{Gal}(F/K)$. The image
+of the perfect group $S$ in this
+solvable quotient is trivial, so
+$S\subset H_F$. At a real place
+complex conjugation has multiplier
+$-1$. Since the multiplier quotient
+of $\operatorname{GSp}_4(\mathbf F_3)$
+by $S$ has order two, this proves
+the full-image assertion.
+
+For the second assertion take the
+solvable normal closure $N/\mathbf Q$
+of $K$. The group $P(G_N)$ is normal
+in $\operatorname{PGSp}_4(\mathbf F_3)$,
+with solvable quotient. The image of
+the perfect subgroup $\overline S$
+in that quotient is trivial; hence
+$P(G_N)$, and therefore $P(G_K)$,
+contains $\overline S$.
+Let $H=\bar r(G_K)$. Its commutator
+subgroup lies in $S$, because the
+multiplier quotient is abelian.
+Its projective image contains
+$[\overline S,\overline S]=\overline S$.
+Consequently $[H,H]$ has index at
+most two in $S$: its image modulo
+the order-two center is all of
+$\overline S$. A subgroup of index
+two would give a nontrivial
+abelian quotient of the perfect
+group $S$. Thus $[H,H]=S$, proving
+$S\subset H$.
+\end{proof}
+
+\begin{corollary}\label{ft:endomorphisms}
+Let $B/K$ be an abelian surface with
+$B[3](\overline K)$ admitting a
+nondegenerate alternating pairing
+for which its residual image contains
+$S$. For every finite Galois solvable
+extension $F/K$ one has
+$\operatorname{End}^0_F(B)=\mathbf Q$.
+The representation
+$H^1_{\mathrm{et}}(B_{\overline K},
+\overline{\mathbf Q}_3)|_{G_F}$
+is absolutely irreducible.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{ft:persistence} and
+Lemma~\ref{ft:finite-group} make the
+reduction of the integral Tate
+lattice absolutely irreducible on
+$G_F$. If its characteristic-zero
+representation had a proper invariant
+subspace over $\overline{\mathbf Q}_3$,
+that subspace would be defined over
+some finite coefficient extension.
+Intersect it with the base-changed
+Tate lattice. The intersection is a
+nonzero proper saturated sublattice;
+its reduction is a nonzero proper
+invariant subspace of the residual
+module. Saturation makes the quotient
+torsion-free and preserves these
+ranks under reduction. This
+contradicts residual absolute
+irreducibility. The dual $H^1$ is
+therefore also absolutely irreducible.
+By \cite[Satz~4]{Faltings83}, applicable
+to the abelian surface over the
+number field $F$, its commutant is
+$\operatorname{End}^0_F(B)^{\mathrm{op}}
+\otimes_{\mathbf Q}\overline{\mathbf Q}_3$.
+It consists of scalars by absolute
+irreducibility. Its dimension is one,
+so $\operatorname{End}^0_F(B)=\mathbf Q$.
+\end{proof}
+
+\begin{lemma}\label{ft:conjugates}
+In the projective setting of
+Proposition~\ref{ft:persistence}, let
+$F/\mathbf Q$ be totally real,
+Galois and solvable, and contain $K$.
+Assume the multiplier of $\bar r$
+is cyclotomic or inverse cyclotomic.
+Choose $C_\sigma\in
+\operatorname{GSp}_4(\mathbf F_3)$
+lifting $P(\sigma)$ for each
+$\sigma\in G_{\mathbf Q}$.
+There is a character
+$\lambda_\sigma:G_F\to\{1,-1\}$
+such that
+\[
+ \bar r(\sigma g\sigma^{-1})
+ =\lambda_\sigma(g) C_\sigma\bar r(g)C_\sigma^{-1}
+ \qquad(g\in G_F).
+\]
+On the closed commutator subgroup
+of $G_F$ all these characters vanish,
+and the simultaneous image of any
+finite list of these conjugate
+representations is
+\[
+ \{(C_\sigma s C_\sigma^{-1})_\sigma:s\in S\}.
+\]
+\end{lemma}
+\begin{proof}
+Both matrices in the first formula
+have projective image
+$P(\sigma)P(g)P(\sigma)^{-1}$.
+Their ratio is therefore a scalar
+in $\mathbf F_3^\times=\{1,-1\}$.
+Multiplying the formulas for two
+elements of $G_F$ proves that this
+scalar is a continuous character.
+The group $G_F$ is normal in
+$G_{\mathbf Q}$, so every displayed
+argument lies in the domain $G_K$
+of $\bar r$. Characters vanish on
+commutators. Proposition~\ref{ft:persistence}
+gives $\bar r(G_F)=\operatorname{GSp}_4(\mathbf F_3)$;
+its commutator is $S$ because it
+contains the perfect $S$ and has
+abelian multiplier quotient.
+The image of the closed commutator
+subgroup is thus exactly $S$.
+Substitution gives the simultaneous
+image, including surjectivity onto
+that displayed diagonal subgroup.
+\end{proof}
+
+The last formula is a statement on
+the actual linear restrictions over
+$F$. It neither constructs nor
+requires a linear representation
+of $G_{\mathbf Q}$ extending $\bar r$.

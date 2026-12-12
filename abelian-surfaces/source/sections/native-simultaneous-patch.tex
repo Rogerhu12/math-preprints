@@ -1,0 +1,238 @@
+\subsection{Simultaneous patching and specialization on each component}
+\label{sec:native-simultaneous-patch}
+
+Full support at the auxiliary levels is useful only if the
+specialization retains the action of the original deformation
+ring. The following argument uses one presentation for both old
+characters before imposing their different equations. It also
+gives a way to obtain global points on each component without
+a separate count of global equations.
+
+Use the two local products of
+Proposition~\ref{prop:native-old-full-support}, and put
+\[
+ \Lambda=\mathcal O[[T_1,\ldots,T_{2d}]],\quad b=11s-1,\quad
+ \Sigma=\Lambda[[f_1,\ldots,f_b,Y_1,\ldots,Y_{2q}]].
+\]
+Here $\Lambda$ records the free inertial characters on the
+specified finite branches. Write $\mathfrak a=(f_1,\ldots,f_b,
+Y_1,\ldots,Y_{2q})$, and let $C^j$ be the local product without
+the $g$ presentation variables, for $j=1,\chi$. Then
+$A^j=C^j[[z_1,\ldots,z_g]]$. The compact weights in the source
+may first be changed by an invertible integral monomial
+transformation and a fixed twist, so long as the resulting
+$\Lambda$-maps are those of the recorded inertial coordinates.
+Write $C^u$ for the unrestricted fixed-multiplier framed local
+product and $P=C^u[[z_1,\ldots,z_g]]$.
+
+Let the residual representation and the old set satisfy
+Theorem~\ref{thm:native-three-two-tests}, and take sets $Q_n$
+there with $N=n$ and $q$ fixed and sufficiently large. They
+can avoid any given old finite set and eventually avoid each
+fixed place, by excluding the first $n$ places in an enumeration.
+Write $\Delta_n$ for the product of their $2q$ cyclic three-primary
+diamond factors, with an ordering and one generator chosen in
+each. Thus the orders are $3^{e_{n,i}}$ with $e_{n,i}\ge n$.
+The framed unrestricted global ring at level $Q_n$ is denoted
+by $R_n^u$; take the surjection $P\to R_n^u$ given by
+Corollary~\ref{cor:native-three-presentation}. Write $R_0^u$
+for the original global ring with the added frame parameters
+set to zero. In this notation the quotient $R_n^u\to R_0^u$
+also imposes trivial auxiliary inertia. Compatible framing
+coordinates can be chosen by lifting the same base representative:
+the torsor in \cite[Lemma~7.1.6 and the preceding paragraph]{BCGP21}
+is split upon choosing a representative. The residual representation
+is absolutely irreducible and $S$ is nonempty. The group of
+frames has $11s$ parameters with one common scalar removed.
+To arrange compatibility, compare the specialization of a chosen
+representative to the base representative by a strict conjugacy,
+lift that conjugacy through the local surjection and change the
+chosen representative. A similitude reducing to the identity
+lifts through this surjection: lift the unit multiplier, lift
+the first vector and its partner, normalize their pairing,
+and do the same in their perpendicular complement as in the
+flag chart calculation above.
+
+Define the global rings with recorded characters by
+\[
+ R_n^j=R_n^u\widehat\otimes_{C^u}C^j,\qquad
+ R_0^j=R_0^u\widehat\otimes_{C^u}C^j .
+\]
+There are surjections $A^j\to R_n^j\to R_0^j$ by the corresponding
+unrestricted surjections and completed base change. Explicitly the
+old matrices and $z_i$ generate $R_n^u$ topologically, so together
+with the recorded coordinates they generate the target; the image
+is closed by compactness. This construction neither forgets
+the unramified values nor assumes that a flag is unique at
+scalar residual characters.
+
+\begin{theorem}\label{thm:native-simultaneous-patch}
+Assume the local hypotheses and component conditions of
+Proposition~\ref{prop:native-old-full-support}. Suppose the
+following data are given at the finite auxiliary sets:
+\begin{enumerate}
+\item For $j=1,\chi$ there is a module $M_n^j$, finite free over
+$\Sigma_n=\Lambda[[f_1,\ldots,f_b]][\Delta_n]$, with a continuous
+commuting action of $R_n^j$. The inertial variables act by the
+prescribed weights, the frame variables by the chosen framing,
+and the ordered inertia characters in
+Corollary~\ref{cor:native-ordered-taylor-action} give the actual
+diamonds. At every good place away from $S\cup Q_n$ the universal
+Frobenius coefficients act by the specified good operators.
+\item Setting the frame parameters to zero and taking the trivial
+diamond quotient gives a fixed finite $\Lambda$-module $M_0^j$
+with its $R_0^j$-action, compatibly with the quotient of
+$R_n^j$. At least one $M_0^j$ is nonzero.
+\item Modulo $\varpi$ there are isomorphisms of the two finite-level
+modules respecting $\Sigma_n$, the common unrestricted framed
+global action and all the recorded character coordinates.
+\end{enumerate}
+Then there are simultaneous patches $M_\infty^j$ finite free
+of positive rank over $\Sigma$, with $\Sigma$ acting through
+$A^j$, and surjections $\psi^j:A^j/\mathfrak a A^j\to R_0^j$
+such that
+\[
+ M_\infty^j/\mathfrak a M_\infty^j
+    \simeq M_0^j\quad\text{as }A^j/\mathfrak a A^j
+                         \text{-modules via }\psi^j.
+\]
+For $j=1$ every minimal-prime quotient $A^1/P_\eta$ is finite
+and surjective on spectra over $\Sigma$. The map $\psi^1$
+induces an isomorphism on reduced rings. For every component
+$\eta$ and every continuous weight $\Lambda\to\mathcal O'$ into
+the integers of a finite coefficient extension, there is a
+characteristic-zero point on that component, at the given weight
+and with trivial auxiliary and framing parameters, which comes
+from an original global point and occurs in $M_0^1$. The
+occurrence has its original good Frobenius polynomials.
+\end{theorem}
+
+At each precision the frame variables, diamond actions and
+augmentation maps are recorded together on free modules of fixed
+rank. A diagonal subsequence preserves this finite collection of
+identities on every old-character summand. The dimension
+comparison gives full support before augmentation, and Nakayama's
+lemma carries it to the required global quotient.
+
+\begin{proof}
+First lift the $b$ frame variables and each of the $2q$ chosen
+diamond generators minus one to the maximal ideal of $P$.
+Indeed the frame variables lie in $R_n^u$, and for each Taylor
+place the ordering with distinct residual eigenvalues, norm
+one modulo three and unramified multiplier gives the inertia
+characters over $R_n^u$ itself by
+\cite[Lemma~7.4.4]{BCGP21}. The square roots in the diamond
+coordinates are powers on the finite three-group. The resulting
+elements are one on the trivial-inertia quotient before subtracting
+one. All these lifts are made once for both $j$. With the
+recorded inertial coordinates this gives local maps
+$\Sigma\to A^j$ for each $n$ agreeing modulo $\varpi$.
+Their composites with the base quotients kill $\mathfrak a$.
+
+Under $1+Y_i\mapsto$ the $i$th chosen generator, $\Sigma_n$
+is the quotient of $\Sigma$ by
+$( (1+Y_i)^{3^{e_{n,i}}}-1 )_i$. Indeed each relation is
+monic in its variable with lower coefficients in the maximal
+ideal. Polynomial reduction gives a basis with exponents less
+than the respective orders: modulo each power of the maximal
+ideal of the coefficient ring every $Y_i$ becomes nilpotent
+in the group algebra, since modulo the maximal ideal it is
+nilpotent of index at most $3^{e_{n,i}}$. Thus power series
+reduce there to polynomials; the indicated bounded monomials
+are a basis by triangular change from the group basis. Passing
+to the inverse limit gives the claim. These relations belong
+to $\mathfrak m_\Sigma^{n+1}$: cubing $1+x$ and subtracting
+one sends $x\in\mathfrak m_\Sigma^r$ into
+$\mathfrak m_\Sigma^{r+1}$ for $r\ge1$. In particular each
+fixed truncation $\Sigma/\mathfrak m_\Sigma^l$ is also a
+quotient of $\Sigma_n$ for all $n\ge l$.
+
+The ranks of the free modules are independent of $n$, since
+augmentation gives $M_0^j$ free of that same rank over
+$\Lambda$. They agree for the two labels by reduction to the
+residue field, and are positive. Choose bases in $M_n^1$ and
+lift their images under the given residual isomorphism to bases
+in $M_n^\chi$. This is possible since a matrix with invertible
+reduction has unit determinant over the local ring $\Sigma_n$.
+Record also the augmentation isomorphisms to fixed bases of
+$M_0^j$; they need not be independent of $n$.
+
+For each $l$ keep the matrices of the $A^j$ actions on these
+truncated free modules, the augmentation isomorphisms modulo
+$\mathfrak m_\Lambda^l$, the lifts from $P$ modulo
+$\mathfrak m_P^l$, and the maps $A^j\to R_0^j$ modulo the
+$l$th power of the target maximal ideal. Each list has only
+finitely many possible values. For the action assertion, the
+endomorphism ring of the fixed finite module is finite, and the
+image of the local ring $A^j$ is a finite local ring of bounded
+cardinality. Its maximal ideal has bounded nilpotence index:
+until it reaches zero each power strictly decreases by Nakayama.
+Consequently all the actions factor through a common finite
+maximal-ideal-power quotient at this $l$. For the maps to
+$R_0^j$ use locality. Include the good Hecke lifts of
+Lemma~\ref{lem:augmented-global-hecke} from $P$ for the first
+$l$ places in the enumeration (outside $Q_n$ for $n\ge l$).
+Their characteristic polynomial coefficients come from the
+same unrestricted presentation.
+
+Extract nested infinite subsequences on which each of these
+finite lists is constant, and take the diagonal sequence.
+The compatible limits give free modules $M_\infty^j$ over
+$\Sigma$ with continuous $A^j$-actions. To check that the limiting
+frame and diamond lifts act by their specified variables on a
+fixed truncation, stabilize the lifts to the larger exponent
+annihilating that truncated action, as given by the preceding
+nilpotence bound. This verifies the identities even though the
+lifts varied with $n$. The maps into $R_0^j$ are surjective
+in the limit, since every finite quotient is hit and the source
+is compact. The limits of the augmentation isomorphisms are
+isomorphisms, with inverse the limits of their inverses, and
+intertwine the actions via these maps. This gives $\psi^j$ and
+the asserted strict specialization. For any fixed good place the prescribed coefficients
+agree in each finite quotient after passage to the
+corresponding cofinal system. Separatedness then gives
+equality of these coefficients in the limit. Finally the matrices on
+the two sides are identical modulo $\varpi$ over the common
+presentation modulo $\varpi$: the $z_i$ are the very same
+global elements, the old matrices have the common action, and
+the recorded characters agree by assumption. Thus the isomorphism
+on reduction is over $A^1/\varpi=A^\chi/\varpi$, including
+the presentation variables.
+
+Apply Proposition~\ref{prop:native-old-full-support}. Its dimension
+condition holds since
+$\dim\Sigma=1+2d+b+2q=2q+11s+2d$, and all its module and
+coordinate assumptions have just been verified. Put $A=A^1$,
+$M=M_\infty^1$. Full support gives
+$\operatorname{Ann}_A(M)\subset P_\eta$ for every minimal
+prime $P_\eta$. The faithful image of $A$ is a $\Sigma$-submodule
+of $\operatorname{End}_\Sigma(M)$, hence finite over $\Sigma$.
+Thus $A/P_\eta$ is finite as well. Its dimension is
+$\dim\Sigma$ by the product computation in that proposition,
+so the kernel from the domain $\Sigma$ is zero: a nonzero
+prime would lower dimension and a finite integral extension
+preserves dimension. For clarity, these dimension comparisons
+are the going-up and incomparability assertions for integral
+extensions (Stacks Project, Lemmas~10.36.17, 10.36.22 and~10.36.20):
+chains lift after dividing by the kernel, and contracting a chain
+does not identify consecutive primes. Lying over now gives
+surjectivity on spectra.
+
+Since $M$ is finite over $A$, local Nakayama gives
+$\operatorname{Supp}_{A/\mathfrak a A}(M/\mathfrak a M)
+=\operatorname{Spec}(A/\mathfrak a A)$. Its action factors
+through $\psi^1$, so the kernel of this surjection lies in
+every prime. This proves the assertion on reduced rings.
+Extend the given weight to $\Sigma$ by setting the frame and
+diamond variables to zero. The finite surjection from the chosen
+component has nonempty fibre over the resulting point after
+inverting three: tensoring the nonzero fibre over its residue
+field with the specified coefficient field is faithful. A maximal
+ideal of that finite algebra gives a point over a finite extension.
+Its character kills the kernel of $\psi^1$ and thus defines an
+original global point. The specialized module there is nonzero
+by full support and Nakayama. The augmentation identity identifies
+it with the corresponding fibre of $M_0^1$. At every good place
+the retained lifts from the unrestricted global ring act by the
+original Frobenius coefficients, as required.
+\end{proof}

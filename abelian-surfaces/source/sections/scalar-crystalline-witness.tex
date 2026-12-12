@@ -1,0 +1,68 @@
+\subsection{What happens at a scalar crystalline return}
+\label{subsec:asmp-scalar-crystalline-centre}
+
+The passage to a determining open in
+Proposition~\ref{prop:asmp-rm-crystalline-singleton} is important
+even when the high lines at the original point are known exactly.
+The local incidence at that point can be computed using one
+two-dimensional quotient. This also explains why the toric
+calculation has a different conclusion.
+
+\begin{lemma}\label{lem:asmp-scalar-crystalline-shifts}
+Remove the common twist. Suppose that at a crystalline point the
+return on the entire four-dimensional space is scalar $c$. Fix
+a first Frobenius line $L$ whose transport $L_\tau$ at every label
+meets the high plane $H_\tau$ trivially, so $L_\tau\cap H_\tau=0$. Give it its induced filtration. Let
+$M=L^\perp/L$ on one residue factor and let $m_\tau\subset M$
+denote the high line of this middle at $\tau$, pulled back by
+Frobenius transport. Consider a crystalline second parameter of
+return $c$ and jump one on a set $J$ of labels and zero elsewhere.
+For the fixed first line, the geometric directions of the
+primitive wedge witnesses are
+\[
+  \begin{cases}
+     \mathbf P(M) &\text{if }J=\varnothing,\\
+     \displaystyle\bigcap_{\tau\in J}\mathbf P(m_\tau)
+                   &\text{if }J\ne\varnothing .
+  \end{cases}
+\]
+In particular each singleton has a witness. Two distinct shifted
+labels admit a common witness precisely when their pulled back
+lines agree.
+\end{lemma}
+\begin{proof}
+At a label let $H$ be the high plane. The multiplier has jump
+one, so the pairing on $H\times H$ takes values in the zero
+second filtration step. Thus $H=H^\perp$ by dimension. The
+pairing of $L$ with $H$ is nonzero since $L\cap H=0$ at this label. It follows that $H\cap L^\perp$ has dimension one and maps
+injectively to $M$ at this label. This is the induced high line.
+The strict inclusion of $L$ with its induced filtration corresponds
+to a saturated subobject by the crystalline equivalence
+\cite[Theorem~1.18(3) and Remark~1.19]{Nakamura09}.
+The quotient and orthogonal complement taken with their strict
+filtrations therefore compute the middle of the paired
+$B$-pairs as well.
+
+By the primitive exterior identification preceding
+\eqref{eq:asmp-rm-true-middle-row}, a witness is a nonzero
+morphism from the second parameter into the middle, up to scalar.
+Both objects are crystalline, so full faithfulness in the same
+equivalence identifies these morphisms with filtered Frobenius
+maps. Specify the image $y\in M$ of a generator on the chosen
+residue factor. Frobenius determines the map on every factor and
+it closes up after one cycle since the two returns are both $c$.
+A different choice of the number of full cycles multiplies a
+transport by a scalar and thus leaves $m_\tau$ unchanged. At
+labels of jump zero there is no restriction. At each label of
+jump one filteredness is exactly $y\in m_\tau$. Projectivizing
+the nonzero solutions proves the formula.
+\end{proof}
+
+The conclusion concerns the projective incidence, which allows
+a nonsaturated second map. It does not produce a shifted Hecke
+character. In the no-unit-root case of
+Lemma~\ref{lem:imrm-good-line}, the prepared return is scalar.
+The original fibre alone cannot give the exclusion used in
+Proposition~\ref{rwr:crystalline}. On its varying split slice
+the separated eigenvalues and the varying high lines give the
+exclusion on the determining open.

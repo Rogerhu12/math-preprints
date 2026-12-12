@@ -1,0 +1,178 @@
+\subsection{Integral avoidance and simultaneous local intersections}
+\label{subsec:odd-local-lines}
+
+\begin{lemma}\label{lem:odd-reduction-lines}
+At a nonarchimedean place of residue characteristic at least five,
+suppose the six labels are unramified and the marked quartic is
+given its integral bracket model. If the reduction of a smooth
+configuration misses all fifteen lines, any Jacobian belonging to
+that configuration has potentially good reduction.
+\end{lemma}
+
+\begin{proof}
+It suffices to work after finite extension, splitting the labels
+and realizing the double cover with one branch point at infinity.
+Write the remaining five branches as roots of a separable quintic.
+By \cite[Theorem~1.9(6)]{DDMMRM23} the Jacobian has potentially
+good reduction if every proper cluster of the five roots is odd.
+Here a cluster is a nonempty intersection with a closed disc. A
+proper even cluster has size two or four. In either case two of
+the six letters can be separated from the other four: after choosing
+one of the four as infinity, the two have distance strictly smaller
+than their distances to every other finite letter. For a two-element
+cluster this holds in the original chart. For a cluster of four,
+invert about a point of that cluster. The original infinity and
+the outside root then have the asserted property. In either case
+it remains true with \emph{any} of the four exterior letters as
+infinity. Indeed, under inversion about an exterior point $u$,
+the ratio of the new pair distance to the new distance from its
+first member to a third point $v$ is
+\[
+ \frac{|x_1-x_2|\,|v-u|}{|x_2-u|\,|x_1-v|}<1,
+\]
+by the ultrametric inequality, with the limiting formula for $v=\infty$.
+
+Number the pair $1,2$. Consider any partition with these letters
+on the same side and send its third letter to infinity. Of the
+three remaining points choose $j$ nearest to $x_2$, writing $k,l$
+for the others. Divide the bracket product of the partition by
+that obtained by exchanging $2,j$. The absolute value of the ratio is
+\[
+ \frac{|x_1-x_2|}{|x_1-x_j|}
+ \frac{|x_j-x_k|}{|x_2-x_k|}
+ \frac{|x_j-x_l|}{|x_2-x_l|}<1 .
+\]
+Hence after primitive projective scaling every product placing
+$1,2$ together vanishes modulo the maximal ideal. This is exactly
+the line for $12$, a contradiction. The test concerns potential
+good reduction of the Jacobian; a three-three separation is allowed.
+\end{proof}
+
+\begin{lemma}\label{lem:odd-local-lines}
+At a finite place with a prescribed smooth configuration, after
+one fixed finite Galois extension splitting its letters and containing
+the fourth roots of unity, arbitrarily small neighborhoods of the
+configuration contain all four simple intersections with a local
+line. This remains true in a neighborhood of the line.
+At a real place with a real double cover and a fixed branch letter
+the same holds without extension. For conjugation acting by three
+disjoint transpositions, there is a real open set of lines having
+four distinct real smooth intersections, all represented by actual
+double covers of the split real projective line.
+\end{lemma}
+
+Moving one marked letter gives a plane conic whose tangent or
+nearby secant produces the prescribed local intersections. When
+real conjugation exchanges all three pairs, a secant through two
+real degenerations replaces the unavailable fixed letter.
+Oppositely signed normal displacements split the double
+intersections into four real roots with split base conic.
+
+\begin{proof}
+At a finite place use the plane of Lemma~\ref{lem:paired-odd-quartic}
+for any of the letters. The tangent to its smooth conic at the
+specified point $a$ cuts the quartic to order exactly four. Write
+the affine equation as $F(a+xu)=c x^4$, $c\ne0$. As $a$ is smooth,
+take $w$ with $dF_a(w)=-c$. On the line $a+t^4w+xu$, substitute
+$x=tz$ and divide the equation by $ct^4$. The resulting polynomial
+is integral in the parameter $t$ at zero, and its value there is
+$z^4-1$. The local implicit function theorem at its four distinct
+rational roots gives the four required points as $t$ tends to zero.
+Simple roots persist on an open neighborhood of this line.
+
+If conjugation fixes a letter, the plane obtained by moving that
+letter and its conic descend to the reals. Take a secant through two
+distinct nearby real points of the conic in the smooth configuration
+open. It has exactly two double intersections. Prescribe a
+displacement of the line at each intersection for which the
+derivative of $F$ has sign opposite to the quadratic coefficient
+of the restriction there. Smoothness allows each choice. These two
+displacements can be made independently: the two representative
+vectors form a basis of the vector plane defining the line, and a
+first-order motion is a map from that plane to its quotient in the
+ambient vector space. With motion parameter $t^2$ and line-coordinate
+increments $tz$, the two limiting quadratics each have two distinct
+real roots. All four nearby intersections stay in the specified
+neighborhood. A fixed branch letter splits the genus-zero base,
+and the local choice of double cover is retained by choosing its
+real square class.
+
+It remains to treat conjugation $(12)(34)(56)$. Use the two real
+lines for $12$ and $34$. On the first take a general real point $b$
+obtained by letting the conjugate pair $1,2$ coalesce at a real
+point of a split line while $3,4$ and $5,6$ are distinct conjugate
+pairs. On the second do this with $3,4$ to give $b'$. The limiting
+points are general on their respective lines: with $6$ at infinity
+the nonzero entries of the first are
+\[
+ (d_{13},d_{14},d_{15})=(a,b_0,-a-b_0),\qquad
+ d_{2j}=-d_{1j}\quad(3\le j\le5),
+\]
+and their ratio varies with the cross ratio of the remaining four.
+The same computation after relabelling gives the second line.
+In particular take all three displayed entries and their counterparts
+on the other line nonzero.
+
+All nearby real configurations in the smooth configuration open
+have split base. To see this at the first point, take $6$ at
+infinity in a complex coordinate. Then
+\[
+ \frac{d_{13}}{d_{14}}
+ =-\frac{[13][24]}{[14][23]}\frac{[45]}{[35]},
+ \qquad
+ \left(\frac{[12][34]}{[14][23]}\right)^2
+ =\frac{d_{12}d_{34}}{d_{14}d_{23}}\longrightarrow0 .
+\]
+The bracket relation shows that the first fraction on the right
+of the first equality tends to one. Thus the cross ratio
+$[35][46]/([36][45])$ tends to its value for the prescribed two
+conjugate pairs on the split line. This value is positive.
+A real marked configuration has a unique antiholomorphic
+identification carrying the six labels into their conjugates,
+and its square fixes all six points. Such an involution on the
+complex line has one of the forms $z\mapsto\bar z$ and
+$z\mapsto-1/\bar z$: the square of a conjugate-linear lift is a
+nonzero real scalar, and after rescaling to $1$ or $-1$, either
+take a real basis or take the basis $v,Jv$ for the lift $J$.
+For the second form the cross ratio of $z,-1/\bar z,w,-1/\bar w$
+in the indicated order is $-|z-w|^2/|1+\bar zw|^2<0$.
+This excludes it. The same calculation with $12$ and $34$
+interchanged proves the assertion at $b'$. A real sextic with the
+resulting real branch divisor gives the desired double cover.
+
+For the secant through $b,b'$ the four-by-four determinant in
+Lemma~\ref{lem:paired-odd-quartic} is the square of the determinant
+of the cross block
+\[
+ s\begin{pmatrix}a&b_0\\-a&-b_0\end{pmatrix}
+ +t\begin{pmatrix}c&-c\\d&-d\end{pmatrix}.
+\]
+The latter determinant is $-st(a+b_0)(c+d)$, so the two
+intersections have multiplicity exactly two. At a general point
+of either singular line the quadratic part in the three normal
+directions is nondegenerate. Indeed permute the pair to $i6$
+and use the four-dimensional quotient basis starting with $v_i$.
+At a general point the complementary symmetric ternary block $B$
+is invertible: the four remaining rows form a zero-row-sum
+matrix with off-diagonal entries $a,b_0,-a-b_0$ on the three
+opposite-edge pairs, with nonzero eigenvalues
+$2a,2b_0,-2(a+b_0)$. The three entries $u$ in the rest of
+the first row are independent normal coordinates, since the
+zero first row cuts out the line. The quadratic part is
+$-\det(B)\,u^tB^{-1}u$. Nondegeneracy descends to the real form.
+The real quadratic form is indefinite, since smooth real points
+approach the line by the actual pair collision above. A definite
+normal form would, by a uniform quadratic bound and the cubic
+Taylor remainder along the line, exclude them.
+
+At each end the secant direction has nonzero quadratic value.
+Take a normal displacement orthogonal to it with the opposite
+sign. Prescribe these two displacements independently as before.
+With line motion parameter $t$ and local increments $tz$, division
+by $t^2$ gives at each end a quadratic with two distinct real
+roots. A further sufficiently small general real perturbation
+keeps all four roots real and moves them into the configuration
+open. Indeed the excluded locus has dimension at most two in
+the projective four-space and so a general line misses it.
+The split-base calculation applies to all four roots.
+\end{proof}

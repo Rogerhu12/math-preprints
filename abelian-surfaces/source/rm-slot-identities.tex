@@ -1,0 +1,133 @@
+\subsection{Specialization to the scalar fibre and the labelled Sen polynomials}
+\label{rsi:section}
+
+Use the original unshifted positive window of
+Proposition~\ref{rwr:window}, with its fixed multiplier, the
+sixteen-word standard basis and the positive slots of
+Theorem~\ref{irm:graph}. Work at a retained factor above the
+original point. At each positive slot keep the based Frobenius
+and the based generator of the two-primary tame quotient. Use
+the ordering-independent graph of
+Proposition~\ref{prop:odd-rm-marked-taylor}. In the arithmetic
+presentation use the dual representation and the inverse
+generators as in Lemma~\ref{dbc:conventions}. At the original
+point the auxiliary Frobenius has four distinct roots, and its
+tame inertia is trivial. These statements concern the auxiliary
+places, even when the surface has bad reduction at an old place.
+
+\begin{lemma}\label{rsi:slots}
+On every reduced branch of the completed scalar-weight fibre at
+the retained factor the spin representation factors through \(\Gamma^*\) of
+Lemma~\ref{lem:asmp-block-relative-tangent}. Its matrices
+at every positive slot satisfy
+\[
+  T=a+b\Phi+z_1 U+z_2\Phi U,\qquad U=\Phi+\Phi^{-1}.
+\]
+Here \(z_1,z_2\) are the two coordinates of that slot in the
+positive graph, with their given ordering. All word matrices
+have bounded image in each finite-dimensional coefficient jet
+of the branch. At every fixed old finite place the action of
+the ultraproduct of its based local groups factors through the
+ordinary local ultralimit, continuously at every jet. The same
+statement holds at the real places. At each dyadic label the
+Sen polynomial after the common twist is removed is
+\(X^2(X+1)^2\). On any stable splitting extending the two
+original planes it is \(X(X+1)\) on each plane.
+In particular all these conclusions hold after restriction to
+any reduced branch of the scalar fibre on which the adjoint
+matrices fail to span their full matrix algebra. This includes
+branches disjoint from the full-span locus.
+\end{lemma}
+
+The spin identity passes through quotient and completion.
+The labelled Sen polynomial is determined coefficient by
+coefficient on the original window. Its two relatively prime
+factors then specify the multiplicities on the planes. The
+old local actions can be checked on finite quotients of one
+compact matrix group.
+
+\begin{proof}
+Apply Proposition~\ref{rwt:words} before fixing the scalar
+weight. Its polynomial identity for \(T\) passes to every
+quotient and completion because all six matrices
+\(I,\Phi,U,\Phi U,T,\Phi^{-1}\) are defined over the finite
+algebra and \(\Phi\) is invertible. At the centre \(T=I\),
+and \(I,\Phi,U,\Phi U\) are linearly independent. In fact,
+multiplication by \(\Phi\) changes this list to
+\(\Phi,\Phi^2,\Phi^2+I,\Phi^3+\Phi\), a basis of the same
+space as \(I,\Phi,\Phi^2,\Phi^3\). The latter are independent
+since \(\Phi\) has four distinct eigenvalues. A nonzero
+minor at the centre is a unit in the completed local ring.
+Thus the two effective coordinates on each branch are still
+the specified \(z_1,z_2\), even on a branch where additional
+relations hold between them.
+
+By Proposition~\ref{rwt:words} all the word matrices belong
+to a representation of \(\Gamma^*\), with the asserted tame
+identity before completion. Its definition uses the original
+residual quotient, including the permutation of the two planes.
+The same quotient suffices for the common cyclotomic twist:
+at stage \(i\) the cyclotomic character is unramified outside
+the dyadic places and its image is contained in the pro-two
+group \(\mathbf Z_2^\times\). It therefore factors through
+\(\Gamma_i\). On the ultraproduct take the limit in that
+compact group. This gives value one on the moving inertia
+and on its Frobenius, since the auxiliary norms tend to one
+two-adically. The interchange character already factors through
+the fixed finite quotient. Thus both characters survive with
+their prescribed values on the quotient used in
+Proposition~\ref{prop:asmp-split-trace-dimension}.
+
+Consider next the labelled Sen polynomial on a split branch.
+On the reduced finite reading algebra, the coefficients of
+the degree-four polynomial of the single-slot arithmetic
+Sen matrix are analytic after geometric scalar extension.
+At every deep grid weight Proposition~\ref{dho:period}, with
+the original \(D_4\)-only old identification in the proof of
+Proposition~\ref{rwr:window}, gives the specified four
+labelled weights at every finite-extension character on a
+Taylor ball about zero. These characters determine the
+finite image, also after geometric scalar extension by
+the matrix-entry argument in Propositions~\ref{dom:reduced}
+and~\ref{rwr:window}.
+Thus the coefficients agree throughout with those of
+\(\prod_j(X-h_{\tau,j})\). On the scalar section after removal
+of the common twist this is \(X^2(X+1)^2\). On each locally
+split pair of planes the relatively prime factors \(X\) and
+\(X+1\) give complementary generalized weight projectors.
+Their ranks on a plane are locally constant and are one
+at the central representation for both weights. Thus each
+plane has polynomial \(X(X+1)\) on the reduced defect germ,
+including components nowhere meeting the full adjoint locus.
+
+To spell out the continuity assertion on the moving local
+groups, fix any old nonarchimedean place \(v\), with its
+based decomposition embedding, and put \(H=G_{F_v}\).
+The field \(F_v\) is a finite extension of \(\mathbf Q_p\)
+for the rational prime \(p\) below \(v\). Thus \(H\) has
+\([F_v:\mathbf Q_p]+2\) topological generators by Jarden--Shusterman,
+\emph{The absolute Galois group of a \(p\)-adic field},
+\href{https://www.tau.ac.il/~jarden/Articles/paper121.pdf}
+{Theorem~2.1}. For every \(m\) its subgroup \(H^m\) is open
+and each of its elements is a product of a bounded number
+of \(m\)-th powers, by Nikolov--Segal, \emph{Powers in finite
+groups}, \href{https://arxiv.org/abs/0909.4639}{Corollaries~1--2}.
+In any finite quotient of the compact matrix closure in
+Proposition~\ref{rwt:words} of exponent \(m\), let \(h=\lim_{\mathcal U}h_n\)
+for a sequence of based elements of \(H\). Then
+\(h_nh^{-1}\in H^m\) on a filter-large set. Express these
+elements as products of the bounded number of powers,
+padding with identities. Their ultraproduct has trivial
+image in the finite quotient. The induced homomorphism
+from \(H\) to that quotient kills the open \(H^m\), hence
+is continuous. Taking all finite quotients proves the
+continuous descent at \(v\) on the smaller analytic window.
+At a real place the source has order two and every sequence
+is its own constant ultralimit on a filter-large set.
+Passing to a branch and to a finite jet preserves these
+statements: the images of the compact word set under the
+continuous coefficient maps are compact and in particular
+bounded. A point with a finite residue extension uses the
+same argument after that extension. This gives the local
+and bounded word hypotheses on each actual defect branch.
+\end{proof}

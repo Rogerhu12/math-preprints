@@ -1,0 +1,140 @@
+\section{Cyclotomic evaluation on a varying coefficient diagram}
+\label{dce:section}
+
+This calculation applies also to double thickenings away
+from classical weights. It distinguishes the action on the
+period scalars from the action on a finite linear representation.
+Let $K/\mathbf Q_2$ be finite, $G=G_K$, $C=\mathbf C_2$, and
+$\mathcal U$ a nonprincipal ultrafilter on the positive integers.
+Let $G_*$ be the ultrapower and $r:G_*\to G$ the ultralimit.
+This homomorphism exists by compactness and continuity of
+multiplication. Let $C_*$ be the ring of bounded sequences in
+$C$ modulo those whose norms tend to zero along $\mathcal U$.
+It is a field: if the ultralimit of the absolute values is
+positive, take inverses on a large set where they are bounded
+away from zero and use zero elsewhere. The same ultralimit
+defines its absolute value. Use the coordinate action of $G_*$
+on $C_*$.
+
+\begin{lemma}\label{dce:kernel}
+The fixed field of $\ker r$ on $C_*$ is the diagonal $C$.
+\end{lemma}
+\begin{proof}
+A fixed element of $C$ has continuous orbit map and so gives
+an invariant. For the converse choose decreasing open normal
+subgroups $G_j$ forming a neighbourhood basis at one, with
+fixed fields $K_j$. Such a sequence can be obtained by taking
+the kernels on finite sets of algebraic elements that form
+a countable dense subset of $C$. Indeed roots of monic
+polynomials over $\mathbf Q$ are dense there: approximate
+the coefficients of a monic polynomial over $\mathbf Q_2$
+vanishing at a given algebraic point, and the product of the
+distances to the new roots tends to zero. Include conjugates
+to obtain normal subgroups. The resulting closed subgroups
+intersect in the identity, hence are cofinal by compactness.
+
+Represent an invariant by $(x_n)$. For every $\eta>0$ there
+is $j$ such that
+\[
+ \left\{ n:\sup_{g\in G_j}|g x_n-x_n|<\eta\right\}
+                         \in\mathcal U .
+\]
+Otherwise the complementary large sets are decreasing in
+$j$. For each $n$ take the largest $j\le n$ for which $n$
+belongs to that complement, and choose an element there
+moving $x_n$ by at least $\eta/2$, using the identity if
+no index qualifies. The indices tend to infinity along
+$\mathcal U$, so these elements define a member of $\ker r$.
+The lower bound contradicts invariance.
+
+On the indicated large set apply
+\href{https://doi.org/10.5802/aif.2548}{Le Borgne,
+\emph{Optimisation du th\'eor\`eme d'Ax--Sen--Tate},
+Th\'eor\`eme~1.7} with ground $K_j$, a finite extension
+of $\mathbf Q_2$, valuation $v(2)=1$ and
+$A=-\log_2\eta$. Its hypothesis holds for every element
+of the absolute group of $K_j$. The $m=0$ estimate gives
+$y_n\in K_j$ with $|x_n-y_n|\le2\eta$, uniformly in the
+field. Extend the sequence by zero. It is bounded in this
+one locally compact field and has an ultralimit in $K_j$.
+Thus the given class is within $2\eta$ of the diagonal
+$C$. This diagonal is closed by completeness. Letting
+$\eta$ tend to zero proves the lemma.
+\end{proof}
+
+\begin{proposition}\label{dce:derivative}
+Let $M$ be a continuous finite-dimensional linear representation
+over a finite coefficient field contained in $K$, and take the
+action on $C_*\otimes M$ by the coordinate action on scalars
+and through $r$ on $M$. Write $\chi$ for the cyclotomic
+character. Suppose, on the ultrapower of an open subgroup,
+\[
+       g_*v=f\big(\chi(r(g_*))\big)
+\]
+for a locally analytic orbit function $f$ with values in
+$C_*\otimes M$. Then $v$ belongs to $C\otimes M$ and
+\[
+                 \left.\frac{df}{d\log\chi}\right|_1=S_M v
+\]
+for the actual arithmetic Sen operator. This holds also for
+the full underlying vector space of a finite Artin coefficient
+representation.
+\end{proposition}
+\begin{proof}
+Replace $K$ by the fixed field of the open subgroup, which
+does not change the derivative on a sufficiently small
+cyclotomic subgroup. Every member of $\ker r$ is represented
+there, since the open subgroup is a neighbourhood of the
+identity. Evaluation at one gives $f(1)=v$, so the kernel
+fixes $v$. In a coefficient basis Lemma~\ref{dce:kernel}
+applies to each entry. Constant elements of $G$ then show
+that $v$ is fixed by $H=\ker\chi$ and all the orbit values
+belong to $C\otimes M$. Analyticity descends to this closed
+space: in a coordinate at one the constant term is the
+value, and after subtracting each Taylor polynomial and
+dividing by the next power, its limiting value is the next
+coefficient, still in the closed space.
+
+For $K_\infty=K(\mu_{2^\infty})$ the group
+$\Gamma=G/H$ has dimension one and infinite inertia since
+the cyclotomic extensions of $\mathbf Q_2$ are totally
+ramified with unbounded degree and $K$ is finite.
+The space $(C\otimes M)^H$ is a finite-dimensional
+semilinear representation over $\widehat K_\infty$ by
+\cite[Theorem~1.1 and Remark~1.2(i)]{ctBC}
+(numbering of \href{https://arxiv.org/abs/1405.5430}{the preprint}).
+If necessary apply the result to two copies and take the
+first direct summand. By \cite[Theorems~1.3, 1.6 and
+Remark~1.4(i)]{ctBC} its locally analytic vectors are the
+finite vectors and the infinitesimal generator on them
+is $S_M$. The two parameters $\chi-1$ and $\log\chi$ have
+the same first derivative at one. Scalar multiplication by
+an Artin coefficient commutes with the orbit maps and their
+derivatives, which proves the last assertion.
+\end{proof}
+
+\begin{corollary}\label{dce:comparison}
+At each double order use the generalized zero part of
+Proposition~\ref{prop:scalar-two-geometric-face}. Suppose
+evaluation of its orbit functions spans the corresponding
+arithmetic column after extension to $C_*$, intertwines the
+labelled endomorphisms, and is equivariant in the orbit
+formula of Proposition~\ref{dce:derivative} with the derivative
+passing to evaluation. Assume the commuting labelled quartics
+and the arithmetic polynomial of
+Proposition~\ref{dfd:recover}. Then the analytic operators of
+that proposition induce precisely the given labelled operators
+on the arithmetic jets.
+\end{corollary}
+\begin{proof}
+Right translation of a function by $\gamma$, followed by
+evaluation at one, gives $f(\gamma)$. Hence its derivative
+evaluates to $+S_M v$ by Proposition~\ref{dce:derivative}.
+The geometric sum commutes with the derivative before
+evaluation. By the spanning assertion this commutation holds
+on the arithmetic space, and the power identity (3) in
+Proposition~\ref{prop:scalar-two-geometric-face} holds there
+as well. At Taylor order $b$ the exponent is $b$, independent
+of the weight order. These are the remaining two assumptions
+of Proposition~\ref{dfd:recover}, with $C'=C_*$.
+\end{proof}

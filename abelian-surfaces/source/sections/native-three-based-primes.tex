@@ -1,0 +1,219 @@
+\subsection{One set of matrix bases for all conjugate representations}
+\label{sec:native-three-based-primes}
+
+To express a matrix action integrally one needs actual Frobenius
+matrices in a common frame. Separate conjugacy classes, even with
+all their characteristic polynomials, do not specify such a basis.
+The following calculation permits arbitrary relations among the
+conjugate residual fields.
+
+\begin{lemma}\label{lem:native-projective-automorphism}
+Every automorphism of $P=\Sp_4(\mathbf F_3)/\{\pm I\}$ is induced
+by a linear symplectic similitude on $W=\mathbf F_3^4$.
+\end{lemma}
+
+Projective transvections of rank one are distinguished from the
+other order-three elements by their conjugacy-class sizes.
+Commutation of their cyclic groups recovers perpendicularity of
+projective points and hence incidence of lines. Over the prime
+field the resulting collineation is linear and preserves the
+symplectic form up to scalar.
+
+\begin{proof}
+First recognize the projective transvections inside the abstract
+group. An element of order three in $P$ has a unique lift $u$ of
+order three in $\Sp(W)$, changing the sign if needed. Put
+$N=u-I$; then $N^3=0$. With the adjoint taken for the alternating
+form, $u^*=u^{-1}$ implies that $X=N-N^2/2$ has $X^*=-X$ and
+$X^2=N^2$. If $N^2\ne0$, the Jordan form has a block of size
+three and one of size one. Thus $X^2$ has rank one. But
+$\langle x,X^2 y\rangle$ is alternating since $X^2$ is
+self-adjoint, so its rank is even. Hence $N^2=0$ and $N$ is
+skew-adjoint. Its image is isotropic, of dimension one or two.
+
+In rank one the kernel is the perpendicular to the image and
+$u$ is a transvection. There are two nontrivial transvections
+for each of the forty directions, so its projective conjugacy
+class has size at most eighty. In rank two the kernel and image
+are the same Lagrangian. In a symplectic basis adapted to it,
+$N$ has a single upper right block, an invertible symmetric
+matrix $B$. The centralizer in $\Sp(W)$ is in the stabilizer of
+the Lagrangian, whose unipotent radical consists of the $3^3$
+symmetric translations. Its Levi projection satisfies $ABA^t=B$.
+This binary orthogonal group has order at most eight: diagonalize
+its form, choose the image of a vector of prescribed nonzero
+norm in at most four ways, and the image of its orthogonal partner
+in at most two. For the count, in a diagonal form over $\mathbf F_3$
+each nonzero square is one; with coefficients equal a prescribed
+nonzero norm uses either one or two nonzero coordinates, and with
+coefficients opposite it uses exactly one specified coordinate.
+The projective centralizer lifts to the linear centralizer by
+uniqueness of the order-three lift. Since
+$|\Sp(W)|=(3^4-1)3^3(3^2-1)3=51840$ by counting symplectic
+bases, the conjugacy class has size at least $51840/(27\cdot8)=240$.
+This distinguishes the two ranks intrinsically.
+
+An automorphism therefore permutes the forty cyclic groups of
+transvections indexed by the points of $\mathbf P(W)$. Two such
+groups commute exactly for perpendicular directions. Indeed
+conjugation transports the direction by the linear transformation,
+and a transvection fixes a different projective point exactly
+when that point is in its perpendicular plane. The permutation
+preserves projective lines, because the projectivization of the
+span of two vectors is obtained by taking the common perpendicular
+twice. It also preserves projective spans by iterating joins.
+
+Here is a coordinate proof of linearity in this prime field.
+Compose with a projectivity so that the four coordinate points are
+fixed, using preservation of independence. A diagonal rescaling
+then fixes $[e_1+e_j]$ for $j=2,3,4$. Each line has four points,
+so $[e_1-e_j]$ is fixed too. For $i,j>1$ distinct, intersect the
+line joining $[e_1+e_i]$ to $[e_1\mp e_j]$ with the line
+joining $[e_i]$ to $[e_j]$. This fixes $[e_i\pm e_j]$.
+Every point with at least three nonzero coordinates is the
+intersection of the two lines obtained by omitting one of two
+different nonzero coordinates and joining the truncated point
+to that coordinate point. These lines are distinct because a
+third nonzero coordinate remains. Induction on the support size
+fixes all points. Undoing the projectivity and rescaling gives
+a linear map $C$. The form pulled back by $C$ has the same
+perpendicular hyperplanes as the original form. For each nonzero
+$x$ the two associated linear functionals are proportional, and
+evaluating their sum for independent $x,y$ shows their factors
+of proportionality coincide. Thus $C$ is a similitude.
+Finally the action of $P$ on the forty points is faithful, and
+the permutation induced by an automorphism transports the action
+of $g$ to that of its image. Conjugation by $C$ therefore realizes
+the given automorphism of $P$.
+\end{proof}
+
+\begin{proposition}\label{prop:native-based-matrices}
+Let $F,L,\bar r$ be as in
+Theorem~\ref{thm:native-three-middle-concentration}. Fix a lift
+of each embedding of $F$ into $L$ to the rational Galois group.
+Write $\bar r_\sigma$ for the resulting conjugate representations
+of $G_L$, so $\bar r_\sigma(g)=\bar r(\widetilde\sigma^{-1}g\widetilde\sigma)$
+for the chosen lift $\widetilde\sigma$. There is an integer
+$c\ge1$ such that outside every finite set there are sixteen
+distinct rational primes $q_j$ split completely in $L$, with
+$v_3(q_j-1)=c$, and \emph{based} geometric Frobenius lifts
+$g_j\in G_L$ at these primes such that
+\[
+    \bigl(\bar r_\sigma(g_j)\bigr)_{1\le j\le16}
+      \quad\text{is a basis of }M_4(\mathbf F_3)
+      \quad\text{for every }\sigma.
+\]
+One can additionally impose the following finitely many conditions.
+For each member $a$ of a finite list suppose given continuous
+three-adic representations $r_{a,\sigma}:G_L\to\GSp_4(E_a)$
+over finite extensions $E_a$ of $\mathbf Q_3$. Suppose the
+identity component of the algebraic monodromy of each tuple
+$(r_{a,\sigma})_\sigma$ contains the product of the symplectic
+groups of its factors. Then each $\bigotimes_\sigma r_{a,\sigma}(g_j)$
+may be required to have pairwise distinct eigenvalues. The integer
+$c$ is independent of this finite list.
+\end{proposition}
+
+Symplectic transvections span the full residual matrix algebra,
+and the diagonal simple factors allow one set of sixteen words to
+give matrix bases on all conjugates. The cyclotomic and
+characteristic-zero conditions are imposed within the remaining
+open cosets. Based Chebotarev representatives preserve these
+simultaneous matrix values.
+
+\begin{proof}
+The linear span of the symplectic group on $W$ is the full matrix
+algebra. It is a subalgebra containing, by subtracting the identity
+from transvections, every map $x\mapsto\langle x,u\rangle u$.
+Products give $x\mapsto\langle x,u\rangle v$ up to a nonzero
+scalar for $\langle u,v\rangle\ne0$. For nonzero perpendicular
+$u,v$ insert an intermediate direction pairing nontrivially with
+both; two proper hyperplanes cannot exhaust $W$. These rank-one
+maps span the full algebra. Select a basis $b_1,\ldots,b_{16}$
+from the group.
+
+On $[G_L,G_L]$ the joint projective image is the product of
+diagonal simple blocks proved in
+Theorem~\ref{thm:native-three-middle-concentration}. Identify one
+coordinate in each block with $P$. For each $j$ prescribe the class
+of $b_j$ in that coordinate of every block. By
+Lemma~\ref{lem:native-projective-automorphism} there are fixed
+similitudes $C_\sigma$ and elements $s_j\in[G_L,G_L]$ with
+\[
+ \bar r_\sigma(s_j)=\pm C_\sigma b_j C_\sigma^{-1}.
+\]
+The signs may vary with both indices. This does not affect linear
+independence. All $s_j$ have cyclotomic character one.
+
+Let $M$ be the normal compositum over $\mathbf Q$ of $L$, the
+residual fields of the conjugates and $\mathbf Q(\mu_3)$.
+The image of $G_M$ under the three-adic cyclotomic character is
+open in $1+3\mathbf Z_3$, since $M$ is finite. The logarithm
+identifies it with $3^c\mathbf Z_3$ for some $c\ge1$. Choose
+$u\in G_M$ with cyclotomic character $1+3^c$. In the finite
+quotient for $M(\mu_{3^{c+1}})$ prescribe the image of $s_ju$.
+This retains all the residual matrices and the exact cyclotomic
+depth. The formula for geometric Frobenius uses $q_j^{-1}$,
+which has the same difference valuation from one as $q_j$.
+
+For a fixed $j$, consider the joint algebraic image of the finite
+list of characteristic-zero tuples, over an algebraic closure.
+The Zariski closure of the image of an open subgroup of $G_L$
+contains the identity component: finitely many cosets cover the
+full image and the closed subgroup therefore has finite index.
+The closure of the projection of this component onto each tuple
+contains the identity component of that tuple: finitely many
+translates of the closed subgroup cover the full projected
+closure. Such a subgroup is open as well as closed, since its
+complement is a finite union of closed cosets. On a
+translate of the product of symplectic groups in a tuple, the
+tensor discriminant is not identically zero. Indeed over the
+algebraic closure each similitude is a scalar times a symplectic
+matrix, so this translate contains a central translate of the
+product of diagonal tori. There the $4^{[F:\mathbf Q]}$ tensor
+weights are distinct Laurent monomials, one of the four distinct
+weights chosen independently in each factor. Their pairwise
+equalities exclude only finitely many proper closed subsets of
+the torus. Thus each required discriminant is nonzero on a
+nonempty open in the prescribed translate of the joint identity
+component. In an algebraic group the product of two irreducible
+components through the identity has irreducible closure containing
+both, since a product of irreducible varieties over an algebraically
+closed field is irreducible. Thus there is just one such component.
+Translating this argument to any point gives disjoint irreducible
+components, which are open since there are finitely many. The
+connected identity component is therefore irreducible, so the
+finite intersection is nonempty. The image of the prescribed Galois
+coset is dense in its closure, which contains this translate.
+The nonvanishing conditions are open also for the three-adic
+topology. Consequently a further finite quotient suffices to
+impose all of them at once.
+
+Take the normal core in $G_{\mathbf Q}$ of the resulting open
+subgroup, which is still open since the index is finite. Apply
+\cite[Theorem~8.31]{MilneANT} over $\mathbf Q$ to that finite
+normal quotient. At a prime in the prescribed conjugacy class,
+choose a place above it realizing the specified representative:
+conjugating a place conjugates its Frobenius. Exclude all earlier
+primes at each step. The resulting lifts have the stated basis,
+valuation and splitting properties and meet all the extra tests.
+\end{proof}
+
+\begin{corollary}\label{cor:native-matrix-units}
+Let $T$ be a commutative local ring with residue field extending
+$\mathbf F_3$, and let $B_{\sigma j}\in M_4(T)$ lift the based
+residual matrices in Proposition~\ref{prop:native-based-matrices}.
+Each matrix unit has a unique expression as a $T$-linear combination
+of the sixteen $B_{\sigma j}$ in its factor. These expressions commute
+with local base change.
+\end{corollary}
+\begin{proof}
+The matrix $G_{ij}=\tr(B_{\sigma i}B_{\sigma j})$ is invertible:
+its reduction is the Gram matrix of a basis for the perfect trace
+pairing, which pairs each matrix unit with its transpose. The
+coordinate matrix of the sixteen lifts also has unit determinant
+by reduction. Multiplying $(\tr(B_{\sigma i}e_{ab}))_i$ by
+$G^{-1}$ gives the coefficient column for $e_{ab}$. Inversion
+of a unit determinant commutes with every base change in the
+statement. No tensor discriminant is inverted in this formula.
+\end{proof}

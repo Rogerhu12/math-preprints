@@ -1,0 +1,141 @@
+\begin{proposition}[The split-prime relation on completed cohomology]
+\label{prop:native-scalar-jacquet-tensor}
+Let $D/F$ be a donor of Proposition~\ref{gd:geometric-seed}, put
+$d=[F:\mathbf Q]$ and let $V=V^{3d}_{\mathfrak m}$ be the original
+dyadic completed cohomology with constant coefficients at the
+residual system of $D$. Enlarge the finite coefficient field $E$
+to contain the characters under consideration. At every odd good
+place prescribe the spherical character $\psi_D$ of
+Corollary~\ref{ors:target}. Write
+\[
+ s=H^1_{\mathrm{\acute et}}(D_{\bar F},E)\otimes\varepsilon^{-2},
+ \qquad W_D=\bigotimes_{\sigma\in\operatorname{Gal}(F/\mathbf Q)}
+                        s^\sigma .
+\]
+Every nonzero continuous finite-dimensional $G_F$-representation
+which is a subquotient of $V$ by $G_F$- and good-Hecke-stable
+subspaces, and on which the good operators act by $\psi_D$, is
+$W_D$-isotypic. In particular the exact simultaneous eigenspace
+in the Jacquet primary of Corollary~\ref{ors:target} has dimension
+a positive multiple of $4^d$. This conclusion also holds before
+specifying any finite central labels on a finite-dimensional
+subquotient with this same good character.
+\end{proposition}
+
+The finite-level comparison gives polynomial identities for the
+Galois and Hecke actions. Keeping track of the scalar
+denominators allows these identities to pass to the completed
+representation and then to the chosen subquotient.
+
+\begin{proof}
+At a neat finite level $K=K^2U$ of this tower write
+$M_K^i=H^i(X_{K,\overline{\mathbf Q}},\mathcal O)_{\mathfrak m}$.
+These modules are finite over $\mathcal O$ by comparison with
+the finite Borel--Serre complex. Localization can equivalently
+be taken by the idempotent of the residual primary in the
+finite $\mathcal O$-algebra image on these groups and their
+coefficient reductions: the local factors lift uniquely over
+the complete discrete valuation ring. The coefficient sequence
+gives an injection $M_K^i/\varpi\hookrightarrow
+H^i(X_{K,\overline{\mathbf Q}},k)_{\mathfrak m}$ and cokernel
+$M_K^{i+1}[\varpi]$. By Theorem~\ref{ofc:concentration} and
+Nakayama, only $M_K^{3d}$ can be nonzero. The same sequence in
+degree $3d-1$ shows that $M_K^{3d}$ is torsion-free. At every
+precision $m$ its reduction is therefore the whole localized
+cohomology in degree $3d$ with $\mathcal O/\varpi^m$ coefficients.
+Consequently, if $M=\varinjlim_U M_{K^2U}^{3d}$, the lattice
+defining $V$ is $\varprojlim_m M/\varpi^m M$. Indeed filtered
+colimits commute with coefficient quotients, and a cofinal system
+of sufficiently small $U$ suffices. The image of $M$ in this
+limit is dense: its image at each fixed precision is all of
+$M/\varpi^m M$. Thus the images of the classical constant
+coefficient spaces are Banach dense after inverting $\varpi$.
+
+Fix a good rational prime $q$ completely split in $F$, away from
+the fixed tame level and from $2$, and choose a geometric
+Frobenius lift $g_q$ at a specified prime above $q$. Over the
+rational spherical algebra at $q$ let $p_w(X)$ be the monic
+partial Hecke quartic for $w\mid q$ in the normalization of
+Section~\ref{ct:section}. The coefficients can also be considered
+after the same finite extension adjoining $q^{1/2}$ on both
+sides. In the tensor product over this Hecke algebra of the
+monogenic algebras defined by the $p_w$, form the characteristic
+polynomial $P_q(X)$ of multiplication by $\prod_{w\mid q}X_w$.
+It is monic of degree $4^d$, since each factor has its monomial
+basis of length four. This construction is polynomial in the
+quartic coefficients and commutes with specialization.
+
+At a suitable finite level the PEL datum has $B=F$,
+the identity involution, the symplectic space $F^4$, and
+self-dual hyperspecial lattice at all $w\mid q$. Its center
+field splits at $q$, and the trivial coefficient has center
+exponent zero. Thus \cite[A3.12, A5.3--A5.5 and A5.11]{ctNek}
+give commuting endomorphisms annihilated by $p_w$, commuting
+with the spherical coefficients, with product $g_q$. Evaluating
+Cayley--Hamilton for the multiplication just described on $1$
+gives $P_q(g_q)=0$ on the full finite-level rational cohomology.
+For an initially specified level, A3.10 of the same reference
+allows an auxiliary suitable sublevel without changing the
+hyperspecial level at $q$. Rational pullback is injective by
+finite trace and equivariant for $g_q$ and the spherical
+operators at $q$. The total polynomial identity therefore holds
+at the initial level. Each of its terms is bounded on the
+completed representation: the finitely many fixed good Hecke
+correspondences act integrally up to their fixed scalar
+normalizations and $g_q$ preserves the completed lattice.
+The density just proved gives $P_q(g_q)=0$ on $V$.
+
+On a subquotient $U_0$ as in the statement the quartic at
+$w$ becomes $\det(X-s(\operatorname{Fr}_w))$, by the
+calculation of the inverse Siegel cocharacter in
+Theorem~\ref{ct:isotypy} and the values of
+Corollary~\ref{ors:target}. In the given normalization this is
+$q^8\det(q^{-2}X-\rho_{D,2}(\operatorname{Fr}_w))$.
+The polynomial $P_q$ specializes to
+$\det(X-W_D(g_q))$: triangularizing the companion matrices
+gives the products of their roots with multiplicities.
+Hence the characteristic polynomial of $W_D(g_q)$ annihilates
+the actual action of $g_q$ on $U_0$. This holds for all choices
+of the prime over $q$. Given a finite quotient of $G_F$, pass to
+the finite normal closure over $\mathbf Q$ of its fixed field.
+Lift a requested element to an element acting trivially on $F$.
+Chebotarev, with the prime above the resulting rational prime
+chosen to realize the specified representative, produces a
+split $q$ outside the finite exclusions in the desired open
+set. Continuity on $U_0$ now gives the same annihilation relation
+on all of $G_F$.
+
+By Proposition~\ref{gd:monodromy} the derived algebra of the
+joint analytic image contains the independent symplectic factors.
+The scalar twist in $s$ leaves the projective action unchanged:
+the multiplier of the untwisted system is $\varepsilon^{-1}$,
+so this twist multiplies each standard matrix by the square of
+its common multiplier. This operation is the identity on the
+derived group. The external tensor is thus irreducible and
+minuscule for its analytic Lie algebra. In
+\cite[Proposition~3.10(3)]{ctNek} take a single comparison
+representation $W_D$, exponent $a=1$, and group and open subgroup
+both equal to $G_F$. The preceding annihilation is condition
+$(\mathrm C')$. The conclusion is semisimplicity and isotypy
+over $\overline{\mathbf Q}_2$. It descends to $E$ by evaluation
+of $W_D\otimes_E\operatorname{Hom}_{G_F}(W_D,U_0)$: the Hom
+space is the common kernel of linear maps on a finite-dimensional
+space, thus a finite intersection of kernels, commuting with
+extension of scalars. Evaluation becomes an isomorphism after
+scalar extension and is already an isomorphism.
+
+Finally let $J$ be the finite primary from
+Corollary~\ref{ors:target}. Its simultaneous exact eigenspace
+is nonzero, since the maximal ideal of the joint local Artin
+image is nilpotent and the last nonzero power applied to $J$
+is killed by that ideal. The geometric Galois action commutes
+with the full local group and the good correspondences. On a
+finite torus-stable space the finite-slope evaluation into
+$(V^{\rm la})^{N_0}$ is injective: its kernel is positive-monoid
+stable, and stability under inverses follows by finite
+dimensionality and invertibility. Finite-slope adjunction
+\cite[Proposition~3.2.4(ii)]{aoEmertonJacquet} makes the
+inclusion of this kernel zero. The finite-dimensional
+eigenspace therefore has the continuous action obtained by
+restriction from $V$ and satisfies the subquotient assertion.
+\end{proof}

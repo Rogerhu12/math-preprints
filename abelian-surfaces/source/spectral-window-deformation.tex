@@ -1,0 +1,222 @@
+\subsection{Deforming a finite spectral summand}
+
+Fix a finite extension $E$ of $\mathbf Q_2$. A compact operator on an
+orthonormalizable Banach $E$-space means a norm limit of operators of
+finite rank. A bounded complex has only finitely many nonzero terms.
+Analytic families of bounded maps below are analytic for the operator
+norm, not merely pointwise analytic on vectors.
+
+\begin{proposition}\label{prop:window-deformation}
+Let $M^\bullet$ be a bounded graded orthonormalizable Banach $E$-space.
+On a closed polydisc $X$ with rational centre $o$, let $d_x$ be an
+analytic differential and let $F_x$ be an analytic chain endomorphism.
+Suppose every $F_o^i$ is compact. Choose $a>0$ which is not the
+absolute value of any nonzero eigenvalue of any $F_o^i$. Let $N_o^i$
+be the $E$-subspace whose scalar extension is the sum of the generalized
+eigenspaces with eigenvalue of absolute value greater than $a$.
+
+There is a smaller closed polydisc $X'$ centred at $o$, an analytic
+chain idempotent $e_x$ commuting with $F_x$, and a bounded complex
+$N^\bullet=e_x(M^\bullet\widehat\otimes_E\mathcal O(X'))$ of finite
+free $\mathcal O(X')$-modules, with fibre $N_o^\bullet$ at $o$.
+No compactness assumption is required for $F_x$ away from $o$.
+Every bounded analytic chain map commuting with $F_x$ up to bounded
+analytic chain homotopy preserves this summand in the homotopy
+category. If $N_o^\bullet$ has cohomology $E^r$ in degree zero and
+zero in every other degree, $X'$ may be reduced further so that
+\[
+                 N^\bullet\simeq\mathcal O(X')^r[0].
+\]
+The idempotent and its split decomposition pull back under every
+affinoid base change to $X'$, including a nonreduced base change.
+Under the stated concentration hypothesis, the displayed homotopy
+equivalence and its cohomology calculation also pull back.
+\end{proposition}
+
+Polynomials in the central compact operator approximate its Riesz
+projector simultaneously in every cochain degree. An idempotent
+iteration extends this projector over a small polydisc, and the
+spectral gap contracts the off-diagonal parts of maps commuting
+up to homotopy. Splitting the resulting finite complex controls
+its cohomology under base change.
+
+\begin{proof}
+The Riesz decomposition in \cite[Theorem~3.3]{Buzzard06} applies to
+each term at $o$: the base algebra is the field $E$, the Banach
+module is orthonormalizable and hence has property (Pr), and the
+operator is compact. The Fredholm determinant has only finitely many
+zeros in every bounded disc. Its factor consisting of the reciprocals
+of the eigenvalues of modulus greater than $a$ is therefore a polynomial
+with constant term one and invertible leading coefficient; the
+remaining entire factor is relatively prime to it. These are precisely
+the hypotheses of that theorem. Thus
+\[
+                  M^i=N_o^i\oplus W_o^i,
+\]
+where $N_o^i$ is finite dimensional, $F_o^i$ is invertible on it,
+and every nonzero geometric eigenvalue on $W_o^i$ has modulus less
+than $a$. Denote the projection onto $N_o^i$ along $W_o^i$ by $e_o^i$.
+The finitely many decompositions are defined over $E$, since their
+selected sets of eigenvalues are stable under its absolute Galois group.
+
+Here is an explicit polynomial approximation to these projectors.
+If all the $N_o^i$ are zero, take $e_x=0$ and there is nothing to prove.
+Otherwise let $H(T)$ be the product of the minimal polynomials of the
+restrictions $F_o^i|_{N_o^i}$. In particular $H(0)\ne0$. Let $b$ be
+the least modulus of its roots. Choose $c<b$ strictly greater than
+the spectral radii of all $F_o^i|_{W_o^i}$. For $m\ge0$, let $A_m(T)$
+be the representative of degree less than $\deg H$ of $T^{-m}$ in
+$E[T]/(H)$, and set
+\[
+                         P_m(T)=T^m A_m(T).
+\]
+On every $N_o^i$ this polynomial acts as the identity. The coefficients
+of $A_m$ have absolute value at most $C b^{-m}$, for one constant
+$C$ independent of $m$. To see this, extend scalars to a finite
+splitting field of $H$ and put multiplication by $T$ on $E[T]/(H)$
+in Jordan form. On a block $\lambda+J$ its inverse $m$-th power is
+\[
+ \lambda^{-m}\sum_{j=0}^{\deg H-1}
+           (-1)^j\binom{m+j-1}{j}\lambda^{-j}J^j
+ \quad(m>0).
+\]
+The binomial coefficients are integers, and the sum has bounded
+length. Equivalence of the finitely many finite-dimensional norms
+gives the asserted uniform $C$.
+
+There is also a constant $C'$ such that
+$\|(F_o^i|_{W_o^i})^m\|\le C'c^m$ for every $i,m$. To prove this
+without identifying the spectrum of a general Banach algebra with its
+point spectrum, extend $F_o^i|_{W_o^i}$ by zero on $N_o^i$ and call the
+resulting compact endomorphism of $M^i$ $T$. Its Fredholm determinant
+$D(t)=\det(1-tT)$ is the complementary entire factor: the determinant
+is multiplicative on the two invariant summands, and a zero operator
+has Fredholm determinant one. Thus $D$ has no geometric zero on
+$|t|\le c^{-1}$. Over the chosen finite coefficient extension its
+restriction is a unit of the Tate algebra of this disc.
+Serre's Fredholm resolvent \cite[Propositions~10 and~11]{Serre62Compact}
+is the entire bounded-operator-valued series $P(t,T)$ satisfying
+$(1-tT)P(t,T)=D(t)$. Dividing by $D$ on the disc gives an analytic
+inverse whose Taylor coefficients are $T^m$, by multiplication of
+formal series at the origin. Its Gauss norm bounds
+$\|T^m\|c^{-m}$ uniformly in $m$. The bound descends to $E$
+using the orthonormalizable norm, and there are only finitely many
+degrees. Consequently
+\[
+       \|P_m(F_o^i)|_{W_o^i}\|\le C''(c/b)^m\longrightarrow0.
+\]
+The common polynomial $P_m$ therefore converges in norm in every
+degree to the Riesz projector $e_o$. Since $F_o$ commutes with $d_o$,
+so does $e_o$.
+
+Replace the norms by equivalent direct-sum norms for which
+$\|e_o\|\le1$. Fix $m$ such that
+$\|P_m(F_o)-e_o\|<1$. Continuity in the operator norm gives a
+smaller $X'$ on which $z_0=P_m(F_x)$ satisfies
+\[
+ \|z_0\|\le1,\qquad \|z_0-e_o\|<1,
+                 \qquad \|z_0^2-z_0\|<1.
+\]
+All norms here are the maximum over the finitely many degrees and
+the Banach algebra of analytic operator-valued functions on $X'$.
+Iterate the polynomial
+\[
+                         z_{n+1}=3z_n^2-2z_n^3.
+\]
+The identities
+\[
+ z_{n+1}-z_n=-(2z_n-1)(z_n^2-z_n),\qquad
+ z_{n+1}^2-z_{n+1}
+       =-(z_n^2-z_n)^2(3-2z_n)(2z_n+1)
+\]
+show that the errors are squared at each step and that
+$\|z_n\|\le1$. Thus $z_n$ converges to an analytic idempotent
+$e_x$, with $\|e_x-e_o\|<1$. It is a norm limit of polynomials
+in $F_x$, so it commutes with $F_x$ and with $d_x$. At $o$ its value
+is $e_o$: the two commuting idempotents differ by norm less than one,
+and their difference $v$ satisfies $v^3=v$, which forces $v=0$.
+The iteration uses no division by two.
+
+Define
+\[
+         u=e_xe_o+(1-e_x)(1-e_o).
+\]
+The identity $u-1=(e_x-e_o)(2e_o-1)$ gives $\|u-1\|<1$; hence
+$u$ is invertible by the convergent geometric series. Moreover
+$e_xu=ue_o$. It follows that each image of $e_x$ is isomorphic to
+$N_o^i\otimes_E\mathcal O(X')$, so is finite free. This proves the
+asserted construction at the level of complexes.
+
+The same polydisc works for every bounded analytic commutation
+homotopy. Write $z=P_m(F_x)$ and $e=e_x$, and put $N=eM$,
+$W=(1-e)M$ over $\mathcal O(X')$. Both are closed subcomplexes.
+The iteration gives $\|e-z\|<1$, and both projections have norm at
+most one. The restrictions $A=z|_N$ and $B=z|_W$ are chain maps
+with $\|A-1\|<1$ and $\|B\|<1$. Thus $A^{-1}$ is an analytic
+chain map of norm at most one.
+
+For a degree $-1$ operator $J$ write $\partial J=dJ+Jd$, using
+the differentials on its target and source. Suppose $F_xh-hF_x=
+\partial H$ for a bounded analytic chain map $h$ and a bounded
+analytic operator $H$ of degree $-1$. Write $P_m(T)=\sum_j p_jT^j$.
+Telescoping gives $zh-hz=\partial H_P$, where
+\[
+ H_P=\sum_{j\ge1} p_j\sum_{i=0}^{j-1}F_x^i H F_x^{j-1-i}.
+\]
+The constant term contributes zero. The powers of $F_x$ are
+degree-zero chain maps, so moving them past the differential
+introduces no sign.
+
+Write $t=e h|_W$ and $K=e H_P|_W$. Projecting the last identity
+gives $At-tB=\partial K$. The norm-convergent series
+\[
+                  J=\sum_{n\ge0} A^{-n-1}K B^n
+\]
+satisfies $\partial J=t$: after applying $\partial$ the partial
+sum through $n$ is $t-A^{-n-1}tB^{n+1}$.
+For the other block write $t'=(1-e)h|_N$ and
+$K'=(1-e)H_P|_N$. Then $Bt'-t'A=\partial K'$, and the series
+\[
+                  J'=-\sum_{n\ge0}B^n K'A^{-n-1}
+\]
+satisfies $\partial J'=t'$ by the same telescoping identity.
+The common ratio bound $\|B\|<1$ is independent of $h$ and its
+homotopy. Both series give bounded analytic homotopies on the
+fixed $X'$. Consequently both off-diagonal blocks vanish in the
+homotopy category. Compression $h\mapsto eh|_N$ respects
+homotopies by compressing their homotopy operators. It respects
+composition in the homotopy category, since for two such maps
+the difference between compressing their composite and composing
+their compressions factors through an off-diagonal block of each.
+This yields the induced action of every algebra of chain maps
+commuting with $F_x$ up to bounded analytic homotopy.
+
+It remains to prove the cohomology and base-change assertions. At
+$o$ choose bases in the finite complex $N_o^\bullet$ putting each
+nonzero differential into a direct sum of identity maps and zero
+maps. Lift these bases to $N^\bullet$. Every chosen pivot has
+nonzero value at $o$, so it is a unit after shrinking $X'$.
+An elementary row and column operation isolates that pivot as an
+identity $\mathcal O(X')\to\mathcal O(X')$. The relations $d^2=0$
+make all differential entries into or out of the adjacent isolated
+pair zero. Remove the resulting contractible two-term summand and
+repeat; only finitely many pivots occur. On the fibre the remaining
+terms are the cohomology of $N_o^\bullet$, so their ranks are zero
+outside degree zero and $r$ in degree zero. The remaining complex
+is therefore $\mathcal O(X')^r[0]$. The basis operations and
+contracting homotopies are defined over $\mathcal O(X')$ and remain
+valid after every base change. This proves all assertions.
+\end{proof}
+
+\begin{remark}\label{rem:window-actual-input}
+The proposition requires a single analytic complex and a single
+chain operator with compact centre. It does not construct these
+objects from equality of characteristic polynomials at isolated
+arithmetic points. In an application to a tower, the identifications
+of the finite jet modules, boundedness of the lifted correspondences,
+and compactness of the central old-level factor must be supplied
+before this proposition is used. Once they are supplied,
+Lemma~\ref{lem:window-factorization} gives the central
+cohomology calculation and the displayed rank $r$ is positive if
+its stated donor class survives.
+\end{remark}

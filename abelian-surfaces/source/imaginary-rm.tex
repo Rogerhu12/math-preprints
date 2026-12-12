@@ -1,0 +1,446 @@
+\subsection{The off-diagonal tangent for imaginary quadratic real multiplication}
+\label{subsec:imrm-cross}
+Suppose that $K=\mathbb Q(i)$ or $\mathbb Q(\sqrt{-2})$ is the
+smallest field of definition of the geometric endomorphism field of
+$A$. At a dyadic place of potential good reduction a finite local
+extension gives a particular crystalline line in one of the two
+real-multiplication planes. The local conditions imposed by this line
+on infinitesimal deformations of the four-dimensional representation
+leave a nonzero global cohomology class over a solvable totally real
+field.
+
+\begin{lemma}\label{lem:imrm-good-line}
+Let $H/\mathbb Q_2$ be a finite extension containing the completion
+of $K$ such that $A_H$ has good reduction. After a finite unramified
+extension and an enlargement of the coefficient field there is a
+Frobenius-stable line in the crystalline module of one of the two
+planes. Its transported line is transverse to $\operatorname{Fil}^1$
+at every labelled embedding. Its Frobenius eigenvalue is a Weil
+number of weight one. The line with its induced filtration defines
+a saturated crystalline rank-one sub-$B$-pair of the plane.
+\end{lemma}
+
+The absolute values of the normalized Frobenius eigenvalues
+determine when a power becomes scalar. One can then choose a line
+with the required position relative to the filtration and test
+saturation on the corresponding rank-one pair.
+
+\begin{proof}
+At a chosen factor of $H_0\otimes_{\mathbb Q_2}E'$, where $H_0$ is
+the maximal unramified subfield and $E'$ is a sufficiently large
+coefficient field, consider the linear Frobenius return
+$\varphi^{[H_0:\mathbb Q_2]}$. Frobenius transports its eigenlines
+to the other factors. The eigenvalues are those of the Frobenius
+endomorphism of the good special fibre, hence Weil numbers of weight
+one. Each real-multiplication plane has one Hodge number of each of
+the types $0,1$ at every embedding, by the Hodge comparison in the
+proof of Proposition~\ref{prop:rm-small-residue}.
+
+If a return eigenvalue is a $2$-adic unit, choose one of its
+eigenlines in a plane. The Newton number of the induced filtered
+Frobenius line is zero. Its Hodge number is a positive normalization
+of the sum of the nonnegative labelled jumps, and weak admissibility
+of the whole plane bounds this Hodge number by zero. Thus every
+jump is zero.
+
+Otherwise all four Newton slopes are $1/2$. Indeed the slopes are
+in $[0,1]$ and are symmetric about $1/2$ by the polarization. A
+slope in $(0,1/2)$ in lowest terms has denominator at least three,
+and its multiplicity and that of its complement are multiples of
+that denominator by the slope decomposition of isocrystals. Their
+combined multiplicity would exceed four. Write $q$ for the residue
+cardinality. For a Frobenius eigenvalue $\alpha$, the number
+$\alpha/\sqrt q$ has absolute value one at every infinite place.
+At every place above $2$ its valuation is zero, since all conjugates
+occur among the roots of the rational Frobenius polynomial. At the
+other finite places both $\alpha$ and $q/\alpha$ are integral and
+$q$ is a unit. Kronecker's theorem shows that $\alpha/\sqrt q$ is a
+root of unity. A single even residue-degree extension therefore makes
+all eigenvalues of the return equal. The Frobenius endomorphism is
+central in the semisimple rational endomorphism algebra over the
+residue field, so its minimal polynomial is separable. Its
+crystalline realization is semisimple, and the new return is scalar.
+In either plane choose a line outside the finitely many inverse
+images of its labelled high lines. Such a line exists over an
+infinite coefficient field.
+
+In both cases the induced filtration is concentrated in degree zero.
+A Frobenius line with its induced filtration and the quotient with
+its quotient filtration form a strict exact sequence of filtered
+Frobenius modules. The crystalline $B$-pair equivalence
+\cite[Theorem~1.18(3) and Remark~1.19]{Nakamura09} applies to these
+filtered Frobenius modules, without a slope-zero assumption. In the
+inverse functor of that remark the two modules of the $B$-pair
+can be checked separately. On the crystalline side the sequence
+splits after forgetting the filtrations. Indeed, on a single
+residue factor choose a complementary line stable under the
+semisimple return, and transport it around the Frobenius orbit.
+Tensoring with the period ring and taking Frobenius invariants
+therefore gives a split sequence of the underlying modules.
+On the de Rham side, at every label the chosen degree-zero line
+is complementary to the high line. Use this high line as a
+filtered lift of the quotient. The sequence then splits as
+filtered vector spaces, so tensoring with the de Rham period field
+and taking filtration zero is exact. These two splittings need
+not agree. They identify the two cokernels, with their natural
+comparison and Galois actions, with the pair attached to the
+filtered quotient. In particular the rank-one subobject is
+saturated even when its slope is nonzero.
+\end{proof}
+
+\begin{proposition}\label{prop:imrm-cross-tangent}
+Suppose $A$ has potentially good reduction at $2$. Fix a finite set
+of rational primes containing $2$ and all bad primes. There exists
+a totally real Galois extension $F/\mathbb Q$ with solvable Galois
+group, with a decomposition into symplectic planes $U_v,W_v$ at
+each $v\mid2$ and a line $L_v\subset U_v$ as in
+Lemma~\ref{lem:imrm-good-line}, with the following property.
+Let $S$ consist of the infinite places of $F$ and the places above
+the fixed set. Let $X$ be the off-diagonal subspace in the
+fixed-multiplier symplectic Lie algebra relative to the unordered
+pair of real-multiplication planes. Then there is a nonzero class in
+$H^1(G_{F,S},X)$ whose localizations at the odd places in $S$ vanish and whose dyadic
+localizations belong to
+\[
+ \operatorname{im}\!\left(
+ H^1(G_{F_v},\operatorname{Hom}(W_v,L_v))
+       \longrightarrow H^1(G_{F_v},X)\right).
+\]
+At dyadic places the expression uses $B$-pair cohomology, agreeing
+with usual Galois cohomology on the étale object $X$.
+\end{proposition}
+
+The local condition on the marked line cuts down the off-diagonal
+deformations. Counting the remaining local dimensions against the
+global Euler characteristic leaves a nonzero class coupling the
+two planes.
+
+\begin{proof}
+Choose a finite Galois dyadic local extension containing the
+completion of $K$, attaining good reduction and the return condition
+in Lemma~\ref{lem:imrm-good-line}. Its finite Galois group is
+solvable: wild inertia is a $2$-group and the tame-inertia and
+unramified quotients are cyclic. A subnormal series refines it to
+cyclic extensions of prime degree. Realize these local steps
+successively by cyclic extensions of number fields with all real
+places split, using \cite[Appendix~A, Proposition~A.3]{Conrad11}.
+The local characters have prime order. The exceptional case of
+Definition~A.1 there requires divisibility of the requested order by
+eight, so it does not arise. The set of prescribed places is finite
+at each stage, as required by that proposition. At each step impose the prescribed extension
+at every dyadic completion, using the chosen local identifications.
+The normal closure of the resulting tower is still totally real
+and solvable: the conjugates of a cyclic extension of prime degree
+over a normal base have abelian compositum over that base, and
+induction proves the assertion for the successive normal closures.
+Every dyadic completion contains the prescribed local field, and
+the choice of lines persists under further extension. For the
+unit-root case this follows from the same zero-jump calculation,
+and for the scalar case the finitely many transported labelled lines
+are repeated after extension.
+
+Adjoin increasingly deep layers of the real $2$-power cyclotomic
+tower. If $d=[F:\mathbb Q]$, and $s_2,s_o$ count the dyadic and
+fixed odd places, respectively, then $(2s_2+8s_o)/d$ tends to zero.
+Indeed the local degree tends to infinity at $2$ by total
+ramification. At an odd prime $p$ its order in
+$\mathbb Z_2^\times/\{\pm1\}$ is infinite, since $p^n$ never
+equals $\pm1$ for $n>0$. Its residue degree in the real cyclotomic
+tower tends to infinity. The quotient of the number of places by
+$d$ is the reciprocal of the local degree in a Galois extension.
+Choose a layer with $2s_2+8s_o<d$.
+
+The unordered pair of planes is $G_F$-stable and $X$ is a
+four-dimensional representation over a finite dyadic coefficient
+field. At a real place the involution interchanges the planes with
+multiplier $-1$. Identify the second plane with the first using that
+involution. The alternating form becomes $\operatorname{diag}(J,-J)$
+with $J$ the alternating form on the first plane. An off-diagonal
+Lie element is determined by a two-by-two matrix $B$, with the other
+block $B^*=\operatorname{tr}(B)I-B$. Conjugation by the real
+involution interchanges $B$ and $B^*$, so its negative eigenspace
+is the three-dimensional trace-zero subspace. The global Euler--Poincar\'e formula
+\cite[Chapter~I, Theorem~5.1]{MilneADT} gives
+$h^0(X)-h^1(X)+h^2(X)=-3d$, and hence $h^1(X)\ge3d$.
+Here the rational formula also holds at coefficient prime two.
+To obtain it directly from the finite-module formula, choose a stable
+lattice and apply that formula to its quotients by powers of a
+uniformizer. Divide the lengths by the exponent and pass to the limit.
+At every real place the terms in positive cohomological degrees are
+killed by two and have bounded length; their contribution disappears
+in this limit. The invariant lattice has rank one at each real place,
+while $X$ has rank four, giving the displayed contribution $-3$
+per real place. All primes above two belong to $S$, and $X$ is
+unramified outside $S$, which checks the other hypotheses.
+At an odd place local duality and the local Euler characteristic
+formula \cite[Chapter~I, Theorems~2.1 and~2.8]{MilneADT} give
+$\dim H^1(G_{F_v},X)=h^0(X)+h^0(X^\vee(1))\le8$.
+
+At $v\mid2$ the local group preserves both planes. Write
+$\omega$ for their common determinant and omit $v$ from the notation.
+The pairing identifies $W^\vee=W\omega^{-1}$ and
+$U/L=\omega L^{-1}$. Restriction to $L$ in
+$X=\operatorname{Hom}(U,W)$ gives the exact sequence of $B$-pairs
+\[
+ 0\longrightarrow\operatorname{Hom}(W,L)\longrightarrow X
+       \longrightarrow Q=\operatorname{Hom}(L,W)\longrightarrow0 .
+\]
+The return eigenvalues of $Q$ have complex absolute value one.
+Thus $Q^\vee(1)$ has no return eigenvalue equal to one and
+$H^0(G_{F_v},Q^\vee(1))=0$: an invariant would in particular give
+a fixed crystalline period. Tate duality and the Euler
+characteristic formula for $B$-pairs
+\cite[Theorem~2.8 and Proposition~2.10]{Nakamura09} now give
+\[
+ h^1(Q)=2[F_v:\mathbb Q_2]+h^0(Q)
+             \le 2[F_v:\mathbb Q_2]+2 .
+\]
+The last inequality follows by embedding the invariants into the
+fixed vectors of the rank-two crystalline module on a single residue
+factor. The long exact cohomology sequence bounds by $h^1(Q)$ the
+codimension of the specified local image. Summing and using
+$\sum_{v\mid2}[F_v:\mathbb Q_2]=d$ leaves a global kernel of
+dimension at least $d-2s_2-8s_o>0$.
+\end{proof}
+
+\subsection{Dihedral residues over an imaginary quadratic field}
+\label{subsec:imrm-dihedral}
+
+A quadratic inducing field for the residual plane can sometimes be
+used to build the automorphic input directly. Non-splitting of the
+coefficient prime in the real multiplication field makes the residual
+projective field normal over $\mathbb Q$. This permits a CM choice
+of the inducing field and simultaneous control of the Hodge types at
+the conjugate places above the coefficient prime.
+
+\begin{proposition}\label{prop:imrm-dihedral}
+Let $K$ be imaginary quadratic, let $p$ be an odd rational prime
+which does not split in the real multiplication field $E$, and fix
+one cohomological $p$-adic plane $r$. Suppose that
+\begin{enumerate}
+\item its projective residual image is dihedral of order $2n$,
+      $n\ge2$, with cyclic rotation subgroup of order prime to $p$;
+\item $\bar r|_{G_{K(\zeta_p)}}$ is absolutely irreducible;
+\item $r$ is potentially crystalline at every place above $p$.
+\end{enumerate}
+Then the conclusion of Proposition~\ref{prop:rm-imaginary-small-residue}
+holds. Here the residue coefficient field and $p$ are unrestricted
+subject to these hypotheses.
+\end{proposition}
+
+The residual character on the quadratic inducing field can be lifted
+with independently prescribed Hodge types in conjugate pairs. An
+auxiliary totally real field separates the primes in those pairs.
+The lifted character then gives a cuspidal induction meeting the
+ordinary or nonordinary local condition at every prime.
+
+\begin{proof}
+The unique completion $E_\lambda$ above $p$ has its nontrivial
+coefficient automorphism $\nu$. Acting on the two-dimensional
+$E_\lambda$-space of the rational $p$-adic realization, complex
+conjugation is $\nu$-semilinear. A $G_{\mathbb Q}$-stable
+$\mathcal O_{E_\lambda}$-lattice exists by taking the sum of the
+finite orbit of any such lattice. Consequently $r^c\simeq r^\nu$
+and $\bar r^c\simeq\bar r^{\bar\nu}$, where $c$ is complex
+conjugation and $\bar\nu$ acts on the residue field.
+In particular the field cut out by the projective kernel of $\bar r$
+is Galois over $\mathbb Q$. Potential ordinarity of weight zero at
+conjugate primes of $K$ agrees: coefficient conjugation permutes
+embeddings and preserves the condition that a rank-one constituent
+has weight zero at every label.
+
+The rotation subgroup of the dihedral image is characteristic if
+$n>2$. If $n=2$ the projective image is a Klein four group. The
+involution induced by $c$ on its three subgroups of order two
+fixes at least one; choose it. In both cases its inverse image
+cuts out a quadratic extension $H/K$ Galois over $\mathbb Q$.
+The element $c$ outside $G_K$ has order two, so $H/\mathbb Q$
+is biquadratic. In particular $H$ is CM, and $b$, the nontrivial
+element of $\operatorname{Gal}(H/K)$, commutes with $c$.
+Over $G_H$ the residual representation splits into two characters:
+a lift of a generator of the nontrivial cyclic projective image
+has distinct eigenlines, and all the matrices on this subgroup are
+scalars times powers of that lift. Irreducibility interchanges
+the lines over $G_K$, giving
+$\bar r=\operatorname{Ind}_{G_H}^{G_K}\bar\psi$ for one of the
+characters $\bar\psi$.
+
+Choose a finite Galois field $B/\mathbb Q$ containing $H$,
+$\mathbb Q(\zeta_p)$ and the normal closure of the field over $K$
+cut out by $\bar r$. There is a totally real Galois solvable
+field $T/\mathbb Q$ disjoint from $B$ such that its completions
+at $p$ contain all completions of $H$ and have degree at least
+two. To see this, prescribe a finite Galois local field containing
+these completions and an unramified quadratic extension of
+$\mathbb Q_p$. Use the prime-degree Grunwald--Wang construction
+in the proof of Proposition~\ref{prop:imrm-cross-tangent},
+with $p$ here in place of $2$. Additionally choose distinct
+unramified rational primes whose Frobenius classes generate
+$\operatorname{Gal}(B/\mathbb Q)$, by Chebotarev. Require all
+places over them to split throughout the tower. They also split
+in its normal closure, so the Frobenius classes act trivially
+on $T\cap B$, proving the disjointness.
+
+Set $F=KT$ and $D=HT$. Both fields are CM, with
+$\operatorname{Gal}(D/T)\simeq\operatorname{Gal}(H/\mathbb Q)$.
+Every $p$-adic place of $T$ splits completely in $D/T$.
+The decomposition group there therefore meets neither of the
+involutions $b,c$ nor their product. The restriction
+$\bar r|_{G_{F(\zeta_p)}}$ remains absolutely irreducible by
+disjointness. It is also decomposed generic over $F$.
+Indeed its projective image on this subgroup is nontrivial and has
+order prime to $p$. Choose an element with nontrivial projective
+image. It has distinct eigenvalues. In the joint finite quotient
+over $\mathbb Q$ recording the representation, its conjugates,
+$F$ and $\zeta_p$, prescribe this element as Frobenius. The
+resulting primes split completely in $F$, have norm $1$ modulo
+$p$, and give distinct eigenvalues at every place of $F$ above
+them. The last assertion holds because conjugation by $G_K$
+preserves eigenvalue ratios up to ordering and conjugation outside
+$G_K$ also applies the coefficient automorphism $\bar\nu$.
+This verifies Caraiani and Newton, Definition~2.1.27.
+
+Fix identifications of algebraic complex and $p$-adic coefficients.
+Give the embeddings $\sigma$ of $D$ integers $h_\sigma$ equal to
+zero or one, satisfying
+\[
+       h_{\sigma b}=1-h_\sigma,\qquad h_{\sigma c}=1-h_\sigma.
+\]
+At one prime in each orbit of $\langle b,c\rangle$ on the primes
+above $p$, take the labels all zero if $r$ is potentially ordinary
+at the underlying place of $K$. Otherwise use both zero and one.
+There are at least two embeddings at that prime because its local
+degree is $[T_w:\mathbb Q_p]\ge2$. Extend the choices by the two
+displayed rules. All prime orbits have four members by the splitting
+just arranged. Potential ordinarity agrees within an orbit, so the
+prescriptions retain their intended meaning at the other three
+members.
+
+There exists an algebraic Hecke character of $D$ with these labelled
+Hodge--Tate weights in the cohomological convention. For completeness,
+the usual construction prescribes the monomial on principal ideals
+of elements congruent to one modulo a modulus. Its exponents at a
+complex-conjugate pair sum to one, up to the common sign chosen for
+reciprocity. Thus on every global unit its value is a root of unity:
+all conjugates have absolute value one since each pair of exponents
+has the same sum, and the value is an algebraic unit. Use a modulus
+divisible by a rational prime at which none of the finitely many
+nontrivial roots of unity of the normal closure of $D$ is congruent
+to one. The monomial is then one on units in this congruence
+subgroup. It descends to principal ideals there and extends to all
+ideals prime to the modulus by extracting roots for the finite ray
+class group. This is the ideal description of the desired Hecke
+character. Write $\psi_1$ for its $p$-adic avatar. The residual quotient $\bar\psi|_{G_D}/\bar\psi_1$ has finite
+image of order prime to $p$. Its Teichm\"uller lift is a finite
+Galois character and corresponds, by global class field theory, to
+a finite-order Hecke character of $D$. Multiplication by it gives
+$\psi$ with the same weights and the desired residual character.
+
+The characters $\psi,\psi^b$ have different labelled weights, so
+quadratic automorphic induction is cuspidal. The induced Galois
+representation $r'=\operatorname{Ind}_{G_D}^{G_F}\psi$ reduces
+to $\bar r|_{G_F}$. If $\Psi$ denotes the algebraic Hecke character
+in reciprocity normalization, the weight-zero automorphic source of
+$r'$ is $\operatorname{AI}_{D/F}(\Psi)\otimes|\det|^{1/2}$:
+its rank-two normalized parameter at good places is the induction
+of the rank-one parameter of $\Psi$. Its two weights at each
+embedding are $0,1$. The character
+$\mu=\det(r')\varepsilon_p$ is algebraic of weight zero at every
+embedding and is therefore of finite order, since its infinity type
+is trivial and the ray class group is finite. Its reduction is one
+because $\det(\bar r)=\bar\varepsilon_p^{-1}$; hence its order is a
+power of $p$. The squaring map on this finite character group of
+odd order is an isomorphism. Twist $r'$ and its automorphic source
+by $\mu^{-1/2}$ to obtain a representation with determinant
+$\varepsilon_p^{-1}$, unchanged reduction, and a weight-zero
+cuspidal source $\pi'$ of $\mathrm{PGL}_2(\mathbb A_F)$.
+
+At every $u\mid p$ of $F$, the inducing extension is split. The
+local Galois source of $\pi'$ is a sum of two de Rham characters
+with complementary labels. Such characters are potentially
+crystalline, and the sum has an ordinary weight-zero filtration
+precisely when one character has constant zero labels. Indeed
+a rank-one de Rham character with all weights zero becomes unramified
+after finite extension. In the mixed case the two sets of labels
+remain distinct after every finite extension, so its only character
+lines are the two given ones, neither of which has that property.
+This reasoning is unaffected by the finite twist. The automorphic
+parameter has zero monodromy because locally it is the sum of the
+two characters. Thus the potentially crystalline places of the
+given $r$ all satisfy the local clause of Caraiani and Newton,
+Theorem~5.2, with $\pi'$ as residual witness. At $p=5$ the projective
+image stays dihedral or cyclic after restriction and cannot be
+$\mathrm{PSL}_2(\mathbb F_5)$, verifying part (4). For part (5),
+a dihedral or cyclic group is not isomorphic to $A_4$, independently
+of the order of the residual determinant. The determinant, labelled
+weights and finite ramification are those of the geometric plane,
+as required in parts (1) and (2). That theorem
+gives automorphy of $r|_{G_F}$. The extension $F/K$ is Galois and
+solvable, so the cyclic descent, all-prime comparison and induction
+in the proof of Proposition~\ref{prop:rm-imaginary-small-residue}
+give the assertion.
+\end{proof}
+
+\begin{proposition}\label{prop:imrm-projective-small}
+Let $K$ be imaginary quadratic and retain the real-multiplication
+notation above. Suppose $p=3$ or $5$ is inert in $E$. If, after conjugation over
+$\overline{\mathbf F}_p$, the projective image of the residual
+cohomological plane is contained in $\mathrm{PGL}_2(\mathbf F_p)$
+and contains a subgroup isomorphic to $A_4$, then the conclusions
+of Proposition~\ref{prop:rm-imaginary-small-residue} and
+Corollary~\ref{cor:imrm-holomorphic} hold. This permits arbitrary
+reduction at $p$.
+\end{proposition}
+
+The obstruction to a linear model over the prime field is
+measured by the scalars of a projective basis. Their square
+classes define a quadratic character, and its invariance controls
+the extension needed to apply the smaller residue-field
+criterion.
+
+\begin{proof}
+In the specified basis write $\bar r(g)=a_gB_g$ with
+$B_g\in\mathrm{GL}_2(\mathbf F_p)$. The class of $a_g$ modulo
+$\mathbf F_p^\times$ is multiplicative, and its square is trivial
+since the determinant of $\bar r$ is $\bar\varepsilon_p^{-1}$.
+Thus $\chi(g)=a_g^{p-1}$ defines a character of order at most two.
+In this basis $\bar r^{(p)}=\bar r\otimes\chi$, where $(p)$ denotes
+coefficient Frobenius. Since $p$ is inert, the semilinear complex
+conjugation from the proof of Proposition~\ref{prop:imrm-dihedral}
+gives $\bar r^c\simeq\bar r^{(p)}$. Therefore
+$\bar r\simeq\bar r\otimes\chi\chi^c$.
+
+The inverse image of the Klein four subgroup of $A_4$ acts
+irreducibly. Indeed its projective Klein four group has no fixed
+point on the projective line in odd characteristic: a finite
+prime-to-$p$ subgroup of an affine Borel has trivial intersection
+with the translations and injects into the cyclic group of linear
+coefficients. In particular $\bar r$ is absolutely irreducible.
+A nontrivial quadratic self-twist of $\bar r$ would furnish a
+nonscalar intertwiner whose square is scalar, by Schur's lemma.
+Its two distinct eigenlines would be preserved or exchanged by the
+whole image. A group acting on such a pair is in the normalizer of a
+torus, whose finite subgroups away from characteristic two are cyclic
+or dihedral. This excludes $A_4$. Hence $\chi^c=\chi$.
+
+Let $L/K$ be cut out by $\chi$. It is $K$ itself or a biquadratic CM
+field over $\mathbf Q$ as in Proposition~\ref{prop:imrm-dihedral}.
+The matrices of $\bar r|_{G_L}$ lie in $\mathrm{GL}_2(\mathbf F_p)$.
+The subgroup $G_{L(\zeta_p)}$ contains the commutator subgroup of
+$G_K$, whose projective image contains $[A_4,A_4]$, the Klein four
+group. Thus cyclotomic absolute irreducibility holds over $L$.
+Choose in this subgroup a lift of a nonidentity element of that Klein
+four group. Its two eigenvalues are distinct. Its rational Frobenius
+class, prescribed by Chebotarev on the joint finite quotient, gives
+a rational prime split in $L(\zeta_p)$; all conjugates on places of
+$L$ have distinct eigenvalues because $\bar r^c\simeq\bar r^{(p)}$.
+This gives decomposed genericity under Definition~2.1.27 of Caraiani
+and Newton. Finally a quadratic or biquadratic extension of
+$\mathbf Q$ cannot contain $\zeta_5$, which generates a cyclic
+quartic field. Apply the elliptic donor, lifting and cyclic descent
+argument of Proposition~\ref{prop:rm-imaginary-small-residue},
+starting with this residual representation over $L$ and applying its
+three-way partition there. If $L\ne K$ descend one further quadratic
+step to $K$. The proof there and Corollary~\ref{cor:imrm-holomorphic}
+identify the full induced system and its holomorphic source.
+\end{proof}

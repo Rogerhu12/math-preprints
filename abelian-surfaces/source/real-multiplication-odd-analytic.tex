@@ -1,0 +1,1038 @@
+\subsection{Matrix derivatives detected by the integral tests}
+
+\begin{lemma}\label{lem:odd-rm-derivations}
+Let $R$ be a commutative ring, $m\in R$ and
+$\rho:G\to\mathrm{GL}_n(R)$ a representation.
+Suppose $B,C$ are finite subsets of $G$ whose matrix spans contain
+$mM_n(R)$. Suppose $G_0$ is a normal subgroup containing $B,C$.
+On $G_0$ let $d_x\in M_n(R)$ satisfy
+$d_{xy}=d_x\rho(y)+\rho(x)d_y$.
+Assume $\operatorname{tr}(d_x)=0$ for $x=ab,abb'$ with
+$a\in C$, $b,b'\in B$. For each $g\in G$, $b\in B$, suppose the
+same equality holds for $x=agbg^{-1}$ as $a$ ranges over a subset
+of $C$ whose matrices span a module containing $mM_n(R)$.
+There is a \emph{single} $W\in M_n(R)$ satisfying
+\[
+ m^3d_a=[W,\rho(a)]\quad (a\in C),\qquad
+ m^4d_y=[mW,\rho(y)]\quad(y=gbg^{-1},\ b\in B,\ g\in G).
+\]
+\end{lemma}
+
+\begin{proof}
+In the proof group elements in matrix products stand for their images
+under $\rho$. For each matrix unit choose coefficients expressing
+$mE_{ij}$ in the span of $B$. Extend these expressions linearly in
+the matrix units, obtaining linear maps $e_b:M_n(R)\to R$ with
+$mX=\sum_b e_b(X)b$. Define $U(X)=\sum_b e_b(X)d_b$.
+Taking linear combinations of the trace tests for products of length
+two and three gives respectively
+\begin{align*}
+ 0 &=\operatorname{tr}\bigl(md_aX+aU(X)\bigr),\\
+ 0 &=\operatorname{tr}\bigl(m^2d_aXY+
+              ma\{U(X)Y+XU(Y)\}\bigr).
+\end{align*}
+Subtract $m$ times the first identity evaluated at $XY$ from the
+second. Since $mE_{ij}$ is a linear combination of the $a$, pairing
+with every $mE_{ij}$ shows that $D=m^2U$ satisfies the Leibniz
+rule on $M_n(R)$. This uses only
+$\operatorname{tr}(E_{ij}X)=X_{ji}$, valid also over rings with
+torsion. Put $W=\sum_i D(E_{i1})E_{1i}$. Operating on the left
+by $E_{jk}$ and applying the Leibniz rule to $E_{jk}E_{i1}$ gives
+\[
+ E_{jk}W=D(E_{j1})E_{1k}-D(E_{jk}),\qquad
+ WE_{jk}=D(E_{j1})E_{1k}.
+\]
+Therefore $D(X)=[W,X]$ for all $X$. Multiply the first trace identity
+by $m^2$ and cycle the trace to obtain $m^3d_a=[W,a]$. Finally for
+$y=gbg^{-1}$ the permitted $a$ give
+$\operatorname{tr}(d_ay+ad_y)=0$. Multiplication by $m^3$ and
+substitution for $m^3d_a$ yield
+$\operatorname{tr}(a(m^3d_y-[W,y]))=0$. Taking the specified
+linear combinations for $mE_{ij}$ gives the second identity.
+All the expressions for $W$ used the one fixed choice of $e_b$.
+\end{proof}
+
+\subsection{Connecting the solutions of selected analytic equations}
+
+The distinction between selected and full equations is relevant even
+when both endpoints are genuine solutions. The following analytic
+statement keeps track of what a uniform elementary-divisor bound gives.
+
+\begin{lemma}\label{lem:odd-rm-analytic-graph}
+Let the coefficient field be a finite extension of $\mathbf Q_2$
+with $|2|=1/2$. Let $u$ belong to the closed unit disc and
+$w$ to a closed unit polydisc. Let a list of $s$ analytic equations
+in $n$ unknowns $Y$ have the form
+\[
+      f=e(u)+J(u)Y+E(u,Y)+U(u,w,Y).
+\]
+Here $J$ is integral, $E$ is of order at least two in $Y$, and each
+coefficient of total $Y$-degree $j$ in $E$ has Gauss norm at most
+$2^{a(j-1)}$. Assume the series after substitution $Y=2^hY'$ extend
+to slightly larger closed discs in all variables. Suppose that $e$
+and $U(u,w,2^hY')$ have norm at most $2^{-P_0}$ on the unit discs.
+Take nonnegative integers $a,c,h,P_0$ with
+$h\ge a+c+5$ and $P_0\ge h+c+5$.
+
+For each disc norm $\xi$ centred at $0$ or $1$ of radius in $[0,1]$
+let $M_j(\xi)$ be the largest norm of a $j$-minor of $J$, with
+$M_0=1$. Suppose for some $1\le r\le\min(s,n)$ that
+\[
+         M_r(\xi)\ge 2^{-rc},\qquad
+         M_{r-1}(\xi)\le2^c M_r(\xi).
+\]
+After a finite coefficient extension, $r$ constant integral linear
+combinations of the equations have a single analytic graph on a
+connected closed disc with finitely many open discs removed, times
+the polydiscs of $w$ and $n-r$ free variables. This domain in $u$
+contains $0$ and $1$. The graph contains every zero of the full
+system at either endpoint with $|Y|\le2^{-h-c-2}$ (maximum norm).
+\end{lemma}
+
+One integral change of basis produces a minor that controls the
+derivative near both endpoints. Removing finitely many small
+disks around its zeros leaves a connected domain with a uniform
+inverse bound. After scaling the transverse variables, the
+selected equations become a contraction there and define a single
+analytic graph.
+
+\begin{proof}
+Make constant invertible integral row and column changes $B,C$.
+For the top left $r$-minor $\Delta$ of $BJC$, its expansion in $u-p$
+at $p=0,1$ has coefficients which are linear combinations of those
+of the original $r$-minors, by Cauchy--Binet. At each centre only
+finitely many powers can attain $M_r$ for any of the stated norms:
+all sufficiently far coefficients have norm less than $2^{-rc}$
+and the radii are at most one. At each retained power with some
+nonzero coefficient, divide the expression for the new coefficient
+by one of maximal absolute value amongst the original ones. Its
+reduction is a nonzero polynomial in the entries of $B,C$, because
+a choice of permutation matrices selects that original minor up to
+sign. Avoid all these finitely many zero sets and the two determinant
+zero sets over the algebraic closure of the residue field. Their
+product is a nonzero polynomial over an infinite field and hence
+has a nonzero value. Lifting these residues over a finite unramified
+extension makes $|\Delta|=M_r$ along both radius intervals. The
+adjugate entries of the selected block are bounded there by $M_{r-1}$
+since all matrix changes are integral. Its inverse has norm at most
+$2^c$ at those norms.
+
+For clarity, a single domain with the inverse norm at most $2^{c+1}$
+can be obtained as follows. The one-variable Weierstrass preparation
+theorem on a closed disc writes $\Delta$ as a nonzero constant
+times a product of the finitely many linear factors corresponding
+to its zeros on that disc, times a unit of constant absolute value
+(enlarge coefficients to contain the zeros). Equivalently this is
+the one-variable case of Bosch, G\"untzer and Remmert,
+\emph{Non-Archimedean Analysis}, Theorem~5.2.2/1.
+For each zero $a_i$ put $d_i=\min(|a_i|,|a_i-1|)>0$, counting
+multiplicity. Choose rational $\eta>0$ so small that $\eta$ times
+the number of zeros is at most one. Delete
+$|u-a_i|<2^{-\eta}d_i$ and enlarge the coefficient value group
+if necessary. At each remaining geometric point choose a nearest
+endpoint $p$ and set $R=|u-p|$. The norm of $u-a_i$ at the disc
+centred at $p$ of radius $R$ is $\max(R,|a_i-p|)$. The value at
+$u$ equals this norm unless $R=|a_i-p|$ and cancellation occurs.
+When $R<1$ in that case, $d_i=R$. When $R=1$, the other endpoint
+also has distance one from $u$; cancellation again implies
+$d_i=1$. Thus the norm ratio lost per factor is at most $2^\eta$.
+The adjugate entries at the point have norm at most their disc norms.
+The claimed inverse bound follows, including at the endpoints.
+Overlapping deleted discs are nested and the larger can be retained.
+
+The resulting domain is connected. Indeed, for a geometric point
+$u_0$ in it the multiplicative disc norms centred at $u_0$ with
+radius growing from zero to one stay in the domain, because the
+norm of each denominator $u-a_i$ is nondecreasing. These paths all
+end at the same Gauss norm. The norm of an analytic function along
+each path is continuous: this holds for polynomial fractions by
+the finite Taylor expansion and the nonvanishing denominators, and
+passes to uniform limits in the rational affinoid algebra. An
+idempotent has norm zero or one and therefore takes the same value
+at every geometric point. Hence there are no nonconstant idempotents.
+
+Substitute $Y=C(2^h Z,2^{h+c+2}X)$, take the selected rows of $Bf$,
+divide by $2^h$, and multiply by the inverse block. The result is
+$Z+G(u,w,X,Z)$. The free linear term has norm at most
+$2^{c+1-c-2}$, the degree-$j$ nonlinear term has norm at most
+$2^{c+1-(h-a)(j-1)}$, and the constant and old terms have norm at
+most $2^{c+1+h-P_0}$. Each is at most $1/2$. The same bounds on
+coefficients show that $G$ has Lipschitz constant at most $1/2$
+in $Z$, by factoring the difference of each monomial in turn.
+Iteration of $Z\mapsto-G$ from zero converges in the complete
+affinoid algebra to the unique bounded solution. An endpoint
+solution of the stated size has both normalized coordinate vectors
+in the unit polydisc because $C^{-1}$ is integral. Uniqueness puts
+it on this graph.
+\end{proof}
+
+Even when all endpoints solve all the equations, this lemma alone
+gives no full-dimensional component of the full system. For instance,
+take $Y$ one-dimensional and the two equations
+$Y=0$ and $2^n u(u-1)=0$. For arbitrarily large $n$ they satisfy
+the hypotheses with $r=1,c=0$ at any prescribed constant precision.
+The selected equation $Y=0$ contains both endpoints; the full zero
+locus consists of the two endpoints. More generally a proof that
+\emph{all} equations vanish on the chosen graph can use a
+full-dimensional source in its completed local ring. If $R$ is that
+regular local domain and $S$ a nonzero finite $R$-algebra with
+$\dim S\ge\dim R$, then $R\to S$ is injective: integrality gives
+$\dim S=\dim(R/\ker)$, and a nonzero ideal in a finite-dimensional
+local domain lowers its dimension. This argument requires the
+dimension and finiteness of the actual source.
+
+\subsection{Dimension and finiteness of a marked Hecke source}
+
+The following lemma separates the dimension calculation from the
+existence of periods on an arithmetic family. A component of a
+projective graph may have a positive-dimensional fibre when several
+local eigenvalues coalesce.
+
+\begin{lemma}\label{lem:odd-rm-positive-dimension}
+Let $E$ be a finite extension of $\mathbf Q_2$,
+$T=E[[x_1,\ldots,x_t,w]]$, and $H$ a commutative unital
+$T$-subalgebra of $\operatorname{End}_T(T^m)$, with $m>0$
+and $T$ acting by scalars. Choose a minimal prime $\mathfrak p$ of
+$H$ and put $H'=H/\mathfrak p$. On a dense open of
+$\operatorname{Spec}H'$ suppose that a line is given in each of a
+finite list of fixed vector bundles. Let $X$ be the reduced closure
+of its graph in the product of the associated projective bundles.
+For any closed point $z$ of $X$ above the closed point of $T$,
+\[
+ \dim \widehat{\mathcal O}_{X,z}/(w)=t.
+\]
+In particular the scalar slice has a component through $z$ of that
+dimension. If $t=2q$, adjoining $s$ independent symplectic frames
+and one independent scalar coordinate at their specified values
+produces a component of dimension $10s+2q+1$.
+\end{lemma}
+
+\begin{proof}
+The algebra $H$ is a submodule of a finite $T$-module, hence finite
+and torsion-free over the Noetherian domain $T$. Each minimal prime
+is an associated prime in a Noetherian ring, so no nonzero member
+of $T$ lies in $\mathfrak p$. Consequently $H'$ is finite over
+$T$ and its fraction field is finite over $\operatorname{Frac}T$.
+The graph has this same function field. Its projection is proper
+because projective bundles are proper, and is surjective because
+its image contains the generic point. In particular it has points
+over the chosen donor.
+
+Take an affine chart of $X$ containing $z$. Its coordinate ring
+has the form $T[Z_1,\ldots,Z_a]/J$, with $J$ prime and $J\cap T=0$.
+Its fraction field is finite over $\operatorname{Frac}T$. Inverting all
+nonzero elements of $T$ gives a zero-dimensional, finitely generated
+domain over that field. It follows that $J$ has height $a$,
+since all primes below $J$ survive this localization. The inverse
+image $P$ of $z$ has height $t+1+a$. Indeed over the maximal ideal
+of $T$ it corresponds to a maximal ideal of $E[Z_1,\ldots,Z_a]$
+with finite residue field extension. A saturated chain in $T$
+up to its maximal ideal followed by one in the polynomial ring over
+$E$ gives the lower bound, and the polynomial ring over $T$ has
+dimension $t+1+a$. The regular power series ring over a field
+is universally catenary. Catenarity of its polynomial ring now
+gives $\dim\mathcal O_{X,z}=t+1$. In this local domain $w$ is a
+nonzero nonunit. Every prime minimal over $(w)$ has height one
+by the principal ideal theorem. Catenarity once more gives
+$\dim\mathcal O_{X,z}/(w)=t$. Completion commutes with this
+quotient and preserves its Krull dimension. Finally a symplectic
+frame has a smooth formal neighbourhood of dimension ten in
+characteristic zero, since $JZ$ is symmetric in its Lie algebra,
+for an invertible alternating matrix $J$ of size four. The
+additional independent scalar coordinate contributes one more.
+\end{proof}
+
+There is a corresponding test for finiteness at the marked point.
+Let $R_0\to B_0$ be a local morphism of complete Noetherian
+local $E$-algebras with finite residue extension. Suppose that the
+diamond coordinates of the unframed source are integral over the
+image of $R_0$, that the unframed source is finite over the
+diamond ring, and that the remaining coordinates are symplectic
+frames and a coordinate already in the image. Suppose also that
+the relative frames are determined by $R_0$ and that, after fixing
+the unframed point, the remaining frame conjugates a fixed list of
+matrices spanning $M_4$ to the matrices specified by $R_0$.
+These assumptions give an Artinian closed fibre. To see this, set
+the maximal ideal of $R_0$ equal to zero. The monic equations
+for the diamonds can be taken in the completed local rings.
+They force each centred diamond to be nilpotent in the closed
+fibre, since the residual roots other than the specified one give
+unit factors. The unframed part of its reduced local fibre is then
+a finite field extension. After extending that field, the first
+frame differs from its prescribed value by a matrix commuting with
+all matrix units. Such a matrix is scalar, and a symplectic scalar
+satisfies $a^2=1$. At the prescribed characteristic-zero point this
+leaves a single reduced frame. All coordinates of the closed fibre
+are thus algebraic over its residue field in the reduction, which
+proves the assertion for this Noetherian local algebra.
+
+It follows that $R_0\to B_0$ is finite. Indeed powers of the
+maximal ideal of $R_0$ induce the maximal-ideal topology of $B_0$
+because the closed fibre is Artinian. Lift a finite residue basis
+of this fibre and express any element successively modulo these
+powers. The coefficients converge in $R_0$, yielding finite
+generation over $R_0$. Finiteness persists after recording
+projective lines whenever the marked source is a closed subscheme
+of the base change of the target incidence scheme to
+$\operatorname{Spec}B_0$. This follows by base change of the
+finite morphism, closed immersion and completion at the marked
+point. In this application one must identify the actual period
+lines with the lines in that fibre product and verify the
+defining local period equations on the scalar graph. The projective
+dimension calculation by itself gives neither identification.
+
+\subsection{Forgetting a line at a multiple Frobenius root}
+
+\begin{lemma}\label{lem:odd-rm-incidence}
+Let $V$ be symplectic of dimension four over a characteristic-zero
+field $E$, and fix $a\in E^\times$. Let $B$ be the variety of
+similitudes of multiplier $a$, and let $X$ classify pairs
+$(F,L)$ with $F\in B$ and $L\subset V$ an $F$-stable line.
+Both varieties are smooth of dimension ten. Suppose $F_0$ is
+semisimple, and choose $L_0$ in any of its eigenspaces, with all
+data defined over $E$. The forgetful homomorphism between completed
+local rings at $F_0$ and $(F_0,L_0)$ is injective. Both assertions
+persist after adjoining independently varying Lagrangian planes.
+At a plane $H_0$ containing $L_0=E l_0$, variation of $H_0$
+alone gives all first-order values in $V/H_0$ for the image of $l_0$.
+\end{lemma}
+
+The variety of a fixed-multiplier return matrix and a stable line
+has local coordinates from a symplectic frame adapted to the
+line. In an eigenbasis one can separate the return roots by an
+arbitrarily small deformation, which detects dominance even at a
+repeated eigenvalue. Independent Lagrangian charts give the
+labelled filtration directions.
+
+\begin{proof}
+The multiplier fibre is a translate of $\mathrm{Sp}_4$, smooth of
+dimension ten. The line variety is $\mathbf P^3$. Its symplectic
+frame bundle has local sections around every line: lift a local
+basis vector, pair it to one with a vector in a fixed affine chart,
+and take a symplectic basis of the orthogonal complement. For a fixed
+line, its stabilizer in the multiplier fibre is a translate of its
+stabilizer in $\mathrm{Sp}_4$. In a symplectic basis adapted to that
+line the orbit map to $\mathbf P^3$ has the stated local sections,
+so those stabilizers are smooth of dimension seven. Trivializing
+in these local bases proves that $X$ is smooth of dimension ten.
+
+After finite scalar extension, take a symplectic eigenbasis for $F_0$
+including a generator of $L_0$. It exists because eigenspaces for
+$\alpha$ and $a/\alpha$ pair perfectly, and an eigenspace paired
+with itself is nondegenerate alternating. Multiply the eigenvalues
+on the two paired sets of basis vectors, respectively, by
+$(1+u),(1+u)^{-1}$ and $(1+u)^2,(1+u)^{-2}$ over $E[[u]]$.
+The multiplier stays fixed. Over $E((u))$ the four eigenvalues are
+distinct, and the selected line stays fixed. At that generic
+point the differential of $X\to B$ is an isomorphism. For a
+first-order variation of $F$ the graph coordinate for $L$ is
+solved uniquely, since $F-\alpha$ on the complementary
+eigenspaces is invertible, where $\alpha$ is the selected eigenvalue.
+Thus the Jacobian determinant of the map in the completed local
+power series coordinates is nonzero: its image along the exhibited
+formal curve is nonzero. A nonzero kernel element would give,
+by the chain rule and this invertible Jacobian over the fraction
+field of the target, kernel elements equal to each of its partial
+derivatives. Successively differentiating a lowest-degree nonzero
+monomial would give a kernel element with nonzero constant term.
+This contradicts locality. Injectivity after the finite scalar
+extension gives injectivity over $E$ as well.
+
+Independent Lagrangian flags add smooth factors on both sides.
+To compute their variations, choose a complementary Lagrangian to
+$H_0$ and identify it with $H_0^\vee$ by the pairing. Nearby planes
+are graphs of symmetric maps $H_0\to H_0^\vee$. Modulo the varying
+plane the first-order image of $l_0$ is the negative of the value
+of that symmetric map on $l_0$. Choose a basis beginning with $l_0$.
+The first column of a symmetric two-by-two matrix can be arbitrary,
+which proves the last assertion independently at each label.
+\end{proof}
+
+One consequence describes the possible singularity at a critical
+label in the two-jet period calculation. Suppose the rank-four
+symplectic period space $P$ has a Lagrangian $H$ and a unimodular
+vector $l$. For $h\in H$ write
+\[
+ (l\odot h)(x)=\langle x,l\rangle h+\langle x,h\rangle l .
+\]
+The map $h\mapsto l\odot h$ is split injective locally: extend
+$l$ to a basis of $P$ and use the corresponding symplectic
+identification of $\mathfrak{sp}(P)$ with symmetric tensors.
+The diagonal coefficient involving $l$ can be recovered since two
+is invertible. Under the equations $N=l\odot h$ and $Nl=0$,
+writing $z=(z_1,z_2)$ for the class of $l$ in $P/H=H^\vee$
+and $h=(h_1,h_2)$ gives precisely
+\[
+                       z_1 h_1+z_2 h_2=0 .
+\]
+If $z$ is nonzero at the chosen point this eliminates one $h$
+coordinate. If the label is critical, the last assertion of the
+lemma gives two independent $z$ coordinates on the crystalline
+flag space. For any number of such labels with independent flags,
+the completed algebra on disjoint sets of these coordinates,
+the $h$ coordinates and $n$ other free coordinates is a domain
+of dimension $n+3k$ for $k$ critical labels. Indeed the polynomial
+$z_1 h_1+z_2 h_2$ is geometrically irreducible: a product of
+linear forms would have associated quadratic form of rank at most
+two, whereas this form has rank four. The product of the $k$
+geometrically integral affine cones and affine $n$-space is
+geometrically integral of dimension $3k+n$. Homogeneity identifies
+its coordinate ring with the associated graded ring of the
+completion at the vertex. Passing to initial forms proves that the
+completion itself is a domain of the stated dimension.
+
+
+\subsection{A fixed-level test at the original endpoint}
+
+A local Hecke factor at a donor with an isolated character can have
+only the donor character in its augmentation fibre. The following
+test uses the characteristic polynomials of the entire high-weight
+space at the original augmentation. The bound is on their
+coefficients, without a choice of donor factor at augmentation.
+
+\begin{proposition}\label{prop:odd-rm-endpoint-test}
+Let $D^+$ be an affinoid over a finite extension of $\mathbf Q_2$,
+with an original point $o$, a closed donor ball $U$ and a map $z$
+to the open unit polydisc with $z(o)=0$. Write $v_U$ for minus
+the base-two logarithm of the supremum norm on $U$.
+Suppose $v_o(f)\ge\theta v_U(f)$ for some $\theta>0$ and every
+analytic $f$ of norm at most one on $D^+$. Let $Y\to D^+$
+be finite locally free of rank $m$, with an analytic section over
+$U$. On $Y$ fix bounded integral functions $B_i$, for the individual
+Hecke readings, and a bounded integral $a$ nonzero on the section
+and at every lift of $o$. Take $v(a)$ constant on the section
+and equal to $s$ on every lift of $o$.
+
+Fix one sequence of scalar weights $k_j$ tending to two
+$2$-adically. At strict augmentation, fix the actual high-weight
+spaces and the operators $L_j$ for this entire sequence, before
+choosing any tests. For every $L>0$ assume there is $C_L^0$ such
+that the coefficient of $X^i$ in $\det(1-XL_j)$ has valuation at
+least $L\max(0,i-C_L^0)$ for every $i,j$. For any finite list
+of readings use the tests $T=1+\sum_i b_i B_i$, with $|b_i|<1$,
+including $T=1$. Suppose that for every finite set of such tests
+the following properties hold on a common subsequence of this
+fixed sequence.
+\begin{enumerate}
+\item There are reciprocal polynomials $P_{j,T}(z,X)$, with
+constant coefficient one. At $z=0$ they are the actual determinants
+of $1-XL_jT$ on the same finite-dimensional high-weight space,
+where $L_j$ and all individual Hecke operators commute and their
+eigenvalues are integral. Here $T$ denotes the same linear
+combination of these individual operators.
+\item Their coefficients converge coefficient by coefficient on
+$U$ and at $o$ to functions $c_{i,T}(z)$ analytic of norm at most
+one after pullback to $D^+$. On $U$ and at $o$, for every
+$L>0$ the degree-$i$ coefficients before taking the limit have
+valuation at least $L\max(0,i-C_L)$, uniformly in $j$.
+The same limit on the donor section satisfies
+$\sum_i c_{i,T}(z)(aT)^{-i}=0$ there.
+\end{enumerate}
+Then, for every finite list of readings, there are a lift of $o$
+and a sequence of common characters on the genuine $z=0$ spaces
+whose individual readings converge to those of that lift and whose
+$L_j$ values converge to its nonzero value of $a$.
+
+Suppose in addition that there is a bounded finite projective
+complex $C$ over a closed affinoid weight neighbourhood of two at
+this same tame level. Let $H$ be the image of the commuting Hecke
+operators in the endomorphism algebra of $C$ in the homotopy
+category. Assume $H$ is finite over the affinoid, all the
+resulting tuples occur on this single image algebra, and the
+cohomology of the derived weight-two fibre of $C$ is identified
+Hecke-equivariantly with the actual bounded-slope scalar-two
+cohomology at that tame level. The slope bound and the complex
+are independent of the finite test list. Then one lift of $o$
+and one character on this scalar-two cohomology realize all
+the individual readings simultaneously.
+\end{proposition}
+
+Norms of the spectral tests give scalar functions whose smallness
+propagates from the donor section to the terminal ball. A uniform
+bound on the number of bounded-slope characters lets finitely
+many linear combinations isolate one character meeting all the
+prescribed readings. Compactness of the finite character space
+retains them at a limiting point.
+
+\begin{proof}
+Put $b=aT$ on $Y$. All test values are units. Choose $L$ larger
+than the valuation on the donor section, than $s$, and than
+$ms/\theta$. Take the norm down to $D^+$ of the integral function
+\[
+              \sum_{i=0}^{N}c_{i,T}(z)b^{N-i}.
+\]
+On the donor section this function is the negative omitted tail.
+It has valuation at least $L(N-C_L)$ for $N\ge C_L$: the term
+with $i>N$ costs $(i-N)v(b)$ and gains $L(i-C_L)$.
+All other factors of the norm are integral. This last statement
+also holds for a nonreduced fibre, since its determinant of
+multiplication on each local Artin factor is its residual value
+raised to the length. The section supplies at least one such
+factor at every geometric point of the ball.
+The norm is bounded by one on $D^+$. Propagation gives it valuation
+at least $\theta L(N-C_L)$ at $o$. Divide its value there by the
+product of the $m$ values of $b^N$, with scheme multiplicities.
+The new valuation tends to infinity since it is at least
+$\theta L(N-C_L)-mNs$. The individual truncated series converge
+at every lift by the tail bound. Their product therefore vanishes
+in the limit, so some lift $y_T$ satisfies
+\[
+                 P_{j,T}(0,b(y_T)^{-1})\longrightarrow 0.
+\]
+Here one first truncates uniformly at $o$ and then uses coefficient
+convergence at that finite truncation.
+
+There is a uniform bound $r$ on the number of high-weight simultaneous
+characters, counted with multiplicity, with $v(L_j)\le s$.
+Use the whole preassigned sequence and choose $L>s$. Evaluate
+$\det(1-XL_j)$ with the variable scaled by an element of valuation
+$-s$. Its constant term is one, and for $i>C_L^0$ the coefficient
+valuations are at least $(L-s)i-L C_L^0$. The largest index attaining the maximum Gauss
+norm is bounded independently of $j$. Factoring the polynomial
+shows that this index bounds the number of its zeros in the closed
+unit disc: a normalized linear factor has positive-degree
+reduction exactly when its root is in that disc, and reduction is
+multiplicative. This counts eigenvalues of $L_j$ of valuation
+at most $s$. Simultaneous upper triangularization of finitely many
+commuting operators assigns each diagonal slot its character.
+For each test, all other slots give factors of absolute value one
+at $b(y_T)^{-1}$. Since at most $r$ slots remain, some slot
+has $L_j T$ arbitrarily close to $b(y_T)$ for all sufficiently
+late $j$, with the error tending to zero.
+
+The bound $r$ was fixed on the whole sequence. It is therefore possible to
+select a new finite list of tests and pass to its comparison
+subsequence. For $l$ individual readings use $mrl+1$ tests
+$1+\sum_{i=1}^l t^i B_i$ with distinct nonzero $t$ of absolute
+value less than one. At each late weight there are at most $mr$
+pairs of a lift and a slot. A pair serves at least $l+1$ tests.
+The finitely many possible Vandermonde inverses have bounded
+norm, so its $L_j$ value and the $l$ products of its $L_j$ value
+with its individual readings tend to $a(y)$ and $a(y)B_i(y)$
+for the selected lift. Pass to a subsequence with fixed lift.
+Division by its nonzero $a(y)$ gives the first conclusion.
+
+For the second, the finite algebra defines a finite analytic space
+over the closed weight neighbourhood, compact on its Berkovich
+spectrum. A cluster point of the high characters lies over weight
+two, and continuity gives the required readings. Such a character
+occurs on cohomology of the specialised complex. In fact, after
+completion and finite residue extension its nonzero idempotent
+factor in the finite image algebra still acts nontrivially in
+the homotopy category by flatness of completion. If its reduction
+were zero on cohomology, it would be null-homotopic over the
+residue field. Lift a homotopy, so its representative chain map
+now has all entries in the maximal ideal. Its difference from the
+identity is invertible, contradicting the nonzero idempotent in the
+completed endomorphism algebra. The residual factor has just the
+specified character. Finally the set of pairs consisting of a lift
+and a weight-two character is finite. The subsets meeting each
+finite list have the finite intersection property by applying the
+first conclusion to unions of lists. Their intersection is nonempty.
+\end{proof}
+
+For the induced surface the intended functions $B_i$ include the
+good Frobenius traces of its original representation and the
+refinement readings. The determinant in the first hypothesis
+must be taken on the geometric high-weight complex at strict
+augmentation. Producing its uniformly controlled coefficients
+and the vanishing series on an actual donor ball requires a
+comparison of that complex with the positive-level Hecke family.
+The conclusion specifies an eigenspace in scalar-two cohomology.
+One still needs a nonzero vector on the proper holomorphic locus
+to obtain a classical transfer.
+
+
+\begin{proposition}\label{prop:odd-rm-strict-coefficients}
+Let $F$ be totally real of degree $d$. Fix a neat tame level and
+dyadic Siegel parahorics for $\operatorname{Res}_{F/\mathbf Q}
+\mathrm{GSp}_4$. At each scalar cohomological weight $k\ge3$
+use the algebraic coefficient representation of highest weight
+$(k-3,k-3)$ at every embedding, with any fixed convention for its
+central twist. Use the effective arithmetic quotient with the
+trivially acting central units divided out, on the parallel central
+sheet whose coefficient character is trivial on those units.
+On the actual Betti cohomology at this fixed level
+let $U$ be the product, over $v\mid2$, of the Siegel translations
+of one uniformizer. Normalize the coefficient action so that the
+extremal Siegel-Levi weight has unit eigenvalue and the other
+grades have positive valuation. For any product $L_k$ of this
+operator with Hecke chain maps preserving the integral coefficient
+lattice specified below, the reciprocal polynomial
+$\det(1-X L_k\mid H^i)$ satisfies the untested full-sequence bound
+in Proposition~\ref{prop:odd-rm-endpoint-test}. This holds in
+each fixed degree $i$, also for any invariant subquotient of that
+cohomology. The constants depend on the fixed level, the degree and
+the desired tail slope, independently of $k$ and of the integral
+chain maps. The conclusion concerns strict augmentation.
+\end{proposition}
+
+The Siegel cocharacter grades each integral Weyl lattice, with a
+single highest determinant line in grade zero. The normalized
+positive translation contracts higher grades at a rate
+independent of the weight. Counting the low grades in each of
+finitely many cellular terms gives uniform finite-rank
+approximations to its Betti action.
+
+\begin{proof}
+Enlarge a finite coefficient field to contain all embeddings of the
+dyadic completions of $F$. At each embedding take the Weyl lattice
+generated from the highest weight vector by divided powers of
+negative root vectors, or its dual for the transposed convention.
+It is stable under the integral symplectic group, and its torus
+weight spaces are integral direct summands. These properties follow
+from the integral highest-weight construction for the split group
+(Steinberg, \emph{Lectures on Chevalley Groups}, \S2, Theorem~2
+and its Corollary~1(a),(b), p.~17):
+the divided powers have integral commutation formulas, the Weyl
+lattice is a sum of homogeneous weight modules, and the integral
+root subgroups act through their divided-power expansions. Integral
+similitudes act as well, since one can factor off a diagonal integral
+unit torus element. Use the tensor product of these lattices over
+the $d$ embeddings. A central twist only changes the scalar
+removed in the normalization.
+
+For one embedding the zero grade for the Siegel cocharacter is a
+single line. Indeed its Levi highest weight $(k-3,k-3)$ is a
+determinant power of $\mathrm{GL}_2$. The opposite Siegel radical
+has three root spaces, isomorphic to the three entries of a symmetric
+two-by-two matrix, and they commute. The Poincar\'e--Birkhoff--Witt
+ordering, putting these three negative roots before the negative
+Levi root, shows that their monomials on the extremal line span
+the full representation over the coefficient field. The Levi
+lowering operator kills that line. Each application increases the
+contracting cocharacter grade by one. With the opposite choice of
+positive roots the same computation uses the lowest weight line.
+At $v$ a grade $h$ contributes valuation $h/e_v$, where
+$e_v$ is the absolute ramification index. Thus all normalized
+translations have integral matrix entries on the weight-decomposed
+lattice. If $e=\max_{v\mid2}e_v$, the sum of the spaces of
+valuation less than $L$ has dimension at most
+\[
+                    \binom{3d+\lceil e L\rceil}{3d}.
+\]
+Indeed every contributing spanning monomial has total degree less
+than $eL$ in $3d$ generators. Restriction of the translation to
+the complementary weight summands has norm at most $2^{-L}$.
+
+For clarity this estimate applies to the actual fixed-level Betti
+operator. The Borel--Serre compactification of a neat arithmetic
+quotient has a finite cell complex computing its ordinary cohomology
+with these local systems. One can choose cells for the fixed level
+and its Hecke correspondence, with finitely many lifts to the
+universal cover. On a fixed cochain term this gives the usual
+pullback, coefficient action and trace. In the translates needed to
+express it in the original cells the dyadic component of every
+matrix belongs to the double coset of the specified translation:
+changes of level frame on either side have integral parahoric
+components. The cellular incidence coefficients are integers.
+Equivalently use the finite free cellular chains for the neat
+arithmetic group, restrict to the finite-index correspondence
+group and then transfer. The finitely many resulting group-ring
+entries and their finite supports are fixed before choosing any
+coefficient representation. Use one such model for each of the
+finitely many components, transporting the coefficient lattice
+by the chosen dyadic component of the adelic representative on
+each component. This transport puts the two level changes into
+the respective integral parahorics in the local frames. The
+finite cellular models and their Hecke maps are described in
+Urban, \emph{Eigenvarieties for reductive groups}, Lemma~4.2.2,
+\S\S4.2.5--4.2.6 and Lemma~4.2.7. Consequently the matrix of
+$U$ is a sum
+of a fixed finite number of blocks of the form $A t B$, with
+$A,B$ integral and $t$ the normalized coefficient translation.
+The number and sizes of the cell-indexed blocks are fixed; inside
+each block the coefficient rank varies with $k$.
+
+Retain the low-grade summands in each copy of $t$. Their sum has
+rank at most a fixed multiple $R_L$ of the displayed binomial.
+The error has norm at most $2^{-L}$ by the ultrametric inequality.
+Composing on either side with an integral matrix preserves these
+two estimates, so they also hold for the degree-$i$ matrix
+representing $L_k$. Its minors of size $n$ have valuation at least
+$L\max(0,n-R_L)$: in the exterior expansion at most $R_L$ columns
+can come from the retained part. The coefficients of the reciprocal
+determinant have the same bounds. The lower Newton polygon lies
+above this convex piecewise linear bound, so the sum of the $n$
+smallest eigenvalue valuations does also. Any invariant subquotient
+has a submultiset of the term eigenvalues, counted with algebraic
+multiplicity. The same lower bound on partial valuation sums and
+hence on reciprocal coefficients holds on cycles modulo boundaries
+and on any further invariant subquotient. Thus $C_L^0=R_L$ works
+on the entire weight sequence simultaneously.
+\end{proof}
+
+The same bound holds for the common-similitude PEL group
+\[
+ G^*=\{g\in\operatorname{Res}_{F/\mathbf Q}\mathrm{GSp}_4:
+                              \nu(g)\in\mathbf G_m\},
+\]
+with its own fixed effective arithmetic quotient, its induced
+Siegel parahoric at two and the same coefficient representations
+restricted to $G^*$. In this version take one simultaneous
+translation with dyadic component
+$\operatorname{diag}(I_2,2I_2)$ at every place over two, using
+the opposite blocks for the transposed coefficient convention.
+Its multiplier is the same rational number two in every factor,
+so it defines a double coset in $G^*(\mathbf Q_2)$. The
+coefficient normalization again makes the extremal line a unit.
+Each increase of grade at any embedding contributes valuation
+one to this translation: the valuation of two is one in every
+labeled embedding. Thus one may take $e=1$ in the binomial
+bound. Fix a finite cellular model for the arithmetic components
+of $G^*$ and transport their lattices as in the proof. The
+integral matrices on either side of the translation and their
+fixed finite number follow from the same restriction and
+corestriction on those components. This proves the claim for
+the simultaneous translation in this group. Comparing the
+separate dyadic operators of the full similitude group requires
+further level and action comparisons.
+
+For the application to auxiliary signs, the following finite-level
+calculation specifies which old complex is involved. At each of
+$q$ auxiliary places $v$ let $I_v\subset K_v$ be the Iwahori
+and hyperspecial groups. Consider sectors indexed by signs
+$\epsilon_v\in\{1,-1\}$, with the trivial local character for
+$\epsilon_v=1$ and the quadratic character of the residue-field
+similitude for $\epsilon_v=-1$. Both are restrictions of characters
+of $K_v$. Let $a_v$ act on each sector by the scalar $\epsilon_v$.
+Then $\prod_v(1+a_v)$ kills every sector except the one with all
+signs positive, on which it acts by $2^q$. In that sector the
+local system is untwisted at every auxiliary place. The sum of the
+finite Weyl double cosets at the Iwahori level is pullback after
+trace to hyperspecial level: $K_v$ is precisely the disjoint union
+of those double cosets. Trace after pullback multiplies by the flag
+index
+\[
+                 I_n=\prod_v\sum_{w\in W}Q_{v,n}^{\ell(w)} ,
+\]
+where the type $C_2$ Weyl group $W$ has order eight. If the
+residue cardinalities $Q_{v,n}$ tend to one dyadically then
+$I_n\to8^q\ne0$. Thus over the coefficient field the image
+of the normalized Weyl sum is the pullback of the old hyperspecial
+complex. All good operators away from the auxiliary places commute
+with this pullback and trace.
+
+The positive Betti tower itself realizes the all-positive augmentation
+by cochain maps. This holds on all components for the full
+restriction of scalars and for the common-similitude group $G^*$,
+taking the $q$ auxiliary slots at places of pairwise distinct
+rational prime residue characteristics, all completely split in
+$F$. At every other place above one of those primes keep the old
+hyperspecial level. Choose an old level
+neat modulo the scalar center and at each of the $q$ auxiliary
+places use the order-$2^n$ quotient in each direction of the
+effective Iwahori torus. In local diagonal coordinates $(x,y;\nu)$
+the effective torus has coordinates $(x/y,y^2/\nu)$, with
+surjectivity witnessed by $y=1$. In the common-similitude
+group choose this same unit multiplier at every other place
+above the rational prime, for instance with diagonal entries
+$(1,1,\nu,\nu)$. There is only one marked place above it.
+This also proves that the hyperspecial quotient by the imposed
+Iwahori has the ordinary flag index at that one place.
+The residue cardinalities are
+chosen to be $1$ modulo $2^{n+4}$. The open arithmetic variety at
+the kernel of this quotient is a torsor over the Iwahori variety
+under $\Delta_n\simeq(\mathbf Z/2^n)^{2q}$. Indeed a stabilizer
+of an interior point acts through a compact real subgroup modulo
+center and is integral at finite places, so its projective
+arithmetic stabilizer is discrete and finite. Projective neatness
+eliminates it, and the central stabilizers map trivially to this
+torus. The local system of the preceding proposition pulls back
+from the old level.
+
+Here are the precise patch and its specialization. Fix one weight
+and a nonprincipal ultrafilter $\mathcal U$ on $n$. Write $C_n^+$ for singular
+cochains at positive level and $C_n^I$ for those at Iwahori
+level. Choose generators of the effective deck groups, put
+$t=2q$, $S=\mathcal O[[Y_1,\ldots,Y_t]]$ and let
+$\mathfrak m=(\pi,Y_1,\ldots,Y_t)$, for a uniformizer $\pi$.
+Send $1+Y_i$ to the corresponding generator. Define
+\[
+ C^+=\varprojlim_m
+             \prod_{\mathcal U} (C_n^+/\mathfrak m^m C_n^+).
+\]
+For fixed $m$ and almost all $n$ the deck group ring has the
+same quotient by $\mathfrak m^m$ as $S$, since
+$(1+Y_i)^{2^n}-1\in\mathfrak m^m$ eventually. In each degree
+the positive cochains are products of regular deck modules
+tensored with the finite free coefficient lattice, by choosing
+one lift of each downstairs simplex. Augmenting by $Y_i=0$ in
+one such regular module sends the chosen lift to the corresponding
+generator of the local system downstairs, independent of the
+chosen lift. Reduction commutes with the products because all
+the ideals involved are finitely generated. In particular,
+degree by degree there is an isomorphism of complexes
+\[
+ C^+/(Y_1,\ldots,Y_t)C^+
+   \,\simeq\, \varprojlim_m
+                   \prod_{\mathcal U}(C_n^I/\pi^m C_n^I).
+\]
+To justify this passage through the inverse limit, at the $m$th
+jet each term is flat over the fixed finite Artin local ring
+$S/\mathfrak m^m$. Products and ultraproducts preserve the
+finite-relation criterion for flatness here, since the relations
+among a fixed finite list of ring elements are finitely generated.
+Thus those terms are free, and their maps to earlier jets are
+reduction, by the same finite generation. A residue basis can be
+lifted compatibly and is a basis on each jet, by flatness and the
+nilpotence of the maximal ideal. The terms in the inverse limit
+are consequently completions of free $S$-modules on these bases.
+For such modules the augmentation quotient is the completed free
+$\mathcal O$-module on the same basis: coefficientwise one can
+divide every series with zero constant term among the $Y_i$
+by its first nonzero variable, losing at most one adic degree.
+This proves the displayed assertion for the algebraic quotient
+as well as for the completed quotient.
+
+Apply restriction and trace for the maps from the Iwahori varieties
+to the same old hyperspecial variety before taking these jets.
+On singular cochains they are literal chain maps: trace sums
+the lifts of a simplex, and composition counts the lifts in the
+fiber product. Thus trace after restriction is the flag index
+$I_n$, and restriction after trace is the finite Weyl sum.
+These identities pass to both limits. With
+$w=\lim I_n=8^q$ the image of the latter map divided by $w$
+on the rational augmented complex identifies with the patch of
+the old complex. That patch is homotopy equivalent to the actual
+old finite cellular complex over $\mathcal O$, before rationalizing:
+transport the same integral contraction from old singular to old
+cellular cochains through all the jets, and use that every term of
+the finite cellular model modulo $\pi^m$ is a finite set whose
+ultrapower is itself. All operators away from the auxiliary places
+commute with the two level maps, including the fixed dyadic
+correspondence. Therefore the all-positive image has the asserted
+fixed old operator and enjoys the full-sequence coefficient bound.
+Only the positive augmentation is needed in this identification.
+To keep track of the sign convention, write $r=x/y$ and
+$s=y^2/\nu$ and let $\chi$ be the nontrivial quadratic character
+of the residue field units. Since $\chi(y^2)=1$,
+$\chi(\nu)=\chi(s)$. On the two coordinate generators
+$(g,1),(1,g)$ for a generator $g$ of the two-primary quotient,
+the negative similitude character has readings $(1,-1)$.
+On the basis $(g,g),(1,g)$ it has readings $(-1,-1)$.
+The change of basis has determinant one and preserves the
+augmentation ideal. In particular the equal negative readings
+on the first basis would give $\chi(rs)$, a different character.
+
+If the two graph equations at $z=0$ in a chosen basis read
+$1+Y_i=a_v$ at a slot, where $a_v^2=1$, imposing $a_v=1$
+gives both $Y_i=0$. This is an equality of quotient complexes
+term by term since successive quotients impose the sum of the
+two relation ideals. It holds in either basis and uses no
+identification of a negative graph character. The same finite
+old cellular term realizes each integral good
+correspondence or good-operator word, even when the auxiliary
+primes in the word change with the weight. For fixed weight the
+matrices of changing good words have coefficientwise ultralimits
+in the compact finite matrix lattice. No bound on their lengths
+enters the coefficient estimate since composition preserves
+integrality. The comparison of these Betti operators with the
+proposed arithmetic readings at nonzero graph coordinates
+requires its own argument.
+
+\begin{proposition}\label{prop:odd-rm-newton-test}
+Let $p>2$ be a fixed prime split completely in a totally real
+field $F$ of degree $d$. Use the genus-two Siegel cocharacter for
+the split group
+\[
+ G=\{(g_1,\ldots,g_d)\in\mathrm{GSp}_4^d:
+                      \nu(g_1)=\cdots=\nu(g_d)\}
+\]
+over $\mathbf Q_p$, with hyperspecial level $K_p$.
+Let $\mathcal O$ be the integers of a finite extension of
+$\mathbf Q_2$ containing $\sqrt p$. On each spin Satake tuple with
+roots $\alpha_{v,i}$ put
+\[
+ f=\prod_{v=1}^d\prod_{i\ne j}
+                      (\alpha_{v,i}/\alpha_{v,j}-p).
+\]
+This defines an integral spherical Hecke operator. There is an
+integer $c$, depending only on this fixed local datum and a choice
+of open normal pro-$p$ subgroup $K_0\subset K_p$, such that
+$2^c f$ annihilates every nonordinary Newton graded piece of the
+common-similitude PEL Shimura cohomology at hyperspecial level as a derived morphism, after forgetting the Weil action, modulo $2^m$,
+for every $m$. The same $c$ works for varying neat prime-to-$p$ levels
+and coefficient systems carried by the Igusa factor. In
+characteristic zero a single application of $f$ already annihilates
+the corresponding hyperspecial local complex. At every prime $p$
+of good reduction of the original surface and every place of $F$
+above it, the tuple from its Tate module or its dual has
+$f(A)\ne0$.
+\end{proposition}
+
+On a nonordinary Newton stratum an unramified spin parameter has
+a pair of roots whose ratio is the residue cardinality, once the
+contribution of the inner form and its normalization are taken
+into account. A Weyl-invariant polynomial detecting these ratios
+consequently annihilates the local convolution term after a
+uniform integral multiple. Purity of the surface makes the same
+polynomial nonzero on its good parameter.
+
+\begin{proof}
+The displayed Laurent polynomial is Weyl invariant and invariant
+under each simultaneous scaling of the four roots of one factor.
+It descends from the product of the dual similitude groups to the
+dual of $G$. The Satake transform with the normalized Haar measure
+of $K_p$ realizes it over $\mathcal O$. The required powers of
+$\sqrt p$ are units. Write $J_b$ for the Newton group and let
+$C_{b,L}$ be the compactly supported complex of the minuscule
+local Shimura variety over $\mathbf C_p$ at level $L$. The
+dualizing shifts and characters in the Newton formula can be
+included throughout.
+
+First work over $\overline{\mathbf Q}_2$. Denote by $I$ the ideal
+of spectral functions vanishing on all unramified semisimple
+parameters for $G$. Restriction onto the unramified Satake ring
+is surjective, since an invariant function of Frobenius defines a
+spectral function with the prescribed restriction. On
+$P=\mathrm{cInd}_{K_p}^{G(\mathbf Q_p)}1$ the spectral action
+is precisely this restriction. Both sides act by the same scalars
+on the spherical lines of unramified principal series, by
+compatibility with tori and parabolic induction. These scalars
+determine elements of the reduced spherical algebra
+$\operatorname{End}(P)$ by the Satake isomorphism.
+In particular $I$ acts by zero on $P$ and hence on
+$C_{b,K_p}$ as derived morphisms. Indeed the latter is, up to
+shift, the Newton restriction of the minuscule Hecke functor
+applied to $j_!P$ for the neutral stratum. The spectral action
+commutes with this Hecke functor and restricts to the actual
+degree-zero Bernstein center of $J_b$. These assertions are
+Fargues--Scholze, \emph{Geometrization of the local Langlands
+correspondence}, Definition IX.0.2(i), Corollary IX.0.3, the
+proof of Theorem IX.3.1 and Theorem IX.7.2.
+
+On a characteristic-zero Bernstein block of $J_b$ all ambient
+semisimple parameters have conjugate restrictions to inertia.
+Indeed they have supercuspidal supports obtained by unramified
+twists of the same Levi representation, up to conjugacy.
+Fargues--Scholze, Theorem IX.0.5(ii),(viii), gives twisting and
+parabolic induction for these parameters. The further central
+normalization of the Newton Levi in Theorem IX.7.2 is unramified.
+The block center is the reduced coordinate ring of a finite
+quotient of the torus of unramified twists, and its closed points
+are exactly these supports (Bernstein--Deligne, as described in
+Haines, \emph{The stable Bernstein center and test functions for
+Shimura varieties}, \S3.3). If the common inertia is nontrivial,
+the image of $I$ has no simultaneous closed zero on this block.
+In fact a closed zero would give a spectral character factoring
+through the unramified Satake ring, and semisimple parameters are
+determined by their excursion characters (Fargues--Scholze,
+Definition IX.0.4). The Nullstellensatz shows that $I$ generates
+the unit ideal of this block center, so its part of $C_{b,K_p}$
+is zero.
+
+For a block with trivial ambient inertia, $f$ vanishes
+at every closed point when $b$ has a nonordinary factor. For one
+symplectic factor, besides the ordinary slopes there are the basic
+slopes $(1/2,1/2,1/2,1/2)$ and the intermediate slopes
+$(0,1/2,1/2,1)$. Indeed noncentral slopes occur in dual pairs,
+and a slope with denominator $h$ needs multiplicity divisible by
+$h$ in the isocrystal. In the intermediate case the middle
+isocrystal of slope $1/2$ has endomorphism division algebra the
+quaternion division algebra $D_p$. Its similitudes give the
+$D_p^\times$ factor in the Newton Levi, the outer paired lines
+contributing a split torus. An irreducible representation of
+$D_p^\times$ has an essentially discrete-series
+$\mathrm{GL}_2$ parameter. Its Weil representation is irreducible
+or its monodromy operator $N$ is nonzero.
+Hansen--Kaletha--Weinstein, \emph{On the Kottwitz conjecture for
+local shtuka spaces}, Theorem~6.6.1, identifies its semisimple
+parameter. Scalar inertia and semisimple Frobenius would make an
+irreducible two-dimensional Weil representation reducible.
+The case $N\ne0$ gives a pair of Frobenius eigenvalues of ratio
+$p$ or $p^{-1}$ in the spin representation. The Newton
+normalization is scalar on each irreducible summand of the dual
+Levi and preserves this ratio.
+
+In the basic case $J_b=\mathrm{GU}_2(D_p)$ is the nonsplit
+inner form. Hamann, \emph{Compatibility of the Fargues--Scholze
+and Gan--Takeda local Langlands}, Theorem~1.1 and \S2.2,
+identifies its semisimple parameter with that of the
+Gan--Tantono correspondence. The local field is unramified over
+$\mathbf Q_p$ and $p>2$. If inertia were scalar and $N=0$, the
+parameter would be contained in a torus, since Frobenius is
+semisimple and the group is split on the dual side. It would
+therefore factor through an irrelevant Borel for the nonsplit
+inner form. Relevance excludes this possibility. Again $N\ne0$
+forces the ratio $p$ or $p^{-1}$ between two spin eigenvalues, by
+the Frobenius conjugation relation for $N$ and faithfulness of the
+spin representation.
+
+For the common similitude, embed $J_b$ into the product of the
+individual Newton groups. Adjoin the central group
+$S=\{1\}\times(\mathbf Q_p^\times)^{d-1}$ of scalars in the
+last $d-1$ factors. Its intersection with $J_b(\mathbf Q_p)$ is
+$\{1\}\times\{1,-1\}^{d-1}$. Extend the central character on
+this finite group to $S$, using the finite residue-unit group
+and the decomposition of $\mathbf Q_p^\times$ at odd $p$.
+The representation thereby extends to $J_b(\mathbf Q_p)S$,
+which has finite index in the product since the ratios of
+multipliers are measured modulo squares. Its induction has finite
+length, since restriction back to this normal subgroup is a finite
+sum of conjugates. An irreducible quotient contains the original
+representation on restriction by Frobenius reciprocity.
+Fargues--Scholze, Theorem IX.0.5(v),(vi), now identifies the
+parameter of the constituent with the image of the product
+parameter under the central quotient of dual groups. Trivial
+ambient inertia thus gives scalar inertia on each individual
+spin tuple, as required above. Hence a nonordinary factor makes
+$f=0$ at every closed point of the block. The block center is
+reduced, so $f$ itself acts there by zero. The Bernstein
+decomposition and the preceding two cases give $f=0$ on
+$C_{b,K_p}$ as a derived endomorphism.
+
+It remains to retain uniformity in the tower. Fargues--Scholze,
+Theorem IX.3.1, makes $C_{b,K_0}$ compact in the ordinary
+derived category of smooth integral $J_b(\mathbf Q_p)$
+representations. Compactness gives
+\[
+ \operatorname{End}(C_{b,K_0})[1/2]
+     =\operatorname{End}(C_{b,K_0}[1/2])
+\]
+over the respective coefficient rings. Indeed the localization of
+the target is the filtered colimit of multiplication by two, and
+extension of scalars is left adjoint to restriction of scalars.
+The same compactness argument permits faithful scalar extension
+on rational maps to $\overline{\mathbf Q}_2$. In particular the
+integral pull--trace $rft$ at $K_0$ is rationally zero, where
+$r:C_{b,K_p}\to C_{b,K_0}$ and $t$ is trace. One fixed power
+of two therefore kills $rft$ in the integral derived category.
+Composing with $t$ on the left and $r$ on the right multiplies
+$f$ by $[K_p:K_0]^2$. This fixed index costs only its two-part.
+
+Daniels--van Hoften--Kim--Zhang, \emph{Igusa stacks and the
+cohomology of Shimura varieties}, Theorem~8.26, gives the actual
+Newton filtration with each graded term the derived convolution
+of the Igusa object and this local complex, with its prescribed
+twist and shift, at infinite $p$-level and with coefficients
+$\mathcal O/2^m$. Finite-level cohomology is recovered by
+derived invariants by Cartan--Leray descent for the tower.
+At pro-$p$ level $K_0$ taking smooth invariants is exact for these
+coefficients; the averaging idempotent at $K_0$ consequently
+selects the local factor in the convolution. The
+integral local complex reduces to the one with these coefficients
+by the compact-support construction in the proof of
+Fargues--Scholze, Theorem IX.3.1. Apply reduction and derived
+convolution with the actual Igusa factor to the fixed zero
+morphism on $C_{b,K_0}$. To pass from $K_0$ to $K_p$, use
+restriction and corestriction for the finite quotient $K_p/K_0$
+on the filtered complexes, including their graded terms. These
+maps are induced on derived invariants by the two maps between
+the trivial module and its induced permutation module, whose
+composite on the trivial module is multiplication by $[K_p:K_0]$.
+Their corner $rft$ at $K_0$ is the actual Hecke correspondence
+already killed there, by the $G(\mathbf Q_p)$-equivariance of
+the convolution. Composition on both sides therefore gives the
+asserted fixed index square at $K_p$, also when the quotient has
+even order.
+The finite set of $b$ admits one common exponent $c$.
+Finally, all good spin roots of an abelian surface have the same
+nonzero complex absolute value. Their ratios have absolute value
+one and cannot equal $p$.
+\end{proof}
+
+The Newton calculation concerns the PEL group with common
+similitude. Applying it to the earlier fixed-level complex of the
+full restriction of scalars also requires a comparison of their
+arithmetic connected components and of the Hecke action on them.

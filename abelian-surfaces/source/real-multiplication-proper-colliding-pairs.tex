@@ -1,0 +1,362 @@
+\subsection{A split last row on a colliding pair and the proper comparison}
+\label{sec:odd-rm-rank-clifford}
+
+Fix a split coefficient field $k$ of characteristic zero. Let $B$ be
+the finite local Hecke image on one genuine parameter fibre, with
+residue field $k$ and maximal ideal $\mathfrak n$. The finite
+$B$-module $M$ below is nonzero; it may have arbitrary Hecke
+multiplicity and need not be free. Keep the fixed low weight
+exactly on $B$, including its nilpotents.
+
+\begin{lemma}\label{lem:odd-rm-colliding-last-row}
+Let $W$ be free of rank four over $B$, with an endomorphism $S$
+whose characteristic polynomial is
+$(X-a)^2(X-b)^2$, $a-b\in B^\times$. Suppose there is a
+surjective $B$-linear row $\lambda:W\to B$ satisfying
+$\lambda S=b\lambda$. Suppose the residual $S$ is semisimple on
+the generalized $b$-block. Then on the rank-two $b$-block $W_b$
+there is a basis $e_1,e_2$ in which
+\[
+          (S-b)e_1=0,\qquad (S-b)e_2=c\,e_1,\qquad
+          c\in\mathfrak n.                                      \tag{1}
+\]
+The same statement applies when a completed variable-weight family
+has been restricted to this fixed-weight fibre, provided the
+characteristic polynomial and the surjective row hold there.
+\end{lemma}
+
+\begin{proof}
+B\'ezout for the two coprime polynomial factors and
+Cayley--Hamilton split $W=W_a\oplus W_b$. The ranks are two by
+reduction to $k$; finite projectives over $B$ are free. The
+characteristic polynomial on $W_b$ is exactly $(X-b)^2$.
+Indeed the two block characteristic polynomials reduce to the
+indicated coprime factors; uniqueness of monic coprime
+factorization over the Artinian local ring identifies the factors.
+One can check uniqueness successively modulo $\mathfrak n^j$:
+the two correction polynomials have degrees below the factor
+degrees and their cross sum vanishes modulo the next power.
+Reducing modulo the two coprime residue factors kills both
+corrections.
+
+The row kills $W_a$, since $S-b$ is invertible there. It is
+surjective on $W_b$. Its kernel is a free summand of rank one;
+choose $e_1$ generating it and $\lambda(e_2)=1$. In this basis
+$S$ is triangular with second diagonal entry $b$. Its trace is
+$2b$ by its actual characteristic polynomial, so the first entry
+is $b$. Semisimplicity on the residue block with its unique
+eigenvalue $b$ kills the residual upper-right entry. This proves
+(1). The same trace argument before specialization gives the other
+labelled root on the kernel of the last row, even when the
+difference of the two roots is a zero divisor.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-two-term-sen-defect}
+Suppose the proper coherent primary at the specified old level is
+computed in two neighboring degrees by $f:P\to J$. Suppose the
+genuine Sen comparison on this cut gives an exact sequence
+\[
+       0\longrightarrow J\xrightarrow{\iota}E
+              \xrightarrow{q}P\longrightarrow0,\qquad
+       N=\iota f q
+\]
+up to a nonzero scalar. All dimensions in this statement are
+over $k$. If $E=W_b\otimes_B M$ with the $N$-action of (1),
+then the sum of the dimensions in the two proper degrees is
+\[
+                    2\dim_k(M/cM)\ \ge\
+                    2\dim_k(M/\mathfrak n M)>0.                 \tag{2}
+\]
+\end{proposition}
+
+\begin{proof}
+Surjectivity of $q$ and injectivity of $\iota$ give
+$\operatorname{rank}_k f=\operatorname{rank}_k N$.
+Rank--nullity on the actual proper complex gives
+$\dim\ker f+\dim\operatorname{coker} f
+=\dim E-2\operatorname{rank}_k N$. In the basis of (1) the
+image of $N$ is $e_1\otimes cM$ and $\dim E=2\dim M$. This
+proves (2) by Nakayama. Nothing in the calculation identifies
+the geometric inclusion $\iota$ with the first chosen basis
+vector, or its quotient $q$ with the row $\lambda$.
+\end{proof}
+
+For the ordinary Siegel threefold the geometric two-term input for
+$\omega^{(1,1;-w)}$ is precisely
+\href{https://arxiv.org/html/2502.20645v1#S4.SS10}{Boxer--Calegari--Gee--Pilloni,
+Propositions 4.10.3 and 4.10.6, (4.10.9), and Theorem 4.10.12}.
+The degrees in this case are two and three, the scalars in the
+comparison use their normalization, and one must be on their
+specified ordinary cut with its stated localization hypotheses.
+For use on an arithmetic branch the whole-module tensor action
+and the split last Sen row are the inputs of
+Propositions~\ref{prop:asmp-mixed-recovery}
+and~\ref{prop:asmp-last-sen-lift}. A semisimple residue at a
+de Rham point is required for the actual rank-four Sen action.
+The two-term argument uses the arithmetic row and the comparison
+of the endomorphism with the Cousin map; it does not require a
+coefficient-algebra-linear section of that Cousin sequence.
+
+\begin{proposition}\label{prop:odd-rm-clifford-last-lines}
+Suppose the total arithmetic source of
+Theorem~\ref{thm:asmp-clifford-complex} is concentrated in its
+specified degree $n$. On its retained old primary, let $E$ be a
+simultaneous summand for the colliding root pairs, with projection
+commuting with all the square-zero face operators $T_i$ in that
+theorem. Suppose there is a $B$-linear description
+\[
+         E=(W_{1,b_1}\otimes_B\cdots\otimes_B W_{d,b_d})
+                         \otimes_B M
+\]
+of the whole summand with its actual operators. At each index let
+$T_i$ act as (1) on its own factor, up to a unit, and as the
+identity on the spectator factors in this tensor operation.
+Each $W_{i,b_i}$ has its own split row, its actual characteristic
+polynomial, and its own residual semisimplicity as in
+Lemma~\ref{lem:odd-rm-colliding-last-row}. Then there is a
+nonzero class in the common kernel modulo its intersection with
+the sum of the images. More precisely this quotient contains
+a copy of
+\[
+               M/(c_1,\ldots,c_d)M.                             \tag{3}
+\]
+Corollary~\ref{cor:asmp-clifford-complex} then gives nonzero
+cohomology of its actual tuple of two-cell extensions on that
+primary. If the tuple computes the indicated proper coherent
+complex on this primary, there is a nonzero proper class in the
+allowed degrees and coefficients.
+\end{proposition}
+
+\begin{proof}
+In the tensor basis write $e_+=\bigotimes_i e_{i,1}$. For every
+$m\in M$ one has $T_i(e_+\otimes m)=0$. The projection to the
+$e_+$ coordinate of the sum of all $T_iE$ lies in
+$(c_1,\ldots,c_d)M$. Conversely, a pure tensor with the $i$th
+entry $e_{i,2}$ and every other entry $e_{j,1}$ is sent by $T_i$
+to $e_+$ times $c_i$, up to its unit. Hence
+\[
+ (e_+\otimes M)\cap\sum_i T_i E=e_+\otimes (c_1,\ldots,c_d)M .
+\]
+The commuting summand projector makes the same intersection
+identity valid with the images taken in the entire source. The
+quotient in (3) maps onto $M/\mathfrak nM$ and is nonzero.
+On the Clifford complex a common-kernel class is closed, and its
+component can be a boundary only if it belongs to the sum of
+the images. The concentration hypothesis is what identifies this
+test on ordinary cohomology with the test in the derived source.
+The cited corollary proves the asserted two-cell nonvanishing.
+In the presence of the stated proper identification this retains
+the same component, finite signs and good Hecke action.
+\end{proof}
+
+Each tensor factor in this argument is indexed by the operator
+in the comparison. A split coefficient field separates the
+algebraic embeddings. It does not split a $2$-adic place of the
+number field into independent decomposition groups, nor does
+it produce one independent arithmetic Sen action at every
+embedding. At a place with several embeddings the requisite
+factor actions must be identified on the true common local
+representation, with the common cyclotomic normalization and
+the labelled comparison. A single total Sen action whose
+restriction has semisimple residual sum does not by itself imply
+(1) for each summand. For example, adding $J$ and $-J$ for a
+nonzero square-zero matrix $J$ can give a semisimple zero sum.
+Likewise the groups, coefficient levels and normalized positive
+translations in the full restriction of scalars must be the
+ones in the stated support comparison. The ordinary two-term
+calculation over $\mathbf Q$ only supplies the one-place
+geometric example above.
+
+\begin{proposition}\label{prop:odd-rm-clifford-projective-return}
+Let $R$ be the completed local ring of the actual arithmetic
+polydisc at $o$, with residue field $k$. Write $R_j=R/\mathfrak m^j$.
+Use a system $Q_j$ of actual geometric two-cell complexes with
+their equivariant derived coefficient triangles for the maps
+$R_{j+1}\to R_j$. In these triangles the kernel term is $Q_1$
+tensored with $\mathfrak m^j/\mathfrak m^{j+1}$. Put
+$Q_R=\mathbf R\!\varprojlim_j Q_j$. Retain the required finite
+signs. Assume $H^*(Q_1)$ has finite total dimension and its
+specified old derived good primary injects into, or is identified
+with a subquotient of, a finite sum of actual proper old coherent
+groups with the indicated coefficients and signs, equivariantly.
+For the subquotient formulation it suffices that occurrence of
+the primary in $H^*(Q_1)$ implies occurrence in that finite sum.
+
+Suppose the allowed good projective readings are scalar functions
+on this same $R$, with the prescribed values at $o$. Let
+$L/\operatorname{Frac}R$ be a field extension. If the generic
+matching character is present on
+$H^*(Q_R\otimes_R^{\mathbf L} L)$, then the specified old
+projective character occurs in proper coherent cohomology in
+some degree. In particular it suffices to obtain that generic
+occurrence through Proposition~\ref{prop:odd-rm-clifford-last-lines}
+on the base change of this actual diagram.
+\end{proposition}
+
+\begin{proof}
+Suppose the specified old character is absent from the proper
+groups. It is then absent from $H^*(Q_1)$. Split the finitely many
+characters of the latter over a residue field extension, with
+the corresponding scalar extension of the coefficient diagram.
+Choose finitely many of the allowed good tests distinguishing
+each of them from the desired character. Over the infinite
+coefficient field some linear combination $U$ of these tests
+differs in value between the desired character and every one of
+the finitely many others: avoid one proper hyperplane for each.
+Write $a\in R$ for that same combination of the given arithmetic
+readings. The endomorphism $U-a(o)$ of $Q_1$ is a quasi-isomorphism,
+since on each finite primary of cohomology it is the sum of a
+nonzero scalar and a nilpotent. When $Q_1$ is acyclic this
+assertion holds for every $U$.
+
+The action $U-a$ is a morphism on the actual coefficient
+triangles. On their kernel terms it acts as $U-a(o)$. Induction
+on $j$ makes $U-a$ a quasi-isomorphism on every $Q_j$.
+Derived inverse limit preserves this isomorphism, and so does
+derived base change to $L$. On the purported generic matching
+primary the same operation has zero residual value. A finite
+nonzero primary cannot carry such an operation invertibly;
+one may equally pass to its literal eigenspace after field
+extension. This is the contradiction. The proof compares
+the two-cell geometric system with the proper complex only at
+augmentation. The varying scalar $a$ lives on the arithmetic
+domain; the operators on the jets are the actual Hecke
+correspondences, with their own coefficient changes.
+
+For use on a Frobenius-dense set of spherical projective tests,
+the separating list in the proof is chosen from that same set
+after the prescribed bad places are removed. The old source for
+the rational return is then precisely the one required by
+Corollary~\ref{dfs:dense-proper}, or by its mixed-weight version
+Corollary~\ref{dfs:mixed-weights} when the proof uses different
+admissible local coefficient lines at different real labels.
+\end{proof}
+
+\begin{lemma}\label{lem:odd-rm-clifford-dimension}
+In the notation and hypotheses of Theorem~\ref{thm:asmp-clifford-complex}
+put $J=\bigcap_i\ker T_i$ on $H^n(P)$ and
+$h=\dim_k\big(J/(J\cap\sum_i T_iH^n(P))\big)$. Then
+\[
+                          \dim_k H^*(Q)\ge h                    \tag{4}
+\]
+with the sum taken over all degrees on the left.
+\end{lemma}
+
+\begin{proof}
+Use $A$ with its $2^d$ toggle basis elements and the differential
+$D_z=d+zU$ in the proof of the cited theorem. Choose $h$
+representatives independent modulo the sum of the images.
+For each representative and each basis vector of $A$, lift its
+tensor to a polynomial cycle in that proof. Its coefficient of
+$z^j$ has original cochain degree $n-j$, and the constant
+cohomology classes are independent modulo
+$(\sum_i T_iH^n(P))\otimes A$.
+All $2^d h$ cycles are independent in parity-folded cohomology
+over $k(z)$. Here are the details for variable coefficients in a
+putative relation. Clear the denominators of its coefficients.
+The sum of the exponent of $z$ and the original cochain degree
+is homogeneous of degree $n$ on every lifted cycle. Since
+$D_z$ raises that sum by one, the coefficient combinations
+coming from each fixed power in the polynomial relation are
+boundaries separately: expand a rational primitive as a Laurent
+series at zero and retain only its required total degree.
+Boundedness of the original complex makes this selection finite.
+Divide by the corresponding power of $z$ and take a nonzero
+constant-coefficient combination. The Laurent primitive argument
+of the theorem removes all poles of order above one by exactness
+above $n$. At exponent zero its residual class belongs to the
+image of $U$ on $H^n(P)\otimes A$. In every $A$-coordinate this
+would put the combination of the original classes in
+$\sum_i T_i H^n(P)$, a contradiction.
+
+After the cardinality rescaling with $t=z^{-1}$, both parity
+cohomology modules are finite over $k[t]$ and their total rank
+is at least $2^d h$. Their reductions at $t=0$ inject into
+the special parity cohomology. The latter consists of $2^d$
+copies, with parity shifts, of the parity fold of $Q$. Division
+of the resulting dimension inequality by $2^d$ gives (4).
+The good-truncation argument of Lemma~\ref{lem:asmp-unbounded-vertex}
+gives the same result for its bounded-cohomology vertices.
+\end{proof}
+
+There is a quantitative version of the return in
+Proposition~\ref{prop:odd-rm-clifford-projective-return}.
+Suppose $Q_R$ is perfect with actual derived fibre $Q_1$ and
+the generic matched primary of its cohomology has total dimension
+at least $h$. Then the total dimension of the matched primary
+of $H^*(Q_1)$ is at least $h$. Indeed choose $U$ distinguishing
+the old target value from every other old value as in the proof
+of that proposition. Take $N$ greater than the nilpotence indices
+on the old matched and generic matched cohomology, and form the
+perfect cone of $(U-a)^N:Q_R\to Q_R$. Over any field the sum of
+the dimensions of this cone's cohomology is twice the nullity of
+$(U-a)^N$ on total cohomology, by its long exact sequence. It
+is therefore at least $2h$ generically and is precisely twice
+the old matched dimension at augmentation. A perfect complex
+has total cohomology dimension on the residue at least its
+generic value: after taking a local finite free model, the ranks
+of its differentials can only decrease on the residue. This
+proves the assertion without lifting any Hecke idempotent.
+
+In particular set $h=\dim M/(c_1,\ldots,c_d)M$ at the matched
+generic primary in Proposition~\ref{prop:odd-rm-clifford-last-lines}.
+If the actual comparisons at augmentation from $Q_1$ to the
+full proper coefficient are given by a finite sequence of
+equivariant triangles, it suffices that the sum of the total
+dimensions of their correction terms on the old matched primary
+be strictly less than $h$. The long exact sequences give this
+bound for arrows in either direction. The correction terms
+include the difference between finite and analytic coefficients
+and the complementary Bruhat supports wherever they occur.
+
+For example the proof of Proposition 4.10.3 cited above gives
+a numerical test for the complementary supports of the finite
+$(1,1;-w)$ line on the Siegel threefold. In its normalization
+the two omitted strata, of lengths zero and one, have lower
+bounds $\mathrm{ord}+\gamma$ and $\mathrm{ord}+\alpha$,
+respectively. Here $\alpha=(1,-1;0)$, $\beta=(-2,0;0)$ and
+$\gamma=\alpha+\beta$. In the same central slice write the
+difference of the actual slope from the ordinary slope as
+$u\alpha+v\beta$. Domination of either omitted bound requires
+$u\ge1$. Thus $u<1$ kills both complementary terms; at
+$u=1$ and $v<1$ the length-zero term is still excluded.
+This argument concerns the finite-coefficient complement.
+The finite-to-analytic comparison at the remaining strata
+has its own bounds. The strong support slope estimate used
+here has the group hypotheses of
+\href{https://arxiv.org/html/2502.20645v1#S4.SS6}{Boxer--Calegari--Gee--Pilloni,
+Theorem 4.6.60 and Remark 4.6.62}. For a nonsplit
+restriction of scalars one must verify the applicable estimate
+on that datum and the chamber normalization of its actual
+positive torus readings.
+
+On the same single Siegel datum the two rank-one Levi BGG
+corrections can be checked in these coordinates. In the
+unshifted smooth normalization their bounds at the retained
+lengths two and three are respectively $\mathrm{ord}+\gamma$
+and $\mathrm{ord}+\alpha$. To see this, let $\kappa=(1,1;-w)$
+and disregard the fixed central entry in the root calculation.
+For a vertex $x$ the finite highest weight is
+$\nu=-x^{-1}w_{0,M}\kappa$; undo the common character-line
+twist on both sides of its Verma comparison. The lower bound
+for that unshifted Verma is
+$x^{-1}w_{0,M}(\kappa+\rho)+\rho$. Here
+$\rho=(-1,-2)$, $w_{0,M}=s_\alpha$ interchanges the
+coordinates, and $s_\beta$ negates the first one. The expression
+is $(-1,-1)$ at both $x=s_\beta s_\alpha$ and
+$x=s_\beta s_\alpha s_\beta$. The positive simple root of the
+conjugated Levi is $x^{-1}\alpha$, equal to $\gamma$ and
+$\alpha$ at these two vertices. The Levi representation is a
+line, so its BGG kernel has highest weight $\nu-x^{-1}\alpha$.
+Subtracting that new weight in Theorem 4.6.60 increases the
+smooth lower bound by $x^{-1}\alpha$. This also recovers the
+explicit $(0,2;w)$ correction at length three in the proof of
+Proposition 4.10.6. Consequently $u<1$ excludes both BGG
+corrections and both complementary finite-coefficient strata
+on this datum. At $u=1,\ v<1$ only the length-three BGG
+correction and the complementary length-one stratum remain
+possible by these estimates; each sits on the $\alpha$ bound.
+This checks the geometric line comparison on the indicated
+finite slope. The identification and concentration of the
+genuine arithmetic total source at that slope are separate
+inputs of the Clifford proposition.

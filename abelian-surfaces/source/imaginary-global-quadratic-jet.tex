@@ -1,0 +1,480 @@
+\section{A prescribed coarse quadratic jet on the original group}
+\label{sec:asmp-global-quadratic-jet}
+
+This section constructs four independent quadratic readings in the
+cyclotomic-radical kernel. They remain detectable when the entire
+first derivative is multiplied by an arbitrarily high power of two.
+The construction starts on the field of the original cocycle. Its
+coarse precision, and the determinant bounds obtained at that
+precision, can be fixed before the geometric auxiliary approximation.
+
+Use the multiplier and lattice convention of the two endpoints
+throughout. Let $F_0$ be totally real, solvable and Galois over
+$\mathbf Q$, and let $S$ contain all old places, including those
+above two and infinity. Fields in a tower carry all the places over
+this set. Let $r$ be the original integral symplectic similitude
+representation on the polarized order of
+Section~\ref{sec:asmp-paired-integral}, unramified outside $S$.
+Assume that the geometric endomorphism algebra of the original
+surface over $\mathbf Q$ is precisely a real quadratic field and that its
+endomorphisms have field of definition $\mathbf Q(i)$ or
+$\mathbf Q(\sqrt{-2})$. Over a fixed finite coefficient extension
+$k/\mathbf Q_2$ splitting the endomorphism algebra, the two
+real-multiplication eigenplanes are $U,W$.
+Write $\mathcal O$ for the integers of $k$, $\mathcal O_j=\mathcal O/2^j$,
+$L$ for the fixed-multiplier Lie lattice in the order, and
+\[
+ L_D=L\cap(\mathfrak{sp}(U)\oplus\mathfrak{sp}(W)),\qquad
+ L_X=L\cap X ,
+\]
+where $X$ is the rational off-diagonal Lie summand. Each lattice
+is stable, also under group elements interchanging the two planes.
+Their direct sum has finite index in $L$. Fix coordinates on both,
+and clear once the denominators of their rational projections and
+of passage between these coordinates and the order. Use
+$v_2(2)=1$. Let $\mathcal P=\mathbf Q(\mu_{2^\infty},2^{1/2^j}:j\ge1)$.
+Assume a continuous cocycle $c$ on $G_{F_0,S}$ with coefficients in
+$X$, nonzero in rational cohomology, has been supplied. Multiply
+it and its fixed local tangent representatives by a common nonzero
+power of two so they, and the fixed local changes of frame used with
+them, are integral, with $c$ valued in $2L_X$. This rescaling is
+fixed throughout.
+
+\begin{lemma}\label{lem:asmp-additive-prescription}
+Let $F$ be a ground as above and $J$ a finite free $\mathcal O$-lattice
+with continuous action unramified outside $S$. Fix a finite precision
+$j$, and a local cocycle class with coefficients in $J/2^jJ$ at each
+old place. At finitely many further odd places outside $S$ one may
+also prescribe unramified classes. After passing to a totally real
+solvable Galois enlargement, split above the old and additional
+prescription places, there is a global cocycle, unramified outside
+the old places, with the prescribed local classes. The enlargement
+may be disjoint over $F$ from a given Galois extension unramified
+outside finitely many rational primes. Extra finite sets of places
+may be kept split as in Lemma~\ref{lem:asmp-paired-aux-field}.
+At a prescription place where the action on $J/2^jJ$ is trivial,
+the Frobenius value itself is preserved at a chosen based lift.
+\end{lemma}
+
+The prescribed Frobenius values can first be imposed as local
+cohomology classes by enlarging the set of places. The classes are
+unramified at the additional places, so a global representative
+descends after those places are removed. Triviality of the local
+action turns the equality of classes back into an equality of values.
+
+\begin{proof}
+Temporarily include the prescription places in the old set. When the
+split list is specified by rational primes, include every place over
+their rational supports, using a zero unramified prescription at an
+additional place with no specified data. Induct
+from zero to $j$ by single powers of two. At step $n+1$ take a
+continuous set-theoretic lift of the current global cocycle, using
+a section of its finite coefficient quotient. Its differential
+lies in $2^nJ/2^{n+1}J=J/2J$. Choose a lift of each local primitive
+relating the current class to the restriction of the prescribed
+one. The difference between the lifted global cochain and the
+prescribed local cocycle, adjusted by the coboundary of that lift,
+belongs to this same kernel and has differential the restriction
+of the global error. At step one these are just the zero global
+error and the prescribed local cocycles, up to sign. The kernel
+is a finite $\mathbf F_2$-module with the action of a finite
+quotient. This description also holds for ramified $\mathcal O$.
+Lemma~\ref{lem:asmp-paired-obstruction} gives a global correction
+and the local primitive corrections over an even split extension,
+allowing a finite set of temporary odd ramification primes. Subtract
+the correction from the provisional lift. At a new temporary prime
+the previous cocycle was unramified and the coefficient action is
+unramified, so the new inertia homomorphism is valued in the binary
+kernel. Wild inertia is trivial there, and even tame ramification
+kills this homomorphism. Take the Galois choice of
+Lemma~\ref{lem:asmp-paired-aux-field}, preserving all the specified
+splittings and the avoidance extension (composited with the current
+field at each step). Successive disjointness over the current field
+preserves disjointness over the initial field, by degrees on each
+finite subextension. The transport of the local primitives is the
+one in Lemma~\ref{lem:asmp-paired-obstruction}. In particular a
+chosen place above a split prescription may use its original
+embedding. At the end the local classes at the additional places
+are unramified. A coboundary vanishes on their inertia since the
+coefficient action there is unramified. The cocycle thus vanishes
+on inertia and on all its conjugates, and descends to the group
+unramified outside the original $S$. When the entire decomposition
+group acts trivially every local coboundary is zero.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-prescribed-coarse-cross}
+Fix $h\ge1$. There are constants and a precision $M>h$, depending
+only on the original marked data, $c$ and $h$, with the following
+properties. On an enlargement $F_c/F_0$ as in
+Lemma~\ref{lem:asmp-additive-prescription} there is an actual
+homomorphism
+\[
+              (1+s^2 c_*(g))r(g)
+       \quad\hbox{over }\mathcal O_M[s]/(s^3).
+\]
+Here $c_*$ is a cocycle in the image of $2^hL_X$ modulo $2^M$. At all old places it is a coboundary with primitive also in that
+image. There are six based words and four further based words in
+$G_{F_c\mathcal P}$ giving a coarse table. The original logarithms
+of the first six form a rational basis of the block-diagonal Lie
+algebra. The original matrices of the last four are one through
+the coarse precision, and their four quadratic values have an
+invertible rational determinant detectable through that precision.
+The determinant bounds may be fixed before $M$ and before the choice
+of the auxiliary surface. The ten-word table for $c$ in
+Lemma~\ref{lem:asmp-cross-log-span} is retained.
+\end{proposition}
+
+The prescribed local crossed tangents define additive conditions
+on a finite quotient of the arithmetic group. Choosing a global
+cocycle with those restrictions realizes the coarse off-diagonal
+variation. The finite test quotient also retains the determinant
+information needed after the global field is enlarged.
+
+\begin{proof}
+The block group $H=\operatorname{SL}(U)\times\operatorname{SL}(W)$
+is the Zariski closure of the original image on the radical
+kernel, by the proof of Lemma~\ref{lem:asmp-cross-log-span}.
+Choose three actual words with matrices $A_a,A_b,A_d$ there such
+that
+\[
+       E=(1-\operatorname{Ad}[A_b,A_d])(1-\operatorname{Ad}A_a)
+            \quad\hbox{is invertible on }X .
+\]
+In fact a diagonal element $(\operatorname{diag}(t,t^{-1}),1)$
+with $t\ne1$ has no fixed vector in $\operatorname{Hom}(W,U)$. Elements of this kind with $t\ne1$ also occur as commutators
+by taking the anti-diagonal Weyl matrix and a diagonal matrix in
+the first special linear group. The two nonvanishing determinant
+conditions therefore define a nonempty open in $H^3$ and density
+gives the words. Choose six further words very close to one on
+the radical kernel with independent original logarithms. They
+exist by projection from the logarithm-span lemma. Choose also
+its ten independent first-order words. All these choices are
+made on $F_0$. Choose $x_i=2^h v_i$ for a basis $v_1,\ldots,v_4$
+of $L_X$. Replacing the initially prescribed $h$ by a larger fixed
+integer to absorb lattice losses strengthens its divisibility conclusion. Fix the finite valuations of the six-logarithm
+determinant, the determinant of $(E x_i)_i$, and the first-order
+ten-logarithm determinant. Choose $M$ larger than their sum of
+positive parts, the loss for squaring ten columns, the fixed
+coordinate losses, and two further digits. All the valuations
+just used are those of previously chosen characteristic-zero
+data.
+
+Take four distinct good odd places of $F_0$ split completely in
+the finite original matrix quotient at precision $M$ increased
+by the fixed lattice loss. Apply \cite[Chapter~VII, Theorem~13.4]{Neukirch} to the
+identity in that finite Galois quotient, excluding the old set. The action
+on $L_X/2^M$ at each is trivial. Prescribe the unramified value
+$v_i$ there and zero at all the old places, first in
+$L_X/2^{M-h}$. Apply Lemma~\ref{lem:asmp-additive-prescription}
+and multiply the resulting cocycle and all its old primitives
+by $2^h$ into $L_X/2^M$. This gives $c_*$ with exact prescribed
+Frobenius values $x_i$. The displayed jet is multiplicative
+by the cocycle law and $s^4=0$. It preserves the multiplier by
+the defining Lie equation. Its old frame can remove the local
+coboundary by a matrix $1+s^2Y_v$, with the sign of $Y_v$ chosen
+according to that frame convention. The assertion here concerns
+the local representation in that frame. A primitive is allowed
+to be nonzero.
+
+For avoidance retain the full extension cut out by
+$(c,r,\operatorname{Gal}(\mathcal P/\mathbf Q))$ over $F_0$.
+It is unramified away from finitely many rational primes since
+the cocycle is defined on the old group. Thus all the previous
+word readings, including the trivial radical coordinate, are
+still realized on $F_c$. Take the four chosen based Frobenii
+$u_i$ on $F_c$, using the split prescription places. Their
+original matrices are one modulo the required precision. Put
+$w_i=[[u_i,a],[b,d]]$, using $[x,y]=xyx^{-1}y^{-1}$ and based
+lifts of the three original matrix readings just retained.
+The radical extension is metabelian, so $w_i$ acts trivially
+there even if $u_i$ does not. In the affine group on
+$L_X/2^M$, conjugating a translation $(x,1)$ by $(y,A)$
+gives $(\operatorname{Ad}(A)x,1)$. Hence the commutator of
+that translation with $(y,A)$ is
+$((1-\operatorname{Ad}A)x,1)$. Applying this identity twice
+gives $r(w_i)=1$ and $c_*(w_i)=E x_i$ at the stated precision,
+independently of $c_*(a),c_*(b),c_*(d)$. These four values
+have the prescribed determinant bound. The four temporary
+Frobenii are no longer required to be primes in subsequent
+extensions, because the argument retains the joint affine quotient for $c_*$ and
+the actual word labels.
+\end{proof}
+
+\begin{theorem}\label{thm:asmp-global-quadratic-jet}
+Use the data of Proposition~\ref{prop:asmp-prescribed-coarse-cross}.
+Fix the common old completions as there. For $T$ sufficiently large
+put $\lambda=2^T$ and take the endpoint precision $N$ sufficiently
+large in terms of $T$. Suppose the geometric auxiliary endpoint
+and the old polynomial models at this precision satisfy the
+endpoint, binary marking and local frame hypotheses of
+Proposition~\ref{prop:asmp-thick-marked-path}. More precisely the
+old models in their own initial frames are equal to $r$ modulo
+$(2^M,s^3)$. Their first derivatives, after right translation by
+$r^{-1}$, are $\lambda$ times local adjoint cocycles in the integral
+lattices through $2^{N-T}$. This finite precision suffices for
+all divided derivatives and their primitives.
+The off-diagonal part of each divided derivative represents the
+restriction of $c$, with an integral local primitive for the
+difference, and the diagonal part has values in $L_D$. It suffices
+that these integrality assertions hold after a fixed common
+rescaling in the choice of old tangent vectors. Include every old
+place and, at real places, retain the prescribed right endpoint path.
+Choose the auxiliary endpoint by the geometric theorem with the
+finite constant data specified below, or assume these same joint
+images already hold on the comparison ground.
+
+After totally real solvable Galois extensions split at the
+prescribed places there is one polynomial representation through
+$2^N$ with the prescribed endpoints. Its first and second
+restrictions on the final old group satisfy
+\[
+ \begin{split}
+ r_s(g)&=(1+s\lambda(c(g)+d(g)))r(g)
+                         \pmod{(2^N,s^2)},\\
+ r_s(g)&=(1+s^2c_*(g))r(g)
+                         \pmod{(2^M,s^3)} .
+ \end{split}
+\]
+Here $d$ is a genuine diagonal cocycle through $2^{N-T}$, with
+the stated divided local diagonal classes. The four coarse words,
+the six diagonal readings and the ten first-order readings retain
+their bounds. There are also ten right-end words in the radical
+kernel, trivial on the original matrix and both of the original
+off-diagonal cocycles, whose auxiliary logarithms have a bounded
+nonzero determinant. The bounds on all three tables are independent
+of $T,N$ and the local approximation of the auxiliary surface.
+
+For each table square its words before reading their logarithms.
+Take integral analytic lifts of the resulting matrices through
+$2^N$ with their true endpoint values. For each logarithm take
+its skew-adjoint projection and its six diagonal and four
+off-diagonal coordinates. There is a constant $C$ independent
+of $T,N$ with the following property. On each Gauss norm of radius
+$0<R\le1$ centred at zero, the larger of the norms of the first
+and the coarse ten-column determinants is at least
+\[
+                   2^{-C}\|s(s+\lambda)\|^4 .
+\]
+At the zero endpoint the corresponding leading-coefficient
+assertion is the nonzero normalized $s^4$ coefficient. At every
+radius $0\le R\le1$ centred at one the right determinant has norm
+at least $2^{-C}$.
+\end{theorem}
+
+A finite quotient records both a prescribed additive cocycle and
+the coarse quadratic variation of the old matrices. Local and
+global lifts realize these data on one solvable field without
+losing the chosen auxiliary word tests. Bounds for the linear and
+quadratic coefficients of those words then control the scaled
+minor on the interpolation disc.
+
+\begin{proof}
+The comparison ground may be chosen after fixing $M$. Over $F_c$
+take the joint image of $c_*,c,r$ and restriction to $\mathcal P$,
+including the chosen finite original labels. This compact group
+has a finite quotient detecting equality with the image of a
+closed subgroup. Indeed the two affine cocycle coordinates are
+linear on adjoining a constant coordinate, using their respective
+actions, the finite affine factor admits a finite permutation
+representation, and the radical coordinate embeds into the affine
+group of $\mathbf Z_2$. Restriction of scalars and a stable lattice
+therefore realize the group inside some $\operatorname{GL}_m(\mathbf
+Z_2)$. The leading subspaces of its congruence subgroups at depths
+at least two increase by squaring and eventually stabilize. A
+closed subgroup surjecting through one level past stabilization
+fills the first stable graded piece, hence every deeper piece by
+squaring and the full group by completeness. Take the normal
+closure over $\mathbf Q$ of this finite detection field, including
+$F_c$, in the constant quotient $\theta$ for the geometric theorem.
+That theorem is used with the intended old completions and eventual
+endpoint precision $N$, not with a size bound on $\theta$.
+
+Call the resulting geometric ground $T_B$. Its surjectivity on
+$\theta$ implies disjointness from that entire normal finite
+field. On $K=T_BF_c$ the subgroup retains the whole detection
+image over $F_c$, hence the whole compact joint image. Both
+fields have the same fixed Galois completions at the original
+old places, so their compositum has them as well. Every old
+primitive restricts on these completions. In particular the
+old class on $F_0$ restricts to the comparison ground with its local representatives. The coarse Frobenii need
+no new splitting condition on $T_B$. Their double commutators
+are recovered with their actual joint readings from the retained
+image. This argument applies with any fixed finite set of based
+labels included in the avoidance data.
+
+For the right words use the pure auxiliary subgroup in the
+geometric theorem. In $G_{T_B}$ the inverse image of a fixed
+principal multiplier-one congruence subgroup $P_B$ under the
+donor, with $\theta=1$ and $r=1$, maps onto $P_B$ and lies
+in $G_K$, since $\theta$ remembers $F_c$. Denote this inverse
+image by $J_B$. Both $c$ and $c_*$ restrict on $J_B$ to additive
+homomorphisms, since $r=1$. Its second closed derived subgroup
+acts trivially on them, on $r$, and on the metabelian radical
+extension. At the donor it maps onto the second closed derived
+subgroup of $P_B$, since surjections of compact groups carry the closed
+subgroups generated by commutators onto their counterparts.
+Corollary~\ref{cor:asmp-paired-depth} and its congruence-group
+calculation put a principal subgroup of fixed depth inside this
+second derived group. Choose there the exponentials of a fixed
+sufficiently deep multiple of ten integral Lie basis vectors in
+the original $\mathbf Z_2$-model of the auxiliary lattice. Their
+logarithms span after scalar extension to $k$. Thus the right
+table is available with a determinant bound fixed before the
+auxiliary approximation. More generally on $J_B$ any actual
+original quadratic jet lies in $1+sM_m(\mathcal O_M[s]/s^3)$,
+whose commutators are central. Its second closed derived group
+kills that jet too. This assertion does not require independence
+of the full auxiliary and original affine representations.
+
+On $K$ apply Lemma~\ref{lem:asmp-additive-prescription} to $L_D$
+through $N-T$ with the prescribed divided local diagonal classes.
+Avoid the joint extension of $c_*,c,r$, the radical field, the
+auxiliary matrix tower and the retained finite labels. All are
+unramified away from finitely many primes. The resulting genuine
+$d$ and its local primitives give the first jet with the old
+models in their prescribed frames because conjugation by $1+s\lambda Y$
+adds $\lambda(Y-\operatorname{Ad}(r(g))Y)$ to its right-translated
+derivative. Frame primitives in the two summands may be added.
+The factor $\lambda$ makes the entire first jet and its frame
+derivatives constant through $2^M$. At the coarse precision the
+quadratic old frame is the one supplied by $c_*$, with constant
+one and first derivative zero. Thus the two jet prescriptions
+agree on the common truncation, also for the frames. The equality
+of local classes suffices because these change-of-frame primitives
+are retained as variables. If their coefficients have instead
+been fixed externally, their displayed coboundary identities
+are required.
+
+Apply Proposition~\ref{prop:asmp-thick-marked-path} to these
+\emph{specified} global and local jets. Include also the finite
+affine field of $d$ in the avoidance from this point on. Its
+Galois enlargement preserves the readings, including the three
+word tables. If the right words must act trivially on the complete
+fine first jet as well, reselect them immediately after solving for
+$d$. The just-used avoidance retains the projection of $J_B$ onto
+the same $P_B$, since it includes the joint auxiliary, original and
+constant readings. On the resulting inverse image with $r=1$ the
+finite cocycle $d$ is additive too and its second closed derived
+subgroup kills $d$. Thus the same ten auxiliary matrices occur
+with all three cocycles zero. The subsequent avoidance includes
+their joint finite readings. At a coarser stage the correction ideal after division
+by the binary digit is $(s^3(s-1))$, and at a finer stage it is
+$(s^2(s-1))$. At the transition only the first derivative is
+required at the new digit, and all previously established quadratic
+digits remain fixed. In particular the binary lower block of the
+even order is $C_0+s^3(C_1-C_0)$ and the corresponding new part
+of its comparison frame is $s^3Z$. This interpolation works also over the possibly
+nonreduced ring $\mathcal O_1$, since the two interpolation ideals
+are comaximal by the value of $s$ at one. All coefficients of
+$r_s(g)r(g)^{-1}$ of degree two, for every $g$, are divisible by
+$2^h$ through the chosen coarse precision, with the stated fixed
+lattice convention. Common frame normalization by an old frame
+with the above coarse quadratic primitive preserves this
+divisibility.
+
+For the estimates use the based presentations before normalizing
+a first old frame. At every table word the original action on
+both binary graded planes is one. On the left this follows from
+proximity to one, also for $w_i$, and on the right the original
+matrix is one. In the even binary order such an element has
+diagonal blocks one and off-diagonal entries $B=-C^\#$ and $C$
+in the order coordinates. Its square is one there, even when the
+coefficient $C$ varies with $s$. In the odd order the original
+whole binary action is constant and one at these words. Thus
+the squared polynomial readings are one modulo two in the order.
+Bounded lifts with the correct endpoints exist by lifting polynomial
+coefficients and correcting their endpoint errors by the two
+polynomials $1-s,s$, since the endpoint errors are divisible by $2^N$.
+The logarithm series converges in the integral restricted series
+algebra on such lifts, since its $j$th term has valuation at least
+$j-v_2(j)$. Two lifts congruent modulo $2^n$, both one modulo two,
+have logarithms congruent at the same precision. Telescoping the
+difference of the $j$th powers before dividing by $j$ gives
+valuation at least $n+j-1-v_2(j)\ge n$. Reduction modulo $s^2$ or $s^3$ is continuous and preserves
+the ideals $2^m$ for every $m$. It carries the convergent
+series to the logarithm in the quotient and carries the
+difference into $2^n$ there. At genuine near-one endpoints
+and in their near-one infinitesimal thickenings, the logarithm
+of a square is twice the logarithm, by the formal power-series
+identity in one matrix. In particular squaring a ten-column
+determinant costs ten in $v_2$.
+
+For clarity one may multiply each of the ten fixed linear
+coordinate functions on the skew projection $(Z-Z^*)/2$ by
+a common $2^\ell$ to make its values on the whole order integral.
+In these scaled coordinates determinant formation preserves
+every congruence, by multilinearity. These fixed losses can be included when choosing $M$. In the first table all four off-diagonal rows
+have zero constant coefficient, since their words act trivially
+on $\mathcal P$ and the true initial matrices preserve both
+planes. The coefficient of $s^4$ is therefore obtained using
+six constant rows and the four linear off-diagonal rows.
+At a block-diagonal base matrix, differentiating any matrix
+power, hence the logarithm series, preserves separately the
+diagonal and off-diagonal subspaces of the variation. Thus the
+diagonal cocycle $d$ makes no contribution to the latter rows.
+Modulo the fine precision their four values are $\lambda$ times
+the off-diagonal translation logarithms for the original graph
+of $c$. Equivalently reduce a word in the semidirect product by
+the homomorphism $(x,A)\mapsto(1+\eta x)A$ with $\eta^2=0$ and take its convergent logarithm to obtain exactly the two coordinate
+blocks. Their ten-column determinant is nonzero by the choice
+of words, including the fixed rescaling and squaring costs.
+If its scaled valuation is $d_1$, take $N>4T+d_1+2$ and pay
+any fixed comparison loss in addition. The true coefficient of
+$s^4$ then has valuation $4T+d_1$.
+
+In the coarse table work modulo $2^M$ in the scaled coordinates.
+The linear coefficients of the squared readings and logarithms
+vanish, and the four off-diagonal rows have zero constants,
+including before reduction. Their quadratic coefficients are
+the translation logarithms obtained by replacing $\eta$ by $s^2$
+in the same calculation. At the last four words the original
+matrices are one at this precision, so their diagonal constants
+are zero and their off-diagonal quadratic readings are $2E x_i$
+in the chosen coordinates. In the determinant coefficient of
+$s^8$ each of the four off-diagonal rows must contribute its
+quadratic coefficient. Every diagonal row contributes its constant.
+Consequently the coefficient is, up to sign, the product of the
+six original squared-log determinant and the determinant on the
+four $2E x_i$, modulo the stated precision. Higher coefficients
+have no effect. Terms involving them would require a
+constant or linear choice in at least one off-diagonal row.
+The product has a fixed scaled valuation $d_2$. Choose $M>d_2+2$
+after any fixed integral-frame loss, as permitted in
+Proposition~\ref{prop:asmp-prescribed-coarse-cross}. Then the
+coefficient in the lifted determinant has that same valuation.
+
+At radius $R$ centred at zero the Gauss norm dominates the
+absolute value of each coefficient times its corresponding power
+of $R$. The two lower bounds in the scaled coordinates are
+$2^{-d_1}|\lambda|^4 R^4$ and $2^{-d_2}R^8$.
+The norm of $s(s+\lambda)$ is $R\max(R,|\lambda|)$, also at
+equal radii. At a radius centred at one the norm dominates the
+right endpoint value determined by the third table. The latter
+has fixed determinant valuation $d_3$, and $\|s(s+\lambda)\|=1$
+on that path. Taking a constant covering $d_1,d_2,d_3$ and the
+fixed coordinate changes proves the estimates. They are Gauss
+norm statements. Cancellation at an individual closed point
+does not affect them.
+
+In particular the order of choices is the fixed local fields,
+class and integral coordinates followed by the three original group words,
+six diagonal logarithms, ten first-order logarithms and four
+$x_i$. These fix $M$ before the four temporary primes and coarse
+extension are selected. Next $T$ can be arbitrarily large with $T\ge M$,
+and $N$ is chosen after $T$. The auxiliary approximation and
+finite diagonal corrections may depend on $N$. Their fields
+preserve the already fixed determinant readings and hence their previously computed bounds.
+\end{proof}
+
+At a split toric place the two isotropic lines can have the same
+off-diagonal tangent cocycle with different diagonal tangents.
+The coarse local prescription is a coboundary and works for
+either choice in its own frame. For any finite list of complete
+assignments of the old models on the comparison ground one may
+solve all the diagonal problems on a common enlargement by retaining
+each finite solution and its local primitives on restriction
+while solving the next one, and then performing the polynomial lifts
+in the same fashion. This assertion transports the chosen local
+data to the places above them. A prescription made separately
+at newly created places after the last ground has been fixed
+requires its own simultaneous-realization argument.

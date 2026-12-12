@@ -1,0 +1,404 @@
+\section{Ordinary symplectic deformations with trivial residue}
+\label{sec:native-ordinary-integral}
+
+The ordered characters in this section are allowed to vary.
+The similitude and the characters on the finite part of the unit
+group are fixed. An incidence scheme records the flag before it
+is forgotten. The distinction between the special fibre of that
+scheme and the special fibre of its image will be needed.
+
+Let $K/\mathbf Q_3$ be a finite extension containing $\mu_3$,
+$d=[K:\mathbf Q_3]$, and $3^s=|\mu_{3^\infty}(K)|$.
+In particular $d$ is even and $d\ge2$. Write $\mathcal O$ for
+the integers in a finite extension of $\mathbf Q_3$, with
+uniformizer $\varpi$ and residue field $k$. Fix a continuous
+similitude $\mu:G_K\to\mathcal O^\times$ reducing to one. Take
+the trivial residual representation into $\GSp_4(k)$ and a
+symplectic frame. Let $R^\square$ be the universal framed ring
+with this fixed similitude.
+
+For precision, take as character coordinates the abelianization
+of the maximal pro-three quotient of $G_K$. It is a product of
+a cyclic group of order $3^s$ and a free $\mathbf Z_3$-module of
+rank $d+1$, as follows also from the presentation below. Fix the
+two characters on this torsion subgroup with values in
+$\mathcal O^\times$. All prime-to-three finite unit values
+necessarily equal one for characters reducing to one. The
+unramified quotient of the pro-three abelianization is
+$\mathbf Z_3$, by the description of unramified extensions by
+finite residue fields. Choose a lift of a generator to split it.
+The kernel modulo torsion is free of rank $d$; fix a basis.
+The two universal characters $\chi_1,\chi_2$ with the specified
+finite labels are represented by
+\[
+ \Lambda=\mathcal O[[T_1,\ldots,T_{2d}]],\qquad
+ \widetilde\Lambda=\Lambda[[Z_1,Z_2]],
+\]
+where each free generator has value one plus its coordinate,
+and the $Z_i$ are for the unramified direction. Indeed a value
+in $1+\mathfrak m$ in any Artinian local coefficient ring has
+three-power order and thus determines a continuous character
+of $\mathbf Z_3$.
+
+Put $R_*=R^\square\widehat\otimes_{\mathcal O}\widetilde\Lambda$.
+In the full symplectic flag variety over $R_*$ let $\mathcal X$
+be the scheme of stable flags with successive characters
+\[
+              \chi_1,\quad\chi_2,\quad\mu/\chi_2,\quad\mu/\chi_1.
+\]
+Stability and these equalities on the tautological graded lines
+are closed equations. The projection is projective. Put
+\[
+ R^\triangle=\operatorname{im}
+      (R_*\longrightarrow H^0(\mathcal X,\mathcal O_{\mathcal X})).
+\]
+Thus the scheme structure is the one given by the kernel of
+this actual map.
+
+\begin{theorem}\label{thm:native-ordinary-integral}
+The scheme $\mathcal X$ is integral, normal and flat over
+$\mathcal O$, and its special fibre is integral and normal.
+The ring $R^\triangle$ is a flat $\mathcal O$-domain of
+dimension $1+10+6d$. Its character map to
+$\operatorname{Spec}\widetilde\Lambda$ has a section. Its
+special fibre is topologically irreducible and has length one
+at its generic point. All assertions hold after any finite
+extension of the coefficient field, with base change of the
+actual image ring. In particular no lower bound on $d$ beyond
+the one forced by $\mu_3\subset K$ is needed.
+\end{theorem}
+
+\subsection{The relation in root coordinates}
+
+Use the second edition of \cite[Definition~3.8.1 and
+Theorem~7.5.12]{NSWRM08} for the maximal pro-three quotient
+of $G_K$. Here $K$ is a $3$-adic local field of degree $d$,
+and the largest order of a root of unity of three-power order
+in $K$ is $3^s$. Since $\mu_3\subset K$, this exceeds two.
+The theorem gives $d+2$ generators $y_i$ and one relation
+$y_1^{3^s}(y_1,y_2)\cdots(y_{d+1},y_{d+2})=1$, with
+$(y,z)=y^{-1}z^{-1}yz$. Set $x_i=y_i^{-1}$ for every $i$.
+With $[x,y]=xyx^{-1}y^{-1}$ this is exactly
+\[
+ x_1^n[x_1,x_2][x_3,x_4]\cdots[x_{d+1},x_{d+2}]=1,\qquad
+                         n=-3^s .
+\]
+Compare \cite[proof of Lemma~3.11, equation~(3.1)]{ThorneReducible2015}.
+Only the group presentation is needed here. In particular
+no dimension bound from that deformation result is imposed.
+Abelianization gives exactly the character parameters above:
+$x_1$ generates the torsion and the other generators give a
+free complement. The change from the chosen unramified splitting
+is invertible on the character functor, since both descriptions
+specify a character on the same abelian group with the same
+restriction to its torsion. Every framed lift to an Artinian
+local ring factors through this pro-three group: successive
+congruence subquotients embed in additive matrix groups over
+$k$. In particular $R^\square$ can be constructed by taking
+$d+2$ matrices near the identity, imposing the symplectic
+similitudes $\mu(x_i)$ and this one matrix relation. This also
+shows directly that the rings used as bases are complete
+Noetherian local rings.
+
+Take the form with upper antidiagonal entries $J_{14}=J_{23}=1$,
+lower entries $J_{41}=J_{32}=-1$ and all other entries zero.
+The unipotent radical $U$ of the upper Borel and the diagonal
+torus have coordinates
+\[
+ u(a,b,c,z)=
+ \begin{pmatrix}
+ 1&a&ab+c&ac+z\\
+ 0&1&b&c\\
+ 0&0&1&-a\\
+ 0&0&0&1
+ \end{pmatrix},
+ \qquad t(x,y,m)=\operatorname{diag}(x,y,m/y,m/x).
+\]
+Indeed pairing the columns of an upper unitriangular matrix
+forces the $(3,4)$ entry to be $-a$ and the $(1,3)$ entry to
+be $ab+c$ if $a,b,c$ are its $(1,2),(2,3),(2,4)$ entries;
+the $(1,4)$ entry is free. Conjugation by $t$ scales the four
+coordinates respectively by
+\[
+   x/y,\qquad y^2/m,\qquad xy/m,\qquad x^2/m .
+\]
+Call these four characters the roots, and give them heights
+$1,1,2,3$ respectively. Multiplication of two unipotents adds
+the $a$ and $b$ coordinates, and gives the other two coordinates
+\[
+ c+c'-ba',\qquad z+z'-2a'c+b(a')^2,
+\]
+as follows from the $(2,4)$ and $(1,4)$ entries. In particular
+the correction terms involve only lower heights, and solving
+the same formulas for the inverse gives the negative coordinate
+plus terms of lower heights. These identities hold integrally.
+
+Fix $m_i=\mu(x_i)$ and fix the torus part $t_1$ of the first
+matrix by the two labels on $x_1$ and $m_1$. Then $t_1^n=1$.
+For $2\le i\le d+2$ take arbitrary $t_i=t(x,y,m_i)$ with
+independent $x,y$. Thus the torus base $T$ is a split torus
+of relative dimension $2(d+1)$ over $\mathcal O$.
+Write $g_i=u_i t_i$, with independent $u_i\in U$. In
+$Y=T\times U^{d+2}$ let $N$ be defined by setting
+\[
+          g_1^n[g_1,g_2]\cdots[g_{d+1},g_{d+2}]=1.
+\]
+The torus component is already one. There are four equations,
+one for each root.
+
+For a root $\alpha$ write $r_i=\alpha(t_i)$ and write $v_i$
+for the corresponding coordinate of $u_i$. At its height the
+equation takes the following form, with $P_\alpha$ depending
+only on the torus and strictly lower heights:
+\begin{align*}
+ 0={}&(S_n(r_1)+1-r_2)v_1+(r_1-1)v_2\\
+    &+\sum_{\substack{3\le i\le d+1\\ i\ {\rm odd}}}
+         \big((1-r_{i+1})v_i+(r_i-1)v_{i+1}\big)
+                +P_\alpha .
+\end{align*}
+Here $S_n(X)=(X^n-1)/(X-1)$ in $\mathbf Z[X,X^{-1}]$,
+including negative $n$, so $S_n(1)=n$. In fact the coordinate
+rule up to lower terms is
+$(v,r)(w,s)=(v+rw,rs)$, with inverse $(-r^{-1}v,r^{-1})$.
+The $n$th power contributes $S_n(r_1)v_1$, a commutator
+contributes $(1-s)v+(r-1)w$, and the torus components of
+the power and all commutators are one. This proves the displayed
+formula without passage to a tangent space.
+
+\subsection{The number of lost equations}
+
+At a geometric point of $T$ say a root is exceptional if every
+linear coefficient in its displayed equation vanishes. This happens
+exactly when
+\[
+ r_1=1,\qquad r_2=1+n,\qquad r_i=1\quad(3\le i\le d+2).
+\]
+In particular the second generator contributes a constraint too.
+The value $1+n$ is a unit and reduces to one. Let $T^\circ$ be
+the open on which no root is exceptional. It is nonempty on both
+geometric fibres, since the third torus element alone can avoid
+all four equations $\alpha(t_3)=1$. Over opens with one specified
+coefficient invertible for each root, solve one variable for
+each of the four equations in increasing order of height. At
+height one the two sets of variables are disjoint. The result is
+an affine space over that open with $4(d+2)-4$ free coordinates.
+The union $N^\circ$ of these charts is smooth over $\mathcal O$
+of relative dimension $6(d+1)$. It is irreducible: the base
+$T^\circ$ is irreducible, and each nonempty chart is irreducible
+and meets each other nonempty chart by the affine-space description
+over the intersection of their bases. Over either geometric fibre the base is still an open
+subset of an irreducible torus. Nonempty chart bases
+therefore intersect, and their inverse images are affine
+space bundles with nonempty intersection. The fibre is
+irreducible.
+
+For a fixed nonempty set of $b$ exceptional roots stratify by
+requiring exactly that set. The four exponent vectors in the
+two free coordinates of a torus factor are
+\[
+             (1,-1),\quad(0,2),\quad(1,1),\quad(2,0).
+\]
+Their rank for a single chosen vector is one and for any two or
+more is two. Denote the relevant rank by $a$. In each factor
+$i=2,\ldots,d+2$ the prescribed root values thus cost at least
+$a$ dimensions. Indeed integral changes of coordinates on
+monomials put the exponent matrix in Smith normal form; the
+$a$ independent power equations then have finite fibres in
+their respective coordinates. This dimension estimate also holds
+in residue characteristic three, regardless of multiplicities.
+Since the $d+1$ factors are independent, the stratum has
+codimension at least $a(d+1)$ in the torus on each geometric
+fibre. In the unipotent coordinates the other $4-b$ equations
+still eliminate $4-b$ distinct variables by the height argument,
+even if the exceptional equations are discarded. Relative to the
+dimension $6(d+1)$ of $N^\circ$ the loss is therefore at least
+\[
+ a(d+1)-b\ \ge\
+ \begin{cases}
+ d,& b=1,\\
+ 2(d+1)-4,&2\le b\le4 .
+ \end{cases}
+\]
+Both numbers are at least two even when $d=2$.
+
+Here and below the numbered commutative algebra results are from
+the Stacks Project. These fibre estimates give codimension at least
+six in $Y$ for the excluded locus, and at least six in $Y_k$
+for its reduction: a horizontal generic point has the codimension
+computed after inverting $\varpi$, and for a vertical one the
+chain of primes in $Y_k$ acquires the extra step $(0)\subset
+(\varpi)$ in $Y$. On a torus times affine space over a field
+the codimensions used here are dimension differences by
+Lemma~29.53.1 (Tag 02JU), applied over that field. Krull's height
+bound (Lemma~10.60.12) gives height at most four for each minimal
+prime of the four equations in these Noetherian ambient rings.
+Thus every component meets the open, and there is just one
+component, of codimension four. The argument applies both to $N$
+and to $N_k$.
+
+The ambient rings are regular local after localization, since
+they are localizations of polynomial rings over a field or a
+discrete valuation ring. They are universally catenary by
+Lemma~15.53.2 and Proposition~15.53.3, since both coefficient
+rings are complete Noetherian local rings. Thus the height
+difference between the unique minimal prime of the equations
+and any prime containing it is the dimension of the corresponding
+quotient local ring. The excluded locus has codimension at least
+two in each of $N,N_k$. The ambient regular local rings are
+Cohen--Macaulay by Lemma~10.106.3; the dimension drop of four
+makes the four equations a regular sequence by Lemma~10.104.2.
+The quotients are therefore Cohen--Macaulay and satisfy $S_2$.
+They are regular in codimension one by smoothness on the open.
+Lemma~10.157.4 (Tag 031S) proves normality, hence integrality
+by irreducibility. The open meets the generic fibre, so $\varpi$
+is nonzero in the domain of $N$, which is therefore flat over
+the discrete valuation ring. Indeed its finitely generated
+$\mathcal O$-submodules are torsion-free and free, and it is
+their filtered union.
+
+\subsection{Completed flag charts and the image}
+
+\begin{proof}[Proof of Theorem~\ref{thm:native-ordinary-integral}]
+Let $y$ be a closed point of $\mathcal X$. Its image is closed
+by properness and so is the closed point of the local base.
+Its residue field $k'$ is finite over $k$. Work over the
+unramified integer extension $\mathcal O'$ with this residue
+field. This does not enlarge the completed local ring at $y$
+when the specified residue embedding is fixed: adjoining a lift
+of a primitive residue generator with separable defining
+polynomial gives exactly one lift with that residue in each
+Artinian local test ring. Indeed a correction by the inverse
+derivative lifts the root successively across the square-zero
+steps of its maximal ideal filtration.
+
+Choose a symplectic basis lifting one adapted to the residual
+flag. Such a lift is obtained by lifting a primitive vector and
+its partner, scaling the partner to pairing one, projecting the
+remaining pair to the orthogonal complement and scaling that
+pair in turn. Each correction preserves the given reductions.
+In this frame flags reducing to the given flag have a unique
+lower unitriangular symplectic representative. To see the
+coordinates directly, normalize the first two flag vectors to
+$(1,a,b,c)^t,(0,1,e,f)^t$ by elimination in the first two
+rows. Isotropy forces $f=b-ae$; the remaining columns can
+and must be $(0,0,1,-a)^t,(0,0,0,1)^t$ for a lower unitriangular
+symplectic matrix. This gives four free parameters. Conjugating
+the framed matrices by this representative puts them in the upper
+Borel, with residual matrices still the identity. Conversely
+the four parameters and the upper matrices recover the original
+framed matrices and the full flag. The character variables
+are recovered from the diagonal entries on the generators by
+abelianization. This is a bijection on Artinian test rings,
+including those with nilpotents, since the four equations encode
+the entire pro-three relation. If $z$ denotes the identity tuple,
+the completed local ring is consequently
+\[
+ \widehat{\mathcal O}_{\mathcal X,y}
+ \simeq
+ \widehat{\mathcal O}_{N_{\mathcal O'}\times\mathbf A^4,(z,0)}.
+\]
+The isomorphism follows by applying the two inverse constructions
+to the successive Artinian quotients and passing to their inverse
+limits. With $\varpi=0$ the very same bijections give the chart
+of the special fibre.
+
+The preceding root computations apply over $\mathcal O'$ and
+$k'$. Adjoining the four free variables preserves their proof:
+the four equations, smooth open and height estimates are unchanged
+after product with affine four-space. At the indicated closed
+point this gives normal local domains of dimension
+$1+6(d+1)+4$ and $6(d+1)+4$ respectively. Indeed the ambient
+localized polynomial rings at the rational point of the special
+fibre have the coordinate differences as parameters, with
+$\varpi$ adjoined in mixed characteristic, and the dimension
+drop is four. These local rings are excellent by
+Lemma~15.53.2 and Proposition~15.53.3. Their completions are
+normal by Lemma~15.53.6 (Tag 0C23) and have the same dimension
+by Lemma~15.44.1 (Tag 07NV). Completion is faithfully flat by
+Lemma~10.97.3, so the original local rings of $\mathcal X$ and
+$\mathcal X_k$ are domains of the stated dimensions and are
+normal: if $a/b$ in their fraction field is integral, its image
+belongs to the normal completion, hence $a$ lies in the contraction
+of the ideal generated by $b$, which is $(b)$. The uniformizer
+is nonzero in the mixed characteristic charts, so flatness
+holds there as well.
+
+Every point specializes to a closed point: its closure is proper
+over the local base, so its image contains the closed point
+and the fibre there has a closed point. Thus these local
+properties hold everywhere by localization. The closed fibre
+over the maximal ideal of $R_*$ is the whole symplectic flag
+variety, since the residual matrices and characters are trivial.
+This variety is connected: the first line ranges over projective
+three-space and the Lagrangian through it is determined by a
+line in its rank-two perpendicular quotient, giving a projective
+line bundle in the sense of a projectivized rank-two bundle.
+A Noetherian normal scheme has disjoint irreducible components,
+since each local ring is a domain, and they are open as there
+are finitely many. Each component meets the connected closed
+fibre. Hence there is just one component in $\mathcal X$, and
+the same reasoning over $R_*/\varpi$ gives one in $\mathcal X_k$.
+
+It follows that the global functions on $\mathcal X$ embed in
+its function field. Their subring $R^\triangle$ is a domain
+containing $\mathcal O$, hence is flat over it. The projection
+onto its spectrum is surjective: it is proper and has dense
+image by the defining injection into global functions. Taking
+the diagonal representation with the four displayed characters
+and the coordinate flag gives the claimed section over the full
+character base.
+
+To compare the image and the incidence scheme on an open, choose
+one of the free generators of the inertial abelianization, lift
+it to $G_K$, and call it $h$. Let $f$ be the product of the
+six pairwise differences of the four specified character values
+at $h$. Its reduction in $\widetilde\Lambda/\varpi$ is nonzero:
+two independent variables give the values of the first two
+characters, and their inverses give the last two in reverse order.
+The section shows that $f$ is nonzero even on the special fibre
+of the image. Over $R^\triangle[1/f]$ the matrix $r(h)$ satisfies
+the characteristic polynomial with these four roots $c_i$,
+because this equality holds on the incidence scheme. The
+spectral idempotents
+\[
+    e_i=\prod_{j\ne i}\frac{r(h)-c_j}{c_i-c_j}
+\]
+give a direct sum of lines: the interpolation identities follow
+by reduction modulo each of the four pairwise comaximal linear
+factors, and each summand has rank one in every residue field.
+The ordered partial sums pull back to the tautological flag.
+Indeed on a stable subbundle the projectors preserve it, and
+their ranks are read from its given successive characters;
+each included eigenline then coincides with the full eigenline
+fibrewise and hence as a subbundle. The equations of isotropy,
+stability and action on the graded lines hold for these sums
+already on the image open. They hold after pullback, and the
+map to functions upstairs remains injective after localization
+by flat base change of scheme-theoretic images
+(Lemma~29.26.16, Tag 081I, for the quasi-compact projection).
+This can be checked on trivializations of the summands.
+The sums therefore supply an inverse on this open.
+
+The projection is consequently birational. Apply the dimension
+formula of Lemma~29.53.1 (Tag 02JU) at a closed point of
+$\mathcal X$: both schemes are integral, the morphism is dominant
+and of finite type, the base is universally catenary since
+$R^\triangle$ is a complete Noetherian local ring, and both the
+function field and residue field transcendence degrees are zero.
+The dimension of the image ring is thus $1+10+6d$.
+Its special fibre is the continuous surjective image of the
+irreducible special fibre upstairs. The open $f\ne0$ meets it
+and there the projection is an isomorphism even after reduction.
+Hence the unique generic local ring of the special fibre is a
+field, giving length one. This reasoning does not require
+reducedness away from that open.
+
+Finally the integers of any finite coefficient extension are
+finite free over $\mathcal O$, so completed base change is finite
+ordinary base change. The matrix equations and flags base change
+verbatim; Lemma~29.26.16 identifies the resulting image with
+the base change of $R^\triangle$. All the calculations used only
+the prescribed values, their trivial reductions and the indicated
+unit conditions, which persist in the new ring of integers.
+This proves every assertion after extension.
+\end{proof}

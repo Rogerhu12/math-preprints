@@ -1,0 +1,154 @@
+\section{Introduction}
+\label{sec:introduction}
+
+The modularity of an abelian variety expresses its Galois representations
+in terms of automorphic representations. For an elliptic curve over
+$\mathbb Q$, this expression uses a weight-two cuspidal modular form.
+Wiles's theorem for semistable elliptic curves \cite{Wiles95} and
+the deformation and Hecke algebra arguments of Taylor--Wiles
+\cite{TW95} provided the first general modularity lifting mechanism
+in this setting. The theorem for every rational elliptic curve is
+\cite[Theorem~A]{BCDT01}. The subsequent theory, including the finite
+flat deformation spaces of Kisin \cite{Kisin09}, permits increasingly
+general local conditions in dimension two.
+
+For a rational abelian surface the relevant four-dimensional Galois
+representation is symplectic. A surface with geometric endomorphism
+ring $\mathbb Z$ is expected to correspond to a holomorphic Siegel
+cuspidal representation of scalar weight two. Extra endomorphisms
+produce several different automorphic descriptions: sums of
+two-dimensional representations, induction from a quadratic field,
+or algebraic Hecke characters with finite multiplicity spaces.
+These descriptions are part of the assertion, because the automorphic
+representation over $\mathbb Q$ need not be cuspidal on
+$\mathrm{GL}_4$ for a product of elliptic curves.
+
+\subsection{The meaning of modularity}
+Let $\mathbb A_F$ denote the adele ring of a number field $F$ and
+$G_F=\operatorname{Gal}(\overline{\mathbb Q}/F)$ for a chosen algebraic
+closure. Throughout,
+\[
+ V_\ell(A)=H^1_{\mathrm{\acute et}}
+       (A_{\overline{\mathbb Q}},\overline{\mathbb Q}_\ell)
+\]
+is contravariant cohomology. The cyclotomic character has Hodge--Tate
+weight $-1$, so the weights of this cohomology are $0,0,1,1$.
+At a good prime $p\ne\ell$ geometric Frobenius has polynomial
+\[
+ P_{A,p}(T)=\det(1-T\operatorname{Frob}_p\mid V_\ell(A))
+               \in\mathbb Z[T].
+\]
+The normalization of a Galois realization below is always the one
+giving this polynomial, rather than its dual or a Tate twist.
+Throughout the paper $L(s,\cdot)$ denotes the Euler product over
+\emph{all finite places}; no archimedean factor is included in this
+notation. At a bad place its factor is the local factor of the
+Weil--Deligne representation, including its monodromy operator.
+Thus equality at good places alone is insufficient for the displayed
+$L$-function identities. The constructions below separately invoke
+local compatibility at the remaining finite places. Archimedean
+parameters determine the C-algebraic normalization and are specified
+when a source is induced.
+
+\begin{definition}\label{def:modularity}
+An automorphic description of $A/\mathbb Q$ consists of a finite list
+of cuspidal C-algebraic automorphic representations $\pi_i$ on
+$\mathrm{GL}_{n_i}(\mathbb A_{\mathbb Q})$, with
+$\sum_i n_i=4$, together with their semisimple weight-one Galois
+realizations at every prime $\ell$, whose direct sum is $V_\ell(A)$.
+For a source obtained by induction, twisting or a multiplicity space,
+these operations and its field of definition are specified, and are
+independent of $\ell$.
+The standard $L$-function convention is
+\[
+ L(s,H^1(A))=\prod_i
+ L\bigl(s,\pi_i\otimes|\det|^{(1-n_i)/2}\bigr),
+\]
+as in \cite[Definition~1.8.25]{BCGP25}.
+For $\operatorname{End}_{\overline{\mathbb Q}}A=\mathbb Z$ the
+description additionally requires a holomorphic cuspidal
+$\mathrm{GSp}_4(\mathbb A_{\mathbb Q})$ representation of weight
+$(2,2)$ whose spin realizations are the specified $V_\ell(A)$.
+\end{definition}
+
+The description includes the Galois realizations as well as the
+automorphic data. For two-dimensional factors they are the
+realizations of the weight-two forms or Hecke characters in the
+construction. Induction and direct sums then construct the
+four-dimensional systems. Proposition~\ref{prop:compatible-comparison}
+explains the passage between coefficient primes once such systems
+exist. For a holomorphic Siegel source, the low-weight attachment,
+rather than a theorem restricted to regular weights on
+$\mathrm{GL}_4$, is required.
+
+\begin{question}[The full modularity assertion]\label{question:full}
+Does every abelian surface $A/\mathbb Q$ admit the automorphic
+description in Definition~\ref{def:modularity}, for every polarization
+type and every rational isogeny class?
+\end{question}
+
+\subsection{Known theorems and the geometric scope}
+Boxer--Calegari--Gee--Pilloni prove potential modularity over totally
+real fields in \cite[Theorems~1.1.3 and 9.3.1]{BCGP21}.
+Their later theorem \cite[Theorem~A and Theorem~9.5.2]{BCGP25}
+gives modularity over $\mathbb Q$ under explicit conditions on a
+polarization, the mod-three image, the local representation at two
+and ordinary distinguished reduction at three. In the families
+of genus-two equations counted in \cite[\S10.1]{BCGP25}, whose
+coefficients are equidistributed at two and three, the conditions
+hold with density at least $5551/46656$. This count concerns those
+parameter families; it does not impose a counting convention on
+all rational abelian surfaces. Theorem~10.2.1 of \cite{BCGP25}
+separately treats every Galois endomorphism type other than
+$\mathbf A$ and $\mathbf B[C_2]$.
+
+The classification of Fit\'e--Kedlaya--Rotger--Sutherland
+\cite[Theorem~4.3]{FKRS12} makes these types explicit.
+Section~\ref{sec:classification} writes them as a disjoint
+partition of all abelian surfaces. In the exceptional type
+$\mathbf B[C_2]$, the geometric rational endomorphism algebra is
+either $\mathbb Q\times\mathbb Q$ or a real quadratic field $E$;
+its field of definition is a quadratic field $K$. The fields $E$
+and $K$ have different roles. In particular $K$ may be imaginary
+even when $E$ is real.
+
+The geometric split case is covered by the elliptic modularity
+theorems over real quadratic fields \cite[Theorem~1]{FLHS15}
+and the public preprint for imaginary quadratic fields
+\cite[Theorem~1.1]{OpenAI26IQ}. Section~\ref{sec:split-noncm}
+proves the rational isogeny to a Weil restriction and verifies all
+the induction and coefficient-prime comparisons. For geometric
+real multiplication, Section~\ref{sec:rm-algebra} proves the
+decomposition into two-dimensional systems and the modularity
+of the subclasses satisfying the stated residual hypotheses.
+
+Brumer--Kramer's paramodular conjecture \cite{BK14} predicts a more
+specific relation between rational abelian surfaces and weight-two
+paramodular forms, including conductor data. The compatible-system
+assertion considered here concerns the automorphic source itself.
+Its scope includes surfaces with no principally polarized member of
+their rational isogeny class. Proposition~\ref{prop:squarefree-polarization}
+reduces a rational polarization to type $(1,D)$ with $D$ squarefree;
+the primes of $D$ remain part of the argument.
+
+The results proved below give the geometric classification, the
+automorphic descriptions for the nonexceptional and split classes,
+and the explicitly stated real-multiplication subclasses. The full
+assertion in Question~\ref{question:full} still requires the
+unrestricted class $\mathcal A$ and the remaining class
+$\mathcal R$. Those are the outstanding assertions; no
+unwritten proof of either is used in the results of this text.
+
+The order of the argument is as follows. Section~\ref{sec:foundations}
+treats polarizations and compatible-system comparisons.
+Section~\ref{sec:classification} proves coverage of the classes.
+Section~\ref{sec:split-noncm} constructs the split sources,
+and Section~\ref{sec:rm-algebra} treats the geometric real-multiplication
+systems. The nonexceptional types are then described explicitly.
+
+Appendix~\ref{sec:analytic-propagation} proves a quantitative estimate
+for analytic functions bounded on a strictly enlarged disk with holes.
+It isolates the uniform error estimate needed in a possible spectral
+comparison. An application still has to construct the same bounded
+analytic functions on that domain and a full comparison ball; neither
+arithmetic hypothesis is inferred from the estimate alone.

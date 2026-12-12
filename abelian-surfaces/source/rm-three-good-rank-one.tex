@@ -1,0 +1,67 @@
+\subsection{Good reduction of rank at most one at three}
+
+\begin{corollary}\label{cor:rm-three-good-nonordinary}
+Suppose $A$ has good nonordinary reduction at $3$, so its
+$3$-rank is zero or one. If $3$ splits in the quadratic
+endomorphism-definition field $K$, the specified compatible
+system over $K$ is automorphic, for imaginary or real $K$ and
+all real multiplication fields $E$. If $K$ is real, the same
+holds when $3$ is inert in $K$ and splits or ramifies in $E$.
+\end{corollary}
+
+Real multiplication and the bound on the $3$-rank give a coefficient
+summand with zero \'etale rank. The finite flat description of its
+inertia rules out the characters that global reducibility would
+require in each of the stated splitting cases and gives
+irreducibility over the cyclotomic extension. The automorphy results
+for the possible residue fields then identify the compatible system
+from this one summand.
+
+\begin{proof}
+Fix a place $v$ of $K$ over $3$ and work on the maximal-order
+isogenous model. If $3$ does not split in $E$, its quadratic
+completion acts unitally on the rational \'etale Tate module of
+the special fibre whenever that module is nonzero. Thus the
+$3$-rank is a multiple of two and in the present case is zero.
+If $3$ splits in $E$, its two local integral idempotents
+decompose the $3$-divisible group over $\mathcal O_{K_v}$.
+The two \'etale ranks add to the $3$-rank of $A$, so at least
+one of the two coefficient summands has \'etale rank zero.
+In all cases choose a summand at a prime $\lambda\mid3$ with
+this property. The finite flat argument at the start of
+Theorem~\ref{thm:rm-imaginary-split-three-supersingular}
+applies to this summand itself: its local mod-three plane has
+no unramified one-dimensional constituent. In particular if
+it is globally absolutely irreducible, then its restriction
+to $G_{K(\zeta_3)}$ is also absolutely irreducible by the
+cyclic inertia calculation of that proof.
+
+When $3$ splits in $K$, reducibility over $\overline{\mathbf F}_3$ would give two
+characters of the local group of $\mathbf Q_3$ whose restrictions
+to inertia are $1$ and $\omega$. This contradicts the choice of
+summand. When $K$ is real and $3$ splits or ramifies in $E$,
+the residue field is $\mathbf F_3$. The two one-dimensional
+global residual constituents over $\overline{\mathbf F}_3$ would both be $\mathbf F_3$-valued:
+coefficient Frobenius preserves the pair and their opposite
+values $1,-1$ at a real complex conjugation distinguish the
+characters. Again the inertial values are $1$ and $\omega$,
+since $K_v/\mathbf Q_3$ is unramified. Thus in the stated
+cases cyclotomic absolute irreducibility holds.
+
+For imaginary $K$ the two possible residue fields are treated
+by Proposition~\ref{prop:rm-imaginary-small-residue} and
+Theorem~\ref{thm:rm-cm-nine}. For real $K$ the corresponding
+source is supplied by Proposition~\ref{prop:rm-small-residue}.
+Fix the embedding $E\hookrightarrow\mathbf C$ corresponding to
+the chosen summand through the coefficient isomorphism at three.
+The good polynomials of Proposition~\ref{prop:rm-frobenius} at
+this embedding identify the same cuspidal source $\tau$ with
+that summand at every coefficient prime, by semisimplicity and
+Chebotarev density. If the prescribed embedding is the other one,
+let $c$ be the nonidentity element of $\operatorname{Gal}(K/\mathbf Q)$.
+By Proposition~\ref{prop:rm-blocks}, conjugation by a lift of $c$
+exchanges the two summands at every prime. The unramified
+polynomial of $\tau^c$ at $v$ is that of $\tau$ at $cv$.
+The same character comparison therefore gives the prescribed
+summand from $\tau^c$ at every prime.
+\end{proof}

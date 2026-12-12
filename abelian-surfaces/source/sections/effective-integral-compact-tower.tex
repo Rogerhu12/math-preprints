@@ -1,0 +1,164 @@
+\begin{proposition}[The effective compact tower at a fixed auxiliary level]
+\label{prop:effective-integral-compact-tower}
+Let $F$ be totally real, let $G=\operatorname{Res}_{F/\mathbb Q}
+\mathrm{GSp}_4$, and let $p$ be odd. Fix a compact open tame level
+$L^p$, and allow a normal sublevel $L_1^p$ with quotient a finite
+$p$-group $\Delta$. Suppose the quotient map $L^p\to\Delta$ itself is trivial
+on scalar elements of $L^p$. Take the Hilbert--Siegel variety at this level with all its
+connected components and their usual symmetric domains.
+At $p$ take a sufficiently small pro-$p$ compact subgroup of product
+form $U=K\times Z$, where $K$ lies in the derived group and $Z$ in
+the scalar center. Put
+\[
+ H=\{a\in F^\times:a^p\in L^p,\ a_p\in Z\},\qquad
+ Z_{\rm eff}=Z/\overline{\{a_p:a\in H\}},\qquad
+ D=K\times Z_{\rm eff}\times\Delta .
+\]
+The actual compact tower above this level, including its Borel--Serre
+compactification, is the inverse limit of torsors for the finite
+quotients of the given effective level action of $D$. In particular the
+inverse limit of the lifted integral cellular chains is a bounded
+finite free complex over $\Lambda=\mathcal O[[D]]$, where
+$\mathcal O$ is a finite coefficient DVR at $p$. Good tame
+Hecke operators act by their usual correspondences in its derived
+category; on the compact dual use the transpose of each labeled
+cohomological operator.
+
+Suppose the residual cohomology of the base Borel--Serre complex
+at a specified common good Hecke primary is concentrated in degree
+$d$. The corresponding summand of the integral compact dual
+complex is then represented by a single finite free $\Lambda$-module
+in homological degree $d$. Its derived base changes to smaller
+effective deck quotients and to a prescribed continuous integral
+character of $Z_{\rm eff}$ give the same module base changes
+in that degree. All these assertions allow the module to be zero.
+\end{proposition}
+
+After shrinking the compact group, the multiplier separates its
+derived and scalar directions. Torsion-freeness in the adjoint
+group identifies the true deck stabilizers on the Borel--Serre
+compactification, giving free cellular chains for the effective
+tower. Residual localization and the local completed group
+algebra then control these chains at every finite level.
+
+\begin{proof}
+A sufficiently small compact subgroup of the full group has the
+indicated product form. On the small unit group the multiplier has
+a unique square root near one, as $2$ is a unit. Dividing a
+matrix by this root gives its derived part. Choose the compact
+subgroup so deep that its image in a faithful adjoint linear
+representation has no nonidentity torsion. For example on a
+sufficiently small principal congruence group logarithm and
+exponential are inverse and powers act on the logarithm by
+integer multiplication. This choice is made at $p$.
+
+For a component represented by a finite adelic element $b$,
+the arithmetic subgroup acting faithfully on its symmetric
+domain is the image in the adjoint group of the rational
+elements in $b(L^pU)b^{-1}$ preserving that component. This image
+has finite index in the analogous adjoint arithmetic group.
+Indeed rational adjoint elements lift to the full group by
+Hilbert's Theorem 90 for $\operatorname{Res}_{F/\mathbb Q}\mathbb G_m$.
+For a prospective lift the finite discrepancy between a rational
+lift and an adelic level lift is scalar. Its class in
+\[
+ F^\times\backslash\mathbb A_{F,f}^\times/
+                 ((L^pU)\cap\mathbb A_{F,f}^\times)
+\]
+is independent of both choices and is multiplicative. Its kernel
+consists of the liftable arithmetic elements. This group of
+idele classes is finite by ray class finiteness. A scalar acts
+trivially on the archimedean domain, so the same argument applies
+on the component. By the properness and compactness theorem for
+the Borel--Serre compactification
+\cite[Theorem~9.3]{BorelSerreCorners}, stabilizers in that
+adjoint arithmetic group are finite, including on the boundary.
+An element of a stabilizer is globally of finite order. Its
+$p$-component belongs to the conjugate of the torsion-free
+adjoint congruence subgroup just chosen. Consequently the
+stabilizer in the adjoint group is trivial.
+
+Take now a normal finite $p$-level inside $U$. A deck element
+fixing a point above the base is represented by a rational
+arithmetic element fixing its archimedean Borel--Serre point.
+The preceding argument makes this rational element scalar.
+Conversely every $a\in H$ fixes every point, with diamond
+coordinate one by the scalar-triviality assumption. This calculation
+is independent of $b$, since scalars commute with $b$. Thus
+at each finite normal level the stabilizer is the image of $H$
+in the level quotient. After dividing by that image the finite
+deck group acts simply transitively on each fiber: transitivity
+already follows by lifting a base-level adelic representative.
+This holds on all components. Taking the inverse limit gives
+exactly $D$. This computation retains the whole closure of the
+arithmetic units, with any finite $p$-torsion of its quotient.
+It does not require a rank assertion for their logarithms.
+
+Choose a finite CW model on the base by triangulating its compact
+Borel--Serre manifold with corners. Relative chains for the
+boundary pair can be treated in the same way. Lift its cells to
+the effective normal covers. A cell with a compatible chosen lift
+gives one copy of the finite deck group ring at each level.
+The pushforward of cellular chains is the group ring quotient
+on these bases; dually it is adjoint to pullback of cochains.
+The inverse limit over levels and over coefficient precision
+therefore gives a finite free $\Lambda$-complex $C$ with the
+original cellular differentials. Good correspondences commute
+with the deck actions. Their pulls and transfers are induced
+by the actual finite coverings on cellular chains or cellular
+approximations; homotopies of cellular approximations induce
+chain homotopies. Equivalently the lifted maps can be made on
+the equivariant cellular chains of the common covers. Thus the
+actions used on the tower and after reduction are compatible in
+the derived category.
+
+Here are details for the residual primary. The finite commutative
+Hecke image on the total homology of $C\otimes_\Lambda k$ has
+a Chinese-remainder idempotent for the desired primary, where
+$k$ denotes the residue field of $\mathcal O$ with trivial deck
+action. Lift it as an expression in the good Hecke operators to
+a chain map $h$ of $C$. Its powers $h^{n!}$ stabilize on every
+finite group-ring and coefficient quotient, since every element
+of a finite multiplicative monoid has eventually periodic powers.
+Their limit is a strict idempotent $e$ of this finite free
+complex. Its class commutes with all good operators: commutators
+with each $h^{n!}$ are nullhomotopic and the nullhomotopic maps
+form a closed subgroup, being the image of the compact group of
+degree-one homotopies. Modulo the residual augmentation $e$
+is the desired projector on homology. On every finite
+$p$-group-ring quotient the maximal-ideal filtration has
+graded pieces direct sums of the trivial $k$-module. Applying
+the free chain complex and this filtration shows that $e$
+selects the same primary on the entire finite-level complex:
+all other characters are absent from its associated graded
+homology, and the chosen character is absent from the
+complement. This argument keeps possible torsion in those
+finite reductions.
+
+The ring $\Lambda$ is local. Indeed each group ring of a finite
+$p$-group over $\mathcal O/\pi^n$ is local with residue field
+$k$, and invertibility is detected in their inverse limit.
+The terms of $eC$ are finite projective and hence free over
+this local ring. Cancel a unit matrix entry in any differential
+along with its contractible pair of basis vectors. After
+finitely many such operations all residual differentials are
+zero. The hypothesis on the actual base primary, equivalently
+on its dual homology, then leaves a single free term in degree
+$d$. Tensoring this one-term model with
+$\mathcal O[[K\times\Delta]]$ through the specified central
+character proves its finite projectivity and the asserted strict
+comparison, including when a central finite $p$-group is present.
+\end{proof}
+
+\begin{remark}
+The base primary concentration is an arithmetic hypothesis.
+For totally real $F$ of degree greater than one, Hamann--Lee,
+arXiv:2309.08705v6, Corollary~5.12(1), gives the lower
+ordinary and upper compactly supported middle-degree bounds
+at a hyperspecial generic auxiliary prime splitting completely
+in $F$, for coefficient prime three. The ordinary-to-compactly
+supported comparison still requires that the Borel--Serre
+boundary vanish on that same residual primary. This proposition
+uses no characteristic-zero separation to establish that
+torsion assertion.
+\end{remark}

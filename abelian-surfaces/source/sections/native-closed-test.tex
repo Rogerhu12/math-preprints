@@ -1,0 +1,200 @@
+\section{A closed-coefficient test at a collision}
+\label{sec:asm-closed-test}
+
+There is a smaller diagram on which it suffices to compare
+the geometric and arithmetic constructions. The full
+classical coefficient will enter only at the augmented
+point. At one label use the objects and maps of
+Proposition~\ref{prop:asm-jet-arrow} and reinstate the
+label subscript. At all labels use the same $u$.
+Form the external products
+\[
+ \mathcal K=\boxtimes_i K_i,\qquad
+ \mathcal C=\boxtimes_i A_i,\qquad
+ \mathcal K_i=K_i\boxtimes A_{\ne i}
+\]
+in the indicated label order. Use letters $q,s$ for the
+products of the arrows $q_i,s_i$. Write $r_i$ for
+$s_i\boxtimes 1:\mathcal C\to\mathcal K_i$ and $p_i$
+for the projection $\mathcal K\to\mathcal K_i$ using
+$q_j$ at all other labels. Let $X_i$ act by the shifted
+horizontal operator at $i$ and set $Z=\sum_i X_i$.
+Composition before realization gives
+\begin{gather}
+  sq=\prod_i X_i,\qquad (Z-du)s=0,\qquad X_i^2=u X_i,
+              \label{eq:asm-jet-diagram}\\
+  r_iq=p_i\bigl(Z-(d-1)u\bigr).
+              \label{eq:asm-restricted-total}
+\end{gather}
+Indeed $q_jX_j=u q_j$, so the terms with $j\ne i$ give
+exactly $(d-1)u p_i$. The maps have degree zero with
+the displayed shifts, so there is no permutation sign.
+These equalities survive any exact additive realization.
+
+\begin{lemma}\label{lem:asm-closed-characterization}
+In the realization at $u=0$ of
+Section~\ref{sec:asm-total-classical}, restriction identifies
+$H^0\mathcal R(S)$ with
+\[
+      \ker\left(H^0\mathcal R(\mathcal C)
+             \xrightarrow{(r_i)_i}
+                    \bigoplus_i H^0\mathcal R(\mathcal K_i)\right).
+\]
+This kernel is the degree-zero cohomology of the fiber of
+the indicated map of realized complexes.
+\end{lemma}
+\begin{proof}
+The support filtration in the proof of
+Proposition~\ref{prop:asm-horizontal-lift} identifies the
+image of restriction with the common kernel of the $e_i$
+with spectators closed. In detail the obstruction embeds
+into the sum of the one-factor obstruction groups, each
+of which injects into the group with $O_i$ in the moving
+position. Its image there is $e_i$. Conversely the
+obstruction of a restriction is zero. By
+Theorem~\ref{thm:asm-lower-wall} the map $r_i$ is this
+boundary followed by $\zeta c_i[1]$ and $\iota_i$
+with the same spectators. These latter maps are
+injective on the indicated cohomology by
+Lemma~\ref{lem:asm-lower-cells}. Finally $\mathcal K_i$
+has connective realization since its two triangle terms
+are $D_i[1]\boxtimes A_{\ne i}$ and $\mathcal C$.
+The long exact sequence of the fiber proves the last
+assertion.
+\end{proof}
+
+\begin{proposition}\label{prop:asm-cross-collision}
+Let $Y$ be a neighborhood of the augmented point $x$
+in the fixed-weight patch ball, and let $y(z)\in Y$ be
+the projection of the ordered crystalline disc of
+Section~\ref{sec:asm-scalar-jets}, with $y(0)=x$.
+Suppose the following data are given.
+\begin{enumerate}
+\item A perfect diagram on $Y$ realizes $\mathcal K$,
+$\mathcal C$, $\mathcal K_i$ and
+\eqref{eq:asm-jet-diagram}--\eqref{eq:asm-restricted-total}
+on the jet of order $d+1$, compatibly with derived
+reduction. At $x,u=0$ its diagram is that of
+Lemma~\ref{lem:asm-closed-characterization} on a common
+finite window. A commuting algebra of common operators
+acts on the diagram. The ordered points give characters
+of this algebra varying analytically on the disc.
+\item At every sufficiently close punctured point take
+the completed local base $A$ at $y(z)$ and
+$R'=A[u]/(u^{d+1})$. In degree zero of the realized
+$\mathcal K$ there is a direct summand $M$ for an
+idempotent $e'$ commuting with $Z$ and the common
+operators. Its inclusion specializes to degree zero
+of the actual derived fiber. It is the tensor with
+nonzero projective multiplicity of
+Section~\ref{sec:asm-parallel-trace}, with
+$Z|_M=\sum U_i^{(i)}$. The common operators on $M$
+belong to its finite scalar image and specialize on
+the selected primary to the character at $z$.
+\end{enumerate}
+Then $H^0\mathcal R(S)$ at the augmented point contains
+the specified common character at $0$ after a finite
+coefficient extension.
+\end{proposition}
+
+First isolate the entire central character cluster on the perfect
+diagram and its coefficient jet. At the punctured parameter the
+product of the horizontal operators is a known polynomial, giving
+a class in the fibre of the closed-to-adjacent map.
+Specialization of this perfect fibre yields nonzero cohomology at
+the original point.
+
+\begin{proof}
+First retain only the entire cluster of the central
+common character. For precision, on the finite
+direct sum of the perfect complexes at $u=0$ the
+commuting image $B$ in derived endomorphisms is
+finite over the affinoid base, since the endomorphism
+module is finite. Specializing to $x$ gives a
+surjection from its residue algebra onto the image
+formed afresh: the same operators generate the latter.
+Split the finitely many residue characters by a finite
+field extension. A residue idempotent lifts near $x$.
+Indeed choose a lift $b$ of the idempotent in the
+finite algebra. On a sufficiently small ball $b^2-b$
+has arbitrarily small norm in a finite module
+presentation since it is in the ideal of $x$ times
+that module. The finite multiplication table has
+bounded coefficients on this ball. Use a
+submultiplicative norm obtained by scaling the
+quotient norm. Newton iteration
+$b\mapsto b-(b^2-b)(2b-1)^{-1}$ converges, because
+$(2b-1)^2=1+4(b^2-b)$ and the new error is the square
+of the correction. The iterates stay bounded by
+choosing the initial error small compared with the
+initial norm. This produces the idempotent on the
+smaller ball. If its action on the derived fiber were
+zero, its perfect image would vanish locally by the
+free cancellation argument of
+Lemma~\ref{lem:asm-lower-cells}. This would make the
+idempotent zero in the local finite image, a contradiction
+for a nonzero residue class. Here localization of the
+image is faithful because the complexes are perfect
+and flat restriction preserves kernels on finite modules.
+Thus the residue kernel is nilpotent, by the product
+decomposition into local Artin algebras. The lifted
+idempotent $e$ selects exactly the desired residue
+factor. It commutes with the arrows as a limit in
+finite morphism modules.
+
+The same argument works at jet order $d+1$ by including
+the jet complexes and their reductions as modules over
+the base. A summand disappearing modulo $u$ disappears
+on the jet by the finite filtration. The common character
+of an ordered point factors through the finite image:
+on a punctured fiber it is realized on the given old
+summand, and at the center the assertion follows by
+continuity. Pulling back the value of $e$ gives an
+idempotent analytic function equal to one at zero,
+hence one throughout a smaller disc. In particular
+$e$ acts as identity on the selected old summand after
+completion, by Nakayama applied to its complement.
+Keep this common cluster on every vertex. By the
+first hypothesis and Lemma~\ref{lem:asm-lower-cells}
+the closed vertex is projective in degree zero near
+$x$, including on the jet. The $\mathcal K_i$ are
+connective on every nearby derived fiber by the same
+free cancellation at $x$.
+
+In degree zero at the completed punctured point
+restrict $q$ to $M$ and replace $s$ by $e's$.
+The product of the horizontal operators on the full
+old space is the polynomial in $Z$ of
+\eqref{eq:asm-falling}. Consequently the resulting
+composite on $M$ is that polynomial in $Z|_M$,
+and $(Z-du)e's=0$. The proof of
+Theorem~\ref{thm:asm-parallel-closed} uses only these
+two facts after \eqref{eq:asm-falling}. Equivalently
+apply that theorem with the commuting $U_i^{(i)}$
+on $M$, whose product is the same polynomial.
+There is no need for $e'$ to commute with the
+individual geometric operators or to act on the
+closed vertex. Specialize the socle vector of that
+section. Its closed image is nonzero by projectivity
+and base change for the closed vertex, and
+\eqref{eq:asm-restricted-total} kills that image under
+each $r_i$ since $u=0$ and $Zv=0$.
+
+Consider the fiber of the map of perfect complexes
+from the closed vertex to the direct sum of the
+$\mathcal K_i$ at $u=0$ in the common cluster.
+It has nonzero degree-zero cohomology at each of these
+punctured points. In a free presentation the condition
+is that the sum of the ranks of the incoming and
+outgoing differentials be strictly less than the
+rank of the middle term. It is closed, by the minors
+of the block diagonal matrix of the two differentials.
+Pulling these minors back to the disc and taking the
+limit shows the same nonvanishing at $x$. By
+Lemma~\ref{lem:asm-closed-characterization} this gives
+a nonzero classical class in the stated primary. A
+nonzero vector in the last nonvanishing power of the
+local maximal ideal on that primary is an eigenvector.
+All derived specializations used here are over the
+patch base and the jet ring.
+\end{proof}

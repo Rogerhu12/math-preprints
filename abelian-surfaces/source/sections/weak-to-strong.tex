@@ -1,0 +1,1550 @@
+\section{From matching at good places to the complete sources}
+\label{ws:section}
+
+Put $V_\ell(A)=H^1_{\mathrm{\acute et}}
+(A_{\overline{\mathbf Q}},\overline{\mathbf Q}_\ell)$.
+For a good rational prime $p$ write
+\[
+ P_{A,p}(T)=\det(1-T\operatorname{Frob}_p\mid V_\ell(A)),
+\]
+where Frobenius is geometric. Its roots as an Euler polynomial
+are the inverses of numbers of absolute value $p^{1/2}$.
+For an automorphic representation of a general linear group,
+local parameters in this section are in unitary normalization.
+Thus matching at good places means
+\begin{equation}
+ L_p(s,\Pi)=P_{A,p}(p^{-s-1/2})^{-1}.
+ \label{ws:matching}
+\end{equation}
+An isobaric sum in the hypothesis below may initially have
+nonunitary cuspidal constituents.
+The argument establishes the precise source once this original-field
+isobaric sum has been constructed. It does not assume an
+identification of the archimedean parameter or of the factors
+at the exceptional finite primes.
+
+\begin{proposition}
+\label{ws:cusp}
+Let $A/\mathbf Q$ be an abelian surface with
+$\operatorname{End}^0_{\mathbf Q}(A)=\mathbf Q$.
+Suppose that an isobaric automorphic representation $\Pi$ of
+$\operatorname{GL}_4(\mathbf A_{\mathbf Q})$ satisfies
+\eqref{ws:matching} outside a finite set.
+Then $\Pi$ is a single unitary cuspidal representation,
+$\Pi^\vee\simeq\Pi$, and
+$L^S(s,\Pi,\wedge^2)$ has a simple pole at $s=1$
+for every sufficiently large finite set $S$.
+\end{proposition}
+
+The normalization at good places first determines the absolute
+values and the central character. Comparing pole orders with the
+invariant spaces of the surface detects cuspidality and the
+symplectic sign.
+
+\begin{proof}
+At each common good prime, every Satake parameter of $\Pi$
+has absolute value one. The Satake parameters of each
+cuspidal summand form a submultiset, so the absolute value
+of its central character at that prime is also one.
+A continuous character of the idele class group of $\mathbf Q$
+has absolute value a real power of the norm: its restriction
+to the norm-one idele class group is trivial because that
+group is compact and $\mathbf R_{>0}$ has no nontrivial
+compact subgroup. Evaluation at a good prime shows that
+the power is zero. Thus all cuspidal summands have unitary
+central character and are unitary.
+
+Write $\Pi=\boxplus_i m_i\Pi_i$ with distinct unitary
+cuspidal $\Pi_i$. A rational polarization pairs the four
+eigenvalues of $V_\ell(A)$ into pairs with product $p$.
+The normalized multiset in \eqref{ws:matching} is therefore
+unchanged by inversion. Strong multiplicity one for unitary
+isobaric sums gives $\Pi^\vee\simeq\Pi$. It is enough here
+to use \cite[Proposition~2.1]{WSRamakrishnan}: its hypotheses
+at primes of every bounded residue degree are all satisfied
+by equality outside a finite set.
+
+Theorem~1.4(iv) of \cite{WSLiZhang} applies both to $A$
+and to $A^2$: the base field $\mathbf Q$ is totally real
+and $A$ has dimension two. It identifies the order of the
+pole at one of the normalized degree-two cohomological
+$L$-function with the rank of divisor classes over $\mathbf Q$.
+These two ranks are respectively one and three.
+Here are the field and polarization details of that calculation.
+By \cite[Proposition~17.2]{MilneAV}, divisor classes over
+an algebraic closure, tensored with $\mathbf Q$, identify with
+the Rosati-fixed endomorphisms. This identification is
+Galois equivariant for a rational polarization.
+Indeed the Kummer sequence injects
+$\operatorname{Pic}/\ell^n$ into $H^2(\mu_{\ell^n})$.
+Over an algebraic closure multiplication by $\ell^n$
+is surjective on $\operatorname{Pic}^0$. Taking inverse
+limits and tensoring with $\mathbf Q_\ell$ therefore
+injects the N\'eron--Severi group into $H^2(1)$.
+Thus this calculation also computes divisor classes
+modulo homological equivalence.
+Every invariant rational class descends rationally:
+choose a divisor representing an integral multiple over a
+finite Galois extension and sum its conjugates. The resulting
+rational divisor represents the degree of that extension
+times the original class. Thus taking invariants computes
+the rank over the original field.
+For $A$, the rational fixed endomorphism algebra is
+$\mathbf Q$, with the identity involution.
+For $A^2$, use the product polarization. Its rational
+endomorphism algebra is $M_2(\mathbf Q)$ and its Rosati
+involution is matrix transposition; the symmetric matrices
+have dimension three.
+
+Take the same sufficiently large exceptional set $S$
+for both varieties. Removing further good factors
+does not change their orders at one, since the eigenvalues
+on normalized second cohomology have absolute value one.
+The preceding theorem gives
+\[
+ -\operatorname{ord}_{s=1}L^S(s,H^2(A)(1))=1,\qquad
+ -\operatorname{ord}_{s=1}L^S(s,H^2(A^2)(1))=3.
+\]
+The decomposition of the first cohomology of a product
+and its exterior square give
+\[
+ H^2(A^2)(1)=H^2(A)(1)^{\oplus2}
+                  \oplus(H^1(A)\otimes H^1(A))(1).
+\]
+Equivalently this follows by expanding
+$\wedge^2(V\oplus V)=\wedge^2V\oplus(V\otimes V)
+\oplus\wedge^2V$; the cohomology algebra of an abelian
+variety is naturally its first exterior algebra by
+\cite[Theorem~15.1(b) and Remark~15.5]{MilneAV}.
+The naturality makes this identification Galois equivariant.
+The last summand consequently has pole order $3-2=1$.
+Its good Euler factors are those of
+$L^S(s,\Pi\times\Pi^\vee)$.
+The pole and nonvanishing theorem for unitary cuspidal
+Rankin--Selberg factors, in
+\cite[Theorem~1.1 and equations~(2.2a)--(2.2b)]{WSRamakrishnan},
+shows that the pole order of this product is
+$\sum_i m_i^2$. It follows that exactly one $m_i$ occurs
+and it equals one. Thus $\Pi$ is cuspidal.
+Finally $H^2(A)=\wedge^2H^1(A)$ identifies its normalized
+partial $L$-function with $L^S(s,\Pi,\wedge^2)$.
+The first pole calculation proves the assertion about the
+exterior square, with the trivial unitary multiplier.
+\end{proof}
+
+\begin{lemma}
+\label{ws:infinity}
+For the cuspidal representation in Proposition~\ref{ws:cusp},
+the real Weil parameter is $I(1)\oplus I(1)$, where
+\[
+ I(m)=\operatorname{Ind}_{W_{\mathbf C}}^{W_{\mathbf R}}
+                              (z/|z|)^m\qquad(m\ge1).
+\]
+Its standard local $L$-factor at every finite place agrees
+with the corresponding factor of $H^1(A)$ shifted by
+$1/2$.
+\end{lemma}
+
+Potential modularity supplies a functional equation with known
+real factors. The possible poles of the quotient constrain the
+exponents in the real parameter, and the resulting bounds force
+both summands to have weight two.
+
+\begin{proof}
+Theorem~9.3.1 of \cite{BCGP21} applies to this arbitrary
+abelian surface over the totally real field $\mathbf Q$.
+It gives the meromorphic continuation and the complete
+functional equation described in its Conjecture~2.8.6,
+including the actual factors at bad places.
+After a shift by $1/2$ and inclusion of the conductor,
+write this function as $\Lambda_A(s)$, with symmetry
+$s\leftrightarrow1-s$. Its real factor is
+$\Gamma_{\mathbf C}(s+1/2)^2$.
+The standard completed automorphic function
+$\Lambda_\Pi(s)$ has its usual functional equation.
+Both normalized systems are self-dual.
+Outside $S$ their factors agree by hypothesis.
+Consequently their quotient, first in a right half-plane
+and then meromorphically, is
+\begin{equation}
+ D(s)=\frac{\Lambda_\Pi(s)}{\Lambda_A(s)}
+   =c b^s\,
+       \frac{G_\Pi(s)}{\Gamma_{\mathbf C}(s+1/2)^2}
+         \prod_{p\in S} R_p(p^{-s}),
+ \qquad R_p(0)=1,
+ \label{ws:quotient}
+\end{equation}
+where $c\ne0$, $b>0$, and each $R_p$ is a rational
+function. The functional equations imply
+$D(s)=uD(1-s)$ for a nonzero constant $u$.
+No holomorphy of $\Lambda_A$ is needed for this identity.
+
+Every factor on the right side of \eqref{ws:quotient}
+is holomorphic and nonzero on $\operatorname{Re}s\ge1/2$.
+For $A$, Proposition~2.8.1 of \cite{BCGP21}
+gives purity at every finite place. The eigenvalues
+defining the local Euler factor, on inertia invariants
+in the kernel of monodromy, therefore have absolute value
+at most one after the normalization by $p^{-1/2}$.
+For $\Pi$, Definition~1 and Theorem~1 of \cite{WSBlomerBrumley}
+give a bound $9/22<1/2$ for the real exponents in
+tempered induction at every place, including the
+ramified and real places. The hypotheses are satisfied:
+$\Pi$ is cuspidal on $\operatorname{GL}_4$ and has
+unitary central character. A tempered finite local
+factor has Euler eigenvalues of absolute value at most
+one; twisting its exponent by at most $9/22$ keeps
+all poles strictly to the left of $1/2$. Its reciprocal
+has zeros only at the same points.
+At the real place the factors are of the forms
+\[
+ \Gamma_{\mathbf R}(s+t+\delta),\quad
+ \Gamma_{\mathbf C}(s+t+m/2),
+ \qquad
+ \delta\in\{0,1\},\ m\ge1,\ 
+ |\operatorname{Re}t|\le9/22.
+\]
+Their poles are also strictly to the left of $1/2$,
+and gamma functions have no zeros. This verifies the
+assertion on the closed half-plane. The functional
+equation of $D$ now implies that it has no zero or
+pole anywhere in $\mathbf C$.
+
+Reduce each $R_p$ by cancelling its numerator and
+denominator. If $R_p$ is nonconstant, $R_p(0)=1$
+implies that it has a nonzero finite zero or pole $a$.
+The solutions of $p^{-s}=a$ form an infinite vertical
+arithmetic progression with period $2\pi i/\log p$.
+For $q\ne p$, one progression contributed by $R_q$
+can meet this progression at most once: two
+intersections would imply $\log p/\log q\in\mathbf Q$,
+contradicting unique prime factorization.
+There are only finitely many such progressions for
+the other primes. The gamma quotient has zeros or
+poles on only finitely many horizontal lines,
+since there are only finitely many gamma shifts.
+It therefore cancels at most finitely many points
+of the chosen vertical progression. This contradicts
+the absence of zeros and poles of $D$.
+It follows that every $R_p=1$.
+The same identity then says that the gamma factors
+have exactly the same poles with the same multiplicities.
+This gives a full argument for the finite-factor
+comparison; compare the proof of
+\cite[Proposition~2.1]{WSFarmer}.
+
+A one-dimensional real Weil summand would contribute
+$\Gamma_{\mathbf R}(s+t+\delta)$.
+Its first pole $-t-\delta$ would have to be one of
+$-1/2,-3/2,\ldots$, the poles of the factor for $A$.
+If $\delta=0$, this forces $\operatorname{Re}t\ge1/2$.
+If $\delta=1$, it forces either
+$\operatorname{Re}t=-1/2$ or $\operatorname{Re}t\ge1/2$.
+Both contradict the bound. Thus the dimension-four
+parameter consists of two two-dimensional summands.
+Each contributes a complex gamma factor with a
+simple pole at each point of its pole sequence.
+There is a pole of order two at $-1/2$, so each
+factor must have a pole there:
+$t+m/2=1/2-n$ for an integer $n\ge0$.
+The real part of $t+m/2$ is positive, hence $n=0$.
+For $m\ge2$ the equation would give
+$\operatorname{Re}t\le-1/2$. Consequently $m=1$
+and $t=0$ for each factor. The real parameter is
+exactly $I(1)^{\oplus2}$.
+\end{proof}
+
+The public inputs to the packet classification are given with their
+hypotheses in Section~\ref{sec:packet-foundations}.
+
+\begin{theorem}
+\label{ws:holomorphic}
+Under the hypotheses of Proposition~\ref{ws:cusp}, there
+is a holomorphic cuspidal representation $\pi$ of
+$\operatorname{GSp}_4(\mathbf A_{\mathbf Q})$ of weight
+$(2,2)$ such that, in cohomological normalization,
+\[
+ V_\ell(A)\simeq\rho_{\pi,\ell}
+       \qquad\text{for every prime }\ell .
+\]
+The representation $\pi$ is fixed independently of $\ell$.
+\end{theorem}
+
+The exterior-square pole places the transfer in a symplectic
+packet. The real parameter identifies a holomorphic member of
+that packet, and the good Frobenius data then fix the symplectic
+realizations at every prime.
+
+\begin{proof}
+Proposition~\ref{ws:cusp} gives a self-dual cuspidal
+$\operatorname{GL}_4$ representation with a pole in
+its untwisted exterior square. For the square multiplier
+$\chi=1$, Theorem~2.6.1 of \cite{GeeTaibi19} reduces
+the classification to that for the split group
+$\operatorname{SO}_5$, with the public inputs in Section~\ref{sec:packet-foundations}.
+Proposition~6.1.7 of
+\cite{GeeTaibi19}, with multiplier $\chi=1$, places it
+in the symplectic case and supplies its discrete
+packet on $\operatorname{GSp}_4$. In this case the
+packet is cuspidal; this conclusion and its local
+parameter compatibility are also recorded in
+\cite[Section~1.8.22]{BCGP25}.
+Remark~6.1.8(a) of \cite{GeeTaibi19} gives
+$\mathcal S_\psi=1$ and $\epsilon_\psi=1$ for this
+cuspidal general-type parameter. Theorem~7.4.1 of
+that paper then says that every restricted tensor
+product of local packet members occurs with
+multiplicity one. Its hypotheses have no
+regularity or genericity restriction at the real
+place.
+
+The multiplier must be retained when choosing the
+real member. By Lemma~\ref{ws:infinity}, the standard
+real parameter is $I(1)\oplus I(1)$, and the descent
+has trivial unitary multiplier. The representation
+$I(1)$ has determinant one. Its invariant
+alternating forms are one-dimensional by Schur's
+lemma. On $I(1)\otimes\mathbf C^2$, invariant
+alternating forms with this multiplier are the
+tensor products of such a form with a symmetric
+form on the multiplicity space. Every nondegenerate
+complex symmetric form in dimension two is
+equivalent to the identity form: diagonalize it
+and rescale the two diagonal entries by square
+roots. Thus the parameter with the specified
+multiplier has a unique symplectic conjugacy
+class. It is $\phi_{(0;1,0)}$ in
+\cite[Section~2.6]{BCGP21}.
+Its packet contains the holomorphic limit of
+discrete series of Blattner weight $(2,2)$;
+equivalently the formula in
+\cite[Sections~2.1--2.2]{Weiss22} is
+$(m_1+1,m_2+2)$ with $(m_1,m_2)=(1,0)$.
+Choose that member and any fixed admissible
+restricted tensor product of finite members.
+The multiplicity formula just checked produces
+the required single cuspidal $\pi$.
+
+Its transfer is the cuspidal $\Pi$, so $\pi$ is
+neither CAP nor endoscopic. These are exactly
+the exclusions in \cite[Theorem~3.3]{Weiss22}.
+That theorem gives a continuous semisimple spin
+representation for every coefficient place of
+the same $\pi$, with the stated good local
+parameters. There is one convention change:
+the multiplier in part~(ii) of that theorem is
+the cyclotomic character at weight $(2,2)$.
+Its representation is therefore in the Tate-module
+normalization. Define $\rho_{\pi,\ell}$ here as
+its dual. The dual evaluated at geometric
+Frobenius has the same characteristic polynomial
+as the original at arithmetic Frobenius.
+The local twist in the theorem is
+$|\operatorname{sim}|^{-1/2}$ at this weight.
+Consequently its good Frobenius eigenvalues are
+$p^{1/2}$ times the unitary Satake eigenvalues,
+which are exactly the eigenvalues in $P_{A,p}$.
+
+For each coefficient prime, both this representation
+and $V_\ell(A)$ are continuous, semisimple, and
+unramified outside a finite set; for $V_\ell(A)$
+semisimplicity is \cite[Satz~3]{Faltings83}.
+Their good Frobenius polynomials agree by
+\eqref{ws:matching}, so
+Proposition~\ref{sys:frobenius} identifies them.
+This argument applies to every prime and every
+coefficient embedding because the polynomials
+$P_{A,p}$ are rational.
+The common multiplier is inverse cyclotomic.
+Finally \cite[Satz~4]{Faltings83} and
+$\operatorname{End}^0_{\mathbf Q}(A)=\mathbf Q$
+make the common representation absolutely
+irreducible. Two nondegenerate alternating
+forms with this multiplier differ by an
+equivariant endomorphism and hence by a scalar.
+Thus the isomorphism also respects the
+specified symplectic structure up to a scalar.
+\end{proof}
+
+\subsection{An input from classical interior cohomology}
+
+Let $X_K$ be a smooth toroidal compactification of the
+$\operatorname{GSp}_4$ Shimura variety over $\mathbf Q$ at
+a neat compact open level $K$, and let $D$ be its boundary.
+The bundle $\omega^{(2,2)}$ and the central character
+conventions are those of \cite[Section~3.10]{BCGP21}.
+In particular the cohomology considered here is the
+classical coherent cohomology of the algebraic variety.
+Put
+\[
+ H^1_!(X_K,\omega^{(2,2)})
+  =\operatorname{im}\bigl(
+      H^1(X_K,\omega^{(2,2)}(-D))
+       \longrightarrow H^1(X_K,\omega^{(2,2)})\bigr).
+\]
+
+\begin{corollary}
+\label{ws:interior}
+Let $A/\mathbf Q$ satisfy
+$\operatorname{End}^0_{\mathbf Q}(A)=\mathbf Q$.
+Suppose a nonzero spherical Hecke eigensystem occurs in
+$H^1_!(X_K,\omega^{(2,2)})_{\mathbf C}$ with central
+character $|\cdot|^2$. Normalize its spin Satake parameters
+by the twist $|\operatorname{sim}|^{-1}$.
+If the resulting degree-four local polynomial is
+$P_{A,p}(p^{-1/2}T)$ at almost every rational prime $p$,
+then the conclusion of Theorem~\ref{ws:holomorphic}
+holds for $A$.
+
+The same conclusion holds for a nonzero eigensystem in
+the subcanonical group
+$H^1(X_K,\omega^{(2,2)}(-D))$ with the same central
+character and the same good-place spin polynomials as
+in the first assertion, provided in addition that it belongs to the
+localization at a non-Eisenstein maximal ideal in the
+sense of \cite[Section~3.10]{BCGP21}.
+\end{corollary}
+
+First locate the coherent character in the discrete spectrum
+through the interior map. The classification of the contributing
+parameters then identifies the spin system carried by that image.
+
+\begin{proof}
+Theorem~2.7(b) of \cite{WSHarris}, as used in the proof of
+\cite[Theorem~3.10.1, pp.~239--240]{BCGP21}, gives a
+Hecke-equivariant map from harmonic square-integrable cohomology
+to the canonical coherent cohomology whose image contains the
+interior group. The harmonic source has the discrete spectral
+expression
+\[
+ \bigoplus_{\eta\in\mathcal A_{(2)}}
+  (\eta^\infty)^K\otimes
+  H^1(\mathfrak p^-,K^h;\eta_\infty\otimes V_{(2,2)}),
+\]
+with the discrete multiplicities included. Here $\mathcal A_{(2)}$
+is the discrete spectrum with the indicated central character,
+$\mathfrak p^-$ and $K^h$ are the archimedean pair defined before
+that proof, and $V_{(2,2)}$ defines the bundle. The bundle is fully
+decomposed, and the interior group is precisely the image of the
+subcanonical-to-canonical map in Harris's theorem. These are its
+bundle and geometric hypotheses; no regularity inequality on
+$(2,2)$ is imposed in this statement.
+
+Take a harmonic preimage of the specified eigenclass. Its spectral
+decomposition at fixed finite level, coefficient and infinitesimal
+character lies in the discrete sum displayed above. At good
+hyperspecial places each spherical Hecke algebra is commutative
+and acts diagonally on the spherical lines of these representations.
+The equivariant map therefore preserves each simultaneous character.
+If every component with the specified character mapped to zero,
+the image of the preimage would have zero component in that
+character, contrary to the given nonzero eigenclass. Thus some
+summand supplies a discrete automorphic representation $\eta$ with
+precisely the specified good Hecke readings.
+If occurrence was initially specified by a nonzero
+generalized eigenspace, it still supplies an eigenvector:
+the commuting Hecke algebra has a finite-dimensional
+local image on that space, and its maximal ideal
+annihilates the last nonzero term of its powers.
+The representation
+$\eta^u=\eta\otimes|\operatorname{sim}|^{-1}$
+is unitary. On a scalar $aI_4$ this twist has value
+$|a|^{-2}$, so its central character is trivial.
+
+Remark~6.1.8, Proposition~6.1.9 and Theorem~7.4.1 of
+\cite{GeeTaibi19} attach a global Arthur parameter to
+this discrete representation and identify its
+unramified parameters. Write its standard parameter
+as $\boxplus_i\sigma_i[d_i]$, where $\sigma_i$ are
+unitary cuspidal representations of general linear
+groups of degrees $n_i$, and
+$\sum_i n_i d_i=4$. On the diagonal torus of the
+Arthur $\operatorname{SL}_2$, its dimension-$d_i$
+representation has weights
+$d_i-1,d_i-3,\ldots,1-d_i$. Consequently the unitarily normalized
+unramified spin multiset is the union of the
+parameters of
+\[
+ \Pi=\mathop{\boxplus}_{i}\ 
+       \mathop{\boxplus}_{0\le j<d_i}
+       \sigma_i|\det|^{(d_i-1)/2-j}.
+\]
+This is an automorphic isobaric sum of total degree
+four defined over the original field $\mathbf Q$.
+Its good local factors satisfy \eqref{ws:matching}
+by the hypothesis on the full spin polynomials.
+Proposition~\ref{ws:cusp} applies even when some
+initial summands have nonzero norm exponent.
+It proves that $\Pi$ is a single unitary cuspidal
+representation, and Theorem~\ref{ws:holomorphic}
+then gives the asserted fixed holomorphic source.
+Thus no identification of the original degree-one
+class with a degree-zero class is required.
+
+For the second assertion choose the coefficient
+prime and integral localization specifying the
+non-Eisenstein ideal $\mathfrak m$. Its residue
+field is finite and, by the definition being used,
+its good degree-four Hecke polynomials are those
+of an absolutely irreducible residual symplectic
+Galois representation. Lemma~3.10.7 of
+\cite{BCGP21} applies to the dominant parity
+weight $(2,2)$ and this ideal. It gives
+$H^0(D,\omega^{(2,2)}|_D)_{\mathfrak m}[1/p]=0$,
+where $p$ is that coefficient prime.
+The exact sequence of the subcanonical, canonical
+and boundary bundles therefore makes the map on
+localized degree-one cohomology injective after
+inverting $p$. The nonzero eigensystem has a
+nonzero interior image. Finite-dimensional
+coherent cohomology commutes with extension of
+characteristic-zero coefficient fields, so the
+first assertion applies to this image.
+\end{proof}
+
+\subsection{Recovering the quadratic-field source}
+
+\begin{proposition}
+\label{ws:quadratic-source}
+Suppose, in addition to the hypotheses of
+Proposition~\ref{ws:cusp}, that $A$ has type
+$\mathbf B[C_2]$. Let $K/\mathbf Q$ be the
+quadratic field defining all geometric
+endomorphisms. There is a fixed cuspidal
+$\operatorname{GL}_2(\mathbf A_K)$ representation
+$\tau$ of parallel weight two and trivial
+unitary central character such that
+\[
+ V_\ell(A)\simeq
+       \operatorname{Ind}_{G_K}^{G_{\mathbf Q}}
+                      \rho_{\tau,\ell}
+       \qquad\text{for every }\ell .
+\]
+If the geometric endomorphism algebra is a real
+quadratic field $M$, the two constituents over
+$K$ are labelled by the two embeddings of that
+same $M$ at every coefficient prime. If it is
+$\mathbf Q\times\mathbf Q$, they are the
+realizations of the two specified elliptic
+factors over $K$.
+\end{proposition}
+
+The quadratic self-twist determines an automorphic induction. Its
+two constituents must be matched with the two specified geometric
+planes, so the determinant and the labelling by good Frobenius
+traces are checked separately.
+
+\begin{proof}
+In both cases the endomorphism algebra over $K$,
+after extension of coefficients to
+$\overline{\mathbf Q}_\ell$, has two primitive
+idempotents. Each eigenspace has dimension two;
+for a quadratic field this is
+Proposition~\ref{sys:weighted-traces}, and for
+$\mathbf Q\times\mathbf Q$ the idempotents give
+the two elliptic subvarieties after multiplication
+by an integer. Faltings's endomorphism theorem
+and semisimplicity show that these two spaces
+are irreducible and distinct. Write them as
+$W$ and $W^\sigma$, where $\sigma$ is the
+nontrivial automorphism of $K/\mathbf Q$.
+The Galois action exchanges the idempotents,
+since their common defining field is exactly
+$K$ and the fixed endomorphism algebra is
+$\mathbf Q$. Lemma~\ref{sys:induction} gives
+$V_\ell(A)=\operatorname{Ind} W$.
+
+The Rosati involution is the identity on this
+commutative algebra. On a real quadratic field,
+the other involution would send $\sqrt d$ to
+$-\sqrt d$, giving a negative value for the
+Rosati trace of $\sqrt d(\sqrt d)^\dagger$.
+On $\mathbf Q\times\mathbf Q$, exchanging the
+two idempotents would give trace zero for
+$e e^\dagger$ with $e\ne0$. Both contradict
+the positive definiteness in
+\cite[Theorem~17.3]{MilneAV}.
+The eigenspaces are therefore orthogonal for
+the polarization pairing: if $e,e'$ are
+distinct self-adjoint idempotents, then
+$\langle ex,e'y\rangle=\langle x,ee'y\rangle=0$.
+Each restricted pairing is nondegenerate,
+as the whole pairing is nondegenerate.
+It follows that both rank-two determinants
+are the cohomological cyclotomic multiplier
+$\nu=\epsilon_\ell^{-1}$.
+
+Theorem~2.16(b) and Proposition~2.17 of
+\cite{FKRS12} identify the norm-one algebraic
+monodromy group with the twisted Lefschetz
+group, and its component field with the
+endomorphism field. They apply because the
+dimension is two. Over $K$ the group is
+connected. The centralizer of the two
+self-adjoint idempotents in the symplectic
+group is $\operatorname{SL}_2\times
+\operatorname{SL}_2$. Including the
+cyclotomic multiplier, whose image is
+Zariski dense in $\mathbf G_m$, shows that
+the full monodromy group over
+$\overline{\mathbf Q}_\ell$ is
+\begin{equation}
+ G=\{(g_1,g_2)\in\operatorname{GL}_2^2:
+                           \det g_1=\det g_2\}.
+ \label{ws:monodromy}
+\end{equation}
+This computation uses rational cohomology,
+so the degree or type of the polarization
+does not enter it.
+
+Let $\kappa$ be the quadratic character of
+$K/\mathbf Q$. Induction gives
+$V_\ell(A)\otimes\kappa\simeq V_\ell(A)$.
+Good local compatibility and strong
+multiplicity one give
+$\Pi\otimes(\kappa\circ\det)\simeq\Pi$.
+Chapter~III, Theorems~4.2(b), 5.1 and~6.2 of
+\cite{AC89}, applied to this cuspidal
+quadratic self-twist, supply a unitary
+cuspidal $\tau$ over $K$ with
+$\Pi=\operatorname{AI}_{K/\mathbf Q}\tau$.
+Here Theorem~4.2(b) gives $\tau\not\simeq\tau^\sigma$;
+unitarity is part of the range fixed in that chapter's
+Definition~4.1, and equations~(6.1)--(6.6) in the
+proof of Theorem~6.2 identify the inverse construction
+with automorphic induction.
+
+The identity also determines the induction at infinity.
+In \cite[Theorem~5 and the remark in \S3.7]{Henniart12},
+the extension is cyclic of degree two and the inducing
+representation is unitary cuspidal on $\mathrm{GL}_2$.
+The remark extends the local identity to infinite places.
+Thus the parameter of $\Pi_\infty$ in
+Lemma~\ref{ws:infinity} is the direct sum of the two
+real parameters if $K\otimes\mathbf R=\mathbf R^2$,
+and is induced from $W_{\mathbf C}$ to $W_{\mathbf R}$
+if $K\otimes\mathbf R=\mathbf C$.
+If $K$ is real, Lemma~2.6.1(4) of
+\cite{BCGP21} gives $I(1)$ at each
+real place of $K$. If $K$ is imaginary,
+part~(3) of that lemma leaves either the
+regular complex parameter
+$(z/|z|)\oplus(z/|z|)^{-1}$ or one of
+the scalar parameters with two copies
+of $(z/|z|)$ or of $(z/|z|)^{-1}$.
+In each case the central character
+$\omega_\tau$ is algebraic: its complex
+infinity type is trivial or
+$(z/\bar z)^{\pm1}$.
+
+The central character is in fact trivial.
+Fix one prime $\ell$, and let $\chi$ be
+the $\ell$-adic realization of the
+algebraic Hecke character $\omega_\tau$,
+with geometric Frobenius values matching
+its unramified central parameters.
+For this realization apply Buzzard and Gee,
+\emph{The conjectural connections between automorphic
+representations and Galois representations},
+\href{https://arxiv.org/abs/1009.0785v3}{arXiv:1009.0785v3},
+Proposition~4.1.7 and Lemmas~4.1.10--4.1.11.
+The group here is the split torus $\mathbf G_m$ over
+the number field $K$. On the identity component at
+infinity the exponents just found are zero or the
+two integers $1,-1$ in some order. This verifies the
+algebraicity criterion. The construction preceding
+Lemma~4.1.10 removes this algebraic infinity type and
+reinstates it at the places above $\ell$, so at every
+unramified place away from $\ell$ the uniformizer value
+is unchanged. The two lemmas give the continuous
+Galois character with these values in the geometric
+reciprocity convention.
+Put $\beta=\nu\chi$.
+At almost every place $v$ of $K$, the
+two parameters of $\tau_v$ form a
+submultiset of the four parameters of
+the base change of $\Pi$.
+On replacing unitary parameters by
+cohomological ones, their product is
+$q_v\chi(\operatorname{Frob}_v)$.
+Thus $\beta(\operatorname{Frob}_v)$ is
+an eigenvalue of
+$\wedge^2 V_\ell(A)(\operatorname{Frob}_v)$.
+This includes places inert over $\mathbf Q$:
+the unramified base-change formula raises
+the rational parameters to the residue
+degree, just as Frobenius restriction does.
+
+Let $H$ be the Zariski closure of
+$(V_\ell(A),\beta)(G_K)$ in
+$G\times\mathbf G_m$. The Frobenius
+density argument of
+Proposition~\ref{sys:frobenius}, applied
+to this conjugation-invariant polynomial,
+gives
+\[
+ \det(u-\wedge^2g)=0\qquad((g,u)\in H).
+\]
+The projection $H\to G$ is surjective:
+its image is a closed algebraic subgroup
+and contains the Zariski dense Galois
+image in \eqref{ws:monodromy}.
+In the kernel $g=1$, the displayed
+equation forces $u=1$. A surjective
+homomorphism of algebraic groups over a
+characteristic-zero field with trivial
+kernel is an isomorphism. One can check
+this by first taking its finite
+scheme-theoretic kernel, which is
+reduced in characteristic zero; the
+map is separable of degree one, and
+translation extends its inverse from
+a nonempty open set to the whole group.
+Consequently $H$ is the graph of an
+algebraic character of $G$.
+Its derived group is
+$\operatorname{SL}_2^2$ and its quotient
+by that group is $\mathbf G_m$ with
+coordinate $\nu$. Every algebraic
+character is therefore $\nu^j$ for
+an integer $j$.
+At $g=aI_4$, all exterior-square
+eigenvalues equal $a^2$, so the same
+polynomial equation forces
+$a^{2j}=a^2$ for every $a\ne0$.
+Hence $j=1$, $\beta=\nu$, and $\chi=1$.
+Outside a finite set $S$ containing the infinite places
+and the places over $\ell$, the local characters of
+$\omega_\tau$ are unramified with uniformizer value one
+and hence trivial. The product of the remaining characters
+is trivial on $K^\times$, which is dense in
+$\prod_{v\in S}K_v^\times$ by weak approximation.
+By continuity the product is trivial on that group.
+Varying one coordinate at a time gives $\omega_\tau=1$.
+
+The scalar complex parameters above
+have nontrivial central infinity
+character, so they are excluded.
+Thus $\tau$ has parallel weight two,
+called weight zero in
+\cite[Theorem~2.7.3]{BCGP21}.
+That theorem applies to the quadratic
+extension $K/\mathbf Q$ of a totally
+real field, to a cuspidal representation,
+with that weight and trivial central
+character. It gives irreducible
+two-dimensional Galois representations
+at every coefficient prime.
+Their inductions have the same good
+Frobenius polynomials as $V_\ell(A)$.
+They are semisimple: on $G_K$ they
+are a sum of the representation and
+its conjugate, and averaging an
+equivariant projection over the two
+cosets gives semisimplicity over
+$G_{\mathbf Q}$.
+Proposition~\ref{sys:frobenius} proves
+the displayed induced identity for
+each $\ell$.
+
+It remains to retain the labels of
+the constituents. At one prime choose
+$\tau$ or $\tau^\sigma$ so that its
+realization is the chosen $W$; the
+two irreducible constituents are
+distinct, so this choice is possible.
+In the real-multiplication case,
+Proposition~\ref{sys:weighted-traces}
+gives $P_{M,v}(T)\in M[T]$ for $W$
+at every common good place of $K$.
+More explicitly, let $p_0$ be the comparison prime,
+let $\sigma_0:M\hookrightarrow\overline{\mathbf Q}_{p_0}$
+label the chosen constituent, and choose the coefficient
+isomorphism $\iota_0:\overline{\mathbf Q}_{p_0}
+\xrightarrow{\sim}\mathbf C$ used for this realization.
+Put $m_\infty=\iota_0\circ\sigma_0$.
+At every common good place away from $p_0$, the
+cohomologically normalized Hecke polynomial of the fixed
+$\tau$ is $m_\infty(P_{M,v})$. In particular its
+coefficients lie in that fixed complex copy of $M$.
+For every $j:M\hookrightarrow\overline{\mathbf Q}_\ell$,
+choose the coefficient isomorphism
+$\iota_\ell:\overline{\mathbf Q}_\ell
+\xrightarrow{\sim}\mathbf C$ in Theorem~2.7.3
+with $\iota_\ell\circ j=m_\infty$.
+At common good places away from $p_0\ell$, applying
+$\iota_\ell^{-1}$ to the same Hecke polynomial gives
+exactly $j(P_{M,v})$. These polynomials identify
+$\rho_{\tau,\ell}$ with $W_{j,\ell}$
+by Frobenius density and semisimplicity.
+The identification shows that extending $\iota_\ell$
+away from $j(M)$ has no effect on the resulting
+semisimple representation.
+This is also the comparison proved
+in Corollary~\ref{sys:named-component}.
+In the geometrically split case,
+the polynomials of the specified
+elliptic factor already have rational
+coefficients. The same argument,
+with $M$ replaced by $\mathbf Q$,
+fixes this factor at every prime.
+The other factor is obtained from
+the one fixed field automorphism
+$\sigma$. Thus neither the field
+of induction nor a finite twist is
+changed when the coefficient prime
+changes.
+\end{proof}
+
+\subsection{Returning from a solvable totally real field}
+
+For a number field $D$ and a good place $v$ of $A_D$, let
+$P_{A_D,v}$ denote the Euler polynomial of geometric Frobenius.
+In terms of the monic characteristic polynomial of
+Section~\ref{sec:systems} it is
+\[
+ P_{A_D,v}(T)=T^4 P_v(A_D,T^{-1}).
+\]
+Put $q_v=\#k(v)$. Matching over $D$ will mean
+\begin{equation}
+ L_v(s,\Pi_D)=P_{A_D,v}(q_v^{-s-1/2})^{-1}
+ \quad\text{outside a finite set of places of }D.
+ \label{ws:matching-D}
+\end{equation}
+This includes good places of every residue degree.
+
+\begin{lemma}
+\label{ws:totally-real-source}
+Let $D$ be totally real and let $A_D$ be an abelian
+surface. Suppose that its rational endomorphism algebra
+is either $\mathbf Q$, a real quadratic field, or
+$\mathbf Q\times\mathbf Q$, and that $\Pi_D$ is an
+automorphic isobaric sum of degree four satisfying
+\eqref{ws:matching-D}. Then $\Pi_D$ is unitary and
+self-dual, and its parameter at every real place is
+$I(1)\oplus I(1)$.
+If $\operatorname{End}^0_D(A_D)=\mathbf Q$, it is
+cuspidal and its untwisted exterior-square partial
+$L$-function has a simple pole at one.
+In either of the other two cases it is the sum of
+two distinct cuspidal $\operatorname{GL}_2$ representations,
+each of parallel weight two, each with multiplicity one.
+\end{lemma}
+
+The commutant and the polarization determine the expected pole
+orders over the totally real field. Comparing the resulting
+global factors fixes the number and degrees of the cuspidal
+constituents and the parameters at infinity.
+
+\begin{proof}
+Fix a rational polarization over $D$ and set
+$R=\operatorname{End}^0_D(A_D)$ and
+$r=\dim_{\mathbf Q}R$. The Rosati involution on $R$
+is the identity. For a real quadratic field the
+other involution is not positive: if $x$ has
+$x^\sigma=-x\ne0$, then
+$\operatorname{Tr}_{R/\mathbf Q}(xx^\sigma)<0$.
+For $\mathbf Q\times\mathbf Q$ the involution
+interchanging the factors likewise fails positivity
+on $(1,-1)$. Thus the Rosati-fixed spaces of $R$
+and $M_2(R)$ have dimensions $r$ and $3r$,
+the latter consisting of symmetric matrices.
+The invariant-divisor and norm argument in the proof
+of Proposition~\ref{ws:cusp} applies to the
+$D$-rational polarization and identifies these spaces
+with the rational divisor classes on $A_D$ and
+$A_D^2$, respectively. Explicitly, taking the sum of
+the conjugates of a divisor over a finite Galois
+extension multiplies its invariant class by the
+extension degree, so no descent obstruction changes
+these rational dimensions.
+
+Every normalized good Satake eigenvalue has absolute
+value one. The central character of each cuspidal
+summand has absolute value a real power of the
+idele norm: its restriction to the compact
+norm-one idele class group has trivial positive
+real image. Evaluating at a common good place
+makes that power zero. Each summand is therefore
+unitary. The polarization makes the good multiset
+invariant under inversion; strong multiplicity one
+for isobaric sums, in
+\cite[Proposition~2.1]{WSRamakrishnan}, gives
+$\Pi_D^\vee\simeq\Pi_D$.
+
+Apply \cite[Theorem~1.4(iv)]{WSLiZhang} to
+the abelian surface $A_D$ over the totally real
+field $D$ and to its square. Expanding the
+second exterior power of
+$H^1(A_D)\oplus H^1(A_D)$ gives
+\[
+ H^2(A_D^2)(1)=H^2(A_D)(1)^{\oplus2}
+                  \oplus(H^1(A_D)^{\otimes2})(1).
+\]
+Hence the respective pole orders at one are
+$r$, $3r$, and $r$. The last Euler product is
+$L^S(s,\Pi_D\times\Pi_D^\vee)$.
+If $\Pi_D=\boxplus_i m_i\Pi_i$ with distinct
+unitary cuspidal constituents, the pole and
+nonvanishing result
+\cite[Theorem~1.1 and equations~(2.2a)--(2.2b)]{WSRamakrishnan}
+therefore gives
+\begin{equation}
+ \sum_i m_i^2=r. \label{ws:rank-count}
+\end{equation}
+For $r=1$ this already proves cuspidality;
+the identification $H^2(A_D)=\wedge^2H^1(A_D)$
+also proves the exterior-square pole assertion.
+For $r=2$, equation~\eqref{ws:rank-count}
+gives two distinct constituents, each once.
+
+It remains to determine their dimensions and
+infinite components. Put $d=[D:\mathbf Q]$.
+The complete functional equation for $A_D$ is
+\cite[Theorem~9.3.1]{BCGP21}; its unitarily
+normalized infinite factor is
+$\Gamma_{\mathbf C}(s+1/2)^{2d}$.
+The ratio of the completed automorphic function
+and that complete function has the form
+\[
+ c b^s\frac{G_{\Pi_D}(s)}
+                {\Gamma_{\mathbf C}(s+1/2)^{2d}}
+            \prod_p R_p(p^{-s}),\qquad
+ R_p(X)=\prod_{v\mid p}R_v(X^{f_v}),
+ \quad q_v=p^{f_v},
+\]
+where only finitely many rational primes occur,
+every $R_v$ is rational with $R_v(0)=1$, and
+$c\ne0$, $b>0$. At a nonexceptional place set
+$R_v=1$. Grouping by rational primes is necessary
+because places of $D$ over the same prime have
+commensurable logarithms. Both complete functions
+are self-dual, so the ratio satisfies reflection
+about $s=1/2$, up to a nonzero constant.
+
+Every factor of this ratio is holomorphic and
+nonzero on $\operatorname{Re}s\ge1/2$.
+For $A_D$ this follows from the all-place purity
+in \cite[Proposition~2.8.1]{BCGP21}.
+For a unitary cuspidal constituent of degree
+two, three, or four it follows from the
+all-place exponent bound strictly below $1/2$
+in \cite[Definition~1 and Theorem~1]{WSBlomerBrumley}.
+A degree-one unitary constituent has exponent
+with real part zero. These bounds also apply to
+every real gamma factor. Reflection now gives a
+ratio with no zeros or poles anywhere.
+If a reduced $R_p$ had a nonzero zero or pole,
+its inverse image under $p^{-s}$ would be an
+infinite vertical arithmetic progression.
+A progression from a different rational prime
+meets it at most once, since two meetings would
+give a rational ratio of the logarithms of
+distinct primes. The gamma factors have zeros
+or poles on only finitely many horizontal
+lines. Finitely many such progressions and
+lines cannot cancel the chosen progression.
+Thus each grouped factor $R_p$ is one.
+
+The poles of $G_{\Pi_D}$ are consequently
+exactly $-1/2,-3/2,\ldots$, of order $2d$
+at each point. A one-dimensional real Weil
+summand has factor $\Gamma_{\mathbf R}(s+t+\delta)$,
+where $\delta=0$ or $1$ and
+$|\operatorname{Re}t|<1/2$.
+Its first pole $-t-\delta$ is not in this
+half-integer sequence: equality would force
+$\operatorname{Re}t\ge1/2$ or
+$\operatorname{Re}t=-1/2$.
+Since gamma factors have no zeros, such a
+summand is impossible. The $4d$ real Weil
+dimensions are therefore $2d$ two-dimensional
+summands. Their factors have the form
+$\Gamma_{\mathbf C}(s+t+m/2)$, with
+$m\ge1$ and $|\operatorname{Re}t|<1/2$.
+Each has at most a simple pole at $-1/2$;
+the required order $2d$ forces each to have
+one there. The equation is
+$t+m/2=1/2-n$, $n\ge0$.
+Its left side has positive real part, so
+$n=0$; the bound on $t$ then forces $m=1$
+and $t=0$. Every real place has parameter
+$I(1)^{\oplus2}$.
+If there are two cuspidal constituents, neither
+can have odd degree, since its real parameter
+would then contain a one-dimensional summand.
+Their positive degrees sum to four, so each
+has degree two and parameter $I(1)$ at every
+real place. This is parallel weight two.
+The grouped finite-factor equality is not
+being used to separate individual factors
+above the same rational prime.
+\end{proof}
+
+\begin{lemma}
+\label{ws:cyclic-return}
+Let $D$ be totally real, let $A/D$ be an
+abelian surface, and let $E/D$ be cyclic
+of prime degree and totally real. Suppose
+$\operatorname{End}^0_E(A)=\mathbf Q$ and
+that an automorphic isobaric representation
+$\Pi_E$ of $\operatorname{GL}_4(\mathbf A_E)$
+satisfies \eqref{ws:matching-D} over $E$.
+There is a unitary cuspidal representation
+$\Pi_D$ of $\operatorname{GL}_4(\mathbf A_D)$
+satisfying \eqref{ws:matching-D} over $D$.
+\end{lemma}
+
+Cyclic descent initially gives a choice up to a character. The
+alternating pairing controls the possible multipliers, and
+comparison with the geometric system selects a descent with the
+required local polynomials.
+
+\begin{proof}
+Lemma~\ref{ws:totally-real-source} over $E$
+makes the given isobaric representation $\Pi_E$
+a unitary cusp with real parameter
+$I(1)^{\oplus2}$ and a simple untwisted
+exterior-square pole at one.
+For $\gamma\in\operatorname{Gal}(E/D)$ the
+good polynomial of $A_E$ at $\gamma v$
+is the conjugate-place polynomial of the
+same variety $A_D$. Consequently
+$\Pi_E^\gamma$ and $\Pi_E$ have equal
+local parameters outside a finite set.
+Strong multiplicity one makes them
+isomorphic. The invariant-cuspidal descent
+in \cite[Chapter~III, Theorems~4.2(d) and~5.1]{AC89}
+gives a cuspidal $\widetilde\Pi_D$ whose
+cyclic base change is $\Pi_E$.
+It is unitary: the real exponent of its
+central character must restrict under
+base change to zero, and hence is zero.
+Every real place of $D$ splits into real
+places of $E$, where local base change is
+the identity. Thus every real parameter
+of $\widetilde\Pi_D$ is $I(1)^{\oplus2}$.
+At this point its good finite parameters
+need not yet be those of $A_D$.
+
+Let $\widehat\Gamma$ be the characters of
+$\Gamma=\operatorname{Gal}(E/D)$, identified
+by class field theory with finite-order
+Hecke characters of $D$. Take $S$ large
+enough for both base change and all these
+characters, and let $S_E$ be the places
+above $S$. The Euler-factor identity for
+cyclic restriction and the regular
+representation of $\Gamma$ is
+\begin{equation}
+ L^{S_E}(s,\Pi_E,\wedge^2)=
+   \prod_{\psi\in\widehat\Gamma}
+       L^S(s,\widetilde\Pi_D,\wedge^2\otimes\psi^{-1}).
+ \label{ws:cyclic-exterior}
+\end{equation}
+For example, at a place with residue degree
+$f$, the product over the characters on
+the right replaces each eigenvalue $a$
+by the Euler denominator $1-a^f q_v^{-fs}$, with
+the multiplicity equal to the number
+of places above $v$. This is the factor
+on the left. It proves the identity
+in a right half-plane, and meromorphic
+continuation proves it everywhere.
+The left side has a simple pole at one.
+Theorem~1.1 of \cite{WSShahidi} says that
+each factor on the right has no zero
+on $\operatorname{Re}s=1$; its hypotheses
+are satisfied by the unitary cusp
+$\widetilde\Pi_D$ and the unitary finite
+character $\psi^{-1}$.
+The pole orders in \eqref{ws:cyclic-exterior}
+therefore add without cancellation.
+Exactly one factor has a simple pole at
+one, for some $\psi$.
+Moreover the Euler-factor identity
+\[
+\begin{split}
+ L^S(s,\widetilde\Pi_D\times
+                  (\widetilde\Pi_D\otimes\psi^{-1}))
+   ={}&L^S(s,\widetilde\Pi_D,
+                         \operatorname{Sym}^2\otimes\psi^{-1})\\
+      &\cdot L^S(s,\widetilde\Pi_D,
+                              \wedge^2\otimes\psi^{-1})
+\end{split}
+\]
+holds meromorphically. The symmetric-square
+factor is also nonzero at one by
+\cite[Theorem~1.1]{WSShahidi}, so the
+Rankin--Selberg product has a pole there.
+The cuspidal pole criterion in
+\cite[Theorem~1.1]{WSRamakrishnan}
+gives
+$\widetilde\Pi_D^\vee\simeq
+\widetilde\Pi_D\otimes\psi^{-1}$.
+Thus the self-duality hypothesis with
+multiplier $\psi$ is satisfied.
+
+The symplectic alternative
+\cite[Proposition~6.1.7]{GeeTaibi19}
+and the simple-parameter multiplicity
+formula \cite[Theorem~7.4.1]{GeeTaibi19}
+give a discrete $\operatorname{GSp}_4$
+packet with standard transfer
+$\widetilde\Pi_D$ and central character
+$\psi$. This is also the assertion
+of \cite[Theorem~2.9.3]{BCGP21}.
+Since $E/D$ is totally real,
+$\psi$ is trivial at all real places.
+At each of them choose the holomorphic
+weight $(2,2)$ member with standard
+parameter $I(1)^{\oplus2}$. The
+symplectic conjugacy calculation in
+Theorem~\ref{ws:holomorphic} applies
+to this parameter and trivial real
+multiplier. The global parameter is
+simple, so its component group and
+epsilon character are trivial and
+the chosen restricted tensor product
+occurs with multiplicity one.
+Its real components are tempered.
+The cuspidality criterion used in
+\cite[Theorem~2.9.3, proof]{BCGP21},
+namely \cite[Theorem~4.3]{WSWallach},
+therefore makes this representation
+$\pi_D^u$ cuspidal.
+
+Fix a coefficient prime $\ell$ and a
+coefficient comparison with $\mathbf C$.
+Apply \cite[Theorem~4.14]{Mok14arXiv}
+to $\pi_D^M=\pi_D^u\otimes|\operatorname{sim}|$.
+Here all the hypotheses stated at
+the beginning of \cite[Section~4]{Mok14arXiv}
+hold: the base field is totally real,
+the representation is cuspidal, its
+global parameter is simple generic,
+and its real components are holomorphic
+limits with
+\[
+ w=-2,\qquad m_{1,v}=1,\qquad m_{2,v}=0.
+\]
+Its central character is
+$\psi|\cdot|^2$, whose real part is
+$a\mapsto a^2=a^{-w}$, and
+$m_{1,v}+m_{2,v}\equiv w+1\pmod2$.
+The limit-of-discrete-series theorem
+is being used, rather than the
+regular-weight Theorem~3.5 there.
+It gives a continuous semisimple
+four-dimensional representation $R_D$.
+Mok's reciprocity convention sends
+a uniformizer to geometric Frobenius,
+as specified in his Section~1.4.
+Equation~(4.19) consequently identifies
+the good eigenvalues of $R_D$ with
+$q_v^{1/2}$ times the unitary Satake
+eigenvalues of $\widetilde\Pi_{D,v}$:
+indeed
+\[
+ \pi_D^M\otimes|\operatorname{sim}|^{-3/2}
+       =\pi_D^u\otimes|\operatorname{sim}|^{-1/2}.
+\]
+This is the $H^1$ normalization.
+No dual is taken in this application
+of Mok's theorem.
+
+After restriction to $G_E$ the good
+polynomials of $R_D$ and $V_\ell(A)$
+are equal by cyclic base change.
+Their semisimplifications are
+isomorphic by Proposition~\ref{sys:frobenius}.
+Faltings's endomorphism theorem and
+$\operatorname{End}^0_E(A)=\mathbf Q$
+make $V_\ell(A)|_{G_E}$ absolutely
+irreducible. A representation with
+that irreducible semisimplification
+has length one, so $R_D|_{G_E}$ is
+itself isomorphic to it.
+The space
+\[
+ \operatorname{Hom}_{G_E}
+       (V_\ell(A),R_D)
+\]
+is therefore one-dimensional.
+Conjugation by $G_D$ preserves it,
+and $G_E$ acts trivially on it.
+This action is a character $\eta$
+of the finite group $\Gamma$.
+If $T$ is a nonzero intertwiner,
+then
+$R_D(g)T=\eta(g)T V_\ell(A)(g)$
+for every $g\in G_D$.
+Since $T$ is an isomorphism,
+$R_D\simeq V_\ell(A)|_{G_D}\otimes\eta$.
+Use geometric reciprocity and the
+fixed coefficient comparison to
+view $\eta$ as a Hecke character.
+Twisting $\widetilde\Pi_D$ by
+$\eta^{-1}\circ\det$ gives a
+cuspidal $\Pi_D$ satisfying
+\eqref{ws:matching-D}. This completes
+the descent to $D$.
+\end{proof}
+
+\begin{theorem}
+\label{ws:native-return}
+Let $K$ be a totally real number field and
+let $B/K$ be an abelian surface. Let $F/K$
+be finite, Galois and solvable, and suppose
+that $F$ is totally real and
+$\operatorname{End}^0_F(B)=\mathbf Q$.
+If an automorphic isobaric representation
+of $\operatorname{GL}_4(\mathbf A_F)$
+satisfies \eqref{ws:matching-D} for $B_F$,
+then there are a fixed unitary cuspidal
+representation $\Pi_K$ of
+$\operatorname{GL}_4(\mathbf A_K)$ and a
+fixed unitary cuspidal representation
+$\pi_K^u$ of $\operatorname{GSp}_4(\mathbf A_K)$
+with the following properties. The former
+matches $B$ at all but finitely many
+places of $K$, including every residue
+degree. The latter has trivial central
+character, holomorphic weight $(2,2)$
+at every real place, and standard transfer
+$\Pi_K$. For every prime $\ell$, the
+Galois representation of Mok's theorem
+attached to
+\[
+ \pi_K^M=\pi_K^u\otimes|\operatorname{sim}|
+\]
+is isomorphic, in geometric Frobenius
+normalization, to
+$H^1_{\mathrm{et}}(B_{\overline K},
+\overline{\mathbf Q}_\ell)$.
+The representations $\Pi_K$ and $\pi_K^u$
+are chosen once and do not change with
+$\ell$. No descent of $B$, or of its
+linear Galois representations, to
+$\mathbf Q$ is assumed.
+\end{theorem}
+
+A composition series reduces the solvable extension to
+prime-degree cyclic steps. Once the degree-four source has been
+recovered over the smaller field, its packet and the compatible
+good polynomials give the holomorphic realization.
+
+\begin{proof}
+A composition series of the finite
+solvable group $\operatorname{Gal}(F/K)$
+gives a tower
+\[
+ K=K_0\subset K_1\subset\cdots\subset K_t=F
+\]
+with each step cyclic of prime degree.
+Every $K_i$ is totally real. Its
+endomorphism algebra is a subalgebra of
+$\operatorname{End}^0_F(B)=\mathbf Q$
+and contains the rational scalars, so
+it is exactly $\mathbf Q$.
+Lemma~\ref{ws:totally-real-source} first
+makes the given representation over $F$
+unitary and cuspidal; this also covers
+the case $F=K$ of an empty tower.
+Apply Lemma~\ref{ws:cyclic-return}
+to $K_t/K_{t-1}$, then to
+$K_{t-1}/K_{t-2}$, and continue to
+$K_1/K_0$. At each step the abelian
+surface being used is $B_{K_{i-1}}$;
+its Galois representation is already
+linear over that field. This constructs
+one unitary cuspidal $\Pi_K$ matching
+$B$. The finite characters chosen in
+these descents fix this representation;
+they are not chosen anew for later
+coefficient primes.
+
+Lemma~\ref{ws:totally-real-source} over
+$K$ gives the parameter $I(1)^{\oplus2}$
+at every real place and an untwisted
+exterior-square pole at one.
+The self-dual symplectic alternative
+\cite[Proposition~6.1.7]{GeeTaibi19} and
+the multiplicity formula
+\cite[Theorem~7.4.1]{GeeTaibi19}, with
+multiplier character one, give the
+simple global $\operatorname{GSp}_4$
+packet with transfer $\Pi_K$. Its
+component group and epsilon character
+are trivial. Select at every real
+place the holomorphic weight $(2,2)$
+member, which has parameter
+$I(1)^{\oplus2}$ and trivial multiplier.
+Select one allowed member at each
+finite place, taking the spherical
+member outside a finite set. The
+multiplicity formula gives occurrence
+of the resulting fixed restricted
+tensor product $\pi_K^u$. Its real
+components are tempered. By
+\cite[Theorem~4.3]{WSWallach}, in the
+form applied in the proof of
+\cite[Theorem~2.9.3]{BCGP21}, it is
+cuspidal.
+
+For each $\ell$ apply
+\cite[Theorem~4.14]{Mok14arXiv} to
+$\pi_K^M=\pi_K^u|\operatorname{sim}|$.
+The hypotheses and normalization are
+exactly those checked in the proof
+of Lemma~\ref{ws:cyclic-return}, now
+with $D=K$ and $\psi=1$: the global
+parameter is simple generic, the real
+parameters have $w=-2$, $m_1=1$,
+$m_2=0$, the central character is
+$|\cdot|^2$, and the parity condition
+is satisfied. The theorem gives a
+continuous semisimple representation
+$R_{K,\ell}$ whose good Euler
+polynomial is $P_{B,v}$, since its
+eigenvalues are $q_v^{1/2}$ times the
+unitary Satake eigenvalues. These
+polynomials are rational and
+independent of $\ell$. Faltings's
+semisimplicity theorem applies to
+$H^1_{\mathrm{et}}(B_{\overline K},
+\overline{\mathbf Q}_\ell)$, and
+Proposition~\ref{sys:frobenius}
+therefore identifies it with
+$R_{K,\ell}$ for every $\ell$.
+Only the coefficient comparison in
+Mok's construction changes; the
+fixed complex automorphic
+representation does not.
+\end{proof}
+
+\begin{theorem}
+\label{ws:solvable-return}
+Let $A/\mathbf Q$ be an abelian surface and let
+$F/\mathbf Q$ be totally real with solvable
+normal closure $N/\mathbf Q$. Suppose that an
+automorphic isobaric representation $\Pi_F$ of
+$\operatorname{GL}_4(\mathbf A_F)$ satisfies
+\eqref{ws:matching-D} for $D=F$.
+Assume either that
+$\operatorname{End}^0_N(A)=\mathbf Q$, or that
+$A$ has type $\mathbf B[C_2]$ and its quadratic
+endomorphism-definition field $K$ is contained
+in $N$.
+Then there is a single unitary cuspidal
+$\operatorname{GL}_4(\mathbf A_{\mathbf Q})$
+representation satisfying \eqref{ws:matching}.
+The conclusions of Theorem~\ref{ws:holomorphic}
+hold. In type $\mathbf B[C_2]$ the fixed
+quadratic-field source and the coefficient
+labels of Proposition~\ref{ws:quadratic-source}
+also hold.
+
+In particular this sufficient condition applies
+to every type $\mathbf A$ surface and every
+type $\mathbf B[C_2]$ surface. For the latter,
+if $K\not\subset N$, its endomorphism algebra
+over $N$ is $\mathbf Q$. An imaginary quadratic
+$K$ is never contained in the totally real
+field $N$.
+\end{theorem}
+
+Pass to the normal closure and distinguish whether it contains
+the quadratic field of definition. In the second case the two
+planes must be identified before descending, since the
+degree-four system over the normal closure is reducible.
+
+\begin{proof}
+The normal closure of a totally real field is
+totally real: every embedding of its compositum
+of conjugate fields into $\mathbf C$ has image
+in $\mathbf R$. Since $\operatorname{Gal}(N/F)$
+is a subgroup of the solvable group
+$\operatorname{Gal}(N/\mathbf Q)$, there is
+a tower from $F$ to $N$ whose steps are cyclic
+of prime degree. The endomorphism algebra
+over $F$ is $\mathbf Q$ in the first case
+of the theorem. In the second case it is
+the fixed subalgebra of the quadratic
+endomorphism algebra, hence either
+$\mathbf Q$ or that whole algebra.
+Lemma~\ref{ws:totally-real-source} therefore
+applies over $F$ and makes $\Pi_F$ a
+sum of unitary cuspidal representations.
+At each step apply cyclic
+base change to every cuspidal constituent,
+using \cite[Chapter~III, Theorems~4.2 and~5.1]{AC89}.
+The resulting isobaric sum has the same total
+degree. At an unramified place, base change
+raises the Satake eigenvalues to the residue
+degree; geometric Frobenius restriction for
+$A$ raises the eigenvalues by the same degree.
+The normalization by $q_v^{1/2}$ is compatible
+with this operation. Thus it yields
+$\Pi_N$ satisfying \eqref{ws:matching-D} over
+$N$, at all but finitely many of its places.
+
+First assume $\operatorname{End}^0_N(A)=\mathbf Q$.
+The extension $N/\mathbf Q$ is totally real,
+Galois and solvable, and $\Pi_N$ is the
+matching isobaric representation just
+constructed. Theorem~\ref{ws:native-return}
+with $K=\mathbf Q$, $B=A$ and $F=N$
+therefore gives the required original-field
+matching cusp.
+
+Now suppose that $A$ has type
+$\mathbf B[C_2]$ and $K\subseteq N$.
+The field $K$ is real in this case.
+Its geometric endomorphism algebra
+$R$ is either a real quadratic
+field or $\mathbf Q\times\mathbf Q$,
+and all its endomorphisms are
+already defined over $K$.
+For every finite extension $E/K$
+the endomorphism algebra remains
+$R$. Over $\overline{\mathbf Q}_\ell$
+the two primitive idempotents give
+\[
+ V_\ell(A)|_{G_K}=W\oplus W^\sigma,
+\]
+where $\sigma$ is the nontrivial
+automorphism of $K/\mathbf Q$.
+Each summand has dimension two.
+Faltings's theorem says that the
+endomorphism algebra of their sum
+over every such $E$ is precisely
+$R\otimes\overline{\mathbf Q}_\ell$
+of dimension two. Semisimplicity
+therefore makes $W|_{G_E}$ and
+$W^\sigma|_{G_E}$ absolutely
+irreducible and nonisomorphic.
+
+Lemma~\ref{ws:totally-real-source}
+applied to the already constructed
+$\Pi_N$ gives
+$\Pi_N=\tau_1\boxplus\tau_2$,
+with two distinct parallel weight-two
+Hilbert cuspidal representations.
+Use the Galois representations in
+\cite[Section~1, equation~(1)]{Skinner09}.
+Their hypotheses here are
+$k_v=2$ at all real places and
+$w=0$: the real central character
+of $I(1)$ is trivial and the parity
+condition $k_v\equiv w\pmod2$
+holds. The base field $N$ is
+totally real. The same equation
+uses geometric reciprocity and
+the twist $|\det|^{-1/2}$, so
+its good eigenvalues are
+$q_v^{1/2}$ times the unitary
+Satake parameters of $\tau_i$.
+The direct sum of the two
+associated semisimple Galois
+representations is consequently
+$W|_{G_N}\oplus W^\sigma|_{G_N}$.
+Since both latter constituents
+are irreducible of dimension two,
+each former representation is
+one of them. Exchange $\tau_1$
+and $\tau_2$ so that $\tau_1$
+realizes the chosen $W|_{G_N}$.
+
+Choose a cyclic prime-degree
+tower from $K$ to $N$.
+Suppose a Hilbert cusp $\tau_E$
+in this tower realizes $W|_{G_E}$.
+Since $W$ is defined on $G_K$,
+its good polynomials are invariant
+under $\operatorname{Gal}(E/D)$
+at the next step $E/D$.
+Strong multiplicity one gives
+invariance of $\tau_E$.
+The cyclic cuspidal descent in
+\cite[Chapter~III, Theorems~4.2(d) and~5.1]{AC89}
+gives $\widetilde\tau_D$.
+The split real places retain
+the parameter $I(1)$, so
+\cite[Section~1, equation~(1)]{Skinner09}
+again supplies a two-dimensional
+$R_D$ in the same normalization.
+Its restriction to $G_E$ is
+$W|_{G_E}$ by good polynomials,
+semisimplification, and the
+absolute irreducibility just
+proved. Thus
+$\operatorname{Hom}_{G_E}(W,R_D)$
+is a line on which $G_D/G_E$
+acts by a finite character
+$\eta$. The intertwiner identity
+$R_D(g)T=\eta(g)TW(g)$
+gives $R_D\simeq W|_{G_D}\otimes\eta$.
+Twist $\widetilde\tau_D$ by the
+inverse corresponding Hecke
+character to obtain $\tau_D$
+realizing $W|_{G_D}$.
+Iteration gives a fixed $\tau_K$
+realizing $W$.
+
+The conjugate $\tau_K^\sigma$
+cannot equal $\tau_K$: their
+Galois representations would
+identify $W^\sigma$ with $W$.
+Quadratic automorphic induction
+\cite[Chapter~III, Theorem~6.2 and Lemma~6.4]{AC89}
+is therefore cuspidal and
+gives $\operatorname{AI}_{K/\mathbf Q}(\tau_K)$.
+At each good unramified rational prime $p\ne\ell$
+away from the levels and the discriminant, multiply the
+unitary parameters of this induction by $p^{1/2}$.
+These are the geometric Frobenius eigenvalues on
+$\operatorname{Ind}_{G_K}^{G_{\mathbf Q}} W$.
+Indeed \cite[Theorem~5]{Henniart12} applies to the
+unitary cuspidal $\tau_K$ and the cyclic quadratic extension.
+At a split prime take the union of the two local parameter
+multisets. Both norms are $p$, so the factor $p^{1/2}$ is
+exactly that in the comparison over $K$. At an inert prime
+with place $w$ above it, a unitary parameter $\alpha$ at $w$
+contributes the two roots of $X^2-\alpha$ by local induction.
+After scaling, these are the roots of
+$X^2-p\alpha=X^2-q_w^{1/2}\alpha$ since $q_w=p^2$.
+On the induced representation Frobenius interchanges the
+two cosets and its square on the first is Frobenius at $w$.
+In coset bases this gives the block matrix
+$\left(\begin{smallmatrix}0&W(\operatorname{Frob}_w)\\
+1&0\end{smallmatrix}\right)$ and exactly the scaled
+polynomial for each root. Lemma~\ref{sys:induction}
+identifies this induced representation with $V_\ell(A)$.
+Thus the unitary cusp satisfies the required normalized
+matching also in this second case.
+
+In both cases
+$\operatorname{End}^0_{\mathbf Q}(A)=\mathbf Q$.
+Apply Theorem~\ref{ws:holomorphic}
+to the resulting original-field
+cusp. If $A$ has type
+$\mathbf B[C_2]$, apply
+Proposition~\ref{ws:quadratic-source}
+as well. That proposition fixes
+the source, the inducing field,
+and the endomorphism labels
+independently of $\ell$.
+Finally, in type $\mathbf A$
+the endomorphism algebra is
+$\mathbf Q$ over every extension.
+In type $\mathbf B[C_2]$ with
+$K\not\subset N$, the image of
+$G_N$ on the two endomorphism
+idempotents is still the full
+group of order two. Its fixed
+algebra is $\mathbf Q$.
+This proves the stated coverage
+of the two types by the
+sufficient condition.
+\end{proof}

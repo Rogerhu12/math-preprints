@@ -1,0 +1,338 @@
+\subsection{Allowing a different eigenform at each prime}
+\label{sec:asmp-placewise-source}
+
+The simultaneous equations can be replaced by individual
+spectral tests. No matching of the eigenvectors obtained at
+different primes is required. The primes can even be restricted
+to the completely split primes of an auxiliary extension. The
+field of definition of the real multiplication need not be
+disjoint from that extension.
+
+\begin{theorem}\label{thm:asmp-placewise-source}
+Let \(A/\mathbf Q\) have geometric endomorphism ring
+\(\mathbf Z\), or have geometric endomorphism algebra a real
+quadratic field on which \(G_{\mathbf Q}\) acts nontrivially.
+Let \(L/\mathbf Q\) be any finite Galois extension. First take
+\(N=N_A\) and let \(S\) be a finite set containing \(2\), the
+bad primes of \(A\), the primes dividing \(N\), the
+ramified primes of \(L\), and all primes at most \(31\). Set
+\[
+ h=\dim_{\mathbf C} S_2(K(N)),\qquad
+ d=[L:\mathbf Q],\qquad u=\max(1,h).
+\]
+Use the bounds
+\[
+ H=2d\,2^{32^u u^u},\qquad
+ D=\prod_{p\in S}p^{H(1+\lfloor\log_p H\rfloor)},\qquad
+ P=D^{12577}.
+\]
+Then the required source for \(A\) exists if and only if at
+each \(p\le P\) outside \(S\) splitting completely in \(L\),
+\[
+ \det\!\left(H_p-a_p I\mid S_2(K(N))\right)=0 .
+\]
+In the sufficient direction \(N\) can be any positive integer
+with its prime divisors in \(S\).
+\end{theorem}
+
+At the fixed conductor level the spherical eigensystems supply a
+finite list of four-dimensional Galois representations. The
+product of their trace differences detects failure of every
+candidate at once and can be tested on a finite quotient. Passing
+to a connected monodromy group singles out one candidate, after
+which restriction and the geometric endomorphism algebra control
+its possible finite twist.
+
+\begin{proof}
+If the source exists, the conductor-level form in
+Corollary~\ref{cor:asmp-conductor-jacobi} or
+Proposition~\ref{prop:asmp-rm-conductor-jacobi} works at all the
+specified primes. For sufficiency, there is at least one test
+prime. Indeed form
+\(L'=L(\sqrt{\prod_{p\in S}p})\). The radicand is squarefree
+and even. Thus the quadratic extension is ramified at exactly
+the primes of \(S\), by its discriminant, and \(L'\) has just
+these ramified primes as well. Its degree is at most \(2d\).
+The different estimate in
+Proposition~\ref{prop:asmp-uniform-finite-trace} gives
+\(|\operatorname{disc}(L')|\le D\). Apply the least-prime
+theorem used there to the identity class of this nontrivial
+Galois extension. The resulting prime is unramified and
+splits completely in \(L'\). In particular, when \(h=0\)
+the condition fails.
+
+Suppose the tests succeed. At each test prime choose a
+simultaneous eigenvector for the entire spherical Hecke algebra
+away from \(N\) in the indicated eigenspace. This is possible
+because the operators commute and preserve the intersection.
+Keep one representative of each of the resulting full
+eigencharacters. There are \(t\le h\) of them by linear
+independence of eigenvectors for distinct characters, and
+\(t>0\). Each representative has type (G), as follows.
+
+Schmidt, \emph{Paramodular forms in CAP representations of
+\(\mathrm{GSp}(4)\)}, Corollary~5.4, equation~(28), leaves
+only types (G) and (P) at scalar weight \(k=2\), for every
+level \(N\). His Theorem~5.5(i) applies to the chosen spherical
+eigenvector and gives a single irreducible cuspidal
+representation of conductor dividing \(N\). In type (P) its
+packet is specified by a cuspidal representation of
+\(\mathrm{GL}_2\) of trivial central character and a quadratic
+character. The latter is trivial by Proposition~5.2(i), since
+there are paramodular vectors at every finite place. By
+Proposition~5.2(ii) and Table~2 the infinite holomorphic
+member of scalar weight \(k\) uses a discrete series of
+weight \(2k-2=2\), and the finite members are the base points
+of the local packets. At \(p\nmid N\) the parameter is
+unramified, so the elliptic newform \(g\) of this packet is
+also unramified there. The local factors in the proof of
+Theorem~5.3(i), equation~(27), consist of the elliptic factor
+and the two zeta factors shifted by \(1/2\) and \(-1/2\)
+in the unitary normalization. The latter contribute \(p\)
+and \(1\) after multiplication of the roots by \(\sqrt p\).
+Thus the first arithmetic trace is \(a_p(g)+1+p\), also on
+old vectors, since the spherical character belongs to the
+same representation. Deligne, \emph{La conjecture de Weil I},
+Theorem~(8.2), applies to the normalized holomorphic cusp
+eigenform \(g\) of weight two, trivial character and level
+prime to \(p\), giving \(|a_p(g)|\le2\sqrt p\). At the prime
+giving rise to this representative \(p\ge37\). Hence
+\[
+ |a_p(g)+1+p|\ \ge\ p+1-2\sqrt p\ >\ 4\sqrt p\ \ge\ |a_p|,
+\]
+since \(\sqrt p>3+\sqrt8\). This excludes type (P) using
+only the first trace. The exclusion applies separately to
+every representative.
+
+Use one fixed coefficient embedding at two. Let \(V_i\),
+\(1\le i\le t\), be the attached four-dimensional systems at
+two in the cohomological convention, and put
+\(V=H^1_{\rm et}(A_{\overline{\mathbf Q}},
+\overline{\mathbf Q}_2)\). Precisely as in
+Theorem~\ref{thm:asmp-conductor-kernel}, Weiss,
+Theorem~3.3(i),(ii), applies to each representative: the
+weight is two, the form is cuspidal, and type (G) excludes
+both CAP and endoscopy. In particular these are semisimple
+systems with the same similitude as \(V\), unramified
+outside \(S\). Each first-trace field has degree at most
+\(h\) by the rational Hecke algebra argument of that theorem.
+Their compositum at two is contained in a finite extension
+\(E/\mathbf Q_2\) of degree at most \(h^h\), by adjoining the
+fields successively. Write \(\mathcal O\) for its integers
+and \(\varpi\) for a uniformizer.
+
+Consider the class function
+\[
+ t_0(g)=\prod_{i=1}^{t}
+       \big(\operatorname{tr} V_i(g)-\operatorname{tr} V(g)\big)
+                     \qquad (g\in G_{\mathbf Q}).
+\]
+The traces lie in \(E\) by the good Frobenius comparisons,
+continuity and Chebotarev, and are integral by compactness
+of the Galois images. In fact powers of each image matrix
+and its inverse are bounded, forcing every eigenvalue to
+be a unit. No realization of a matrix representation over
+its trace field is needed.
+
+\smallskip
+\noindent\emph{The product on the auxiliary subgroup.}
+Suppose \(t_0\) is nonzero on \(U=G_L\). In the functions
+\(U\to\mathcal O\) let \(C\) be the \(\mathcal O\)-span of
+\(t_y(x)=t_0(yx)\) for \(y\in U\). Over
+\(\overline{\mathbf Q}_2\) a translate of each factor lies
+in the span of the matrix entries of two matrices of size
+four. Their products therefore span a space of dimension at
+most \(32^t\). This bounds the dimension over \(E\) as well:
+any finite independent family of \(E\)-valued functions
+remains independent after scalar extension, by evaluation
+at finitely many points giving a nonsingular minor. Such
+points exist because the evaluation functionals separate
+functions. Choose points separating the entire \(E\)-span
+of \(C\). Evaluation embeds \(C\) in a finite free
+\(\mathcal O\)-module of rank at most \(32^t\), so \(C\)
+is finite free of at most that rank.
+
+The rule \(t_y t_z=t_{yz}\) defines an algebra product on
+\(C\), distinct from pointwise multiplication. A relation
+among the \(t_y\) remains a relation on right multiplication
+by \(t_z\) by replacing \(x\) by \(zx\). Left multiplication
+amounts to replacing \(x\) by \(xz\), using invariance of
+\(t_0\) under conjugation. These two facts prove that the
+product is well defined. Its identity is \(t_1\).
+The map \(y\mapsto t_y\) to the units is continuous:
+evaluation at the chosen points is a continuous function
+of \(y\), and the embedding of the finite free lattice by
+these evaluations is a homeomorphism onto its image by
+compactness. Let \(J\) be the kernel of
+\[
+ U\longrightarrow (C/\varpi C)^\times .
+\]
+It is open of index at most \(2^{32^t h^h}\).
+Conjugation by any element of \(G_{\mathbf Q}\) on \(U\)
+permutes the generators compatibly with their multiplication,
+since \(t_0\) is a class function on the full group. Hence
+\(J\) is normal in \(G_{\mathbf Q}\).
+
+Evaluation at \(1\) on \(C\) has nonzero image ideal
+\(\alpha\mathcal O\). Divide that functional by \(\alpha\)
+and reduce modulo \(\varpi\). Since the \(t_y\) generate,
+there exists \(y\in U\) with \(t_0(y)/\alpha\) nonzero
+modulo \(\varpi\). This value is constant modulo \(\varpi\)
+on \(yJ\) and all its \(G_{\mathbf Q}\)-conjugates.
+The field fixed by \(J\) contains \(L\). It is unramified
+outside \(S\), since there the original systems are
+unramified and the inertia groups belong to \(U\) and act
+trivially in the translation quotient. Adjoin
+\(\sqrt{\prod_{p\in S}p}\) to this field. The resulting
+Galois extension has degree at most \(H\), is ramified at
+exactly \(S\), and its absolute discriminant is at most
+\(D\) by the same different estimate. Apply Ahn--Kwon,
+Theorem~1, to the conjugacy class of a lift of \(yJ\),
+taking the inverse class if arithmetic Frobenius is used
+in the prime theorem. The resulting prime \(p\le P\)
+lies outside \(S\) and splits completely in \(L\), since
+\(y\in U\). But \(t_0\) is nonzero on its geometric
+Frobenius. This contradicts the inclusion in the product
+of the representative chosen at \(p\). Thus \(t_0|_U=0\).
+
+\smallskip
+\noindent\emph{Choosing one factor on an open subgroup.}
+Take the joint Zariski closure of the matrices of \(V,V_1,\ldots,V_t\)
+on \(U\) over \(\overline{\mathbf Q}_2\). The product just
+considered is a regular function of the matrix entries and
+vanishes on the closure. The closure is an algebraic group:
+inversion preserves it by continuity, translations by points of
+the dense subgroup preserve it, and then continuity in the
+translating element gives stability under all translations by
+points of the closure. There is a unique irreducible component
+through the identity. Indeed an algebraic variety has finitely
+many irreducible components, and some point of any chosen
+component is on none of the others, since otherwise that
+component would be contained in another one. Translating that
+point to the identity proves uniqueness. Translation now shows
+that the components are disjoint and that the one through the
+identity is a subgroup: translating it by one of its own points
+fixes the component. Its preimage is open of finite index in
+\(U\), since the other components form a closed set also in
+the coefficient topology. On this irreducible component one
+of the trace differences vanishes identically. Thus there is
+a single index \(i\) and an open normal subgroup \(J_0\) of
+\(G_{\mathbf Q}\), contained in \(U\), on which \(V_i,V\)
+have the same trace. Here one takes the intersection of the
+finitely many conjugates of the open subgroup just found. In
+the real multiplication case intersect also with \(G_K\),
+where \(K\) is the quadratic field of definition of the
+endomorphisms.
+
+Restrictions of these semisimple systems to \(J_0\) are
+semisimple. For an irreducible summand on the full group, the
+sum of the translates of a simple \(J_0\)-submodule is the full
+summand by normality and irreducibility. A sum of simple modules
+is semisimple, as adjoining a further simple module either adds a
+direct summand or leaves the sum unchanged. Brauer--Nesbitt
+therefore gives \(V_i|_{J_0}\simeq V|_{J_0}\).
+
+\smallskip
+\noindent\emph{Removing the finite character.}
+In the geometric rank-one case \(V|_{J_0}\) is absolutely
+irreducible: the geometric endomorphism hypothesis and the
+isogeny theorem give a scalar commutant over the number field
+fixed by \(J_0\), and semisimplicity was just verified. The
+space \(\operatorname{Hom}_{J_0}(V,V_i)\) is a line, stable
+under \(G_{\mathbf Q}\) acting by conjugation. The resulting
+character \(\xi\) factors through the finite quotient by \(J_0\)
+and gives \(V_i\simeq V\otimes\xi\). Both systems have the
+same similitude \(\mu\): in the Tate-module convention
+Weiss, Theorem~3.3(ii), gives the cyclotomic character at
+weight two with trivial finite central character, and in the
+cohomological convention both pairings are dualized.
+On \(J_0\) the \(\mu\)-valued pairing is unique up to scalar
+by absolute irreducibility. Comparing its transformation under
+the two full actions gives \(\xi^2=1\). Twist the corresponding
+automorphic representation by the inverse quadratic idele
+class character composed with the similitude. This preserves
+cuspidality and the central character, since the similitude of
+a scalar is its square. It preserves the holomorphic weight,
+since the real character is trivial on positive similitudes.
+The unramified spin parameters are multiplied by
+\(\xi^{-1}\), so the new good polynomials are exactly those of
+\(A\) away from finitely many primes. The type remains general
+because its spin transfer is a character twist of a cuspidal
+transfer. The good equalities are algebraic and give the
+required representations at every coefficient prime by
+Chebotarev and semisimplicity.
+
+In the real multiplication case write \(V|_{G_K}=r\oplus r^c\),
+where \(c\) denotes the nontrivial element of
+\(\operatorname{Gal}(K/\mathbf Q)\). As in
+Proposition~\ref{prop:asmp-rm-conductor-jacobi}, these
+two planes remain irreducible and inequivalent on every open
+subgroup of \(G_K\), and both determinants equal
+\(\mu|_{G_K}\). The two isotypic spaces for \(J_0\) in \(V_i\)
+therefore have dimension two and multiplicity one. The
+action of \(G_{\mathbf Q}\) permutes their types by conjugation
+on \(J_0\). It fixes both for elements of \(G_K\) and exchanges
+them for every element outside \(G_K\), as can be read on \(V\).
+Hence \(V_i\) is induced from the action \(s\) on the first
+plane over \(K\): the induced space maps to \(V_i\) by the
+action on that plane and its translate, which span a direct sum.
+The line \(\operatorname{Hom}_{J_0}(r,s)\) now gives
+\(s=r\otimes\psi\) for a finite character of \(G_K/J_0\).
+The two planes are orthogonal in the alternating pairing of
+\(V_i\). A cross pairing would give a nonzero map between
+\(r\) and \((r^c)^\vee\otimes\mu\simeq r^c\) over \(J_0\).
+Consequently the pairing is nondegenerate on the first plane
+and \(\det s=\mu|_{G_K}\). This proves \(\psi^2=1\).
+
+Apply the descent in
+Proposition~\ref{prop:asmp-rm-conductor-jacobi} to the selected
+representative, using \(s,s^c\) as its two planes. Here are the
+hypotheses for that use. Induction gives the quadratic self-twist
+at almost all primes, hence on the cuspidal transfer by strong
+multiplicity one. The two planes have the stated determinants
+and are absolutely irreducible and inequivalent after every
+finite extension: restricting further to the common kernels
+of the two twisting characters reduces these claims to the
+geometric ones. Their connected derived image is unchanged
+by the same finite-index restriction. Thus the exterior-square
+argument in that proposition applies also at a complex
+infinite place, and gives a regular weight-two constituent
+over \(K\). Its Galois representation is \(s\) or \(s^c\)
+by the comparison of the two constituents. In the latter
+case take the conjugate constituent. Twist over \(K\) by the
+inverse Hecke character of \(\psi\). This preserves the
+central character and weight and recovers \(r\). The good
+equalities again identify the compatible systems at all
+coefficient primes. Induction gives the original four-dimensional
+system. No extension of \(\psi\) to \(G_{\mathbf Q}\) is needed.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-placewise-disjunction}
+In the sufficient direction one can allow the level at each
+prime to be chosen independently from a fixed finite list
+of levels supported on \(S\). In the bound replace \(h\) by
+the sum of the dimensions over the list.
+\end{corollary}
+\begin{proof}
+Use the direct sum of these spaces. The good operators act
+blockwise, so the first trace has a nonzero eigenvector
+precisely when they do in at least one block. Choose a
+representative in such a block at each prime. There are at
+most the stated sum of dimensions distinct away-from-\(S\)
+characters by the same independence argument, and the first
+trace fields have their degrees bounded by that sum. If two
+such characters agree outside \(S\), either choice gives the
+same first trace at each test prime. Each representative has
+its own prime with matching first trace. These are
+exactly the inputs of the product argument.
+\end{proof}
+
+The minimum level assertion of Corollary~\ref{cor:asmp-conductor-search}
+concerns the simultaneous test with all good primes in its range.
+It does not follow here, because removing a character invisible at
+the split primes can change the conductor.
+
+This criterion replaces a common eigenvector by a separate
+nonvanishing problem at each completely split prime. It still
+requires those local spectral occurrences in spaces of global
+cusp forms.

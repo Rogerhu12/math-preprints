@@ -1,0 +1,635 @@
+\section{The thirty-two types with known automorphic sources}
+\label{sec:known-types}
+
+For an abelian surface $A/\mathbb Q$, let $L$ be the smallest field
+over which all its geometric endomorphisms are defined. The Galois
+type records the real algebra $\operatorname{End}_L(A_L)\otimes\mathbb R$
+with the action of $\operatorname{Gal}(L/\mathbb Q)$ by algebra
+automorphisms. This section identifies the automorphic sources and the
+multiplicities in $V_\ell(A)$ for the types covered by
+Boxer--Calegari--Gee--Pilloni \cite[Theorem~10.2.1]{BCGP25}.
+
+\subsection{Identifying the types}
+
+The following table locates each source in the classification. The symbols
+in its middle column are the \emph{Sato--Tate group labels} of
+Fit\'e--Kedlaya--Rotger--Sutherland \cite[Theorem~4.3 and Table~8]{FKRS12}.
+Using those labels distinguishes, for example, the two types in
+family $\mathbf E$ with component group $C_2$. The types realizable
+over $\mathbb Q$ are precisely the starred types of that theorem.
+The groups $G_{3,3}$ and $N(G_{1,3})$ denote respectively the entries
+$\mathrm{SU}(2)\times\mathrm{SU}(2)$ and
+$N(\mathrm{U}(1)\times\mathrm{SU}(2))$ in its list.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+Family & Sato--Tate groups over $\mathbb Q$ & Source on $G_{\mathbb Q}$\\
+\hline
+$\mathbf B$ & $G_{3,3}$ & two distinct rank-two systems\\
+$\mathbf C$ & $N(G_{1,3})$ & two distinct rank-two systems\\
+$\mathbf D$ & $F_{a,b}$ & two distinct rank-two systems\\
+             & $F_{ac}$ & induced CM character\\
+$\mathbf E$ & $E_1$ & one rank-two system twice\\
+             & $E_2,E_3,E_4,E_6,J(E_1)$ & two distinct rank-two systems\\
+             & $J(E_n),\ n=2,3,4,6$ & quadratic induction of a twist\\
+$\mathbf F$ & $C_{2,1}$ & one rank-two system twice\\
+             & $J(C_2),J(C_4),J(C_6),C_{6,1}$ & two distinct rank-two systems\\
+             & $D_{2,1},D_{3,2},D_{4,2},D_{6,2}$ & two distinct rank-two systems\\
+             & $J(D_n),\ n=2,3,4,6$ & irreducible, potentially abelian\\
+             & $J(T),J(O),D_{4,1},D_{6,1},O_1$ & irreducible, potentially abelian
+\end{tabular}
+\end{center}
+
+\begin{proposition}\label{prop:known-types-list}
+The table comprises eighteen types reducible over $G_{\mathbb Q}$,
+four types induced from a twist of a strongly irreducible rank-two
+system, and ten irreducible potentially abelian types. Every surface
+of one of these types satisfies the following automorphy statement.
+There are $C$-algebraic cuspidal representations $\pi_i$ of
+$\mathrm{GL}_{n_i}(\mathbb A_{\mathbb Q})$, for $\sum_i n_i=4$, with
+\[
+ L(s,H^1(A))=\prod_i
+ L\bigl(s,\pi_i\otimes|\det|^{(1-n_i)/2}\bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+Theorem~4.3 of \cite{FKRS12} applies to an abelian surface over a
+number field and singles out the thirty-four types over $\mathbb Q$.
+Omitting $\mathrm{USp}(4)$ and $N(G_{3,3})$ omits respectively
+$\mathbf A$ and $\mathbf B[C_2]$. All remaining entries are in the
+table. These are exactly the hypotheses of \cite[Theorem~10.2.1]{BCGP25},
+whose conclusion is the displayed equality by its Definition~1.8.25.
+This theorem is stated for an abelian surface over $\mathbb Q$ with
+no condition on a polarization.
+
+To recover the multiplicities, let $D_0=\operatorname{End}_{\mathbb Q}^0(A)$.
+Faltings's theorems on semisimplicity and endomorphisms apply to
+the abelian variety $A$ over the number field $\mathbb Q$ at every
+$\ell$ \cite[\S5, S\"atze~3--4]{Faltings83}. On the dual of the rational
+Tate module the commutant is the opposite algebra, so after extension
+of scalars it is $D_0^{\mathrm{op}}\otimes\overline{\mathbb Q}_\ell$.
+Indeed, the commutant is the solution of the linear equations for a
+basis of the image algebra and thus commutes with scalar extension.
+That image algebra acts faithfully and semisimply, hence is semisimple;
+in characteristic zero it stays so under scalar extension. For a
+semisimple representation over the algebraically closed coefficient
+field the commutant is $\prod_j M_{m_j}(\overline{\mathbb Q}_\ell)$,
+where the $m_j$ are the multiplicities of the distinct irreducibles:
+an equivariant map is a block matrix, and Schur's lemma makes every
+entry in an isotypic block a scalar.
+
+Table~8 of \cite{FKRS12} gives $D_0\otimes\mathbb R$. If it is
+$\mathbb R$ there is one irreducible constituent of multiplicity one.
+If it is $\mathbb C$ or $\mathbb R\times\mathbb R$, there are two
+distinct constituents of multiplicity one. If it is $M_2(\mathbb R)$,
+there is one constituent of multiplicity two. These conclusions follow
+by extending the listed real algebras to $\mathbb C$, which gives the
+same matrix factors as extending $D_0$ to any algebraically closed
+field of characteristic zero containing $\overline{\mathbb Q}$.
+In the reducible rows both constituents have rank two by the
+classification in the proof of \cite[Theorem~10.2.1]{BCGP25}.
+Among the irreducible rows, $J(E_n)$ is the type $\mathbf E[D_n]$.
+The same classification identifies it as quadratic induction of a
+twist and identifies the remaining $\mathbf D,\mathbf F$ rows as
+potentially abelian. Counting the displayed groups gives $18+4+10=32$.
+\end{proof}
+
+\subsection{The rank-two sources}
+
+This subsection describes the sources over $\mathbb Q$ in the first
+two classes and the rank-one constituents of their CM summands. For a
+weight-two newform $f$, write $R_\ell(f)$ for its semisimple
+cohomologically normalized representation, with the elliptic
+normalization at geometric Frobenius. The choice of an embedding of its
+coefficient field in $\overline{\mathbb Q}_\ell$ is understood. For an
+idele class character of finite order $\psi$, the realization
+$\psi_\ell$ is characterized by
+$\psi_\ell(\operatorname{Art}_K(x))=\iota_\ell(\psi(x))$.
+Here $\iota_\ell$ is the chosen coefficient embedding, and
+local reciprocity sends a uniformizer to geometric Frobenius.
+The same reciprocity convention is used for algebraic Hecke characters
+at places away from $\ell$.
+
+\begin{proposition}\label{prop:known-rank-two}
+For a reducible row there are weight-two newforms $f_1,f_2$ such
+that, with compatible choices of coefficient embeddings,
+\[
+ V_\ell(A)\simeq R_\ell(f_1)\oplus R_\ell(f_2)
+ \quad\text{for every }\ell .
+\]
+The two forms can be taken equal in the two rows marked with
+multiplicity two. For a group $J(E_n)$ with $n=2,3,4,6$, there
+are a quadratic field $K$, a weight-two newform $f$ over $\mathbb Q$,
+and a finite-order Hecke character $\psi$ of $K$ such that
+\[
+ V_\ell(A)\simeq
+ \operatorname{Ind}_{G_K}^{G_{\mathbb Q}}
+     \bigl(R_\ell(f)|_{G_K}\otimes\psi_\ell^{-1}\bigr)
+ \quad\text{for every }\ell .
+\]
+Here $\psi_\ell$ is the realization of the same character for all
+coefficient primes. The corresponding automorphic constructions are
+the isobaric sum and the quadratic induction of the twisted base
+change, respectively.
+\end{proposition}
+
+\begin{proof}
+For a reducible row the proof of \cite[Theorem~10.2.1]{BCGP25}
+identifies two irreducible odd regular rank-two systems on
+$G_{\mathbb Q}$ and establishes the modularity of the individual
+systems. In particular its assertion here concerns the two specified
+systems, in addition to the product of their $L$-functions in the
+statement of the theorem. The weight is determined as follows. Each
+constituent has two distinct Hodge--Tate weights, and both belong
+to the multiset $\{0,0,1,1\}$ of $V_\ell(A)$. Thus the two weights
+are $0,1$. In the compatible-system formulation of the modularity
+theorem \cite[Theorem~10.1(i)]{KW09}, the difference of these weights
+is the classical weight of the newform minus one. This gives weight
+two. The cohomological normalization fixes the common integral Tate
+shift from the smaller weight, and a finite Dirichlet twist is absorbed
+into the form. The elliptic normalization amounts to taking duals if
+the input is expressed on covariant Tate modules. The direct-sum
+description now follows at the level of systems. For equal summands one
+may use the same chosen form twice. The isobaric sum exists by
+\cite[Theorem~1.2.10]{Ramakrishnan08}, applied to two cuspidal
+representations of degree two over $\mathbb Q$. At any finite prime
+$p$ choose $\ell\ne p$. Equation~(1) of \cite[\S1]{Skinner09} gives
+the local parameter of each $R_\ell(f_i)$, including its monodromy,
+as $\operatorname{rec}_p(\pi_{f_i,p}|\det|_p^{-1/2})$. Its hypotheses
+hold for the unitary weight-two discrete series over $\mathbb Q$,
+whose archimedean central character is trivial. The direct sum
+therefore gives the product of the two factors at $p$.
+
+For the four groups $J(E_n)$, the construction in
+\cite[Proposition~9.2.1, proof]{BCGP21} gives a quadratic field $K$
+and a strongly irreducible rank-two system over it, whose conjugate is
+a finite-order twist. The proof of \cite[Theorem~10.2.1]{BCGP25}
+gives the descent data over $\mathbb Q$: there is a single odd regular
+rank-two modular system $S$ of $G_{\mathbb Q}$ and a fixed finite-order
+character $\psi$ of $G_K$ for which the rank-four system is
+$S\otimes\operatorname{Ind}_{G_K}^{G_{\mathbb Q}}\psi^{-1}$.
+These are the conclusions there for type $\mathbf E[D_n]$ over
+$\mathbb Q$. Restricting to $G_K$ shows that each twist of $S|_{G_K}$
+has Hodge--Tate weights $0,1$, since the rank-two input over $K$ has
+these weights and a finite-order character has weight zero. Thus $S$
+has a weight-two form $f$. The tensor-induction identity follows on
+coset representatives from the equivariant map
+\[
+ g\otimes(v\otimes z)\longmapsto
+       gv\otimes(g\otimes z).
+\]
+The relation with an element of $G_K$ in the balanced tensor product
+is respected on both sides. The map is bijective on each coset
+summand, which proves the stated isomorphism.
+
+Write $W_\ell=R_\ell(f)|_{G_K}\otimes\psi_\ell^{-1}$. The quadratic
+base change of $f$ is cuspidal: by \cite[III, Theorem~4.2(a),(b)]{AC89}
+a failure of cuspidality would require a self-twist by the quadratic
+character of $K/\mathbb Q$. Such a twist would give a nonscalar
+intertwiner commuting with $R_\ell(f)(G_K)$, since it changes sign under
+the other coset. This contradicts the irreducibility on $G_K$ of
+$W_\ell$ and hence of $R_\ell(f)|_{G_K}$. The passage from a putative
+automorphic twist to the Galois intertwiner uses equality at the
+unramified Frobenius elements and semisimplicity. Twisting this base
+change by $\psi^{-1}$ therefore gives a cuspidal input over $K$.
+It cannot be invariant under the nontrivial conjugation: that would
+give $W_\ell\simeq W_\ell^\sigma$ by the same Frobenius comparison.
+Then Frobenius reciprocity would give
+\[
+ \dim\operatorname{End}_{G_{\mathbb Q}}
+     (\operatorname{Ind}_{G_K}^{G_{\mathbb Q}} W_\ell)
+ =\dim\operatorname{Hom}_{G_K}(W_\ell,W_\ell\oplus W_\ell^\sigma)
+ =2 ,
+\]
+whereas $V_\ell(A)$ has scalar commutant in this row.
+By \cite[III, Theorem~6.2 and Lemma~6.4]{AC89}, the quadratic induction
+of this noninvariant cuspidal input is cuspidal. Explicitly its unitary
+form is
+\[
+ \Pi=\operatorname{AI}_{K/\mathbb Q}
+   \bigl(\operatorname{BC}_{K/\mathbb Q}\pi_f\otimes\psi^{-1}\bigr).
+\]
+At every finite $p$, equation~(1) of \cite[\S1]{Skinner09} for the
+weight-two form $f$ and \cite[Theorem~4 and \S1.11]{Henniart12} for
+its cyclic base change identify the parameter at $w\mid p$ after
+the $|\det|_w^{-1/2}$ twist with that of $W_\ell$ for $\ell\ne p$:
+base change restricts the Weil--Deligne parameter and the character
+twist multiplies it by $\psi_\ell^{-1}$. Lemma~\ref{lem:split-local-induction}
+gives the finite $L$-identity for $\Pi|\det|^{-1/2}$. At real places a
+finite character can only introduce a sign, and $D\otimes\operatorname{sgn}
+\simeq D$ by its induced description in Lemma~\ref{lem:split-infinity}.
+At a complex place the finite character is trivial and the restriction
+of $D$ is $\eta\oplus\eta^{-1}$. Hence that lemma gives the
+$C$-algebraic input $\Pi|\det|$ of degree four. These constructions
+give the same systems exhibited in the proof of
+\cite[Theorem~10.2.1]{BCGP25}.
+\end{proof}
+
+\subsection{Algebraic characters and their fields}
+
+For a potentially abelian system a fixed decomposition at one
+coefficient prime determines the realizations at every prime. The
+following argument will be used over both the original field and the
+field of endomorphisms.
+
+\begin{lemma}\label{lem:known-transport}
+Let $B$ be an abelian variety over a number field $F$. Form $U_\ell$
+from fixed algebraic Hecke characters and fixed finite-image Artin
+representations of number fields using direct sums, restrictions,
+tensor products and induction along finite extensions. Use the same
+construction for every $\ell$. Suppose that at one coefficient prime,
+for one choice of coefficient embedding,
+$U_{\ell_0}\simeq V_{\ell_0}(B)$. Then for every $\ell$ and every
+embedding of the joint coefficient field,
+$U_\ell\simeq V_\ell(B)$.
+\end{lemma}
+
+\begin{proof}
+An algebraic Hecke character of a number field has a fixed number
+field of algebraic values and its one-dimensional realizations give a
+compatible system by \cite[Proposition~2.19]{Boeckle}. At unramified
+places the eigenvalue is the same character value in each completion
+with the reciprocity convention above. At any finite place
+$w\nmid\ell$, including a ramified one, the character on
+$W_{F_w}^{\mathrm{ab}}$ is the local Hecke character transported by
+reciprocity: the correction by the algebraic infinity type in the
+$\ell$-adic realization is supported at the places above $\ell$.
+A representation of a finite
+group in characteristic zero is realizable over a number field: its
+irreducible constituents occur in the regular representation over
+$\overline{\mathbb Q}$, which remains split semisimple after extension
+to an algebraically closed coefficient field. Each of the finitely many
+matrices in that realization has finitely many algebraic entries.
+Its characteristic polynomials at unramified places therefore have
+algebraic coefficients independent of $\ell$.
+
+At a place outside all ramification and residue characteristics, a
+direct sum takes the union of eigenvalues and a tensor product takes
+all pairwise products. Restriction raises eigenvalues to the relevant
+residue degree. For induction, Frobenius permutes cosets in cycles. On
+a cycle of length $d$ its $d$th power on one summand acts as Frobenius
+at the corresponding place upstairs. The cyclic block has polynomial
+$\det(1-T^dU)$, where $U$ is this upstairs Frobenius: in cyclic order,
+$1-Tg$ has identity diagonal blocks, successive subdiagonal blocks
+$-T$, and upper-right block $-TU$. Eliminating the subdiagonal blocks
+gives the claimed determinant. Taking the product over cycles yields
+a polynomial defined over the joint coefficient field independently of
+$\ell$. Thus the equality at $\ell_0$ identifies these algebraic
+polynomials with the rational geometric Frobenius polynomials of $B$
+outside a finite set, by \cite[Proposition~2.8.1]{BCGP21} applied to
+$H^1$ of the abelian variety $B/F$. Their rationality ensures that this
+identity survives every coefficient embedding.
+
+For each $\ell$, all representations in the indicated construction
+split into a sum of characters on some normal subgroup of finite
+index. To see this, kill the finite representations over a finite
+Galois extension and take a common normal subgroup of the finitely many
+conjugates of the groups on which the inducing representations split.
+Restriction, addition and multiplication of diagonal representations
+preserve this property. Such a representation is semisimple: a
+projection onto an invariant subspace can first be chosen equivariantly
+for the normal subgroup (its representation is semisimple), and then
+averaged over the finite quotient to obtain an equivariant projection
+for the full group. Faltings's semisimplicity theorem applies to
+$V_\ell(B)$ as well \cite[\S5, Satz~3]{Faltings83}. Equality of
+Frobenius traces outside the combined finite excluded set now gives
+the isomorphism by Lemma~\ref{lem:dense-traces}, applied over $F$ with
+representations of the same dimension. Equivalently the unramified
+Frobenius classes are dense, so their characteristic polynomials
+determine the traces everywhere and the multiplicities in the two
+semisimple representations.
+\end{proof}
+
+\begin{proposition}\label{prop:known-cm}
+In families $\mathbf D$ and $\mathbf F$, write $L$ for the endomorphism
+field of $A$. There are respectively four distinct algebraic Hecke
+characters with multiplicity one, or two distinct algebraic Hecke
+characters with multiplicity two, whose realizations give
+$V_\ell(A)|_{G_L}$ for every $\ell$. The rational sources and their
+fields are as follows.
+\begin{enumerate}
+\item In a reducible $\mathbf D$ or $\mathbf F$ row, each rank-two
+summand is induced from an algebraic Hecke character of an imaginary
+quadratic field. It has the multiplicity in the table.
+\item For $F_{ac}$, the character of any one of the four lines over
+$L$ induces to $V_\ell(A)$ over $\mathbb Q$, with $L/\mathbb Q$
+cyclic of degree four.
+\item In each irreducible $\mathbf F$ row, let $K$ be the quadratic
+field fixed by the stabilizer of either of the two characters over $L$.
+It is the imaginary quadratic centre of the geometric endomorphism
+algebra. The corresponding isotypic plane over $K$ induces to
+$V_\ell(A)$. There is a description over $\mathbb Q$ as a tensor product
+\[
+ T_\ell\otimes\operatorname{Ind}_{G_K}^{G_{\mathbb Q}}\chi_\ell
+ \]
+with a fixed two-dimensional finite-image Artin representation $T$
+and an algebraic Hecke character $\chi$ of $K$. When $T$ is
+quadratically induced this description gives two successive quadratic
+inductions of a character.
+\end{enumerate}
+In family $\mathbf C$ there is one rational non-CM elliptic source
+and one rational CM elliptic source. The latter is the induction of
+an algebraic Hecke character from its imaginary quadratic CM field.
+\end{proposition}
+
+\begin{proof}
+For $\mathbf D$ and $\mathbf F$ the geometric real endomorphism
+algebras are respectively $\mathbb C\times\mathbb C$ and
+$M_2(\mathbb C)$ by \cite[Theorem~4.3 and Table~8]{FKRS12}.
+Apply the commutant argument of Proposition~\ref{prop:known-types-list}
+over $L$, where the entire algebra acts. The commutant becomes a product
+of four copies of $\overline{\mathbb Q}_\ell$ or a product of two
+copies of $M_2(\overline{\mathbb Q}_\ell)$. In the first case there are
+four inequivalent irreducibles of multiplicity one, and in the second
+there are two of multiplicity two. Their dimensions must all be one
+since $\dim V_\ell(A)=4$. In particular $L$ is an abelianizing
+extension, with specified multiplicities. The characters are de Rham
+since they are summands of geometric first cohomology. In the reducible
+rows apply \cite[Lemmas~10.2.3--4]{BCGP25} to each irreducible
+rank-two rational summand. It has weights $0,1$ and so cannot become
+scalar on a subgroup of finite index, which a finite representation
+twisted by a character would do. The two characters over $L$ are
+distinct, their stabilizer has index two, and Lemma~10.2.4 gives
+quadratic induction of an algebraic Hecke character on this stabilizer
+field. By Lemma~10.2.3(3) it contains a CM subfield and hence is
+itself imaginary quadratic. Thus the fields and characters may be chosen at
+one prime and their induced direct sum transported to all primes by
+Lemma~\ref{lem:known-transport}. Distinct Hecke characters remain
+distinct under every coefficient embedding, since two different
+one-dimensional realizations differ at some good Frobenius.
+
+In the irreducible rows choose a coefficient prime $p$. Apply
+\cite[Lemmas~10.2.3 and 10.2.5]{BCGP25} to $V_p(A)$ over
+$\mathbb Q$. The representation is continuous, de Rham, and
+irreducible by the scalar commutant and semisimplicity. A rational
+polarization supplies a symplectic pairing up to multiplier
+$\epsilon_p^{-1}$, which takes the value $-1$ at complex conjugation.
+This works on rational cohomology for a polarization of any degree.
+The extension $L/\mathbb Q$ is finite Galois and abelianizes the
+image by the computation above. The two distinct Hodge--Tate weights
+exclude a finite representation up to twist. All three extra
+hypotheses in Lemma~10.2.5 are therefore satisfied. Lemma~10.2.3
+identifies the characters over $L$ as algebraic Hecke characters and
+makes their orbit transitive.
+
+For a Hecke character $\theta$ realizing one of the geometric
+weight-one characters, let $\theta_{\mathrm u}=\theta|\cdot|^{1/2}$
+in geometric reciprocity. At a good finite place its value on a
+uniformizer has absolute value one, since the geometric value has
+absolute value $q^{1/2}$. The absolute value of an idele class
+character is a power of the norm (the idele classes of norm one form
+a compact group), so $\theta_{\mathrm u}$ is unitary everywhere.
+At a complex place where the two conjugate labeled weights are
+$0,1$, the cohomological exponents are $0,-1$ in either order, and
+multiplication by $(z\bar z)^{1/2}$ gives $\eta$ or $\eta^{-1}$.
+In the reducible CM rows the unitary form of each weight-two summand
+is thus the quadratic automorphic induction of $\theta_{\mathrm u}$.
+The two conjugate characters remain distinct on $G_L$, giving
+cuspidality by \cite[III, Theorem~6.2 and Lemma~6.4]{AC89}.
+The local formula of Lemma~\ref{lem:split-local-induction} gives
+its geometric factors at every finite place after $|\det|^{-1/2}$.
+To return from unitary parameters to geometry requires just one
+$|\det|^{-1/2}$ twist, which can be applied after either of two
+successive inductions since the norm restricts to the norm.
+
+For $F_{ac}$, the component group is $C_4$ by
+\cite[Table~8]{FKRS12}. Its transitive action on the four lines is
+free, so the stabilizer has fixed field $L$ itself. The natural map
+from the induction of one line to $V_p(A)$, given by $g\otimes v\mapsto
+gv$, is bijective: the four cosets map to the four distinct lines.
+Let $\theta$ be this character, and let $K_0$ be the quadratic
+subfield of $L$. By \cite[Lemma~10.2.3(3)]{BCGP25}, $L$ contains
+a CM field, so complex conjugation is nontrivial on the Galois field
+$L$ and generates its unique subgroup of order two. Thus $K_0$ is
+totally real and $L/K_0$ is CM. Put
+\[
+ \tau=\operatorname{AI}_{L/K_0}\theta_{\mathrm u},\qquad
+ \Pi=\operatorname{AI}_{K_0/\mathbb Q}\tau .
+\]
+The order-two subgroup exchanges two distinct characters of $G_L$,
+and its two-element orbit and its other coset translate are disjoint.
+The first input is therefore noninvariant and the two conjugates of
+the second input are inequivalent, as seen on unramified Frobenius
+elements over $L$. Both inductions are cuspidal by
+\cite[III, Theorem~6.2 and Lemma~6.4]{AC89}. At each real place
+of $K_0$ the two labeled weights of the restricted line over the
+complex place sum to one: purity gives this sum, and each weight of
+the line in $H^1$ is zero or one. Thus its unitary parameter is
+$\eta$ or $\eta^{-1}$, and the local rank-two parameter after induction
+is $D$. Indeed its base change to $\mathbb C$ is
+$\eta\oplus\eta^{-1}$ by \cite[Theorems~3(i) and~4]{Henniart12};
+the two lines are interchanged by complex conjugation.
+Lemma~\ref{lem:split-infinity} now gives the $C$-algebraic input
+$\Pi|\det|$. Two applications of Lemma~\ref{lem:split-local-induction}
+to the Hecke character and its first induction give all finite factors
+after the final degree-four twist.
+
+For the irreducible $\mathbf F$ rows the two planes give $[K:\mathbb Q]=2$
+by orbit--stabilizer. In this family $A$ is geometrically isogenous
+to the square of an elliptic curve with imaginary quadratic
+endomorphism field $M$, by \cite[\S4.1, case~(F)]{FKRS12}. The
+centre $M$ of $M_2(M)$ acts on the geometric tangent space of $A$
+by scalar matrices through one embedding $M\hookrightarrow
+\overline{\mathbb Q}$: the tangent map of the isogeny identifies this
+action with the diagonal action on the elliptic square. Galois
+transport of the scalar matrices shows that the stabilizer of this
+embedding is $G_M$. Over $\overline{\mathbb Q}_p$ the two central
+idempotents corresponding to the embeddings of $M$ cut out exactly
+the two isotypic planes, because these are the two simple factors of
+the commutant over $L$. Their stabilizers are both $G_M$, proving
+$K=M$ inside $\overline{\mathbb Q}$.
+
+Each plane $U$ is $G_K$-irreducible: a proper subrepresentation and
+its conjugate would sum to a proper $G_{\mathbb Q}$-subrepresentation.
+Its induction is $V_p(A)$ by the two coset maps. The action of
+$G_L$ on $U$ is scalar. Thus its projective image is finite, and the
+$b=1$ argument in the proof of \cite[Lemma~10.2.3]{BCGP25} gives
+that $U$ is finite up to a character twist. The two-plane,
+finite-up-to-twist part of the proof of
+\cite[Lemma~10.2.5]{BCGP25} consequently applies. There the
+symplectic pairing identifies the two projective constituents up
+to conjugation, and the authors construct a finite-image
+two-dimensional representation $T$ of $G_{\mathbb Q}$ and an
+algebraic Hecke character $\chi$ of $K$ with
+$U\simeq T|_{G_K}\otimes\chi_p$. The tensor-induction identity of
+Proposition~\ref{prop:known-rank-two} gives the formula in the
+statement. If $T$ is induced from a character $\alpha$ over a
+quadratic field $K'$, then $K'\ne K$, since $U$ is irreducible.
+The two cosets of $G_{K'}$ are interchanged by $G_K$, and the
+stabilizer of the first coset in $G_K$ is $G_{KK'}$. Therefore
+$T|_{G_K}=\operatorname{Ind}_{G_{KK'}}^{G_K}\alpha|_{G_{KK'}}$.
+Twisting inside this induction by $\chi_p|_{G_{KK'}}$ gives $U$.
+In this case set $M'=KK'$. Class field theory gives the finite Hecke
+character $\alpha|_{G_{M'}}$ by composition with the norm to $K'$.
+On $M'$ form its product with $\chi_{\mathrm u}\circ N_{M'/K}$,
+and let $\tau$ be the automorphic induction of this unitary character
+to $K$. Its conjugate under $\operatorname{Gal}(M'/K)$ differs from
+it: otherwise the induction of the corresponding line would be
+reducible, whereas $U$ is irreducible. Thus $\tau$ is cuspidal by
+\cite[III, Theorem~6.2 and Lemma~6.4]{AC89}.
+
+Suppose instead that $T$ is not quadratically induced. Its restriction
+to $G_K$ is irreducible since $U$ is irreducible. In particular $T$
+is irreducible. The proof of \cite[Lemma~10.2.5]{BCGP25} gives its
+odd determinant from the odd symplectic similitude. By
+\cite[Corollary~10.2(ii)]{KW09} it has a weight-one cuspidal source
+$\pi_T$ with the chosen geometric reciprocity convention (use the
+dual Artin representation in the arithmetic Frobenius convention).
+Form the unitary representations
+\[
+ \tau=\operatorname{BC}_{K/\mathbb Q}\pi_T\otimes\chi_{\mathrm u},
+ \qquad \Pi=\operatorname{AI}_{K/\mathbb Q}\tau .
+\]
+The base change is cuspidal. Otherwise \cite[III,
+Theorem~4.2(a),(b)]{AC89} gives the self-twist of $\pi_T$ by the
+quadratic character cutting out $K$. Comparison at good primes gives
+$T$ the same self-twist. Its intertwiner would commute with $T(G_K)$
+and hence be scalar, while an element outside $G_K$ changes its sign.
+Twisting the cuspidal base change by $\chi_{\mathrm u}$ preserves
+cuspidality. At ramified finite primes the Artin and automorphic
+parameters of the weight-one newform agree as well. The all-prime
+conductor and factor identities for the primitive form are
+\cite[Theorem~4.6(a),(b)]{DS74}; their application to character
+twists giving local Langlands compatibility is recorded in
+\cite[\S2.1]{BuzzardLauder17}. Henniart's Theorem~4
+\cite{Henniart12} restricts these local parameters for the base
+change. The resulting parameters of $\tau|\det|^{-1/2}$ are those
+of $U$ at every finite place away from the chosen coefficient prime.
+
+In both constructions let $\Pi=\operatorname{AI}_{K/\mathbb Q}\tau$.
+Over $L$ the two conjugates of $U$ have distinct scalar characters,
+so $U\not\simeq U^\sigma$. If $\tau\simeq\tau^\sigma$, their
+unramified parameters, after the common weight-one normalization,
+would imply $U\simeq U^\sigma$ by Lemma~\ref{lem:dense-traces}.
+Consequently the last induction is cuspidal by \cite[III, Theorem~6.2
+and Lemma~6.4]{AC89}. At the complex place of $K$ the finite factor
+is trivial on $W_{\mathbb C}$ and $\chi$ has the labeled weights
+$0,1$ in some order. Indeed the two weights of $U$ at each embedding
+are equal since its other factor is finite, and its conjugate plane
+has the complementary weights in $V_p(A)$. Thus $\tau$ has unitary
+parameter $2\eta$ or $2\eta^{-1}$ and its conjugate has the other
+one. Lemma~\ref{lem:split-infinity} gives the degree-four
+$C$-algebraic input $\Pi|\det|$. In the two-step character case,
+Lemma~\ref{lem:split-local-induction} applies at each step. In the
+Artin case it applies after the local base change just identified.
+In both cases the geometric factor at every rational prime $v$ is
+therefore that of $\Pi_v|\det|_v^{-1/2}$, taking a coefficient
+prime different from $v$. The character and finite-image
+ingredients form the systems of Lemma~\ref{lem:known-transport}.
+Its conclusion gives the displayed rational Galois realization at
+every coefficient prime. Restricting that construction to $L$, or
+applying the lemma over $L$ directly, transports the character
+multiplicities as well.
+
+Finally in family $\mathbf C$, the geometric decomposition is a product,
+up to isogeny, of a CM elliptic curve and a non-CM elliptic curve by
+\cite[\S4.1, case~(C), and Theorem~4.3]{FKRS12}. The two primitive
+idempotents in the geometric endomorphism algebra $M\times\mathbb Q$,
+where $M$ is imaginary quadratic, are rational: their corners have
+different dimensions over $\mathbb Q$ and cannot be exchanged.
+Clearing denominators produces two rational elliptic images and the
+two inverse-up-to-integer maps of Lemma~\ref{lem:split-projectors};
+that calculation only uses the idempotent identities. Over the CM
+factor's endomorphism field $M$, the two embeddings of $M$ give
+two lines. Indeed $M$ acts on the one-dimensional tangent space by a
+field embedding; Galois transport of this embedding shows that its
+endomorphisms are defined precisely over $M$. The same commutant
+calculation over $\mathbb Q$ and $M$ gives irreducibility over
+$\mathbb Q$ and distinct lines over $M$. Lemma~10.2.4 of \cite{BCGP25}
+applies to its continuous de Rham representation of weights $0,1$:
+it is irreducible and becomes abelian over $M$, and the weights
+exclude a finite representation up to twist. It is therefore induced
+from an algebraic Hecke character of $M$. Lemma~\ref{lem:known-transport}
+applied to that elliptic curve makes the description valid for every
+$\ell$. The non-CM curve over $\mathbb Q$ is modular by
+\cite[Theorem~A]{BCDT01}. These two rational sources give the asserted
+sum by Proposition~\ref{prop:known-rank-two}.
+\end{proof}
+
+\subsection{A rational isogeny class without a principal polarization}
+
+The following surface exhibits the two weight-two sources explicitly
+in an isogeny class where every rational polarization degree is
+divisible by nine.
+
+\begin{example}\label{ex:known-no-principal}
+Let $C:y^2=x^3-x+1$ over $\mathbb Q$ and
+$L=\mathbb Q(\zeta_7+\zeta_7^{-1})$. Put
+\[
+ X=\ker\Bigl(\operatorname{Res}_{L/\mathbb Q}C_L
+      \xrightarrow{\operatorname{Tr}} C\Bigr).
+\]
+Then $X$ is a simple abelian surface over $\mathbb Q$ of type
+$\mathbf E[C_3]$ (Sato--Tate label $E_3$).
+Every rational polarization on every abelian variety
+$\mathbb Q$-isogenous to $X$ has degree divisible by $9$. If $f_C$
+is the weight-two form of $C$ and $\chi$ is either faithful character
+of $\operatorname{Gal}(L/\mathbb Q)$, the two sources for $X$ are
+$f_C\otimes\chi$ and $f_C\otimes\chi^{-1}$.
+\end{example}
+
+\begin{proof}
+The discriminant and invariant of the displayed equation are
+$\Delta=-16(4(-1)^3+27)=-368$ and $c_4=48$.
+Thus $j(C)=48^3/(-368)=-6912/23$ is rational and nonintegral.
+The integrality of the $j$-invariant of a complex elliptic curve with
+complex multiplication \cite[Chapter~II, Theorem~6.1]{SilvermanAdv}
+therefore excludes geometric CM.
+
+A rational degree-three isogeny would have kernel $\{0,P,-P\}$
+stable under $G_{\mathbb Q}$, so $x(P)=x(-P)$ would be rational.
+For a nonzero point $P=(x,y)$ of order three, $y\ne0$ and
+$2P=-P$. The tangent formula
+$x(2P)=((3x^2-1)/(2y))^2-2x$ gives
+$(3x^2-1)^2=12x(x^3-x+1)$. Hence $x$ is a root of
+$h(X)=3X^4-6X^2+12X-1$. Its only possible rational roots are
+$1,-1,1/3,-1/3$ by the rational root criterion. The values there
+are respectively $8,-16,64/27,-152/27$. Thus there is no rational
+three-isogeny, and $C$ is $3$-isolated in the terminology of
+\cite[\S1]{Howe01}. The group
+$(\mathbb Z/7\mathbb Z)^\times$ is cyclic of order six, and the
+quotient by $\{\pm1\}$ gives $\operatorname{Gal}(L/\mathbb Q)$
+of order three. The curve and extension just exhibited also verify
+that $\mathbb Q$ is $3$-admissible in Howe's definition.
+His Theorem~1.1 now applies with odd prime $3$, this $3$-isolated
+curve and this degree-three Galois extension. Its reduced restriction
+of scalars is exactly $X$. It gives simplicity over $\mathbb Q$ and
+divisibility of all the asserted polarization degrees by $3^2$.
+
+Over $L$ the trace is addition of the three coordinates of $C_L^3$.
+Its kernel is isomorphic to $C_L^2$ via
+$(x,y)\mapsto(x,y,-x-y)$. A generator cyclically permutes the three
+coordinates and acts on the lattice of triples of sum zero by an
+order-three matrix of characteristic polynomial $t^2+t+1$.
+The geometric endomorphism algebra is $M_2(\mathbb Q)$ since $C$
+is non-CM. Its Galois action over $L$ is trivial, while the generator
+acts by conjugation by that matrix. This action has order three:
+neither the matrix nor its square is scalar. Hence the geometric
+type is $\mathbf E$ with cyclic component group of order three,
+which is the entry $E_3$ of \cite[Theorem~4.3 and Table~8]{FKRS12}.
+
+For every $\ell$, the covariant Tate module of the restriction,
+tensored with $\overline{\mathbb Q}_\ell$, is
+$(T_\ell C\otimes\overline{\mathbb Q}_\ell)$ tensored with the
+permutation representation of the three embeddings of $L$. The trace
+acts by the coordinate sum. Its kernel on Tate modules is the
+Tate module of $X$ since in every torsion degree the kernel is the
+triples of sum zero. Over $\overline{\mathbb Q}_\ell$ the sum-zero
+subspace of the permutation representation is the sum of the two
+nontrivial characters, including when $\ell=3$ since the coefficient
+field has characteristic zero. Dualizing interchanges those two
+characters and gives
+\[
+ V_\ell(X)\simeq
+  (V_\ell(C)\otimes\chi_\ell)\oplus
+  (V_\ell(C)\otimes\chi_\ell^{-1}).
+\]
+Theorem~A of \cite{BCDT01} gives $f_C$ over $\mathbb Q$.
+The character $\chi$ is the cubic Dirichlet character modulo seven
+corresponding to the indicated cyclic quotient. Twisting the local
+Hecke eigenvalues multiplies them by its values, so the two twists
+have the specified cohomological realizations by
+Lemma~\ref{lem:dense-traces}. This proves the automorphic description
+throughout the rational isogeny class by Lemma~\ref{lem:isogeny-systems}.
+\end{proof}

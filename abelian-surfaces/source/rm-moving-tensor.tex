@@ -1,0 +1,212 @@
+\section{Tensor comparison away from the old adjoint locus}
+\label{sec:asmp-moving-matrix}
+
+Let $A$ be the algebra of a closed weight and auxiliary polydisc
+with coordinates $(w,z)$ over a finite extension $E$ of
+$\mathbf Q_2$. Use $C=\mathbf C_2$ and the notation for the
+analytic matrices, conjugate slots and affine roots of
+Sections~\ref{dfd:section} and~\ref{dtj:section}.
+In this section $A$ denotes the parameter algebra.
+A determining set of weights means a set on which vanishing
+of an analytic scalar forces identical vanishing, also after
+extension to $C$. The following argument allows the original
+four-dimensional system to have real multiplication over a
+quadratic extension.
+
+\begin{theorem}\label{thm:asmp-moving-matrix}
+Let $V$ be a free $A$-module of positive rank $r$ and let
+$B\subset\operatorname{End}_A(V)$ be a commutative finite
+$A$-algebra. Use a rank-four similitude representation $s$
+over $B$, the tensor $W$ of its $d$ conjugate slots, and the
+$B$-linear action $\widehat R$ on $V$ as in
+Section~\ref{dtj:section}. Write $n=4^d$. Assume the following.
+\begin{enumerate}
+\item The determinant $D_4$ is a unit and for each fixed
+hundred-word adjoint determinant $D_{10}$ in use the group
+identities of Lemma~\ref{lem:asmp-group-tests}, multiplied by
+$D_4D_{10}D$, hold on $V$ for all lists of tensor group
+words with trace determinant $D$.
+\item The local actions are continuous. Their relative Sen
+operators $S$ on $V$ and $S_i$ in the individual slots are
+analytic after scalar extension to $C$, and specialize to the
+actual local operators at finite points, with all the
+coefficient actions. Here the slot matrices are taken over
+the finite coefficient algebra, and at a point of the base
+one may further pass to its image on the specialized $V$.
+Each $S_i$ is an infinitesimal similitude. The arithmetic
+operator $S$ and its labelled operators $\Theta_i$ satisfy
+Proposition~\ref{dfd:recover}, in particular $P(S)=0$.
+\item Work throughout on a single polydisc on which the conclusion
+of Proposition~\ref{dfd:recover} holds. For a determining
+set of weights $t$ there, each defined over a finite extension
+$E_t/E$ and with distinct
+$H_u(t)$, the roots of slot $i$ at every residue character
+over $(t,0)$ are $h_{i,1}(t),\ldots,h_{i,4}(t)$. On the
+whole family the trace of the slot matrix is
+$\sum_j h_{i,j}$.
+\end{enumerate}
+Fix one $D_{10}$. For any list of $n^2$ mixed words in the
+group and individual operators let $\Delta$ be their trace
+Gram determinant on $W$. Write $J$ for any of the cleared
+unit, product or generating-symbol defects of the matrix
+test preceding Lemma~\ref{lem:asmp-group-tests}, using
+$\widehat R$ and $\Theta_i$ for the corresponding symbols
+on $V$. Then
+\[
+                         D_{10}^{\,r}J=0
+                         \quad\text{on } V_C .
+\]
+In particular let $y$ be a finite point of the base and $x$
+a supported character over it with $D_{10}(x)\ne0$,
+infinite projective image of $s_x$ and nonscalar individual
+Sen operators. Over $C$, on a neighbourhood of the full
+finite factor through $x$, there is a matrix action giving
+\[
+                 V_x \simeq W_x\otimes_{B_x}L_x .
+\]
+Here the subscript means the factor on the neighbourhood,
+including its nilpotents. The multiplicity module is projective
+over the base there. All group symbols and labelled operators
+act on the first tensor factor as prescribed.
+\end{theorem}
+
+\begin{proof}
+Fix a separating $t$ in the hypothesis. Choose a positive
+radius $\epsilon$ smaller than all nonzero distances between
+the $H_u(t)$ and smaller than all within-slot distances.
+For $z$ sufficiently close to zero, at every residue character
+over $(t,z)$ the roots within each slot can be numbered so
+that
+\[
+                 |s_{ij}-h_{i,j}(t)|<\epsilon .
+\]
+Here is a check uniform across the finite algebra. For any
+coefficient of the difference of the slot characteristic
+polynomial and the prescribed polynomial at $t$, its value
+at $z=0$ on the finite algebra is nilpotent. Thus a power of
+that difference belongs to $(z)$ in the algebra restricted
+to $w=t$. Write this power as a sum of $z_j$ times sections.
+These sections have bounded values on the finite affinoid
+over the closed disc. Hence the coefficient differences
+converge uniformly to zero. At each of the four prescribed
+roots the derivative of the limiting polynomial is nonzero.
+For small coefficient errors each of the four disjoint
+balls contains a root: in the expansion about its centre
+choose a smaller closed radius on which the terms of order
+at least two divided by the linear coefficient have Lipschitz
+constant less than one. The linear coefficient stays of the
+same absolute value, and the constant term divided by it
+has absolute value below this smaller radius. Solving for
+the linear variable by iteration gives a root. This gives
+four distinct roots and proves the assertion. The radius
+allowed for $z$ may depend on $t$.
+
+Enlarge the ground field to $E_t$ at this weight. Take
+any $E_t$-valued $z$ in this smaller ball. Form the image
+$B'$ of $B$ on the finite-dimensional specialization of $V$,
+and split its residue fields by a finite coefficient extension.
+Its local factors act faithfully on their corresponding
+summands, since they are cut out by orthogonal idempotents.
+On a factor with $D_{10}$ nonzero in the residue, the
+separated roots imply infinite projective image. Indeed a
+finite projective image would make the local action scalar
+on an open subgroup, so its four Sen roots would coincide.
+Every sum of the actual roots remains near its own $H_u(t)$
+by the ultrametric inequality. The sums are therefore
+distinct as well. Lemmas~\ref{lem:asmp-abstract-adjoint}
+and~\ref{lem:asmp-local-operator} give tensor group words
+forming a matrix basis over the residue field after scalar
+extension. The group matrices have entries in the finite
+residue field extension of $E$, so the nonzero determinant
+is already nonzero there. The resulting $D$ is a unit on
+the entire Artin factor. Cancelling $D_4D_{10}D$ in all
+three group tests gives the unital matrix action on this
+factor. There is no uniform choice of these group words
+in this step.
+
+Denote the local factor by $B''$. The first diagonal unit
+cuts out a faithful multiplicity module $L$ over $B''$:
+the column units identify the given summand with
+$(B'')^n\otimes_{B''}L$, so an element killing $L$ kills
+the summand. The matrix action is consequently faithful
+as well, by testing its individual entries. The total Sen
+operator equals the image of the sum of the slot matrices.
+Indeed a set of generators of $L$ presents the summand
+as an equivariant quotient of copies of the tensor module,
+and the tensor module is a quotient of the tensor over the
+coefficient field by the balancing relations. The logarithm
+on a tensor is the sum of the slot logarithms. Functoriality
+for these two quotients is exactly the finite-coefficient
+argument of Theorem~\ref{dtj:tensor}, applied to the local
+actions at the present point. It works for the whole
+coefficient module.
+
+It follows that $P(\sum_i S_i)=0$ as a matrix over
+$B''\otimes C$, where the tensor is over the splitting
+coefficient field with the chosen embedding. The four
+simple roots in each residue slot lift uniquely across
+nilpotents by successive corrections using the invertible
+derivative. Each slot splits as the direct sum of their
+eigenlines, since the Lagrange idempotents lift the four
+residue lines and the determinant of a lifted basis is
+a unit. On the tensor line indexed by $u$, the sum of
+the lifted roots differs in the residue by less than
+$\epsilon$ from $H_u(t)$. Every factor of $P$ except
+the one indexed by $u$ is therefore a unit there.
+The lifted sum equals $H_u(t)$ exactly. Varying just one
+index shows that the four differences from the prescribed
+roots in that slot are equal. Their sum is zero by the
+trace hypothesis, so all four vanish in characteristic
+zero. Formula~\eqref{dfd:interpolate} now identifies the
+slot actions with $\Theta_i$ on the actual summand.
+
+On such a factor the cleared mixed tests vanish for every
+list, even when $\Delta$ vanishes, by the polynomial
+matrix identity preceding Lemma~\ref{lem:asmp-group-tests}.
+On any remaining factor $D_{10}$ acts nilpotently, and
+$D_{10}^r$ acts by zero since the dimension of the whole
+specialization of $V$ is $r$. Thus the asserted identity
+holds on the entire fibre. In particular the exponent is
+independent of $z$ and $t$. The argument never uses a bound
+for the nilpotence order on Taylor thickenings of growing
+length.
+
+Each entry of the asserted identity is analytic on the
+original polydisc. At the fixed $t$ it vanishes for all
+$E_t$-valued $z$ near zero. In one variable a first nonzero
+power series coefficient would dominate on a sufficiently
+small punctured disc. Applying this successively to each
+variable gives vanishing of every $z$ coefficient at $t$.
+Each such coefficient vanishes identically by determination
+in $t$. This proves the matrix identities.
+
+At the specified $x$ choose mixed words with $\Delta(x)\ne0$
+by Lemma~\ref{lem:asmp-abstract-adjoint}. The local factors
+of the abstract Artin fibre $B_C\otimes_{A_C}k(y)$ separate
+on a small base polydisc. They have the same residue
+characters as the image on the specialized module: a faithful
+finite module has nonzero localization at every maximal ideal
+(otherwise multiply annihilators of a finite set of generators
+outside that ideal), and its residue quotient there is nonzero
+by Nakayama's lemma. Faithfulness over $C$ follows by flat
+scalar extension, or one can first lift the finite factors
+over a finite splitting extension of $E$ and then extend
+the resulting direct summands to $C$.
+For example lift their idempotents successively through
+$e^2-e=0$ by Newton iteration: the initial error vanishes
+in the fibre algebra and can be made arbitrarily small
+on a smaller polydisc by writing it in the coordinate ideal.
+The inverse of $2e-1$ exists there since its square is
+one plus four times the error. Orthogonality and the sum
+relation follow by lifting one idempotent at a time in
+the complementary algebra. Shrinking once more, the
+element $D_{10}\Delta$ is invertible on the selected
+factor by lifting its fibre inverse and summing the
+geometric series for the error. The basis tests now give
+the asserted matrix action. The same neighbourhood works
+for all the identities, since only this one determinant
+product is inverted. Taking the first diagonal summand
+again proves the formula and gives projectivity over
+the base as a summand of a finite free module.
+\end{proof}
+

@@ -1,0 +1,247 @@
+\section{Solvable preparation with exact completions}
+\label{sp:section}
+
+The constructions in this section preserve a specified finite
+Galois representation while imposing local conditions. The
+auxiliary fields and the moduli points subsequently chosen over
+them are separate objects.
+
+\begin{proposition}
+\label{sp:exact}
+Let $S$ and $T$ be disjoint finite sets of rational primes.
+For $p\in S$ fix a finite Galois extension
+$H_p/\mathbf Q_p$ inside $\overline{\mathbf Q}_p$.
+Let $M/\mathbf Q$ be a finite extension and let
+$\widetilde M$ be its normal closure. There is a finite
+totally real Galois extension $P/\mathbf Q$, with
+solvable Galois group, such that:
+\begin{enumerate}
+\item for every $p\in S$ all completions of $P$ above $p$
+      identify with $H_p$ inside $\overline{\mathbf Q}_p$;
+\item every prime in $T$ splits completely in $P$;
+\item $P\cap\widetilde M=\mathbf Q$.
+\end{enumerate}
+Every prime divisor of $[P:\mathbf Q]$ may be taken to
+divide at least one of the numbers $[H_p:\mathbf Q_p]$.
+Ramification at additional finite primes is allowed.
+\end{proposition}
+
+Build each local extension by cyclic steps of prime degree and
+prescribe complete splitting at auxiliary places throughout.
+Choosing these places to detect the prime-degree quotients of the
+avoidance field ensures disjointness even after taking the normal
+closure.
+
+\begin{proof}
+The cyclic field form of the approximation theorem
+\cite[Theorem~2.3]{SPWang}, with the exceptional case
+specified in its Proposition~2.1, has the following
+consequence. If $k$ is a number field and finitely many
+local cyclic extensions $L_v/k_v$ have degrees either
+one or a fixed prime $a$, with at least one degree $a$,
+there is a cyclic extension $k'/k$ of degree $a$
+having exactly those local extensions. This is the
+prime-degree case of
+\cite[Chapter~X, Theorem~5]{SPArtinTate}.
+The degree is the least common multiple of the
+specified local degrees. The exceptional case
+requires a higher power of two in that least
+common multiple, so it does not occur here,
+including when $a=2$. At a real place the
+trivial extension means that the place remains
+real and splits completely. At a finite place
+the trivial extension likewise prescribes
+complete splitting. These are the only forms
+of this theorem used below.
+
+List the nontrivial cyclic Galois subextensions
+$D/\mathbf Q$ of $\widetilde M/\mathbf Q$ whose
+degrees are prime. There are finitely many.
+For each $D$, the Chebotarev theorem
+\cite[Chapter~VII, Theorem~13.4]{Neukirch}
+gives a rational prime $t_D$, unramified in
+$\widetilde M$, whose Frobenius in $D$ is
+nontrivial. Indeed the surjection from
+$\operatorname{Gal}(\widetilde M/\mathbf Q)$
+to $\operatorname{Gal}(D/\mathbf Q)$ has a
+nonempty conjugacy-stable inverse image of
+the nonidentity elements. The positive
+density assertion allows each $t_D$ to avoid
+$S$, $T$, and the primes chosen previously.
+Put $T'=T\cup\{t_D\}$.
+
+Every group $\operatorname{Gal}(H_p/\mathbf Q_p)$
+is solvable. To check this local fact, the
+wild inertia subgroup is a $p$-group; the
+inertia quotient is cyclic of order prime
+to $p$; and the quotient by inertia is a
+finite residue-field Galois group, hence
+cyclic. The ramification assertions are
+\cite[Chapter~IV, Section~2, Corollaries~1, 3 and~5
+to Proposition~7]{SPLocalFields}.
+A composition series therefore gives a
+tower
+\[
+ \mathbf Q_p=H_{p,0}\subsetneq H_{p,1}
+       \subsetneq\cdots\subsetneq H_{p,n_p}=H_p
+\]
+in which each step is cyclic of prime
+degree. The intermediate fields need
+not be Galois over $\mathbf Q_p$.
+
+Starting from $k=\mathbf Q$, process the
+primes of $S$ one at a time. Suppose the
+current completions of $k$ at a prime
+$p$ identify with $H_{p,j}$. For every
+$v\mid p$, transport
+$H_{p,j+1}/H_{p,j}$ by the chosen
+identification and prescribe it as the
+local cyclic extension of $k_v$.
+Prescribe the trivial extension at
+every place over $S\setminus\{p\}$,
+at every place over $T'$, and at all
+real places of $k$. The preceding
+prime-degree theorem supplies a cyclic
+extension $k'/k$ with exactly these
+local extensions. All its completions
+over $p$ have reached $H_{p,j+1}$;
+the already prepared completions at
+other primes and all the required
+splitting conditions are unchanged.
+The new field is totally real.
+Iterating produces a tower
+\[
+ \mathbf Q=k_0\subset k_1\subset\cdots\subset k_n,
+\]
+each step cyclic of prime degree,
+whose final completions are the
+prescribed $H_p$. If all $H_p$ are
+trivial, the tower can be empty.
+
+Let $P_i$ be the normal closure of
+$k_i/\mathbf Q$. For each embedding
+$\sigma$ of $k_i$, the extension
+$P_{i-1}\sigma(k_i)/P_{i-1}$ is a
+base change of the cyclic prime-degree
+extension
+$\sigma(k_i)/\sigma(k_{i-1})$.
+Its group is therefore trivial or
+cyclic of that prime degree. Since
+$P_i$ is the compositum of these
+extensions,
+\[
+ \operatorname{Gal}(P_i/P_{i-1})
+       \hookrightarrow (\mathbf Z/a_i\mathbf Z)^{b_i}
+\]
+for some $b_i$, where
+$a_i=[k_i:k_{i-1}]$.
+Induction proves that $P=P_n$ is
+solvable over $\mathbf Q$ and that
+no new prime divisor of its degree
+has appeared. Every conjugate of
+$k_n$ is totally real, so their
+compositum $P$ is totally real.
+
+Fix an embedding into
+$\overline{\mathbf Q}_p$.
+The completion of $P$ is the
+compositum of the images of the
+completions of all conjugates of
+$k_n$. Each image is
+$\mathbf Q_p$-isomorphic to $H_p$.
+Because $H_p/\mathbf Q_p$ is
+Galois, these images are the
+same subfield $H_p$ of the
+chosen algebraic closure.
+Their compositum is exactly
+$H_p$, with no further local
+extension. At $t\in T'$ every conjugate
+completion is $\mathbf Q_t$ by
+the local prescription. Their
+compositum has degree one over
+$\mathbf Q_t$, so $t$ splits
+completely in $P$.
+
+The intersection
+$C=P\cap\widetilde M$ is Galois
+over $\mathbf Q$ and has solvable
+Galois group, as a quotient of
+$\operatorname{Gal}(P/\mathbf Q)$.
+If $C\ne\mathbf Q$, this group
+has a nontrivial abelianization:
+otherwise its derived series
+could not terminate in the
+identity. A nontrivial finite
+abelian group has a quotient
+of prime order. Thus $C$
+contains one of the cyclic
+prime-degree fields $D$ in
+the list. But $t_D$ splits
+completely in $P$ and hence
+in $D$, contradicting its
+choice. Therefore
+$P\cap\widetilde M=\mathbf Q$.
+\end{proof}
+
+\begin{corollary}
+\label{sp:relative}
+Let $L/\mathbf Q$ be finite,
+totally real, Galois and solvable.
+Let $M/\mathbf Q$ be finite Galois
+and contain $L$. In
+Proposition~\ref{sp:exact}, suppose
+each $H_p$ contains all the
+completions of $L$ over $p$,
+and choose $P$ disjoint from $M$.
+Then $F=LP$ is totally real,
+Galois and solvable over
+$\mathbf Q$, with
+\[
+ F\cap M=L,\qquad F_w=H_p
+      \quad(w\mid p\in S).
+\]
+Each place of $L$ over $T$
+splits completely in $F/L$.
+If a finite representation of
+$G_L$ factors through
+$\operatorname{Gal}(M/L)$,
+its image on $G_F$ is its
+whole image on $G_L$.
+\end{corollary}
+\begin{proof}
+The compositum of two solvable
+Galois extensions is solvable
+Galois, since its group embeds
+in the product of their groups.
+It is totally real. At $p$
+the compositum of the two
+local fields is $H_p$ by the
+assumed containment. At $t$
+the local extension supplied
+by $P$ is trivial, giving
+the splitting assertion.
+Finally, $PM/M$ and $P/\mathbf Q$
+have isomorphic Galois groups
+by linear disjointness. Since
+$L\subset M$, $LP/L$ has
+the same degree $[P:\mathbf Q]$.
+Thus $LP$ and $M$ are linearly
+disjoint over $L$, and their
+intersection is $L$.
+Equivalently the restriction
+$G_F\to\operatorname{Gal}(M/L)$
+is surjective, which proves
+the image statement.
+\end{proof}
+
+If an initial field $J$ is not
+Galois over $\mathbf Q$, apply
+this corollary with its normal
+closure $L$, provided that
+closure is solvable and totally
+real. The intersection obtained
+is $L$. Preservation of an image
+in passing from $J$ to $L$
+requires a separate argument;
+the corollary preserves the
+image already present over $L$.

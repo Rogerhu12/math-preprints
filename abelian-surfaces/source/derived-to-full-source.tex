@@ -1,0 +1,888 @@
+\section{A classical source from the spherical operators of the derived group}
+\label{dfs:section}
+
+Let $F$ be totally real of degree $d$. Put
+$G=\Res_{F/\Q}\GSp_4$, let $G^*$ be the inverse image of the diagonal
+$\mathbf G_m$ under the multiplier $\nu$, and put
+$G^{\rm der}=\Res_{F/\Q}\Sp_4$. Use the positive connected Siegel
+domain and the right action on the finite adelic variable. Write
+$\A_{F,f}$ for the finite adeles of $F$. For $z\in\A_{F,f}^\times$
+set
+\[
+ \omega_f(z)=\prod_{v<\infty}|z_v|_v^2,\qquad
+ \alpha_2(z)=N_{F\otimes\Q_2/\Q_2}(z_2)^2,\qquad
+ \Omega(z)=\alpha_2(z)\omega_f(z).
+\]
+The product formula gives $\Omega|_{F^\times}=1$. On the ordinary
+primary of Section~\ref{oc:section} the character is $\Omega$.
+Removing the algebraic factor $(1,1;2)$ removes $\alpha_2$ and
+leaves $\omega_f$ on the smooth classical action. Throughout this
+section the classical coefficient is the parallel $(1,1;-2)$
+bundle with its original linearization.
+
+\begin{lemma}\label{dfs:central-orbit}
+Fix a neat finite level and a finite list of its hyperspecial
+odd factors to retain. There is a refinement, preserving those
+factors, with the following property. Let $X$ be a smooth proper
+toroidal compactification at the refined level, with compatible
+fans on the marked common-similitude charts. Each geometric
+connected component is identified with its matched common chart.
+For the action of the finite adelic center on its component label,
+every stabilizing element is, modulo $F^\times$ and the scalar
+level, a product of finitely many single-place scalar signs
+$-I$. These signs belong to $G^*(\A_f)$.
+\end{lemma}
+
+\begin{proof}
+Apply Lemma~\ref{mct:square-tower}, which gives a tame refinement
+and square dyadic levels at which the comparison of the two
+connected quotients has degree one. Further tame shrinkings used
+below can first be prescribed and then subjected to that lemma.
+Here is a simultaneous choice. The group
+\[
+ V=\{a\in F_+^\times:\operatorname{ord}_v(a)\in2\Z\
+                  \text{ for all finite }v\}/F^{\times2}
+\]
+is finite. Sending $(a)=\mathfrak a^2$ to the ideal class of
+$\mathfrak a$ gives a map to $\mathrm{Cl}(F)[2]$. In its kernel
+$a$ differs from a square by a totally positive unit, and units
+modulo squares form a finite group. For each nonidentity class
+choose a representative and a distinct odd place $r$ away from
+the prescribed places and its support where $F(\sqrt a)/F$
+is unramified and nonsplit. Such places exist by the Chebotarev
+density theorem applied to the nonidentity element of this
+quadratic extension. At each chosen $r$ impose a sufficiently
+small compact open whose multiplier is in the square units.
+Apply Lemma~\ref{mct:square-tower} retaining all the original
+protected places. The new tame group still satisfies each imposed
+multiplier condition.
+
+Choose a finite set $J$ of odd places containing all detection
+places, every nonhyperspecial tame place after the last
+refinement, and the supports of all coupled tame conditions.
+It can omit the protected hyperspecial places. In particular
+the resulting tame group factors as $K_J^2$ times the product
+of the full hyperspecial groups outside $J$ and two. In the
+finite product over $J$ let $U_J I$ be its actual scalar subgroup
+and choose a sufficiently small product $D_J$ of derived compact
+opens inside $K_J^2$. Replace $K_J^2$ by $(U_J I)D_J$.
+This subgroup is open in this finite product: if $h$ is
+sufficiently close to one, then $\nu(h)$ has a square root $u$
+sufficiently close to one at each of the finitely many places,
+so $u\in U_J$ and $u^{-1}h\in D_J$. Here squaring admits a
+continuous inverse on a sufficiently small principal unit group
+at each odd place. The multiplier image of the replacement is
+$U_J^2$, and its scalar intersection remains the old one.
+The multiplier image only shrinks, so the square equality of
+Lemma~\ref{mct:square-tower} persists, with any of its dyadic
+levels $(U_2 I)D_2$. Both $U_J$ and $U_2$ may have conditions
+coupling places in their respective finite sets. Put
+$J_{\rm exc}=J\cup\{v:v\mid2\}$ and $U_{\rm exc}=U_J\times U_2$.
+The multiplier image at $J_{\rm exc}$ is exactly
+$U_{\rm exc}^2$. Outside $J_{\rm exc}$ keep the entire
+hyperspecial factor, whose central units and multiplier image
+are both $\mathcal O_{F_v}^{\times}$.
+The specified square equality also persists on Hecke
+intermediate levels by centrality. Proposition~\ref{mct:branches}
+and Proposition~\ref{mct:marked-transport} identify the matched
+connected components and their proper compactifications. For the
+latter statement their finite map is birational with normal target
+and uses the same fan on the matched components.
+
+The component labels are
+$C=F_+^\times\backslash\A_{F,f}^\times/\nu(K)$ by
+\cite[Lemma~3.2.2]{BCGP21}. A central $z$ acts by its square
+on these labels, so a stabilizing $z$ has $z^2=a\nu(k)$ with
+$a\in F_+^\times$, $k\in K$. The valuations of $a$ are even,
+and $a$ is a local square at every chosen $r$. The construction
+of $V$ gives $a=e^2$ with $e\in F^\times$.
+The sign of $e$ at a real embedding places no condition on the
+rational scalar $eI$, whose multiplier is $e^2$. The idele
+$t=z/e$ consists of units. At the exceptional places
+$t_{\rm exc}^2\in U_{\rm exc}^2$ forces
+$t_{\rm exc}=u(\epsilon_v)_v$, with $u\in U_{\rm exc}$ and
+each $\epsilon_v\in\{1,-1\}$. At the remaining places the scalar
+level already contains $t_v$. This proves the assertion.
+\end{proof}
+
+For an abelian surface $D/F$ write $r_\ell=H^1_{\acute et}
+(D_{\overline F},\overline{\Q}_\ell)$ with geometric Frobenius.
+At a good place $v\nmid\ell$, the eigenvalues of
+$q_v^{-1/2}r_\ell(\operatorname{Frob}_v)$ define a semisimple
+conjugacy class $s_{D,v}$ in $\Sp_4(\mathbf C)$ after fixing a
+coefficient comparison and the positive square root of $q_v$.
+Indeed a polarization gives multiplier $q_v$ before this scaling.
+Conjugacy in the symplectic group is determined by the eigenvalue
+multiset for such a semisimple element: eigenspaces with inverse
+eigenvalues pair perfectly and the spaces for $1$ and $-1$ carry
+nondegenerate alternating forms. Write
+$p:\Sp_4(\mathbf C)\to\mathrm{SO}_5(\mathbf C)$ for the central
+isogeny. The normalized spherical character of
+$\Sp_4(F_v)$ corresponding to $p(s_{D,v})$ is called the
+derived spherical character at $v$ below.
+
+\begin{proposition}\label{dfs:proper-lift}
+At a level of Lemma~\ref{dfs:central-orbit}, fix a matched geometric
+component. Suppose that its canonical or subcanonical coherent
+cohomology in some degree contains a nonzero class on which the
+single-place signs of the lemma act trivially. Suppose that it is
+in the simultaneous primary for the derived spherical character of
+$D$ at every place outside one finite set containing the bad and
+dyadic places. Here the operators are the genuine derived-group
+pull--trace correspondences on this marked component. Then there
+is an automorphic isobaric sum $\Pi$ on $\GL_4(\A_F)$ whose
+unitarily normalized Satake multiset at every place outside a
+finite set equals the eigenvalue multiset of $\eta_v s_{D,v}$
+for some $\eta_v\in\{1,-1\}$.
+\end{proposition}
+
+\begin{proof}
+Let $R(z)$ be the original smooth central action on cohomology of
+the full variety. At a rational scalar $eI$ the finite right action
+equals the fiber action of the rational scalar, since $eI$ fixes
+the symmetric domain. The parallel central weight $-2$ gives
+$R(e)=N_{F/\Q}(e)^{-2}=\omega_f(e)$, also for the subcanonical
+bundle since the boundary ideal has the natural action. This is
+the coefficient-line calculation of
+Corollary~\ref{cor:full-similitude-proper-spin}.
+Put $U=Z(\A_f)\cap K$. Work at a level in the kernel of any
+specified additional finite coefficient labels. The normalized
+operators $B(z)=\omega_f(z)^{-1}R(z)$ factor through the finite
+group $H=\A_{F,f}^\times/(F^\times U)$, a quotient of a ray
+class group. The center carries matched components to matched
+components, with their level and coefficient identifications.
+
+Write $c$ for the component of the given class $x$. For each
+component $hc$ in its $H$-orbit assign the transport $B(h)x$,
+with $hc$ denoting the component of the transported class.
+If $h'c=hc$, Lemma~\ref{dfs:central-orbit} shows that the
+difference $h^{-1}h'$ acts trivially on $x$: the normalized
+action of the rational and level scalars is trivial, and
+$\omega_f$ is one on every scalar sign. The assignment is
+well defined. Give every other component the zero class. The
+result is an element of the direct sum of the component
+cohomologies of $X$, hence a global class, fixed by all $B(h)$
+and nonzero at $c$. All these statements may be made over
+$\mathbf C_2$. Coherent cohomology on the proper variety
+commutes with extension of the coefficient field, and the finite
+dimensional space with its finite correspondence actions may
+equivalently be transported to $\mathbf C$ by a field
+isomorphism. The Hecke correspondences and the parallel
+coefficient are the ones in the canonical algebraic models.
+
+At a good place put $K_v=\GSp_4(\mathcal O_{F_v})$ and
+$K_v^d=\Sp_4(\mathcal O_{F_v})$. For a diagonal Cartan element
+$t$ in the derived group, the sets of right cosets in
+$K_v^dtK_v^d$ and $K_vtK_v$ have the same representatives.
+Indeed $K_v=K_v^d s(\mathcal O_{F_v}^\times)$, where
+$s(u)=\operatorname{diag}(u,u,1,1)$ in the symplectic basis in
+which the first plane pairs with the second. The elements $s(u)$
+commute with $t$, so the coset quotient by
+$K_v\cap tK_vt^{-1}$ is represented by the corresponding
+quotient in $K_v^d$. Conversely any double coset of multiplier
+valuation zero has a Cartan representative of multiplier one,
+by absorbing its unit multiplier into $K_v$. Multiplication of
+the indicated sums over derived representatives agrees with
+the full spherical convolution, with the volumes of the
+respective compact groups normalized to one. The unipotent
+radical used in the Satake transform is the same in both groups.
+Under restriction of the Satake character this gives the map
+on dual groups in \cite[Lemma~5.1.1 and (5.1.3)]{GeeTaibi19}.
+These operators preserve each component and commute with all
+$B(h)$. The extended class therefore retains its simultaneous
+derived primary. Unitarization by $|\nu|_f^{-1}$ acts trivially
+on these derived representatives.
+
+In the finite dimensional cohomology take the full subspace
+with this generalized derived character and the indicated exact
+central character. It is nonzero by the construction and stable
+under the full commuting good spherical algebra. Its image algebra
+is finite dimensional, so over algebraically closed coefficients
+it has a common eigenvector (take a nonzero simple submodule).
+The eigenvector need not have the support of $x$. The full smooth
+center on it is $\omega_f$. The twist by $|\nu|_f^{-1}$ kills that
+center, and Corollary~\ref{cor:full-similitude-proper-spin} gives
+an isobaric sum of degree four with the resulting unitary
+normalization of the good spin parameters. At each such place
+the semisimple dual parameter has multiplier one and projects
+to $p(s_{D,v})$ up to conjugacy. Lift a conjugating element of
+$\mathrm{SO}_5(\mathbf C)$ through $p$. The kernel of $p$ is
+$\{I,-I\}$, giving the asserted sign. This step makes no
+global choice of the signs.
+\end{proof}
+
+\begin{theorem}\label{dfs:remove-signs}
+Let $D/F$ be an abelian surface with $\End_F^0(D)=\Q$.
+Suppose there is an automorphic isobaric sum
+$\Pi$ on $\GL_4(\A_F)$ with the following property. At every
+place outside one finite set its Satake parameters, in unitary
+normalization, are the eigenvalues of $\eta_v s_{D,v}$ for
+some $\eta_v\in\{1,-1\}$. Then a single quadratic or trivial
+Hecke character $\chi$ of $F$ makes
+$\Pi\otimes(\chi^{-1}\circ\det)$ match $D$ in
+\eqref{ws:matching-D}. In particular $D$ has a fixed holomorphic
+cuspidal source of parallel weight $(2,2)$ realizing $r_\ell$
+at every coefficient prime, in the normalization of
+Theorem~\ref{ws:native-return}.
+\end{theorem}
+
+\begin{proof}
+The eigenvalues of every cuspidal constituent at a good place
+have absolute value one. Its central character is therefore
+unitary: its absolute value is trivial on the compact norm-one
+idele class group, and evaluation on a good uniformizer forces
+the remaining real norm exponent to vanish. Each constituent is
+thus unitary. The polarized multiset of $s_{D,v}$ is invariant
+under inversion, as is its product with $\eta_v$. Hence $\Pi$
+is self-dual by strong multiplicity one for unitary isobaric sums
+\cite[Proposition~2.1]{WSRamakrishnan}.
+
+Write $\Pi=\boxplus_i m_i\Pi_i$ with distinct unitary cuspidal
+$\Pi_i$. The products of any two good eigenvalues are unchanged
+by the common sign. Thus the partial Euler products of
+$\Pi\times\Pi^\vee$ and $\bigwedge^2\Pi$ agree respectively
+with those of $H^1(D)^{\otimes2}(1)$ and $H^2(D)(1)$.
+At this point only their good factors are used. Both geometric
+partial products have simple poles at one. Indeed
+\cite[Theorem~1.4(iv)]{WSLiZhang} applies to the abelian
+surface over the totally real field and its square. The
+rational divisor ranks are one and three: for a polarization
+over $F$ the corresponding Rosati-fixed spaces are $\Q$ and
+the symmetric matrices in $M_2(\Q)$, as verified by the
+divisor descent argument in Lemma~\ref{ws:totally-real-source}.
+The exterior-square decomposition for $H^1(D^2)$ has two
+copies of $H^2(D)$ and one of $H^1(D)^{\otimes2}$, giving the
+second pole order $3-2=1$. Enlarging the finite set of removed
+good factors does not change these orders. The
+Rankin--Selberg pole and nonvanishing theorem
+\cite[Theorem~1.1 and (2.2a)--(2.2b)]{WSRamakrishnan}
+now gives $\sum_i m_i^2=1$. Thus $\Pi$ is cuspidal. Its
+untwisted exterior-square pole makes it of symplectic type
+with unitary multiplier one. By
+\cite[Theorem~2.9.3]{BCGP21} and
+\cite[Proposition~6.1.7 and Theorem~7.4.1]{GeeTaibi19},
+with the classification inputs of the packet discussion in
+Theorem~\ref{ws:holomorphic}, the simple packet has local
+parameters $(\operatorname{rec}(\Pi_w),1)$ at all places.
+In particular $\phi_w=\operatorname{rec}(\Pi_w)$ at a real
+place preserves a nondegenerate alternating form.
+
+To determine $\phi_w$ at each real place, use the completed
+\emph{exterior-square} function. By
+\cite[Theorem~5.3.1]{DFSExteriorKim}, $\Pi$ has an exterior-square
+transfer $\Sigma$ to $\GL_6(\A_F)$ which is an isobaric sum of
+unitary cusp forms. Its local parameter agrees with the exterior
+square at every real place and at every good finite place.
+The local identification is asserted except possibly at finite
+places $v$ above two or three at which $\Pi_v$ is supercuspidal.
+Include those places in the removed set. The good
+eigenvalue multisets give $\Sigma^\vee\simeq\Sigma$ by strong
+multiplicity one. Theorem~9.3.1 of \cite{BCGP21} gives the
+meromorphic continuation and completed functional equation for
+$H^2(D)$, including the factors at bad places. Apply the
+Tate twist $(1)$, so that the functional equation has symmetry
+about $1/2$. At a real place the normalized Weil representation
+of $H^1(D)$ is $I(1)^{\oplus2}$, with
+$I(m)=\Ind_{W_{\mathbf C}}^{W_{\mathbf R}}(z/|z|)^m$.
+The Hodge decomposition has two pairs of types $(1,0),(0,1)$
+interchanged by conjugation. The normalized exterior square
+therefore has real parameter
+\[
+ 3\cdot 1\ \oplus\ \mathrm{sgn}\ \oplus\ I(2).
+\]
+Indeed $\det I(1)=1$ and
+$I(1)\otimes I(1)=1\oplus\mathrm{sgn}\oplus I(2)$,
+as seen by restriction to $\mathbf C^\times$ and the action
+of the lift of conjugation. Writing each complex gamma factor
+as two real gamma factors, the shifts of the resulting six
+$\Gamma_{\mathbf R}$ factors are $0,0,0,1,1,2$ at every
+real place.
+
+The quotient of the two completed functions is of the form
+\[
+ c b^s\,
+ \frac{G_{\Sigma}(s)}
+ {[\Gamma_{\mathbf R}(s)^3\Gamma_{\mathbf R}(s+1)^2
+                       \Gamma_{\mathbf R}(s+2)]^d}
+ \prod_p R_p(p^{-s}),\qquad
+ R_p(X)=\prod_{v\mid p}R_v(X^{f_v}).
+\]
+Here $c\ne0$, $b>0$, $q_v=p^{f_v}$, the local rational factors
+satisfy $R_v(0)=1$, and only finitely many rational primes occur.
+The factors in this expression are holomorphic and nonzero
+on $\Re s\ge1/2$. For the geometric finite factors this follows
+from purity in \cite[Proposition~2.8.1]{BCGP21}: after
+normalization, the Frobenius eigenvalues on inertia invariants
+in the monodromy kernel have absolute value at most one.
+The same conclusion applies to the normalized second cohomology,
+since it is the exterior square of the first. Indeed in the
+Weil--$\mathrm{SL}_2$ description of the pure parameter,
+normalization makes the Weil part bounded, a property preserved
+by the exterior square. For the transfer, each unitary cuspidal
+constituent of degree at least two satisfies the bound
+$|\Re t|<1/2$ for the exponents at every place by
+\cite[Proposition~3.3]{DFSMuellerSpeh}. The exponent of a
+unitary character has real part zero. A finite tempered factor
+has Euler eigenvalues of absolute value at most one, and the
+real tempered gamma shifts have nonnegative real parts. These
+bounds put the poles of all the individual standard factors
+strictly to the left of $1/2$. Reflection in the two self-dual
+functional equations now gives a quotient without zeros or
+poles anywhere.
+
+If a reduced $R_p$ is nonconstant, a nonzero finite zero or pole
+has an infinite arithmetic progression of inverse images under
+$p^{-s}$. A progression arising from a different rational prime
+meets this progression at most once, by the irrationality of the
+ratio of their logarithms. The gamma factors have zeros or poles
+on only finitely many horizontal lines. Neither these lines nor
+the finitely many other progressions can cancel all the chosen
+points. Thus every $R_p=1$. It follows that the two products
+of real gamma factors have exactly the same poles with orders.
+In the numerator write every factor as $\Gamma_{\mathbf R}(s+x)$.
+Its first pole is at $-x$ and no other factor in the numerator
+has a zero. Hence $x$ is a nonnegative integer. Write $M(k)$
+for the common pole order at $s=-k$, taking $M(k)=0$ for $k<0$.
+The number of factors starting at $k$ equals $M(k)-M(k-2)$.
+It follows that no shift exceeds two and the total number of
+shifts equal to two is precisely $d$.
+
+Each $\phi_w$ is a sum of irreducible representations of
+$W_{\mathbf R}$ of the forms $I(m)|\cdot|^t$ for $m\ge1$ and
+$\mathrm{sgn}^{\delta}|\cdot|^t$ for $\delta=0,1$.
+The preceding local exponent bound also applies to $\Pi$.
+If a two-dimensional constituent occurs, its determinant
+$\mathrm{sgn}^{m+1}|\cdot|^{2t}$ occurs in $\bigwedge^2\phi_w$.
+Its real gamma shift is an integer, forcing $2t$ to be
+an integer. Since $|\Re t|<1/2$, this gives $t=0$.
+If there are two such constituents $I(m),I(n)$, their tensor
+product contains $I(m+n)$: the characters of angular exponents
+$m+n$ and $-m-n$ are interchanged by conjugation and span it.
+Its gamma shifts are $(m+n)/2$ and $(m+n)/2+1$.
+The latter is at most two, so $m=n=1$, contributing one shift
+equal to two. If there is one two-dimensional constituent and
+two characters, $I(m)$ is self-dual and pairs with neither
+character. The alternating form on $\phi_w$ is nondegenerate
+on $I(m)$, so its determinant is trivial and $m$ is odd.
+Pairing it in the exterior square with either character gives
+a shift $m/2+t_j$. Its real part cannot be an integer for
+$|\Re t_j|<1/2$, excluding this case. Finally, for four
+real characters the exponents $t_i+t_j$ for $i\ne j$ are
+integers, since their real gamma shifts differ from them by
+zero or one. Their real parts lie strictly between $-1$ and $1$.
+Consequently all these sums vanish and all four $t_i$ vanish.
+Such a place contributes only shifts zero or one. The global
+count of $d$ shifts equal to two now forces
+$\phi_w=I(1)\oplus I(1)$ at every real place.
+
+The simple symplectic packet has trivial component group and
+epsilon character by \cite[Remark~6.1.8(a)]{GeeTaibi19}.
+With multiplier one the real parameter just found is the
+parameter of the weight $(2,2)$ holomorphic limit as identified
+in \cite[\S2.6]{BCGP21}: on $I(1)^{\oplus2}$ its invariant
+alternating form is unique up to a change of basis on the
+multiplicity space, as verified in Theorem~\ref{ws:holomorphic}.
+Choose that real member everywhere and spherical members at the
+unramified finite places. The multiplicity formula gives a
+discrete automorphic $\pi^u$ with these choices. Its tempered
+real component gives cuspidality by \cite[Theorem~4.3]{WSWallach}
+as in \cite[Theorem~2.9.3]{BCGP21}. For
+$\pi^M=\pi^u\otimes|\nu|$ the central character is $|\cdot|^2$,
+the global parameter is simple generic, and each real parameter
+has $w=-2,m_1=1,m_2=0$ in Mok's notation, with the required
+parity. Thus \cite[Theorem~4.14]{Mok14arXiv} gives a
+semisimple two-adic spin representation $R$. As in the proof
+of Theorem~\ref{ws:native-return}, its good eigenvalues are
+$q_v^{1/2}$ times the unitary eigenvalues of $\Pi_v$. They
+therefore equal the eigenvalues of $r_2(\operatorname{Frob}_v)$
+up to the single sign $\eta_v$ at that place.
+
+The tensor constructions on $R$ and $r_2$ are semisimple.
+Indeed $R$ is semisimple by Mok's theorem and $r_2$ is
+semisimple by \cite[Satz~3]{Faltings83}. For either
+representation the connected unipotent radical of the Zariski
+closure of its image fixes a nonzero vector on each irreducible
+constituent. Since it is normal, it fixes the whole constituent
+and therefore acts trivially on the faithful direct sum. The
+identity component of this closure is reductive. Its algebraic
+representations are completely reducible in characteristic zero,
+and averaging a projection over the finite component group gives
+complete reducibility for the full closure. At good places the
+eigenvalues in the endomorphism representation are the pairwise
+ratios of the four eigenvalues. The signs cancel, so Chebotarev
+and semisimple character comparison give
+$\operatorname{End}(R)\simeq\operatorname{End}(r_2)$ as Galois
+representations. By \cite[Satz~4]{Faltings83} the invariant space
+on the right has dimension one, since $\End_F^0(D)=\Q$.
+A semisimple representation over the algebraic closure has
+endomorphism dimension equal to the sum of the squares of its
+irreducible multiplicities. Thus $R$ is absolutely irreducible.
+Equality of good
+exterior-square polynomials now gives
+$\bigwedge^2 R\simeq\bigwedge^2 r_2$ by Chebotarev and
+semisimple character comparison. Write $\delta=\epsilon_2^{-1}$
+for the polarization multiplier. The polarization line
+$\delta\hookrightarrow\bigwedge^2r_2$ supplies
+$\delta\hookrightarrow\bigwedge^2R$. Contraction gives a
+nonzero equivariant map $R^\vee\otimes\delta\to R$, which is
+an isomorphism by irreducibility. The inverse alternating
+bivector gives a symplectic similitude structure on $R$ of
+multiplier $\delta$.
+
+For either four-dimensional representation the quotient of
+$\bigwedge^2\otimes\delta^{-1}$ by its polarization line is the
+standard orthogonal five-dimensional representation of
+$\mathrm{PGSp}_4\simeq\mathrm{SO}_5$ by \cite[(5.1.3)]{GeeTaibi19}.
+The resulting semisimple five-dimensional representations are
+isomorphic. To choose an orthogonal intertwiner, take any
+invertible intertwiner $T$ between them, and let $\dagger$ denote
+the adjoint for their two invariant forms. Then $C=T^\dagger T$
+is invertible, self-adjoint and commutes with the first group
+action. Over the algebraic closure take the truncated square-root
+series at each nonzero eigenvalue of $C$, to order the size of its
+largest Jordan block there. Polynomial Chinese remaindering gives
+a single polynomial $P$ with $P(C)^2=C$. Now $TP(C)^{-1}$ is an
+orthogonal intertwiner. In orthonormal bases multiply it by $-I$
+if necessary to give determinant one. Lift it through
+$\mathrm{Sp}_4\to\mathrm{SO}_5$ over the algebraic closure.
+In the resulting symplectic bases the two four-dimensional
+representations differ by a central scalar $\chi(g)$ at every
+$g$. This is a continuous character by the representation
+identities, and equality of their multipliers gives $\chi^2=1$.
+
+By global reciprocity the same $\chi$ is a quadratic or trivial
+Hecke character. At common good places, twisting $\Pi$ by
+$\chi^{-1}\circ\det$ removes the scalar relating its attached
+representation to $r_2$. Even at a place where the Satake
+multiset is unchanged by a sign, the resulting multiset is
+exactly that of $s_{D,v}$. The twist satisfies
+\eqref{ws:matching-D}. Apply Theorem~\ref{ws:native-return}
+with base and top field both equal to $F$ and with surface $D$.
+The identity extension is solvable and the endomorphism
+hypothesis is precisely the one assumed here. This yields
+a single holomorphic cuspidal source and the comparison for
+every coefficient prime.
+\end{proof}
+
+\begin{corollary}\label{dfs:ordinary-seed}
+Let $D_0/F$ be the geometric ordinary seed of
+Proposition~\ref{gd:geometric-seed}. If the proper class of
+Proposition~\ref{dfs:proper-lift} exists for $D_0$ on a
+matched component, then $D_0/F$ has a fixed holomorphic
+weight $(2,2)$ source at every coefficient prime.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{gd:geometric-seed} gives geometric endomorphism
+algebra $\Q$, hence also $\End_F^0(D_0)=\Q$.
+Proposition~\ref{dfs:proper-lift} supplies the isobaric sum.
+Theorem~\ref{dfs:remove-signs} applies.
+\end{proof}
+
+The input in Corollary~\ref{dfs:ordinary-seed} is a finite-level
+class in the cohomology of the proper algebraic coefficient, with
+all the indicated derived spherical operators and finite signs.
+A further prescribed old-level vector or a prescribed local
+refinement requires the corresponding local verification after
+the global twist.
+
+\begin{corollary}\label{dfs:dense-proper}
+Assume $\End_F^0(D)=\Q$. In the proper-cohomology hypothesis of
+Proposition~\ref{dfs:proper-lift}, it suffices to impose the derived
+spherical character on a set $\mathcal U$ of good places whose
+Frobenius conjugacy classes still meet every conjugacy class in
+every finite quotient of $G_F$ after any finite set is deleted.
+In particular one may take all but finitely many good places of
+absolute residue degree one. The conclusions of
+Theorem~\ref{dfs:remove-signs} hold.
+\end{corollary}
+
+\begin{proof}
+Extend the marked class by the central action as in
+Proposition~\ref{dfs:proper-lift}. Use only the derived operators
+at $\mathcal U$ in forming the simultaneous primary there, and
+take a common eigenvector for the full good spherical algebra on
+this nonzero finite-dimensional stable space. The unitary spin
+parameters of the resulting character equal $\eta_v s_{D,v}$ at
+$v\in\mathcal U$ away from a finite set. The argument also uses the
+archimedean infinitesimal characters of the specific algebraic
+coefficient in which this character occurred.
+
+The center-invariant descent in
+Corollary~\ref{cor:full-similitude-proper-spin} gives the
+adjoint coefficient. At each real place its two derived weight
+coordinates are $(1,1)$. For the canonical extension, the
+relative Lie algebra complex of \cite[Theorem~5.7]{SuCoherent}
+uses the holomorphic parabolic pair $(\mathfrak p,K_\infty)$
+and the coefficient $V$. One can keep the infinitesimal
+character in taking the automorphic data in
+Proposition~\ref{prop:proper-coherent-spin-system}. Indeed the
+relative cohomology of automorphic forms $\mathcal A$ with this
+coefficient computes
+\[
+ \operatorname{Ext}^j_{(\mathfrak g,K_\infty)}
+ \bigl(U(\mathfrak g)\otimes_{U(\mathfrak p)} V^\vee,\mathcal A\bigr).
+\]
+Relative Hom adjunction and the relative standard resolution give
+this identity: induction is exact by the
+Poincar\'e--Birkhoff--Witt theorem and carries relative projectives
+to relative projectives. The generalized Verma module on the left
+has its scalar Harish--Chandra character. Central actions from
+the two entries agree on Ext, so only the corresponding primary
+of $\mathcal A$ contributes. This works one factor at a time at
+the product of the real places. With the vector bundle convention
+in \cite[Remark~5.3.1 of the author's version]{DFSPilloni}, the
+two derived coordinates of this character for the coefficient
+$(k+r,r)$ are $(1-k-r,2-r)$, up to the Weyl group.
+For a direct weight computation, the dual of the Levi highest
+weight $(k+r,r)$ has highest weight $(-r,-k-r)$; adding the
+half-sum $(2,1)$ of the positive roots gives the same pair
+up to permutation. Here $(k,r)=(0,1)$ gives $(0,1)$. For a subcanonical
+coefficient use Serre duality as in
+Proposition~\ref{prop:proper-coherent-spin-system}. At a real
+factor the logarithmic top line has derived weight $(3,3)$,
+since the holomorphic cotangent there is the symmetric square
+of the rank-two Hodge bundle. Thus the dual canonical
+coefficient has derived weight $(2,2)$ and infinitesimal
+coordinates $(-1,0)$, in the same signed permutation orbit.
+Taking the contragredient preserves that orbit. The normalized
+central coordinate is zero in either case.
+
+For clarity, the isobaric sum can be chosen with the image of
+this same infinitesimal character at each real place. In
+the finite list of Eisenstein Laurent expansions used in the proof
+of Proposition~\ref{prop:proper-coherent-spin-system}, project
+also to the fixed generalized infinitesimal character.
+At the inducing parameter the diagonal entries on the finite
+Laurent coefficient filtration for a central element are its
+ordinary infinitesimal eigenvalue. This follows by expanding
+the scalar identity for the induced family before extracting the
+Laurent coefficients, just as for a good Hecke operator in that
+proof. The joint finite-Hecke and infinitesimal primary can
+therefore come only from an entry with both sets of scalar
+values. For a proper parabolic its normalized induction takes
+the inducing infinitesimal character to the same Cartan element
+modulo the larger Weyl group. Restriction of the spin
+representation to the dual Levi then gives exactly the
+infinitesimal characters of the displayed isobaric blocks in
+that proposition, including their inducing twists. For the full
+parabolic use \cite[Definition~4.1.2 and (7.4.3)]{GeeTaibi19}:
+the summand with the given finite parameter has infinitesimal
+character $\nu(\psi)$, with the embedding on dual Lie algebras.
+The blocks of $\sigma[e]$ carry the shifts
+$(e-1)/2,(e-3)/2,\ldots,-(e-1)/2$ appearing there.
+Consequently the resulting $\GL_4$ isobaric sum $\Pi$ has, at
+every real place, the spin image of $(0,1)$ with zero central
+coordinate. For coordinates $(a,b)$ the four weights of spin
+on $\operatorname{Lie}(\widehat{T})$ are
+$(\pm a\pm b)/2$ at zero central coordinate. Its multiset is
+therefore $\{-1/2,-1/2,1/2,1/2\}$.
+
+At a good place in $\mathcal U$ every eigenvalue of every cuspidal
+block of $\Pi$ has absolute value one. The compact norm-one
+idele class argument in Theorem~\ref{dfs:remove-signs} makes
+each block unitary. At a real place a one-dimensional Weil
+constituent $\mathrm{sgn}^{\epsilon}|\cdot|^t$ has infinitesimal
+exponent $t$. It cannot supply $-1/2$ or $1/2$, since
+$|\Re t|<1/2$ by \cite[Proposition~3.3]{DFSMuellerSpeh} for
+a unitary cuspidal block of degree at least two, and $\Re t=0$
+for a unitary degree-one block. The two exponents of
+$I(m)|\cdot|^t$ are $t-m/2,t+m/2$ for $m\ge1$; both belong to
+the above multiset exactly when $m=1,t=0$. Each block thus has
+even degree, and the real parameter of the whole sum is
+$I(1)^{\oplus2}$ at every place.
+
+In the case of two degree-two blocks, each is a Hilbert cuspidal
+representation of parallel weight two, with trivial central
+character at every real place. By \cite[pp.~241--242, (1)]{Skinner09}
+each has a semisimple two-adic representation whose good
+geometric Frobenius roots are $q_v^{1/2}$ times its unitary
+parameters. Form their direct sum $R$. On $\mathcal U$ outside a
+finite set its four roots agree with those of $r_2$ up to a common
+sign. Thus the traces of $\operatorname{End}(R)$ and
+$\operatorname{End}(r_2)$ agree on a dense union of Frobenius
+conjugacy classes, and by continuity they agree on $G_F$.
+The semisimplicity argument in Theorem~\ref{dfs:remove-signs}
+and Faltings give
+$\dim\operatorname{End}_{G_F}(R)=1$.
+The independent projections onto the two nonzero summands
+contradict this equality, even if those summands are isomorphic.
+
+A single cuspidal $\GL_4$ block can occur only from the full
+parabolic: each proper Levi gives the displayed split sums of
+degrees below four. The full-parabolic packet is now simple
+generic and symplectic with multiplier one by
+\cite[Remark~6.1.8 and Proposition~6.1.9]{GeeTaibi19}. Its local
+real parameters are the ones just determined. The packet choice,
+cuspidality and application of Mok in
+Theorem~\ref{dfs:remove-signs} now give a semisimple spin
+representation $R$ on the original field. Apply the same
+endomorphism and exterior-square comparisons from that proof.
+They use only equality of semisimple Galois characters on a
+dense union of conjugacy classes, which $\mathcal U$ supplies.
+This gives $R\simeq r_2\otimes\chi$ with $\chi^2=1$.
+The attached representation agrees with the normalized full
+Satake multiset at every common good place. Hence the single
+twist now gives \eqref{ws:matching-D} outside a finite set of
+\emph{all} places of $F$, and Theorem~\ref{ws:native-return}
+gives the assertion.
+
+Finally the places of $F$ of absolute residue degree greater
+than one have Dirichlet density zero: their Dirichlet sum for
+real $s>1$ is bounded by $d\sum_p p^{-2s}$. Each conjugacy
+class in a finite Galois quotient has positive density by
+Chebotarev. This proves the stated instance of the density
+hypothesis.
+\end{proof}
+
+\begin{lemma}\label{dfs:geometric-signs}
+Let $r=\bigoplus_i r_i$ and $R$ be continuous semisimple
+$\overline{\Q}_\ell$-representations of $G_F$ of the same dimension.
+Suppose the $r_i$ remain absolutely irreducible and pairwise
+nonisomorphic on every open subgroup. If on a dense union of
+conjugacy classes the characteristic polynomial of $R(g)$ is
+that of either $r(g)$ or $-r(g)$, then $R\simeq r\otimes\chi$
+for one continuous character $\chi:G_F\to\{1,-1\}$.
+\end{lemma}
+
+\begin{proof}
+Let $L$ be the algebraic Zariski closure of $(R,r)(G_F)$ over
+$\overline{\Q}_\ell$. The two characteristic-polynomial identities
+define Zariski-closed subsets. Their union contains the whole
+image by continuity, hence equals $L$. Each connected component
+of $L$ is irreducible, so one sign holds throughout that
+component. At the identity only the positive sign is possible.
+The inverse image $H$ of $L^\circ$ is normal and open, since
+the finitely many components are closed and open on the image.
+Its image is Zariski dense in $L^\circ$. The faithful
+representation $R\oplus r$ of $L$ is semisimple, so $L^\circ$
+is reductive by the unipotent-radical argument in
+Theorem~\ref{dfs:remove-signs}. The restrictions to $H$ are
+semisimple and their trace equality gives $R|_H\simeq r|_H$.
+
+The distinct isotypic summands of $R|_H$ are stable under $G_F$:
+each $r_i|_H$ extends to $G_F$ and hence its isomorphism class
+is fixed under conjugation. On the $i$-th summand the line of
+$H$-intertwiners from $r_i$ affords a character $\chi_i$ of
+$G_F/H$ and evaluation gives $R_i\simeq r_i\otimes\chi_i$.
+Fix $g\in G_F$ and a sign $\eta$ on its component. For all $h\in H$,
+\[
+ \sum_i(\chi_i(g)-\eta)\operatorname{tr}
+             \bigl(r_i(g)r_i(h)\bigr)=0.
+\]
+The image algebra of the group algebra of $H$ on $\bigoplus_i r_i$
+is $\prod_i\operatorname{End}(r_i)$ as an algebra of linear
+operators. Its faithful semisimple module kills the radical, and
+the simple factors act on the pairwise inequivalent irreducibles
+by full matrix algebras. By linearity one may prescribe any
+matrix on one summand and zero on the others in this identity.
+The trace pairing is nondegenerate and $r_i(g)$ invertible, so
+$\chi_i(g)=\eta$ for every $i$. This gives the single character.
+\end{proof}
+
+\begin{corollary}\label{dfs:split-rm}
+Let $F$ be totally real and let
+$\End^0_{\overline F}(D)=\End^0_F(D)=M$ be a real quadratic
+field. Assume the finite-level proper-cohomology hypothesis of
+Proposition~\ref{dfs:proper-lift}, with the good derived readings
+on a set $\mathcal U$ as in Corollary~\ref{dfs:dense-proper}.
+The two $M$-eigensummands of $H^1(D)$ have cuspidal Hilbert
+modular sources over $F$ of parallel weight two, fixed for all
+coefficient primes with compatible labels on the embeddings of $M$.
+\end{corollary}
+
+\begin{proof}
+The proof of Corollary~\ref{dfs:dense-proper} through the calculation
+of the real parameters uses no endomorphism hypothesis. It gives
+either two cuspidal Hilbert degree-two blocks or one simple
+generic symplectic degree-four block. Take the direct sum of
+the two representations of \cite[pp.~241--242, (1)]{Skinner09}
+in the first case and the representation given by
+\cite[Theorem~4.14]{Mok14arXiv} in the second. This gives a
+semisimple $R$ whose good geometric Frobenius roots on
+$\mathcal U$ are those of $H^1(D)$ up to a common sign.
+For every finite extension $F'/F$ Faltings identifies the
+commutant of $G_{F'}$ on two-adic cohomology with
+$M\otimes_{\Q}\overline{\Q}_2$. The two pieces defined by its
+primitive idempotents are semisimple and have scalar
+endomorphisms and zero mutual Hom. They satisfy
+Lemma~\ref{dfs:geometric-signs}; its single quadratic or trivial
+twist makes the four roots agree at every common good place.
+
+A degree-four cusp is impossible. Rosati fixes $M$ pointwise,
+since its nonidentity automorphism would give negative
+$\operatorname{Tr}_{M/\Q}(xx^\dagger)$ for a nonzero trace-zero
+$x$. The product polarization acts by transpose on $M_2(M)$.
+Thus the $F$-rational divisor ranks of $D$ and $D^2$ are $2,6$,
+by the divisor identification in Lemma~\ref{ws:totally-real-source}.
+By \cite[Theorem~1.4(iv)]{WSLiZhang} and the K\"unneth
+decomposition in Theorem~\ref{dfs:remove-signs}, the partial
+function for $H^1(D)^{\otimes2}(1)$ has pole order $6-2\cdot2=2$
+at one. Its good factors are those of $\Pi\times\Pi^\vee$,
+since common signs cancel in pairwise ratios. The latter
+partial function has only a simple pole for a unitary cusp.
+
+After the common twist the two Hilbert blocks therefore have
+two-adic representations matching the two $M$-pieces. Twisting
+at a real place preserves $I(1)$ since $I(1)\otimes\mathrm{sgn}
+\simeq I(1)$. At any common good place the characteristic
+polynomial of either geometric piece is obtained from one
+polynomial over $M$ under the corresponding embedding. Indeed
+for $a$ in a rational basis of $M$ the traces on the whole
+$H^1$ of $a\operatorname{Frob}_v^j$, $j=1,2$, are rational
+and independent of the auxiliary prime. After clearing
+denominators these are traces of endomorphisms of the good
+reduction, by \cite[Proposition~12.9]{MilneAV}. The
+nondegenerate trace pairing of $M/\Q$ recovers the two
+labeled traces of each power. Newton's identities give the
+two quadratic characteristic polynomials. The good Hilbert
+polynomials are likewise algebraic and independent of the
+coefficient prime by \cite[(1)]{Skinner09}. Their two-adic
+match fixes the algebraic embeddings, so it gives the match
+at each prime by Chebotarev and semisimplicity.
+\end{proof}
+
+If the two $M$-pieces already descend geometrically to a totally
+real $K$ and $F/K$ is solvable Galois, their sources descend
+individually. At a cyclic step $E/k$ the exact good comparison
+makes the $E$-source for a fixed piece invariant under
+$\operatorname{Gal}(E/k)$ by strong multiplicity one. Cyclic
+base change and descent
+\cite[Chapter~III, Theorems~4.2(d) and~5.1]{AC89} give a
+cuspidal $k$-source: a nonsimple
+isobaric sum would stay nonsimple after base change. At each real
+place of $k$ the local extension is $\mathbf R/\mathbf R$, so
+the descended real parameters remain $I(1)$. Its attached
+two-adic representation and the geometric piece agree over
+$E$ by the good comparison and Chebotarev. Their line of
+$G_E$-intertwiners affords a character of $\operatorname{Gal}(E/k)$,
+because the geometric restriction remains absolutely irreducible.
+Twist by the inverse Hecke character to obtain the exact match
+over $k$. Iterating the cyclic steps gives sources over $K$,
+with their all-prime comparisons as above.
+
+\begin{corollary}\label{dfs:finite-monodromy}
+Let $D/F$ and the fixed simple generic geometric source be as
+in Theorem~\ref{dfs:remove-signs} or
+Corollary~\ref{dfs:dense-proper}. Write $\Pi^u$ for the unitary
+cuspidal transfer after removing the global quadratic twist.
+At every finite place $v$ and coefficient prime $\ell$ away
+from its residue characteristic, the complex spin parameter of
+that unitary source satisfies
+\[
+ \operatorname{rec}_v(\Pi^u_v)
+ \simeq
+ \iota_\ell\operatorname{WD}
+    \bigl(H^1_{\acute et}(D_{\overline F},\overline{\Q}_\ell)
+                  |_{G_{F_v}}\bigr)^{\mathrm{F\text{-}ss}}
+                   \otimes|\cdot|_v^{1/2}.
+\]
+The comparison identifies Frobenius semisimplification, the
+inertia action and the monodromy operator also at bad reduction.
+\end{corollary}
+
+\begin{proof}
+Apply \cite[Theorem~4.14, (4.19)]{Mok14arXiv} at $v\nmid\ell$
+to the fixed holomorphic member in the normalization of
+Theorem~\ref{ws:native-return}, whose attached representation
+is the geometric one. This gives the asserted equality of
+semisimple Weil representations. The unitary normalization
+multiplies a geometric Frobenius root by $q_v^{-1/2}$.
+
+Use the description of a Frobenius-semisimple Weil--Deligne
+parameter by a representation of $W_{F_v}\times\mathrm{SL}_2$.
+Write $\mathrm{Sp}_m$ for the algebraic irreducible of dimension
+$m$ of the second factor. The normalized geometric parameter
+is pure of weight zero by \cite[Proposition~2.8.1]{BCGP21}.
+Its irreducible summands are $\sigma\boxtimes\mathrm{Sp}_m$
+with $\sigma$ bounded: the monodromy grading supplies the
+centered string of shifts, and purity says the Frobenius
+eigenvalues on its central Weil factor have absolute value one.
+Inertia on this factor has finite image and Frobenius is
+semisimple, giving boundedness. Thus all Frobenius eigenvalues
+of the semisimple Weil representation have complex absolute
+values in $q_v^{\frac12\Z}$.
+
+For $\operatorname{rec}_v(\Pi^u_v)$ write a summand as
+$(\sigma_j|\cdot|^{t_j})\boxtimes\mathrm{Sp}_{m_j}$ with
+$\sigma_j$ bounded and $t_j$ real. These are the exponents of
+tempered induction in the local Langlands classification.
+Since $\Pi^u$ is unitary cuspidal,
+\cite[Proposition~3.3]{DFSMuellerSpeh} gives $|t_j|<1/2$.
+The exponents on its Weil semisimplification run from
+$t_j-(m_j-1)/2$ to $t_j+(m_j-1)/2$ in steps of one.
+Equality with the geometric Weil semisimplification therefore
+implies $t_j\in\frac12\Z$ and hence $t_j=0$.
+
+Finally for each bounded irreducible $\sigma$ of $W_{F_v}$ and
+$a\in\frac12\Z_{\ge0}$ let $n_\sigma(a)$ be the multiplicity
+of $\sigma|\cdot|^a$ in the common Weil semisimplification.
+For either parameter the number of summands
+$\sigma\boxtimes\mathrm{Sp}_m$ is
+\[
+ n_\sigma((m-1)/2)-n_\sigma((m+1)/2).
+\]
+Indeed the longer centered strings contributing at the first
+exponent also contribute at the next, and bounded irreducibles
+with a given real norm shift identify the center of each
+string uniquely. This recovers all the summands and hence $N$.
+If the parameter is written valued in $\GSp_4$, its prescribed
+multiplier is the same on both sides. For two invariant
+alternating forms with this multiplier the adjoint correction
+$T(T^\dagger T)^{-1/2}$ from the proof of
+Theorem~\ref{dfs:remove-signs} makes a linear intertwiner an
+isometry. Thus the comparison also respects the symplectic
+similitude structure.
+\end{proof}
+
+The same formula also gives the Frobenius-semisimplified Fontaine
+parameter when $\ell$ is the residue characteristic of $v$.
+Indeed strict compatibility in \cite[\S2.8, Proposition~2.8.1]{BCGP21}
+means that one geometric Weil--Deligne parameter at $v$ gives
+the Frobenius-semisimplified parameter for every coefficient
+prime, including the potentially semistable one.
+Apply Corollary~\ref{dfs:finite-monodromy} first with an auxiliary
+prime of different residue characteristic, then use that
+fixed geometric parameter at the original coefficient prime.
+
+\begin{corollary}\label{dfs:mixed-weights}
+Let $C^\bullet$ on a matched component at the level of
+Proposition~\ref{dfs:proper-lift} be a bounded proper coherent
+complex with finite equivariant filtration. Suppose the graded
+pieces are shifts of finite sums of canonical or subcanonical
+algebraic automorphic bundles, with the finite labels of that
+proposition and parallel algebraic central weight $-2$ after
+each prescribed central character-line twist. At every real
+embedding assume that each piece has Siegel Levi highest weight
+$(1,1)$ or $(2,2)$, with independent choices at different
+embeddings. If the hypercohomology contains the nonzero primary
+of that proposition with the indicated scalar signs and the good
+derived readings on $\mathcal U$ as in
+Corollary~\ref{dfs:dense-proper}, the conclusions of
+Corollary~\ref{dfs:dense-proper} or
+Corollary~\ref{dfs:split-rm} hold under their respective
+endomorphism hypotheses.
+\end{corollary}
+\begin{proof}
+The good derived operators and finite scalar signs preserve
+the filtration. As in Corollary~\ref{cor:finite-coherent-complex-occurrence},
+project the spectral sequence to their specified primary.
+There are finitely many distinct characters on the first page
+and the abutment together, so finitely many operators from
+$\mathcal U$ separate that primary. Nonzero abutment forces a
+nonzero primary in a single bundle on the first page. For a
+dominant Siegel Levi weight $(u,v)$ the condition
+$(1-u,2-v)\in W(1,0)$ has exactly the two indicated solutions:
+the other signed coordinate vectors give $(0,2)$ or $(1,3)$,
+which fail dominance. Serre duality interchanges the two scalar
+weights. The central norm correction is trivial on derived
+elements, so the same infinitesimal-character and Galois
+arguments apply to this bundle. If the prescribed primary at
+this proper level is itself represented by an actual bounded
+finite-dimensional complex $C^\bullet_{\rm prim}$, it suffices
+that for some chain endomorphism $h$ one has
+\[
+ \sum_j(-1)^j\operatorname{tr}(h\mid C_{\rm prim}^j)\ne0 .
+\]
+Additivity of trace on cycles and boundaries gives the same
+alternating sum on cohomology, forcing occurrence in some degree.
+\end{proof}

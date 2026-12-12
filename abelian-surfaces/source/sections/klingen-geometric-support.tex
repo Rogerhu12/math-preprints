@@ -1,0 +1,578 @@
+\section{A Klingen flag at a place with a supersingular elliptic quotient}
+\label{klg:section}
+
+Write $K/\mathbf Q_3$ for a prepared completion, let $d_K=[K:\mathbf Q_3]$
+and $q_K=3^{[K_0:\mathbf Q_3]}$, and put $\mu=\varepsilon_3^{-1}$.
+A framed representation preserving an isotropic line $L$ has the
+two-dimensional symplectic quotient $W=L^\perp/L$, of determinant $\mu$.
+Use the analytic incidence space $\mathcal P_K$ which records $L$,
+its full character $\chi$ with trivial finite unit labels, and requires
+$W$ to be crystalline of filtration degrees $\{0,1\}$ at every label.
+On a line chart complete its normalized first column to a symplectic
+basis, giving a frame on $W$. The standard framed crystalline quotient
+imposes this closed condition independently of the choice of completion.
+There is no crystalline condition on the rank-four representation.
+The character has its original unramified coordinate.
+
+\begin{lemma}\label{klg:germ}
+Suppose $W$ is two-dimensional crystalline of the indicated type
+and determinant, with both return slopes strictly between $0$ and
+$v_3(q_K)$. In the trivial residual patch, at
+\[
+                  r_0=1\oplus W\oplus\mu,\qquad L=E e_1 ,
+\]
+the completed local ring of $\mathcal P_K$ is a domain of
+dimension $10+5d_K$ after every finite coefficient extension.
+Every framed parabolic representation $r$ with this line character
+and middle, in the given residual frame, has a pointed analytic
+path $r_U$ on the full closed unit disc joining $r_0$ to $r$.
+\end{lemma}
+
+A moving Klingen line reduces the local equations to Levi
+deformations and two successive extension problems. The remaining
+obstruction has a quadratic initial form detected by local
+duality. Its rank makes the initial hypersurface geometrically
+integral, giving both the dimension and the domain assertion.
+
+\begin{proof}
+Use an integral paired basis adapted to $L$, whose lattice
+intersection is primitive, then conjugate all the formulas back
+by this fixed change of basis. With blocks $1,2,1$ use the
+alternating matrix with nonzero blocks $J_{13}=1$, $J_{31}=-1$,
+and $J_{22}=J_2=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$.
+The unipotent radical consists of
+\[
+ u(a,z)=\begin{pmatrix}1&a&z\\0&1&J_2a^t\\0&0&1\end{pmatrix},
+ \qquad
+ u(a,z)u(b,w)=u(a+b,z+w+aJ_2b^t).
+\]
+Direct multiplication checks both the pairing and this formula.
+Conjugation by the Levi $\operatorname{diag}(\chi,W,\mu/\chi)$
+acts on rows by $V=\chi W^\vee$ and on the center by
+$Z=\chi^2\mu^{-1}=\chi^2\varepsilon_3$. These formulas hold over
+local Artin rings. At the target write
+\[
+ r(g)=u(a(g),z(g))\operatorname{diag}(1,W(g),\mu(g))
+\]
+and put
+\[
+ r_U(g)=u(Ua(g),U^2z(g))\operatorname{diag}(1,W(g),\mu(g)).
+\]
+The bilinear cross term proves the representation identity
+in $\mathcal O_E\langle U\rangle$. The coefficients in $a,z$
+are in the original maximal ideal by the local residual marking;
+the matrices and their inverses are bounded. Continuity follows
+coefficientwise from that of the original three blocks. Thus
+this is an analytic path of the actual framed representations with
+the same multiplier, where $r_1=r$. These statements are
+simultaneous at finitely many places using a single $U$.
+
+Here are equations for the incidence germ. The line contributes
+three coordinates, since every line in a symplectic four-space
+is isotropic. The framed middle contributes $3+d_K$ smooth
+coordinates by the fixed-determinant crystalline case of
+\cite[Theorem~3.3.8]{csBG}, or by lifting its determinant-fixed
+filtered Frobenius and its $d_K$ independent filtration lines as
+in Proposition~\ref{cs:membership}. The character contributes
+$d_K+1$ smooth coordinates, by local reciprocity with finite
+unit labels fixed. For the unipotent radical keep all framed
+generator coordinates; no quotient by unipotent changes of basis
+is made. The largest order of a three-power root of unity in $K$
+is at least three because $\mu_3\subset K$.
+Thus \cite[Theorem~7.5.12]{NSWRM08} presents the maximal
+pro-three quotient with $d_K+2$ generators and a single
+relation. Use the generators and commutator convention in
+Theorem~\ref{thm:native-ordinary-integral}. On the integral
+residue chart every lift to an Artinian local coefficient
+ring factors through this quotient, since its reduction is
+trivial and the successive congruence quotients are additive
+groups in characteristic three. For fixed Levi, choosing a row and
+a central entry on every generator gives $3(d_K+2)$ variables.
+The three coordinates of the unipotent part of the relation
+are its equations. In particular these describe actual lifts
+including nilpotents in the characteristic-zero completion.
+One can also see this directly at an Artin point: the images
+of continuous cocycles are compact and, after scaling, lie
+in invariant lattices; the resulting extensions of the compact
+pro-three image by additive lattice groups factor through the
+same maximal pro-three quotient.
+
+At the split point $V=W^\vee$. Both $H^0(K,V)$ and
+$H^2(K,V)$ vanish. For the latter use local duality and
+$V^\vee(1)=W(1)$; crystalline return slopes exclude both a
+quotient $1$ of $W$ and a subrepresentation $\mu$ of $W$.
+The Euler characteristic gives $h^1(K,V)=2d_K$. Thus
+the space of framed row cocycles has dimension $2d_K+2$.
+Indeed cocycles modulo the two-dimensional space of
+coboundaries give $H^1$, and their values on the listed
+generators determine them. Conversely every continuous cocycle
+factors through the pro-three group by the lattice argument.
+The derivative of the two row relations on the $2(d_K+2)$
+row entries is surjective. Eliminate two entries by the
+implicit function theorem. These relations are independent
+of the central entries. At the split point the central
+coefficient is $E(1)$, with $h^0=0$, $h^1=d_K+1$ and
+$h^2=1$, by the same duality and Euler characteristic
+\cite[Theorem~4.4.5]{ASMKPX14}. All $d_K+2$ central generator
+entries are consequently cocycle tangents. Bilinearity of
+the row term and the existence of the split Levi section
+show that the remaining scalar relation $f$ has no linear
+part, also in the line and Levi variables.
+
+Its initial quadratic part has rank at least $2(d_K+1)$.
+This can be checked with the middle and line fixed and all
+rows zero: the eliminated row entries can still be taken
+zero on this subfamily. Vary $\chi$ in a tangent direction
+$x\in H^1(K,E)$ and the central cocycle in a lift of
+$z\in H^1(K,E(1))$. For a second-order lift with parameters
+$t$, write $\chi=1+tx+O(t^2)$ and the central entry
+$t z(g)+t^2z'(g)$. The center acts with
+$\chi^2\varepsilon_3$, so the sole obstruction in $H^2(K,E(1))$
+is the class $2x\smile z$, up to sign for the cocycle
+differential. It vanishes exactly when $z'$ can be chosen.
+No pure $x$ or pure $z$ quadratic occurs on this subspace,
+since either one varies with the other zero. The one scalar
+relation has no linear part, so its mixed quadratic value
+vanishes precisely when this obstruction vanishes. A
+bilinear form with the same zero pairs as a perfect pairing
+is a nonzero scalar multiple of that pairing: each nonzero
+first vector gives proportional functionals and evaluating
+on sums of independent first vectors makes the scalar common.
+Consequently the restriction has rank $2(d_K+1)$, including
+the factor two in the center. The identity of analytic
+functions is not inferred just from its linear tangent.
+The initial quadratic is geometrically irreducible since a
+product of two linear forms has rank at most two.
+
+There are now $3+(3+d_K)+(d_K+1)+3(d_K+2)-2=11+5d_K$
+variables before $f$. The associated graded ring of their
+power series ring modulo $f$ is the polynomial ring modulo
+that initial quadratic: orders add in the regular power
+series ring, so the initial ideal is generated by the one
+initial form. It is geometrically a domain. Separatedness
+then proves the claim for the completed hypersurface, with
+the stated dimension.
+\end{proof}
+
+\begin{theorem}\label{klg:support}
+Use the preparation of Theorem~\ref{thm:asm-prepared-patch}.
+At each place over three prescribe one of these local representations
+of the original global lift:
+\begin{enumerate}
+\item a Klingen representation as in Lemma~\ref{klg:germ},
+with first character $1$ and supersingular crystalline middle
+of type $\{0,1\}$;
+\item a crystalline representation of type $(0,0,1,1)$;
+\item a semistable representation with a stable Lagrangian
+plane and a flag in it whose two graded characters are unramified.
+\end{enumerate}
+Assume the original unipotent local conditions at the old places
+and unramifiedness outside the prepared set. At the original
+lift there is a whole finite simultaneous primary on which the
+joint kernel of the first Levi root at all embeddings is nonzero,
+at exact compact scalar character $(1,1;2)$. The good values and
+strict augmentation are those of the given lift. At a Klingen
+place the first character is $1$ and the second reading is a root
+of the actual return polynomial of $W$, allowing repeated roots.
+At a place of the third type use the ordered Galois characters;
+at each crystalline place one may prescribe any stable self-dual
+flag and its sorted character.
+\end{theorem}
+
+Adjoining a root of the middle crystalline return gives a local
+space where a transverse period line determines the second
+character. Split crystalline points place an open subset of this
+space in Borel support. Finiteness of the return maps and
+continuation on the local components carry the required kernels
+to the specified representations simultaneously.
+
+\begin{proof}
+Write $J,C,O$ for the three respective sets of places. Initially
+impose the first Levi root only at embeddings above $J\cup C$.
+Take all compact weights satisfying the scalar condition there
+and unrestricted weights at $O$. The partial parabolic module
+on an adapted nonzero Fredholm window is finite projective over
+this weight-and-patch base and commutes with base change. Indeed in
+Proposition~\ref{prop:native-bt-root-projective} keep both BGG
+columns and the derivative at the indicated labels, and one Borel
+source at each other label. At each chosen first root the varying
+scalar character extends to the Levi since its two entries are
+equal; on a sufficiently small chart the character and inverse
+are bounded analytic functions of the weight parameters.
+The primitive of the root derivative divides the $n$th coefficient
+by $n+1$ on a smaller radius, independently of those parameters.
+The other factors carry identity maps. Field-fiber exactness,
+Riesz projection and elimination of units in that perfect cube
+therefore apply to the subcube. Its support in framed, old, free
+and torus coordinates is defined on each window by the finite
+commuting image, as in Proposition~\ref{prop:native-flag-propagation}.
+Projectivity is used only over the weight-and-patch base.
+
+On a Klingen chart adjoin a root $b$ of the actual middle
+crystalline return polynomial $b^2-T_W b+q_K$. The period bundle
+gives the analytic trace as in Proposition~\ref{cs:membership},
+and its constant term is $q_K$ by the determinant. This is a
+finite free cover with $b$ invertible even at repeated roots. Map
+it to the original spin coordinates by
+\[
+ \chi,\qquad \operatorname{unr}(b),\qquad
+ \mu/\operatorname{unr}(b),\qquad \mu/\chi .
+\]
+Use the actual uniformizer. In the sum normalization
+$d_i=\delta_i\epsilon_K^{i-1}$ of
+Proposition~\ref{prop:native-sorted-companions}, the restrictions
+of $d_2,d_3$ to the units are both $\epsilon_K$. Changing $\chi$
+multiplies the full sum character relative to $\chi=1$ by
+$\chi(\nu/(t_1t_2))$ as one sees on all four spin cocharacters.
+The compact weight is scalar, and the first two spin cocharacters
+and the fixed scalar generate the cocharacter lattice with
+determinant $\pm1$. At each $C$ place fix the specified flag at the original target
+and take a geometrically irreducible affinoid neighborhood of it
+in the actual marked crystalline space of Proposition~\ref{cs:membership}.
+This space is smooth at the flag by the period lifting argument
+there; after coefficient extension take a connected small coordinate
+polydisc. It has its actual analytic map to the sorted characters.
+The crystalline flags at these places remain marked.
+At $O$ take the ordinary normalization and its actual characters
+of Theorem~\ref{mso:mixed}. Pull back the support of the partial
+kernel by these maps. Its image in the product without the
+finite root coordinates is closed analytic: on affinoids take
+the support of the finite pushforward of the structure sheaf
+modulo the pulled-back ideal. The construction agrees on
+overlapping windows by the commuting finite projectors and
+their fixed root translations. It requires no proper projection
+from the eigenvariety itself.
+
+At $j\in J$ there are split points arbitrarily close to the split
+point of Lemma~\ref{klg:germ} of the form
+$\operatorname{unr}(a)\oplus W'\oplus\mu/\operatorname{unr}(a)$
+with simple nonresonant return roots, a middle eigenline
+transverse to every middle Hodge line, and exterior reading
+$ab\ne\pm q_K$. To check approximation even at nondiagonalizable
+return, mark one return-stable middle line after finite coefficient
+extension. The characteristic-zero Artin comparison of filtered
+periods and Galois deformations in Proposition~\ref{cs:membership}
+applies in rank two with fixed determinant. In period frames the
+inter-factor Frobenius maps lift in smooth determinant cosets,
+the final return in the Borel preserving the marked line, and
+the labelled Hodge lines lift freely. Thus the flagged Galois
+space is smooth there, since lifts of the original Galois frame
+also form a smooth torsor. In completed period coordinates vary
+the two diagonal entries of the return in inverse directions
+and each Hodge line to avoid the marked line. The product of the
+discriminant and incidence functions is a nonzero germ. On the
+smooth analytic chart take a line not annihilating its initial
+nonzero homogeneous term, as in Proposition~\ref{cs:membership}.
+These are nearby actual Galois points. Vary $a$ independently
+near one to avoid the remaining finite root and exterior
+equalities. The full first plane is transverse to the Hodge
+plane by the middle transversality and the outer degrees zero
+and one. At $C$ choose simple opposite points with the exterior
+exclusions arbitrarily close to the prescribed marks by
+Proposition~\ref{cs:membership}. At $O$ use the diagonals
+of Theorem~\ref{mso:mixed} with both unramified characters
+first. Choose smooth points of the selected old components
+by Lemma~\ref{lem:asm-old-regular}.
+
+The sorted crystalline tuple is in the full Borel support by
+Corollary~\ref{cor:asm-full-bt-transfer}. An entire neighborhood
+in the product of fixed-multiplier trianguline spaces, old
+and free coordinates is occupied. Indeed the completion at this
+tuple is a geometric domain by Theorem~\ref{cs:local}: the
+induced crystalline flag is saturated, its jumps are sorted by
+transversality, and the nonresonant readings give the character
+exclusions. The supported finite branch has full weight-and-patch
+dimension, so the equal dimension argument recalled in
+Theorem~\ref{mso:mixed} applies. Every target obtained by lowering
+the first Levi root at a nonempty subset of the labels above
+$J\cup C$ has empty support at its translated coordinates by
+Lemma~\ref{lem:asm-prefix-period} and
+Proposition~\ref{prop:asm-whole-trianguline}. There are finitely
+many such translations and their supports are closed. Hence on
+an ambient neighborhood and on its scalar slice the partial
+kernel equals the Borel source on its full primaries.
+
+Near the selected simple point of the Klingen root cover the
+chosen middle eigenline stays transverse to every middle Hodge
+line. The filtered crystalline line and quotient give the
+saturated middle triangulation with parameters
+$\operatorname{unr}(b),\mu/\operatorname{unr}(b)$ as in
+Proposition~\ref{cs:membership}. For any Klingen lift there take
+the inverse image of that Robba line in the perpendicular of
+the outer Galois line. The exact tensor functor to Robba modules
+retains the outer subobject and quotient. The successive
+quotients of the resulting flag are projective rank one, and its
+middle plane is self-dual since the middle quotient is alternating
+of rank two. Its parameters are precisely the four specified
+ones, for every extension class of the lift. The regular torus
+open for the standard representation in \cite[\S\S6--7]{csCMQ}
+contains the selected point; shrink inside it. The genuine flag
+puts these field points in the trianguline space. At $O$ and $C$
+use the maps proved in Theorem~\ref{mso:mixed} and
+Proposition~\ref{cs:membership}. Thus a neighborhood
+on the refined cover is in the partial kernel support. The cover
+is finite etale at the chosen roots, so its unrefined image
+contains an open neighborhood. Only the Klingen second roots were
+forgotten in this projection.
+
+At each place $J$ take a sufficiently small geometrically
+irreducible neighborhood of the split point in the incidence
+space. Indeed the hypersurface completion of Lemma~\ref{klg:germ}
+is normal: it is Cohen--Macaulay and the independent linear
+parts of at least four of its first partial derivatives put
+the singular locus in codimension at least two. The same
+holds after finite scalar extensions. Normality descends
+to the local ring and is open. Take a connected normal affinoid
+component containing the rational point. It is geometrically
+irreducible: its geometric components are disjoint by normality,
+and finite descent of components as in
+\cite[Theorem~7.16]{ASMDucrosRoots} and rationality of the
+point fix its unique component through that point under Galois.
+Any other orbit of geometric components would descend and
+disconnect the original affinoid. Choose the approximating
+split points within these neighborhoods. Form their product with
+the marked crystalline polydiscs, the ordinary normalizations, the
+old components and the free ball. This base is geometrically
+irreducible as in Theorem~\ref{mso:mixed}. The closed unrefined
+kernel support contains a nonempty open, hence the entire
+product. In particular it contains the beginning of the
+simultaneous dilation paths with any original points in the
+other factors, including singular old points. Keep these other
+factors constant along the closed disc of Lemma~\ref{klg:germ}.
+The marked lines are fixed and the Klingen middle and both
+finite invertible roots stay constant. By the same finite-cover
+closedness the inverse image of unrefined support is closed on
+the disc. It contains a neighborhood of zero, hence contains one.
+The endpoint has the original global framed coordinates and
+kills the augmentation ideal. Base change of the partial cube
+and the strict analytic kernel calculation in
+Theorem~\ref{thm:asm-original-jacquet} then give a nonzero
+partial kernel in an original simultaneous primary. Equivalently,
+at strict augmentation duality gives the closed invariant kernel
+in the Banach representation; taking its analytic vectors,
+Jacquet vectors and the finite translated root maps gives the
+original ones. The asserted occurrence includes the whole
+simultaneous primary carrying this nonzero kernel.
+
+At $O$ the product $\eta$ of the two first Galois characters is
+unramified with unit reading. The four semistable return readings
+on the graded pieces have valuations $0,0,f,f$, with
+$f=v_3(q_K)>0$. Thus on the second exterior power the
+$\eta$-eigenvalue has multiplicity one. Its eigenspace is
+the determinant of the original Lagrangian plane, of induced
+filtration degree zero at each embedding. This permits nonsplit
+semistable extensions and repeated individual roots.
+A nonempty first-root translation at such a place changes the
+prefix parameter by $\prod_{\tau\in I}\tau^{-1}$ for some
+nonempty $I$. Occurrence of that target would give the closed
+two-prefix period of Lemma~\ref{lem:asm-prefix-period} by
+Proposition~\ref{prop:asm-whole-trianguline}. For a semistable
+representation a nonzero map from this crystalline Robba
+parameter induces a nonzero filtered Frobenius and monodromy
+map to its exterior square by \cite[Theorem~III.2.4]{csBer}.
+Its image must be the unique unit line, but its source has
+filtration degree one at $\tau\in I$. This contradicts the
+induced zero jump on that line. Thus all these translated
+primaries vanish, including generalized eigenvalues by finiteness.
+The additional first-root maps kill the entire source primary.
+The partial kernel found above belongs to the joint kernel at
+all labels.
+\end{proof}
+
+\begin{corollary}\label{klg:toric-disc}
+At each split toric-rank-two place of the marked surface the
+original parameter can be approached on a single analytic
+disc of semistable framed lifts of the same Hodge type, fixed
+multiplier, and rank-two monodromy. The first two ordered
+characters are unramified, inverse to one another and distinct
+off the origin. Their compact weights stay exact. With the other
+local factors fixed, all points of these simultaneous discs are
+in the full joint-kernel support in the completed patch. The
+global coordinates at the origin give the original augmentation.
+\end{corollary}
+
+A hyperbolic basis for the rank-two monodromy pairing makes it
+possible to vary the two low Frobenius eigenvalues inversely. The
+isotropic lines remain weakly admissible of degree zero and
+therefore give unramified characters. The variation has nonzero
+differential while the complementary local conditions stay fixed.
+
+\begin{proof}
+Let $D$ be the semistable period object. On a single $K_0$-factor
+write $\Phi=\varphi^{[K_0:\mathbf Q_3]}$. The period lattice
+subrepresentation and paired quotient in Corollary~\ref{mso:toric}
+give complementary return eigenspaces $D_0,D_1$ of dimension two
+and eigenvalues $1,q_K$. Indeed $\Phi$ is scalar on the subobject
+and on the quotient, and these eigenvalues differ. Both spaces
+are Lagrangian by the multiplier of $\Phi$. The monodromy has
+rank two by \cite[Part~II, Corollary~4.6]{klgCI}: equivalently
+the valuation pairing of the period lattice with the characters
+of the torus has full rank. Also \cite[Proposition~2.8.1]{BCGP21}
+gives weight-one Weil--Deligne purity for this surface at three.
+With only return weights zero and two, each twice, the centered
+monodromy filtration forces $N$ from weight two onto weight
+zero to be an isomorphism. In the cohomological convention
+$N\Phi=q_K\Phi N$, so $N$ identifies $D_1$ with $D_0$ and
+vanishes on $D_0$. Identifying $D_1$ with the dual of $D_0$
+by the pairing, this is a nondegenerate symmetric matrix $S$,
+since $N$ is infinitesimally symplectic. The Hodge plane at each
+embedding is transverse to $D_0$, since the latter is the fixed
+period lattice subrepresentation with both jumps zero.
+
+Choose a finite coefficient extension over which the binary
+quadratic form associated to $S^{-1}$ splits. Mark one of its
+two isotropic lines in $D_0$ and take a hyperbolic basis.
+To describe the characteristic-zero germ in the genuine
+semistable deformation space, retain the marking of this line.
+The two clusters near $1,q_K$ are coprime and hence give unique
+complementary return-stable rank-two summands by Hensel
+factorization over all Artin neighborhoods. They are Lagrangian:
+the equation relating the pairing to its $\Phi$-translate has
+no possible multiplier $q_K$ on either summand's exterior
+square, as seen at the residual point of the Artin algebra.
+The same invertibility argument for $N\Phi=q_K\Phi N$ shows
+$N$ maps the high summand into the low one, kills the low one,
+and is invertible from high to low by reduction. The low return
+matrix $A$ satisfies $A S A^t=S$, and the high return is
+$q_K A^{-t}$. The two isotropic lines for the low quadratic
+form lift finite etale (its binary discriminant is a unit).
+Since $A$ reduces to the identity it preserves both, hence
+its ordered eigenvalues are $a,a^{-1}$ with $a$ near one.
+
+These are smooth period coordinates, and $a$ has a nonzero
+differential. In detail lift the complementary Lagrangian
+splitting and a paired basis, the nondegenerate symmetric
+matrix $S$, and the first $[K_0:\mathbf Q_3]-1$ transition
+maps in their smooth prescribed-similitude cosets, transporting
+$N$ with the relation $N\varphi=3\varphi N$. Having chosen a
+hyperbolic basis for the low form, its two split null lines
+and all such bases lift over every small extension by the
+nondegeneracy of their pairing. Prescribe $a$ freely, put
+$A=\operatorname{diag}(a,a^{-1})$ in that basis and prescribe
+$q_K A^{-t}$ on the paired high basis. This return determines
+the last transition and gives the prescribed monodromy relation
+after one full circuit. The filtration at each label is any
+nearby transverse Lagrangian plane and lifts freely. The
+semistable Artin equivalence of
+\cite[Proposition~2.4 and Remark~2.6]{csBell} and the framed
+local comparison \cite[\S3.3, Proposition~3.3.2]{csBG} apply
+with the whole similitude of the standard pairing fixed, no ramified
+extension for semistability, and the actual nonzero $N$.
+Lifting the Galois frame is smooth. They give the smoothness
+of this marked analytic Galois germ over the $a$ coordinate.
+The period marking is algebraic on a neighborhood: use the
+coprime return factors, the nondegenerate $N$ and its finite
+etale null-line cover. Thus analytic coordinates at the
+original point can be taken with first coordinate $a-1$.
+Set the others constant and shrink the disc so that
+$a\ne a^{-1}$ off zero. This constructs actual framed lifts
+through the original point. It does not require inverse limits
+of arbitrary formal deformations to converge on a disc.
+
+A single Frobenius lift detects the first character along the
+punctured disc. Choose such a lift $\gamma$ with $\mu(\gamma)\ne1$:
+multiplying it by inertia allows this since $\mu(I_K)$ is infinite.
+Restrict the disc so that none of $1,a^{2},a^{-2}$ equals
+$\mu(\gamma)$. The two low readings of $\gamma$ are $a^{\pm1}$
+(up to reversing both if arithmetic reciprocity is used), and
+the paired high readings are $\mu(\gamma)a^{\pm1}$. Thus the
+first reading is simple off zero. At a rank-one Klingen place
+with supersingular middle there is a detector already at the
+original point. Otherwise $\det(W(g)-1)$ would be zero for
+every $g$, giving $\operatorname{tr}W=1+\mu$ and
+$W^{\rm ss}=1\oplus\mu$ by equality of characteristic
+polynomials, contradicting the two strict intermediate
+crystalline slopes. The nonempty open set on which that
+determinant is nonzero meets the complement of $\ker\mu$,
+which has empty interior. The same $\gamma$ detects the
+outer line all along the Heisenberg path since all its
+characteristic polynomials are constant. At a rank-one place
+with good ordinary elliptic middle its unit-root character
+has Frobenius value distinct from one by the Weil weight of
+the elliptic curve. Vary a Frobenius lift by inertia to
+separate the two paired high readings from the first there
+as well.
+
+The two marked low lines at each field point have zero monodromy
+and degree-zero induced filtration, hence are weakly admissible
+and give genuine unramified Galois lines. Their return readings
+are $a,a^{-1}$. Intersect their chosen flag with the given
+lattice to retain its integral residue chart, after shrinking
+if desired. At the center any line in the fixed plane gives
+the same ordered character. The second half of the proof of
+Theorem~\ref{klg:support} gave partial-kernel support for
+\emph{every} point of the ordinary normalized factors, independently
+of the old components and free parameters. Apply it at these
+ordinary points (use lying-over separately; no analytic lift
+of the disc to the normalization is necessary). The unique
+unit eigenline on the exterior square has zero filtration jump
+everywhere on this disc, so the proof of that theorem imposes
+the remaining roots on their entire source primary. For several
+places take one common disc coordinate after shrinking. The
+patch-base values along it are the images of the local
+presentation; the free presentation and old coordinates may
+be held at their original values.
+\end{proof}
+
+For a rank-one place with supersingular middle, apply the
+uniformization sequences in Corollary~\ref{mso:toric}.
+The first line is $E$ and its perpendicular quotient is
+$H^1_{\rm et}(C_{\overline K},E)$ of the good elliptic quotient.
+Indeed the inverse image of this middle in the dual filtration
+has dimension three and pairs trivially with the first line.
+The resulting map from the middle to $\mu$ obtained by pairing with a generator of the fixed first line vanishes since
+its crystalline return slopes are $f/2$, whereas $\mu$ has
+return slope $f$. The first line itself is isotropic.
+Thus this inverse image is exactly its perpendicular.
+The two middle slopes are $f/2$ by the slope-$1/2$
+isocrystal of a supersingular elliptic curve. This type
+persists after the finite semistable split preparations of
+Corollary~\ref{mso:toric}. Together the three local cases of
+Theorem~\ref{klg:support} cover every split semistable
+abelian surface: the possible toric ranks are zero, one and
+two, and a good elliptic quotient has ordinary or supersingular
+reduction. The analytic discs in this section consist of local
+representations in the original framed deformation space.
+
+\begin{corollary}\label{klg:simultaneous}
+In the geometric cases above, fix any crystalline flags at the
+good places, the original semistable target at every Klingen
+place, and all the original old and free presentation coordinates.
+There is a single pointed analytic disc of local parameters through
+these data with a fixed choice of middle reading at every Klingen
+place. At every point the resulting joint first-root kernel has
+nonzero primary in the completed patch. On the puncture every
+chosen good-place flag is simple, nonresonant and transverse at
+all embeddings, with the exterior exclusions of
+Lemma~\ref{lem:asm-prefix-period}. At every positive toric-rank
+place the first character is unit valued and a simple eigenvalue
+of a fixed Galois element on the puncture. The good values at
+the center are those of the original global representation.
+\end{corollary}
+\begin{proof}
+At a good place use the actual marked disc through the chosen flag
+in Proposition~\ref{cs:membership}. At split toric rank two use
+Corollary~\ref{klg:toric-disc}. At all rank-one places keep
+the original representation, with its physical outer line,
+constant. Shrink these finitely many discs to one common
+parameter about zero. The proof of Theorem~\ref{klg:support},
+before taking strict augmentation, applies to every point of
+this combined disc. It retained the marked parameters at the
+good places and the explicit ordinary characters at the
+ordinary ones. At a Klingen place the middle representation
+is constant, so its return polynomial is constant. After
+finite coefficient extension it has at most two distinct
+roots. For each of the finitely many tuples of Klingen middle
+roots pull back the coherent support of the partial parabolic
+kernel to the disc using those fixed readings. Their union
+covers the disc by the finite-projection assertion of the
+theorem; this statement uses just the underlying closed sets,
+also for a repeated middle root. An irreducible disc cannot
+be a finite union of proper closed analytic sets. Therefore
+one tuple works on the whole disc. The first-root exclusion
+at the ordinary factors applies on the whole disc by the
+unit exterior-line argument of that theorem. The simple
+detectors at the positive toric-rank places are the ones
+constructed in Corollary~\ref{klg:toric-disc}. Only the center
+is required to be an actual lift of the global representation.
+\end{proof}

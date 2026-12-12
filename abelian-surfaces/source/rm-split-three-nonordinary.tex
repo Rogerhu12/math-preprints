@@ -1,0 +1,84 @@
+\subsection{Locally irreducible summands above a split prime three}
+
+\begin{proposition}\label{prop:rm-split-three-irreducible-local}
+Let $K$ be real quadratic with $3$ split, and suppose the
+cohomological summand $r$ at $\lambda\mid3$ is absolutely
+irreducible on $G_{K_v}$ at both places above three. It has a
+single parallel-weight-two cuspidal realization over $K$ at
+every coefficient prime whenever its residual semisimplification
+is absolutely irreducible, or is the sum of two characters whose
+ratio extends to $G_{\mathbf Q}$. These two alternatives exhaust
+all cases when the residue field of $E_\lambda$ is $\mathbf F_3$.
+For residue field $\mathbf F_9$, the only remaining reducible
+case is when the ratio has order four and conjugation by the
+outer coset of $G_K$ sends it to its inverse.
+In particular, if $3$ splits in $K$ and is split or ramified in $E$,
+this applies to every $A$ with potentially good supersingular
+reduction at the places above $3$.
+\end{proposition}
+
+For an absolutely irreducible residual representation, local
+irreducibility in characteristic zero permits a lifting theorem
+that does not require irreducibility on the cyclotomic subgroup.
+For a reducible residue the relevant test is whether the ratio
+of the two characters extends to the rational field.
+
+\begin{proof}
+The field $K$ is abelian over $\mathbf Q$. The representation is
+continuous, globally absolutely irreducible, and unramified outside
+finitely many places. Its determinant is $\epsilon_3^{-1}$,
+totally odd, and its labelled Hodge--Tate weights are $\{0,1\}$
+by Proposition~\ref{prop:rm-small-residue}. For an absolutely
+irreducible residual representation, its definition over
+$k_\lambda$ of cardinality three or nine and total oddness give
+a regular algebraic cuspidal residual witness by
+\cite[Theorem~2.5]{AKT21}. The local irreducibility hypothesis
+therefore verifies the remaining condition of
+\cite[Theorem~6.1.1]{ZhangRM26}, which gives the assertion
+for $r$ without a cyclotomic restriction hypothesis.
+
+In the reducible case write $\bar r^{\mathrm{ss}}=\alpha\oplus\beta$.
+At every real conjugation $c$ the eigenvalues are $1,-1$;
+hence $(\alpha/\beta)(c)=-1$. With the stated character
+extension, \cite[Theorem~5.1.1]{ZhangRM26} now applies to
+$r$. Its twist of a regular cuspidal form gives the prescribed
+automorphic realization after absorbing the one-dimensional
+de Rham twist by class field theory as in
+Proposition~\ref{prop:rm-three-ordinary-reducible}. If $k_\lambda
+=\mathbf F_3$, every geometric stable line for the residual
+representation is an eigenline of $c$ and is thus defined over
+$\mathbf F_3$. Both residual characters then take values in
+$\{1,-1\}$, so $\alpha/\beta=\alpha\beta=\bar\epsilon_3$,
+which extends to $G_{\mathbf Q}$.
+
+For $k_\lambda=\mathbf F_9$ the same eigenline argument puts
+both characters in $\mathbf F_9^\times$. Write $\gamma=\alpha/\beta$.
+It is a square-valued character since
+$\gamma=\alpha^2/\bar\epsilon_3$ and $\pm1$ are squares in
+$\mathbf F_9$. For $g\in G_{\mathbf Q}\setminus G_K$ the
+inert coefficient prime is fixed, and the action on its
+residue field is cubing. The semilinear action on the full
+Tate space thus gives
+$\{\alpha^g,\beta^g\}=\{\alpha^3,\beta^3\}$, with either
+ordering. Hence $\gamma^g$ equals $\gamma$ or $\gamma^{-1}$,
+as $\gamma$ has order dividing four. An invariant character of
+$G_K$ always extends over the index-two quotient with values
+in $\overline{\mathbf F}_3^\times$: prescribe the value at $g$
+to be a square root of $\gamma(g^2)$, which checks the
+multiplication rule on the second coset. This proves the
+assertion identifying the remaining case.
+
+At a place $K_v=\mathbf Q_3$, if a potentially crystalline
+summand of these weights admitted a geometric stable line,
+then its covariant dual would have one-dimensional de Rham
+subquotients. Their weights would be $0,-1$. On passing to a
+good reduction field their weights remain constant at all
+embeddings, so the rank-one weak admissibility equalities
+give distinct Newton slopes. This is incompatible with a
+supersingular good special fibre, whose isocrystal is
+isoclinic. A split or ramified coefficient prime has
+$k_\lambda=\mathbf F_3$, proving the geometric case.
+In both residual alternatives, the weights fix parallel
+weight two and Proposition~\ref{prop:rm-frobenius} gives all
+other coefficient primes.
+\end{proof}

@@ -1,0 +1,660 @@
+\section{The classical Cousin complex on a finite primary space}
+\label{cc:section}
+
+Use the hypotheses and entire generalized primary of
+Theorem~\ref{uc:strict}, including the outside-cell boundary
+hypothesis there. Retain the full good spherical and smooth
+central labels as in Section~\ref{mct:section}. Write
+$\kappa_\tau=(1,1;-2)$ and let $\mathcal L$ be the parallel
+canonical smooth automorphic bundle $\omega^{\kappa,\rm sm}$ on
+the original tower. Its subcanonical version is
+$\mathcal L\otimes\mathcal I^{\rm sm}$. The smooth positive torus
+character on the algebraic calculation is
+$\delta_{\rm cl}=\delta\lambda^{-1}$; its compact restriction is
+$\chi$. In \cite[\S4.6.54, Lemma~4.6.55]{BCGP25} the actual choice on
+$N_0$-invariants is the normalized trace. Precisely, with
+$I(t)=[N_0:tN_0t^{-1}]$ it is $I(t)^{-1}\sum_{u}ut$.
+Multiply this action by $I(t)=\Delta_B(t)^{-1}$ on every
+complex after taking those invariants, where
+$\Delta_B(t)=|\det(\operatorname{Ad}(t)|_{\mathfrak n})|_2$.
+This gives the unaveraged sum in \eqref{cv:operators}. The
+factor is a multiplicative smooth character, trivial on the
+compact torus and on the center. Twisting by it translates
+the character annuli cofinally and carries the entire local
+factor with its multiplicities. Thus the BCGP averaged
+coordinates for $\delta$ and $\delta_{\rm cl}$ are respectively
+$\delta\Delta_B$ and $\delta_{\rm cl}\Delta_B$. The classical
+bundle twisted externally by $\lambda$ is tested at $\delta$
+in the sum coordinates. From now on statements for
+these two descriptions use that character change. This twist
+acts on the dyadic torus alone.
+
+\subsection{The map represented by an adjacent pair}
+
+Put $L_S=\mathcal L|_{\pi^{-1}C_S}$. Use the ambient support
+convention of \cite[Definition~4.6.13]{BCGP25}. For $\tau\in S$
+let $C_{S,\tau}=C_S\cup C_{S\setminus\{\tau\}}$. It is locally
+closed: at every other label fix its cell, and at $\tau$ take
+$C_2\cup C_3$. Inside $C_{S,\tau}$ the $S$-cell is closed and
+the $S\setminus\{\tau\}$-cell open. Use the connecting morphism of
+\begin{equation}\label{cc:edge}
+ 0\longrightarrow j_! L_{S\setminus\{\tau\}}
+ \longrightarrow \mathcal L|_{\pi^{-1}C_{S,\tau}}
+ \longrightarrow i_*L_S\longrightarrow 0 .
+\end{equation}
+Here $i,j$ are the induced immersions on the Shimura variety.
+This is exact by open-closed recollement of sheaves on its
+underlying topological space. Tensoring the cusp ideal gives
+the same sequence in the subcanonical case; alternatively start
+with that bundle in the recollement sequence. After extension
+by zero of the pair, global sections, and the specified primary,
+denote the induced map $W_S\to W_{S\setminus\{\tau\}}$ in degrees
+$\ell_S,\ell_S+1$ by $d_{S,\tau}$. Here
+\[
+ W_S=\mathcal P H^{\ell_S}_{C_S}(\mathcal X,\mathcal L\otimes\lambda)
+\]
+is canonically the unshifted vertex of Proposition~\ref{uc:vertex}.
+
+\begin{proposition}\label{cc:wall}
+The connecting map in \eqref{cc:edge}, with the external twist
+restored, identifies with the connecting map of the two-cell
+Klingen extension of the unshifted Verma coefficients. This
+holds for both versions of the bundle, on the whole specified
+primary. It is compatible with the full marked away action.
+\end{proposition}
+
+At one embedding the two adjacent cells are contained in a
+Klingen orbit, where a single coefficient extension compares the
+algebraic line with the Verma sheaf. Tensoring with the fixed
+spectator coefficients gives a map of localization triangles with
+the prescribed character twist. Period pullback and finite slope
+preserve its connecting morphism.
+
+\begin{proof}
+Start in the single varying absolute label. Use the Klingen
+stabilizer $Q$ for the union of the two cells and its auxiliary
+$s_\beta$-invariant algebraic character $\eta=(0,-1;1)$ of
+\cite[\S3.6.4]{BCGP25}. For the dominant conjugate-Levi weight
+$\lambda_\tau=(1,1;2)$ write $M=M_{\lambda_\tau}$ and $L$ for
+its one-dimensional simple quotient. Apply to the surjection
+$M\to L$ the contravariant functor
+$\operatorname{HCS}_{Q,3,\eta}$. By
+\cite[Proposition~3.6.3, (3.6.5)]{BCGP25} the restrictions of
+its middle object to the open and closed orbit are formed with
+$M$ and $s_\beta M$ respectively; the same assertion holds for
+$L$. Thus this single quotient induces a map of open-closed
+extensions. The finite-rank source on the union is the
+restriction of the algebraic automorphic line, with external
+character $\eta$. This follows in a Levi frame from evaluation
+of the algebraic matrix coefficient, as in
+\cite[Lemma~4.6.6, the diagram following (4.10.5)]{BCGP25}.
+Twist both rows of that map by $\lambda_\tau-\eta$ after
+restriction to the Borel. The classical row is then
+\eqref{cc:edge} in this label, twisted by $\lambda_\tau$.
+On the open the target is the analytic sheaf in its own
+parameter $\lambda_\tau$. On the closed orbit its own parameter
+is $s_\beta\lambda_\tau=\lambda_\tau+\beta_\tau$; converting
+to the common external parameter multiplies this target by
+$-\beta_\tau=(2,0;0)$. This recovers the twist of (4.10.5) with
+its displayed sign. None of these changes acts on $\chi$.
+
+For the other, fixed, absolute labels take their maps from the
+algebraic quotients to the corresponding Verma sheaves, as in
+Lemma~\ref{uc:finite-map}. On the flag charts take the external
+product of these maps with the map of extensions in the varying
+label. In product Gauss coordinates the matrix-coefficient
+maps lie in the product space of functions satisfying the
+right-Borel equations; all stabilizer transitions are left
+translations in the respective coordinates. Thus this
+construction descends on overlaps, and restricts to the common
+similitude with its common central character. It is performed
+over $E$ and then restricted to the rational Borel action.
+A parabolic in an individual nonsplit label is only used to
+define the absolute stabilizer on that flag chart. No level
+subgroup of the original group is changed to that parabolic.
+Equivalently one can forget to the rational Borel immediately
+after forming the middle sheaf.
+
+Now apply the actual reduced VB functor, extension by zero on
+the Shimura supports, and the original finite-slope functor to
+the resulting morphism of triangles. In degree-zero HCS
+coefficients reduced VB is $\operatorname{VB}^0$ by
+\cite[Theorem~4.5.4(2), Remark~4.5.14]{BCGP25}. The source
+row is still the open-closed sequence for the actual bundle:
+on a marked chart the algebraic row evaluates on the full
+de Rham frame, and restriction evaluates that same coefficient
+on the open or on the closed cell. Recollement applied on the
+Shimura space gives \eqref{cc:edge}. This is the construction
+of \cite[\S4.10.4]{BCGP25} with the unchanged spectator
+coefficient maps inserted before applying the common functor.
+It does not tensor cohomologies of different Shimura varieties.
+Both vertical endpoint arrows are isomorphisms on the indicated
+ordinary complex by Proposition~\ref{cv:vertices}; their
+simultaneous coefficient and support maps are those of
+Lemma~\ref{uc:finite-map}. The long exact sequences of the two
+triangles therefore identify their connecting morphisms. The
+argument with the smooth cusp ideal is identical on its own
+open-closed sequence. Each map of coefficients is defined on
+the full marking and on overlaps, so genuine pullback and sum
+trace on the finite marked diagrams of
+Proposition~\ref{mct:marked-transport} commute with it.
+\end{proof}
+
+\subsection{Signs of the differential}
+
+Order $I$. Use cohomological shifts with
+$d_{X[n]}=(-1)^n d_X$. Define
+\[
+ \epsilon(S,\tau)=(-1)^{\#\{\sigma\in S:\sigma<\tau\}},\qquad
+ u_{S,\tau}=\epsilon(S,\tau)d_{S,\tau}.
+\]
+The distinction between $d_{S,\tau}$ and $u_{S,\tau}$ is fixed
+by the ordered shifts on the localization vertices. Namely,
+treat each closed factor of its unshifted coefficient as
+tensored on the left with the odd degree line $E[-1]$, and
+gather these lines at the left in the order on $I$. A
+degree-zero map $Z_\tau[-1]\to X_\tau$ corresponds to an
+unshifted degree-one map $Z_\tau\to X_\tau[1]$. For unshifted homogeneous elements $x_m$, gathering the lines on
+the left has exponent
+$a_S=\sum_{k\in S}\sum_{m<k}|x_m|$. After the morphism in
+position $\tau$, its exponent changes modulo two by
+$\sum_{m<\tau}|x_m|+\#\{k\in S:k>\tau\}$: the output in position
+$\tau$ has gained one in its unshifted degree. The first summand is
+exactly the Koszul sign of the unshifted degree-one map in a tensor
+product. Thus the raw vertex sign relative to the unshifted
+connecting morphism counts the closed labels after $\tau$.
+Normalize the identification of each entire index-$j$ quotient by
+$(-1)^{j(j-1)/2}$. The additional sign on an edge is
+$(-1)^{j-1}$, converting the count after $\tau$ into
+$\#\{\sigma\in S:\sigma<\tau\}$. The unshifted morphism is the Yoneda connecting map by
+Proposition~\ref{cc:wall}. Hence a one-factor degree-zero map
+represented, after undoing its shift, by $c_\tau$ times that
+extension acts on the ordered shifted vertices by
+$c_\tau u_{S,\tau}$. Its scalar and any overall sign from the
+one-factor cone convention depend only on that one factor.
+The identification of a particular horizontal operator with
+this one-factor morphism is an additional statement.
+
+For the unshifted classical filtration, on the other hand, the
+component of its first differential is $d_{S,\tau}$ itself.
+To see this, order the strata by their lengths and use open
+unions as in Theorem~\ref{uc:strict}. In two successive length
+pieces project the target to $C_{S\setminus\{\tau\}}$ and
+restrict the source to $C_S$. By excision of the other strata
+this is the two-cell extension \eqref{cc:edge}: on its locally
+closed union it is the open-closed sequence, while the
+restrictions to all omitted cells have been set to zero in the
+two successive quotients. Equivalently refine the order
+filtration by Boolean order ideals with all proper subsets of
+$S$ except $S\setminus\{\tau\}$ adjoined first; then adjoin
+$S\setminus\{\tau\}$ and $S$ successively. Naturality of the
+connecting morphism under inclusion and projection gives the
+same component. For nonincident pairs the two strata separate
+in their union, and the corresponding extension is split.
+Therefore the differential of the length filtration is
+\[
+ d|_{W_S}=\sum_{\tau\in S}\epsilon(S,\tau)u_{S,\tau}.
+\]
+It squares to zero as the first differential of an exact
+couple. On a two-dimensional face this gives equality of the
+two composites of unsigned arrows, including when their
+common value is zero.
+
+\subsection{Finite-level realization and the retained center}
+
+\begin{lemma}\label{cc:diagram-projector}
+Let a commutative algebra act on a finite diagram of finite-dimensional
+spaces over a field $K$ of characteristic zero, with equivariant
+arrows. For a specified $K$-valued character there is a single polynomial
+in finitely many of the operators that projects each space onto its entire
+generalized character space, including the zero space if the character is
+absent. Taking these projections preserves exact sequences in the diagram.
+\end{lemma}
+\begin{proof}
+Take the direct sum of the spaces in the diagram and split its finite
+commutative image algebra over a finite Galois extension of $K$.
+If the character
+is absent from that sum, use the zero projector. Otherwise the image
+algebra on the sum is finite dimensional with finitely many residue
+characters. For each pair of distinct characters select an operator
+distinguishing them. A linear combination of the selected operators
+has distinct values on all residue characters, since finitely many
+proper hyperplanes cannot cover its space of coefficients. Denote
+this combination by $H$. For each residue character $\xi$, take
+$(X-\xi(H))^m$ with $m$ at least the dimension of the sum. These
+polynomials are pairwise coprime. The Chinese remainder theorem gives
+a polynomial congruent to one modulo the power for the chosen character
+and zero modulo all the others. On the generalized $\xi$-space,
+$H-\xi(H)$ is nilpotent of index at most $m$, so evaluation gives the
+identity or zero as prescribed. If the chosen character is the only
+one, use the identity. The resulting idempotent is fixed by Galois:
+the chosen character is $K$-valued and its complement is stable.
+In a $K$-basis of the finite image algebra its coefficients thus
+belong to $K$, so it is a polynomial in the original generators over
+$K$. Every arrow commutes with this projector.
+An exact sequence therefore splits into the sequence on the image and
+the sequence on the kernel of the projector, each exact.
+\end{proof}
+
+\begin{lemma}\label{cc:marked-sums}
+Keep the common marked charts of Section~\ref{mct:section}, the
+integrated Verma action of Lemma~\ref{ov:lie}, its classical coefficient
+comparison, and all initial component labels. Let $T_1$ denote the
+full diagonal torus, $T_*$ its common-similitude subgroup, and $z\in
+T_*^+$ a strictly positive element for $N_0$. The full positive torus
+sums are equivariant for the support and coefficient arrows on the marked
+diagrams, with the character change for the classical coefficient stated
+above. They act on a common finite spectral factor on which the sum at
+$z$ is invertible, and give the action of the full torus there.
+\end{lemma}
+
+Keeping the diagonal representative of each component turns a change
+of marking into a change of basis on the period plane and on the
+coefficient. Conjugation identifies the two sets of cosets in the
+averaging sums, so the support maps and the coefficient comparison
+retain the full positive torus action. For each positive $t$, the sum
+operators for $t$ and $z^nt^{-1}$ multiply to the invertible operator
+for $z^n$ once $n$ is large. This gives the full torus action on the
+same finite spectral factor.
+
+\begin{proof}
+A good operator
+acts through the full marked trace of
+Proposition~\ref{mct:marked-transport}. For a full
+diagonal $t\in T_1^+$ use the right-translation map on
+the original tower. On a lift of an initial component
+with diagonal representative $c$, the new representative
+is $ct$ at two and unchanged away from two. Both
+are diagonal. Passing to the chosen target representative
+uses the actual change of marking in
+Proposition~\ref{mct:branches}. Equivalently one keeps
+the lifted representative until after applying the
+isogeny. In the reference frame the period plane is
+transported by the right flag action of $t$, since the
+Hodge plane in the changed basis is obtained by applying
+$t^{-1}$ to its coordinate vectors. This preserves
+every Bruhat cell and the systems of neighborhoods of
+its germs. The coefficient action is the one induced by
+the change of frame: on the Lie resolution it acts by
+conjugation on the enveloping algebra and fixes the
+highest generator. This is exactly the integrated Verma
+action of Lemma~\ref{ov:lie}. On the localized complex
+the same change of variables operates on the germ
+functions and their exterior differential, since the
+adjoint map preserves the Borel, the bracket and the
+inducing differential. These formulas are natural for
+a further change of frame and for the support triangles.
+An extra scalar translation operates on the coordinate
+of \eqref{mct:component-product}; evaluation in the
+specified character is that of
+Corollary~\ref{mct:exact-slice}. Thus the full torus
+still acts, including elements which change the
+multiplier label.
+
+In a common chart $N_0$ may become $c_2N_0c_2^{-1}$.
+Conjugation by $c_2$ identifies the representatives
+in the two averaging sums because $c_2t=tc_2$. The
+index is unchanged, and the averaged character at $t$
+is $\Delta_B(t)\delta(t)$ on either chart. Positive
+operators for the full torus commute with the common
+positive operators: multiplying the two finite sums
+uses representatives $u(tu't^{-1})$ for the composite
+cosets. Consequently the extra actions survive the
+common positive localization. For every such $t$ one
+can choose $n$ so that $z^n t^{-1}$ contracts $N_0$,
+by positivity on each of the finitely many root groups.
+The two commuting sum operators for $t$ and $z^nt^{-1}$
+multiply to the operator for $z^n$. Hence each is
+invertible on the selected common finite factor and
+the resulting actions determine the entire full torus.
+
+More explicitly, a right change by $t$ takes a level
+$K'$ to $t^{-1}K't$; diagonal representatives are carried
+from $c$ to $ct$ with exactly this change of level.
+The systems of open compact levels on the two sides
+are cofinal under intersections. The common subgroup
+is normal in the full group, being the inverse image
+of the diagonal subgroup of an abelian group. At a
+fixed component the level in the common group is the
+intersection with the conjugate of the original level
+by the diagonal representative. Replacing $(c,K')$
+by $(ct,t^{-1}K't)$ leaves that conjugate unchanged.
+On the unipotent invariants use the full finite trace
+after contraction. A torus element preserving the
+chamber carries the germs of a cell to the same
+system, since it and its inverse are homeomorphisms
+preserving the cell. Where Banach radii enter, analytic
+pullback to a sufficiently small source neighborhood
+is defined on a given target neighborhood; for a
+fixed finite collection of maps take their common
+restriction. This describes the action on the germ
+calculation, without requiring an endomorphism of
+each individual Banach lattice. Its commutation with
+the common positive operator gives the action on the
+common finite factor. All these formulas apply to
+the original localized coefficient and the classical
+coefficient comparison: on a diagonal change the
+highest line has the prescribed external character
+and a root variable of weight $\alpha$ is rescaled
+by that root. A derivative of order $m$ changes the
+character by the corresponding $m$-fold root, precisely
+the equivariance in Lemma~\ref{uc:finite-map}. They
+also apply to connecting maps, since the open and
+closed restrictions commute with the isomorphisms of
+markings before the trace is taken.
+\end{proof}
+
+For a fixed upper compact subgroup $N_0$ write
+$K_{m,b}=N_0T_b\bar N_m$ for the permitted subgroups with
+Iwahori decomposition, taking $T_b$ deep enough in the kernel
+of $\chi$ and $m\ge b$ sufficiently large. Let $V$ denote
+the smooth tower cohomology of the classical coefficient,
+canonical or subcanonical, in one degree.
+
+\begin{lemma}\label{cc:finite-level}
+On the full smooth bundle the prescribed positive finite-slope
+summand with character $\chi$ and discrete refinement
+$\delta_{\rm cl}$ is a Hecke-stable summand of classical
+cohomology at one neat finite level. Its description is
+compatible with the sum action and every good spherical
+correspondence on the marked tower. More precisely, for
+a fixed permitted $m$ and every $m'\ge m$ a power of the sum
+for a strictly positive $t$ carries $V^{K_{m',b}}[\chi]$
+into $V^{K_{m,b}}[\chi]$. Derived extension to closed
+character annuli kills the quotient of $V^{N_0}[\chi]$
+by this fixed level, and on a cofinal system of annuli
+preserves a given invertible Artin factor there in degree
+zero. The summand is taken for the full torus, including
+the discrete part of its quotient by the common torus and
+the center.
+\end{lemma}
+
+A strictly positive translation makes the contribution from
+levels below a fixed compact subgroup locally nilpotent.
+Inverting that translation on a finite-slope annulus therefore
+detects the desired generalized eigenspace at a single finite
+level. After fixing the common torus and the full center, the
+operators for representatives of the remaining finite quotient
+separate the full refinements. These representatives can be
+noncompact.
+
+\begin{proof}
+Work first on the smooth characteristic-zero cohomology of
+the full bundle, or of its subcanonical version. By
+\cite[\S4.6.1]{BCGP25} it is the colimit of the finite-level
+coherent cohomologies; all compact subgroups here act smoothly.
+The same statement follows on a normal cofinal sublevel:
+the finite quotient permutes the sheets and, over the
+characteristic-zero field, invariants are exact by finite
+averaging. For a finite ramified toroidal level map its canonical
+trace composed with pullback has the degree as scalar. For the
+cusp ideal the map from the pulled-back lower ideal to the
+upper reduced ideal has the same property with subcanonical
+trace \cite[\S4.2.1]{mctHigherColeman}. The invariants of the upper reduced
+ideal descend to the lower reduced ideal: an invariant regular
+function vanishing along every divisor above the lower boundary
+vanishes along the reduced lower boundary. In a toroidal chart
+this is also the invariant-monomial calculation on the ideals.
+Canonically extended bundles pull back on the marked charts.
+For different fans use their common refinement and the canonical
+and subcanonical coherent comparison of \cite[\S\S4.1--4.2]
+{cvBP}. Thus pullback identifies each finite group with the
+corresponding invariant subspace, with both traces compatible.
+
+The compact
+torus modulo $T_b$ and its $\chi$-projection are retained.
+Then $V^{N_0}[\chi]$ is the union of the
+$V^{K_{m,b}}[\chi]$: a smooth vector has an open stabilizer,
+and all sufficiently deep $\bar N_m$ fix it. The reverse inclusion
+is immediate. This is also the level system of
+\cite[proof of Theorem~4.6.60]{BCGP25}. At any one of these
+levels the positive operator acts on invariants by
+\[
+ U_t v=\sum_{u\in N_0/tN_0t^{-1}}utv.
+\]
+Iwahori decomposition gives these representatives independently
+of $m$, so the level inclusions commute with the same sum. Fix
+$t$ strictly positive. For $m'\ge m$ choose $n$ with
+$\bar N_m\subset t^n\bar N_{m'}t^{-n}$. For instance on each
+negative root group strict positivity expands its root lattice;
+there are finitely many roots, and the product decomposition
+gives the inclusion for the full opposite subgroup. The same
+calculation uses the actual $F_v$ root lattices at ramified or
+nonsplit dyadic places. The finite set of cosets
+\[
+ \{ut^nK_{m',b}:u\in N_0/t^nN_0t^{-n}\}
+\]
+is permuted by $K_{m,b}$. Indeed $gu\in N_0T_b\bar N_m$ for
+$g\in K_{m,b}$, $u\in N_0$, and the last two factors lie in
+$t^nK_{m',b}t^{-n}$; equality between two listed cosets is
+precisely equality modulo $t^nN_0t^{-n}$ by the Iwahori
+factorization. Thus $U_t^n V^{K_{m',b}}\subset V^{K_{m,b}}$.
+The coset sum is the stated power by the multiplicativity of
+$I(t)$ and \cite[Lemma~4.6.55]{BCGP25}, and compact-torus projection commutes
+with it. This proves that the quotient by one fixed permitted
+level is a filtered union of finite-dimensional modules on
+which $U_t$ is nilpotent.
+
+In the derived finite-slope functor of \cite[\S4.6.50]{BCGP25},
+extension to each compact character annulus annihilates each
+such finite module, since there $t$ has an invertible coordinate.
+It annihilates their filtered colimit by commutation of extension
+of scalars with colimits, so also the resulting finite-slope
+object is zero. This reasoning applies degree by degree: the
+coherent complexes are bounded, compact invariants on smooth
+representations are exact, and their finite-range truncation
+triangles give the same assertion for the cone. At the remaining
+finite level the selected generalized block is an ordinary
+finite-dimensional spectral summand. Indeed its commuting
+invertible torus matrices split into Artin local factors after
+finite scalar extension. On one such factor each discrete torus
+generator has the form $a(1+N)$ with $a\ne0$ and $N$ nilpotent.
+For the derived extension of scalars, first invert a strictly
+positive operator as in \cite[Remark~4.6.51]{BCGP25}. The
+positive monoid then generates the whole torus group, since
+a sufficiently high power of a strictly positive element
+makes any group element positive. On the classical cohomology
+the compact action is smooth. At any common finite level it
+therefore factors through a finite quotient on the selected
+block. Take its exact character projector by finite averaging.
+The split valuation lattice of the torus is free abelian;
+on a given compact character its group algebra has Laurent
+coordinates $X_1,\ldots,X_r$. For a simple factor with nonzero
+coordinates $a_i$, the Koszul complex of $X_i-a_i$ resolves
+that character. On every sufficiently large closed character
+annulus the same functions are regular parameters at their
+common zero, and one is a unit locally away from it. Their
+Koszul cohomology there is consequently the residue field in
+degree zero. If the compact torus is retained in the analytic
+character space, first split its finite torsion and choose
+generators of a torsion-free open $\mathbf Z_2^s$. The
+solid group algebra of that open is the rationalized completed
+integral group algebra by \cite[\S2.2.20]{BCGP25}. With
+generators $\gamma_j$ it is the power series algebra over
+$\mathcal O_E$ in $\gamma_j-1$, with the uniformizer inverted.
+After twisting by the compact character, the additional
+Koszul operators are multiplication by these variables.
+Successively taking the coefficients of exponent zero splits
+their quotients continuously and proves strict exactness of
+the associated resolutions before inverting the uniformizer.
+On a weight polydisc the corresponding coordinates have
+the same Koszul calculation. This gives the result in the
+solid category as well. Induction on
+the length of a finite Artin block using its simple quotients
+gives exact base change on that block. The natural map recovers
+the original matrices, since evaluating an analytic function
+in the commuting nilpotents uses its finite Taylor expansion.
+On all larger annuli the restriction is the identity on this
+finite module, so the derived limit introduces no higher
+term. Equivalently the finite-dimensional part of the compact
+operator decomposition is the fixed-field spectral summand in
+\cite[Proposition~5.1.4]{mctHigherColeman}; its commuting operators split
+it further by the Chinese remainder theorem.
+The $\chi$-projection on the actual finite character marking is
+a rational direct summand. Take the simultaneous good-Hecke
+primary in the finite commuting image as in
+Section~\ref{uc:section}. These operations give a direct
+summand at the fixed neat level and commute with tame Hecke
+operators. At the original full similitude level use all
+initial finite components and the exact central slice of
+Corollary~\ref{mct:exact-slice}; the pullback and trace maps are
+those of Proposition~\ref{mct:marked-transport}. They transfer
+this same supported calculation, including its abutment, to
+the original full-group coefficient. If a neat common sublevel
+is used for the comparison, the finite original-level
+idempotent acts on the full retained orbit, so the result still
+has its original Hecke action.
+
+To specify the full dyadic refinement, put $T_1$ for the
+diagonal torus of the full group and $T_*$ for its intersection
+with the common-similitude group. The positivity inequalities
+for both tori use the same root subgroups of the derived group.
+Take $T_b$ to be a sufficiently deep open subgroup of the full
+compact torus and use the full finite orbit of the marked
+components. For every $a\in T_1^+$, one has
+$aN_0a^{-1}\subset N_0$, $a\bar N_ma^{-1}\supset\bar N_m$,
+and $aT_ba^{-1}=T_b$. Thus the coset permutation just proved,
+with $m'=m$ and $t^n=a$, shows that the genuine sum $U_a$
+preserves $V^{K_{m,b}}$ at that same finite level. The intermediate
+subgroup is $K_{m,b}\cap aK_{m,b}a^{-1}$; its cosets are
+represented by $N_0/aN_0a^{-1}$. On the marked tower the
+right action carries a component representative $c$ to $ca$.
+With every component and its coefficient transition retained,
+these sums act on the original coefficient and support diagram
+by Lemma~\ref{cc:marked-sums}.
+
+Here is the effect on a finite common primary. If $z\in T_*^+$
+is strictly positive, $z^na^{-1}$ belongs to $T_1^+$ for all
+large $n$. The two commuting sums for $a$ and $z^na^{-1}$
+have invertible product $U_z^n$, so the positive action extends
+to $T_1$. Write $c(b)=bI_4$. For each $a\in T_1$,
+$a^2=c(\nu(a))s_a$ with $s_a\in T_*\cap\operatorname{Sp}_4$.
+Let $Z_1$ denote the full scalar center. The kernel of the
+multiplier is contained in $T_*$, and the multipliers of $Z_1$
+are the squares. Thus $T_1/(Z_1T_*)$ is a quotient of the
+finite group $\prod_{v\mid2} F_v^\times/F_v^{\times2}$.
+Indeed each local valuation contributes only its parity, and
+the unit squares contain $1+2^3\mathcal O_{F_v}$:
+for $x$ in this subgroup the polynomial $X^2-x$ at $1$
+has error of valuation at least $3v(2)>2v(2)$.
+Newton iteration doubles the excess of the error valuation
+over $2v(2)$ while the approximations remain units, so the
+corrections converge to zero and the limit is a square root.
+The quotient of the units by this open subgroup is finite.
+For example, if $F_{v_1}=F_{v_2}=\Q_2$ at two distinct places,
+the character
+\[
+ a\longmapsto
+ (-1)^{v_2(\nu(a_{v_1}))-v_2(\nu(a_{v_2}))}
+\]
+is trivial on $T_*$, on $Z_1$ and on the entire compact torus.
+It takes the value $-1$ on a diagonal element with multiplier
+$2$ at $v_1$ and $1$ elsewhere. Two extensions differing by
+this character cannot be distinguished by their compact
+restrictions.
+The common refinement and the full center therefore leave only
+finitely many extensions of the character. The Artin projectors
+of Lemma~\ref{cc:diagram-projector}, applied to the commuting matrices of
+representatives of this quotient, select the given full
+$\delta_{\rm cl}$. They are polynomials in the actual sums and
+their inverses on the finite-slope block. They commute with
+every coefficient map and every boundary map above. Consequently
+a calculation using only $T_*^+$ before this last projection
+gives the direct sum of the full refinements extending it, and
+applying the specified projector gives the required individual
+summand at the same original finite level.
+\end{proof}
+
+\begin{theorem}\label{cc:cousin}
+On the finite source family and the arithmetic hypotheses of
+Theorem~\ref{uc:strict}, the complex of the $W_S$ with
+$W_S$ in degree $D-|S|$ and differential
+$\sum_{\tau\in S}\epsilon(S,\tau)u_{S,\tau}$ computes the
+cohomology of the original refined summand of the canonical
+coherent complex of parallel weight $(1,1;-2)$, after extending
+scalars to $C$. It also computes the corresponding subcanonical
+summand. This summand has the original good spherical character
+$\psi$, smooth compact character $\chi$ and algebraically
+untwisted dyadic refinement $\delta_{\rm cl}$.
+For the donor of Proposition~\ref{ofn:donor}, the smooth
+central character is $|\cdot|_{\mathbf A_{F,f}}^2$.
+\end{theorem}
+
+The Bruhat length filtration gives an exact couple of supported
+localization triangles for the classical bundle. On the refined
+Hecke summand the outside cells vanish and each surviving cell
+contributes only in its length, leaving one row with the actual
+Cousin differential. Its cohomology therefore recovers the
+finite-level summand, including the smooth central character.
+
+\begin{proof}
+Filter the actual smooth classical bundle on the infinite
+original tower by the inverse images of the Bruhat length
+filtration; on the common family this is
+\cite[Proposition~4.6.15, Remark~4.6.16]{BCGP25}.
+The terms are the original extensions by zero on the Shimura
+variety. Its exact couple consists of the supported localization
+triangles, equivariant for the Borel and the marked tame
+correspondences. Take compact unipotent invariants with the
+algebraic twist indicated above, positive finite slope, and
+then the common primary and the specified full-torus projector of
+Lemma~\ref{cc:diagram-projector} on the equivariant diagram of
+Lemma~\ref{cc:marked-sums}. In cohomology the resulting sequences
+remain exact by the Artin-factor decomposition used
+in Section~\ref{uc:section}. Taking the bounded finite window
+can be done on the original geometric diagram by
+Lemma~\ref{mct:finite-spectral-label}; the connecting maps in
+particular are retained.
+
+For the classical coefficient the horizontal action at each
+label is the scalar $\langle\mu_\tau,\kappa\rangle=-2$,
+with the common-scalar splitting and signs checked in
+Section~\ref{cv:section}. Thus the outside-cell conclusion
+of Proposition~\ref{cv:outside} applies to this entire
+specified primary. All its outside terms are zero. By
+Proposition~\ref{uc:vertex}, on the remaining $C_S$ the term
+in the length spectral sequence is concentrated in its length
+$\ell_S$. Its $E_1$ page is therefore one row, with the stated
+$W_S$ in increasing cohomological degree and with differential
+computed in \eqref{cc:edge}. A $d_r$ for $r\ge2$ changes the
+row by $1-r$, hence vanishes; there is just one nonzero
+filtration quotient in each total degree. Consequently the
+cohomology of the displayed complex agrees canonically with
+the corresponding total cohomology. Equivalently the bounded
+filtered complex with these one-degree graded objects has its
+usual Cousin complex as a representative: attach the strata
+successively by their actual boundary morphisms. The statement
+about cohomology and good-Hecke equivariance already follows
+from the single-row argument, without constructing a separate
+derived action of every Hecke operator. The comparison between
+cusp and full on this whole row follows from the same natural
+maps of triangles in Proposition~\ref{uc:vertex}. By
+Lemma~\ref{cc:finite-level} the abutment is the simultaneous
+refined summand at a single neat finite level and embeds
+Hecke-equivariantly in the original good-Hecke primary there.
+
+For the donor, the actual full adelic center on its original
+module has the character of Section~\ref{oc:section},
+\[
+ \Omega(a)=N_{F\otimes\Q_2/\Q_2}(a_2)^2
+                    \prod_{v<\infty}|a_v|_v^2 .
+\]
+The factor contributed by the external character $\lambda$ on
+that center is exactly $\prod_{\tau\in I}\tau(a_2)^2$.
+Retaining all finite labels and dividing by this algebraic
+factor leaves $\prod_{v<\infty}|a_v|_v^2$ on the smooth
+coherent realization. The exact projector for any deep
+trace-zero central subgroup, its old finite quotient and the
+initial tame labels is the one of Corollary~\ref{mct:exact-slice};
+Lemma~\ref{oc:center} fixes the original full central character.
+In particular this calculation keeps the values on finite ray
+classes as well as on small compact units. The product formula
+extends this finite character to the Hecke character
+$|\cdot|_{\mathbf A_F}^2$. The ratio of any two such extensions
+has trivial finite part. Its archimedean restriction is therefore
+trivial on the diagonal $F^\times$. Weak approximation gives
+density of this subgroup in $(F\otimes_{\Q}\mathbf R)^\times$,
+including every sign component. This proves uniqueness and
+identifies the full smooth center required in
+Proposition~\ref{ncs:native-classical}.
+\end{proof}

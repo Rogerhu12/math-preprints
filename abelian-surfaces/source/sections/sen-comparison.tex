@@ -1,0 +1,747 @@
+\section{Sen descent under prime-to-three markings}
+\label{sen:section}
+
+Let \(p=3\), let \(F\) be totally real and put
+\[
+ G^*=\{g\in {\rm Res}_{F/\mathbf Q}{\rm GSp}_4:
+                   \nu(g)\in\mathbf G_m\}.
+\]
+The inclusion in this formula uses the diagonal rational multiplier.
+Use the Hilbert--Siegel PEL datum for \(G^*\), a neat level, and one
+sufficiently small uniform pro-\(p\) level \(K_p\). For a rational point of the
+center, given by a scalar \(a\in F^\times\) in the level, every finite valuation of \(a\)
+is zero and \(a^2\in\mathbf Q^\times\). Thus \(a^2=1\), and
+neatness leaves \(a=1\). The intersection of the closure of the
+rational center with the open level is the closure of the
+intersection. Hence the effective group of the infinite \(p\)-frame
+torsor is \(K_p\), at the original level and at each of its
+away-\(p\) sublevels. For a general Shimura datum the effective
+group is described in \cite[\S4.1]{senRCL}. All coefficients in
+this section use this actual torsor.
+
+Fix a finite extension \(L/\mathbf Q_p\), a uniformizer \(\varpi\),
+and an embedding in \(\mathbf C_p\). The finite enlargements of
+\(L\) and the shrinkings of \(K_p\) or of a prescribed finite
+list of radii below take place at the original level. Write
+\(U\) for a toric chart of that level over \(L\), with fixed
+Hodge--Tate domain as in \cite[Proposition~6.2.8]{senRCL}. Write
+\(U_n\) for its independent tower of \(p^n\)-th roots of the chart
+coordinates in the pro-Kummer-\'etale site. The rings at the finite toric stage, at the infinite toric stage,
+and on the joint tower are respectively
+\[
+ A_n=\mathcal O(U_{n,\mathbf C_p}),\qquad
+ A_\infty=\widehat{\mathcal O}(U_{\infty,\mathbf C_p}),\qquad
+ B_\infty=\widehat{\mathcal O}
+       (\widetilde U_{\mathbf C_p}\times^{\rm fs}_{U_{\mathbf C_p}}
+                                      U_{\infty,\mathbf C_p}).
+\]
+Here \(\widetilde U\) is the infinite \(p\)-frame torsor and
+\({\rm fs}\) denotes the fiber product of fine saturated log spaces.
+A subscript \(Q\) adds good away-\(p\) markings. A finite
+set of markings means an actual congruence condition on the
+prime-to-\(p\) torsion, with the \(p\)-adic lattice collection fixed.
+The principal levels used in a calculation can be chosen first at
+the fixed old places. Flag markings at \(Q\) are obtained by taking
+the corresponding orbits of full markings.
+
+Use a smooth fan for the bottom lattice in the chart calculations.
+Here regularity refers to that lattice; no regularity in the
+enlarged lattice of a new marking is implicit. The calculations
+take place on individual stratum charts. For a
+cone meeting the positive-definite cone, an integral automorphism
+preserving it permutes its finitely many primitive extremal rays.
+Their sum is positive definite because its kernel is the intersection of
+the kernels of the positive-semidefinite generators, and a positive
+definite combination has zero kernel. The stabilizer on the cusp
+lattice is therefore finite, and neatness removes its action.
+The remaining changes of cusp representative act by their actual
+descent maps. Over \(L\) an orbit of components is retained with
+its permutation action.
+
+\subsection{The scalar towers at a boundary chart}
+
+\begin{lemma}\label{sen:markings}
+Fix a representative of a cusp and a cone, using its inverse image
+as the real cone at a finer level. On a fixed principal chart
+the non-toric base for the new markings is finite \'etale over the
+old one. On passing to any finer \(p\)-frame level its pullback
+gives the joint non-toric base, with the open and closed factors
+specified by Galois-stable sets of cusp lifts. Over this base the map on
+the torus torsors is induced locally, after an integral finite
+\'etale extension, by a prime-to-\(p\) inclusion \(M\subset M_Q\)
+of character lattices.
+\end{lemma}
+
+The torus and period lattices describe the extra choices in a
+cusp marking. Computing the division points on both lattices
+identifies the lifts of the correspondence together with the
+action on the corresponding sections.
+
+\begin{proof}
+The characteristic-zero cusp data are the abelian block, the
+torus and period lattices \(X,Y\), the two division maps \(c_n\)
+and \(c_n^\vee\) at a principal level \(n\), and the trivialization
+of their biextension. The last datum gives the torus torsor.
+The moduli descriptions are \cite[Propositions~6.2.3.18,
+6.2.3.21 and 6.2.4.7]{dtsLanRev}. Use the integral
+normalizations of \cite[Propositions~6.1, 7.4, 8.1 and 8.4]{dtsLanFlat}.
+On the fixed principal presentation in the proof of
+\cite[Proposition~8.7, pp.~43--44]{dtsLanFlat}, the abelian
+block \(D\) and the maps \(c_n:n^{-1}X\to D^\vee\),
+\(c_n^\vee:n^{-1}Y\to D\) extend to the normalized non-toric base
+\(C\). This use of the abelian block works also when the modified
+base over the smaller Shimura variety is only proper.
+
+For a new rational prime \(q\nmid np\), the \(q\)-torsion of \(D\)
+and of \(D^\vee\) is finite \'etale. Over \(C\) take the schemes of
+markings on these groups and on the two constant graded lattices
+with their indicated twists. For an integral basis of \(n^{-1}X\)
+and one of \(n^{-1}Y\), also take the fibers of multiplication by
+\(q\) over the values of \(c_n\) and \(c_n^\vee\). These fibers are
+finite \'etale. The liftability, endomorphism and pairing relations
+select a Galois-stable subset of this finite geometric generic
+fiber. Over a connected normal base a finite \'etale cover is the
+disjoint union of its normal integral components. The selected
+subset therefore extends to an open and closed subcover. The
+quotient of the finite locally constant set of full markings by
+the prescribed orbit relation still defines a finite \'etale cover.
+This construction allows a marking at one place above \(q\) by
+forgetting the remaining factors. Higher powers and several primes
+are obtained by taking the corresponding division fibers.
+
+The characteristic-zero identification follows from the two
+restriction maps from \((nq)^{-1}X,(nq)^{-1}Y\) to \(n^{-1}X,n^{-1}Y\),
+whose lifts are exactly those division points. The graded marking
+and the non-toric extensions also have the Tate-module description
+in \cite[\S3, pp.~11--13]{dtsLanFlat}. At finer \(p\)-level the two
+prime-power parts of a marking reconstruct the full marking by the
+Chinese remainder theorem. The finite \'etale candidate and its
+pullback to the finer normal \(p\)-level are normal. Equations
+(8.2)--(8.6) of \cite{dtsLanFlat} construct the actual bases as finite
+normalizations in their generic fibers. For nested levels with fixed
+integral lattice collection the auxiliary targets and their maps
+can be retained by projecting the compatible cusp representatives
+to the old auxiliary levels. Both finite normalizations consequently
+agree with the candidates. Over the fixed field \(L\), retain the
+entire Galois orbit of a cusp lift, with the action permuting its
+members. An individual component can be selected over \(L\) precisely
+when it is already defined there.
+
+Finally \cite[Propositions~8.7 and 8.14, Theorem~10.13]{dtsLanFlat}
+identifies the actual torus torsors, their character lines with
+multiplication, the saturated cone algebra and its boundary
+completion. The unipotent translation lattice at a principal
+level changes at \(q\) by a subgroup of \(q\)-power index, since
+away from \(q\) the markings are unchanged and the integral
+unipotent group at \(q\) is pro-\(q\) on its additive root groups.
+The same holds for the subgroup defining the cusp at an
+intermediate level. On an open set trivializing the old split torus
+torsor, take the inverse image of its identity section in the new
+torsor. Over the new non-toric base this is a torsor under the kernel
+of the torus isogeny. Its order is prime to \(p\). It is finite
+\'etale, and its tautological section identifies the map of the
+torsors with the isogeny of split tori. Descent retains the action
+on these sections.
+\end{proof}
+
+Write \(P(V)=\sigma^\vee\cap V\) for the monoid of a cone in a
+character lattice \(V\). The normalized joint lattice for the
+independent toric tower and the tame marking is
+\[
+ M_Q+p^{-n}M=p^{-n}M_Q.
+\]
+Indeed multiplication by \(p^n\) is bijective on \(M_Q/M\).
+Saturation gives \(P(p^{-n}M_Q)\), since the generated group
+is \(p^{-n}M_Q\) and the real cone is unchanged. Already for
+\(y^7=x,\ t^3=x\) the ordinary tensor equation \(y^7=t^3\)
+omits \(z\) in the normalization \(y=z^3,\ t=z^7\). The missing
+element remains missing over \(\mathbf Q_3\).
+
+\begin{lemma}\label{sen:scalar}
+Use a relative monomial chart with its Gauss norm in the toric
+variables. Rational localization on the coefficient base is
+allowed. In the assertions below about arbitrary finite diagrams,
+the present norm-one assertion is used only for these charts.
+On the independent toric tower the normalized projection to
+\(p^{-n}M_Q\) has norm at most one for every \(Q\).
+Fix a \(\mathbf Z_p\)-basis of
+\(\Gamma={\rm Hom}(M,\mathbf Z_p(1))={\rm Hom}(M_Q,\mathbf Z_p(1))\).
+On the kernel of the coordinate projection retaining the characters
+trivial on \(p^n\gamma_i\), \(1-\gamma_i^{p^s}\) has inverse of norm
+at most \(p^{1/((p-1)p^{\,n-s})}\) for \(n\ge s\).
+The estimates also hold on every reduced boundary intersection and
+after tensoring with the finite \'etale non-toric marking.
+\end{lemma}
+
+\begin{proof}
+In the saturated monoid algebra the projection keeps the indicated
+monomials and deletes the others. This agrees on the dense torus
+with the normalized trace by character orthogonality, and extends
+continuously to the Gauss completion. On a deleted monomial the
+indicated coordinate has character value of order at least
+\(p^{n+1-s}\) on \(\gamma_i^{p^s}\). The identity
+\(v_p(1-\zeta_{p^a})=1/((p-1)p^{a-1})\) gives the bound on each
+coefficient. For the joint kernel, on each monomial use the first
+coordinate of maximal \(p\)-denominator. In the Koszul complex,
+contraction by that coordinate divided by \(1-\gamma_i^{p^s}\)
+is a bounded homotopy. A face keeps precisely the monomials on
+the face, so the same calculations apply to its coordinate ring.
+The reduced boundary and its ideal can also be computed by the
+finite complex of intersections.
+
+For the non-toric directions choose a chart on the old base, with
+its fixed constants for the finite \'etale maps and rational
+localizations in the chart as in
+\cite[Proposition~2.2.14]{senRCG}. Its projections and the
+kernel inverses are linear over the old base fixed by that group.
+A finite projective integral coefficient algebra is the image of
+an integral idempotent on a finite free module. The coordinatewise
+operators and their inverses commute with this idempotent and have
+their original bounds. The integral lattice used here agrees with
+the bounded one after finite \'etale extension. Indeed, if \(D^+/A^\circ\)
+is finite \'etale and \(u\in D^+[1/p]\) is power-bounded, then
+\({\rm Tr}(uv)\in A^\circ\) for all \(v\in D^+\), by testing at
+the analytic points. The perfect trace pairing gives \(u\in D^+\).
+Descent from the torus-trivializing torsor of Lemma~\ref{sen:markings}
+uses a group of prime-to-\(p\) order and its norm-one Reynolds
+projection, after faithfully flat \'etale base change if necessary.
+These arguments use the finite \'etale algebra itself, without an
+extension splitting all its residue fields.
+\end{proof}
+
+\paragraph{Effect of a rational restriction.}
+The bound one for the normalized trace need not persist on a
+domain defined by inequalities in the torus coordinates. Over
+$\mathbf C_3$, take $|T-1|\le |3|$, put $z^{3^{n+1}}=T$ and
+choose $a$ of absolute value $|3|^{1/3^{n+1}}$. Every geometric
+point has $|z|=1$ and $|z-1|\le |a|$. Indeed all the intermediate
+binomial coefficients of $(1+(z-1))^{3^{n+1}}$ are divisible by
+three, so the top power has absolute value at most $|3|$.
+The function $(z-1)/a$ is power-bounded. Its normalized trace to
+the stage $z^3$ is $-1/a$, since the three translates of $z$
+sum to zero. Its norm exceeds one. The estimates below on Gauss
+charts use Lemma~\ref{sen:scalar}. For a fixed system of mixed
+rational domains the replacement is the positive logarithmic
+error of Lemma~\ref{lem:mixed-toric-sen} and
+Proposition~\ref{prop:mixed-marked-frame-bar}, with the chart,
+cover, and coefficient hypotheses there. The comparison of
+diagrams only applies to morphisms already constructed on those
+domains.
+
+\subsection{A fixed invariant basis on the joint tower}
+
+Let \(W\) be a member of a fixed finite list of orthonormalizable
+analytic sources. The basic case is the Banach space of analytic
+functions on a fixed uniform group neighborhood with its right
+regular translation action. The integral coaction and the fixed
+shrink providing a basis invariant modulo a positive power of \(p\)
+are those in the proof of \cite[Theorem~4.5.4,
+pp.~77--80]{BCGP25}. For a relative analytic source on a flag
+chart, tensor products with its coefficient algebra below are
+over the functions on that fixed chart via the Hodge--Tate map.
+Restrict to the finite collection of small charts on which the
+indicated orthonormalizable presentations exist.
+
+\begin{proposition}\label{sen:base}
+On a relative monomial chart as in Lemma~\ref{sen:scalar},
+there is an independent toric level \(n\), chosen on the original
+chart, such that at every auxiliary level the derived \(K_p\)
+invariants of \(B_{Q,\infty}\widehat\otimes W\) have a Banach
+model \(A_{Q,\infty}\widehat\otimes_{A_n} S_n\) in degree zero.
+Here \(S_n\) is the original \(K_p\)-invariant Sen module, with
+its original \(\Gamma\)-action. On integral models of this
+comparison the cohomology of the error cone is killed by a
+fixed power of \(\varpi\). The same assertions hold on the
+closed boundary intersections. The constants are uniform in the
+away markings.
+\end{proposition}
+
+The joint spaces give a nerve on which one can compute the
+comparison before taking the quotient. The finite-precision
+calculation on log affinoid perfectoids then passes to the
+required base and induced log structure.
+
+\begin{proof}
+The normalized joint spaces on p.~78 and equations (4.5.6)--(4.5.8)
+in the proof of
+\cite[Theorem~4.5.4]{BCGP25} give on the original chart a
+\(K_p\)-invariant Banach basis over \(A_n\) and an actual equivariant
+change of basis
+\[
+        B_\infty\widehat\otimes_{A_n}S_n
+                   \ \xrightarrow{\ \sim\ }\
+                           B_\infty\widehat\otimes W .
+\]
+For the analytic function source the same modules and basis occur
+in \cite[\S7.3, Steps~3--4]{senRCL}. The integral basis and its
+inverse have fixed bounds on the given old chart. Apply the
+structural ring map \(B_\infty\to B_{Q,\infty}\) to both matrices.
+The structural map preserves power-bounded functions. The matrices
+remain inverse bounded maps, including for an infinite Banach
+basis because they act on convergent coefficient sums. Their integral
+bounds and the convergence of each column persist under pullback.
+The basis vectors remain \(K_p\)-fixed. Thus only the action on
+\(B_{Q,\infty}\) occurs in their \(K_p\)-cochains.
+
+For the scalar calculation temporarily add all prime-to-\(p\)
+toric roots as well. Both the independent tower and its product
+with the frame torsor are then log affinoid perfectoid, as in
+\cite[proof of Proposition~6.2.8]{senRCL}. The same holds
+after the new markings, since on the full-root tower the tame character
+lattices have the same divisible hull, and the remaining marking is
+finite \'etale by Lemma~\ref{sen:markings}. The actual \(K_p\)-torsor
+has a \v Cech nerve given by its product with \(K_p^\bullet\).
+Almost acyclicity of the integral structure sheaf modulo \(p^m\)
+on log affinoid perfectoids, applied to this nerve, computes
+the derived invariants up to almost isomorphism. Passing from all
+roots back to \(p\)-power roots uses the group with trivial pro-\(p\)
+Sylow of \cite[Lemma~3.1.5 and Remark~3.2.2]{senRCG}, whose finite
+averages are integral. This proves
+\[
+  A_{Q,\infty}^{+}\longrightarrow
+                   R\Gamma_{\rm cont}(K_p,B_{Q,\infty}^{+})
+        \quad\text{is an almost quasi-isomorphism}.
+\]
+Superscript \(+\) here denotes the completed integral structure
+lattice. The use of all roots ensures the divisible log structure
+required by the log affinoid perfectoid acyclicity theorem.
+
+Modulo \(p^m\) the chosen \(c_0\) Banach lattice becomes a direct
+sum of discrete modules. A continuous cochain on the compact
+space \(K_p^j\) with values in that direct sum has finite image
+and therefore finite coordinate support. Consequently the
+direct-sum calculation holds on the cochains at each precision.
+Take derived \(p\)-completion. If the cohomology of a complex
+over \(\mathcal O_{\mathbf C_p}\) is almost zero, the derived
+tensor of the complex with the flat idempotent maximal ideal
+\(\mathfrak m_{\mathbf C_p}\) is zero. Multiplication by
+\(\varpi\) factors through this tensor, by the \(L\)-Galois-equivariant map \(1\mapsto\varpi\). It survives
+derived completion. The fixed denominators in the change of
+basis and in its inverse give the stated common integral bound.
+Boundary intersections use the same torsor descent with the
+induced log structure, as in \cite[proof of Proposition~6.2.8]{senRCL}.
+\end{proof}
+
+It matters here that invariants are taken before applying the scalar
+kernel inverses. On a disk with a frame root and an independent root,
+write \(t^{p^m}=x=s^{p^k}\), \(k\ge m\). Over splitting constants
+the normalized sheets have equations \(t=\xi s^{p^{k-m}}\).
+The group acting on the independent roots fixes \(t\) and can move
+\(\xi\). A kernel inverse computed from \(s\)-exponents alone on
+the joint tower would assign a nontrivial character to a fixed
+element.
+
+\begin{corollary}\label{sen:arith}
+For the analytic function source in Proposition~\ref{sen:base}, a
+single \(L\), a single toric level and a single cyclotomic Sen level
+suffice for the fixed finite list of charts and radii, including
+the reduced boundary intersections, as the away markings vary.
+The arithmetic Sen operator on the resulting locally analytic
+sheaf is \(-\theta_\mu\) in the conventions of
+\cite[Theorem~7.2.1]{senRCL}. For the flag coefficients satisfying
+the hypotheses of \cite[Theorem~4.5.4(4)]{BCGP25} this is the
+horizontal action in that theorem's convention.
+\end{corollary}
+
+Differentiate the analytic action on the sufficiently deep
+subgroup and compare it with the cyclotomic coordinate. The same
+calculation on the cusp ideal permits one common bound for the
+specified maps.
+
+\begin{proof}
+The action of the subgroup \(p^n\Gamma\) on \(S_n\) is analytic
+on its defining disk after a fixed further shrink. The analytic
+operator matrix and its inverse are bounded there on the fixed
+old basis. On \(A_{Q,\infty}\widehat\otimes_{A_n}S_n\), multiply
+an orbit function by this inverse analytic matrix. A vector is
+analytic on the disk if and only if its coefficient orbit function
+is analytic there. For a completed orthonormalizable basis this
+criterion is applied in the Banach space of convergent coordinate
+families, with the same uniform matrix bounds.
+
+On a pure toric chart the scalar analytic vectors at this radius
+are exactly \(A_{Q,n}\). Indeed projection to a single monomial
+is bounded. A finite-order character has constant orbit on a smaller
+open disk. Analytic continuation makes an analytic orbit constant
+on the entire disk, forcing that character to be trivial on
+\(p^n\Gamma\) whenever the coefficient is nonzero. All the retained exponents
+are fixed. On the non-toric old chart the scalar conclusion and
+the bounded change of basis are
+\cite[Proposition~2.2.14, Theorem~2.4.4 and
+Proposition~2.4.10]{senRCG} applied on this fixed chart.
+Lemma~\ref{sen:scalar} gives on the added coefficient the same
+trace and kernel-inverse bounds, with the latter tending to one.
+All operations commute with the integral idempotent for the new
+non-toric marking. Thus the finite-level module can be taken to be
+\(A_{Q,n}\widehat\otimes_{A_n}S_n\).
+
+Apply the arithmetic step over the fixed field of definition.
+With \(L_{\rm cyc}\) the completed cyclotomic extension, on a
+finite toric level the traces are
+\(\mathrm{id}\widehat\otimes{\rm Tr}_j\) on
+\(\mathcal O(U_{Q,n,L})\widehat\otimes_L L_{\rm cyc}\).
+This is the calculation of \cite[Lemma~7.3.1 and \S7.3,
+Step~4]{senRCL} on the old chart. At fixed \(n\) a target regular
+cone gives a finite direct sum decomposition after a tame
+character-lattice change. For each coset take the representative
+whose noninvertible coordinates lie in \([0,1)\), and choose a
+representative modulo the integral invertible coordinates.
+Multiplication by these monomials gives the Gauss lattice over
+the old toric algebra. The non-toric marking and the unit-section
+cover are the finite \'etale coefficients of
+Lemma~\ref{sen:markings}. The arithmetic traces and the inverses on
+their kernels therefore have the old bounds at this fixed level.
+The arithmetic action is semilinear on the constants and respects
+the model over \(L\). In particular the argument retains a
+nonsplit finite \'etale marking algebra over \(L\).
+
+In the iteration in \cite[Proposition~2.4.10]{senRCG} the bounds
+depend on the trace constants and the distance of the generator
+matrix to the identity. After the old geometric change of basis
+the matrix and its inverse are the pullbacks of the old ones.
+The arithmetic basis constructed in \cite[\S7.3, Step~4]{senRCL}
+and its bounds can therefore also be pulled back at one fixed
+cyclotomic level. The logarithm of a fixed sufficiently small
+cyclotomic generator has a fixed denominator. The identification
+of its derivative on the actual locally analytic sheaf and on its
+boundary variants is precisely \cite[Theorem~7.2.1]{senRCL}.
+The short exact resolution by boundary intersections in
+\cite[Proposition~6.2.8]{senRCL} gives the same comparison for
+the cusp ideal. Taking maxima over the given finite list finishes
+the proof.
+\end{proof}
+
+\subsection{Natural diagrams and uniform integral errors}
+
+\begin{lemma}\label{sen:diagram}
+Let \(I\) be an indexing category, and give
+\({\rm Fun}(I,D(\mathcal O_L))\) its pointwise \(t\)-structure.
+Let \(f\) be a natural morphism with cone \(C\). Suppose that
+\(C\) takes values in degrees \([a,b]\), and that
+\(\varpi^c H^j(C(i))=0\) for every \(i,j\). Then
+\[
+                \varpi^{c(b-a+1)}1_C=0
+                         \quad\text{in }{\rm Fun}(I,D(\mathcal O_L)).
+\]
+\end{lemma}
+
+\begin{proof}
+The heart is the ordinary category of \(\mathcal O_L\)-module
+diagrams. Thus each \(H^j(C)\) is annihilated by \(\varpi^c\)
+in the heart. In a triangle \(A\to B\to D\), suppose
+\(u1_A=v1_D=0\). The composite of \(v1_B\) with \(B\to D\)
+vanishes, so \(v1_B\) factors through \(A\to B\). Multiplying by
+\(u\) yields \(uv1_B=0\). Apply this argument successively to the
+canonical truncation triangles of \(C\). The proof takes place in
+the diagram category and includes its given coherences.
+\end{proof}
+
+Here are applications with the indicated original arrows. The
+map computing the \(K_p\)-invariants in
+Proposition~\ref{sen:base} is the \v Cech comparison for the
+actual torsor with its integral structure sheaf. It is natural
+for restriction of charts, for restriction to a closed boundary
+intersection with its induced log structure, and for the pullback
+between two levels. The integral estimate was tested with a basis
+at the vertices of this natural map. A change of basis on an
+intersection has norm and inverse norm bounded by the two original
+changes there. For finite \'etale trace the \v Cech maps commute
+with the sum over its sheets. For a toric level the same trace on
+a compatible cone sends \(X^\lambda\) to zero outside the old
+lattice, and to the index times \(X^\lambda\) on the old lattice.
+This follows on the dense torus and extends to the normal
+coefficient rings and preserves the reduced cusp ideal. A compact
+away-\(p\) correspondence has its actual two level maps and this
+trace. A prime-to-\(p\) isogeny identifies the \(p\)-frame on the
+two legs and intertwines the Hodge--Tate maps. The two computations
+of the Sen operator therefore give the same map under that
+identification. The arithmetic construction is natural in a
+morphism of the underlying Galois representations, by
+\cite[Theorem~7.2.1 and \S7.4]{senRCL}.
+
+In the Hodge--Tate domains defined using normalized blowups, the
+formal completions at the strata and both successive modifying
+ideals are those of \cite[Theorem~4.4.36(2)--(4)]{senBP}. Both ideals
+on a boundary chart come from its lower Shimura base. Their
+pullbacks and products on a fixed finite diagram retain this
+property. On each toric trivialization, blowing up an ideal from
+the lower base commutes with extending by the flat monoid algebra.
+After normalizing, the chart on the same cone is the saturated
+monoid algebra over the normalized modified base, since it is finite
+over the pullback, is normal and has the given generic fiber.
+Lemma~\ref{sen:markings} then applies by finite \'etale base
+change. A fan subdivision changes the covering charts. All
+computations on a cone or its faces use the saturated monoids of
+those charts. The assertions above concern the corresponding
+level, restriction and trace maps.
+
+For a source \(M\) in the algebraic block of the BGG category
+\(\mathcal O(\mathfrak g,\mathfrak b)\), the two whole global
+complexes satisfy the identities of \cite[Theorem~4.7.1]{BCGP25},
+\[
+ \begin{split}
+ R{\rm Hom}_{\mathfrak g}
+       (M,R\Gamma_{\mathrm{\acute et}}({\rm Sh},\mathbf Q_p)^{\rm la})
+                       \widehat\otimes\mathbf C_p
+   &\simeq R\Gamma({\rm Sh}^{\rm tor},
+                          {\rm VB}^{\rm red}({\rm Loc}(M))),\\
+ R{\rm Hom}_{\mathfrak g}
+       (M,R\Gamma_{\mathrm{\acute et},c}({\rm Sh},\mathbf Q_p)^{\rm la})
+                       \widehat\otimes\mathbf C_p
+   &\simeq R\Gamma({\rm Sh}^{\rm tor},
+                {\rm VB}^{\rm red}({\rm Loc}(M))\otimes\mathcal I^{\rm sm}).
+ \end{split}
+\]
+Here completed cohomology at the chosen tame level is understood
+on the left, and \(\mathcal I^{\rm sm}\) is the boundary ideal on
+the smooth tower. The proof uses a single global realization of
+\(M^\vee\otimes\mathcal O^{\rm la}\otimes
+\bigwedge^\bullet\mathfrak g^\vee\). Consequently an original
+source morphism induces the corresponding cochain morphism,
+and a finite external product of local sources is taken before
+global realization. The full and compact-support comparisons use
+the same map of integral sheaves for the boundary ideal and its
+inclusion in the structural sheaf.
+
+A coefficient family on a weight affinoid can also be kept in
+this calculation. Let \(A^+\) be its separated, complete,
+\(\varpi\)-torsion-free integral model. Suppose the analytic
+source on a chart has a basis over the completed tensor of
+\(A^+\) with the old flag-ring lattice and an analytic coaction
+bounded on one fixed radius. Lifting a residue basis of \(A^+\)
+as in the successive-expansion argument below gives a basis over
+\(\mathcal O_L\). The coefficient
+smallness used in \cite[proof of Theorem~4.5.4]{BCGP25} applies
+to the resulting orthonormalizable presentation. If its coaction
+has norm at most \(p^b\), rescaling each nonconstant group
+coordinate by \(p^{b+2}\) makes the nonconstant part zero modulo
+\(p^2\). The constant term is the identity. This proves the
+required bound on that chart, irrespective of the cardinality
+of the residue basis. The actions of \(A^+\) commute with the
+coaction. The invariant and analytic-vector definitions of
+\(S_n\), the natural comparison, and its cohomology are thus
+\(A^+\)-linear even when a basis detecting the norm was chosen
+only over \(\mathcal O_L\). The pointwise annihilation in
+Lemma~\ref{sen:diagram} can be tested after forgetting to
+\(\mathcal O_L\)-modules and then applied in the derived category
+of \(A^+\)-modules. This proves coefficient compatibility for
+the actual analytic or relative Chevalley--Eilenberg
+presentations with these properties. It permits a later nonflat
+coefficient quotient by derived base change.
+
+An integral bound for a fixed proper modification of the lower
+base can also be tested before adding markings. Its structural
+map \(\mathcal O\to R h_*\mathcal O\) has a bounded coherent
+cone for an admissible proper formal modification \(h\) of a
+noetherian formal model. On a fixed quasi-compact chart its
+cohomology is killed by a single power of \(\varpi\) because it is
+coherent and vanishes on the generic fiber, where the modification
+is an isomorphism. Flat finite \'etale base change preserves this
+bound. On a torus chart each character summand is this same
+calculation with its invertible character line. The strictly
+positive exponents give the corresponding reduced boundary ideal.
+At finite precision sums of the characters preserve the bound,
+and derived completion preserves a scalar-null morphism.
+Lemma~\ref{sen:diagram} applies to the natural structural maps
+on any fixed diagram of these charts. This assertion concerns
+modifications in ideals from the lower base.
+
+For a fixed finite system of supports use the cone of restriction to
+the complement, and for the cusp arrow use the finite complex of
+boundary intersections. The restriction, connecting and coefficient
+maps are then the ones induced on the actual cones. For the
+primitive comparison with \'etale cohomology, the proper toroidal
+space and its proper boundary intersections are the inputs to
+\cite[proof of Theorem~6.2.6, Step~1, (6.18)--(6.21)]{senRCL}.
+There the cones are almost zero before passing to rational
+coefficients. Scalar annihilation follows from the flat ideal
+argument of Proposition~\ref{sen:base}. The primitive comparison
+in this application is global on those proper spaces.
+
+A fixed finite Chevalley--Eilenberg complex, a finite exterior
+tensor product, and a finite mapping cone preserve a bounded
+scalar-null comparison by their derived functoriality.
+For an integral source, assume the coefficient in Taylor degree \(m\) grows by at most
+\(C(m+1)^D\). Then restriction from radius \(r\) to \(r'<r\) bounds
+the operator by
+\(C\sup_{m\ge0}(m+1)^D(r'/r)^m<\infty\).
+The two radii and a finite list of source maps are fixed at the
+old level. An open subgroup used to compute the \(K_p\)-cochains
+can be chosen \(p\)-valuable. Its \(p\)-cohomological dimension is
+its rank by \cite[Chapitre~V, Th\'eor\`eme~2.2.8]{senLazard}.
+This bounds the continuous cochains at finite precision, and a
+countable derived completion can add one degree. The independent
+toric directions and a small torsion-free cyclotomic subgroup
+have their finite Koszul amplitudes. Finite \v Cech diagrams,
+the chosen support cones, and the finite exterior complexes
+give fixed additional lengths. A fixed finite quotient, when
+required for descent from the small subgroups, uses its actual
+restriction and trace with the fixed denominator equal to its
+order.
+
+At an auxiliary Iwahori prime let \(K_1\triangleleft K_0\)
+be the kernel of a quotient of the residual diagonal torus by an
+effective \(p\)-group \(\Delta\). The inertia responsible for the
+toroidal lattice change consists of \(q\)-power translations and
+maps trivially to \(\Delta\). Thus the two levels have the same
+toric lattice. Their non-toric marking is finite \'etale by
+Lemma~\ref{sen:markings}, and the equivariant map of torus torsors
+over it is an isomorphism after this base change. The same holds
+on the saturated cone embeddings. On the interior the marking is
+an \'etale \(\Delta\)-torsor. The map from the product of the
+cover with \(\Delta\) to its fiber square is between finite
+\'etale covers, so its generic isomorphism extends over the normal
+base. This gives the effective torsor at the boundary as well.
+
+On an integral affine chart write \(R'/R\) for this torsor. Then
+\(R'\) is projective over \(R[\Delta]\), as can be seen after the faithfully flat
+base change \(R\to R'\). The algebra \(R'\otimes_R R'\) is the
+regular permutation module on the whole group. Finite projectivity
+descends. This argument uses no division by the order of
+\(\Delta\). A separated, complete, torsion-free lattice over
+the discrete valuation ring \(\mathcal O_L\) is a completed free
+module, as follows by lifting a basis modulo \(\varpi\), expanding successively modulo
+higher powers and using separatedness for uniqueness. Consequently
+an orthonormalizable coefficient lattice tensored with this torsor
+is a complete projective module over the integral coefficient
+algebra with its full deck action whenever the old lattice is
+completed free over that algebra. A direct summand has the same
+property. Checking annihilation at finite precision after extending
+scalars from \(\mathcal O_L/\varpi^m\) to
+\(\mathcal O_{\mathbf C_p}/\varpi^m\) is faithful by flatness.
+This avoids the need to form an ultraproduct of bases over
+\(\mathbf C_p\).
+
+For a fixed positive correspondence the two defining support
+stages may have different radii. Write \(C_1,C_2\) for their
+complexes, with integral operators \(V_1,V_2\). Use transitions
+\(a:C_1\to C_2\), \(b:C_2\to C_1\) in the diagram with this
+operator. More explicitly, in a cochain model require
+\(aV_1=V_2a\), \(bV_2=V_1b\) and homotopies
+\(ba\simeq V_1^k\), \(ab\simeq V_2^k\) commuting with the respective
+operators, for a fixed \(k\ge1\). For instance, restriction and
+a return by \(k\) iterates have these identities when both are
+defined by the same semigroup action on the support diagram:
+commutation is naturality under restriction and the composites
+are the given iterates. The two composite identities alone do
+not imply equivariance.
+
+For a nonzero integral scalar \(z\), put \(f_i=V_i-z\) and
+use the cone differential \((x,y)\mapsto(dx+f_i y,-dy)\)
+on \(C_i^j\oplus C_i^{j+1}\). Equivariance gives the diagonal
+cone maps for \(a,b\). Each of the specified homotopies \(H\)
+induces the homotopy \((x,y)\mapsto(Hx,-Hy)\), since the
+off-diagonal terms cancel by \(Hf_i=f_iH\). On this cone
+\((x,y)\mapsto(0,x)\) has differential the diagonal action of
+\(f_i\). Multiplying this homotopy by the integral endomorphism
+\[
+             \sum_{r=0}^{k-1} V_i^{k-1-r}z^r
+\]
+therefore exhibits \(V_i^k-z^k\) as nullhomotopic. After inverting
+\(z\), the induced map of \(a\) has inverse \(z^{-k}b\) up to
+homotopy. When \(v_\varpi(z)\le s\), these formulas add at most
+\(ks\) to a common nonnegative denominator bound for the maps
+and their specified homotopies. No unit assumption on the
+eigenvalue enters this comparison.
+
+These bounds and Lemma~\ref{sen:diagram} apply before changing
+the coefficient ring in the derived category. A class in a
+subsequently selected cohomology group requires its own
+specialization or nonvanishing argument.
+
+For clarity, the effect of taking a limit of these bounded
+comparisons can be stated at the level of complexes. Suppose a
+collection of integral diagrams is supplied with compatible
+models of its natural comparison \(f_Q\) and the scalar-null
+maps on \({\rm Cone}(f_Q)\), with one scalar
+\(\varpi^C\). First reduce the diagrams, including those maps, at
+each finite precision. A degreewise ultraproduct of the reduced
+complexes preserves finite sums, differentials, and the equations
+for a chain map and a homotopy. Equivalently, products of
+complexes of modules are exact and their ultraproduct is the
+filtered colimit of the products over the members of the
+ultrafilter. Hence the cone of the induced comparison is still
+killed by \(\varpi^C\). With compatible models throughout the
+tower, the same holds after the derived inverse limit, since
+limits in a stable category preserve finite fiber sequences and
+the specified null morphisms. Any subsequent derived coefficient
+change preserves scalar annihilation. These statements require
+the comparison and its bound on the original integral diagrams,
+whose terms may have unbounded rank.
+
+In particular, if
+\(\Sigma^+=A_0^+[[T_1,\ldots,T_e]]\) and
+\(B^+=A_0^+\langle W_1,\ldots,W_e\rangle\) with
+\(T_i\mapsto\varpi^u W_i\) for an integer \(u>0\), then for a derived complete complex \(D\)
+there is an identification
+\[
+ (D\widehat\otimes_{\Sigma^+}^{\mathbf L} B^+)
+             \widehat\otimes_{B^+}^{\mathbf L} A_0^+
+     \simeq D\widehat\otimes_{\Sigma^+}^{\mathbf L} A_0^+,
+       \qquad W_i\mapsto0 .
+\]
+The substitution is defined because every monomial of total
+degree at least \(j\) maps to zero modulo \(\varpi^j\).
+The identity follows from associativity of derived tensor at each finite
+precision and derived completion. The composite sends \(T_i\)
+to zero, so the augmentation in this assertion is the original
+one.
+
+\subsection{Recovering labelled operators on a finite family}
+
+\begin{proposition}\label{sen:labels}
+Let \(A\) be a reduced characteristic-zero affinoid, \(V\) a
+finite projective \(A\)-module and \(B\subset{\rm End}_A(V)\) a
+commutative algebra. Suppose two internally commuting families
+\(T_i,T'_i\) of endomorphisms of \(V\), \(1\le i\le d\), satisfy
+the same labelled monic polynomials \(H_i\) over \(B\), commute
+with \(B\), and have the same sum. Assume there is a Zariski
+dense set of points of \({\rm Sp}(A)\) where the action of \(B\)
+on the entire fiber is semisimple. On each of its systems of
+eigenvalues assume all roots of each \(H_i\) are distinct and all
+sums formed by choosing one root at each label are distinct.
+Then \(T_i=T'_i\) on \(V\). Their identities persist on every
+finite coefficient quotient, including nonreduced ones.
+\end{proposition}
+
+\begin{proof}
+Work first over an algebraic closure at one of the indicated
+points. Decompose the entire fiber according to the eigenvalues of
+\(B\). On each summand both families admit simultaneous eigenspace
+decompositions, since their annihilating polynomials split with
+simple roots. A total eigenvalue belongs to a unique tuple of
+labelled roots. Consequently each labelled operator is the same
+scalar on the entire corresponding eigenspace of the total
+operator. This proves equality on the whole fiber, with all
+multiplicities. The entries of \(T_i-T'_i\) in local projective
+bases vanish on a dense set. The reducedness of \(A\) gives their
+vanishing on \(V\), and base change preserves an identity of maps.
+\end{proof}
+
+For a family with actual local rank-four factors, suppose there
+are a \(B\)-module \(P\), an isomorphism
+\(V=(\bigotimes_i B^4)\otimes_B P\), and compatible local actions
+with trivial action on \(P\). If their Sen operators have trace
+\(-10\), the \(i\)-th arithmetic operator can be recovered from
+the total one. Put \(m=4^{d-1}\) and let \(E_{ab}\) be the matrix
+units on all factors except \(i\). On \(B\)-linear endomorphisms set
+\[
+ {\cal P}_i(X)=m^{-1}\sum_{a,b=1}^m E_{ab}X E_{ba}.
+\]
+Matrix multiplication identifies this with the normalized trace on
+the other factors, with the identity reinserted. In particular
+\[
+       T_i^{\rm ar}={\cal P}_i(T^{\rm ar})
+                         +\tfrac52(d-1)\,1_V .
+\]
+The tensor \(\sum E_{ab}\otimes E_{ba}\) is invariant under
+simultaneous conjugation. Thus the formula is equivariant even
+if an individual matrix unit does not preserve an invariant
+basis. Since \(m\) is a \(3\)-adic unit, a common bound for the
+two occurrences of the matrix units bounds this operation.
+It involves no root difference. These statements use only the
+given local tensor decomposition and remain valid for a \(P\)
+which is nonflat over \(B\). To apply
+Proposition~\ref{sen:labels}, the total arithmetic operator and
+the geometric operators must act on the same finite family,
+before the repeated-weight specialization.

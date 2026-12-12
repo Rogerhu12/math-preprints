@@ -1,0 +1,163 @@
+\begin{proposition}[All prepared old components on one ordinary sheet]
+\label{prop:native-old-full-support}
+Let $\mathcal O$ be a finite coefficient DVR over $\mathbb Z_3$,
+with uniformizer $\varpi$. Fix a totally real field $F$ of degree
+$d$. At every $v\mid3$ fix the entire multiplier and the finite
+unit characters of the two ordered ordinary diagonal characters.
+Let $C_v$ be the raw framed scheme-image ring of stable symplectic
+flags with these full characters recorded. Suppose that $C_v$ is
+$\mathcal O$-flat and geometrically integral of relative dimension
+$10+6[F_v:\mathbb Q_3]$. Other common framed factors, if any, are
+assumed $\mathcal O$-flat and geometrically integral of relative
+dimension ten. For trivial residual representations at three and
+$\mu_3\subset F_v$ for all $v\mid3$, the ordinary factors are
+given by Theorem~\ref{thm:native-ordinary-integral}. The containment
+of $\mu_3$ follows from residual triviality when the multiplier is
+the inverse cyclotomic character.
+
+At a finite set $R$ of places $w\nmid3$ take the arithmetic old
+deformation problems of \cite[\S7.4.5]{BCGP21}. Thus the residual
+representation there is trivial, the multiplier is unramified and
+trivial modulo $\varpi$, and $q_w\equiv1\pmod9$. On one side
+specify the trivial old characters, on the other two characters
+$h_{w,1},h_{w,2}$ of the residue units of three-power order
+with $h_{w,1}^{\pm1},h_{w,2}^{\pm1}$ pairwise distinct. Denote the
+respective rings by $U_w^1,U_w^\chi$. Write $s$ for the total
+number of framed local factors and take $g=2q-4d+s-1\ge0$.
+Let $A^1,A^\chi$ be the completed tensor products of the indicated
+local factors over $\mathcal O$ with $g$ formal variables adjoined.
+Take a complete regular local integral $\mathcal O$-algebra
+$\Sigma$ of dimension $2q+11s+2d$, with residue characteristic three.
+
+Assume that both $A^1,A^\chi$ receive the actual patch maps from
+$\Sigma$ and act on modules $M^1,M^\chi$ which are finite free
+over $\Sigma$ for these maps. Suppose there is an isomorphism
+\[
+   M^1/\varpi M^1 \simeq M^\chi/\varpi M^\chi
+\]
+as modules over the common ring
+$A^1/\varpi=A^\chi/\varpi$ of the recorded local matrices,
+characters and formal variables. If one module is nonzero, then
+the support of $M^1$ is all of $\operatorname{Spec} A^1$.
+In particular every tuple of geometric old components occurs with
+the given ordinary sheet; all of its points and all its formal
+patch coordinates belong to this support. This conclusion concerns
+the patched modules. To read a prescribed global representation
+after strict augmentation one uses its actual map to the original
+global deformation ring.
+\end{proposition}
+
+The two old inertial characters have identical reductions, so
+their patched modules can be compared over one special fibre. On
+the nontrivial-character side, equidimensionality and the
+dimension of the free patching base force full support. Tracking
+the reductions of the horizontal components through the completed
+tensor products transfers this conclusion to the
+trivial-character side.
+
+\begin{proof}
+All the completed local rings have the same finite residue field,
+enlarged along with $\mathcal O$ when necessary. The defining old
+inertial characteristic-polynomial equations become identical modulo
+$\varpi$ because every $h_{w,i}$ reduces to one. Thus reduction of
+the two completed tensor products gives the indicated common raw
+ring. The hypothesis identifies the actions of this ring, not just
+the vector spaces carrying those actions.
+
+By \cite[Propositions~7.4.7--7.4.8]{BCGP21} each trivial-character
+old ring is equidimensional of dimension eleven, all its minimal
+primes have characteristic zero, and each minimal prime of its
+special fiber contains a unique minimal prime of the whole ring.
+The nontrivial-character old ring has only one minimal prime, of
+characteristic zero, and the same dimension. These assertions apply
+again after any finite coefficient extension. For example, if $q_w$
+is one modulo nine one can take $h_{w,1}$ to have order nine and
+$h_{w,2}=h_{w,1}^2$. Their four indicated characters stay distinct
+after coefficient extension.
+
+Here is the geometric choice for the finitely many
+old component closures. For a complete local domain $B$ obtained
+as a horizontal minimal-prime quotient, its normalization is finite
+by excellence. Take a maximal ideal in the normalization after
+inverting $\varpi$. Its residue field is finite over the fraction
+field $E$ of $\mathcal O$: contract first to $B[1/\varpi]$ and use
+\cite[Lemma~3.3(1)]{BLGHTCalabiYau}. The relative algebraic closure
+of $E$ in $\operatorname{Frac}(B)$ embeds in this residue field:
+each of its elements lies in the normalization after inverting
+$\varpi$, since a power of $\varpi$ makes it integral over
+$\mathcal O$, and the same holds for its inverse when nonzero.
+This field of constants is therefore finite. In characteristic
+zero the fraction field is a regular extension of that constant
+field. After a common finite coefficient extension containing the
+normal closures of all these constant fields, its factors over the
+new coefficient field remain domains under every further field
+extension of finite degree. Indeed tensoring a field with a finite
+Galois extension of its relatively algebraically closed constant
+field preserves integrality by linear disjointness. Each new
+horizontal component closure is torsion-free over the new DVR
+and embeds after scalar extension in its generic fiber. Hence its
+quotient ring is geometrically integral in the sense of
+\cite[Definition~1.1]{ThorneReducible2015}. After this extension
+continue to use the original domain $\Sigma$ for the dimension
+argument below. Indeed $M^\bullet\otimes_{\mathcal O}\mathcal O'$
+is still finite free over the original $\Sigma$ because $\mathcal O'$
+is finite free over $\mathcal O$. The isomorphism of the two
+reductions modulo the new uniformizer is the original one extended
+from the original residue field to the new residue field. Both
+extended ambient images are thus finite torsion-free algebras over
+the original $\Sigma$ as below. Full support descends by faithful
+flatness.
+
+Thorne's \cite[Lemma~1.4(1),(2),(4)]{ThorneReducible2015} now
+identifies the minimal primes of the completed products with the
+tuples of local minimal primes, and computes the dimensions by
+adding relative dimensions. This uses the geometric integrality
+and flatness of the component closures. It places no reducedness
+assumption on the original old rings. The powers of formal
+variables add $g$ to the dimension. Thus each component has
+dimension
+\[
+   1+10s+6d+g=2q+11s+2d=\dim\Sigma.
+\]
+There is only one component on the $\chi$ side. On the trivial
+side \cite[Lemma~1.4(6)]{ThorneReducible2015}, iterated over the
+factors, shows also that each minimal prime of the special fiber
+lies on a unique component of $A^1$. For each $C_v$ and other common
+factor uniqueness holds because the whole factor is a domain.
+For the old factors it is exactly Proposition~7.4.7 above.
+The same statement is preserved on adding formal variables.
+This use of Lemma~1.4(6) allows the special fiber of a raw ordinary
+ring to have several components or nonreduced structure.
+
+The two modules are both nonzero by their common reduction and
+Nakayama. Let $B^\bullet$ be the image of $A^\bullet$ on
+$M^\bullet$. Since the specified $\Sigma$-action factors through
+this image, $B^\bullet$ is a submodule of the finite free
+$\Sigma$-module of endomorphisms of $M^\bullet$. Consequently it
+is finite and torsion-free over $\Sigma$. Every minimal prime of
+$B^\bullet$ is associated; contraction to $\Sigma$ is zero because
+a nonzero element of the domain $\Sigma$ annihilates no nonzero
+element of $B^\bullet$. Each resulting quotient is finite integral
+over $\Sigma$ and has dimension $\dim\Sigma$. The support of the
+finite $A^\bullet$-module is $\operatorname{Spec}B^\bullet$.
+Every minimal prime of this support is therefore a minimal prime
+of the ambient $A^\bullet$: any strict inclusion over an ambient
+minimal prime would drop the dimension. It follows that the
+support on each side is a union of entire components. On the
+$\chi$ side it is the whole spectrum.
+
+For a finite module its support modulo $\varpi$ is the intersection
+of its support with $V(\varpi)$, by local Nakayama. The common
+residual module accordingly has the whole common special fiber
+as support. To finish, take any minimal prime $P$ of $A^1$ and
+a prime $y$ minimal over $(P,\varpi)$. The flat complete local
+domain $A^1/P$ has dimension $\dim\Sigma$, so $y$ has quotient
+dimension $\dim\Sigma-1$ by the principal ideal theorem and
+catenarity. Every special-fiber prime has quotient dimension at
+most $\dim\Sigma-1$, since all ambient minimal primes have
+characteristic zero. Thus $y$ is a minimal prime of the special
+fiber. It belongs to the support of $M^1$, and among the
+ambient components only $V(P)$ contains it. Since that support
+is a union of components, it contains $V(P)$. This applies to
+every $P$, proving the claim.
+\end{proof}

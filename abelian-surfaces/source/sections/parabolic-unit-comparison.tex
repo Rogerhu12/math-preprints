@@ -1,0 +1,277 @@
+\section{A unit first root and the two errors in the flag comparison}
+\label{pfu:section}
+
+Use the totally real field and good spherical primary
+of Theorem~\ref{tsb:boundary}. Put $I=\coprod_{v\mid3}
+\Hom(F_v,E)$, where the coefficient field contains the
+images of all embeddings. Take the objects of
+Section~\ref{phl:section} at every absolute label. Keep
+a single finite compact character $\chi$ and the
+external weight $\lambda=(1,1;2)$ in each factor.
+The compact character of a sum parameter $\delta$ is
+$\lambda\chi$. In the coefficient description on $G_*$
+assume that these weights and characters descend to the
+coefficient torus as in Theorem~\ref{tsb:boundary}.
+The corrections by roots below preserve this condition:
+the roots are characters of the derived adjoint torus.
+Use the chosen lift of the compact character and all its
+original finite labels on the marked tower.
+
+Write $\mathcal F_\delta$ for the following realization
+on the product of flags. Apply the reduced vector bundle
+functor, take global sections with the indicated supports
+and then the finite-slope operation and the entire
+generalized primary for the good system and $\delta$.
+Use either the full or the cuspidal coefficients. The
+averaged coordinate of \cite[Lemma~4.6.55]{BCGP25}
+is changed to the sum coordinate by the index
+$[N_0:tN_0t^{-1}]$, as at the start of
+Section~\ref{cc:section}, here using the three-adic
+absolute value in the modulus. On the classical line
+the external twist means that the smooth sum character
+is $\delta\lambda^{-1}$.
+
+\begin{theorem}\label{pfu:unit}
+Let $t_\beta$ have component
+$\operatorname{diag}(3^{-1},3^{-1},3,3)$ at every
+three-adic place. If $v_3(\delta(t_\beta))=0$, the
+map of Theorem~\ref{phl:map} induces an isomorphism
+\begin{equation}\label{pfu:flag}
+ \mathcal F_\delta\bigl(\boxtimes_{\tau\in I}\mathcal E_\tau\bigr)
+      \ \longrightarrow\
+ \mathcal F_\delta\bigl(\boxtimes_{\tau\in I}\mathcal A_\tau\bigr).
+\end{equation}
+The right hand side is the indicated primary of the
+parallel smooth classical bundle of weight $(1,1;-2)$
+with the external twist. The full and cuspidal versions
+agree on this primary. No condition on the second
+root other than finite slope is needed.
+\end{theorem}
+
+The coefficient of a middle cell has a rank-one Verma resolution,
+so the cone of the comparison admits a finite filtration by
+explicit weights. On each unwanted weight a positive translation
+has strictly greater slope than the prescribed character. Its
+unit-primary summand vanishes, and exactness removes these
+weights from the whole cone.
+
+\begin{proof}
+First specify the finite diagram on which the comparison
+is made. On each cell let $r_i$ be the positive Levi
+root and let $\nu_i=-u_i^{-1}w_{0,M}\kappa$ be the
+highest weight giving the finite classical line.
+For a standard conjugate-Levi Verma of weight $\xi$
+the correction in \eqref{tsb:slope} is
+\[
+        b_i(\xi)=\lambda-\xi+u_i^{-1}w_{0,M}\rho+\rho .
+\]
+The two standard sources on each cell have the following
+data, omitting the common central exponent of $\nu_i$:
+\[
+\begin{array}{c|c|c|c|c|c}
+ i&r_i&\nu_i&u_i^{-1}w_{0,M}\rho+\rho&
+    b_i(\nu_i)&b_i(\nu_i-r_i)\\ \hline
+ 0&\alpha&(-1,-1)&(-3,-3)&\gamma&\Delta\\
+ 1&\gamma&(1,-1)&(1,-3)&\alpha&\Delta\\
+ 2&\gamma&(-1,1)&(-2,0)&0&\gamma\\
+ 3&\alpha&(1,1)&(0,0)&0&\alpha
+\end{array}
+\]
+Indeed start with $w_{0,M}\rho=(-2,-1)$, apply the
+successive first sign change, exchange, and first
+sign change, and add $\rho$. The last two columns
+then differ by $r_i$.
+
+The rank-one coefficient of weight $\nu_i$ pairs
+to zero with $r_i^\vee$. In its Verma module the
+first lowering of the highest vector is singular.
+Its successive lowerings form the whole kernel
+of the quotient by that submodule, since the Verma
+basis consists of the powers of that single root
+vector. Thus the sequence with first two terms
+$M(\nu_i-r_i)\to M(\nu_i)$ and quotient $L(\nu_i)$
+is exact. Together with \eqref{plh:dual} this proves
+that the displayed list suffices for $X,Z,\mathcal E$
+and $\mathcal A$ on all cells. On the middle orbit
+the tail $\mathcal T$ restricts at $C_2$ to the
+second standard term and at $C_1$ to its conjugate
+by $s_\alpha$. Indeed $s_\alpha$ interchanges the
+coordinates, fixes $\gamma$ and takes $\nu_2$ to
+$\nu_1$. The external twist is fixed as well. Hence
+these two restrictions have bounds $\gamma$ and
+$\Delta$, respectively. At $C_0$ the classical error
+has the two bounds $\gamma,\Delta$.
+
+To justify the use of the list on the product, form
+the external maps on the absolute analytic flag charts.
+The direct sum of the Lie algebras gives the tensor
+differential on the finite Chevalley--Eilenberg
+resolutions. For $Q$ one can use its presentation
+by two Borel Vermas: in the ordered basis of
+Proposition~\ref{plh:homology} order $f_\alpha$
+immediately after the three opposite radical vectors.
+In the Borel Verma the monomials containing a positive
+power of $f_\alpha$ form the copy generated by the
+singular vector $f_\alpha\cdot1$, and the quotient
+is exactly the indicated polynomial module. This
+construction respects external products over $E$.
+The germ calculation of Lemma~\ref{uc:localization}
+applies to these terms: the same polydisc product
+expansions give completed tensor products, with
+solid flatness by \cite[Lemma~2.2.14]{BCGP25}.
+For the extra scalar coordinates use the contraction
+there on a smaller disc. Over $E$ the differential
+of the central isogeny splits and division by $n+1$
+in integration is absorbed by the radius decrease,
+since $|n+1|_3^{-1}\le n+1$. Thus the calculation
+restricts to the common multiplier without an
+extra shift. The maps made on absolute parabolic
+orbits are restricted to the rational Borel action
+before taking the positive operators.
+
+For clarity, on a supported term first use the
+ambient germs on that stratum. The pullback to the
+period inverse image, the integrating group cochains
+and the structural augmentation for
+\cite[Definition~4.5.13]{BCGP25} are functorial under
+restriction to a smaller neighborhood. The group
+can be shrunk in these neighborhoods by Remark~4.5.2
+there. On the stratum the HCS coefficients have
+trivial moving unipotent action and are locally
+of compact type as in the proof of
+Lemma~\ref{phl:orbit}. Thus Theorem~4.5.4(2) and
+Remark~4.5.14 there give the exact degree-zero
+vector bundle functor on each of the listed terms.
+For a locally closed support, restriction first to
+the open and then to the closed part gives the
+corresponding coefficient on its period inverse
+image. The open-closed triangle gives its support
+piece by extension by zero there, as in
+\cite[Definition~4.6.13 and Proposition~4.6.15]{BCGP25}.
+This is the support calculation in the proof of
+Theorem~\ref{uc:strict}; the open-closed pairs now
+range over the four cells. On the classical line
+evaluation of the one-dimensional algebraic matrix
+coefficient gives exactly the smooth bundle by
+\cite[Lemma~4.6.6]{BCGP25}. For the cuspidal
+coefficient the same restrictions include the
+smooth boundary ideal by Theorem~4.5.4(5)--(6)
+there.
+
+Take the finite list of all products of the table
+and the finite coefficient and support maps above
+before applying Theorem~\ref{tsb:boundary}. The
+rank-one singular-vector maps use one differentiation
+on an analytic ball, bounded by the reciprocal of
+its radius in its Gauss norm. The algebraic
+inclusions and the completed dual maps are the
+ones of the displayed sequences on a common smaller
+ball. The finite Laurent and polynomial factors
+in changes of trivialization are bounded on the
+chosen finite affinoid charts. This is a finite
+diagram of the standard sources and finite cones
+of that theorem. In particular one can choose the
+good prime for this diagram after the support and
+radius choices. On each standard product the
+cuspidal-to-full map is an isomorphism, and the
+valuation bound is the sum of the corresponding
+absolute bounds in the table. The exponents are
+evaluated at a single relative torus element.
+Finite triangles preserve the comparison. The
+finite-slope and generalized-primary operations
+here are simultaneous: on a common nonzero
+spectral window they use the commuting polynomial
+factors of Lemma~\ref{mct:finite-spectral-label}.
+The marked finite cosets, scalar restriction and
+transport of the remaining positive operators are
+those in Theorem~\ref{tsb:boundary}. In particular
+the valuation test can be made on $G_*$ even when
+retaining the full marked parameter, since the
+elements used below have multiplier one. Any
+ineffective exterior factor has trivial action
+on those elements.
+
+Let $z$ have component
+$\operatorname{diag}(3^{-1},3^{-2},3^2,3)$ at every
+place. Choose an integer $m\ge1$ with
+$2m+3>v_3(\delta(z))$. On the strictly positive
+element $t=t_\beta^m z$ the valuations of
+$\alpha,\beta,\gamma,\Delta$ at each embedding
+are respectively
+\[
+                         1,\quad 2m+2,\quad 2m+3,\quad 2m+4.
+\]
+All the table bounds are nonnegative there. The
+cone of $\boxtimes\varphi_\tau$ is filtered by
+changing one factor at a time: compose the maps
+which replace $\mathcal E_\tau$ by $\mathcal A_\tau$
+in order, taking the cone triangle of each
+successive composite. Each individual cone has
+one factor with truncations $\mathcal T[1]$ and
+$j_{C_0!}\mathcal A|_{C_0}$ by \eqref{phl:sequence}.
+Every standard term in the resulting finite
+triangles therefore has bound at least $2m+3$.
+The chosen character has valuation
+$v_3(\delta(z))$ there. Thus the whole generalized
+factor is zero on every such term: the difference
+of the operator and its prescribed eigenvalue is
+invertible on the finite spectral space. Exactness
+propagates this vanishing through all the cone
+triangles. This proves \eqref{pfu:flag}.
+\end{proof}
+
+\begin{corollary}\label{pfu:detection}
+In the same setting suppose that
+$\mathcal F_\delta(\boxtimes_\tau Y_\tau)$ has
+cohomology only in degree $D$, with group $W$,
+and that the induced horizontal operators $N_\tau$
+have nonzero total homology as in
+Theorem~\ref{dcd:finite}. Then the smooth
+classical primary in Theorem~\ref{pfu:unit}
+has nonzero cohomology.
+\end{corollary}
+\begin{proof}
+Use the truncation triangles of Lemma~\ref{phl:orbit}.
+For each label choose cocycles for the two maps
+$k_\tau,n_\tau$ as in Section~\ref{dcd:section}
+in the derived coefficient category. Their
+one-factor cones and the horizontal operator
+represent the actual objects by Lemma~\ref{ohw:ghost}.
+Use the derived external product of these finite
+diagrams before applying the single reduced
+vector bundle and supported sections functor.
+Equivalently, take the finite columns in the proof
+of Theorem~\ref{dcd:finite} on the coefficient
+side and apply that exact functor to their two
+finite filtrations. The arrows use only the two
+single-label maps and their external products.
+The cochain signs and common scalar restriction
+were checked in the proof above. All the unshifted
+products of $X_\tau,Z_\tau$ have bounded realized
+cohomology by their finite presentations from the
+table and Theorem~\ref{tsb:boundary}. Hence the
+two filtrations give nonvanishing for the left
+side of \eqref{pfu:flag}, and that isomorphism
+gives the claim.
+\end{proof}
+
+For the interpretation of the unit condition write
+$d_{v,i}$ for the four restrictions of the original
+sum character to cocharacters
+$(0,0,1),(1,0,1),(0,1,1),(1,1,1)$ in the convention
+$(a,b,c)\mapsto\operatorname{diag}(x^a,x^b,x^{c-b},x^{c-a})$.
+The cocharacter of $t_\beta$ is the first minus the
+fourth. If $d_{v,1}d_{v,4}$ is a unit on a uniformizer
+and $d_{v,1}$ has unit value there, their quotient
+has unit value there as well. Every continuous
+character on compact units has valuation zero since
+the additive valuation group has no nonzero compact
+subgroup in $\mathbf R$. Evaluation at $3$ multiplies
+the valuation by $e(F_v/\mathbf Q_3)$ and retains
+the actual unit. Thus these hypotheses give exactly
+the required zero valuation of the product over $v$.
+This includes a unit first spin root with fixed
+unit-valued central coordinate. The argument leaves
+the first-root wall $\alpha$ in the source and
+does not give a conclusion for a general positive
+first slope.

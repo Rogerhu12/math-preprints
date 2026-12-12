@@ -1,0 +1,276 @@
+\subsection{Tame levels for the marked ordinary source}
+\label{sec:asm-prepared-betti}
+
+The change of field in this subsection is made after constructing
+the ordinary auxiliary Jacobian. Its conjugates over the larger
+field need not have independent mod-two images. The passage to
+the larger field uses the degree-four automorphic representation
+already obtained over the first field.
+
+\begin{lemma}\label{lem:asm-neat-tame}
+Let $F/\Q$ be totally real and Galois, and let
+$\bar r:G_F\to\GSp_4(\mathbf F_3)$ be surjective with multiplier
+$\bar\epsilon_3^{-1}$. Outside any finite set there is a rational
+prime $l>3$, split completely in $F$ and two modulo three, with
+the following properties at every $w\mid l$:
+\begin{enumerate}
+\item The residual representation is unramified and no two
+Frobenius eigenvalues have ratio $-1$.
+\item All lifts to local Artin coefficient rings of residual
+characteristic three are unramified. With prescribed unramified
+multiplier the unrestricted framed ring is a power series ring
+in ten variables over the coefficient DVR.
+\end{enumerate}
+Principal congruence level at all $w\mid l$ gives a neat level,
+also in the adjoint image.
+\end{lemma}
+
+Multiplication by an element of order twenty in \(\mathbf
+F_{81}\) gives a symplectic similitude whose four roots avoid the
+forbidden ratios. The residual projective factors and complex
+conjugation realize the same condition at a split auxiliary
+prime. The tame relation then forces inertia to vanish in every
+lift, leaving the smooth framed unramified ring.
+
+\begin{proof}
+First construct a residual matrix. Let $k=\mathbf F_{81}$,
+choose $\zeta\in k^\times$ of order twenty and choose
+$0\ne c\in k$ with $c^9=-c$, for instance the difference
+of a nonfixed element and its ninth power. On $k$ over
+$\mathbf F_3$ the form
+\[
+       (x,y)\longmapsto \operatorname{Tr}_{k/\mathbf F_3}(cxy^9)
+\]
+is alternating by applying ninth power inside the trace and
+is perfect by trace duality. Multiplication by $\zeta$ is a
+similitude of factor $\zeta^{10}=-1$. Its eigenvalues have
+exponents $1,3,9,7$ modulo twenty. These are distinct and no
+difference is ten.
+
+Use the block decomposition of the projective image of
+$[G_F,G_F]$ on all conjugates in the proof of
+Theorem~\ref{thm:native-three-middle-concentration}.
+By Lemma~\ref{lem:native-projective-automorphism}, after
+conjugating the coordinates by similitudes the projective
+representations on this subgroup are equal within each block.
+They then agree on all of $G_F$. Indeed conjugation by the
+image of a given element of $G_F$ has the same effect on the
+common projective symplectic subgroup in both coordinates.
+Its projective centralizer is trivial. A linear representative
+of a centralizing element commutes with $\Sp_4(\mathbf F_3)$
+up to scalars defining a character, which is trivial by
+perfectness. The full matrix span in Lemma~\ref{ft:finite-group}
+then forces it to be scalar.
+
+Take a complex conjugation in $G_F$. Every conjugate
+representation sends it to the multiplier $-1$ coset.
+This coset is a single translate of the symplectic group.
+Multiplying by one element of $[G_F,G_F]$, simultaneously
+in all blocks by the product description, makes the projective
+image on each block that of the constructed matrix.
+Scalar factors do not change eigenvalue ratios. Apply
+Chebotarev over $\Q$ in the compositum of $F$, all conjugate
+residual fields and $\Q(\mu_3)$, a finite Galois extension.
+The chosen element restricts trivially to $F$ and by inversion
+to $\mu_3$. Its conjugates give the same conditions at every
+prime over $l$, since all conjugates of $\bar r$ were used.
+Inverse Frobenius gives the same ratio exclusion.
+
+At $w$ inertia of an Artin lift maps into the congruence
+kernel, filtered with additive residue-characteristic-three
+quotients. Wild inertia is therefore killed. Tame inertia
+acts through its pro-three quotient. This follows also from
+the description of tame inertia on the cotangent line in
+\cite[Tag 09EE]{OLStacks}: in finite local Galois
+extensions its tame image is cyclic of order prime to $l$
+and is conjugated to its $l$th power by arithmetic Frobenius.
+If the image of a generator is nontrivial, its first nonzero
+term $X$ in the maximal ideal filtration satisfies
+$\operatorname{Ad}(\bar r(\mathrm{Frob}_w))X=-X$.
+The eigenvalues of the adjoint operator on all endomorphisms
+are eigenvalue ratios, a contradiction. Thus a lift is
+specified by one arbitrary lift of Frobenius with prescribed
+multiplier. Such a matrix defines a continuous unramified
+representation since its reductions lie in finite groups.
+The space of the matrices is a translate of $\Sp_4$, smooth
+of dimension ten. In fact over a small extension one can lift
+a symplectic basis by normalizing the first paired vectors,
+projecting the next pair into their orthogonal complement and
+normalizing it as well. The infinitesimal equation says that
+multiplication of a tangent matrix by the alternating matrix
+is symmetric, giving ten parameters. This proves the ring
+assertion.
+
+In the restriction of scalars representation, the eigenvalues
+of every element of this compact level at $l$ are in
+$1+l\mathcal O_{\overline{\Q}_l}$, by writing its matrices
+as $1+lB$ with $B$ integral. The same holds in the adjoint
+representation by taking ratios. This group contains no
+nontrivial torsion since the logarithm and exponential are
+inverse there for $l>3$. Conjugating the level preserves the
+eigenvalues. This proves neatness.
+\end{proof}
+
+\begin{theorem}\label{thm:asm-prepared-source}
+Let $L/\Q$ be totally real, Galois and solvable, and let
+$\Sigma$ be a paired three-torsion module over $L$ whose
+image contains $\Sp_4(\mathbf F_3)$. Fix any finite Galois
+extension $M/\Q$ containing $L$ and all the conjugates of
+the field of $\Sigma$. One can find totally real fields
+$L\subset F_0\subset F$, Galois and solvable over $\Q$,
+with $F\cap M=L$, and an ordinary auxiliary surface
+$D/F_0$ marked by $\Sigma|_{G_{F_0}}$, with the following
+properties.
+\begin{enumerate}
+\item At every place over three the marking is trivial as
+a Galois module, $D_F$ has good ordinary reduction and all
+four return roots are distinct.
+\item At a finite set $R$ of places of $F$ away from three
+including all bad places of $D_F$, the local residual
+representation is trivial and the residue cardinality is
+one modulo nine. The primes over any prescribed finite set
+of rational primes different from three may be included
+in $R$.
+\item A parallel holomorphic scalar-two cuspidal representation
+with central character $|\cdot|^2$ realizes $H^1(D_F)$ for
+every coefficient prime. It has a vector fixed by the
+Iwahori subgroups on $R$ and the hyperspecial subgroups
+elsewhere at finite places. Its local spin parameters at
+three in the normalization of
+Proposition~\ref{prop:native-ordinary-betti-entry} are the
+full unramified parameters of $D_F$.
+\end{enumerate}
+In particular the residual good block for
+$\Sigma^\vee|_{G_F}$ contains a regular cuspidal ordinary
+Betti class with these tame invariants. One may further impose
+the congruence level of Lemma~\ref{lem:asm-neat-tame} away
+from $R$ and three.
+\end{theorem}
+
+The first field supplies a marked ordinary surface. The second
+field trivializes the residual action at the additional old
+places. The completions above three may grow in this step,
+so distinctness of the four return roots is needed over every
+finite extension. Solvable base change retains the cuspidal
+spin transfer. Purity excludes monodromy at the good places,
+and the global packet permits the required simultaneous
+spherical and Iwahori choices.
+
+\begin{proof}
+Use Corollary~\ref{sp:relative} first at two and three with
+initial field $L$ and comparison field $M$. Include the
+completions of $M$, the field $H_2^0$ at two and both local
+three-torsion fields of Proposition~\ref{gd:geometric-seed}
+and Corollary~\ref{cor:native-simple-three-seed} at three.
+Take the finite Galois composita over the rational local
+fields. Call the resulting global field $F_0$. The marking
+is trivial at the two chosen sets of places. The dyadic
+inclusions imply $[F_0:\Q]>1$. Use the latter corollary
+to construct $D$ with the special fibre of $C'_3$ at three.
+The initial field of this construction is now fixed.
+The ordinary local ordering at two exists by ordinarity
+and distinctness of the unit roots. The real involutions
+are double transpositions and the mod-two image on the
+five remaining letters is $S_5$. These are the data of
+Section~\ref{og:section}. Theorem~\ref{ocs:donor} gives a
+fixed holomorphic source over $F_0$.
+
+Let $S_0$ be the rational primes below the bad places of $D$
+together with the additional prescribed primes, omitting three.
+For $l\in S_0$ take a finite Galois local field containing the
+completions of $F_0M$ and $\Q_l(\zeta_9)$. Apply
+Corollary~\ref{sp:relative} with initial field $F_0$ and
+comparison field $F_0M$ to obtain $F$. In particular
+$F\cap F_0M=F_0$, hence $F\cap M=L$. Take for $R$ all
+places over $S_0$. The local modules at these places are
+trivial. Their residue fields contain ninth roots of unity
+of exact order nine since $l\ne3$. Good reduction at three
+persists, and so do the distinct roots by
+Corollary~\ref{cor:native-simple-three-seed}.
+
+The source over $F_0$ was obtained in
+Proposition~\ref{ncs:native-classical} with a unitary
+cuspidal transfer matching $D$ in \eqref{ws:matching-D}.
+To pass up to $F$, take a composition series of the solvable
+group $\Gal(F/F_0)$ and use cyclic base change for each
+cuspidal constituent at each prime-degree step by
+\cite[Chapter~III, Theorems~4.2 and 5.1]{AC89}.
+The resulting isobaric sum matches $D_F$: outside the
+exceptional and ramified places the Satake eigenvalues
+are raised to the residue degree, as are the geometric
+Frobenius eigenvalues and the cardinality normalization.
+The geometric endomorphism ring of $D$ is $\Z$.
+Theorem~\ref{ws:native-return} with identity extension at $F$
+therefore gives a simple generic packet with the stated
+holomorphic member at infinity and the required Galois
+realization for the twist by $|\operatorname{sim}|$.
+
+Take this twist first with any of the finite choices allowed
+in that theorem. At a finite place $w$ of residue cardinality
+$q$ use \cite[Theorem~4.14, (4.19)]{Mok14arXiv}, with the
+simple generic parameter, parity and central character
+checked in Theorem~\ref{ws:native-return}. For a coefficient
+prime different from the residue characteristic this identifies
+the semisimplified spin parameter after the local
+$|\operatorname{sim}|^{-3/2}$ normalization with the
+semisimplified Weil representation of $H^1(D_F)$. At good
+places it is unramified by good reduction. At $w\in R$ use
+coefficient prime three. Every inertia matrix on the integral
+Tate module is one modulo three. Its eigenvalues lie in
+$1+3\mathcal O_{\overline{\Q}_3}$, since they are one plus
+three times eigenvalues of an integral matrix. They are roots
+of unity by the Weil--Deligne description: on an open inertia
+subgroup the action is unipotent. The logarithm argument
+above shows they are one, so the semisimple inertia is
+trivial. The spin embedding is faithful and the normalizing
+twist is unramified. Consequently
+\cite[Proposition~4.10]{Mok14arXiv} gives a member with
+Iwahori invariants at each such place, even when monodromy
+is nonzero.
+
+At every good place the eigenvalues have complex absolute
+value $q^{1/2}$. The monodromy relation would require two
+eigenvalues with ratio $q$ or $q^{-1}$ for a nonzero entry.
+Thus monodromy is zero. A symplectic eigenbasis for the
+semisimple similitude exists by pairing complementary
+eigenspaces, using symplectic bases on the self-paired ones.
+The resulting unramified toral parameter comes from an
+irreducible spherical principal series by
+\cite[Proposition~2.4.6]{BCGP21}: all the four character
+tests there are ratios of the four spin characters and so
+avoid $|\cdot|^{\pm1}$. The packet is a singleton by
+\cite[Main Theorem (ii)]{GT11}. Indeed its centralizer is
+connected: on each pair of complementary eigenspaces choose
+an arbitrary general linear map on the first, and the second
+is prescribed by duality and the multiplier. On each
+self-paired eigenspace choose a symplectic similitude with
+that same multiplier. The kernel of the common multiplier
+is therefore a product of general linear and symplectic
+groups, and there is a section obtained by scaling one
+half of each paired basis. This also covers repeated roots.
+In particular at three the whole local parameter is as
+asserted.
+
+Make the indicated Iwahori choices at $R$ simultaneously.
+As in the proof of Theorem~\ref{ws:native-return}, the
+simple global parameter has trivial component group and
+the multiplicity formula
+\cite[Theorem~7.4.1]{GeeTaibi19} permits all these choices
+with the fixed real members. The same tempered real
+components give cuspidality, and (4.19) and the good-place
+comparison give the same Galois system for this fixed
+choice.
+
+By Proposition~\ref{ft:persistence} and
+Lemma~\ref{ft:finite-group} the dual residual module
+$\Sigma^\vee|_{G_F}$ is absolutely irreducible. The marking
+of Theorem~\ref{ocs:donor} identifies it with the geometric
+cohomological reduction. The local choices give a nonzero
+tame vector, also fixed by the smaller congruence subgroup
+at the new split prime of Lemma~\ref{lem:asm-neat-tame}.
+Apply Proposition~\ref{prop:native-ordinary-betti-entry}
+over $F$ with this tame level. This gives the asserted
+regular Betti class. Its ordinary refinement at three is
+taken at Iwahori level in a representation admitting
+hyperspecial vectors there.
+\end{proof}

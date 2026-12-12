@@ -1,0 +1,254 @@
+\subsection{Regular limits with fixed finite test data}
+\label{sec:asmp-regular-paired-limits}
+
+The word used for a finite dual test and the limit used for a
+spherical projector need not coincide as elements of an infinite
+Galois group. They must have the same image in the entire quotient
+used for that test. The following selection also treats simultaneous
+conjugate readings at a rational prime.
+
+\begin{proposition}\label{prop:asmp-regular-paired-limits}
+Let $F/\mathbf Q$ be a finite Galois ground of a pair constructed
+above, and let $\mathcal P$ be the cyclotomic-radical extension
+of Lemma~\ref{lem:asmp-cross-log-span}. Consider the original
+surface $A$ with geometric endomorphism algebra $\mathbf Q$ or
+a real quadratic field, the geometric donor $B$, and any finite
+list of their conjugates. Fix a finite continuous quotient $C$
+of $G_F$ and a list of $q$ elements $\gamma_j\in G_{F\mathcal P}$.
+There are $q$ sequences of based good primes $v_{j,n}$ of $F$,
+lying over distinct rational primes split completely in $F$, with
+the following properties.
+\begin{enumerate}
+\item The based Frobenius at $v_{j,n}$ has image $\gamma_j$
+in $C$, fixes any prescribed finite stage of $\mathcal P$ at
+step $n$, and has residue norm $1$ modulo $2^{n+4}$. Any
+prescribed finite exclusions at step $n$ are permitted.
+\item At each slot $j$, in every listed representation, the
+Frobenius matrices converge to matrices of multiplier one
+with four distinct spin roots. For every donor reading the
+limiting set of roots is also different from its negative.
+For the original readings this last condition may be imposed
+if there is no interchange of the two multiplication planes.
+\item One fixed integral Laurent formula per slot in
+Proposition~\ref{prop:integral-iwahori-central-factor} gives
+central eigenvalues with nonzero limit simultaneously on these
+readings. On the donor readings alone the separating polynomial
+in that proposition can even be taken of scalar degree zero.
+\end{enumerate}
+If $\gamma_j$ already has distinct spin roots on particular
+readings, their discriminant valuations can be preserved. If a
+word is to be retained exactly as the limiting element on every
+reading, no perturbation is necessary provided all the indicated
+open conditions hold there.
+\end{proposition}
+
+The second derived subgroup fixes the prescribed metabelian data
+while its projections are Zariski dense in the relevant derived
+monodromy groups. Avoiding the discriminant in each projection
+therefore gives simultaneous regular representatives in the
+required cosets. Based Chebotarev approximation and Hensel
+lifting then preserve the markings and the order of the limiting
+roots.
+
+\begin{proof}
+Use arithmetic Frobenius and the covariant representations;
+using the inverse convention throughout replaces the eigenvalues
+by their inverses and does not alter any of the open conditions.
+Take a finite normal extension $L/\mathbf Q$ containing $F$,
+the normal closure of the field of $C$, and the endomorphism
+fields. It may also include a prescribed finite precision in
+every representation. The latter is possible by taking the
+normal closure of a finite extension of $F$. To retain a
+nonzero discriminant of valuation $a$ it suffices to retain
+the matrix through $2^m$ for an integer $m>a$, since the
+discriminant is an integral polynomial in the entries.
+
+Enlarge $L$ once more to make the joint algebraic monodromy
+$J$ of the listed representations connected: the inverse
+image of the identity component has finite index, and a further
+finite restriction leaves a connected Zariski closure unchanged.
+Indeed a connected algebraic group in characteristic zero is
+irreducible, and the old closure is the union of finitely many
+translates of the new one. All algebraic closures in this
+argument are taken over $\overline{\mathbf Q}_2$. On an
+endomorphism-free original factor the derived projection is
+$\operatorname{Sp}_4$ by the monodromy computation in
+Lemma~\ref{lem:asmp-uniform-open-before-donor}. This also holds
+on a geometric donor: its pure subgroup contains a principal
+symplectic congruence subgroup by
+Theorem~\ref{thm:odd-geometric-donor} or
+Theorem~\ref{thm:rm-even-geometric-donor}. A congruence subgroup
+is Zariski dense in the symplectic group, since on the open
+Cayley chart $Y\mapsto(1+Y)(1-Y)^{-1}$ it contains the image
+of a full ball of the symplectic Lie algebra. The inverse is
+$(g-1)(g+1)^{-1}$ on this chart; skew adjointness follows by
+substitution of $g^*=g^{-1}$. A polynomial vanishing on a
+ball vanishes identically by successively varying one coordinate.
+For real multiplication, the connected calculation in
+Lemma~\ref{lem:asmp-rm-matrix-tables} before the interchange
+argument gives derived projection
+$\operatorname{SL}(U)\times\operatorname{SL}(W)$, also when the
+endomorphism field lies in $\mathcal P$. Conjugate readings have
+the same respective properties, since $L$ is normal.
+
+Write $G_L^{(2)}$ for the second abstract derived subgroup.
+It fixes $\mathcal P$: the automorphisms of that extension act
+by affine transformations of the compatible exponents of the
+radicals, an extension of an abelian group by an abelian group.
+The Zariski closure of the joint image of $G_L^{(2)}$ is the
+second algebraic derived group $J^{(2)}$. For each commutator
+step the commutator morphism on the dense subgroup has dense
+image in the closure of its values on the algebraic group, and
+one takes the closed subgroup generated by those values.
+This group is connected at both steps: the products of any
+number of commutators and their inverses are images of connected
+varieties containing the identity, and their union is connected.
+Its projection to each factor contains the entire indicated
+derived group. In fact projections of algebraic groups are
+closed (a constructible subgroup contains an open subset of
+its closure and hence is open and closed there), and the
+indicated groups are perfect. For the latter assertion their
+Lie algebras equal their brackets, so the closed derived group
+has full dimension in the connected group. No product assertion
+for the joint image is used.
+
+For fixed $j$ multiply $\gamma_j$ on the right by elements of
+$G_L^{(2)}$. On a full symplectic factor the resulting algebraic
+translate is all of $\operatorname{Sp}_4$. On a block-preserving
+factor it is the whole determinant-one block group. In either
+case the eigenvalue list
+\[
+                         x,\ x^{-1},\ y,\ y^{-1}
+\]
+occurs, with independent $x,y$. For instance $x=2,y=3$ gives
+a distinct list unequal to its negative. On an interchanging
+factor choose symplectic bases of the planes. The matrices in
+the translate have the form
+\[
+         \begin{pmatrix}0&P\\Q&0\end{pmatrix},
+             \qquad P,Q\in\operatorname{SL}_2.
+\]
+The multiplier is one, so the two maps between the symplectic
+planes have determinant one in these bases. Independent right
+multiplication by the two special linear factors gives every
+such pair. Their characteristic polynomial is
+$\det(X^2I-PQ)$, by taking the Schur complement over the rational
+function field. Taking $PQ=\operatorname{diag}(2,1/2)$ gives
+four distinct roots. Here overall negation necessarily preserves
+the list. Distinctness is the nonvanishing of a discriminant;
+inequality with the negative list is the nonvanishing of some
+odd coefficient. Thus every required open set has nonempty
+inverse image in the irreducible group $J^{(2)}$. Their finite
+intersection meets the actual joint image of $G_L^{(2)}$.
+This gives one element $h_j$ in the specified coset, common
+to all projections.
+
+At step $n$ take the normal closure over $\mathbf Q$ of the
+finite compositum recording $C$, the reductions of all the
+matrices modulo $2^n$, the indicated finite radical stage and
+$\mu_{2^{n+4}}$, including $F$. Each $h_j$ restricts to a single
+element of this finite Galois group. Apply
+\cite[Chapter~VII, Theorem~13.4]{Neukirch} over $\mathbf Q$ to its
+conjugacy class. A conjugation of the chosen prime upstairs
+makes the representative exactly the one specified. Its
+restriction to $F$ is trivial and $F$ is Galois, so the rational
+prime splits completely; Frobenius at the resulting degree-one
+prime of $F$ has the same representative. Its action on roots
+of unity gives the norm congruence. The primes can be chosen
+successively outside the excluded finite set, all primes of
+bad reduction, and all earlier choices, since each class has
+positive density. The same construction permits replacing $n$
+in the matrix congruences by any larger prescribed precision.
+The fixed quotient of a test is thus respected as a based
+quotient, not only up to conjugacy.
+
+For clarity, the torus parameters of the four-dimensional
+representation can be written
+$(x,y,\mu/x,\mu/y)$ in symplectic coordinates. The Weyl group
+permutes the reciprocal pairs and exchanges their members.
+Distinctness of the four entries makes its action free on the
+ordered parameter and excludes the root equalities
+$x=y$, $xy=\mu$, $x^2=\mu$, $y^2=\mu$. On passing to the
+quotient by simultaneous scalar multiplication a new stabilizer
+could only identify a tuple with its negative, since scaling by
+$a$ replaces $\mu$ by $a^2\mu$ and the Weyl action fixes $\mu$.
+This cannot happen on the donor readings. Ratios of the four
+entries separate ordered tuples modulo common scalar. Hence on
+the donor orbits a scalar-degree-zero Laurent combination can
+be chosen to separate the points: take the finite list of
+ratios, and avoid the finitely many proper linear hyperplanes
+giving equality at a pair of different points. Coefficients in
+$\mathbf Z$ suffice since the integer grid is Zariski dense in
+affine space by the univariate root bound in each variable.
+For the full torus take the four entries themselves instead of
+ratios. This distinction avoids asserting freeness modulo
+scalars on an interchanging original factor.
+
+The limiting characteristic polynomials have simple roots.
+Over one finite coefficient extension containing those roots,
+Hensel lifting gives roots converging in the same order:
+if the derivative at a limiting root has valuation $d$, the
+value there of the approximating monic polynomial has valuation
+tending to infinity, eventually greater than $2d$. Newton
+iteration then starts with displacement of valuation greater
+than $d$ and at least the value valuation minus $d$; the next
+error has valuation at least twice this displacement valuation.
+The derivative valuation remains $d$ at every step, so the
+iteration converges, and the four disjoint root neighborhoods
+account for all roots. Pairing by $\alpha\mapsto\mu/\alpha$
+is preserved for sufficiently close tuples. The same applies
+to an unramified normalization by powers of the residue norm
+or its square root tending to one. For the latter choose the
+root congruent to one modulo four, since the residue norm is
+one modulo eight. Now use the fixed Laurent combination in
+Proposition~\ref{prop:integral-iwahori-central-factor}. At
+parameter one the output is the Weyl norm of the product of
+the root factors and the separating differences, all nonzero
+at every prescribed orbit. Laurent evaluation is continuous
+here, as the roots are units. This proves the assertion for
+each slot and for their product.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-positive-rank-paired}
+In the situation of the proposition, assume that a classical
+scalar-two refined cuspidal section $b$ on the old tube has
+the unramified spin polynomials of $B$ away from a finite set
+and nonzero eigenvalue for the scaled operator $U$ of
+Section~\ref{sec:positive-translation-lift}. Use the integral
+complexes and the positive-level translations of that section.
+The auxiliary places for the finite tests can be taken so that
+the augmented operator on those very complexes has a nonzero
+window with positive free rank on a joint weight and diamond
+polydisc, including its scalar-two slice.
+\end{corollary}
+\begin{proof}
+Exclude the exceptional primes of $b$. On spherical restriction
+the central Bernstein expression acts on $b$ by evaluation at
+the unramified parameter; the Weyl-invariant expression is
+independent of its ordering. Thus the product $\lambda_n$ of
+these eigenvalues has an ordinary limit $\lambda\ne0$ by the
+proposition. Its limit along any nonprincipal ultrafilter is
+the same. The index of restriction followed by trace tends to
+$8^q$, and the scaled eigenvalue $u$ of $U$ is fixed and
+nonzero. Consequently the class constructed at the end of
+Section~\ref{sec:positive-translation-lift} has eigenvalue
+$u\lambda\ne0$ and survives the joint augmentation. The compact
+factorization and cancellation there give the asserted free
+window. No bound on a residual discriminant is required.
+\end{proof}
+
+There is also a simultaneous choice for the separate boundary
+test of Proposition~\ref{prop:odd-rm-finite-middle}. Use the
+same $L$ as in the proof and the identity starting word, and
+impose distinct roots on the original, donor and all conjugate
+factors. The resulting actual $h\in G_L^{(2)}$ belongs to
+$[G_L,G_L]$. In particular it kills every abelian ray quotient
+of $G_L$, including those chosen only after the finite levels
+and coefficient lattices are fixed. For a ray extension of
+a subfield of $L$, restriction to $G_L$ still gives an abelian
+quotient. This supplies the simultaneous $h$ in that proposition
+without requiring independence of the conjugates. The additional
+split primes can be chosen after the Taylor primes by excluding
+the latter finite set at that step. Their normalized
+discriminants have nonzero limit by the same polynomial
+continuity argument. They are separate from the Taylor slots.

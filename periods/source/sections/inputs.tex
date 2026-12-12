@@ -1,0 +1,129 @@
+\section{Arithmetic inputs and their order of use}\label{sec:inputs}
+
+We specify the external comparison results used in proving
+Proposition~\ref{prop:translation}. Our scale $K$ is the integer
+denoted by $k$ in \cite[\S4]{Monodromy}. All powers $K^{o(1)}$
+are taken with the dimensions and auxiliary degrees fixed. We call
+such a bound \emph{subpower}. For rational vectors and subspaces
+a low-height bound controls the numerators and denominators
+themselves, in a fixed lattice basis and, for a subspace, for some
+basis of it. For a polynomial in the gap estimate below the required
+bound is only on logarithmic heights.
+
+\subsection{A common model and two sheets}
+
+We use \cite[\S4.1, Lemmas~4.1 and~4.2, \S4.2]{Monodromy} in the
+form below. Compare \cite[\S4.1]{Schanuel}. The base is a smooth
+irreducible affine $W$ over $k$, the point $x\in W(\C)$ is generic
+over $k$, and a regular function $f$ with $f(x)$ transcendental
+over $k$ is among the coordinates of a closed affine embedding.
+There are constants $0<\gamma,\alpha_0<1$ and a sequence $K\to\infty$
+with the following properties.
+
+\begin{enumerate}
+\item At each scale there is a smooth geometrically integral variety
+$D_K$ over a number field $E_K\subset\C$, with a map to $W$ on a
+number field model. The degree $[E_K:\Q]$ is subpower. Before
+further fixed choices this variety is a finite \'etale cover of an
+open of affine space projected to a subtuple of the original
+coordinates including $f$. The \emph{fine sheet} $S_K$ is an
+analytic section over a polydisk, with $f$ submersive on it. Its
+image in $W$ satisfies
+\[
+ \sup_{w\in S_K}\|w-x\|=o(e^{-CK})\qquad\text{for every fixed }C>0 .
+\]
+A second, coarse sheet and a path joining the sheets converge
+uniformly to $x$ in $W$. In particular we have a common marking
+of the local systems.
+
+\item Let $R_K$ be polynomials of bounded degree in the original
+affine coordinates, with coefficients of subpower logarithmic
+height in a fixed number field. For all sufficiently large $K$
+and every $w\in S_K$,
+\begin{equation}\label{eq:gap}
+ R_K(w)=0\quad\text{or}\quad |R_K(w)|\ge\exp(-K^\gamma).
+\end{equation}
+This applies simultaneously to any fixed finite list of such
+sequences. A continuous value with this gap is identically zero or
+nowhere zero on the connected sheet.
+
+\item A fixed spreading allows us to shrink the base, take a
+finite \'etale cover with a chosen lift of $x$ and enlarge the
+fixed number field of definition, which we take to contain
+$i=\sqrt{-1}$. We lift both sheets and the joining path
+in the same chart and use the geometric component of the pullback
+containing them. We keep the notation $D_K,E_K,S_K$ after this
+operation. Defining the component costs an extension of bounded
+degree. The constants $\gamma,\alpha_0$ may be fixed \emph{before}
+the spreading. For \eqref{eq:gap} we continue to use expressions
+in the original coordinates.
+
+\item For a connected finite \'etale cover of $D_K$ over $E_K$ of
+degree $D$, there is one closed point with a packet of conjugates
+on each lift of the chosen sheet. These packets are sets of
+embeddings of the residue field into $\C$ extending the fixed
+embedding of $E_K$. Let $\delta$ be the least packet mass, measured
+as a fraction of all embeddings, and $H$ the absolute logarithmic
+height of the image on the fixed spreading. For the fine sheet
+the estimate is
+\[
+                (1+H+\log K)/\delta\le D K^{\alpha_0}.
+\]
+On the coarse sheet the bounds are $1+H\le K^{o(1)}$ and
+$\delta^{-1}\le D K^{o(1)}$. The latter sheet enters the arithmetic
+orbit estimate. The two sheets may use different closed points.
+\end{enumerate}
+
+\subsection{The orbit estimate}
+
+A compatibly presented system in the sense of
+\cite[\S8.1]{Monodromy} is built from Tate objects and cohomology
+of smooth quasi-projective varieties or pairs with smooth divisor
+by finite direct sums, tensor products and subquotients. The maps
+defining these constructions have to agree in the rational Betti,
+algebraic de Rham and arithmetic dyadic realizations, preserving
+mixed Hodge structures and respecting the connection.
+Lattices are taken modulo torsion, with saturated intersections
+and the corresponding free quotients. We may impose a fixed level
+to preserve commensurable choices of lattices.
+
+Here is the use of \cite[Theorem~6.1]{Monodromy}. Let $\Lambda$
+be a marked lattice with arithmetic action. One needs the Hodge
+case of \cite[Theorem~5.5]{Monodromy} for a Tate twist of its
+\emph{dual} system with nonnegative Hodge indices. Include the
+fixed spreading for this comparison before taking the image
+$\Gamma_K$ of the arithmetic fundamental group of $D_K/E_K$.
+For low-height vectors $e_K\in\Lambda$ put
+$B_2=\langle\Gamma_K e_K\rangle_{\Q_2}$. Eventually $B_2$ is
+defined by a rational space with a low-height basis, and
+\begin{equation}\label{eq:orbit}
+ [B_2\cap(\Lambda\otimes\Z_2):
+                  \langle\Gamma_K e_K\rangle_{\Z_2}]
+       \le K^{o(1)} .
+\end{equation}
+In our application $\Lambda$ is the lattice of \emph{rows} of a
+polynomial system. Thus the Hodge comparison is on a twist of
+the polynomial system itself. The twist multiplies the action by
+dyadic units, which leaves dyadic submodules unchanged.
+
+\subsection{Uniform choices}
+
+For the comparison of transverse flags in
+\cite[Theorems~5.2 and~5.5]{Monodromy}, fix
+\begin{equation}\label{eq:exponents}
+ \alpha_0<\alpha<1,\qquad
+ \max\{\gamma,7/10,(1+\alpha)/2\}<\beta_-<\beta_+<1.
+\end{equation}
+The number $\eta_0(\beta_+)>0$ in Theorem~5.2 is independent
+of the flag ranges and ranks. Section~\ref{sec:comparison} gives
+the precise rules used from \cite[\S5]{Monodromy} and derives our
+mean order estimate from them. We do not assume that estimate as
+an input.
+
+In particular one first fixes $W,x,f$ and \eqref{eq:exponents}.
+One can then choose a polynomial degree and a jet order. For
+these fixed integers one makes a common spreading for all Hodge
+and transverse comparisons and only then forms $D_K$ and its
+arithmetic image. The later cover used to prescribe conjugate
+markings is allowed to grow with $K$. It plays no role in the
+definition of the orbit in \eqref{eq:orbit}.\par

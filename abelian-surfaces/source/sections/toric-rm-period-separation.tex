@@ -1,0 +1,176 @@
+\subsection{Separation of the two toric periods at the given surface}
+\label{sec:asmp-toric-periods}
+
+The two extensions in the preceding calculation arise from a single
+period lattice at an arithmetic point. This imposes a restriction
+on the possible zero sets of the functions $D_\tau$. In fact equality
+at a single label would produce extra algebraic endomorphisms.
+
+\begin{theorem}\label{thm:asmp-toric-periods}
+Let $A$ be an abelian surface over a number field with geometric
+endomorphism algebra a real quadratic field. At a dyadic place assume
+potentially totally toric reduction. Work over any finite local
+extension $K$ over which the reduction is split totally toric and
+the endomorphisms are defined. In the coordinates of
+Section~\ref{subsec:asmp-toric-labelled-obstruction} one has
+\[
+                     D_\tau\ne0\qquad(\tau:K\hookrightarrow E)
+\]
+after enlarging the coefficient field $E$ to contain all labels
+and split the multiplication field. The two multiplication planes
+have no nonzero equivariant map from one to the other even after
+restriction to any further finite local extension.
+\end{theorem}
+
+An equality of the two labelled ratios would make the filtration
+graph proportional to monodromy. In the uniformization basis this
+would give a scalar period invariant and hence four independent
+rational endomorphisms, contradicting the dimension of the given
+multiplication field.
+
+\begin{proof}
+First consider the two return eigenspaces of readings $1$ and $q$
+as the lower and upper spaces, respectively. At a label $\tau$ the
+high filtration is the graph of a map $B_\tau$ from the upper to
+the lower space. Monodromy gives another map $M_\tau$ between the
+same spaces. The high filtration projects isomorphically to the
+upper space because the lower subobject has jump zero and the
+upper quotient has jump one in each plane.
+
+Both maps respect the two idempotents of the multiplication field.
+Indeed every endomorphism acts on the filtered module, commuting
+with monodromy and Frobenius. It therefore preserves the two return
+eigenspaces and the graph. In the transported bases the matrices of
+$B_\tau$ and $M_\tau$ are respectively
+\[
+       \operatorname{diag}(h_{1,\tau},h_{2,\tau}),\qquad
+       2^r\operatorname{diag}(n_1,n_2),
+\]
+where $r$ is the number of Frobenius steps from the chosen residue
+factor to that of $\tau$. The common factor follows by iterating
+$N\varphi=2\varphi N$. Thus $D_\tau=0$ is equivalent to
+proportionality of the two maps. This criterion is independent of
+all bases, including changes of basis mixing the two planes.
+
+It suffices to disprove proportionality after a further finite
+extension $H/K$ and at a label extending $\tau$. Indeed, if $K_0$
+and $H_0$ are the maximal unramified subfields, extension of scalars
+from $K_0$ to $H_0$ takes the semistable module over $K$ to the one
+over $H$. To see this, a basis of semistable periods over $K_0$
+is a basis over the semistable period ring by semistability.
+Taking invariants over $H$ in this basis gives coefficients in
+$H_0$. The de Rham comparison gives the same scalar extension for
+the filtration, since its filtration subspaces are obtained by
+intersection with the filtered period ring and have the same
+dimensions at the extended labels. Equivalently the inclusion of
+each extended filtration subspace is an equality by the unchanged
+Hodge--Tate multiplicities. The new return is the old return raised
+to the residue degree, which leaves the two eigenspaces distinct
+and unchanged. Thus proportionality persists at every extended label.
+
+Choose $H$ so that $A_H$ admits split uniformization
+\[
+                 A_H^{\rm an}=(\mathbf G_{m,H}^2)^{\rm an}/\Lambda .
+\]
+Here the numberings in \cite{GregoryLiedtke19} are those
+of arXiv:1903.05630v2. Proposition~3.6(ii), Theorem~3.12
+and Proposition~3.14(2) there are Proposition~4.6(ii),
+Theorem~4.12 and Proposition~4.14(2) in the journal.
+For uniformization apply Proposition~3.6(ii), (2) to (1).
+The local integers are complete and hence Henselian, the fraction
+field has characteristic zero, the residue field is finite and
+perfect, and the identity component of the special fibre is a
+split torus of dimension two. Enlarge $H$ to define the generators
+of the lattice if necessary. Write $Q=(q_{ij})$ for the period
+matrix whose $i$th row gives the coordinates of its $i$th
+generator. Put
+\[
+      U=(v_2(q_{ij}))\in\mathrm{GL}_2(\mathbf Q),\qquad
+      L=(\log_2(q_{ij}))\in M_2(H),
+      \quad v_2(2)=1,\quad\log_2(2)=0.
+\]
+The valuation vectors span a lattice of full rank by the definition
+of the period lattice. In particular $U$ is invertible.
+
+Apply \cite[Theorem~3.12]{GregoryLiedtke19} to this abeloid over
+the finite extension $H/\mathbf Q_2$. In the rational Tate module
+convention its semistable basis consists of $x_j,y_i$ with
+$\varphi x_j=x_j/2$, $\varphi y_i=y_i$, $Nx_j=0$ and
+\[
+       Ny_i=\sum_j U_{ij}x_j,\qquad
+       \operatorname{Fil}^0
+           =\left\langle y_i+\sum_j L_{ij}x_j\right\rangle_i .
+\]
+In the dual convention of $H^1$ put $e_i=y_i^\vee$ and
+$f_j=x_j^\vee$. Monodromy on the dual is the negative transpose,
+and its high filtration annihilates the displayed $\operatorname{Fil}^0$.
+At an extended label $\sigma$ this gives
+\[
+       N f_j=-\sum_i U_{ij}e_i,\qquad
+       \operatorname{Fil}^1_\sigma
+           =\left\langle f_j-\sum_i\sigma(L_{ij})e_i\right\rangle_j .
+\]
+Consequently the two matrices in column convention are $-U$ and
+$-\sigma(L)$. If $\sigma(L)=cU$, choose $i,j$ with $U_{ij}\ne0$.
+Then $c=\sigma(L_{ij}/U_{ij})$ because $U$ is rational. Injectivity
+of $\sigma$ gives $L=aU$ with $a=L_{ij}/U_{ij}\in H$.
+
+In that case the period invariant $U^{-1}L$ is scalar.
+Proposition~3.14(2) of \cite{GregoryLiedtke19}, with both abeloids
+equal to the above quotient and the same period basis on both
+sides, identifies the rational vector space of analytic
+endomorphisms with
+\[
+         \{X\in M_2(\mathbf Q):X(U^{-1}L)=(U^{-1}L)X\}.
+\]
+Its dimension would be four. The passage here is to rational
+matrices, so this dimension concerns genuine homomorphisms up to
+isogeny. Rigid GAGA \cite[Example~3.2.9]{Conrad08Approaches}
+applies to the projective variety $A_H$ and its square over the
+complete field $H$. Full faithfulness algebraizes each map and
+the equality expressing compatibility with addition. These
+endomorphisms inject into the geometric endomorphism algebra
+over $\overline{\mathbf Q}_2$. The latter has dimension two.
+Indeed embed the algebraic closure of the number field in
+$\overline{\mathbf Q}_2$. Each homomorphism descends to a
+finitely generated intermediate field, by taking the finitely
+many coefficients of defining equations on finite affine covers.
+The extension of the smaller algebraically closed field to this
+intermediate field is regular since it is separable in
+characteristic zero and the smaller field is algebraically closed.
+Corollary~20.4(b) of \cite{MilneAV} applied to the surface twice
+therefore descends the homomorphism to the smaller field. The
+dimension contradiction proves the asserted nonvanishing.
+
+Finally any equivariant map between the two planes induces a map
+on semistable modules. On the chosen residue factor it sends
+$e_1$ to $b e_2$ and $f_1$ to $d f_2$ by distinctness of the
+returns. Commutation with $N$ gives $b n_1=d n_2$, and respecting
+the high line gives $b h_{1,\tau}=d h_{2,\tau}$. Since $D_\tau$
+is nonzero, $b=d=0$. Frobenius gives zero on the other factors
+and the period comparison gives zero on the representation.
+Interchanging the indices gives the reverse assertion. The
+argument applies over every further finite local extension, since
+the hypotheses persist there.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-toric-arithmetic-no-shift}
+At the point of Theorem~\ref{thm:asmp-toric-periods}, with the
+actual fourth character, interleaved order and second parameter
+of Proposition~\ref{prop:asmp-toric-exact-shifted-labels}, the
+projective incidence is empty for every nonempty shift. In any
+family over which these incidences are proper, a single open
+neighbourhood of the point excludes all such shifts.
+\end{corollary}
+\begin{proof}
+Every nonempty set of labels contains a label at which the
+necessary equality of the proposition fails. Each projected image
+is closed by properness. Their union is finite, so its complement
+is the required neighbourhood.
+\end{proof}
+
+In particular no independence of the two extension coordinates
+on a global deformation space is needed for this exclusion. To
+use it on a Hecke module one still needs the indicated order, the
+support of each shifted module on its prescribed incidence and
+a nonzero contribution from the unshifted module.

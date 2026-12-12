@@ -1,0 +1,470 @@
+\section{Regular classical points at one tame level}
+\label{ors:section}
+
+Retain $L,D,F,Y$ and the ordered two-adic characters of
+Section~\ref{og:section}. In particular $L$ is the original
+totally real field and $F/L$ is the solvable Galois CM extension
+of Lemma~\ref{og:cm-preparation}. Fix an identification of the
+algebraic closures used for the complex and two-adic realizations.
+At a point $y$ in the grid of Proposition~\ref{og:regular-grid},
+write $r_y$ for the original four-dimensional representation
+over $L$. An embedding $\tau:L\hookrightarrow\overline{\mathbf Q}_2$
+labels a real place by that identification.
+
+\begin{lemma}\label{ors:detect}
+Let $H=\operatorname{Res}_{L/\mathbf Q}\operatorname{GSp}_4$
+and let $G\subset H$ have common rational multiplier.
+On the Hilbert--Siegel tower consider a cuspidal relative
+cochain with algebraic coefficient $W$, finite under the
+archimedean maximal compact and the infinitesimal center.
+Assume the central actions on its automorphic and coefficient
+factors cancel, and the derived Casimir of each real factor
+acts by the same scalar on the two factors.
+Then this cochain is closed. If it is nonzero, some finite
+right translate restricts to a nonzero interior class for
+$G$. In particular its ordinary class for $H$ is nonzero.
+\end{lemma}
+
+\begin{proof}
+For $H$ the real center modulo the maximal rational split
+subtorus contains $(\mathbf R_{>0})^{d-1}$, so for $d>1$
+one cannot apply the compact-center hypothesis of
+\cite[Section~1.1]{WSHarris} to $H$ itself.
+Restrict the cochain to $G$
+after a finite right translation by $h_f$. This is pullback of forms
+along the morphism of Shimura varieties at the intersected
+level $G(\mathbf A_f)\cap h_f K h_f^{-1}$ for a level $K$
+fixing the cochain. At infinity the symmetric domains on the positive
+component and the derived tangent representations are
+identical, and the coefficient pulls back by restriction.
+Suppose the cochain is nonzero. Some translated restriction
+is then nonzero.
+Indeed choose a point $(g_\infty,g_f)$ of nonvanishing.
+Choose $b\in L^\times$ with the signs of the real multipliers
+by weak approximation. Left multiplication by
+$\operatorname{diag}(1,1,b,b)\in H(\mathbf Q)$ makes them
+positive, preserving nonvanishing by equivariance. Right
+multiplication by the positive real scalars equal to their
+inverse square roots gives a point of the derived real group;
+the scalar action on the combined cochain is trivial. Take
+the resulting finite coordinate as the right translate.
+
+Every rational parabolic of $G$ comes from one of $H$ with
+the same unipotent radical: both are obtained from a parabolic
+of their common derived group by adjoining the center.
+Thus vanishing of every constant term persists on restriction,
+since the integral is over the same adelic unipotent quotient
+at the translated argument. The restricted functions are
+finite under the real maximal compact group and under the
+center of the enveloping algebra: the derived Lie algebra
+is unchanged and the remaining center acts by scalars.
+The center of $G$ modulo its split scalar torus is finite
+(it is given geometrically by the independent ratios of
+scalars with square one). In particular it satisfies the
+compactness hypothesis of \cite[Section~1.1]{WSHarris}.
+The coefficient and smooth central actions cancel there.
+The derived Casimir equalities persist on restriction,
+since differentiation is in the same derived directions.
+The remaining central differentials on the two factors are
+opposites, with the same squares. Thus the difference of the
+two Casimir actions in \cite[(1.5.1)]{WSHarris} vanishes.
+The restricted cochain is harmonic and closed. Indeed the
+cusp condition gives rapid decrease and square integrability
+of these forms and their derivatives with the invariant
+coefficient metric. The adjoint identity of
+\cite[Section~1.5]{WSHarris} then gives
+\[
+ 0=\langle\Delta_W\omega,\omega\rangle
+   =\|d_W\omega\|^2+\|\delta_W\omega\|^2
+\]
+for each translated restriction $\omega$. The same closedness
+holds on $H$: the relative differential commutes with all
+these restrictions, and the nonvanishing argument applies
+to a cochain in any degree. For the nonzero restriction,
+\cite[Theorem~1.5.2]{WSHarris} gives a nonzero interior class on $G$ and thus a nonzero
+ordinary cohomology class on $H$, since exact forms remain
+exact under pullback. The flat coefficient is the one in
+the relative cochain complex by Section~1.2 there.
+\end{proof}
+
+\begin{theorem}\label{ors:fixed-level}
+There is one neat level $K^2$ away from two for the full
+restriction of scalars of $\operatorname{GSp}_4$ from $L$,
+such that every point $y$ over the sufficiently deep grid
+gives a cuspidal representation $\pi_y$ as follows.
+\begin{enumerate}
+\item Its center is $|\cdot|^2$. Its infinite components
+are holomorphic discrete series of weights
+\[
+ (k_\tau,l_\tau)=(2+a_{\tau,1}+a_{\tau,2},
+                         2+a_{\tau,1}-a_{\tau,2}).
+\]
+Its spin representation in the normalization of
+\cite[Theorem~2.7.1]{BCGP21} is $r_y$.
+\item It has $K^2$-invariants and is an irreducible unramified
+principal series at every place over two. Its four smooth
+Weil characters there have distinct uniformizer values,
+with no ratio equal to the residue cardinality or its inverse.
+The symplectic order on these characters is the one specified
+by the original ordinary flag.
+\item Its finite part contributes by cuspidal cochains to
+degree $3d$ ordinary cohomology of the original Hilbert--Siegel
+tower with its algebraic local system.
+In the compact torus convention of Section~\ref{ao:section}
+the dual coefficient has highest weight
+\[
+ (3-l_\tau,3-k_\tau;2)
+   =(1-a_{\tau,1}+a_{\tau,2},1-a_{\tau,1}-a_{\tau,2};2).
+\]
+\end{enumerate}
+\end{theorem}
+
+Polarized descent puts the regular representation in the required
+symplectic normalization. The real packet and the finite local
+comparisons identify the cohomological classes, after which the
+reduction of their Hecke action fixes the localization.
+
+\begin{proof}
+\emph{Polarized descent.}
+Put $r'=r_y\epsilon^{-1}$. The given symplectic pairing
+polarizes it with multiplier $\epsilon^{-3}$. Its restriction
+to $G_F$ is absolutely irreducible. Indeed its reduction
+there is the $A_5(b)$ module of Lemma~\ref{og:a5}; a proper
+invariant subspace after a finite coefficient extension
+would intersect a stable lattice in a nonzero proper
+saturated submodule and give a proper residual submodule.
+The ordinary RACSDC realization of
+Proposition~\ref{og:regular-grid} realizes the polarized
+pair: the multiplier in its unitary deformation problem is
+exactly $\epsilon^{-3}$.
+Now \cite[Lemma~2.2.2]{BLGGT14} applies to the finite solvable
+Galois extension $F/L$, the CM upper field and the irreducible
+restriction just checked. It yields a regular algebraic
+polarized cusp form $(\Pi_0,\chi)$ over $L$ with
+\[
+ r_2(\Pi_0)=r',\qquad
+ r_2(\chi)\epsilon^{1-4}=\epsilon^{-3}.
+\]
+The second identity uses the definition of automorphy of
+a polarized pair in \cite[p.~539]{BLGGT14}.
+The algebraic character $\chi$ is trivial: its two-adic
+realization is trivial, so its infinitesimal exponents are
+zero, and its finite-order realization is injectively
+identified by global reciprocity. Thus $\Pi_0$ is self-dual
+and unitary. Indeed the real exponent of its essentially
+unitary central character is negated by duality, so vanishes.
+By \cite[Lemma~2.2.1]{BLGGT14} and geometric reciprocity,
+\[
+ \Pi^C=\Pi_0|\det|,\qquad
+ r_2(\Pi^C)=r_y,\qquad
+ \Pi^C\simeq(\Pi^C)^\vee\otimes|\det|^2 .
+\]
+Here $|\cdot|$ corresponds to $\epsilon$.
+
+\emph{The symplectic type and the real members.}
+The fixed-multiplier dichotomy in
+\cite[Theorem~2.3]{ORSPatrikis} applies to the unitary
+self-dual cusp form $\Pi_0$ with multiplier one. It is
+compatible with the parameters at every infinite place.
+At $\tau$, the weights of $r'$ in increasing order are
+\[
+ 1-a_{\tau,1},\quad 1-a_{\tau,2},\quad
+ 2+a_{\tau,2},\quad 2+a_{\tau,1}.
+\]
+These are the negatives of the four ordinary character
+exponents in the proof of Proposition~\ref{og:regular-grid}.
+The weight formula in \cite[Theorem~2.1.1(3)]{BLGGT14},
+or equivalently the dominant weight in \eqref{og:cm-weight},
+fixes the infinitesimal character. By Clozel's purity lemma
+\cite[Lemme~4.9]{ORSClozel}, applied as in
+\cite[Section~3, first paragraph]{ORSPatrikis} to the regular
+algebraic unitary cusp form $\Pi_0$, the real parameter is
+tempered. Thus the two powers of $z,\bar z$ in each character
+over $\mathbf C^\times$ sum to zero. Subtracting $3/2$
+from the displayed weights gives the four angular exponents
+$\pm(a_{\tau,1}+1/2),\pm(a_{\tau,2}+1/2)$.
+They are distinct, nonzero and paired by complex conjugation.
+The two irreducible two-dimensional summands have respective
+angular indices $2a_{\tau,1}+1$ and $2a_{\tau,2}+1$.
+
+For an odd positive integer $m$, the real Weil representation
+of index $m$ has on the circle the characters $z^m,z^{-m}$,
+and the other generator $j$ interchanges the two eigenlines
+with $j^2=-1$. The resulting matrix of $j$ can be taken to be
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.
+A circle-invariant symmetric form has zero diagonal, and this
+matrix negates its off-diagonal form. Hence there is no
+nonzero symmetric form invariant with trivial multiplier.
+There is an invariant alternating form. The two inequivalent
+summands cannot pair with each other, since each is self-dual
+and their angular indices differ. There is therefore no
+orthogonal parameter with multiplier one, including the
+disconnected orthogonal alternative. This also gives directly
+the real calculation of \cite[Lemmas~3.2 and~3.4]{ORSPatrikis}.
+Thus $\Pi_0$ is of symplectic type with the specified multiplier.
+
+Apply \cite[Theorem~2.9.3]{BCGP21} over the totally real
+field $L$, to the algebraic symplectic cusp form $\Pi_0$.
+The classification inputs are those of
+Section~\ref{sec:packet-foundations}. Each restricted tensor
+product of local packet members occurs with multiplicity one
+and is cuspidal. Twist by $|\nu|$ to obtain center $|\cdot|^2$
+and transfer $\Pi^C$. In the notation of
+\cite[Section~2.6]{BCGP21}, the spin parameter at $\tau$ is
+\[
+ \phi_{2,\,2a_{\tau,1}+1}\oplus\phi_{2,\,2a_{\tau,2}+1}.
+\]
+Solving $m_1+m_2=2a_{\tau,1}+1$ and
+$m_1-m_2=2a_{\tau,2}+1$ gives
+$m_1=1+a_{\tau,1}+a_{\tau,2}$ and
+$m_2=a_{\tau,1}-a_{\tau,2}$. The holomorphic member has
+Blattner weight $(m_1+1,m_2+2)$ by
+\cite[Sections~2.1--2.2]{Weiss22}. This is the claimed
+$(k_\tau,l_\tau)$. In particular $k_\tau\ge l_\tau>2$,
+and the two entries have the same parity.
+
+Provisionally take any finite packet members. Their
+four-dimensional semisimple representation of
+\cite[Theorem~2.7.1]{BCGP21} has the same Frobenius
+polynomials as $r_y$ away from finitely many places, by
+transfer and \cite[Theorem~2.1.1(2)]{BLGGT14}.
+The equality involves the same twist $|\cdot|^{-3/2}$
+on both spin parameters. Chebotarev and semisimplicity identify
+the two representations over $L$. In particular the former
+is irreducible. Thus parts (2) and (4) of that theorem give
+the full Frobenius-semisimple Weil--Deligne parameters
+and purity at every finite place, including those above two.
+In unitary normalization the parameter is therefore tempered:
+each monodromy string is centered at weight zero and the
+remaining Weil action is bounded, since inertia has finite
+image and semisimple Frobenius on the centered multiplicity
+space has all eigenvalues of modulus one.
+A tempered parameter has a generic member by the Main
+Theorem, part~(vii), of \cite{GT11}. Take such a member at
+each finite place. The finite choices are independent of
+the real choices by the multiplicity assertion just used.
+
+\emph{At the dyadic places.}
+Write $K=L_v$, $e=e(K/\mathbf Q_2)$, $f=f(K/\mathbf Q_2)$,
+$q=2^f$. Let $u_i$ be the four characters of the ordered flag
+and set
+\[
+ h_{i,\tau}=(-a_{\tau,1},-a_{\tau,2},
+                    1+a_{\tau,2},1+a_{\tau,1})_i,\qquad
+ \operatorname{Alg}(h)(x)=\prod_{\tau:K\hookrightarrow E}\tau(x)^{h_\tau}.
+\]
+The inertia restriction on the entire unit group was fixed in
+Proposition~\ref{og:regular-grid}. Reversing the increasing
+filtration gives the decreasing filtration in
+\cite[Section~1.4, pp.~528--529]{BLGGT14}. The characters on
+units are algebraic and every successive weight gap is larger
+than one at every embedding. The crystalline criterion there
+therefore applies even over this ramified dyadic field.
+In geometric reciprocity the four smooth Weil characters are
+$W_i=u_i\operatorname{Alg}(h_i)$ by
+\cite[Example~6.2.6(3)]{ASMKPX14}. They are unramified.
+At a uniformizer $\varpi_K$ the $u_i$ have unit values,
+since they come from continuous characters of a compact group.
+With $v_2(2)=1$, the three successive differences of the
+valuations of $W_i(\varpi_K)$ are consequently
+\[
+ \frac1e\sum_\tau(a_{\tau,1}-a_{\tau,2}),\qquad
+ \frac1e\sum_\tau(1+2a_{\tau,2}),\qquad
+ \frac1e\sum_\tau(a_{\tau,1}-a_{\tau,2}).
+\]
+All three exceed $f$, because there are $ef$ embeddings.
+This gives distinctness and excludes every ratio $q^{\pm1}$.
+
+The symplectic pairing identifies the first and fourth
+characters as partners, and the second and third as partners.
+Divide the four inducing spin characters by the first one:
+they are ordered as $1,\xi_1,\xi_2,\xi_1\xi_2$.
+Each of $\xi_1,\xi_2,\xi_1\xi_2,\xi_1/\xi_2$ is a ratio
+of two of the four original characters. None is $|\cdot|^{\pm1}$.
+Thus the normalized unramified principal series is irreducible
+by \cite[Lemma~3.2]{ORSST}; its field hypothesis is
+characteristic different from two, and $K$ has characteristic
+zero. Proposition~13.1(vi) of \cite{ORSGTTheta} identifies
+its spin parameter, as summarized in
+\cite[Proposition~2.4.6]{BCGP21}. Its packet is the singleton
+with that toral parameter: the centralizer of four distinct
+characters in the dual symplectic similitude group is the
+connected diagonal torus. The parameter fixes the constituent
+and permits the stated paired order in its Jacquet module.
+
+\emph{One common level.}
+For $v\in S$, $v\nmid2$, apply
+\cite[Lemma~5.6.2]{BCGP25} to the fixed residual local
+representation. It gives one finite extension over which
+all its lifts are unipotently ramified. Take its Galois closure
+and let $b_v$ be the largest positive upper break of the finite
+inertia quotient, or zero if there is none.
+The smooth Weil inertia of every $r_y$ factors through that
+quotient. Its Swan conductor is at most $4b_v$: in the integral
+of codimensions of higher-ramification invariants the integrand
+is at most four on $(0,b_v]$ and vanishes beyond $b_v$.
+The tame term, with the monodromy correction included, is
+$4-\dim(\ker N)^{I_v}\le4$. Thus
+$C_v=4+\lceil4b_v\rceil$ bounds the spin conductor uniformly.
+
+For the chosen generic local member, twisting by $|\nu|^{-1}$
+makes the center trivial and has no effect on compact-open
+invariants. The local field has characteristic zero.
+Theorem~2.3.3 of \cite{ORSJLRS} gives a paramodular vector,
+and Theorem~2.3.5 there equates the epsilon exponent to the
+minimal paramodular level. In the conductor-zero additive
+character normalization of that theorem this is the Artin
+conductor of its spin parameter, hence at most $C_v$.
+The group
+\[
+ K_v=\bigcap_{j=0}^{C_v}\operatorname{Par}(\mathfrak p_v^j)
+\]
+fixes one nonzero vector for each such member.
+At good places away from $S$ the parameter is unramified
+with zero monodromy; the same newform argument with $C_v=0$
+gives a hyperspecial vector. The product of these subgroups
+can be made neat by shrinking at one fixed auxiliary odd
+place, included in $S$ from the outset. This gives the same
+tame level for all $y$.
+
+\emph{The actual finite-level class.}
+For each real factor put $\lambda=(k-3,l-3)$ in the usual
+upper-triangular derived chamber. The gaps in the grid give
+$k>l>3$. Take the irreducible algebraic coefficient $W$ with
+these derived highest weights and central exponent $-2$ at
+each embedding. It exists because $k$ and $l$ have equal
+parity. Its central action cancels the smooth scalar
+$|\cdot|^2$ at infinity. The real stabilizer used in the
+symmetric space has factors $\mathbf R_{>0}$ and $U(2)$ at
+every real place, as in \cite[Section~3.2]{BCGP21}.
+
+At one factor the holomorphic tangent representation
+$\mathfrak p^+$ is $\operatorname{Sym}^2\mathbf C^2$,
+with top exterior power $\det^3$.
+The lowest $U(2)$-type of the holomorphic discrete series
+has weight $(k,l)$. The algebraic coefficient contains the
+dual of the $U(2)$-type $(k-3,l-3)$: its dominant extremal
+line generates that type and the opposite extremal weight
+gives the dual type. The tensor of the lowest type with
+this dual contains $\det^3$, by contraction of
+$\operatorname{Sym}^{k-l}\mathbf C^2$ with its dual.
+It gives a nonzero equivariant map from
+$\bigwedge^3\mathfrak p^+$, extended by zero on the other
+bidegrees. The semisimple infinitesimal character of the discrete
+series is $(k-1,l-2)=\lambda+(2,1)$, exactly that of the
+finite coefficient, and the central actions cancel.
+Tensoring these cochains at the $d$ real places and evaluating
+in the automorphic realization gives a nonzero cuspidal
+cochain in degree $3d$. Indeed evaluation here means the map
+to functions of the adelic variable, which is injective on
+the chosen realization tensored with the finite-dimensional
+coefficient. Cuspidality holds componentwise since constant
+terms vanish on every vector of the cuspidal representation.
+
+The archimedean cochains use finitely many compact types.
+Their infinitesimal central action comes from the fixed
+discrete series. The action on each scalar $z\in\mathbf R^\times$
+in the smooth factor is $|z|^2$, while the algebraic action
+is $z^{-2}$. This cancellation includes negative scalars.
+The equality of the derived infinitesimal characters gives
+the Casimir equalities. Lemma~\ref{ors:detect} therefore
+applies to this cochain.
+
+This detection applies to every nonzero vector in the chosen
+finite representation, by the same argument at a point of
+nonvanishing. The map on the full tower is equivariant for
+finite right translation because the original cochain
+construction is equivariant; the detecting translate is
+not part of the map. At a fixed neat level pullback to a
+smaller level is injective in characteristic zero by trace.
+Thus the vectors at $K^2$ give the claimed occurrence in
+the direct limit over two-adic levels.
+
+Finally the longest element of the derived Weyl group
+negates the two standard coordinates, so dualizing $W$
+retains its dominant derived weight and changes the
+central exponent to $2$. The chamber with simple roots
+$t_1/t_2,\nu/t_1^2$ is obtained from the usual chamber
+by $(x_1,x_2)\mapsto(-x_2,-x_1)$. Its highest weight is
+therefore $(3-l,3-k;2)$, as asserted. Every good spin
+polynomial reduces to that of $\bar r_D$, since the ring
+parametrizes lifts of that fixed representation. In Betti
+normalization the additional twist $\epsilon^{-2}$ also
+reduces to one. Thus the finite classes lie in the same
+residual localization as the original surface.
+\end{proof}
+
+\begin{corollary}\label{ors:target}
+For the surface $D/L$ the exact compact-weight Jacquet primary
+of the original completed cohomology at the ordered character
+of $r_D$ and its good Hecke and central characters is nonzero
+and finite dimensional.
+\end{corollary}
+
+The occurrence theorem supplies the character in its automorphic
+normalization. Computing the Satake factors for the indicated
+cocharacters converts it to the normalization of the geometric
+representation on the same tower.
+
+\begin{proof}
+Use Theorem~\ref{ao:occurrence} with its field denoted here
+by $L$. Replace $Y$ by its reduction, which preserves all closed
+points including $x_D$. It carries the original representation
+and full ordered characters. The good Hecke homomorphism is
+defined by evaluating the Satake polynomials at the corresponding
+Frobenius matrices with the convention of Section~\ref{ao:section}.
+More explicitly, the similitude and the degree-four characteristic
+polynomial determine every invariant Laurent polynomial on the
+spin torus. To see this write its entries as
+$x,y,c/x,c/y$ with multiplier $c$. Invariance under
+$x\mapsto c/x$ gives polynomials in $X=x+c/x$ over the
+remaining Laurent variables: the orbit sums satisfy the
+recursion $P_{j+1}=XP_j-cP_{j-1}$ with $P_0=2,P_1=X$.
+Doing this for $y$ gives $Y'=y+c/y$; interchanging the
+pairs gives polynomials in $X+Y'$ and $XY'$ over
+$E[c,c^{-1}]$. These are the trace and the second elementary
+coefficient minus $2c$. Here is the precise normalization at an odd good place $v$.
+With geometric Frobenius and $q_v$ the residue cardinality,
+the normalized Satake spin eigenvalues are those of
+$q_v^{-3/2}r_y(\operatorname{Frob}_v)$, by the twist
+$|\nu|^{-3/2}$ in \cite[Theorem~2.7.1]{BCGP21}. Equivalently
+they are those of
+$q_v^{-7/2}(r_y^\vee\epsilon^{-3})(\operatorname{Frob}_v)$,
+since $\epsilon(\operatorname{Frob}_v)=q_v^{-1}$. The
+normalized multiplier is $q_v^{-2}$.
+No simultaneous choice of square roots in $E$ is needed.
+In the conventional positive chamber with diagonal coordinates
+$(t_1,t_2,\nu/t_1,\nu/t_2)$, the half sum of positive roots
+evaluated at a cocharacter $(a,b,c')$ is
+$2a+b-3c'/2$. A monomial of this cocharacter in the normalized
+Satake transform acquires a power of $q_v$ with this
+fractional part, by the modulus in
+\cite[Equations~(3.3)--(3.5)]{livGross}; the unnormalized integral is
+a coset count. Scaling the four spin values by $q_v^{-3/2}$
+scales this monomial by $q_v^{-3c'/2}$, since the four spin
+cocharacters have last coordinate one and the two independent
+ratios have last coordinate zero. The combined exponent is
+integral. Thus one can evaluate a Weyl-invariant polynomial
+over $E$ on the unscaled Frobenius by the recursion above.
+Thus these functions are analytic with the indicated values
+at all grid points. The central values away from two are
+fixed by $|\cdot|^2$. Any relation among the chosen Hecke
+operators holds for these values at all grid points and
+therefore on the reduced $Y$ by Proposition~\ref{og:regular-grid}.
+
+At the dense points the paired order and the single level
+are given by Theorem~\ref{ors:fixed-level}. Lemma~\ref{ao:ordinary}
+identifies the character on the full torus. For
+Lemma~\ref{ao:regular-edge}, the algebraic central character
+of $W$ is the norm to the power $-2$, so factors through
+the required quotient. The simple coroot pairings before
+the shift are $k-l=2a_{\tau,2}$ and
+$l-3=a_{\tau,1}-a_{\tau,2}-1$. Both can be taken greater
+than two throughout the deep grid. Adding the half sum
+increases each by one and every positive coroot is a
+nonnegative integral combination of the simple coroots.
+This verifies the condition for every root. The prescribed
+character at $x_D$ is the specialization on the same $Y$,
+so Theorem~\ref{ao:occurrence} applies there without
+changing the field or the tame level.
+\end{proof}

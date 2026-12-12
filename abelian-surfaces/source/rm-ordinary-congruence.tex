@@ -1,0 +1,520 @@
+\subsection{An ordinary congruence over the ground field}
+\label{rmoc:section}
+
+Write $\bar\rho_{A,p}=A[p]^\vee$ in the cohomological convention,
+so that the multiplier attached to a polarization of degree prime to
+$p$ is $\bar\epsilon_p^{-1}$. In the following statements, vastness
+and tidiness have the meanings of
+\cite[Definitions~7.5.6 and~7.5.11]{BCGP21}.
+
+\begin{theorem}\label{rmoc:return}
+Let $A/\mathbf Q$ be an abelian surface with good ordinary reduction
+at $3$. Suppose its two unit crystalline Frobenius eigenvalues have
+distinct reductions in $\overline{\mathbf F}_3$. Assume that
+$A[3]$ is irreducible, and that $\bar\rho_{A,3}$, with the pairing
+from a rational polarization of degree prime to $3$, is vast and tidy.
+Then $A$ has a holomorphic cuspidal paramodular eigenform of scalar
+weight two and level equal to its conductor, with the finite spin
+parameters of $H^1(A)$. The residual automorphic representation used
+for this conclusion can be obtained from a single principally
+polarized abelian surface $B/\mathbf Q$ with
+$\operatorname{End}_{\overline{\mathbf Q}}(B)=\mathbf Z$.
+In particular this criterion applies if $A$ has a geometric real
+quadratic endomorphism algebra and $\bar\rho_{A,3}$ is induced from a
+two-dimensional representation of a quadratic field $K$, for either
+signature of $K$, subject to the stated local and image hypotheses.
+\end{theorem}
+
+A polarization of degree prime to three makes the residual
+pairing perfect. A rational specialization with this pairing and
+large image at five gives a modular auxiliary surface, to which
+the ordinary lifting theorem can be applied.
+
+\begin{proof}
+A rational polarization of degree prime to three exists by
+\cite[Remark~10.1.2]{BCGP21}. Indeed, start with a rational polarization
+and divide its homomorphism by $3$ while it kills the whole of $A[3]$.
+The factor through $[3]$ is defined over $\mathbf Q$ and is a
+polarization: over $\mathbf C$ its Riemann form is the integral
+positive form obtained by dividing the original form by $3$.
+Its degree decreases at each division. At termination the subgroup
+of $A[3]$ killed by the resulting polarization is proper. It is
+Galois-stable and hence zero by irreducibility. This gives the
+perfect pairing used to mark $\bar\rho=\bar\rho_{A,3}$.
+
+The abelian scheme at $3$ supplies the finite flat group $A[3]$,
+and its ordinary connected--\'etale sequence gives the ordinary
+local representation required in \cite[Lemma~9.3.7]{BCGP25}.
+By that lemma and \cite[Remark~9.4.4]{BCGP25}, the rational
+odd-theta moduli variety $P(\bar\rho)$ has a nonempty $3$-adic open
+set parametrizing principally polarized surfaces with good ordinary
+reduction and the prescribed symplectic three-marking. On this
+open impose the Hilbert condition from the proof of
+\cite[Theorem~10.2.1]{BCGP21}: the projective five-level cover must
+specialize with group containing $\operatorname{PSp}_4(\mathbf F_5)$.
+That proof gives infinitely many rational specializations in the
+specified local open. Choose one such surface $B$. The marking
+identifies the actual paired residual modules of $A$ and $B$
+over $\mathbf Q$.
+
+Here is a direct verification that the projective condition suffices
+for scalar geometric endomorphisms. Put $W=B[5]$ over the algebraic
+closure, using the principal polarization and a basis of the fifth
+roots of unity for its symplectic form. For $v\in W$ put
+$N_v(x)=\langle x,v\rangle v$. Since $N_v^2=0$ and $1+N_v$ is
+symplectic, the linear image contains $c(1+N_v)$ for some
+$c\in\mathbf F_5^\times$. Its sixteenth power is $1+N_v$.
+In particular the image contains $1+tN_v$ for every $t\in\mathbf F_5$.
+
+Let $D$ be the reduction of the geometric endomorphism ring
+modulo five. It embeds as a unital subalgebra of
+$\operatorname{End}(W)$, since killing $B[5]$ is exactly the
+condition for factoring through multiplication by five. Its
+dimension is at most eight. Indeed after embedding into the
+complex numbers the geometric endomorphisms act faithfully by
+integral matrices on the period lattice. Their real span commutes
+with the complex structure and hence lies in $M_2(\mathbf C)$.
+The real rank of a family of integral matrices equals its
+rational rank, by minors. The endomorphism ring is thus a free
+abelian group of rank at most eight. Galois conjugation preserves
+this ring, so $D$ is stable under conjugation by all the
+transvections just obtained. For $Y\in D$, the terms of degree
+one and two in
+\[
+ (1+tN_v)Y(1-tN_v)=Y+t[N_v,Y]-t^2N_vYN_v
+\]
+belong to $D$, by addition and subtraction at $t=1,-1$.
+If $\langle Yv,v\rangle\ne0$, the quadratic term gives
+$N_v\in D$. The transvections act transitively on nonzero
+vectors. When $\langle v,w\rangle\ne0$, the transvection
+$1+\langle v,w\rangle^{-1}N_{w-v}$ takes $v$ to $w$.
+Otherwise pass through a vector outside the union of the two
+orthogonal hyperplanes. Their union has size at most
+$2\cdot5^3<5^4$.
+Conjugation therefore gives every $N_w$. Products $N_vN_w$
+give all rank-one maps $x\mapsto\langle x,w\rangle v$ up to
+nonzero scalars when the pairing is nonzero. For fixed $v\ne0$
+such $w$ span $W$, since a vector perpendicular to $v$ is a
+difference of two vectors not perpendicular to it. This would
+give dimension sixteen.
+
+Thus $\langle Yv,v\rangle=0$ for all $Y,v$. Polarization makes
+every element of $D$ self-adjoint, and applying this to products
+makes $D$ commutative. If $Y$ is nonscalar there is a vector $v$
+with $v,Yv$ independent, since an operator preserving every line
+is scalar by testing a basis and pairwise sums. Choose $w$ with
+$\langle w,v\rangle=0$ and $\langle w,Yv\rangle=1$.
+Then $[N_v,Y]$ kills $v$ and takes $w$ to $v$, while
+$[N_w,Y]$ takes $v$ to $-w$. The two commutators in $D$
+do not commute on $v$, a contradiction. Therefore $D$ is the
+scalar algebra. The original endomorphism ring has rank one,
+and scalar rational matrices preserving the period lattice
+have integral entries. This proves the claim.
+
+Apply Theorem~\ref{dac:main} to $B$. In the cohomological
+normalization its cuspidal spin transfer realizes $H^1(B)$ and its
+smooth central character is $|\cdot|^2$. Its simple packet has a
+holomorphic scalar-weight-two member. At $3$,
+Corollary~\ref{dhs:spherical} identifies its local representation
+with an irreducible unramified principal series and identifies the
+spin Frobenius polynomial with that of $B$. To see ordinarity,
+order its geometric Frobenius parameters as
+$x,y,3/y,3/x$ with $x,y$ units. The connected--\'etale
+sequence for each surface gives an unramified submodule on
+the cohomological dual of its three-torsion. Inertia acts on
+the other graded piece by $\bar\epsilon_3^{-1}$, nontrivial
+on inertia. Thus the unramified submodule is the inertia-fixed
+space and is preserved by the marking. Its geometric Frobenius
+polynomial is the reduction of the polynomial on the unit
+part, since the \'etale quotient of the ordinary
+divisible group lifts the \'etale quotient of the special
+fibre over $\mathbf Z_3$. On that quotient the Frobenius
+endomorphism is invertible, while on the multiplicative
+part it is three times an automorphism by duality. The two
+unit eigenvalues on the special fibre therefore give exactly
+the eigenvalues on the \'etale quotient. If arithmetic
+Frobenius on that quotient has matrix $D$, then geometric
+Frobenius on its dual has matrix $D^{\mathsf t}$. Consequently $x$ and $y$ have
+distinct reductions by the hypothesis on $A$. The other two
+parameters are distinct of valuation one, and all four have
+complex absolute value $\sqrt{3}$ by purity. No ratio is $3$.
+This verifies \cite[Definition~2.4.11]{BCGP21}.
+For the indicated order the three unnormalized Iwahori
+eigenvalues on a simultaneous eigenvector are
+$3^{-2},x,3^{-1}xy$ by \cite[Proposition~2.4.12]{BCGP21}.
+The normalizing powers in \cite[Section~2.4.23]{BCGP21}
+at $k=l=2$ are $3^2,1,3$. The resulting eigenvalues
+$1,x,xy$ are all units. Purity at every finite place follows from
+the equality with $H^1(B)$ and \cite[Proposition~2.8.1]{BCGP21}.
+Thus this member supplies ordinary residual modularity, over
+$\mathbf Q$, in the precise sense of
+\cite[Proposition~10.1.1]{BCGP21}.
+
+That proposition applies to $A$ with this source, the assumed
+distinctness modulo three, and the two residual image conditions.
+The paramodular and local assertions are
+\cite[Lemma~10.3.1 and its proof]{BCGP21}. The construction and
+lifting take place over $\mathbf Q$, independently of the signature
+of an inducing field.
+\end{proof}
+
+\begin{proposition}\label{rmoc:group}
+Let $U=\mathbf F_3^2$ with its standard symplectic form and give
+$V=U\oplus U$ the orthogonal sum form. Let $s$ interchange the two
+planes, and set
+\[
+ \Delta=\{(a,b)\in\operatorname{GL}(U)^2:\det(a)=\det(b)\},
+ \qquad \Gamma=\Delta\rtimes\langle s\rangle.
+\]
+If $\bar\rho:G_{\mathbf Q}\longrightarrow\operatorname{GSp}(V)$
+has image $\Gamma$ and multiplier $\bar\epsilon_3^{-1}$, then it
+is induced from the natural representation on the first plane over
+the quadratic field cut out by $\Gamma/\Delta$. It is vast and tidy
+and its restriction to $G_{\mathbf Q(\zeta_{3^n})}$ is absolutely
+irreducible for every $n\geq1$.
+\end{proposition}
+
+The multiplier kernel has two linear factors interchanged by an
+involution. Restricting to those factors distinguishes the two
+planes, while the involution relates them. A scalar extension that
+splits a suitable quadratic eigenvalue pair makes the test on the
+eigenvalue ratios explicit.
+
+\begin{proof}
+Put $S=\operatorname{SL}_2(\mathbf F_3)$ and
+$H=(S\times S)\rtimes\langle s\rangle$. The swap is an isometry
+and the block-diagonal multiplier is the common determinant, so
+$H$ is the multiplier kernel. The two cosets of $\Delta$ give the
+displayed two planes and the action identifies $V$ with the induced
+module. Over $\overline{\mathbf F}_3$ the involution $(-I,I)$
+projects any $H$-stable subspace onto its intersections with these
+planes by its two spectral idempotents. Each plane is irreducible
+for its own copy of $S$: the upper and lower elementary unipotents
+have distinct fixed lines. The swap therefore forces a nonzero
+$H$-stable subspace to contain both planes. In particular $H$ and
+$\Gamma$ act absolutely irreducibly.
+
+The image at the first cyclotomic layer is exactly $H$. For
+$n\geq1$ put $L_n=\mathbf Q(\zeta_{3^n})$ and
+$H_n=\bar\rho(G_{L_n})$. The cyclic $3$-group
+$\operatorname{Gal}(L_n/L_1)$ maps onto $H/H_n$.
+Conjugation by all of $\Gamma$ acts trivially on that quotient,
+since the entire cyclotomic extension is abelian over $\mathbf Q$.
+In $S$ the elementary matrices $u=I+E_{12}$ and
+$v=I+E_{21}$ generate the group. Conjugation by
+$d=\operatorname{diag}(-1,1)$ sends both to their inverses.
+Consequently conjugation by $(d,d)\in\Gamma$ sends the images
+of the four elementary generators of $S\times S$ to their inverses
+in $H/H_n$. Each such image is therefore both fixed and inverted
+in a group of odd order, so is trivial. The remaining generator
+$s$ has order two and maps trivially as well. Thus $H_n=H$ for
+all $n$. The following direct verification of
+\cite[Definition~7.5.2]{BCGP21} also specifies the order-eight
+element needed in the last step of the proof of
+\cite[Lemma~7.5.18]{BCGP21}.
+
+Write $X,Y$ for the two planes over $\overline{\mathbf F}_3$.
+Since $H$ acts symplectically and two is invertible, the
+adjoint module is
+\[
+ M=\operatorname{Sym}^2(X\oplus Y)
+   =(\operatorname{Sym}^2X\oplus\operatorname{Sym}^2Y)
+       \oplus (X\otimes Y).
+\]
+Indeed, pairing the output of a Lie algebra element with
+the second argument identifies the infinitesimal symplectic
+condition with symmetry of the resulting form. The symplectic
+pairing identifies each plane with its dual.
+In $S$ put
+\[
+ i=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ j=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+They square to $-I$ and anticommute. The group
+$C=\{\pm I,\pm i,\pm j,\pm ij\}$ is normal in $S$.
+In fact the six nonscalar elements are exactly the trace-zero
+matrices of determinant one. For diagonal entries $a,-a$
+the product of the two off-diagonal entries is $-1-a^2$,
+which has two factorizations for each $a\in\mathbf F_3$.
+On each symmetric square, identified with the trace-zero
+endomorphisms of its plane, conjugation by $C$ has three
+distinct nontrivial characters on the lines of $i,j,ij$.
+The simultaneous centralizer of $i,j$ on the plane is scalar,
+since $j$ interchanges the two $i$-eigenlines.
+The element $(-I,I)$ acts as $-1$ on $X\otimes Y$.
+Consequently $M^{C\times C}=0$.
+
+For any cocycle $c$ on $H$ with values in $M$, let $m$ be
+the average of $c$ on $C\times C$. The subgroup has order $64$, a unit
+in the coefficient field. The cocycle equation gives
+$c(u)=m-um$ on this subgroup. Subtract that coboundary.
+Now $c(uh)=u c(h)$ and $c(h(h^{-1}uh))=c(h)$ for every $h$
+and every $u$ in the normal subgroup. Thus $c(h)$ is invariant
+and hence zero. This proves (E1), also over $\mathbf F_3$
+since solvability of the linear coboundary equations descends.
+The preceding irreducibility argument proves (E2).
+
+The three character lines in each symmetric square are
+permuted transitively by $S$. Indeed $I+E_{12}$ has order
+three and conjugates $i$ to a matrix outside its line.
+A stable subspace decomposes into character lines by averaging
+against the characters of $C$. The symmetric square is
+therefore irreducible. Its two copies for $S\times S$ are
+nonisomorphic, with different trivial factors, and $s$
+exchanges them. Their sum is simple for $H$. The matrices
+$I,i,j,ij$ span the full endomorphism algebra on a plane,
+so the product group spans all endomorphisms of $X\otimes Y$.
+This gives the other simple summand.
+Take $g=(i,I)s$. Then $g^2=(i,i)$, so $g$ has order eight,
+prime to three. Its characteristic polynomial on $X\oplus Y$
+is $\det(T^2 I-i)=T^4+1$, with four distinct roots.
+On the first summand of $M$, the pair of trace-zero matrices
+$(i,i)$ is fixed. On the second, choose an $i$-eigenvector
+$x$ with eigenvalue $\lambda$ and one $y$ with eigenvalue
+$\lambda^{-1}$ in the other copy. Then
+$x\otimes y+g(x\otimes y)$ is fixed by $g$ and is nonzero
+because the two eigenlines are distinct. This proves (E3).
+It is the swapping coset that supplies the order-eight
+element. A single copy of $S$ has none, since its semisimple
+determinant-one eigenvalues have order dividing two or four
+according as they split or are exchanged by cubing.
+Thus $H$ is enormous, and the first clause of
+\cite[Definition~7.5.6]{BCGP21} gives vastness.
+
+For tidiness choose a generator $\xi$ of $\mathbf F_9^\times$ and
+let $a$ be multiplication by $\xi$ on the two-dimensional
+$\mathbf F_3$-space $\mathbf F_9$. Its determinant is
+$\xi^{1+3}=-1$. The eigenvalues of $(a,a)$ are $\xi,\xi^3$, each
+with multiplicity two. Their ratios belong to
+$\{1,\xi^2,\xi^{-2}\}$, which omits the multiplier $-1$.
+This verifies \cite[Definition~7.5.11]{BCGP21}.
+\end{proof}
+
+\begin{proposition}\label{rmoc:realization}
+For every quadratic field $K/\mathbf Q$ unramified at three, there
+are elliptic curves $E/K$ for which the dual three-torsion of
+$C=\operatorname{Res}_{K/\mathbf Q} E$ has image $\Gamma$ as in
+Proposition~\ref{rmoc:group}. The surface $C$ can simultaneously be
+chosen to have good ordinary reduction at three and distinct unit
+roots modulo three.
+\end{proposition}
+
+The restriction of scalars records a curve and its conjugate in
+one family. Imposing independent level conditions on the two
+factors and specializing inside the required local open gives the
+prescribed image.
+
+\begin{proof}
+Let $T\subset\mathbf A^3$ parametrize the smooth curves
+$y^2=x^3+c x^2+a x+b$, and put
+$X=\operatorname{Res}_{K/\mathbf Q}T_K$. This is an open subset
+of affine six-space over $\mathbf Q$. The universal elliptic curve
+over $T_{\mathbf C}$ has geometric mod-three image
+$\operatorname{SL}_2(\mathbf F_3)$. Indeed, fixing the Weil pairing
+of an ordered basis gives the connected modular curve $Y(3)$:
+its complex uniformization is the quotient of the upper half plane
+by $\Gamma(3)$. The cover of $T_{\mathbf C}$ recording such a basis
+is the space over $Y(3)$ of Weierstrass equations in the displayed
+form for the marked curve. Locally over $Y(3)$ such equations exist,
+and the coordinate changes between them are
+$x=u^2x'+r$, $y=u^3y'$ with $u\ne0$. This makes the fibers connected
+and the map locally a bundle with connected fibers. Thus the
+symplectic-basis cover is connected, which gives the asserted image.
+
+Over $\mathbf C$ the two embeddings of $K$ identify $X_{\mathbf C}$
+with $T_{\mathbf C}\times T_{\mathbf C}$. The torsion of the universal
+restriction of scalars restricts to the direct sum of the two
+pullbacks, and the geometric image is consequently $S\times S$.
+For example, on complex fundamental groups the two factors can be
+traversed independently. The dual torsion has the same geometric
+image. The product polarization gives the common determinant, and
+the two planes are permuted through $\operatorname{Gal}(K/\mathbf Q)$.
+Thus the arithmetic image lies in $\Gamma$. Its quotient modulo
+$S\times S$ records the determinant and the permutation of the planes.
+These cut out $\mathbf Q(\zeta_3)$ and $K$, respectively, and are
+independent since $K$ is unramified at three. This quotient has order
+four, so the arithmetic image is all of $\Gamma$.
+
+If three splits in $K$, prescribe at its two places the reductions
+of the elliptic curve
+\[
+                E_0:\quad y^2=x^3+x^2+1
+\]
+over $\mathbf F_3$ and of its nonsquare quadratic twist. The cubic
+is separable, and counting the affine points over $x=0,1,2$ gives
+$2,1,2$, respectively. Thus the two traces are $-2$ and $2$.
+These give distinct nonzero unit-root residues. If three is inert,
+prescribe the base change of $E_0$ to $\mathbf F_9$ as the reduction
+at the unique place of $K$ above three. Restriction of scalars
+across the unramified quadratic local extension preserves good
+reduction: the restriction of the abelian scheme becomes a product
+of its two conjugates after the finite \'etale base change.
+This product is ordinary. Arithmetic Frobenius at $3$ on the
+two-dimensional \'etale quotient of $C[3]$ exchanges its two
+lines. Its square acts on both by the same nonzero scalar $t$,
+since the two lines are interchanged by an operator commuting
+with that square. In the basis $v,\operatorname{Frob}_3 v$
+for $v$ nonzero in the first line, the polynomial is $X^2-t$,
+separable in characteristic three. The unramified submodule
+of $C[3]^\vee$ has the transpose matrix for geometric Frobenius
+and hence the same polynomial. This proves the
+required distinctness in the inert case.
+
+In each case these prescriptions define a nonempty open subset of
+$X(\mathbf Q_3)$ by lifting the coefficients of the indicated smooth
+equations. On the finite Galois cover cut out by the universal
+torsion apply J.-P.~Serre, \emph{Topics in Galois Theory},
+Proposition~3.3.1. The base is an open subset of affine six-space
+over $\mathbf Q$, and the covering defined by the kernel of the
+torsion action is connected over $\mathbf Q$, finite \'etale and
+Galois with group $\Gamma$. Thus away from a thin set the fibre
+is connected, which means its Galois image acts transitively on
+the $\Gamma$-torsor and hence equals $\Gamma$. By Theorem~3.5.3
+of the same book, with excluded set $\{3\}$, some nonempty open
+in the product of the local spaces at finitely many other places
+misses the thin set. The base is smooth and rational, so weak
+approximation (Lemma~3.5.5 there, applied to affine space) gives
+a rational point in that open and the prescribed open at three.
+Such a specialization is the required elliptic curve over $K$.
+\end{proof}
+
+
+\begin{proposition}\label{rmoc:nonsplit}
+Set $k=\mathbf F_9$. On the $\mathbf F_3$-space $k^2$ use the
+alternating form $(v,w)\mapsto\operatorname{Tr}_{k/\mathbf F_3}
+(\det(v,w))$. Its group of similitudes contains
+\[
+ G=\{a\in\operatorname{GL}_2(k):\det(a)\in\mathbf F_3^\times\}
+     \rtimes\langle\sigma\rangle,\qquad \sigma(x)=x^3
+\]
+where $\sigma$ acts on both coordinates. The natural module is
+induced after extension of scalars to $\overline{\mathbf F}_3$.
+For a Galois representation of image $G$ and inverse cyclotomic
+multiplier, the image at every $3$-power cyclotomic layer acts
+absolutely irreducibly. The representation is tidy and fails
+vastness.
+\end{proposition}
+
+The two embeddings of the quadratic residue field give a natural
+module and its Frobenius twist after scalar extension. The semilinear
+involution exchanges these constituents. Their behaviour under the
+linear subgroup controls the endomorphism calculation, while an
+element of prescribed determinant tests tidiness.
+
+\begin{proof}
+The trace pairing is nondegenerate, the linear subgroup acts with
+multiplier equal to the determinant, and $\sigma$ preserves the
+form by invariance of the trace. Thus the multiplier kernel is
+$J=\operatorname{SL}_2(k)\rtimes\langle\sigma\rangle$.
+After scalar extension the two embeddings of $k$ split $k^2$
+into its natural module and its Frobenius twist. Both are simple
+for $\operatorname{SL}_2(k)$ by the upper and lower elementary
+unipotents. They are inequivalent: at
+$\operatorname{diag}(\xi,\xi^{-1})$, for a generator $\xi$ of
+$k^\times$, the two eigenvalue pairs have exponents
+$\{1,-1\}$ and $\{3,-3\}$ modulo eight. Since the two simple
+constituents have multiplicity one and $\sigma$ exchanges them,
+$J$ acts absolutely irreducibly. The same interchange gives the
+induction from the index-two linear subgroup of $G$.
+
+The group $\operatorname{SL}_2(k)$ is perfect. Indeed, conjugation
+by $\operatorname{diag}(\xi,\xi^{-1})$ scales the parameter of an
+upper elementary unipotent by $\xi^2$ and that of a lower one by
+$\xi^{-2}$. Both scalars differ from one, so the resulting
+commutators contain every elementary unipotent. These generate
+$\operatorname{SL}_2(k)$. Thus $J$ has no quotient of order three,
+and the image at every $3$-power cyclotomic layer is $J$, by the
+same cyclic-quotient argument as in Proposition~\ref{rmoc:group}.
+
+In fact $J$ fails (E1) of \cite[Definition~7.5.2]{BCGP21}.
+Over $k$, write $X,X'$ for the natural plane and its twist.
+The two planes are orthogonal, since the trace of the determinant
+becomes the sum of the two determinants under the two embeddings.
+In the resulting symmetric square the cross term $X\otimes X'$
+is a $J$-direct summand, with $\sigma$ interchanging factors
+by the scalar extension of its $\mathbf F_3$-linear action.
+In particular the extended action is $k$-linear.
+Let $e,f$ and $e',f'$ be the standard bases. Write
+\[
+ m=e\otimes e',\qquad n=e\otimes f',\qquad p=f\otimes e'.
+\]
+In $J$ take $U=\{u(b)=1+bE_{12}:b\in k\}$. Define
+\[
+ z(u(b))=b^3n+bp+\tfrac12(b^6+b^2)m .
+\]
+This is a cocycle: $u(b)$ fixes $m$ and adds $b^3m,bm$ to
+$n,p$ respectively. These additions on $z(u(c))$ give
+$(b^3c^3+bc)m$, exactly the cross term for $b+c$. No coboundary
+has this value, since in $(u(b)-1)w$ the coefficient of $n$
+is $b$ times the fixed coefficient of $f\otimes f'$ in $w$,
+whereas $b^3$ is not a constant multiple of $b$ on $k$.
+
+Let $J_\infty$ be the stabilizer of the line of $e$ in the action
+on $\mathbf P^1(k)$. It is the semidirect product of $U$ with
+the group generated by the diagonal torus and $\sigma$. The
+diagonal element with entries $a,a^{-1}$ sends $b$ to $a^2b$
+and acts on $m,n,p$ by $a^4,a^{-2},a^2$. As $a^8=1$ these are
+the required weights for $z$. The involution cubes $b$ and
+interchanges $n,p$, fixing $m$, so the same equivariance holds
+since $b^9=b$. Hence $z$ extends by zero on the complement:
+$z(ud)=z(u)$ for a complement element $d$, with the cocycle
+identity following from $z(dud^{-1})=d z(u)$.
+
+Choose $t_\infty=1$ and
+$t_x=u(x)\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$
+for $x\in k$, taking the line of $e$ to that of $(x,1)^t$.
+For $g\in J$ set
+\[
+ Z(g)=\sum_{x\in\mathbf P^1(k)}
+      t_{gx}\,z(t_{gx}^{-1}g t_x).
+\]
+Each argument belongs to $J_\infty$. In $Z(gh)$ split the
+argument at $t_{hx}$, apply the cocycle identity and reindex
+the first sum by $hx$. This gives $Z(gh)=Z(g)+gZ(h)$.
+For $u(b)$ every finite label contributes zero because
+$u(b)t_x=t_{b+x}$. The label at infinity gives $z(u(b))$.
+Thus $Z$ cannot be a coboundary, even in the full adjoint,
+by projection to the cross summand and restriction to $U$.
+Taking kernels and images of the finite cochain matrices
+commutes with extension from $\mathbf F_3$ to $k$, so the
+first cohomology over $\mathbf F_3$ is nonzero.
+For the second clause of the definition of vastness, the kernel of
+the adjoint action on $\mathfrak{sp}_4$ consists of scalars:
+a matrix centralizing this Lie algebra commutes in particular with
+each map $x\mapsto \langle x,v\rangle v$, hence preserves every
+line. Every scalar in $\mathbf F_3^\times$ has multiplier one,
+so the fixed field of the adjoint representation contains
+$\mathbf Q(\zeta_3)$. Both clauses of the definition therefore fail.
+Finally, take inside $\operatorname{GL}_2(\mathbf F_3)\subset
+\operatorname{GL}_2(k)$ the multiplication matrix $a$ used in
+Proposition~\ref{rmoc:group}. On the underlying four-dimensional
+module each of its two eigenvalues occurs twice, and the same
+ratio calculation proves tidiness.
+\end{proof}
+
+The preceding realization concerns the induced residual
+representation and the local data. A restriction of scalars splits
+geometrically as a product of elliptic curves. For an absolutely
+simple surface with geometric real multiplication,
+Theorem~\ref{rmoc:return} applies to the residual module of the
+surface itself. If the inducing field equals $\mathbf Q(\zeta_3)$,
+restriction to the first cyclotomic layer already splits into the two
+inducing constituents, excluding this field under the cyclotomic
+irreducibility hypothesis.
+
+For a different odd prime $p$, the proof of
+\cite[Proposition~10.1.1]{BCGP21} still gives the same lifting
+implication once a paired congruent donor over $\mathbf Q$ that is
+good ordinary at $p$ and has an unramified ordinary scalar-weight-two
+source pure at all finite places is supplied, with the corresponding
+target and residual hypotheses at $p$. The three-level rational
+moduli construction above supplies that donor at $p=3$.
+The target monodromy condition of \cite[Theorem~9.5.1(4)]{BCGP25}
+has a different consequence for a geometric real multiplication
+surface. Over a finite extension on which its geometric real
+multiplications are defined, these commute with the Galois action.
+After extension of the coefficient field the two embeddings of the
+endomorphism field give two rank-two eigenspaces, both preserved by
+the connected monodromy group. The standard four-dimensional
+representation of the connected group $\operatorname{Sp}_4$
+is irreducible. Hence the target monodromy cannot contain that group.

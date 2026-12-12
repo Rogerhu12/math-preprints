@@ -1,0 +1,405 @@
+\providecommand{\Q}{\mathbf Q}
+\providecommand{\ASMPInd}{\operatorname{Ind}}
+\section{Isogenies, induction, and compatible systems}
+\label{sec:systems}
+\label{sec:compatible-systems}
+
+The geometric constructions used later produce identities of
+representations over specified fields. This section proves the
+linear-algebra statements that transfer those identities to all
+coefficient primes and to the original base field. No assertion of
+automorphic existence is contained in these transfer statements.
+
+For an abelian variety $X/F$ over a number field,
+\cite[Proposition~2.8.1]{BCGP21} states that $H^i(X)$ is a strictly
+compatible system defined over $\Q$ and pure of weight $i$.
+Applied with $i=1$, it provides a common Weil--Deligne representation
+at every finite place, including the representations formed from
+potentially semistable periods when that place divides the
+coefficient prime. The hypotheses are precisely that $X$ is an
+abelian variety and $F$ a number field. Semisimplicity follows from
+\cite[\S5, Satz~3]{Faltings83}, by duality from the rational Tate
+module. At a good place $v$ with residue cardinality $q_v$, write
+\[
+ P_v(X,T)=\det\bigl(T-\operatorname{Frob}_v\mid V_\ell(X)\bigr)
+          \in\Z[T],\qquad \ell\nmid q_v,
+\]
+using geometric Frobenius. This polynomial is independent of
+$\ell$ and has degree $2\dim X$.
+
+
+\begin{lemma}
+\label{sys:isogeny}
+\label{lem:isogeny-invariance}
+An isogeny $f:A\to B$ over a field $F$ of characteristic zero gives an
+isomorphism $V_\ell(B)\to V_\ell(A)$ for every $\ell$, including
+primes dividing $\deg f$. When $F$ is a number field, it identifies
+the local Weil--Deligne representations at every finite place.
+\end{lemma}
+\begin{proof}
+Put $d=\deg f$. The kernel of $f$ has order $d$ in characteristic
+zero, so multiplication by $d$ kills it. Consequently $[d]_A$
+factors uniquely through $f$, giving $g:B\to A$ with $gf=[d]_A$.
+The equality $fg=[d]_B$ follows after precomposition with the
+surjective map $f$. Pullback on first cohomology reverses
+composition, and $[d]^*$ acts as multiplication by $d$ there.
+Thus $d^{-1}g^*$ is an inverse of $f^*$. The scalar $d$ is invertible
+in $\overline{\Q}_\ell$ even when $\ell\mid d$. Both maps are
+$G_F$-equivariant because $f$ and $g$ are defined over $F$. Restriction to a decomposition group and the functorial construction of Weil--Deligne representations, including potentially semistable periods at the coefficient prime, preserve this isomorphism.
+\end{proof}
+
+\begin{lemma}
+\label{sys:induction}
+Let $H$ be an open subgroup of index two in a profinite group $G$.
+Let $V$ be a continuous finite-dimensional representation over a
+characteristic-zero field $E$. Suppose
+$V|_H=W\oplus W'$ with $W$ and $W'$ stable under $H$, and suppose
+some $t\in G\setminus H$ carries $W$ onto $W'$.
+Then $V\simeq\ASMPInd_H^G W$.
+\end{lemma}
+\begin{proof}
+The homomorphism
+\[
+ E[G]\otimes_{E[H]}W\longrightarrow V,\qquad
+ g\otimes w\longmapsto gw
+\]
+is well-defined since $gh\otimes w=g\otimes hw$ for $h\in H$.
+It is $G$-equivariant by construction. The coset representatives
+$1,t$ identify its source as the direct sum of $W$ and a second
+copy $t\otimes W$. Their images are $W$ and $W'$, which are a
+direct sum and exhaust $V$. It is therefore an isomorphism.
+Finite-index induction has the direct-sum topology of these two
+finite-dimensional spaces, so the isomorphism is continuous.
+\end{proof}
+
+\begin{lemma}
+\label{sys:quadratic-irreducible}
+Let $H$ be a normal subgroup of index two in $G$, and let $W$ be
+an irreducible finite-dimensional representation of $H$ over an
+algebraically closed characteristic-zero field. For $t\notin H$,
+write $W^t$ for its conjugate representation.
+Then $\ASMPInd_H^G W$ is irreducible if and only if
+$W\not\simeq W^t$.
+\end{lemma}
+\begin{proof}
+On restriction to $H$, the induced representation is
+$W\oplus W^t$, hence is semisimple. For any $G$-stable subspace,
+choose an $H$-equivariant projection onto it. Averaging that
+projection and its conjugate by $t$ gives a $G$-equivariant
+projection: conjugation by $t$ twice is conjugation by an
+element of $H$, which fixes the original projection.
+The average restricts to the identity on the subspace.
+The induced representation is therefore semisimple over $G$.
+
+An endomorphism of the induced representation is determined by
+its restriction to the copy $1\otimes W$. Every $H$-equivariant
+map from this copy to the restriction of the induced
+representation extends uniquely, by
+$g\otimes w\mapsto g f(w)$, to a $G$-endomorphism.
+Consequently its endomorphism algebra has vector-space dimension
+\[
+ \dim\operatorname{Hom}_H(W,W\oplus W^t)
+ =
+ \begin{cases}1,&W\not\simeq W^t,\\2,&W\simeq W^t.\end{cases}
+\]
+For completeness, write a nonzero semisimple representation as
+$\bigoplus_i S_i^{\oplus m_i}$ with pairwise nonisomorphic simple
+$S_i$. A nonzero map between simple modules is an isomorphism,
+by its kernel and image. Every endomorphism of $S_i$ is scalar:
+over the algebraically closed field it has an eigenvalue, and
+the corresponding nonzero eigenspace is stable. Writing an
+equivariant endomorphism in blocks therefore identifies the
+commutant with $\prod_i M_{m_i}(E)$, where $E$ is the ground
+field. Its dimension $\sum_i m_i^2$ is one precisely for a
+single simple summand of multiplicity one. Applied to the
+preceding dimension calculation this proves the criterion.
+\end{proof}
+
+\begin{lemma}
+\label{sys:characters}
+Two semisimple finite-dimensional representations $r_1,r_2$ of a
+group over an algebraically closed characteristic-zero field are
+isomorphic if their traces agree on every group element.
+\end{lemma}
+\begin{proof}
+Let $B$ be the linear span of the image of the group acting
+diagonally on the direct sum of the two representation spaces.
+The product of two image elements is another image element, so
+$B$ is a finite-dimensional algebra. Each of its two modules is
+semisimple: invariant subspaces and invariant complements for
+the group are exactly those for $B$. Their direct sum is a faithful
+semisimple $B$-module. The radical of $B$ annihilates every
+simple module and therefore this faithful module, so it is zero.
+By the finite-dimensional semisimple algebra structure theorem,
+$B$ is a product of full matrix algebras over the algebraically
+closed ground field. For the central idempotent of a factor
+$M_d(E)$, its trace on either module is $d$ times the multiplicity
+of the corresponding simple module. Equality of traces on group
+elements gives equality on their linear span $B$, hence equality
+of these multiplicities. The two semisimple modules are
+isomorphic, giving the required group isomorphism.
+\end{proof}
+
+\begin{proposition}
+\label{sys:frobenius}
+Let $r_1,r_2$ be continuous semisimple representations of $G_F$
+over $\overline{\Q}_\ell$, where $F$ is a number field, both unramified outside
+finitely many places. If their characteristic polynomials agree
+at all but finitely many Frobenius elements, then $r_1\simeq r_2$.
+\end{proposition}
+\begin{proof}
+Their traces agree on the stated Frobenius elements and on every
+conjugate of each such element. This set is dense in $G_F$.
+Indeed, for an arbitrary open normal subgroup $U$ and any
+$g\in G_F$, the Chebotarev theorem
+\cite[Theorem~8.31]{MilneANT} gives an unramified place outside
+the excluded finite set whose Frobenius conjugacy class in
+$G_F/U$ is the conjugacy class of $gU$. Conjugating a lift places
+an element of the set in $gU$. Continuity now gives equality of
+traces on $G_F$. Lemma~\ref{sys:characters} applies after scalar
+extension to $\overline{\Q}_\ell$.
+\end{proof}
+
+\begin{proposition}
+\label{sys:two-compatible}
+Let $\{r_{1,\lambda}\}$ and $\{r_{2,\nu}\}$ be semisimple weakly
+compatible systems over a number field $F$, with coefficient fields
+$E_1$ and $E_2$. Choose embeddings of both coefficient fields into
+$\overline{\Q}_p$. If the associated $p$-adic representations are
+isomorphic, put $E=E_1E_2$ inside $\overline{\Q}_p$ using these
+embeddings. For every embedding $j:E\hookrightarrow
+\overline{\Q}_\ell$, the two realizations obtained by restriction
+of $j$ are isomorphic over $G_F$.
+\end{proposition}
+\begin{proof}
+At a place away from the two fixed exceptional sets and from $p$,
+the two Frobenius polynomials become equal in
+$\overline{\Q}_p$. Their coefficients belong to the number field
+$E$ and its inclusion in $\overline{\Q}_p$ is injective. They are
+therefore equal as polynomials in $E[T]$.
+Applying $j$ gives equality of the polynomials at all but finitely
+many places for the two $\ell$-adic realizations. Those
+realizations are continuous, semisimple and unramified outside
+finite sets by the hypotheses on the systems.
+Proposition~\ref{sys:frobenius} proves the assertion. This comparison
+uses a single compositum and fixed embeddings of its subfields;
+it does not permit a new permutation of the constituents at each
+coefficient prime.
+\end{proof}
+
+\begin{proposition}
+\label{sys:all-primes}
+Let $A/F$ be an abelian variety over a number field. Let $E$ be a
+number field and $\{r_\lambda\}$ a semisimple weakly compatible
+system with coefficients in $E$. Thus outside a fixed finite set
+there are monic polynomials $Q_v(T)\in E[T]$ giving the Frobenius
+polynomials at every coefficient place not above $v$.
+If at one place $\lambda_0\mid\ell_0$ the representation
+$r_{\lambda_0}$ is isomorphic to $V_{\ell_0}(A)$, then
+$Q_v(T)=P_v(A,T)$ at all common good places outside a finite
+set, and $r_\lambda\simeq V_\ell(A)$ at every
+$\lambda\mid\ell$.
+\end{proposition}
+\begin{proof}
+At a common good place $v\nmid\ell_0$, the assumed isomorphism
+identifies the images of $Q_v$ and $P_v(A,T)$ under the embedding
+$E\hookrightarrow\overline{\Q}_{\ell_0}$ defining $\lambda_0$.
+The latter polynomial has rational, in fact integer, coefficients.
+Injectivity of the embedding implies their equality in $E[T]$.
+This gives the same equality under every other embedding defining
+a coefficient place. Both representations at such a place are
+unramified outside finite sets. The realization $V_\ell(A)$ is
+semisimple by \cite[\S5, Satz~3]{Faltings83}, whose hypotheses are a
+number field and an abelian variety over it, as here.
+The system $r_\lambda$ is semisimple by hypothesis.
+Proposition~\ref{sys:frobenius} proves the assertion at this
+place, and the argument applies to every place.
+\end{proof}
+
+\begin{corollary}\label{lem:all-prime-comparison}
+Let $X/F$ be an abelian variety and, for each prime $\ell$, let
+$R_\ell$ be a continuous semisimple representation of $G_F$ over
+$\overline{\Q}_\ell$, unramified outside a finite set. Suppose its
+Frobenius polynomial agrees with $P_v(X,T)$ at all but finitely many
+common unramified places. Then $R_\ell\simeq V_\ell(X)$ for every
+$\ell$.
+\end{corollary}
+\begin{proof}
+Fix $\ell$. The geometric representation is semisimple by
+\cite[\S5, Satz~3]{Faltings83}. Proposition~\ref{sys:frobenius}
+applies to it and $R_\ell$ with exactly the stated polynomial
+identity. Applying this argument separately to each prime proves the
+claim.
+\end{proof}
+
+\begin{remark}\label{rem:local-comparison}
+A global Galois isomorphism identifies restrictions to decomposition
+groups and their Weil--Deligne representations, including monodromy.
+Identifying these with the local Langlands parameter of an automorphic
+source also requires local--global compatibility for that source.
+Strict compatibility of the geometric system transfers a local identity
+proved at one auxiliary coefficient prime to every coefficient prime.
+\end{remark}
+
+\subsection{Keeping an endomorphism-labelled constituent fixed}
+
+The following construction supplies the compatibility of the
+individual real-multiplication constituents, including a field of
+coefficients that does not depend on $\ell$. It also applies to an
+imaginary quadratic subfield of the rational endomorphism algebra.
+Frobenius elements below are geometric Frobenius elements acting
+on first cohomology.
+
+\begin{proposition}
+\label{sys:weighted-traces}
+Let $A/F$ be an abelian surface over a number field, and let
+$M\hookrightarrow\operatorname{End}^0_F(A)$ be a quadratic field.
+For each embedding $\sigma:M\hookrightarrow\overline{\Q}_\ell$
+let $W_{\sigma,\ell}$ be the subspace of $V_\ell(A)$ on which
+pullback by $m\in M$ acts as $\sigma(m)$.
+These subspaces have dimension two and are semisimple $G_F$-modules.
+There is a finite set $S$ and, for every $v\notin S$, a polynomial
+\[
+ P_{M,v}(T)=T^2-t_vT+d_v\in M[T]
+\]
+whose image under every $\sigma$ is the Frobenius polynomial of
+$W_{\sigma,\ell}$ when $\ell$ is different from the residue
+characteristic of $v$.
+If $\operatorname{End}^0_F(A)=M$, the two constituents are
+irreducible and distinct, and the elements $t_v$, $v\notin S$,
+generate $M$ over $\Q$.
+\end{proposition}
+
+The two embeddings can be separated by inserting an endomorphism
+into the Frobenius trace. The trace pairing then recovers the
+individual coefficients, and the commutant detects whether those
+coefficients can all be rational.
+
+\begin{proof}
+Proposition~12.12 of \cite{MilneAV}, with $D=M$, $d=1$,
+$[M:\Q]=2$, and $\dim A=2$, says that each of the two embeddings
+of $M$ occurs twice on the rational Tate module. Pullback on first
+cohomology is the transpose of the action on the Tate module, so
+the same multiplicities hold here. The action of $M$ commutes
+with $G_F$. Hence its two eigenspaces are $G_F$-stable. They are
+semisimple because the full representation is semisimple by
+\cite[Satz~3]{Faltings83}.
+
+Choose an integral endomorphism $\beta$ that generates $M$ over
+$\Q$. Multiplying a generator of $M$ by an integer supplies such
+a $\beta$. After excluding finitely many places, $A$ extends to
+an abelian scheme and $\beta$ extends to an endomorphism of that
+scheme: take equations for a projective model, the group law and
+the morphism, clear their finitely many denominators, and shrink
+to the open set where the group scheme is smooth with connected
+fibres. The last step is justified in
+\cite[Remark~20.9]{MilneAV}.
+Let $S$ contain the excluded places.
+
+At $v\notin S$, denote the reduction by $A_v$ and its
+$\#k_v$-power Frobenius endomorphism by $\pi_v$.
+For $\ell$ different from the residue characteristic, the torsion
+schemes $A[\ell^a]$ are finite etale over the local ring, by
+\cite[Proposition~20.7]{MilneAV}; both the residue
+characteristic and the relative dimension satisfy its hypotheses.
+Over a strict henselization these schemes are constant, so their
+generic and special fibres have canonically the same points.
+Passing to the inverse limit identifies the Tate modules,
+equivariantly for the residue-field Galois group and for
+endomorphisms. Arithmetic Frobenius on the Tate module is
+$\pi_v$. On its dual, geometric Frobenius is its transpose.
+
+For $n=1,2$ define a $\Q$-linear functional on $M$ by
+\[
+ \varphi_{v,n}(m)
+   =\operatorname{Tr}\bigl(m^*\operatorname{Frob}_v^n
+                    \mid V_\ell(A)\bigr).
+\]
+The number on the right is rational and independent of $\ell$.
+For $m=1,\beta$ it is the trace of the transpose of the rational
+endomorphism $m\pi_v^n$ of $A_v$, which has a rational
+characteristic polynomial independent of $\ell$ by
+\cite[Proposition~12.9]{MilneAV}. Every $m\in M$ is a
+$\Q$-linear combination of $1$ and $\beta$, giving the assertion
+for all $m$.
+
+The trace pairing on the separable quadratic field $M$ is
+nondegenerate. Indeed, after extending scalars to an algebraic
+closure it is $(x_1,x_2),(y_1,y_2)\mapsto x_1y_1+x_2y_2$.
+There is consequently a unique $t_{v,n}\in M$ with
+\[
+ \operatorname{Tr}_{M/\Q}(m t_{v,n})=\varphi_{v,n}(m)
+ \qquad (m\in M).
+\]
+After applying the two embeddings of $M$ into
+$\overline{\Q}_\ell$, the left side is
+$\sum_\sigma\sigma(m)\sigma(t_{v,n})$ and the right side is
+$\sum_\sigma\sigma(m)\operatorname{Tr}
+(\operatorname{Frob}_v^n\mid W_{\sigma,\ell})$.
+The two functions $m\mapsto\sigma(m)$ are linearly independent:
+evaluating at $1$ and $\beta$ gives a matrix with determinant
+$\sigma'(\beta)-\sigma(\beta)\ne0$.
+It follows that each trace is $\sigma(t_{v,n})$.
+Set
+\[
+ t_v=t_{v,1},\qquad d_v=(t_{v,1}^2-t_{v,2})/2.
+\]
+For a two-by-two matrix $B$, the identity
+$2\det B=(\operatorname{Tr}B)^2-\operatorname{Tr}(B^2)$
+follows by expanding its four entries. It proves the asserted
+formula for $P_{M,v}$, including its determinant.
+
+Suppose now that the entire rational endomorphism algebra over
+$F$ is $M$. By \cite[Satz~4]{Faltings83}, the commutant on
+$V_\ell(A)$ is $M\otimes\overline{\Q}_\ell
+=\overline{\Q}_\ell\times\overline{\Q}_\ell$.
+For a semisimple representation the commutant is the product of
+matrix algebras with sizes given by the multiplicities of its
+distinct irreducible constituents, as proved above. It follows
+that the two $M$-eigenspaces are distinct irreducible modules.
+If every $t_v$ were rational, these two modules would have equal
+Frobenius traces outside a finite set. The proof of
+Proposition~\ref{sys:frobenius} uses only trace equality, and
+would identify them. This contradiction proves that at least one
+$t_v$ is nonrational. Any nonrational element of a quadratic
+field generates it, proving the last assertion.
+\end{proof}
+
+\begin{corollary}
+\label{sys:named-component}
+Under the hypotheses of Proposition~\ref{sys:weighted-traces},
+let a semisimple compatible system $\{r_\lambda\}$ over $F$,
+with coefficient field $N$, match one $W_{\sigma_0,p}$ at one
+coefficient prime. Embed $M$ by $\sigma_0$ and $N$ by that
+coefficient embedding in $\overline{\Q}_p$, and set $E=MN$.
+Then for every $j:E\hookrightarrow\overline{\Q}_\ell$,
+\[
+ r_{j|_N}\simeq W_{j|_M,\ell}
+ \quad\text{over }G_F.
+\]
+If $\operatorname{End}^0_F(A)=M$, then $M\subset N$ for these
+embeddings, so the compositum can be replaced by $N$.
+\end{corollary}
+\begin{proof}
+The common good-place polynomials supplied by the proposition
+give exactly the polynomial comparison in the proof of
+Proposition~\ref{sys:two-compatible}. They identify the
+semisimple realizations with $r$ after passage to $E$.
+If the endomorphism algebra is
+exactly $M$, choose $v$ for which $t_v$ is nonrational, outside
+the fixed exceptional sets of both systems and above neither
+the comparison prime nor a bad prime. Such a $v$ exists: otherwise
+the two eigensystems would have equal traces outside a finite set
+and the same contradiction as in the proposition would apply.
+The $v$-th trace of $r$ lies in $N$ and equals $\sigma_0(t_v)$
+inside $\overline{\Q}_p$. Since $t_v$ generates $M$, this proves
+$M\subset N$ with the specified embedding.
+\end{proof}
+
+\begin{remark}
+Restriction to a finite extension alone cannot identify descent:
+the representations $r$ and $r\otimes\eta$ have the same
+restriction whenever the character $\eta$ is trivial on that
+extension. The polynomial comparison in
+Proposition~\ref{sys:all-primes} is over the original field.
+\end{remark}

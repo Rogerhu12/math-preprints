@@ -1,0 +1,515 @@
+\section{The lower coefficient on the marked mixed boundary}
+\label{lfc:section}
+
+Put $p=2$ and retain the common-similitude group, closed faces and
+lower pure maps of Section~\ref{mbo:section}. A coefficient stage in
+this section consists of a flag affinoid $V=\operatorname{Spa}(C,C^+)$,
+a Banach module $F_r$ on it with an orthonormalizable lattice $F_r^+$,
+and its given integrated action of a sufficiently small analytic
+group. Work on a finite diagram of such stages, support opens,
+incidences and original level representatives on which the indicated
+integral maps are defined. One may shrink their compact dyadic group
+$K_p$ simultaneously. All of these choices precede the choice of the
+auxiliary prime $q$. At a translated component use the transported
+flag chart of Proposition~\ref{mct:marked-transport}. The lower
+coefficient constructed below is needed at precision $p$.
+
+\subsection{The adapted log Tate frames}
+
+\begin{lemma}\label{lfc:adapted}
+Fix a marked proper outer cusp with isotropic lattice $I$ and
+representative $c$. Write $I_c=c_p^{-1}I$ in the reference
+Tate lattice, with the transported integral lattice understood.
+On the full log frame tower the filtration is
+\begin{equation}
+ 0\subset I_{\log}\subset I_{\log}^{\perp}\subset\mathbb T_{\log},
+ \qquad I_{\log}^{\perp}/I_{\log}\simeq f^*\mathbb T_{h,\log}.
+ \label{lfc:filtration}
+\end{equation}
+There is a reduction of the frame torsor over the labelled finite
+level to $K_P=K_p\cap c_p^{-1}P(\mathbf Q_p)c_p$. It maps to
+the lower frame torsor at the image level $K_h$ of $K_P$. The
+lower frame includes the original common polarization line. For
+a Siegel cusp $K_h=\nu(K_P)$ on this line.
+\end{lemma}
+
+The finite torsion of the polarized one-motive gives a filtration
+of the marked module. Combining its graded frames with the normal
+roots determines which data belong to the lower-dimensional base.
+
+\begin{proof}
+At order $p^n$ the polarized $1$-motive in
+\cite[Appendix~A.1, (A.1.B), Appendix~A.2 and Theorem~A.4]{mbPilloniStroh}
+has toric part $(I/p^n I)\otimes\mu_{p^n}$, pure middle part
+$A_h[p^n]$ and outer constant lattice quotient. The last quotient
+is paired with the first by the original multiplier line. The
+maps in $n$ are the frame forgetful maps. In the log completion
+one takes the roots of the degeneration parameters, so the full
+orthogonal filtration and both outer markings survive. This is
+the pro-Kummer-\'etale frame tower and boundary Hodge--Tate
+sequence of \cite[\S\S4.4.8--4.4.11]{mctHigherColeman}. For a
+second degeneration apply the nested marked $1$-motive quotient
+to the middle factor. The first isotropic lattice remains $I$,
+and the middle factor is now the lower \emph{log} Tate object.
+Compatibility of these marked quotient maps is the one in
+Proposition~\ref{mbo:mixed-map}. Alternatively on a nested
+cone the two intermediate filtration steps are the sublattices
+for the nested isotropic flag in the same full frame. Taking
+the quotient by the first pair preserves the second pair and its
+transition maps.
+
+On the labelled cover the adapted frame functor consists of
+those symplectic frames carrying $I_c$ onto $I_{\log}$ within
+the prescribed outer label and preserving the PEL tensors and
+the multiplier frame. It is locally nonempty: the cusp chart is
+defined using this filtered module with its finite level marking,
+and adjoining the remaining module frames and the normal root
+frames gives the full compatible marking of the cited charts.
+Two adapted frames in the given $K_p$-class differ precisely by
+$K_P$. Thus this functor is a $K_P$-torsor on the labelled log
+site. This argument uses the actual cusp lattice class, and does
+not require transitivity on arbitrary parabolic lattice models
+over a ramified dyadic field. At this common-similitude level
+global scalar units in the kernel have square a positive
+rational unit, hence are signs; the neat level removes them.
+
+Passing to the quotient frame in \eqref{lfc:filtration}, together
+with the line frame, gives the map $f_\infty$ from the adapted
+torsor $X_\infty^{\rm ad}$ to the lower torsor $Y_\infty$.
+The map $K_P\to K_h$ is onto by definition. Openness of its
+image also follows on a Levi block: a sufficiently small change
+of the lower block and line extends to an adapted block matrix
+acting on the paired outer factors. This can be checked in
+rational symplectic coordinates and then intersected with the
+given open group. In rank one the middle symplectic space
+records the multiplier; in rank two the middle space is zero
+and the group $\operatorname{GSp}_0=\mathbf G_m$ records the
+common line. Quotienting the two torsors by their groups gives
+the two original labelled log objects. Additional finite
+outer labels are retained throughout. The map between these
+quotients is the mixed-to-pure morphism $f$ and can have both
+toric and abelian fibers.
+\end{proof}
+
+\begin{proposition}\label{lfc:lower}
+The actual raw integral coefficient modulo $p$ on each finite
+labelled face, before derived compact group descent, is
+canonically $f^*\mathcal N_0$ on its ringed log site, for a
+coefficient $\mathcal N_0$ on the lower labelled log datum.
+On its trivializing frame cover $\mathcal N_0$ is a direct
+sum of copies of $\widehat{\mathcal O}^+/p$, up to the usual
+almost identification. This isomorphism is natural for
+arithmetic transport, cone incidence and level changes.
+\end{proposition}
+
+Descend the action through the kernel of the projection onto the
+lower group. A calculation on the frame torsor verifies the
+cocycle condition, including the changes of the analytic
+coefficient module.
+
+\begin{proof}
+Let $H$ be the kernel of $K_P\to K_h$. For a test algebra $R$
+and a lower Lagrangian direct summand $D\subset(I_c^\perp/I_c)_R$,
+$j_{I_c}(D)$ is its inverse image in $(I_c^\perp)_R$. Every
+element of $H$ fixes $D$ in the quotient and preserves $I_c$;
+it therefore fixes $j_{I_c}(D)$ as an $R$-submodule. This proves
+identity on the whole embedded flag scheme, on all test rings,
+and thus on the restricted flag affinoid. In
+\cite[proof of Theorem~4.5.4(1)]{ASMPBCGP25}, shrink the analytic
+group of each of the fixed stages until its coaction on
+$F_r^+$ is the identity modulo $p$. Explicitly, expand the
+coaction in coordinates on a small group ball. Its constant
+coefficient is the original vector, and the nonconstant
+coefficients of unit vectors have a common norm bound from
+boundedness of the coaction. Restricting the ball by a
+further power of $p$ puts every nonconstant term in
+$pF_r^+$, uniformly on the lattice. The proof in the cited
+theorem gives this bound for the actual orthonormalizable
+stage. A finite intersection suffices for the diagram.
+
+On $Y_\infty$ form the coefficient by the structural pullback
+of $F_r^+/p$ under $j_{I_c}\pi_{{\rm HT},h}$. The base ring
+map on power-bounded functions is the one of this period map.
+The result is
+\[
+ \mathcal N_\infty=
+ (\widehat{\mathcal O}_{Y_\infty}^+/p)
+       \otimes_{C^+/p}(F_r^+/p)
+\]
+on the specified open, interpreting the quotient of the completed
+pullback by Lemma~\ref{ib:complete}. Its $K_P$-linearization
+is the pullback of the integrated action together with the lower
+structural action. The latter acts through $K_h$. By the two
+preceding calculations, $H$ acts identically on the restricted
+base and on the coefficient modulo $p$. Consequently the
+linearization factors through $K_h$. Indeed two lifts of a
+given group element differ by an element acting identically,
+and the cocycle equality descends. This can be checked after
+the effective cover of group sheaves $K_P\to K_h$; locally it
+also has a continuous section by the lower Levi block. The
+result descends to a sheaf $\mathcal N_0$ on $[Y_\infty/K_h]$
+with its actual, possibly nontrivial, finite and arithmetic
+linearizations.
+
+By \eqref{mbo:ht-map}, the pullback of $\mathcal N_\infty$
+is the actual raw coefficient on $X_\infty^{\rm ad}$ with
+the same $K_P$-linearization. Descend this equality of sheaves
+on the frame groupoids to $[X_\infty^{\rm ad}/K_P]$. It gives
+the stated $f^*\mathcal N_0$; derived sections of these sheaves
+are taken afterwards. In particular this descent does not average
+over a finite $2$-group. The local direct sum assertion follows
+by reducing an orthonormalizable lattice as in Lemma~\ref{ib:complete}.
+The argument has only constructed $\mathcal N_0$ at precision
+$p$; the derived complete source is still the original raw
+integral coefficient with all its reductions.
+
+For an arithmetic arrow $\gamma$ let $u_\gamma$ be its marked
+map on the log Tate module, $\eta$ a full frame, and $L$ the
+Hodge subspace. The new data are $\eta'=u_\gamma\eta$ and
+$L'=u_\gamma L$. Hence $(\eta')^{-1}L'=\eta^{-1}L$ exactly,
+so full rational left transport preserves the flag coordinate
+and the original lattice on that affinoid. Returning to chosen
+representatives adds the change
+$c_{j,p}^{-1}\gamma_p c_{i,p}\in K_p$, with its given integrated
+linearization. These changes compose since the middle frame
+cancels. The original outer, pure middle and multiplier frames
+all transport through this same calculation. Uniqueness of the
+factored linearization gives the claimed naturality, including
+for nested cusps and their normal root frames. No large rational
+matrix was required to preserve an isolated analytic lattice.
+\end{proof}
+
+\subsection{The integrated frame action and the good-place center}
+
+Write $A_e(k)=R(k)L_e(k)$ for the diagonal action on the raw
+coefficient by structural change of frame and integrated
+Lie-algebra action on the coefficient. This is the action in
+\cite[Theorem~4.5.4]{ASMPBCGP25}. For
+$F=\operatorname{HCS}_{w,\lambda}(M)$ keep its given source
+parameter $\lambda$. Its $B$-linearization is different in
+general. On a common small group germ in $B$ it satisfies
+$L_B(b)=\lambda(b)L_e(b)$. Indeed on the stabilizer of $w$ the
+three actions are $\rho(b,1)$, $\rho(b^{-1},b)$ and
+$\rho(1,b)$; the second is $\lambda(b)$ and their product in
+the first two variables gives the third. The kernel
+$b\mapsto(b^{-1},b)$ commutes with the integrated group and
+conjugation by $B$ preserves its character. Thus this identity
+extends to the induced sheaf by \cite[Proposition~3.3.11,
+Remark~3.3.13 and \S3.4.12]{ASMPBCGP25}. This also gives the
+actual $\lambda$-smooth $B$-action after $\operatorname{VB}^0$,
+as in their Lemma~4.6.4. In the compact frame descent itself
+the coefficient action is $A_e$.
+
+For its Hodge fiber calculation choose an adapted splitting
+$I\oplus V_h\oplus I^\vee$, trivializing the multiplier line
+for the display. The primitive derived Levi center acts through
+\[
+ s_I(t)=t\,1_I\oplus 1_{V_h}\oplus t^{-1}1_{I^\vee}.
+\]
+It has multiplier one. The tautological plane on the embedded flag
+is an extension of the lower Hodge subspace by $I$. The covariant
+polynomial is $(X-t)(X-1)$ for Klingen and $(X-t)^2$ for Siegel.
+For the finite Hodge representation
+$\operatorname{Sym}^k(\mathrm{Std})\otimes\det^b$ the two
+polynomials are respectively
+\[
+ \prod_{j=0}^k(X-t^{b+j}),\qquad (X-t^{k+2b})^{k+1}.
+\]
+These formulas follow on applying the representation to the two
+diagonal blocks, or to a triangular matrix in a different adapted
+frame. Over a splitting coefficient field take products of the
+corresponding labelled embedding weights for a tensor product
+of factors, with multiplicities; this is the characteristic
+polynomial of the given representation and descends to its
+field of definition. A dual or inverse map uses its actual
+inverse weights. A transported frame can introduce an
+off-diagonal unipotent without changing this polynomial.
+These finite Hodge polynomials do not bound the order of
+permutation of frames on the raw infinite tower. In particular
+the compact weight of the modified torus map in
+\cite[\S6.3.9 and Lemma~6.3.11]{mctHigherColeman} is not the
+raw mixed isogeny on the Hodge fiber.
+
+\begin{proposition}\label{lfc:central}
+For the fixed finite diagram choose the ray and congruence depth
+so that for $a=s_I(\pi)$ all the elements
+$k_i=c_{i,p}^{-1}a_p c_{i,p}$ lie in the chosen $K_p$, and at
+the fixed bad tame places their analogues lie in the specified
+levels. Include among these places all exceptions to the
+standard integral data for the finitely many markings and
+Levi splittings. At a chosen good place $v\mid q$ take a
+totally positive generator $\pi$ of the prime ideal
+$\mathfrak p_v$ with these congruences, as in
+Lemma~\ref{sob:detector}. In particular $\pi$ is a unit at
+every other finite place. Retain
+the actual level and cone arrows, and suppose the return at the
+finite labels of the lower coefficient has identity
+linearization. Take the right flag convention
+$P_\mu x_{\rm HT}^{-1}$ and let $\Sigma_a$ be pullback for the
+mixed $a^{-1}$-isogeny with its integrated coefficient map. The
+operator $Z_q$ here is translation by all components of $a$ over
+$q$ in the inducing Levi, with the other finite components
+trivial. On the fixed diagram's derived compact frame
+descent, the action of the good-place Levi center $Z_q$ equals
+the action of the mixed pullback $\Sigma_a$. Its lower coefficient
+factor in Proposition~\ref{lfc:lower} is identity modulo $p$.
+\end{proposition}
+
+Decompose the compact action into representatives of finitely
+many cosets. The change in the Hodge frame then cancels the
+prescribed coefficient factor, giving the asserted central
+action.
+
+\begin{proof}
+The preimages of the indicated compact opens under the continuous
+maps $\pi\mapsto c_{i,v}^{-1}s_I(\pi_v)c_{i,v}$ contain
+neighborhoods of $1$. A finite intersection gives the required
+depth at the fixed places before $q$ is chosen. Use a $q$
+outside the exceptional places of the retained representatives.
+At the standard hyperspecial fiber of the inducing $P_q$ row
+take $c_q=1$; keep the full tower in the induction of
+Proposition~\ref{mbo:induced}. Put $z_q=(a_v)_{v\mid q}$ at
+$q$ and $1$ elsewhere, and set $\kappa=c^{-1}a_fc\,z_q^{-1}$.
+Then $\kappa_q=1$ and $\kappa_p=k_i$. At each remaining
+exceptional place the imposed congruence puts $\kappa$ in
+the prescribed compact open. At any other place $w\nmid q$,
+both $\pi$ and $\pi^{-1}$ are integral. The three blocks of
+$s_I(\pi)$ preserve the marked lattice and their inverses
+preserve it as well. Thus $\kappa_w$ belongs to the
+hyperspecial level. This uses the ideal equality
+$(\pi)=\mathfrak p_v$, since specifying the valuation at $v$
+alone would allow additional nonintegral inverse blocks away
+from $q$. The two factors $z_q,\kappa$ commute, as they have
+disjoint supports.
+
+The initial mixed quotient uses $P'(\mathbf Q)$ in
+\cite[(4.1.1)--(4.1.7)]{mbHZone}, where $P'$ denotes the mixed
+Shimura group. The linear Levi action of $P/P'$ belongs to the
+arithmetic diagram. In particular its totally positive rational
+linear Levi element $a$ acts on the canonical torsor by the
+formula of \cite[Lemma~4.8.3, (4.8.4)]{mbHZone}. If $e$ is
+the canonical torsor frame, $x$ the mixed coordinate and $c$
+the finite mark, $a_fc=c z_q\kappa$ gives the marked arrow
+\begin{equation}
+ [e,x,c z_q]\ \simeq\ [a^{-1}e,a^{-1}x,c\kappa^{-1}].
+ \label{lfc:adelic-arrow}
+\end{equation}
+It is an arrow in this whole groupoid even when the representative
+or cone has changed. The positive real part preserves its chosen
+connected domain. Retain the corresponding common fan diagrams
+and the $\Delta_0,\Delta_1$ descent arrows. Unit factors at
+the other $q$-places, and a local unit changing the uniformizer,
+are in the hyperspecial Levi. Their action together with its
+conjugation is inner after compact Levi descent, as verified
+below. The spherical operator on the outer group still uses the
+sum and constant-term conventions of Lemma~\ref{sob:constant}.
+
+With right flag convention a Hodge torsor frame $x_{\rm HT}$
+has flag $P_\mu x_{\rm HT}^{-1}$. When the $a^{-1}$-isogeny
+in \eqref{lfc:adelic-arrow} is expressed with the same reference
+frame, it transports the Hodge frame by $k_i^{-1}$. Its flag
+therefore right-translates by $k_i$. The compensating change of
+the finite frame by $k_i^{-1}$ right-translates that flag by
+$k_i^{-1}$. These are the two period squares whose composite
+is the good-place arrow preserving the dyadic mark. The inverse
+convention on the flag is \cite[\S4.4.10 and Remark~4.4.11]{mctHigherColeman}.
+Pull back the actual integrated linearization in these squares.
+With the integrated map included in $\Sigma_a$, the composite
+on the full diagram is
+\begin{equation}
+                 Z_q=\Sigma_a A_e(k_i)^{-1}.
+ \label{lfc:operator}
+\end{equation}
+This uses only the small $k_i$ on the given analytic stage.
+On the adapted lower flag $k_i$ is in the kernel of
+$K_P\to K_h$, since $a$ acts as identity on both the pure
+middle and the common multiplier. On the lower coefficient
+its action is identity modulo $p$ by Proposition~\ref{lfc:lower}
+and the stipulated finite-label return. If a retained label
+is moved, its transport remains in \eqref{lfc:operator}.
+
+For clarity, in an action groupoid of $K$ the functor sending a
+point to $kx$ and an arrow $h$ to $khk^{-1}$ is naturally
+isomorphic to the identity, by the arrow $k$ at each point.
+On the nerve, inserting this arrow into all possible positions
+is the simplicial homotopy. The alternating sum gives a
+continuous cochain homotopy at every degree, compatible with
+the full coefficient linearization. No inverse group order
+enters. On a deeper right frame $c_i h$ the gauge element is
+$h^{-1}k_i h$; this is exactly the transformation rule for
+that same natural isomorphism. Under an arithmetic or incidence
+arrow $\gamma:y\to y'$ it gives the transported arrow
+$t_{y'}\gamma t_y^{-1}$, where $t_y$ is the gauge at $y$.
+Consequently these homotopies are on the original descent diagram,
+not separate choices on its vertices. They restrict to the
+$K_p$-stable support pairs. Applying this observation to the
+complete diagonal action $A_e(k_i)^{-1}$ in
+\eqref{lfc:operator} proves the assertion.
+\end{proof}
+
+\subsection{Projection at precision two}
+
+\begin{lemma}\label{lfc:test}
+On a site with a basis of quasi-compact quasi-separated
+objects stable under finite fibre products and with cofinal
+finite covers on this basis, let $S$ be an extremally
+disconnected profinite set. For sheaves of solid modules
+over the integers $\mathcal O_E$ of a finite extension
+$E/\mathbf Q_p$, put $P_S=\mathcal O_{E,\square}[S]$.
+The sectionwise test $T_S=\operatorname{Hom}(P_S,-)$ with
+values in ordinary module sheaves is exact, has an exact left
+adjoint, and commutes with filtered colimits. For a basis
+object $U$ and a bounded below complex $C$ of such sheaves,
+\[
+ T_S R\Gamma(U,C) \simeq R\Gamma(U,T_S C).
+\]
+This identification is natural also in $U$.
+\end{lemma}
+
+\begin{proof}
+The modules
+$P_S=\mathcal O_{E,\square}[S]$ for extremally disconnected
+profinite $S$ are compact projective generators by
+\cite[Example~2.9(3) and Theorem~2.10(1)]{lfcRJRC}. Each is an
+inverse limit of free finite modules and hence torsion free.
+For another such generator $Q$, $\operatorname{Hom}(Q,P_S)$ is
+torsion free, hence flat over the DVR. For an ordinary module
+$D$ and its external algebraic copower,
+\[
+ \operatorname{Hom}(Q,D\otimes_{\mathcal O_E}P_S)
+   =D\otimes_{\mathcal O_E}\operatorname{Hom}(Q,P_S);
+\]
+this follows from a free presentation of $D$ by projectivity
+and preservation of all direct sums. Conservativity of the $Q$
+shows that this external copower functor is exact. On sheaves
+its sheafification is the exact left adjoint to sectionwise
+$\operatorname{Hom}(P_S,-)$. Indeed on the coherent basis the
+plus construction uses finite limits and filtered colimits,
+which the exact copower and the compact projective test both
+preserve. Explicitly, the sheaf condition for a finite cover
+uses a kernel between finite products, and refinement gives
+a filtered system of such kernels. Both functors preserve these
+kernels. In particular the pointwise adjunction descends to
+the sheaf categories. The same commutation
+ with sheafification applies to the cokernel of
+a map of presheaves, so both induced functors are exact.
+The right adjoint $T_S$ preserves injectives and filtered
+colimits, the latter computed on the basis. Compute sections
+with a bounded below injective resolution. Applying $T_S$
+term by term on either side now gives identical complexes
+and restriction maps.
+\end{proof}
+
+\begin{proposition}\label{lfc:projection}
+Write $B_X=\widehat{\mathcal O}_X^+/p$, $B_Y=\widehat{\mathcal O}_Y^+/p$
+on the ambient-log mixed source and the marked lower base.
+For the lower sheaf of Proposition~\ref{lfc:lower} the canonical map
+\[
+ (Rf_*B_X)\otimes^{L}_{B_Y}\mathcal N_0
+   \longrightarrow Rf_*(B_X\otimes^L_{f^{-1}B_Y} f^{-1}\mathcal N_0)
+\]
+is an almost isomorphism on the same groupoid, compatible with
+the $C_m$ deck projectors and the central return of
+Proposition~\ref{lfc:central}. It holds for a compatible direct
+summand and for finite diagrams with the indicated integral maps.
+This includes the calculation on ordinary torsion sheaves and
+its realization in solid integral modules over the coefficient
+DVR using the compact projectives
+$\mathcal O_{E,\square}[S]$ for extremally disconnected
+profinite $S$.
+\end{proposition}
+
+On a trivializing frame the canonical map can be compared with
+the map on the lower base. Functoriality for the relevant tensor
+factors and direct summands then gives the projection for the
+stated coefficients.
+
+\begin{proof}
+Pull the canonical map back to a lower trivializing frame, in the
+slice of the site. Restriction to a slice commutes with derived
+direct image over it: this is the evaluation on the full
+preimage of each test and restriction preserves injectives by
+its exact extension-by-sums left adjoint. At precision $p$ the
+coefficient is the direct sum of copies of $B_Y$ on that
+frame, by Proposition~\ref{lfc:lower}. It is flat in the
+almost category there. The map is thus the natural comparison
+from the direct sum of the structural direct images to the
+direct image of their direct sum. A basis test and its full
+mixed preimage are quasi-compact and quasi-separated as in
+Proposition~\ref{mbo:continuity}. The coherent basis and
+finite-cover criterion in \cite[Proposition~5.1.5]{ibDLLZ}
+and \cite[Tag 0739]{OLStacks} compute their cohomology of a
+filtered colimit by the colimit of their cohomologies. Apply
+this to the filtered finite subsums. This proves the comparison
+degree by degree and sheafifying proves it on the lower slice.
+The canonical map descends on the whole trivializing-frame
+nerve. Relative maps on the mixed object over the same lower
+sheaf act on the first tensor factor, since the canonical map
+is given by adjunction and structural multiplication. The
+$q$-unipotent deck actions have identity lower frame by
+Lemma~\ref{mbo:deck}, and the central lower action at the
+specified finite labels is identity by Proposition~\ref{lfc:central}.
+Projectors preserving the integral stage commute with this
+natural map and therefore give the assertion for summands.
+
+In the solid realization of Lemma~\ref{ib:complete},
+apply Lemma~\ref{lfc:test} on these same two bases, using
+finite covers and all their multiple fibre products as
+in \cite[Tag 0739]{OLStacks}. The structural comparison for
+a free coefficient is the direct-sum comparison above.
+Each $T_S$ carries it on every basis test to the corresponding
+comparison of ordinary derived sections, since it commutes
+with finite sums and their filtered colimit. If a cone
+vanishes almost after every test, multiplication by any
+element of the almost ideal on its cohomology sheaves is zero
+after every test. It is therefore zero by generation. This
+proves the solid assertion without interchanging an arbitrary
+completed tensor product with direct image.
+\end{proof}
+
+\begin{corollary}\label{lfc:relation}
+On the relative ambient-log diagram at precision $p$, any
+structural zero $(1-e_m)Rf_*B_X=0$ holds with the same meaning
+in the almost category after insertion of the actual coefficient.
+Suppose the structural arrow for the mixed isogeny obeys
+$P_a(\Sigma_a)^e=0$ there and the degree-$b$ monic polynomial
+$P_a$ reduces to $(T-1)^b$ modulo $p$ (including the direction
+of the pullback). On the diagram with lower coefficient and
+identity finite-label return one then has
+\[
+                    (Z_q-1)^{be}=0 .
+\]
+Both assertions are independent of the number of basis vectors
+of the orthonormalizable coefficient.
+\end{corollary}
+\begin{proof}
+Use Proposition~\ref{lfc:projection}, which carries the
+structural morphism tensored with the identity to the original
+coefficient morphism. For the center use \eqref{lfc:operator}
+after its natural inner-action cancellation in the same
+derived descent. If the structural polynomial was given for
+the forward action $S$ and the convention in
+\eqref{lfc:adelic-arrow} uses $S^{-1}$, apply the reciprocal
+polynomial with leading coefficient normalized by its unit
+constant term. Inverting its unit roots preserves the required
+congruence. The displayed power now follows by polynomial
+substitution. A congruence only modulo a uniformizer of
+$\mathcal O_E$ would require retaining the corresponding
+ramification exponent to reach precision $p$.
+
+For a structural relation on a fixed finite range of cohomology
+degrees, tensor with the locally free lower quotient first.
+It preserves the degreewise relations; the exponent can still
+depend on the degree. On a bounded truncation a product of
+the annihilating powers for its graded pieces kills the
+endomorphism in the derived category, by successively factoring
+through the truncation triangle. A relation already given in
+the derived diagram passes unchanged through restrictions,
+arithmetic derived invariants and the support fibers of
+Corollary~\ref{mbo:supports}. This transfers the structural
+$N_q$ and central inputs to the same finite coefficient diagram
+for Lemma~\ref{sob:constant}. Completion or exclusion is applied
+to the original integral complex with this actual mod-$p$
+reduction; the lower coefficient constructed here does not
+supply a separate lift at the higher precisions.
+\end{proof}

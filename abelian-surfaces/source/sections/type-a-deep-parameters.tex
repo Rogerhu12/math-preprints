@@ -1,0 +1,146 @@
+\begin{proposition}[Deep weights in a bounded Jacquet window]\label{prop:native-deep-parameters}
+Use the original full-center arithmetic action at three with its normalized spin
+parameter and every unramified torus coordinate. Suppose its compact-projective
+middle integral dual is patched from the genuine finite Taylor levels at every fixed
+compact three-level with those actions. At these levels suppose the regular
+algebraic hyperspecial capture has simultaneous paired Galois action and spherical
+crystalline local--global compatibility on its entire characteristic-zero
+realization. On a fixed representation/torus affinoid near an algebraic compact
+character take the deep algebraic grid with trivial smooth compact part after the
+given fixed outside twist. Every actual Jacquet point over sufficiently deeply
+dominant weights of this grid has crystalline local Galois representations with the
+indicated weights, the actual ordered Weil roots and a refinement whose jumps are
+increasing at each embedding. The paired parameter belongs to the saturated
+symplectic trianguline locus.
+\end{proposition}
+
+A socle vector at a deep dominant weight yields a smooth vector
+with the same translation readings in unipotent coinvariants.
+These readings determine the ordered crystalline Frobenius
+polynomial on the genuine algebraic fibre and persist under
+patching. Weak admissibility of the ambient module bounds the
+Hodge number of every initial sum of eigenlines. The error in
+the slope estimate is smaller than any adjacent gap, so each
+such sum has the first possible jumps at every embedding.
+The induced filtrations then give a saturated flag of crystalline
+$B$-pairs.
+
+\begin{proof}
+In any nonzero fine primary take a simultaneous eigenvector in the socle of its
+fiber dual. This is a locally analytic vector of the original unitary Banach
+representation at that patch character, as in
+Proposition~\ref{prop:native-bt-root-projective}. For every labelled simple root
+$\alpha$ put $m_\alpha=\langle\lambda,\alpha^\vee\rangle+1$, where $\lambda$ is its
+algebraic highest weight. The rank-one commutator formula and the Serre relations
+show that $f_\alpha^{m_\alpha}$ gives a singular-vector map with the translated
+torus character. At strictly positive $t$ it intertwines the unnormalized finite-sum
+Hecke operator with factor $\alpha(t)^{-m_\alpha}$ by conjugating the root operator
+through the sum. The upper-unipotent terms vanish by singularity. On the unitary
+Banach lattice $U_t$ has norm at most one since each group term is an isometry. Its
+eigenvalues on nonzero vectors have nonnegative valuation. The original eigenvalue
+has bounded valuation on this affinoid, and $v_p(\alpha(t))>0$, so the singular
+vector vanishes for sufficiently deep weights. Applying this at all simple roots
+factors the map from the Verma module through the algebraic irreducible $L(\lambda)$
+by its highest-weight presentation. The given vector is now its highest line
+tensored with a smooth multiplicity vector. Indeed the orbit maps on a basis of
+$L(\lambda)$ for the conjugation action on the Lie Hom are analytic with zero
+differential, hence locally constant. This smooth multiplicity is admissible because
+fixed compact-type multiplicities are finite over the specialized patch character.
+The external central twist is retained.
+
+The smooth vector persists in unipotent coinvariants. Otherwise write it as
+$\sum(n_i-1)y_i$. Averaging over $t^{-k}N_0t^k$ for sufficiently large $k$ kills
+that sum since the group contains all $n_i$. Up to its nonzero index and translation
+this implies $U_t^kx=0$, contrary to its eigenvalue. The algebraic highest line
+contributes its explicit $\lambda(t)$ to the smooth action. Casselman
+\cite[Propositions~2.4--2.6]{TypeA-CasselmanSpherical} identifies the
+$T^0$-invariant Jacquet fiber with the Iwahori invariants, including the positive
+double-coset volume normalization. The same point occurs there with the actual
+ordered smooth readings; all tame and local-presentation operators commute with this
+identification.
+
+Write $\beta_i$ for the ordered smooth spin parameters after the fixed Satake and
+Tate normalizations. In the convention
+$\delta_i=\operatorname{Alg}(-h_i)\mathrm{unr}(\beta_i)$, evaluating at a
+uniformizer of $K$ shows, for $e=e(K/\mathbf Q_p)$,
+\[
+ \left|e v_p(\beta_i)-\sum_{\tau:K\hookrightarrow E}h_{i,\tau}\right|\le C .
+\]
+Indeed $v_p(\tau(\varpi_K))=1/e$ and the original torus coordinates and inverses
+have bounded norms on this affinoid. Any fixed modulus shift is included in $C$.
+Take all labelled adjacent gaps larger than $8C+2e\,v_p(q_K)+2$. All pairwise
+valuation differences between the four $\beta_i$ exceed $v_p(q_K)$ in absolute
+value. The spin torus $(a,b,\mu/b,\mu/a)$ has positive root values
+$a/b,ab/\mu,a^2/\mu,b^2/\mu$, all quotients of pairs. Thus the unramified parameter
+is Weyl regular, and its coroot arguments avoid $q_K^{\pm1}$. By Casselman,
+Remark~3.3 and Proposition~3.5 loc. cit., the normalized unramified principal series
+is irreducible. All irreducibles with Iwahori vectors at this central character
+embed in unramified principal series in its Weyl orbit by Proposition~2.6 there and
+consequently have a hyperspecial vector. On the indicated finite-dimensional Iwahori
+module the spherical projector is nonzero on this central primary: take a simple
+constituent and lift its hyperspecial vector by exactness of compact invariants in
+the smooth characteristic-zero category. Equivalently the spherical idempotent is
+full on this regular central fiber. Applying this at all places gives a genuine
+hyperspecial algebraic capture at the same point, with the same original local
+matrices and symmetric spin readings. Here the full group with fixed center,
+equivalently the full adjoint quotient after removing the external twist, retains
+all four dual spin coordinates.
+
+At this fixed weight let $R_{\rm cris}$ be the framed $\mathrm{GL}_4$ crystalline
+quotient with those labelled weights, forgetting the pairing and imposing no
+ordinary flag. Its generic fiber is regular by \cite[Theorem~3.3.8]{TypeA-KisinPST}.
+The crystalline period bundle gives global rigid functions $c_j$ for the
+characteristic coefficients of $\Phi^{[K_0:\mathbf Q_p]}$; inverse Frobenius and a
+fixed twist give the dual convention. These functions are globally bounded at fixed
+Hodge type. Indeed weak admissibility for the lowest slope subspace bounds its
+Newton number below by its induced Hodge number, which is at least the dimension
+times the least Hodge weight in the fixed normalization. Apply the same to the dual
+for the upper bound. This bounds all elementary symmetric functions and the fixed
+determinant denominator. De Jong \cite[Proposition~7.3.6]{TypeA-DeJongPoints}, in
+the form used in the proof of \cite[Theorem~4.1]{TypeA-CEGGPS}, identifies the
+bounded rigid functions on this generic fiber with $R_{\rm cris}[1/p]$: the
+power-bounded functions form the normalization inside the normal algebraic generic
+fiber. Hence each $c_j$ lifts to the unrestricted framed ring after one finite
+denominator depending on this fixed weight. This boundedness is needed before
+patching.
+
+At each finite Taylor level the actual hyperspecial algebraic lattice is
+torsion-free. On a fixed normal pro-three subgroup of the hyperspecial compact
+compute its capture by expressing the compact-projective dual as a summand of a
+finite free completed group module and applying the fixed finite algebraic lattice.
+Passing to the full compact uses its finite quotient and one fixed denominator. The
+defining crystalline ideal kills each rational hyperspecial capture by finite-level
+compatibility, so kills its lattice. The same applies, after a fixed denominator, to
+the difference of the spherical spin coefficient and the corresponding lifted $c_j$.
+At every fixed precision the representation on the algebraic lattice modulo this
+precision factors through a fixed finite compact quotient. The preceding finite-free
+formula then shows that its compact-type capture commutes with this finite-precision
+patch. One can first use the normal pro-three subgroup, carry the integral finite
+sum for the full compact projector times its order at every precision and divide by
+that fixed order only on the patched rational module. Thus both identities hold on
+its completion and every point of the actual hyperspecial algebraic capture. This
+supplies the original four-dimensional crystalline local representation with
+Frobenius polynomial $\prod_i(X-\beta_i)$, including over all patch characters.
+
+For the sum $D_j$ of the first $j$ crystalline eigenlines with induced filtration,
+the sum of its $j$ jumps at each embedding is at least $\sum_{i\le j}h_{i,\tau}$. If
+the chosen index subset differs, its excess is at least the minimum adjacent gap.
+Weak admissibility and the preceding valuation bound imply
+\[
+ \sum_\tau t_{H,\tau}(D_j)\ \le\ e\sum_{i\le j}v_p(\beta_i)
+ \ \le\ \sum_{\tau,i\le j}h_{i,\tau}+jC .
+\]
+At any one label a different subset would increase the left side
+over its minimum by more than $jC$, since $j\le4$, and no other
+label can contribute a negative excess. This proves the assertion
+about the ordered jumps for every $j$. The inequalities do not
+assert equality of the Newton and Hodge numbers of $D_j$.
+The simple ordered roots are paired, so their eigenflag is self-dual. The
+crystalline $B$-pair of $D_j$ embeds with locally free quotient: take the
+sub-isocrystal and use the induced and quotient filtrations for the de Rham
+lattices. Use Nakamura's \cite[Theorem~1.18(3) and Remark~1.19]{Nakamura09}
+crystalline filtered-module equivalence, valid here in all ranks. Under the
+equivalence with $(\varphi,\Gamma)$-modules the inclusions give a saturated
+triangulation with the indicated rank-one Frobenius readings and labelled weights.
+Self-duality of the flag gives the symplectic condition.
+\end{proof}

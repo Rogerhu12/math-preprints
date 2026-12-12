@@ -1,0 +1,203 @@
+\section{The split local conditions in the marked Betti family}
+\label{irm:nearby-section}
+
+The analytic parameters on the original split loci include the
+low period character in each dyadic factor. Finite-slope
+propagation gives one simultaneous Hecke character at each
+arithmetic point and keeps the mixed word readings needed to
+identify its Galois representation.
+
+\begin{theorem}\label{irm:nearby}
+On the ground of Theorem~\ref{irm:graph} there is a small
+polydisc $Y$ at the original point $o$ with an analytic
+map $z$ to the positive Taylor parameters, $z(o)=0$.
+The dyadic restrictions are the framed local systems of
+the split slices of that theorem, with independent local
+coordinates. In toric rank two both monodromy entries
+are fixed and nonzero.
+
+At every finite-extension point $y$ the readings occur
+simultaneously on one finite projective Siegel distribution
+window at scalar two and $z(y)$, including the unpowered
+first readings and all the mixed tests of
+Proposition~\ref{dmt:identify}. Any finite list is approached
+at the same $z(y)$ on regular algebraic coefficient graphs
+with bounded first slopes. The Iwahori window of
+Theorem~\ref{dib:window} and the compact diagram of
+Proposition~\ref{dqc:diagram} are available. Each compatible
+unshifted and matching shifted primary has nonzero
+four-dimensional trace determinant at its old centre.
+The mixed tests identify the paired local systems on these
+matches when the spin action is recovered. No particular
+second torus reading is prescribed.
+\end{theorem}
+
+The original split local slices retain a marked first period, so
+its unramified reading is single valued. Finite-word identities
+on the enlarged domain relate the Betti readings near the donor
+to those on each original slice. Propagation of their
+characteristic polynomials and the Iwahori moment map then give
+the required character on the same Taylor fibre.
+
+\begin{proof}
+Choose the actual source of Theorem~\ref{irb:betti} with
+the readings of Theorem~\ref{irm:graph}. At toric places
+take the joint tuple reached in Theorem~\ref{iro:occupied}
+and the corresponding old equations. The relative minor
+was taken before imposing these choices. Thus the
+occupation theorem gives a full-dimensional ball about
+the donor, where all remaining arithmetic relations vanish.
+
+The word evaluations stabilize on a strict enlargement.
+Indeed the reference matrices are integral in the polarized
+order and the scaled corrections are small there after
+the fixed lattice loss and the physical multiplication
+by $s(s+\lambda)$ in the crossed block. Modulo two the
+image is finite: in the even order the graded actions
+are fixed and the lower coordinates range in polynomials
+of degree at most three over a finite ring. In the odd
+order the action is constant modulo two.
+Choose word representatives of that image. Multiplying a
+representative by one generator or inverse gives an
+element congruent to one times another representative.
+Iteration writes every word as a product of elements
+from a finite list congruent to one followed by a
+representative. The norms of those elements minus one
+remain strictly less than one on a slight enlargement.
+To fixed precision the products are sums of monomials of
+bounded length in these differences with integer coefficients.
+There are finitely many such sums to that precision, hence
+the evaluations are bounded and precompact. This applies
+to the finite generator lists of the stabilized based
+presentation. On the old local groups continuous evaluation
+on the charts gives the actual local limits. Equality of
+representatives, multiplication and agreement with the
+old restrictions hold in the donor completion by
+Theorem~\ref{iro:occupied}.
+
+At each positive slot the limiting Frobenius $\Phi$ has
+multiplier one. The tame matrix is a Cayley transform
+of a small linear combination of $\Phi-\Phi^{-1}$ and
+$\Phi^2-\Phi^{-2}$. Work in the abstract free algebra
+of its Frobenius characteristic polynomial. The class
+$X$ is invertible with integral inverse as the polynomial
+is monic with constant one. The Cayley denominator has
+convergent geometric inverse, also on a slight enlargement
+by the strict bound and the finite multiplication table.
+The basis
+\[
+        1,\quad X,\quad X+X^{-1},\quad X(X+X^{-1})
+\]
+has integral inverse change of basis, since $X^{-1}$
+has cubic coefficient $-1$ and the last element is
+$X^2+1$. The coefficients $a_i,b_i,z_{i,1},z_{i,2}$
+are thus analytic, with values $1,0,0,0$ at the marked
+points. The Frobenius roots are distinct at both ends
+by Corollary~\ref{cor:asmp-scaled-relative-rank}, so
+there these are the actual matrix coefficients. In
+the donor completion the transpose and norm calculation
+of Lemma~\ref{dbc:conventions} gives the same graph
+coordinates on the same branch. This calculation requires
+no division by a discriminant along the path.
+
+The base is a disc with disjoint holes times a polydisc
+as in Section~\ref{sec:analytic-propagation}. Each
+hole radius is strictly smaller than the distances to
+either endpoint by
+Proposition~\ref{prop:asmp-scaled-analytic-elimination}.
+Increasing centred Berkovich radii until the outer Gauss
+point stays in the domain, as in the proof of
+Theorem~\ref{thm:asmp-genuine-common-chart}. Thus the
+smooth base is geometrically connected and integral.
+Its ring injects into the donor localization and then
+into the completion. The stabilized relations above
+therefore hold everywhere. At $s=0$ vary just the
+parallel old coordinates of Theorem~\ref{irm:graph}
+with all other free variables central. The comparison
+frames act by paired changes of basis. This gives the
+required $Y$.
+
+The first reading $R_v$ is now the analytic unramified
+parameter of the marked line, so the cover has degree
+one. Use the arithmetic functions for the middle and
+central tests $x,G$ of Theorem~\ref{irb:betti}. The
+ratio and determinant factors are polynomials in the
+based readings and invertible multipliers. The residual
+projector has value one on the retained residue at
+both ends by the binary determinant law of
+Theorem~\ref{irm:graph}, and the trivial-character
+sum has the order of the finite group. With
+$2=\varpi_v^{e_v}\eta_v$ the controlling value is
+\[
+ a=8^q x^M G\prod_i(1+a_i)
+   \prod_{v\mid2}
+       N_{F_v/\mathbf Q_2}(\eta_v)^{-1}
+       \left(
+       \frac{Q_v R_v}{N_{F_v/\mathbf Q_2}(\varpi_v)}
+       \right)^{e_v}.
+\]
+Here $M$ is the exponent of
+Proposition~\ref{prop:odd-rm-graph-middle}. The norm
+units are those of
+Proposition~\ref{prop:odd-rm-dyadic-period-slice}.
+The Weyl and sign factors use the all-positive
+augmentation and the branch just identified. Include
+any fixed integral scaling also in $a$. Its values
+at both ends are nonzero since $a_i=1$ there and
+every other factor has nonzero value. If necessary
+scale each extra test and its operator by a common
+power of two for norm at most one on the enlargement,
+and scale $G$ and its operator for the same bound on
+$a$. A degree-$j$ reciprocal coefficient changes by
+the $j$th power of the controlling scalar, preserving
+the tail bounds.
+
+Use the polynomial argument of Theorem~\ref{dbn:nearby}
+with this degree-one cover. At each finite stage include
+the products needed for the chosen list in the joint
+finite quotients of Theorem~\ref{irb:betti}. Their
+readings on the donor ball agree with the arithmetic
+functions by Theorem~\ref{iro:occupied}. Choose the
+slope cutoff above the valuations of $a$ at both
+ends, avoiding the old cochain slopes. Concentration
+and the moment bound for that cutoff are those of
+Proposition~\ref{prop:odd-rm-positive-weight-window}
+on the source of Theorem~\ref{irb:betti}.
+Shrink the donor ball and $Y$ so both maps $z$ have
+values in the weight-two graph neighbourhood, the
+respective norms of $a$ are constant and the uniform
+tail estimate of
+Proposition~\ref{prop:odd-rm-graph-coefficients}
+holds there. The exponent of
+Theorem~\ref{thm:analytic-propagation} is uniform on
+$Y$ since $s=0$ on it. Hence the reciprocal polynomial
+test and finite Vandermonde selection of
+Theorem~\ref{dbn:nearby} give the simultaneous Siegel
+character and regular approximations. Include every
+first reading in the finite list. Their nonzero
+central values give bounded first slopes after shrinking.
+
+Lemmas~\ref{dib:two} and~\ref{dib:capture} apply on these
+regular graphs. The former uses parahoric vectors and
+the unitary centre, the latter the factorization by
+the same $x$ and bounds for both derived translations.
+The finite-window projection and specialization in
+Theorem~\ref{dib:window} give full ordered characters.
+The comparison of Theorem~\ref{dij:jets} uses the same
+marked spans on every coefficient quotient. The
+finite-order factorization, boundary annihilation
+and strict cut in Proposition~\ref{dqc:diagram} hold
+by Theorem~\ref{irb:betti} and
+Propositions~\ref{prop:odd-rm-finite-middle}
+and~\ref{prop:odd-rm-full-finite-middle}.
+The sixteen words of Lemma~\ref{irb:probes} have
+nonzero trace determinant at the original system.
+Duality and the common Tate twist preserve its
+nonvanishing. Include their pair and triple products
+and all local generator products of
+Proposition~\ref{dmt:identify}. These tests are
+unchanged by compact shifts. Shrink once to keep
+the determinant nonzero. The multiplication and local
+identities proved above verify the word hypotheses
+of that proposition, giving its matrix comparison.
+\end{proof}

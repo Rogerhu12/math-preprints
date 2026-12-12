@@ -1,0 +1,396 @@
+\section{Simultaneous return from the top two cells}
+\label{sec:asmp-corner-sen}
+
+The top two cells in each of several flags give a cube of
+supports. An extension in a single flag has two different
+roles in this cube. Its connecting map cuts down the top
+cohomology. It also occurs as the leading part of a horizontal
+endomorphism. The second role gives a test for nonvanishing
+in some degree when no purity of the individual supports is
+available.
+
+\subsection{The extension associated to an endomorphism}
+
+\begin{lemma}\label{lem:asmp-derived-off-diagonal}
+Let $Y$ in the derived category of an abelian category have
+cohomology only in degrees zero and one, denoted by $F,G$.
+Use the canonical triangle
+\[
+            F\xrightarrow{i}Y\xrightarrow{q}G[-1]
+               \longrightarrow F[1].
+\]
+If $T:Y\to Y$ induces zero on both cohomology objects, there
+is a unique $\delta:G[-1]\to F$ with $T=i\delta q$.
+The extension
+\[
+     0\longrightarrow F\longrightarrow H^1(\operatorname{fib} T)
+                 \longrightarrow G\longrightarrow0
+\]
+represents $\delta$ up to the cone sign.
+\end{lemma}
+
+\begin{proof}
+Truncation gives $Ti=0$, since
+$\operatorname{Hom}(F,F)\to\operatorname{Hom}(F,Y)$ is an
+isomorphism by negative Ext vanishing. Thus $T=T'q$
+for a unique $T':G[-1]\to Y$, since
+$\operatorname{Hom}(F[1],Y)=0$. The composite $qT'$ is
+zero since it induces zero on $G$. This gives the factorization
+through $i$, uniquely since
+$\operatorname{Hom}(G[-1],G[-2])=0$.
+
+Use the squares of arrows from $\delta q:Y\to F$ to
+$T:Y\to Y$ by $(1,i)$ and to $\delta:G[-1]\to F$ by
+$(q,1)$. The maps on the degree-one fibre extensions induce
+the identity on both end terms by the cohomology sequences.
+They therefore identify the middle terms. The fibre triangle
+of $\delta$ gives precisely its extension of $G$ by $F$ upon
+rotation. This proves the assertion for either consistent cone
+sign convention.
+\end{proof}
+
+\subsection{One functional for all directions}
+
+For $i=1,\ldots,d$ take such a triangle $F_i\to Y_i\to
+G_i[-1]$ and endomorphism $T_i$ in the $i$-th category.
+Let $E_i$ be an extension of $G_i$ by $F_i$ with class equal
+to that of the lemma up to a nonzero coefficient scalar.
+Use a multilinear operation $\mathcal H$ into complexes of
+modules over a commutative algebra $B$, exact in each derived
+variable, with compatible exterior tensor filtrations. For
+instance one may first take exterior products of the
+complexes over a field and then apply a single triangulated
+comparison and derived global sections to the filtered object.
+Global cohomology need not factor over the labels. Write $P_I$
+for the result with input $G_i[-1]$ at the indices of $I$
+and $F_i$ elsewhere. Set
+\[
+ M=H^n\mathcal H(Y_1,\ldots,Y_d),\qquad
+ M_I=H^n(P_I),\qquad n=3d.
+\]
+Let $j:M_\varnothing\to M$ be the natural map from
+the $F_i$. Let $T_i$ also denote the resulting operator on
+$M$ in that direction.
+
+\begin{proposition}\label{prop:asmp-corner-cokernel}
+Suppose $H^a(P_I)=0$ for all $a>n$ and all $I$.
+Writing
+$\partial_i:M_{\{i\}}\to M_\varnothing$ for the connecting
+map of the extension $E_i$ with $F$ in the other directions,
+one has
+\[
+ H^n\mathcal H(E_1,\ldots,E_d)
+           =M_\varnothing\big/\sum_i\operatorname{im}\partial_i .
+\]
+Each $j(\operatorname{im}\partial_i)$ lies in $T_i M$.
+If each $P_I$ is also concentrated in degree $n$, then $j$
+is injective.
+\end{proposition}
+
+\begin{proof}
+Keeping all other entries $F$, every
+vector of $M_{\{i\}}$ lifts to the degree $n$ cohomology
+with that one $Y_i$ since $H^{n+1}(P_\varnothing)=0$.
+Apply $T_i$ to the image of the lift in $M$.
+By Lemma~\ref{lem:asmp-derived-off-diagonal} and
+functoriality the result is $j$ of its connecting image
+times a nonzero scalar. Any shift sign in passing a connecting
+map through the other factors only changes this scalar.
+
+Filter the exterior extension by the maximum number $r$ of
+quotient terms $G_i$. Its $r$-th graded object after applying
+$\mathcal H$ is $\bigoplus_{|I|=r}P_I[r]$, zero in degrees greater
+than $n-r$. At $r=1$ the boundary to the initial term is
+the sum of the single boundaries, with the totalization signs.
+For $r\ge2$ both degrees $n-1$ and $n$ of this graded object
+vanish, so the degree $n$ cohomology remains unchanged.
+This gives the formula.
+Under the additional concentration assumption replacing one
+$F_i$ by $Y_i$ in any tuple of $F$ and shifted $G$ entries
+preserves concentration in degree $n$ and gives an injection
+there, by the long exact sequence. Repetition proves
+injectivity of $j$.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-opposite-bounds}
+Suppose there are two compatible operations $\mathcal H_c$
+and $\mathcal H_u$, with a natural map from the first to the
+second. Use the subscript $c$ for the subcanonical construction
+and $u$ for the canonical one. Assume
+\[
+        H^{>n}(P_{I,c})=0,\qquad H^{<n}(P_{I,u})=0
+                           \quad\text{for every }I .
+\]
+Then $j_u$ is injective. At a maximal ideal $\mathfrak m$ of
+the common coefficient algebra, suppose the composite
+\[
+ M_{\varnothing,c}\longrightarrow M_{\varnothing,u}
+       \xrightarrow{j_u} M_u
+       \longrightarrow M_u/(\mathfrak m M_u+\sum_i T_i M_u)
+\]
+is nonzero. Then
+\[
+    H^n\mathcal H_c(E_1,\ldots,E_d)/
+                 \mathfrak m H^n\mathcal H_c(E_1,\ldots,E_d)
+                          \ne0 .
+\]
+\end{proposition}
+\begin{proof}
+On the canonical side the triangles in individual directions
+propagate the lower bound, and each map with one $F_i$
+replaced by $Y_i$ is injective in degree $n$ because the
+quotient has zero cohomology in degree $n-1$. On the other
+side the displayed composite factors through the map
+$j_c$ by naturality. It kills the sum of the connecting
+images by Proposition~\ref{prop:asmp-corner-cokernel},
+and it kills $\mathfrak m M_{\varnothing,c}$. Hence it
+descends through the asserted quotient.
+\end{proof}
+
+In a product of flags each $F_i$ is from a length-three
+cell and each $G_i$ from the adjacent length-two cell.
+Thus the unshifted cell for $I$ has length $3d-|I|$.
+Its contribution to $P_I$ is shifted by $[-|I|]$. An
+upper bound $3d-|I|$ before shifting gives the first bound
+in the proposition and a lower bound gives the second.
+
+\subsection{A comparison using concentration only on the total complex}
+\label{sec:asmp-clifford-total}
+
+For degree-independent nonvanishing, concentration of the
+individual supports can be avoided. The following argument uses
+both the degree-two extension defining a truncation and the
+degree-one extension coming from its endomorphism. The former
+will disappear on one special fibre of a polynomial complex.
+
+Work over a field $k$ of characteristic zero. Let $I=\{1,\ldots,d\}$
+and write $s=|S|$ for $S\subset I$. Suppose a bounded complex
+$P$ has underlying graded space $\bigoplus_S P_S$, with
+differential $d_0+b$, where $d_0$ preserves the subsets and
+$b$ strictly lowers their cardinalities. Assume that
+$H^*(P_S,d_0)$ is finite dimensional for every $S$. Suppose
+commuting square-zero chain maps $T_i$ of $P$ lower cardinality
+by at least one. Assume their parts $T_{i,1}$ lowering cardinality
+by exactly one send $P_S$ to $P_{S\setminus\{i\}}$ for $i\in S$
+and vanish on the other summands. Let $c_i\in k^\times$. Define a complex $Q$ on
+the same spaces by putting $P_S^a$ in degree $a-s$ and using
+\[
+  d_Q x=d_0x+(-1)^a
+          \sum_{i\in S}(-1)^{\#\{j\in S:j<i\}}c_i T_{i,1}x
+                 \qquad(x\in P_S^a).
+\]
+The degree-preserving part for cardinality of the original
+differential squares to zero. Taking the component lowering
+cardinality by one in its commutation with $T_i$ shows that
+$d_0T_{i,1}=T_{i,1}d_0$. The component lowering cardinality
+by two in the commutation and square relations shows that
+these leading parts commute and have square zero. Thus $d_Q^2=0$ by the displayed signs.
+
+\begin{theorem}\label{thm:asmp-clifford-complex}
+Suppose $H^*(P)$ is concentrated in one degree $n$ and
+\[
+ \bigcap_i\ker(T_i\mid H^n(P))
+     \ \not\subseteq\ \sum_i T_i H^n(P).
+\]
+Then $H^*(Q)\ne0$. If all $H^a(P_S,d_0)$ vanish for
+$a<n$ the conclusion has degree at least $n-d$.
+If they all vanish for $a>n$ the conclusion has degree at
+most $n$.
+\end{theorem}
+
+Clifford generators attach signs to changes of subset and convert
+the several face maps into one differential depending on a
+parameter. A common kernel class outside the sum of the images
+cannot become a boundary over the rational function field.
+Conjugation and specialization at infinity identify the surviving
+complex with copies of the required parity fold.
+
+\begin{proof}
+Let $A$ have basis $e_S$ indexed by subsets. Define
+$L_i e_S=(-1)^{\#\{j\in S:j<i\}}e_{S\triangle\{i\}}$.
+Then $L_i^2=1$ and $L_iL_j=-L_jL_i$ for $i\ne j$ since
+only the toggle of the smaller index changes a sign in the
+other toggle. For a variable $z$ form the square-zero map
+\[
+ D_z=d_0+b+zU,\qquad
+ U(x\otimes a')=(-1)^a\sum_i c_i T_i x\otimes L_i a',
+               \qquad x\in P^a .
+\]
+Here the parity is $a$ plus the parity of the basis vector
+of $A$. The two parts anticommute by the chain-map condition.
+The hypotheses on $T_i$ and the relations on the $L_i$ give
+$U^2=0$.
+
+This complex has nonzero cohomology over $k(z)$. Indeed choose
+a cycle $x_0$ representing a class as in the hypothesis, tensored
+with $e_\varnothing$. With $d=d_0+b$ choose successively
+$x_j\in P^{n-j}\otimes A$ satisfying $dx_j=-Ux_{j-1}$.
+For $j=1$ this uses annihilation of the original class by
+all $T_i$. For $j\ge2$ the right hand side is a cycle by
+anticommutation and $U^2=0$, and its cohomology degree
+$n-j+1$ is below $n$. The choices terminate by boundedness.
+They can be made with the required parity by projection.
+The polynomial $x(z)=\sum_{j\ge0}z^jx_j$ is a cycle.
+
+If $x(z)=D_z y$, expand $y$ as a Laurent series at zero and
+retain in its coefficient of $z^j$ only the term of cochain
+degree $n-1-j$. These finitely many terms still give a
+primitive since both parts of the differential increase the
+sum of the exponent and cochain degree by one. If the least
+exponent $j$ is below $-1$, its coefficient is a $d$-cycle
+above $n$, hence has the form $dv$. Subtracting $D_z(z^jv)$
+removes this term. Repetition leaves a primitive with at
+most a simple pole. Its residue is a $d$-cycle, and the
+constant term of the equation gives
+$[x_0]=[U y_{-1}]$. Projection to the coefficient of
+$e_\varnothing$ puts the chosen class in the sum of the
+images, a contradiction.
+
+Put $t=z^{-1}$ and conjugate $D_z$ by the diagonal operator
+which is $t^s$ on $P_S\otimes A$, using the inverse on the
+output. A part of $b$ lowering cardinality by $r$ is multiplied
+by $t^r$, and the part of $zU$ lowering cardinality by $r$ is replaced by
+$t^{r-1}U_r$, where $U_r$ denotes the corresponding part of $U$. The result is a complex over
+$k[t]$ with special differential $d_0+U_1$. Its cohomology in
+each parity is finitely generated over $k[t]$. In fact the
+finite filtration by cardinality has graded complexes with
+differential $d_0$ and finite free cohomology by hypothesis.
+The long exact sequences give finite generation since
+$k[t]$ is Noetherian. At least one cohomology module has
+positive rank by the preceding calculation. Its localization
+at $(t)$ remains nonzero, and its quotient by $t$ is nonzero
+by Nakayama's lemma. Multiplication by $t$ is injective on
+cochains. The resulting exact sequence injects this quotient
+into cohomology for $d_0+U_1$.
+
+For each $R\subset I$ take the summand with $A$-coordinate
+$e_{S\triangle R}$ over $P_S$. It is preserved by $d_0+U_1$.
+Its identification with the parity fold of $Q$, shifted in
+parity by $|R|$, sends $x\in P_S$ to
+\[
+ (-1)^{\sum_{i\in S}\#\{j\in R:j<i\}}\,
+                 x\otimes e_{S\triangle R}.
+\]
+Deleting $i$ changes the prefactor by exactly the extra
+toggle sign from $R$. Thus the special cohomology is a sum
+of copies of the two parities of $H^*(Q)$. This proves
+nonvanishing. Filtering $Q$ by cardinality gives the asserted
+degree bounds from its graded complexes $P_S$ in degrees
+shifted by $-s$.
+\end{proof}
+
+\begin{lemma}\label{lem:asmp-unbounded-vertex}
+The boundedness of the cochains in
+Theorem~\ref{thm:asmp-clifford-complex} can be dropped when
+each vertex has bounded finite-dimensional cohomology.
+\end{lemma}
+
+\begin{proof}
+Use the increasing filtration $F_s$ by cardinality. The
+finitely many associated graded complexes have cohomology
+in a common interval $[l,h]$, which may be enlarged to have
+$l<h$. The same bounds hold for $F_s$ and $P/F_s$ by the
+filtration sequences. First take good truncation at the upper
+end, with cycles in degree $h$, on all $F_s$. In degree $h$
+a cycle in $\operatorname{gr}_s$ lifts to a cycle of $F_s$,
+since the differential of any lift is a cycle in $F_{s-1}$
+of degree $h+1$ and is a boundary there. The graded complex
+is thus the same upper truncation of $\operatorname{gr}_s$.
+Now take the lower good truncation, with cokernel in degree
+$l$, using the image filtration. In the upper-truncated
+complex one has
+\[
+  d(P^{l-1})\cap F_s^l=d(F_s^{l-1}).
+\]
+Indeed if $dx\in F_s^l$ then $x$ is a cycle modulo $F_s$,
+hence a boundary there by the lower bound on the quotient.
+Subtracting the differential of a lift puts $x$ in $F_s$.
+The associated graded is therefore truncated at the lower
+end as well.
+
+The chain maps preserve these constructions, including
+their square and commutation relations and their maps from
+filtration $s$ to $s-1$. The leading parts on the graded
+complexes are precisely the truncated maps. Choose a graded
+vector-space splitting of the finite filtration after
+truncation. The deeper terms are permitted in the theorem.
+For $P$ the two truncation maps are quasi-isomorphisms. For
+$Q$ they induce maps in the same directions on the complexes
+built with the leading terms. Each is a quasi-isomorphism on
+every vertex, hence on $Q$ by its finite filtration. This
+proves the assertion.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-clifford-complex}
+Keep the two-cell data of
+Proposition~\ref{prop:asmp-corner-cokernel}. Suppose the
+operation is computed on complexes by totalization with
+coefficient complexes, preserving finite direct sums and
+mapping cones in each variable, with the tensor signs.
+Assume its values on the $P_I$ and on the full tuple of
+$Y_i$ have bounded finite-dimensional cohomology. If the latter value
+has cohomology only in degree $n$ and the operators on that
+cohomology satisfy the kernel condition of
+Theorem~\ref{thm:asmp-clifford-complex}, then
+\[
+                     H^*\mathcal H(E_1,\ldots,E_d)\ne0.
+\]
+For the canonical operation with the lower bounds of
+Proposition~\ref{prop:asmp-opposite-bounds} a nonzero
+degree is at least $n-d$. For the subcanonical operation
+with its upper bounds a nonzero degree is at most $n$.
+\end{corollary}
+
+Each local two-step complex can be represented by a cone whose
+off-diagonal differential records its extension class. A triangular
+presentation of the endomorphism retains that class when the
+complexes are tensored. The bounds for the resulting total complex
+follow by applying the corresponding one-sided estimates at its
+vertices.
+
+\begin{proof}
+Write $Y_i$ as the graded sum $F_i\oplus G_i[-1]$ with an
+upper triangular differential. Its extra entry represents
+the connecting map $G_i[-1]\to F_i[1]$. This is the shifted
+cone of that map. The endomorphism can be represented by
+the strict upper entry $\delta_i:G_i[-1]\to F_i$ by
+Lemma~\ref{lem:asmp-derived-off-diagonal}. To implement the
+two representatives simultaneously, resolve the target
+$F_i$ by an injective resolution and use the same source
+for the two maps, or use a common quasi-isomorphic refinement
+of their sources in the diagram of roofs. This argument uses
+the operations on these derived diagrams, so that replacing
+an input by a quasi-isomorphic complex preserves the result.
+
+Totalization gives $P$ as in the theorem. The strict
+upper entries act in different directions and their squares
+are zero. Take $c_i$ so that $c_i\delta_i$ gives the extension
+of $G_i$ by $F_i$ defining $E_i$, with the cone sign included.
+In unshifted coordinates this extension is represented by the
+graded sum $F_i\oplus G_i$ with the corresponding differential
+entry of degree one.
+
+Here are the signs comparing this new totalization with $Q$.
+Use $C[-1]\simeq C\otimes k[-1]$ by
+$x\mapsto(-1)^{\deg_C x}x\otimes 1$ and collect all shift
+lines on the right in their original order. For a simple
+tensor of unshifted degrees $a_j$, including the degrees
+of any other cochain directions, the internal differential
+then has the unshifted signs. Removing the shift line at $i$
+by $T_i$ contributes
+\[
+             (-1)^{a_i+\sum_{j>i}a_j+\#\{j\in S:j<i\}}.
+\]
+Indeed the line contributes $a_i$ in the displayed
+identification and crosses all later unshifted entries.
+Each earlier shift line also crosses the entry at $i$,
+whose unshifted degree increases by one. Multiplication
+by the sign of $d_Q$, with $a=s+\sum_j a_j$, leaves
+$(-1)^{s+\sum_{j<i}a_j}$. Multiplying the identification on
+the $s$th summand by $(-1)^{s(s+1)/2}$ cancels the factor
+$(-1)^s$ on every such arrow and preserves the internal
+differential. This identifies $Q$ with the totalization
+for the tuple of $E_i$. The assertions now follow from the
+theorem and Lemma~\ref{lem:asmp-unbounded-vertex} with
+the corresponding one-sided bounds.
+\end{proof}

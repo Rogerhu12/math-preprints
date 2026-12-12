@@ -1,0 +1,222 @@
+\subsection{A criterion for a principal polarization in the isogeny class}
+\label{subsec:principal-criterion}
+
+For rational endomorphism algebra $\mathbb Q$, the squarefree
+polarization retains exactly the information needed for the following
+criterion. All Jordan--H\"older factors in the statement are taken
+over $\mathbb F_p$, without extending that field. The module $A[p]$
+is covariant torsion, as opposed to the contravariant $V_\ell(A)$.
+
+\begin{lemma}\label{lem:residual-isogeny-invariance}
+If two abelian varieties over a number field are isogenous over that
+field, their $p$-torsion modules have isomorphic semisimplifications
+over $\mathbb F_p$ for every rational prime $p$.
+\end{lemma}
+\begin{proof}
+The isogeny identifies the rational Tate spaces and identifies one
+Tate lattice with a sublattice of finite index in the other. More
+generally let $M\subseteq M'$ be two stable full $\mathbb Z_p$
+lattices in one rational representation and set $C=M'/M$.
+Applying multiplication by $p$ to this exact sequence gives
+\[
+ 0\longrightarrow C[p]\longrightarrow M/pM
+ \longrightarrow M'/pM'\longrightarrow C/pC\longrightarrow0.
+\]
+The modules $C[p]$ and $C/pC$ have the same Jordan--H\"older
+factors: the two exact sequences for the kernel, image and cokernel
+of multiplication by $p$ on the finite module $C$ show that their
+classes in its finite-length module category are equal.
+All simple modules of this category are killed by $p$, because
+$p$ acts nilpotently and a nonzero kernel on a simple module is the
+whole module. Thus the equality is also an equality of classes of
+$\mathbb F_p$-representations. The displayed sequence now shows
+$[M/pM]=[M'/pM']$. The Jordan--H\"older theorem identifies their
+semisimplifications. Finally $T_p(A)/pT_p(A)=A[p]$, which gives
+the claimed assertion.
+\end{proof}
+
+\begin{theorem}\label{thm:principal-criterion}
+Let $A/\mathbb Q$ satisfy $\operatorname{End}_{\mathbb Q}^0(A)
+=\mathbb Q$, and let $\lambda$ be a rational polarization of type
+$(1,D)$ with $D$ squarefree. The rational isogeny class of $A$
+contains a principally polarized abelian surface if and only if,
+for every prime $p\mid D$, the $\mathbb F_p[G_{\mathbb Q}]$-module
+$A[p]$ has a one-dimensional Jordan--H\"older factor.
+\end{theorem}
+
+The sufficiency argument removes one prime from the polarization
+degree. A line in the polarization kernel descends directly; a line
+in its quotient is first moved to the kernel of the dual
+polarization. For necessity, the absence of such a factor forces
+every rational isogeny degree to have even valuation at that prime,
+in contradiction with the degree of a pulled-back principal
+polarization.
+
+\begin{proof}
+For $p\mid D$ put
+\[
+ R_p=(\ker\lambda)[p],\qquad S_p=A[p]/R_p.
+\]
+The type $(1,D)$ implies that $R_p$ and $S_p$ both have dimension
+two over $\mathbb F_p$. The commutator pairing of $\lambda$ is
+perfect on the $p$-primary kernel $R_p$.
+
+Suppose first that $R_p$ has a one-dimensional constituent. A
+composition series in this two-dimensional module gives a stable
+line $H\subseteq R_p$. As a finite \'etale subgroup scheme over
+$\mathbb Q$, $H$ has order $p$. An alternating pairing is trivial
+on a cyclic group, so $H$ is isotropic for the commutator pairing.
+The quotient construction and the descent argument in the proof of
+Proposition~\ref{pol:squarefree} give a rational
+polarization on $A/H$ with kernel $H^\perp/H$.
+Inside $R_p$ the annihilator of a line for a perfect alternating
+pairing is that same line. Thus the new kernel has trivial
+$p$-part. At every other prime it has the same elementary divisors
+as $\ker\lambda$. The new polarization has type $(1,D/p)$.
+
+Suppose instead that $S_p$ has a one-dimensional constituent.
+The exponent of $\ker\lambda$ divides $D$. Consequently $[D]_A$
+factors through $\lambda:A\to A^\vee$ as a rational homomorphism
+\[
+ \mu:A^\vee\longrightarrow A,
+ \qquad \mu\lambda=[D]_A.
+\]
+This factorization follows by faithfully flat descent of morphisms
+exactly as in Lemma~\ref{sys:isogeny}.
+In rational homomorphism spaces $\mu=D\lambda^{-1}$, so also
+$\lambda\mu=[D]_{A^\vee}$ and $\mu$ is symmetric.
+Moreover its pullback by $\lambda$ is
+$\lambda^\vee\mu\lambda=D\lambda$. The associated Hermitian
+form pulls back to the positive form of $D\lambda$, so it is
+positive, since the tangent map of an isogeny in characteristic
+zero is invertible. The integral skew form of $\mu$ therefore
+defines an ample line bundle by \cite[Proposition~16.6 and
+Example~16.3]{MilneAV}. Thus $\mu$ is a rational polarization.
+
+Its degree is $D^2$, since
+$\deg\mu\deg\lambda=\deg[D]=D^4$ and $\deg\lambda=D^2$.
+If its type is $(a,b)$, then $ab=D$ and $a\mid b$.
+Squarefreeness of $D$ forces $a=1$ and $b=D$.
+For the fixed prime $p$ the image $\lambda(A[p])$ is contained in
+$(\ker\mu)[p]$ by $\mu\lambda=[D]$. Its dimension is two,
+since the kernel of $\lambda$ on $A[p]$ is $R_p$.
+The $p$-part of $\ker\mu$ also has dimension two. Hence
+\[
+ (\ker\mu)[p]=\lambda(A[p])\simeq S_p
+\]
+as rational Galois modules. A stable line in $S_p$ is now a line
+in a polarization kernel. The preceding quotient construction on
+$A^\vee$ removes $p$ and gives type $(1,D/p)$.
+
+If $A[p]$ has a one-dimensional constituent, it occurs in $R_p$
+or $S_p$, by their short exact sequence. The two constructions
+therefore remove $p$ whenever the stated condition holds.
+Each construction is a rational isogeny. By
+Lemma~\ref{lem:residual-isogeny-invariance}, the presence of a
+one-dimensional constituent at every other prime is preserved,
+including the primes dividing the degree of that isogeny.
+Induction on the number of prime divisors of $D$ ends with type
+$(1,1)$. This proves sufficiency, also when $D=1$ initially.
+
+For necessity, suppose that for some $p\mid D$ there is no
+one-dimensional constituent of $A[p]$. Then $R_p$ and $S_p$ are
+irreducible two-dimensional modules. Every submodule of $A[p]$
+has composition factors drawn from these two, and hence has even
+dimension. Let $g:A\to B$ be any rational isogeny, and let $H$
+be the $p$-primary part of its kernel on geometric points. For
+each $i\ge1$ multiplication by $p^{i-1}$ gives an injective
+Galois-equivariant map
+\[
+ H[p^i]/H[p^{i-1}]\longrightarrow A[p].
+\]
+Its kernel is zero by the definition of $H[p^{i-1}]$.
+Every layer thus has even dimension. Since the order of a finite
+$p$-group is the product of the orders of its successive layers,
+$v_p(\deg g)$ is even.
+
+If $B$ has a rational principal polarization $\nu$, its pullback
+$g^\vee\nu g$ is a rational polarization on $A$.
+The composite $\lambda^{-1}g^\vee\nu g$ belongs to
+$\operatorname{End}_{\mathbb Q}^0(A)=\mathbb Q$. Hence
+\[
+ g^\vee\nu g=n\lambda \quad\hbox{for some } n\in\mathbb Q.
+\]
+Positivity of both polarizations gives $n>0$. If $n=a/b$ with
+positive integers $a,b$, taking degrees in
+$[b]g^\vee\nu g=[a]\lambda$ gives
+\[
+ b^4(\deg g)^2=a^4D^2,
+ \qquad \deg g=n^2D.
+\]
+Consequently $v_p(\deg g)=2v_p(n)+1$ is odd, a contradiction.
+This excludes a principally polarized target of any rational
+isogeny. Conversely any member of the rational isogeny class is
+the target of such an isogeny: multiplying a rational inverse by
+an integer supplies the needed direction. Necessity follows.
+\end{proof}
+
+\begin{corollary}\label{cor:nonprincipal-residual}
+Under the hypotheses of Theorem~\ref{thm:principal-criterion},
+suppose that the rational isogeny class contains no principally
+polarized surface. There is a prime $p\mid D$ and an exact
+sequence of rational Galois modules
+\[
+ 0\longrightarrow R_p\longrightarrow A[p]
+                  \longrightarrow S_p\longrightarrow0
+\]
+in which $R_p,S_p$ are irreducible of dimension two over
+$\mathbb F_p$, and each has determinant $\overline\epsilon_p$.
+For odd $p$ both modules are absolutely irreducible and odd.
+The corresponding constituents in contravariant cohomology
+have determinant $\overline\epsilon_p^{-1}$.
+\end{corollary}
+\begin{proof}
+Choose a prime where the criterion fails. Its proof supplies the
+exact sequence and irreducibility. The commutator pairing on
+$R_p$ is perfect alternating with values in $\mu_p$.
+On $A[p]$ the form
+\[
+ (x,y)\longmapsto e_p(x,\lambda(y))
+\]
+has radical $R_p$: the Weil pairing between $A[p]$ and
+$A^\vee[p]$ is perfect, and its radical in the second variable
+is precisely the kernel of $\lambda$ on $A[p]$.
+This form is alternating, including at $p=2$. Indeed, after complex
+uniformization and writing $x=v/p$, its value at $(x,x)$ is
+$\exp(\pm2\pi i E_\lambda(v,v)/p)=1$, since the polarization's
+integral Riemann form $E_\lambda$ is alternating.
+Thus the radicals in the two variables agree. The induced alternating
+form on $S_p$ is perfect and also has values in $\mu_p$.
+For a two-dimensional vector space a similitude of an alternating
+form has multiplier equal to its determinant. Galois acts on
+$\mu_p$ through $\overline\epsilon_p$, giving both determinants.
+These are also the two pairings described in
+\cite[\S3.4, equation~(3.4.1)]{BrumerKramer14}.
+
+For odd $p$, complex conjugation has determinant $-1$.
+If an irreducible two-dimensional representation over $\mathbb F_p$
+were not absolutely irreducible, it would have a stable line $U$
+over $\overline{\mathbb F}_p$. Coefficient Frobenius sends it to
+another stable line $U^{(p)}$. The lines cannot agree: a
+Frobenius-stable line has a spanning vector $(1,a)$ with $a^p=a$,
+or $(0,1)$, and would give a line over $\mathbb F_p$.
+Thus $U\oplus U^{(p)}$ is the whole space, with character values
+$\chi(g)$ and $\chi(g)^p$ on each $g$.
+At complex conjugation $\chi(c)$ is $1$ or $-1$, hence belongs
+to $\mathbb F_p$ and is fixed by Frobenius.
+The two eigenvalues are therefore equal and have determinant
+$1$, a contradiction. Both modules are absolutely irreducible.
+Finally dualizing the covariant torsion representation inverts
+the determinants, as asserted for cohomology.
+\end{proof}
+
+\begin{remark}\label{rem:nonprincipal-two}
+The principal-polarization criterion also holds at $p=2$.
+The last absolute-irreducibility conclusion does not follow at
+that prime: the two-dimensional irreducible representation of
+the cyclic group of order three over $\mathbb F_2$ splits into
+two characters over $\mathbb F_4$. Nor does the criterion assert
+that the displayed exact sequence of Galois modules splits.
+Its conclusion specifies the two semisimple constituents while
+retaining the possibility of a nontrivial extension.
+\end{remark}

@@ -1,0 +1,256 @@
+\subsection{A rank test on the matching arithmetic primary}
+\label{sec:odd-rm-primary-first-face}
+
+Retain the actual fixed scalar weight, outside twist, unpowered
+torus readings and compatible old good primaries. Put
+$n=3[F:\mathbf Q]$. The arithmetic polydisc $Y$ has centre $o$,
+and the weight variables have already been specialized after formation
+of the geometric closed quotient. Let $R$ be the completion at $o$
+after geometric coefficient extension and let $K$ be its fraction
+field. The following geometric inputs come from
+Propositions~\ref{prop:old-first-face-geometric-square}
+and~\ref{prop:scalar-two-taylor-return}. All the compact columns
+are perfect, with old cohomology zero or concentrated in degree $n$.
+On their middle modules write
+\[
+      D=(D_\tau)_\tau: V\longrightarrow\bigoplus_\tau V_\tau,
+       \qquad H_\tau=\Theta_\tau-b,\qquad
+       q:V\longrightarrow Q,\qquad b=-3 .
+\]
+Here $V_\tau$ has its actual singleton weight, full unit character and
+common outside action. The compact edge intertwines the labelled
+operators. The finite minimal projection on the parabolic source is
+$q_N$ and $E_\tau q_N=r_\tau H_\tau$ there, absorbing the
+nonzero normalization in $E_\tau$. Its analytic projection agrees
+with $q$ on that source. The augmented entire support diagram is the
+specified old diagram or a compatible retract of a finite sum of it.
+In particular the simultaneous kernel of the old finite first faces
+is the image of the proper canonical old sections. These assumptions
+include the identified Betti-to-period comparison of the actual
+arithmetic primary. A square constructed just on flag germs supplies
+the geometric arrows in this statement.
+
+Use any field extension $L/K$ over which the required characters
+split. For example the generic matching pair of
+Proposition~\ref{prop:odd-rm-generic-matching-pair} can be used
+here: the fraction field of the arithmetic affinoid embeds in $K$
+by Taylor expansion, and its finite extension embeds in an algebraic
+closure of $K$. After this embedding the matching character still
+occurs. This follows by flat extension from its nonzero composition
+factor. The construction uses the pulled-back modules; no kernel
+basis on the graph is specialized along $z$.
+
+\begin{proposition}\label{prop:odd-rm-primary-face-bounds}
+Let $x$ be one matched character for the common test algebra.
+There are the following sufficient tests for the existence of a
+nonzero proper canonical scalar-two section with the specified
+old good system.
+\begin{enumerate}
+\item Let $W\subset V_L$ be any finite-dimensional subspace in the
+retained primaries. If
+\[
+ \operatorname{rank}
+  \begin{pmatrix}D|_W\\(H_\tau|_W)_\tau\\q|_W\end{pmatrix}
+ >
+ \operatorname{rank}
+  \begin{pmatrix}D|_W\\(H_\tau|_W)_\tau\end{pmatrix},
+ \tag{1}
+\]
+the conclusion holds. In particular take $W$ in the simultaneous
+kernel of the $H_\tau$ on the literal common $x$-space. It suffices
+that
+\[
+          \dim_L q(W)>\sum_\tau \dim_L V_{\tau,L}[x],
+ \tag{2}
+\]
+where brackets here mean the literal simultaneous eigenspace on
+the common operators. More generally take $W$ horizontal in the
+generalized $x$-space and use the dimensions of the generalized
+singleton spaces as upper bounds. In either case one may replace
+the right side by the rank of the single stacked map $D|_W$.
+\item Let $J_j=R/\mathfrak m^j$ for $j\ge1$. In the actual
+parabolic degree-$n$ cohomology at this jet choose a finite-dimensional
+residue-field subspace $A_j$. If
+\[
+   \dim \big(q_N(A_j)\big)
+           >\operatorname{rank}
+             \big((r_\tau H_\tau)_\tau|_{A_j}\big),
+ \tag{3}
+\]
+the conclusion holds. The inequality is equivalent to the existence
+of a nonzero element of $q_N(A_j)$ killed by all the finite
+first faces. A sufficient lower bound on its left side is the
+dimension of the analytic image $q(A_j)$ in the commutative
+square. All ranks in (3) are ordinary field ranks on the actual
+jet. There is no freeness assertion about kernels over $J_j$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Over $L$, (1) says that $W$ contains $v$ with $Dv=0$,
+$H_\tau v=0$ for every $\tau$, and $qv\ne0$. For (2), the
+intertwiners $D_\tau$ carry the literal common character to the
+literal common character and commute with every power of the
+corresponding maximal ideal in the generalized case. Thus the
+sum in (2) bounds the rank of $D|_W$. If $q$ vanished on its
+kernel, its rank on $W$ could not exceed that bound.
+
+The one-row spectral sequence for the compact resolution identifies
+the degree-$n$ parabolic source at each jet with the joint kernel
+of its singleton arrows. Indeed after splitting unit differentials,
+the perfect old models leave only the free term in degree $n$,
+by the stated concentration and Nakayama. Form these kernels on
+each jet and take their inverse limit. Left exactness, completeness
+of the finite free terms and flatness of passage to $L$ identify
+the resulting localized parabolic image with $\ker D_L$.
+The lift of $v$ is unique on this edge and is horizontal by
+intertwining. The square gives $q_N(v)\ne0$ and the first-face
+identity gives $E_\tau q_N(v)=0$ for every $\tau$.
+
+For (3) the stacked map on the right is exactly the composite of
+$q_N|_{A_j}$ with all the finite faces. Its rank is the rank
+of the combined faces on $q_N(A_j)$. Rank--nullity gives the
+equivalence and the square gives the asserted lower bound. Only
+the restriction to the parabolic source is used.
+
+For completeness, if the old combined faces were injective,
+they would be injective on every jet. For the minimal support
+complex and each adjacent two-cell complex $C$, the old lower
+support bounds give $H^{-1}(C_1)=0$. The small extension from
+$J_{j+1}$ to $J_j$ and the coefficient triangle then give, by
+induction, the natural exact row
+\[
+  0\longrightarrow
+  (\mathfrak m^j/\mathfrak m^{j+1})\otimes H^0(C_1)
+   \longrightarrow H^0(C_{j+1})\longrightarrow H^0(C_j).
+\]
+A kernel element reduces to zero at order $j$ by induction and
+then vanishes in the first term by old injectivity. This proves
+injectivity on the inverse limit and after the flat field
+extensions above. Both the generic and finite-jet tests
+contradict it. The resulting nonzero old kernel vector lies in
+the specified old primary, also for a retract by taking one
+nonzero ambient coordinate. Its proper lift is equivariant by
+the old kernel identification. In the finite-dimensional good
+primary, taking the last nonzero power of the maximal ideal on
+the generated module gives a literal old eigenvector.
+\end{proof}
+
+\begin{lemma}\label{lem:odd-rm-closed-socle-test}
+Work on a split finite-dimensional matched primary $M_x$ over a
+field. Let $B_x$ be its actual local Hecke image with maximal
+ideal $\mathfrak n$ and let $Q_x=q(M_x)$. Write $e$ for the
+largest integer with $\mathfrak n^e M_x\ne0$.
+Then
+\[
+       q\big(M_x[x]\big)\ \supseteq\ \mathfrak n^e Q_x .
+ \tag{4}
+\]
+Suppose the labelled $\Theta_\tau$ commute, preserve the literal
+space and are semisimple on it, and $q\Theta_\tau=bq$. On the
+simultaneously horizontal literal subspace $W_x$ one then has
+$q(W_x)=q(M_x[x])$. Consequently the computable inequality
+\[
+       \dim_L\mathfrak n^e Q_x >
+                   \sum_\tau \dim_L V_{\tau,L}[x]
+ \tag{5}
+\]
+suffices in (2). In particular if the shifted spaces are absent,
+faithfulness of $Q_x$ for $B_x$ and $Q_x\ne0$ suffice for the
+Hecke part of the test.
+\end{lemma}
+
+\begin{proof}
+The last nonzero radical power on $M_x$ is contained in its
+socle, which is the literal space. Equivariance sends that power
+onto the indicated power on $Q_x$. This proves (4). On the
+literal space take the simultaneous eigenspace decomposition
+of the commuting semisimple operators. On every summand with at
+least one eigenvalue different from $b$, the identity
+$q\Theta_\tau=bq$ forces $q$ to vanish. This gives the equality
+and (5). If $Q_x$ is faithful, the nonzero ideal
+$\mathfrak n^e$ acts nontrivially on it (for $e=0$ use the unit
+ideal). The inequalities use just the actual image algebras on
+this fibre and remain valid after a further field extension.
+\end{proof}
+
+One can compute the exact left side in (2) by taking kernels of
+the commuting $T_i-x(T_i)$ for a finite spanning set of the
+actual Hecke image and of the labelled matrices $H_\tau$, then
+applying $q$. These are the first additional data needed after
+character matching. The split trace dimension bound on a
+hypothetical imaginary branch in
+Proposition~\ref{prop:asmp-split-trace-dimension} addresses donor
+occupation and its specified local periods. It supplies none of
+the matrix ranks in (1)--(5). One way to compute those ranks is
+to identify the whole low primary with the tensor of the actual
+local systems and its multiplicity space by Proposition~\ref{prop:asmp-mixed-recovery}, identify the canonical
+closed map on that module with its tensor of last rows by Proposition~\ref{prop:asmp-last-sen-lift} and Corollary~\ref{cor:asmp-mixed-socle}, and
+compare each normalized singleton using the same mixed word and
+ordered local data. Equations (2) and (5) permit overlaps in the
+singleton tests if the indicated dimensions allow them.
+
+The obstruction is already visible with a single label. Let $u$
+be a weight parameter, $b=-3$, and on a free module with basis
+$e_1,e_2$ put
+\[
+ \Theta=\begin{pmatrix}b&1\\0&b+u\end{pmatrix},
+     \qquad q(e_1)=0,\qquad q(e_2)=1 .
+\]
+Then $(\Theta-b)(\Theta-b-u)=0$ and $q\Theta=(b+u)q$.
+At $u\ne0$ the two distinct roots give a direct sum and $q$ is
+the last quotient. Its kernel is already saturated, its image
+is free, and the same quotient specializes at $u=0$. In that
+fibre the horizontal kernel is the span of $e_1$ and $q$ vanishes
+on it. This is exactly the collision of the third and fourth
+roots at a scalar-two weight after writing $u$ for their
+difference. Even a constant matched Hecke character and an
+identified free geometric quotient therefore leave a specific
+low-weight horizontal calculation. Independently, a one-dimensional
+horizontal source with $q=1$ and singleton arrow $D=1$ has no
+parabolic lift. A proof via either rank test has to address both
+maps on the actual source.
+
+There is an exact calculation on a matched primary which does not
+require semisimplicity of its Hecke or Sen operators. Use the
+generalized $x$-space $M$ on $V_L$ and set $K_0=\ker(q|_M)$,
+$P=q(M)$. Define
+\[
+ G:M\longrightarrow
+    \bigoplus_\tau V_{\tau,L}\oplus\bigoplus_\tau V_L,
+      \qquad v\longmapsto ((D_\tau v)_\tau,(H_\tau v)_\tau).
+\]
+Only the finite-dimensional image of this map is needed. Define
+the linear map
+\[
+     \omega_x:P\longrightarrow G(M)/G(K_0),\qquad
+     p\longmapsto[G(v)]\quad(qv=p).
+\]
+Two lifts differ by $K_0$, so this map is well-defined and
+surjective. Its kernel is $q(M\cap\ker G)$. Indeed vanishing of
+the class means that $G(v)=G(k)$ for some $k\in K_0$, and $v-k$
+is the required horizontal parabolic lift. Consequently the
+dimension of the proper test space detected in (1) on this
+primary is exactly
+\[
+       \dim P-\operatorname{rank}(G|_M)
+                    +\operatorname{rank}(G|_{K_0}).
+\]
+This formula permits both the correction of a first-face defect
+and the correction of a horizontal defect by the same lift in the
+actual kernel of the quotient. On a literal primary the same
+formula holds with that literal space throughout. It permits a
+direct computation with no choice of coefficient-linear section.
+
+For example retain only the horizontal equations and assume the
+$H_\tau$ commute and $q H_\tau=0$. For a linear section $s:P\to M$
+the defect of a class $p$ is represented by the tuple
+$(H_\tau s(p))_\tau$ in $K_0^{\oplus |\Sigma|}$. It satisfies
+$H_\tau (H_\sigma s(p))=H_\sigma(H_\tau s(p))$ for all pairs.
+Changing the section adds $(H_\tau k)_\tau$ for some $k\in K_0$.
+Thus this class may also be computed in the degree-one Koszul
+cohomology of the commuting $H_\tau$ on $K_0$. With the matrix
+in the preceding example, the class of $1\in P$ is the nonzero
+class of $e_1$ in $K_0/HK_0$ at $u=0$. A proof using labelled
+de Rham comparisons only needs to kill the class of one nonzero
+common output, including its compact-arrow defect in $\omega_x$.

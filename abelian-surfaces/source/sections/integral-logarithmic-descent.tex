@@ -1,0 +1,311 @@
+\section{Integral descent on a fixed logarithmic chart}
+\label{ib:section}
+
+Put $C=\mathbf C_2$, let $C^+$ be its valuation ring and
+$\mathfrak m$ the maximal ideal. In this section an almost
+isomorphism has kernel and cokernel killed by $\mathfrak m$.
+Thus it becomes an isomorphism upon inverting two. Work with
+the actual sheaf of completed coefficients, before applying
+any rational spectral projection.
+
+\subsection{A basis calculation}
+
+Let $X$ be an analytic locally noetherian fine saturated log
+adic space over $C$. Allow in particular the intersection of
+any nonempty set of components of a strict normal crossings
+divisor, with the log structure induced from the ambient
+pair. On a log affinoid perfectoid object $U$ of its
+pro-Kummer-\'etale site, write $(R_U,R_U^+)$ for the associated
+perfectoid algebra. Let $\mathcal E^+$ be locally a completed
+free sum of copies of $\widehat{\mathcal O}^+$, with isometric
+changes of frame, on a covering of this site. A presentation
+with index set $I$ means that on a trivializing basis test
+the coefficient is
+\[
+ c_0(I,R_U^+)=
+ \{(b_i)\in\prod_I R_U^+:
+    \#\{i:b_i\notin 2^sR_U^+\}<\infty\ \text{for every }s\ge1\}.
+\]
+The covering and coefficient can include a frame torsor:
+the computation below is on the covering before taking the
+derived descent. All inverse limits of complexes are derived
+unless otherwise specified.
+
+\begin{lemma}\label{ib:complete}
+The natural maps identify, up to almost isomorphism,
+\[
+ \mathcal E^+/2^s \simeq
+       \bigoplus_I \mathcal O^+/2^s
+ \quad\text{in a trivialization},\qquad
+ \mathcal E^+\simeq R\!\varprojlim_s\mathcal E^+/2^s.
+\]
+Here division denotes the cofiber of multiplication, and
+the first identification uses the actual quotient. On a trivializing basis object $U$
+the derived sections of the first object are almost
+$(\bigoplus_I R_U^+/2^s)[0]$. These assertions hold with
+the full normal roots retained on the indicated intersections.
+\end{lemma}
+
+On log affinoid perfectoid objects the lattice admits a
+comparison modulo every power of the uniformizer. Applying
+derived completion to the resulting complexes controls the limit
+even for infinite direct sums.
+
+\begin{proof}
+By \cite[Proposition~5.3.12]{ibDLLZ} log affinoid perfectoid
+objects form a basis. For a closed intersection as above the
+immersion is strict by construction and both spaces are
+analytic locally noetherian with fine saturated log structures.
+Thus \cite[Lemma~5.3.7]{ibDLLZ} also allows the strict pullback
+of the ambient basis objects. In particular the closed locus
+of a log coordinate still carries that coordinate in its log
+structure. No application of the lemma removes its inertia.
+By \cite[Theorem~5.4.3(1)--(3)]{ibDLLZ}, applicable over
+$\operatorname{Spa}(\mathbf Q_2,\mathbf Z_2)$, the completed
+integral sections are $R_U^+$; the sections of
+$\mathcal O^+/2^s$ are almost $R_U^+/2^s$ and the higher
+cohomology is almost zero. The maps are the natural maps from
+integral sections.
+
+Multiplication by two on the displayed $c_0$ is injective:
+$R_U^+$ embeds in a $C$-algebra. Its ordinary quotient by
+$2^s$ is the indicated direct sum since a vector of finite
+support modulo $2^s$ lifts with finite support and division
+of a null vector by $2^s$ still gives a null vector. In
+the last assertion a null vector means a family tending to
+zero whose coordinates are all divisible by $2^s$.
+Sheafifying on the basis and using the preceding natural maps
+gives the first assertion, including the absence of a negative
+cohomology term.
+
+For the direct sum calculation use
+\cite[Proposition~5.1.5(1)--(3)]{ibDLLZ}: objects presented
+with affinoid terms are quasi-compact and quasi-separated,
+generate the site and are stable under fiber products. A
+cover on this basis admits a finite refining cover by basis
+objects. Thus \cite[Lemma~21.16.1, Tag~0739]{OLStacks}
+applies to the filtered system of finite subsums and computes
+cohomology on each such test by its filtered colimit. This
+proves the assertion about sections. In this argument one
+can perform the almost comparisons on ordinary complexes:
+if the cohomology sheaves of a bounded below cone are killed
+by $\mathfrak m$, the same is true after derived sections.
+Indeed each entry of the cohomology sheaf spectral sequence
+is killed by every scalar in $\mathfrak m$ by functoriality,
+and its filtration is finite in each degree. Products of
+any fixed positive number of copies of $\mathfrak m$ give
+$\mathfrak m$.
+
+On the basis test the resulting tower of degree-zero models
+has surjective transition maps and ordinary limit
+$c_0(I,R_U^+)$. The difference map on the product,
+$(b_s)\mapsto(b_s-\operatorname{red}(b_{s+1}))$, is
+surjective by successive lifting. It computes the derived
+limit by taking its fiber. Explicitly the constant diagram
+$\mathbf Z$ on the inverse sequence has a resolution by two
+sums of representable free diagrams with differential the
+difference between successive inclusions: evaluation at
+any index gives the relations between successive basis vectors
+of a free abelian group on a half-line, with quotient
+$\mathbf Z$. Applying derived Hom gives the asserted formula.
+Products are exact on modules, and a product of almost zero
+modules is almost zero. Hence passage from the degree-zero
+models to actual derived sections changes the limit at most
+by an almost zero cone. Derived sections preserve this limit.
+
+For clarity, the assertion on sheaves now follows by
+sheafifying the cohomology of the derived sections of the
+right side of the proposed completion map on basis objects.
+This gives its cohomology sheaves: a bounded below injective
+resolution computes those sections and sheafification is
+exact. The higher ones are almost zero and the map in degree
+zero is the original family of quotient maps from the
+$c_0$-lattice. This proves the assertion, without presupposing
+acyclicity of a completed infinite sum.
+\end{proof}
+
+Here and below the same test may be made with condensed
+coefficients. The details of this passage matter for infinite
+$I$. Fix a sufficiently large size bound for the sites.
+By \cite[Theorem~2.2 and Proposition~2.7]{ibCondensed},
+evaluation on extremally disconnected profinite sets $S$
+gives conservative exact tests, commuting with products
+and filtered colimits. To check the use of sheaf cohomology
+in these tests, regard such a coefficient as a finite-disjoint-union
+preserving functor in $S$ with values in ordinary sheaves.
+Sheafification preserves this condition since it is exact.
+Evaluation has an exact left adjoint on abelian sheaves:
+on a test $T$ take the filtered colimit over finite clopen
+partitions of $T$ of the finite products, one for each part
+$T_j$, of
+\[
+ \bigoplus_{T_j\to S}\mathcal A
+\]
+for the given ordinary sheaf $\mathcal A$. The indices are
+continuous maps; refinement restricts the indices. Splitting
+a disjoint union proves additivity in the test and the
+universal property follows by applying a proposed map at
+$\operatorname{id}_S$. The sums, finite products and filtered
+colimits used here are exact. Thus evaluation preserves
+injectives and computes the cohomology in the preceding proof.
+For discrete coefficients modulo $2^s$ the evaluation on $S$
+is a filtered colimit over finite partitions of finite powers,
+by compactness. For the lattice it is the inverse limit of
+these evaluations, since a map to a complete topological
+module with its $2$-adic topology is continuous precisely
+when every reduction is continuous. The transition maps
+remain surjective by lifting finitely many values at a time.
+This proves the same calculation in these tests without
+confusing a direct sum with a product.
+
+\subsection{Descent, rationalization and the direction of truncation}
+
+Retain the joint frame and root covering in computing
+$\nu:X_{\mathrm{prok\acute et}}\to X_{\mathrm{an}}$.
+Write $\mathcal L^+$ for the integral coefficient with its
+descent data; on the trivializing cover this is $\mathcal E^+$
+of Lemma~\ref{ib:complete}. Write
+$\mathcal L_s^+=\mathcal L^+/2^s$,
+$\mathcal L=\mathcal L^+[1/2]$ and put
+\[
+ A^+=R\nu_*\mathcal L^+,\qquad
+ A=R\nu_*\mathcal L,\qquad M=\mathcal H^0(A).
+\]
+Equivalently the projection includes the descent along the
+presentation of this site by the frame groupoid. In a
+torsor presentation the terms in degree $j$ of the nerve
+are the original cover times the $j$-fold product of the
+group: successive differences of the frames give these
+coordinates. For an additional independent root cover one
+takes the two nerves. The augmented resolution by the nerve
+is exact since after pulling back to the cover it has the
+extra degeneracy of inserting the given section. Applying
+derived direct image therefore computes the indicated object;
+for a connective coefficient only terms through degree $i+1$
+are needed for degree $i$. In particular interchanging the
+two nerves gives the same total complex. This explanation
+uses a covering in the indicated site, not an assertion
+that the underlying analytic boundary is a free quotient.
+
+\begin{proposition}\label{ib:descent}
+In the almost category $A^+$ is derived complete and
+\[
+ A^+/2^s\simeq R\nu_*\mathcal L_s^+.
+\]
+There are natural maps
+\[
+ M[0]\xrightarrow{j^+} A^+[1/2]
+       \xrightarrow{\alpha} A
+\]
+whose composite is the canonical inclusion of the zeroth
+truncation. For a proper map $f:X_{\mathrm{an}}\to Y_{\mathrm{an}}$
+between separated analytic spaces as above,
+$D^+=Rf_*A^+$ is again derived complete up to almost
+isomorphism and there are canonical identifications
+\[
+ D^+/2^s\simeq Rf_*R\nu_*\mathcal L_s^+,\qquad
+ D^+[1/2]\simeq Rf_*(A^+[1/2]).
+\]
+The first comparison here is made up to almost isomorphism.
+These assertions also hold after derived sections on a
+quasi-compact quasi-separated analytic test on $Y$, and the
+completeness and reduction comparisons hold for a finite
+cone of such tests.
+\end{proposition}
+
+Compare the lattice and its completion before inverting the
+coefficient prime. Compatibility on the intersections gives
+descent for the glued complex, and the uniform bounds then permit
+scalar localization.
+
+\begin{proof}
+The maps identifying the lattice with its completion are
+the quotient maps of Lemma~\ref{ib:complete} and hence
+descend. More explicitly, the computation of the limit and
+its cohomology sheaves on a trivializing basis applies in
+each slice of the original site. Restriction to a slice
+commutes with derived limits: restriction is exact, has
+exact left adjoint extension by the free sum over lifts to
+the slice followed by sheafification, and preserves products.
+The almost comparison is local, so this gives it for
+$\mathcal L^+$ itself. A derived direct image preserves
+limits as a right adjoint and preserves the cofiber of
+multiplication by $2^s$ by exactness on triangles. It
+preserves almost equivalences on these bounded below
+complexes by the cohomology sheaf spectral sequence used
+above. This proves completeness and the reduction identities.
+In using a countable derived limit of uniformly bounded
+below almost equivalences, the same assertion follows
+by the difference-of-products formula: the derived product
+of a family of modules killed by $\mathfrak m$ is killed
+by $\mathfrak m$ by functoriality on the product category;
+the bounded below spectral sequence treats the family
+of complexes.
+
+The map $\alpha$ is induced by the map of coefficients into
+their localization and the fact that the target is already
+rational. To construct $j^+$ one only needs degree zero.
+On a trivializing test, a section of the rational coefficient
+locally has a power of two as a common denominator.
+On a quasi-compact test a finite cover suffices, and the
+largest exponent works on every member. After clearing
+denominators the integral lifts agree on intersections since
+the lattice injects into its localization. They also satisfy
+the descent relation since both transports preserve the
+lattice and agree after localization. Thus the section
+gives a section of $(\nu_*\mathcal L^+)[1/2]$ independent
+of the chosen exponent, and this construction glues. In
+the condensed calculation a continuous family indexed by
+a compact $S$ has a common denominator on a Banach chart:
+the increasing open dilates of the lattice cover its
+compact image. This proves the required factorization in
+degree zero. Composing with the natural map from the
+zeroth truncation of the connective complex $A^+[1/2]$
+gives $j^+$. Naturality of truncation proves the identity
+of the composite; a projection from an arbitrary connective
+complex onto its zeroth cohomology is not required.
+
+For the rational comparison for $f$, a quasi-compact
+quasi-separated analytic open has quasi-compact
+quasi-separated inverse image by properness. The analytic
+site there has the basis of quasi-compact quasi-separated
+opens, stable under finite intersections by separatedness,
+with cofinal finite covers by such opens. Apply
+\cite[Lemma~21.16.1, Tag~0739]{OLStacks} to the system
+with repeated multiplication by two on each cohomology
+sheaf of $A^+$. The complexes are uniformly bounded below;
+the spectral sequence for their cohomology sheaves has
+finitely many terms in each total degree and filtered
+colimits are exact. This proves the comparison on each
+such test and then as sheaves. For sections on a test in $Y$ the finite-cover criterion
+of Tag~0739 holds on the test itself. Exactness of filtered
+colimits therefore gives the comparison degree by degree
+on its cohomology sheaves and on its bounded-below complex. Finite cones commute
+with limits and scalar localization, giving the last
+assertion.
+\end{proof}
+
+For example, let $f_{\log}$ be a morphism of the corresponding
+logarithmic sites inducing $f$ and write $\nu_X,\nu_Y$ for
+the projections. From equality of the composite maps of
+sites one has
+\[
+ D^+/2^s\simeq R\nu_{Y,*}Rf_{\log,*}\mathcal L_s^+
+\]
+up to almost isomorphism. This is the order in which a
+calculation with a lower log coefficient can be used.
+If a pair of support neighborhoods is taken on $Y$ and
+pulled back in full to $X$, sections on the inverse images
+are precisely sections of the derived direct image. The
+restriction cone therefore uses the same comparison on
+both members. This applies to a correspondence preserving
+the pair for which the two legs already carry compatible
+lattice-preserving pullback and sum trace on the given site.
+Indeed, compute the pullbacks and sum trace on common
+refinements of the finite covers; all the maps above are
+induced by coefficient maps, restriction and finite sums.
+The correspondence need not preserve the individual opens
+of an auxiliary covering. In particular the assertion is
+about an endomorphism after taking sections on the pair,
+not an action of every Hecke correspondence on the sheaf
+on a single lower affinoid.

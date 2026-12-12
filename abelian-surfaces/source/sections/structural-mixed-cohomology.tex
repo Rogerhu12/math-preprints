@@ -1,0 +1,567 @@
+\section{The central action on a complete parabolic row}
+\label{smc:section}
+
+Put $\Lambda=\mathbf F_2$. The calculation below is relative
+to a marked toroidal chart. It requires the geometry of the
+chart and the restriction to a toric face from
+Section~\ref{tf:section}. The next section constructs the
+specific charts to which it will be applied.
+Two actions have to be computed. Translation by the unipotent radical at an auxiliary
+odd prime does not change the torus lattice. A rational element
+of the split center of the Levi can move the cones of the fan.
+The latter action must be computed on the incidence complex.
+
+\subsection{Incidence before arithmetic descent}
+
+For a marked isotropic space of dimension $s=1$ or $2$ over
+$F$, write $\mathcal P_s$ for the union of the positive
+semidefinite cones at the real embeddings with a common
+$F$-rational radical, in the sense of
+\cite[Definitions~1.2.2.2--1.2.2.4]{smcLan}. More explicitly
+a point is a tuple of semidefinite symmetric forms with
+kernels obtained by extension of scalars from one subspace
+of the marked $F$-space. This description follows by using
+the trace pairing on the central symmetric matrices, and
+the radical of a sum is the intersection of the radicals.
+The open cone consists of the positive definite tuples.
+For $s=2$ the nonzero degenerate part is the disjoint union,
+indexed by $F$-lines $L$, of the positive cones on the
+one-dimensional quotients by $L$. Every such line is admissible.
+Indeed its intersection with the marked lattice is stable under
+the order and saturated, since an integer multiple belongs
+to the line only if the vector does. The quotient is therefore
+a torsion-free finite $\mathbf Z$-module, hence free, and the
+sequence splits over $\mathbf Z$ as required in
+\cite[Definition~1.2.1.2]{smcLan}. A positive change of
+coordinates of the marked space acts on the cone by
+congruence. Passing to rays always means quotient by real
+positive homotheties simultaneously in every coordinate.
+
+Take a projective smooth compatible fan. In this setting
+the choices of \cite[Theorem~2.2 and Proposition~4.10]{smcImm}
+apply with the identity in Assumption~2.1(1) there.
+Use the same Shimura datum and the same neat level on both
+sides, over its reflex field. The map on groups is injective,
+the inverse image condition on levels holds and the identity
+is a closed immersion. Proposition~4.10 permits refinement of
+any fixed finite collection of prescribed compatible fans. A
+change of the central lattice by a homothety preserves
+smoothness and projectivity, rescaling the supporting
+linear forms by the inverse homothety.
+
+\begin{lemma}\label{smc:finite}
+Any rational polyhedral cone $\Pi\subset\mathcal P_s$
+is contained in the support of a finite subfan. If the
+forms on its relative interior have a fixed nonzero
+radical, this holds within the fan of that radical.
+\end{lemma}
+
+The finiteness here concerns a prescribed polyhedral cone.
+The calculation below will only use this assertion on
+cones spanned by finitely many specified rational rays.
+
+\begin{proof}
+The zero cone is immediate. Otherwise the kernel on
+the relative interior is the intersection of the kernels
+of all the generators, since a relative interior point
+can be expressed with all coefficients positive. In fact,
+subtract a sufficiently small positive multiple of the sum
+of the generators and express the remainder in the cone.
+Thus it suffices to treat the open positive definite locus
+and, if the common kernel is nonzero, the corresponding
+positive definite locus on the quotient.
+
+Use closed cones when speaking of cells. The integral
+polarization function $b$ of
+\cite[Definition~1.2.2.7]{smcLan} is superadditive and
+homogeneous. Its domains of linearity are the cones of
+the decomposition and it is positive integral on nonzero
+lattice points. The following finite covering argument
+applies to both the full cone and each of the cones with
+fixed radical, using their respective spans.
+
+For each full dimensional cell in the span under consideration,
+write $b_\sigma$ for its linear form. Its values on lattice
+points are integral since the cone contains a lattice basis,
+or by taking differences of large interior lattice points.
+For any $x$ in the cone of semidefinite forms in question
+one has $b_\sigma(x)\ge b(x)$. Indeed choose $y$ in the
+interior of $\sigma$ and apply superadditivity to $ty+x$
+for $t$ large enough that this point still lies in $\sigma$.
+
+Let $\Pi$ be a rational polyhedral cone with nonzero lattice
+generators $v_1,\ldots,v_h$ and with relative interior meeting
+the positive definite locus in this span. The vectors
+$(b_\sigma(v_i))_i$ form a subset of $\mathbf N^h$, with
+only finitely many componentwise minimal elements. For if
+there were infinitely many, enumerate distinct ones and
+pass in each coordinate successively to an infinite
+nondecreasing subsequence. In $\mathbf N$ this is possible
+by taking a constant subsequence or choosing successively
+larger entries. Two of the resulting vectors are comparable,
+a contradiction. Each vector dominates a minimal one by
+finite descent in the sum of its coordinates.
+
+Consequently the minimum of the $b_\sigma$ on $\Pi$ is
+given by finitely many of them. It equals $b$ there.
+For a point in the positive definite locus of $\Pi$ this
+follows first on full dimensional cells. More generally,
+at any such point $x$ some full dimensional cell has $x$
+in its closure. To see this, surround $x$ with a small
+full dimensional rational polytope inside the open locus
+and apply the same finite-minimum argument on its cone.
+The full dimensional fan cells are dense since the fan is
+countable and a proper linear subspace has Lebesgue measure
+zero. Continuity gives equality with the finite minimum
+on the surrounding polytope. Its finitely many closed
+linearity regions are rational polyhedra and each is in
+the closure of a fan cell, by the defining linearity
+property applied to the relative interior of the cone
+on the region. The closures of the full dimensional
+regions cover the polytope, proving the assertion for $x$.
+
+Continuity gives equality on all of $\Pi$ by approaching
+its other points from the positive definite part.
+Partitioning by the minimum, the relative interiors of
+the finitely many resulting rational polyhedral cones
+are each in one cell by the same linearity property.
+Thus $\Pi$ is contained in a finite subcomplex.
+
+\end{proof}
+
+\begin{lemma}\label{smc:fan}
+Let $\Delta_s$ be the projectivized simplicial complex of
+the nonzero cones of this marked fan, before arithmetic
+quotient. Let $\partial\Delta_s$ be the subcomplex of cones
+contained in the degenerate locus. Simplicial cochains with
+coefficients in $\Lambda$ on the pair admit the following
+natural model given by
+\[
+ \begin{cases}
+ \Lambda[0], &s=1,\\
+ \bigl[\Lambda\longrightarrow
+        \displaystyle\prod_{L\in\mathbf P^1(F)}\Lambda\bigr],
+                  &s=2 .
+ \end{cases}
+\]
+The second display has the diagonal in degrees zero and one.
+The comparison commutes with arithmetic changes of marking and
+with passage to subdivisions. In particular a scalar in
+$\mathrm{GL}_s(F)$ acts trivially on this model.
+\end{lemma}
+
+\begin{proof}
+For any finite chain in the projectivized complex, take
+the cones on its finitely many simplices and adjoin one
+fixed positive definite rational ray to each generating
+set. Lemma~\ref{smc:finite} puts these new cones in a
+finite subcomplex. On the section where the sum of the
+real traces is one, straight segments to the chosen ray
+contract the carrier of the chain in this finite
+subcomplex. Explicitly, for a reduced cycle, cone each
+oriented simplex to this point, subdividing the finitely
+many resulting polyhedra and their common faces together.
+The boundary is the original subdivided cycle since
+the coned faces cancel. Subdivision preserves its homology
+class by coning the difference on the faces inductively
+inside each original simplex. More explicitly, on the finite
+subcomplex containing the contraction choose for each new
+vertex a vertex of its smallest original carrier. This defines
+a simplicial map back, since the vertices of each subdivided
+simplex are carried into a common original simplex. The composite
+of subdivision with this chain map is the identity. It fixes
+the old vertices, and inductively its value on an old simplex
+of positive dimension has the same boundary and is supported
+in that one simplex. Only a single top simplex is available
+there and its boundary is nonzero. Thus the subdivided bounding
+chain also yields a bounding chain in the old complex.
+Equivariance is required of the augmentations, not of these
+auxiliary vertex choices. Hence the reduced simplicial
+homology is zero. The argument applies also within each
+fixed rank-one boundary cone in its own span. In dimension
+one of the marked space the nonzero degenerate part is
+empty. In dimension two distinct rank-one loci have no
+common ray and form disjoint subcomplexes, each with its
+own augmentation.
+
+Dualizing the augmented chain maps over the field $\Lambda$
+is exact and gives the constant cochains on the whole
+complex and on each component of its boundary. Taking the
+fiber of the restriction map gives the claimed model for
+the pair. These augmentations and subdivision maps are
+equivariant, since the augmentations send each vertex to
+one and the subdivision of a simplex is its fundamental
+chain relative to the boundary. Scalar changes of marking
+fix each radical and thus act by the identity on both
+terms. No choice of an equivariant contracting ray occurs
+in the comparison.
+\end{proof}
+
+For use with a constant complex of coefficients in this
+calculation, take finite-support simplicial chains upstairs
+and apply $\operatorname{Hom}_\Lambda(-,A)$ for the complex
+$A$ in question. This gives all cochains upstairs, including
+the product in the display. Acyclic complexes of vector
+spaces are contractible by splitting the boundaries in
+each degree, so the same augmentation argument applies.
+With arithmetic descent use the equivariant augmentations
+before derived invariants. More explicitly, sums of
+oriented simplex generators break up into permutation
+modules induced from their stabilizers. Applying equivariant
+Hom to a resolution computes the cochains on the label
+groupoid, with the derived stabilizer term for every orbit.
+Indeed a map out of an induced generator is specified by
+its value on that generator, invariant under the stabilizer.
+Restriction of an injective remains injective since induction
+of discrete group modules is an exact direct sum over cosets.
+This proves the asserted computation for the full descent,
+including stabilizers of even order. In particular, replacing
+all cochains by finite-support cochains on the marked fan
+would not compute this diagram.
+
+\subsection{The relative mixed calculation}
+
+Let $\overline Y$ be the smooth lower toroidal compactification
+with its divisorial log structure and $j_Y:Y\to\overline Y$
+its pure open. For an outer cusp of rank $s$, over $Y$
+write $b:B\to Y$ for the abelian torsor of relative dimension
+$g$ and $a:\mathcal T\to B$ for the torus torsor of rank
+$r$. Write $f_\sigma$ for the marked compactified closed-face
+map. More precisely, for a maximal cusp parabolic let $W$
+be its unipotent radical, $U$ its central weight $-2$ subgroup
+and $V=W/U$ the weight $-1$ quotient. Denote their last two
+Lie algebras by $\mathfrak u$ and $\mathfrak v$. The torus
+has cocharacter lattice given by the central periods in $U$
+up to its Tate factor. The periods of the abelian torsor are
+the projection to $V$ of the level lattice in $W$.
+
+Assume that each labelled cone $\sigma$ of the given outer
+rank has a proper closed-face map $f_\sigma$ to $\overline Y$,
+toroidal on the marked charts and dominant on its indicated
+component. On the pure open, the face is the one in the
+torus embedding of $\mathcal T$ and its intrinsic open
+is the torsor obtained by dividing by the subtorus of
+$\sigma$. Use the actual face restrictions and their
+pullbacks on common subdivisions. The intrinsic log
+structure records the remaining boundary divisors on
+the face. The ambient one also records the divisors
+containing the face. The rank row uses the alternating
+intersections with all their marked normal directions,
+retaining in the differential just those restrictions
+for which the rank is unchanged. These are the geometric
+data of Proposition~\ref{mbo:mixed-map} and the rank
+filtration described in Section~\ref{mbo:section}. No
+assertion on the cohomology of an induced row enters
+these hypotheses.
+
+\begin{proposition}\label{smc:structural}
+For these marked maps the following assertions hold.
+\begin{enumerate}
+\item A finite group of odd order acting over $Y$ by translations
+on the abelian torsor and by lifts commuting with the
+structural torus action, fixing the cone and its rays, has
+zero averaging
+complement on the intrinsic and ambient Kummer-\'etale
+relative complexes with coefficients $\Lambda$.
+\item On an ambient marked row of fixed rank, take the
+rational structural map that scales the marked isotropic
+space by $u\in F^\times$, the dual quotient by $u^{-1}$
+and the symplectic quotient by one. Assume $u$ is totally
+positive, is a unit over two, preserves the retained outer
+labels and acts as one modulo two on the structural torus
+and abelian lattices. Allow translations as in the first
+assertion and common refinements of the fans. For this
+structural action $z$ on the relative incidence diagram
+after taking its total complex one has
+\[
+                   (z-1)^{(r+1)(2g+1)}=0 .
+\]
+This assertion keeps the arithmetic action and its descent.
+It concerns the structural map after removal of compact
+frame changes. In the comparison on a common
+subdivision the map to the old alternating intersections
+on each constant graded row is given by evaluation on
+oriented subdivided simplices. The comparison before taking
+these graded rows uses the actual restriction maps.
+\end{enumerate}
+\end{proposition}
+
+Compute each face first with finite coefficients, keeping the
+averaging projector compatible with the transition maps. The
+resulting bound on the successive terms gives a power which
+annihilates the claimed object of the derived category.
+
+\begin{proof}
+First take $\Lambda$ coefficients. On a face dominating
+$Y$, the inverse image of the lower open is obtained by
+removing intrinsic boundary components. In a toroidal
+chart each lower boundary equation pulls back to a monomial
+times a unit. Dominance over the chosen component implies
+that no factor is one of the identically zero normal
+coordinates. Thus Lemma~\ref{tf:partial} and the equality
+of the two composites to $\overline Y$ give
+\[
+ Rf_{\sigma,*}\Lambda
+   \simeq Rj_{Y,*} Rf^\circ_{\sigma,*}\Lambda ,
+ \qquad f^\circ_\sigma=f_\sigma|_{f_\sigma^{-1}Y}.
+\]
+For the intrinsic structure use the intrinsic part of
+the same lemma. This step extends through the lower boundary
+by direct image. It imposes no description of a singular
+fiber as an abelian variety.
+
+On the open base the ambient comparison of
+Proposition~\ref{tf:restriction} gives
+$Rf^\circ_{\sigma,*}\Lambda\simeq Rb_*Ra_*\Lambda$.
+It is useful to specify the coherence of this comparison.
+Use the middle toroidal object of that proposition with
+arrows to the open and to every face. Restrictions commute
+on nested faces and on common refinements, and the maps
+to the open are the same on every refinement. These are
+natural transformations of the diagrams of derived direct
+images obtained from the restrictions on sheaves. They
+give a zigzag of objectwise equivalences to the constant
+diagram with value $Rb_*Ra_*\Lambda$ on all cones of the
+fixed type. In the intrinsic case, removing the remaining
+divisors gives the analogous torus torsor with character
+lattice $M\cap\sigma^\perp$. The latter comparison is used
+only for a group preserving that face.
+
+The two successive Postnikov filtrations, first of the
+torus direct image and then of the direct image under $b$
+of each of its cohomology sheaves, have graded terms on
+$Y$ given by
+\[
+ R^i b_*\Lambda\otimes\bigwedge\nolimits^j(M/2M)[-i-j],
+ \qquad 0\le i\le 2g,\quad 0\le j\le r .
+\]
+Here the shift applies to the entire tensor. For the
+intrinsic calculation use the quotient torus and its
+smaller range. The character lattice is fixed on a
+marked pure chart. Tensoring with this finite local system
+commutes with direct image as can be checked after a
+trivializing \'etale cover by taking finite sums.
+
+For precision, if $A/Y$ acts on $B$ as its group of
+translations, then
+\[
+ R^i b_*\Lambda=
+ \bigwedge\nolimits^i\underline{\operatorname{Hom}}(A[2],\Lambda).
+\]
+This can be checked first algebraically. Choose an origin
+\'etale locally by smoothness of the torsor. The torsor
+of divisions by two on the abelian scheme gives the map
+in degree one by pushing out along each character of $A[2]$.
+The proper base change theorem
+\cite[Theorem~59.91.11]{OLStacks} computes its geometric
+stalk maps since the abelian fibers are proper and the
+coefficients torsion. On each geometric fiber use
+\cite[Theorem~15.1(a),(b) and its proof]{MilneAV} over
+the algebraically closed residue field of characteristic
+zero with $\ell=2$. It identifies degree one integrally
+with the dual of the Tate module by the division covers,
+and all degrees with its exterior powers. Reduction to
+$\Lambda$ is exact here because the next integral cohomology
+group is free, by the coefficient sequence for multiplication
+by two. This proves the stated description and bounds on
+all stalks. Translation by a section preserves the division
+cover locally, by translating upstairs by a half of that
+section. Such a half exists \'etale locally since multiplication
+by two is finite \'etale and surjective. It follows that
+translations act trivially on degree one and hence on every
+cohomology sheaf. The description therefore descends
+independently of the origin.
+Analytification gives the same statement by
+\cite[Proposition~3.16]{plcBH}, applied to the algebraic
+pure variety and proper abelian morphism with the same
+finite constructible coefficients. In particular an
+isogeny inducing the identity on the labelled two-torsion
+acts identically on the graded abelian factors.
+
+For the first assertion the action on each graded term
+is trivial, also for the intrinsic torus since the group
+fixes the full lattice and the cone. On an equivariant
+complex the averaging complement is an exact direct factor
+since the order is odd. It is zero on every graded term,
+so is zero through the finite filtration. This property
+passes through $Rj_{Y,*}$ and through arithmetic descent
+since the group and its averaging projector are transported
+under changes of marking. For coefficients $\mathbf Z/2^n$
+the same complement vanishes by induction along the
+short exact sequences with kernel $\mathbf Z/2$. This
+verifies the intrinsic hypothesis of
+Proposition~\ref{mbo:ambient}.
+
+For the second assertion, filter the ambient incidence
+complex by the rank of the positive forms. This is a
+filtration because the kernel of a sum of semidefinite
+forms is the intersection of their kernels. Passing from
+a cone to a containing cone can only increase rank, so
+cones of rank at least a given integer give a subcomplex
+for the restriction differential. At fixed outer rank the
+nonzero cones whose relative interiors have full rank
+give precisely the relative cochains of the pair in
+Lemma~\ref{smc:fan}. Indeed a smooth $a$-ray cone has
+$a$ distinct containing divisors and contributes in
+incidence degree $a-1$. Deleting a ray gives its facet
+and the corresponding differential in the opposite
+direction is restriction, with the sign of the deleted
+index. A facet with smaller rank belongs to the boundary
+subcomplex of the pair. Its contribution to this
+differential connects different filtration terms and drops
+out in this associated graded. This describes the entire
+relative complex, including the subfaces in which the rank
+stays fixed.
+
+Use the natural equivalences with the full torus object
+above. They commute with replacing the fan by a subdivision.
+In more detail, in a refinement every new open cone lies
+in a unique old relatively open cone, and these assignments
+respect inclusion of closures. On the barycentric complexes
+this gives the simplicial carrier map, allowing repeated
+vertices. To verify the map with the original coefficients,
+use a flag of nonzero faces of the subdivided fan. Its image
+is the chain of their old carriers. The map on the coefficient
+at the last face is restriction along the map of closed strata.
+If two carriers coincide this is a degenerate flag in normalized
+cochains. Deleting a face commutes with this prescription by
+composition of restrictions, including deletion of the last
+face. To compare this flag presentation with the original
+alternating intersections, filter by the dimension of the
+last face. For each $a$-ray cone the new summand is the
+complex of its barycentric simplex relative to the union of
+the proper facets, with the value at that cone as coefficient.
+Subdivision of its fundamental simplex gives degree $a-1$
+with that same value. The vertex map and the coning argument
+above applied also on each facet give the relative chain
+equivalence. Its boundary is the sum of the oriented
+subdivided facets, since interior facets occur twice with
+opposite signs. Hence the differential is exactly the
+alternating restriction with the original facet signs.
+Equivalently, summing over the complete flags ending in
+each cone defines the comparison, and the finite dimension
+filtration proves it is an equivalence. Its composite with subdivision preserves
+the augmentations on all cones and separately on all
+rank-one components. Thus the two maps to the model of
+Lemma~\ref{smc:fan} are identical in the derived category.
+On the coefficient side the same square commutes by
+restriction from the torus. This proves the assertion
+also when the central map is represented by a common
+refinement and two legs. The comparison retains arithmetic
+stabilizers since it is natural for changes of marking.
+
+The resulting incidence factor is untouched by a scalar
+change. The scalar commutes with the arithmetic linear group
+of the marked space and acts trivially by conjugation on the
+pure Levi. The translations of the mixed radical occur in
+the torsor action already retained above. Thus no extra
+automorphism of the arithmetic linear group is introduced. On the two Postnikov filtrations all graded actions
+are the identity modulo two by the lattice hypotheses and
+the translation calculation. These are equalities of
+sheaf actions on the whole marked diagram, since the
+identifications of graded sheaves were given by the
+division and Kummer torsors. Passing to $Rj_{Y,*}$,
+the cochains of the pair, and derived arithmetic descent
+preserves these equalities.
+
+If $L\to E\to H$ is a triangle with compatible action
+and $(z-1)^a$ and $(z-1)^b$ vanish on $L$ and $H$
+respectively, the endomorphism $(z-1)^b$ of $E$ factors
+through $L$ by exactness after applying $\operatorname{Hom}(E,-)$.
+Multiplying on the left by $(z-1)^a$ gives zero. Iterating
+over at most $(r+1)(2g+1)$ graded terms proves the claimed
+power in the derived category of the diagram.
+\end{proof}
+
+\begin{lemma}\label{smc:lattices}
+The structural lattice conditions of
+Proposition~\ref{smc:structural} can be imposed by one
+open congruence on $u$ at two for finitely many marked
+product charts. They then hold through the auxiliary
+odd level tower, and for the cofinal principal dyadic
+levels in these frames. In the latter case, if $M$ is
+the full endomorphism lattice in a marked frame, the
+logarithm of the intersection of the unipotent radical
+with $1+2^nM$, $n\ge 1$, is precisely
+$2^n(M\cap\mathfrak w)$, where $\mathfrak w$ is its Lie
+algebra. The central and projected lattices scale by
+the same $2^n$, also at ramified places.
+\end{lemma}
+
+The three graded pieces of the isotropic filtration describe the
+allowed block matrices. Intersecting their local lattice
+conditions and imposing the dual conditions gives a common
+congruence for all maps.
+
+\begin{proof}
+In the ordered decomposition $I\oplus I^\perp/I\oplus I^\vee$
+the Levi element has blocks $u,1,u^{-1}$. Conjugating a
+strict upper block matrix multiplies its $(1,2)$ and
+$(2,3)$ blocks by $u$ and its $(1,3)$ block by $u^2$.
+The first two blocks are paired by the symplectic condition
+and give $V$. The last central block is symmetric and
+gives $U$. Thus on the rational vector groups defining the
+abelian period lattice and torus cocharacter lattice the
+actions are multiplication by $u$ and $u^2$ respectively.
+Duals or inverse isogenies have the corresponding dual
+or inverse maps. All these representations are continuous
+on the finite-dimensional $\mathbf Q_2$-spaces.
+
+Here are the integral identifications. In a marked complex
+uniformization the abelian quotient is the weight $-1$
+vector space with its varying complex structure modulo
+its period lattice. The latter is the projection of the
+level lattice in $W$ to $V$, as in the mixed description
+in Proposition~\ref{mbo:mixed-map}. Division by two
+identifies its quotient modulo two with two-torsion by
+$\ell\mapsto\ell/2$. The central periods give the
+cocharacter lattice for the exponential uniformization
+of the structural torus, with the Tate factor fixed
+because the similitude is one. These identifications
+compute the action on finite torsion on the algebraic
+models as well. Indeed the two maps of finite \'etale
+torsion schemes can be tested after extension to
+$\mathbf C$ on a field of definition of the marked mixed
+data, where the calculation applies to every point.
+Equality there descends by faithful flatness and persists
+after base change to $C$.
+
+The completion at two of each period lattice is given by
+the local lattice, with projection in the abelian case.
+In ordered coordinates an approximation at two can be
+made simultaneously with membership in the fixed open
+lattices elsewhere by clearing denominators and using the
+Chinese remainder theorem on the underlying free
+$\mathbf Z$-lattices. Impose the conditions successively
+in the abelian quotient and the central kernel, correcting
+the latter by a central element. This shows both density
+and equality of the completed projected lattice with the
+projection of the local lattice. Changing a level at $q$
+does not change these completions.
+
+For clarity at ramified dyadic places, fix the full
+matrix lattice in each marked frame and take principal
+levels $1+2^n$ times that lattice, meaning matrices whose
+difference from one lies in $2^n$ times the lattice.
+On the nilpotent radical of a line or plane parabolic
+in genus two, $(w-1)^3=0$. The logarithm and exponential
+are $X-X^2/2$ on $1+X$ and $1+Y+Y^2/2$ on $Y$.
+For $n\ge1$ both quadratic terms stay in the same
+$2^n$ matrix lattice, since $2n-1\ge n$. The symplectic
+adjoint carries $w$ to $w^{-1}$ and hence the logarithm
+to its negative. Conversely the exponential of a skew
+adjoint matrix has adjoint its inverse. Thus the logarithms
+are exactly $2^n$ times the intersection with the rational
+Lie algebra, with the fixed change of frame included.
+Taking the projection to $\mathfrak v$ or the intersection
+with $\mathfrak u$ gives homothetic lattices. An element
+acting trivially on a lattice modulo two acts trivially
+on each of its homotheties modulo twice that homothety.
+
+Finally the inverse image of the subgroup acting trivially
+modulo two on a fixed lattice is open at one in
+$(F\otimes\mathbf Q_2)^\times$. Intersect these opens
+over the finitely many lattices, adding any prescribed
+finite label conditions. This gives the asserted single
+congruence, also for the dual lattices and inverses.
+\end{proof}

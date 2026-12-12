@@ -1,0 +1,364 @@
+\section{Odd finite and real comparison balls}
+\label{oob:section}
+
+Use the two-adic lattice with its original alternating form.
+An old frame identifies a local fibre with this lattice. In a
+presentation with one global basis the change to the old frame is
+part of the data. Write $\mathcal R$ for the integral matrix order
+of Theorem~\ref{thm:asmp-genuine-common-chart}, and take $N$ from
+that theorem, including the specified losses.
+
+\begin{lemma}\label{oob:transport}
+Let $K$ be a finite extension of $\mathbf Q_p$, $p$ odd.
+Let $\mathcal A$ be an actual polarized family of abelian varieties
+on a smooth analytic $K$-chart, and $x$ a $K$-rational point.
+There is a closed $K$-polydisc $D$ about $x$ such that evaluation
+at any $y\in D(K)$ gives a paired $G_K$-isomorphism
+\[
+       T_2\mathcal A_x \longrightarrow T_2\mathcal A_y .
+\]
+It is compatible with a prescribed local marking continued from $x$,
+with all reductions and with restriction to finite extensions of $K$.
+The same $D$ works for every power of two.
+\end{lemma}
+
+Splitting the first torsion layer on a small disc confines the
+remaining geometric monodromy to a pro-$2$ group. A nontrivial finite
+image would produce a double cover. The calculation of units on this
+disc rules out such a cover by Kummer theory.
+
+\begin{proof}
+Choose local analytic coordinates. After a finite Galois extension
+of $K$, the fibre of $\mathcal A[2]$ at $x$ splits. Each of its
+finitely many points lies on a local section by the analytic inverse
+function theorem. On a sufficiently small common polydisc the
+sections are disjoint and exhaust the cover by its degree. Take the
+radius in $|K^\times|$ and the coordinates over $K$. This gives
+a disc on which the geometric two-torsion is constant.
+
+Put $C=\widehat{\overline K}$. Since the radii belong to the value group, rescaling gives
+the Tate algebra $T=C\langle X_1,\ldots,X_d\rangle$ on this
+disc. It is factorial by Bosch, \emph{Lectures on Formal and
+Rigid Geometry}, \href{https://www.uni-muenster.de/IVV5WS/WebHop/user/weckerm/heft378.pdf}%
+{April 2008 edition, \S1.2, Proposition~14}, applied over
+the complete nontrivially valued field $C$. Every invertible
+$T$-module is free. Indeed, embed it in the fraction field using
+a basis at the generic point. Clear denominators of a finite
+generating set and divide by its greatest common divisor,
+obtaining an invertible ideal $I$ with no common prime factor.
+If $a/b$ in lowest terms carries $I$ into $T$, then $b$
+divides all those generators and is a unit. Thus the inverse
+fractional ideal is $T$ itself. Since the evaluation map from
+an invertible module tensored with its dual is an isomorphism
+locally at every prime, $I=T$.
+
+A unit is a nonzero constant times $1+f$, with $\|f\|<1$:
+normalize by the Gauss norm and reduce the unit and its inverse
+to polynomials over the residue field. Their product is a nonzero
+constant, so both reductions are constant. The constant has a
+square root in $C$ and $1+f$ has a square root by Hensel's lemma
+since $p\ne2$. Thus every finite \'etale double torsor on $D_C$
+splits. Indeed, its anti-invariant summand is an invertible module,
+and squaring a generator gives a unit. At level $2^j$ the geometric
+monodromy on this disc is a subgroup of the kernel of reduction
+modulo two, hence a finite two-group. Any nontrivial such group
+has a quotient of order two. The corresponding connected double
+torsor is impossible, so the whole geometric torsion cover splits.
+
+A point of either geometric fibre now determines a unique section
+of that cover over $D_C$. Evaluation at the other fibre commutes
+with addition, with multiplication by two and with the Weil
+pairing, by uniqueness of sections and the geometric constancy of
+the roots of unity. The two evaluations are $G_K$-equivariant
+because both points of $D$ are rational. Passage to the inverse
+limit proves the assertion. Prescribed finite labels continued on
+the chart are compared by the same evaluations. More generally the
+same argument works for any fixed coefficient prime $\ell\ne p$:
+first split the geometric $\ell$-torsion, then use a cyclic
+quotient of order $\ell$ of any nontrivial finite $\ell$-group.
+A cyclic $\ell$-torsor on $D_C$ is Kummer, the character line is
+free, and every unit has an $\ell$th root by the same unit
+calculation. This gives the whole $T_\ell$ on a single disc for
+that prime.
+\end{proof}
+
+\begin{lemma}\label{oob:odd-germ}
+At a finite place $w\nmid2$ the unrestricted fixed-multiplier
+framed deformation space of the actual polarized two-adic
+representation of an abelian surface is smooth of dimension ten
+at its characteristic-zero point. For every $b$ it contains a
+closed coordinate polydisc about that point on a strict enlargement
+of which all representation matrices vary by elements of
+$2^b\mathcal R$ in analytic norm.
+\end{lemma}
+
+Local duality identifies the obstruction space for
+fixed-multiplier deformations with twisted adjoint invariants.
+Their vanishing at the given abelian surface makes the
+unrestricted framed germ smooth of dimension ten. Continuity on
+the compact Galois group then gives uniform matrix congruences on
+a smaller polydisc.
+
+\begin{proof}
+Over a two-adic coefficient field $E$ the form is nondegenerate.
+Write $V$ for the representation and $\mathfrak h=\mathfrak{sp}(V)$.
+Put $G=G_{F_w}$ and choose a stable lattice
+$\Lambda\subset\mathfrak h$. Write $\Lambda_m=\Lambda/2^m\Lambda$.
+For this nonarchimedean local field of odd residue characteristic,
+these are finite discrete modules of order prime to the residue
+characteristic. The finite local duality and Euler formulas of
+\cite[Chapter~I, Corollary~2.3 and Theorem~2.8]{MilneADT}
+apply, and the Euler characteristic is one by Lemma~2.9 there.
+The finite cohomology groups vanish in degrees above two.
+
+Here are the limit arguments. Continuous cochains for $\Lambda$
+are the inverse limit of those for $\Lambda_m$. The transition
+maps of cochains are surjective since a function into a finite
+discrete set can be lifted by a section of sets. On the product
+of the cochain complexes, one minus the transition shift is
+therefore surjective by recursion, with kernel the inverse
+limit. On each product of cohomology groups the same difference
+map is surjective: any finite list of consecutive equations
+can be solved backwards, and the product of the finite groups
+is compact. The long exact sequence, using coordinatewise
+cohomology of products, gives
+\[
+       M_i:=H^i(G,\Lambda)=\varprojlim_m H^i(G,\Lambda_m).
+\]
+Thus $M_i$ is compact, vanishes for $i>2$, and $M_i/2M_i$
+embeds in the finite group $H^i(G,\Lambda_1)$. Lifts of a
+basis of this quotient generate $M_i$ over $\mathbf Z_2$:
+expand successively in powers of two and observe that the
+remainder after $m$ steps maps to zero at every level at most
+$m$. Inverting two computes cohomology of $\mathfrak h$, since
+a continuous cochain on a compact domain has bounded image.
+
+Put $\Lambda^*=\Hom_{\mathbf Z_2}(\Lambda,\mathbf Z_2)$.
+As $M_3=0$, the finite pairing identifies
+\[
+ \Hom_{\mathbf Z_2}(M_2,\mathbf Z/2^m\mathbf Z)
+   \simeq H^0(G,\Lambda^*(1)/2^m\Lambda^*(1)).
+\]
+Indeed $M_2/2^mM_2=H^2(G,\Lambda_m)$ and the invariant
+of the cup product takes values in
+$2^{-m}\mathbf Z_2/\mathbf Z_2$, identified with
+$\mathbf Z/2^m\mathbf Z$ by multiplication by $2^m$. Reduction of
+the pairings is compatible with the transition maps:
+on these invariant values it is multiplication by two,
+induced by squaring the roots of unity. Passing to the limit
+and inverting two computes the $\mathbf Q_2$-linear dual.
+Composing with the field trace identifies the $E$-linear
+dual with this dual by nondegeneracy of the trace pairing.
+Using also the invariant perfect matrix trace pairing on
+$\mathfrak h$ gives
+\[
+ H^2(G,\mathfrak h)^\vee=H^0(G,\mathfrak h(1)).
+\]
+For the Euler formula, the exact sequence
+\[
+ 0\longrightarrow M_i/2^mM_i\longrightarrow H^i(G,\Lambda_m)
+   \longrightarrow M_{i+1}[2^m]\longrightarrow0
+\]
+gives length $m\operatorname{rank}_{\mathbf Z_2}M_i+O(1)$
+over $\mathbf Z_2$ in the middle, since both lattice modules
+are finitely generated. Dividing the alternating length
+sum by $m[E:\mathbf Q_2]$ and passing to the limit gives
+the rational Euler equality.
+The space of twisted invariants above is zero. Indeed the
+Weil--Deligne representation of
+the surface is pure by \cite[Proposition~2.8.1]{BCGP21}. Dualizing
+changes its centre of weight by a sign. The endomorphism
+representation is pure of weight zero: after Frobenius
+semisimplification, tensor each monodromy string with a dual
+string and decompose the tensor of the two symmetric powers of
+the standard $\mathfrak{sl}_2$-module. Their centres add to zero,
+and on every resulting string the kernel of monodromy is its
+lowest-weight space. In particular all geometric Frobenius
+eigenvalues in that kernel have weight at most zero. An invariant
+after twist by $(1)$ would require the eigenvalue $q_w$, of weight
+two. The semisimple part of Frobenius has the same eigenvalue on
+any Frobenius eigenvector. This also proves the vanishing when
+Frobenius has repeated eigenvalues and when monodromy is nonzero.
+
+For a square-zero small extension of $E$-Artin rings the defect of
+a continuous preliminary lift in the fixed-multiplier group is a continuous
+two-cocycle in $\mathfrak h$ tensored with the kernel. For such a
+preliminary lift take local analytic sections of the smooth
+group map for the small extension, over the prescribed multiplier;
+compactness and a finite clopen partition of the profinite
+Galois group glue their pullbacks continuously. Its class
+vanishes as above, and modifying the lift by a one-cochain makes
+it a homomorphism. The framed tangent space is $Z^1$; the local
+Euler characteristic formula \cite[Chapter~I, Theorem~2.8]{MilneADT},
+applied to the finite quotients of a stable lattice at $w\nmid2$, gives
+\[
+ \dim_E Z^1=\dim_E H^1+10-\dim_E H^0=10 .
+\]
+This calculation uses the characteristic-zero germ at the actual integral
+framed point. To see the identification with the $E$-Artin
+lifting problem, lift the fixed integral representation to matrices
+over an $E$-Artin ring with residue $E$. The nilpotent coordinates
+of the compact image lie in a finite integral lattice. Adjoining
+their products of lengths below the nilpotence index gives a
+finite integral coefficient algebra with the prescribed residual
+frame. The matrix and polarization identities descend under its
+inclusion into the Artin ring. Equivalently, choose an integral
+lattice in the nilpotent ideal and enlarge its successive powers
+to contain these coordinates and their products. This gives the
+same framed maps from the completion at the original point. Over
+$E$ the equations in the matrix order and the usual symplectic
+matrix equations agree. Formal smoothness therefore gives smooth
+analytic coordinates there.
+
+For the uniform bound take a framed integral formal model and a
+closed affinoid in its generic fibre about the point. The universal
+matrices depend continuously on $g\in G_{F_w}$ in affinoid norm:
+reduction modulo any fixed open ideal on the formal model is
+continuous, and the parameters of its residual maximal ideal have
+norm strictly less than one on a sufficiently small such affinoid.
+Compactness gives a finite congruence test for the required bound.
+More explicitly the image is compact in the matrix Banach space;
+take a finite net of radius smaller than the required error, and
+shrink the affinoid so that the matrices of the finitely many
+representatives vary by at most this error. Restriction to smaller
+coordinate balls is norm decreasing, and evaluation at the centre
+is bounded by the same norm. Use a basis of $\mathcal R$ in this
+test, or first gain the valuation of the elementary divisor before
+dividing the upper-right block. Finally retain a smaller closed
+coordinate polydisc, with the preceding one as its strict
+enlargement.
+\end{proof}
+
+\begin{proposition}\label{oob:balls}
+In the prepared geometric pair of Theorem~\ref{nd3:pair}, one can
+choose the neighbourhoods and based comparison frames so that
+all the odd finite and real old factors satisfy the polydisc and
+matrix-bound requirement in item~(2) of
+Theorem~\ref{thm:asmp-genuine-common-chart}. Each odd finite
+place contributes ten coordinates and each real place contributes
+six. At either endpoint, and after the indicated frame change at
+that endpoint, the universal matrices are the actual matrices of
+the original Tate lattice. All these bounds hold on strict
+enlargements. At the places where the original marked local
+geometric neighbourhood is used, the finite old representations
+agree in those frames at every two-power level.
+\end{proposition}
+
+A prescribed local neighbourhood controls the full inertia and
+Frobenius matrices at each odd finite place. At a real place a
+pair of complementary Lagrangians parametrizes the
+anti-symplectic involution. Taking the product of these charts
+gives the stated matrix bound and the dimensions of the old
+factors.
+
+\begin{proof}
+First choose the finite old set (including its fixed enlargements),
+the comparison precision and the geometric local data as in the
+two geometric donor constructions. At an odd finite place other
+than a switched good place above three work at the local polarized
+quotient of the original surface by the chosen odd-order subgroup.
+If $f$ is the quotient isogeny, the equality $f^*\lambda'=\lambda$
+identifies the paired two-adic lattices integrally. In both
+Theorems~\ref{thm:odd-geometric-donor}
+and~\ref{thm:rm-even-geometric-donor} one can prescribe an
+arbitrarily small neighbourhood in the actual local polarized
+deformation. In the odd construction keep the double cover in its
+specified local square class. In the even construction take the
+chart of the actual marked object with its ordered radical and
+quotient. For example rigidify by a sufficiently deep full auxiliary level
+twisted by the torsion module of the original polarized object:
+the identity marking supplies a rational lift over the actual
+local field. The smooth chart at that lift carries the family
+and the markings continued from the centre. The neighbourhood
+imposed on the donor consists of the local
+forms represented by this family. This choice retains the local
+twist of the object.
+
+Apply Lemma~\ref{oob:transport} to this neighbourhood before
+constructing the donor. After the donor is obtained, compose its
+specialization isomorphism with $T_2f$ to obtain the paired map
+$T_2 A\to T_2 B$. Its inverse, expressed in the two specified
+bases, is the comparison frame $D_w$ at the given completion.
+Thus $D_w r_B(g)D_w^{-1}=r_A(g)$ for every $g\in G_{F_w}$;
+the matrices are identical in the based old coordinates. The frame induces the prescribed binary marking
+in the odd case, and the prescribed two ordered graded markings
+in the even case. Use its reductions for the finite paired
+frames in Propositions~\ref{prop:asmp-paired-path}
+and~\ref{prop:asmp-paired-radical}. In particular all higher
+comparisons are reductions of the single chosen isometry. They
+commute with a further restriction of the local group. Apply
+Lemma~\ref{oob:odd-germ} to the common framed point on the final
+field. Its closed coordinate ball contains both endpoints and gives
+the required bound on its enlargement. The old ball is a
+two-adic deformation ball; the preceding geometric disc, with
+residue characteristic $p$, served to choose its endpoints.
+
+This applies in particular at three when the potential toric rank
+is one or two. Here the full two-adic inertia and Frobenius agree
+in the chosen frames, including the monodromy operators on the
+semistable restriction. The argument uses the actual representation
+also when the good elliptic quotient at rank one is supersingular.
+At a switched potentially good place above three use instead
+Lemma~\ref{nd3:unramified} and Theorem~\ref{nd3:pair}, with their
+precision $N+8$. These give the actual two Frobenii, the fixed
+multiplier and the uniform bound on the enlarged unramified ball.
+
+At a real place let $C$ be the actual matrix of complex
+conjugation of the original surface. Choose the integral paired
+comparison at the other endpoint from
+Theorem~\ref{thm:odd-geometric-donor} with
+Lemma~\ref{lem:asmp-real-path-extension} in the odd case.
+In the even case continue the actual paired lattice along the
+contractible real chart used in
+Theorem~\ref{thm:asmp-simultaneous-geometric-pair}, retaining
+the markings. Equivariance can also be seen by taking a
+conjugation-stable simply connected complex neighbourhood of
+this real deformation and evaluating its finite torsion sections
+on the real slice. In the real based frame both old matrices
+are therefore $C$ itself. In fixed global bases one must retain
+the real endpoint frame and, where prescribed, its polynomial
+binary path in the centralizer.
+
+Over $E$, the two eigenspaces of the anti-symplectic involution
+$C$ are complementary Lagrangian planes. Conversely such an
+ordered pair determines an involution with multiplier $-1$.
+The scheme of these involutions is the homogeneous space
+$\operatorname{Sp}_4/\operatorname{GL}_2$: two paired bases
+are related by a symplectic matrix, and the action on the
+second plane in the stabilizer is inverse transpose of its
+action on the first. Equivalently the ordered transverse pairs
+form an open subscheme of the product of two Lagrangian
+Grassmannians. This identifies the full fixed-multiplier
+framed real germ, also over $E$-Artin algebras, since the
+two projectors are $(1\pm C)/2$. Its dimension is six.
+
+Choose an integral basis $M_1,\ldots,M_6$ of a lattice in
+the off-diagonal subspace of $\mathfrak{sp}_4(E)$ for these
+eigenspaces, deep enough to lie in $\mathcal R$. For sufficiently
+large $h$, put
+\[
+ X=2^h\sum_{i=1}^6 z_i M_i,\qquad
+ C(z)=\exp(X)C\exp(-X).
+\]
+The derivative is $X\mapsto[X,C]$, an isomorphism onto
+the tangent space over $E$. The inverse function theorem, followed
+by shrinking the coordinate disc, gives an actual framed ball at
+$C$. Choose $h$ and the radius so that both exponential series
+converge integrally and $C(z)-C$ lies in $2^N\mathcal R$ on a
+strict enlargement as well. The old real group has only its
+identity and conjugation, so this is the full matrix estimate.
+
+Take the product over the finitely many final old places in
+question, with the respective strict enlargements. The factors
+carry their original multipliers. At a common framed point all
+prescribed finite matrix readings agree. A chosen partition of
+the roots there into disjoint clusters gives coprime factors of
+the characteristic polynomial over a splitting field. After
+shrinking, analytic Hensel factorization continues those factors
+on the enlargement, grouping conjugate clusters whenever descent
+is required. A repeated root may be retained in a single factor.
+At a switched place the two endpoint readings are those of the
+actual Frobenii on the ball of Lemma~\ref{nd3:unramified}.
+An auxiliary comparison prime used only to build the based
+polynomial contributes no old factor.
+\end{proof}

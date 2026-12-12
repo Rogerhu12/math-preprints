@@ -1,0 +1,256 @@
+\section{Endomorphisms and exhaustive cases}
+\label{sec:classification}
+
+The two exceptional Galois types in the theorem of
+Boxer--Calegari--Gee--Pilloni can be recognized directly from the
+geometric endomorphism algebra and its fixed subalgebra. This
+section proves the resulting partition, separates the
+endomorphism field from the real multiplication algebra, and
+classifies the quadratic fields ramified only at two. The
+classification applies before any choice of a principal
+polarization or of an equation for a curve.
+
+Write $D=\End_{\Qbar}(A)\otimes_\Z\Q$ and
+$D_0=\End_\Q(A)\otimes_\Z\Q$.
+
+\begin{lemma}\label{lem:endomorphism-field}
+The Galois action on $\End_{\Qbar}(A)$ has finite image,
+and the fixed subalgebra of $D$ is $D_0$.
+If $D_0=\Q$ and $D$ is either a quadratic field or $\Q\times\Q$,
+the smallest field $K$ defining all geometric endomorphisms is
+quadratic over $\Q$. Its nontrivial automorphism exchanges the
+two unital $\Q$-algebra maps $D\to\Qbar$ by precomposition.
+\end{lemma}
+
+\begin{proof}
+Choose a complex embedding. An endomorphism acts on the integral
+lattice $H_1(A(\mathbb C),\Z)$, and this action is faithful:
+the lift to the universal complex vector space is complex linear
+and determined by its values on the lattice, whose real span is
+the whole vector space. Hence the endomorphism group embeds in
+a finite-rank free abelian group and is itself finitely generated.
+Each of finitely many generators is a morphism given by
+finitely many algebraic coefficients, so is defined over a finite
+extension. A common finite Galois extension defines all of them.
+This proves finite image.
+
+Every invariant integral endomorphism descends to $\Q$ by
+\cite[Theorem~4.3.5(i)]{Poonen17}, applied to this finite Galois
+extension and to the invariant morphism. If $x\in D$ is
+invariant, choose a positive integer $m$ with $mx$ integral.
+Then $mx$ descends and $x\in D_0$. The reverse inclusion is
+immediate. For either of the algebras in the last assertion,
+$\operatorname{Aut}_{\Q}(D)$ has order two. Its nonidentity
+element is quadratic conjugation in the field case and the
+transposition of the two factors in the split case. In the first
+case it interchanges the two field embeddings. In the second,
+a unital map to a field sends the complementary idempotents
+$(1,0)$ and $(0,1)$ to $1$ and $0$ in some order. Thus the two
+maps are the coordinate projections, interchanged by transposition.
+In both cases the fixed algebra is $\Q$. Since $D_0\ne D$, the Galois image is this entire group.
+Its kernel has index two, and its fixed field defines all the
+integral endomorphisms by the same descent argument. If a field $L$ defines every endomorphism, then $G_L$ is
+contained in that kernel. The Galois correspondence implies
+$K\subseteq L$, proving minimality.
+\end{proof}
+
+\begin{proposition}\label{prop:exhaustive-cases}
+Every $A/\Q$ belongs to exactly one of the following classes:
+\begin{enumerate}
+\item $D=\Q$;
+\item $D=\Q\times\Q$ and $D_0=\Q$;
+\item $D=E$ is a real quadratic field and $D_0=\Q$;
+\item none of the preceding three conditions holds.
+\end{enumerate}
+The first class is Galois type $\mathbf A$. The second and third
+classes together are Galois type $\mathbf B[C_2]$. The last
+class is in the scope of \cite[Theorem~10.2.1]{BCGP25}.
+\end{proposition}
+
+The dimension and real scalar extension of the geometric endomorphism
+algebra distinguish type $\mathbf A$ from the two rational algebras
+that can occur in type $\mathbf B$. For each of the latter algebras,
+the fixed subalgebra determines whether Galois interchanges the two
+real factors. This identifies both exceptional types and leaves
+precisely the complement covered by the cited modularity theorem.
+
+\begin{proof}
+The four conditions are a partition by their definitions: the
+first three are pairwise disjoint because their algebras are
+pairwise nonisomorphic, and the fourth is their complement.
+If $D=\Q$, the integral endomorphism ring equals $\Z$.
+Indeed its additive group is free of finite rank and the ring
+contains $1$. Thus each
+of its elements is integral over $\Z$, by the characteristic
+polynomial of its action on that finite-rank abelian group.
+The only rational algebraic integers are integers.
+The converse is obtained by tensoring with $\Q$.
+By \cite[\S4.1, case A, and \S4.2]{FKRS12}, type
+$\mathbf A$ means that the full geometric endomorphism algebra tensored
+with $\mathbb R$ is $\mathbb R$. This is equivalent to $D=\Q$,
+since scalar extension preserves its dimension.
+
+For type $\mathbf B$, the same classification has
+$D\otimes_\Q\mathbb R\simeq\mathbb R\times\mathbb R$.
+Thus $D$ is a two-dimensional commutative reduced $\Q$-algebra.
+If it is a field, it is quadratic, and its two real embeddings show
+that it is real quadratic. If it is not a field, choose a nonzero
+nonunit $x$. Since every nonzero rational scalar is a unit,
+$1,x$ form a basis of $D$. Write $x^2=ax+b$ with $a,b\in\Q$.
+If $b\ne0$ then $(x-a)/b$ is an inverse of $x$, so $b=0$.
+Reducedness and $x\ne0$ give $a\ne0$. Thus $e=x/a$ and $1-e$
+are nonzero complementary idempotents. They form a basis, and
+$(u,v)\mapsto ue+v(1-e)$ identifies $\Q\times\Q$ with $D$.
+
+The designation $\mathbf B[C_2]$ means that the Galois action on
+this entire algebra is the nontrivial action interchanging the two
+real factors; see \cite[\S4.2 and Theorem~4.3]{FKRS12}.
+Its rational fixed algebra has dimension one and equals $\Q$.
+Conversely, in either of these two algebras, $D_0=\Q$ forces a
+nontrivial action by Lemma~\ref{lem:endomorphism-field}, and
+this action interchanges the two real factors. This proves both
+directions of the asserted description of $\mathbf B[C_2]$.
+The hypotheses of this classification are only that $A$ is an
+abelian surface over a number field, which holds here.
+Thus the complement has neither of the
+two excluded types. The cited theorem applies to an arbitrary
+abelian surface over $\Q$ with that type condition.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-simplicity}
+In the third class of Proposition~\ref{prop:exhaustive-cases}
+the surface is geometrically simple. The two-dimensional
+Galois pieces over its endomorphism field arise from the two
+coefficient embeddings of the real quadratic algebra.
+\end{lemma}
+
+\begin{proof}
+Suppose that an elliptic curve $j:C\hookrightarrow A_{\Qbar}$
+were an abelian subvariety. For a polarization $\lambda$ of
+$A$, the restriction $j^\vee\lambda j$ is a polarization of
+$C$, hence an isogeny. In the isogeny category define
+\[
+ e=j(j^\vee\lambda j)^{-1}j^\vee\lambda\in D.
+\]
+Direct multiplication gives $e^2=e$, and restriction to $C$
+is its identity, so $e\ne0$. Its image has dimension one,
+so $e\ne1$. A field has no such idempotent, contradicting
+$D=E$.
+
+Over the endomorphism field all of $E$ acts on $V_\ell(A)$
+and commutes with $G_K$. After extending coefficients to
+$\overline{\Q}_\ell$, its two embeddings give orthogonal
+idempotents and two summands. Each has dimension two: on
+the rational Betti homology the faithful field action makes
+the four-dimensional rational space a two-dimensional
+$E$-vector space; comparison with the Tate module preserves
+this rank. The nontrivial element of $\Gal(K/\Q)$ exchanges
+the two embeddings by Lemma~\ref{lem:endomorphism-field},
+so it exchanges the two summands. These are coefficient
+summands of the simple surface.
+\end{proof}
+
+\begin{lemma}\label{lem:dyadic-fields}
+If a nontrivial quadratic field $K/\Q$ is unramified at
+every odd prime, then
+\[
+ K=\Q(\sqrt2),\qquad \Q(i),\qquad\text{or}\qquad
+ \Q(\sqrt{-2}).
+\]
+\end{lemma}
+
+\begin{proof}
+Write $K=\Q(\sqrt d)$ with squarefree $d\ne1$.
+The ring of integers has basis $1,(1+\sqrt d)/2$ if
+$d\equiv1\pmod4$, and basis $1,\sqrt d$ otherwise.
+To see the restriction, write an integral element as
+$(u+v\sqrt d)/2$. Its integral trace and norm require
+$u\in\Z$, $v\in\Z$, and $u^2-dv^2\equiv0\pmod4$;
+these conditions allow both $u,v$ odd exactly when
+$d\equiv1\pmod4$, and otherwise force both even.
+For completeness, write an integral element as $a+b\sqrt d$
+with $a,b\in\Q$. Its trace gives $2a=u\in\Z$ and its norm
+gives $d(2b)^2=u^2-4n\in\Z$. If $2b=r/s$ is in lowest
+terms, then $s^2\mid d$. Squarefreeness forces $s=1$, so
+$2b=v\in\Z$ as used above. Computing the determinant of the trace pairing in
+these bases gives field discriminant $d$ or $4d$ respectively.
+A prime ramifies exactly when it divides this discriminant
+\cite[Theorem~3.35]{MilneANT}. Thus no odd prime divides $d$.
+Squarefreeness leaves $d\in\{-1,1,-2,2\}$, and $d=1$ is
+excluded. The remaining values give the asserted fields.
+\end{proof}
+
+\begin{lemma}\label{lem:reduction-cases}
+Let $A$ be an abelian surface over a finite extension of $\mathbb Q_p$.
+After a finite extension it has semistable reduction. Write its geometric
+connected special fibre as an extension of an abelian variety $B$ by a
+torus of dimension $t$, and put
+$f=\dim_{\mathbb F_p} B[p](\overline{\mathbb F}_p)$.
+Then the complete list of possible pairs of integers is
+\[
+ (t,f)\in\{(0,0),(0,1),(0,2),(1,0),(1,1),(2,0)\}.
+\]
+This is an exhaustive list of numerical alternatives; no assertion
+about simultaneous realization with other prescribed local data is made.
+\end{lemma}
+\begin{proof}
+The valuation ring is noetherian, regular, connected and of dimension
+one. The generic fibre is an abelian variety. The semistable reduction
+theorem \cite[Expos\'e IX, Th\'eor\`eme~3.6]{SGA7I} therefore applies
+and supplies a finite extension. Its connected geometric special fibre
+is semiabelian, by the definition in \cite[Expos\'e IX, 3.4]{SGA7I}.
+It has dimension two, since the N\'eron model is smooth with the same
+relative dimension as its generic fibre. Hence $0\le t\le2$ and
+$\dim B=2-t$.
+
+For completeness let $B$ be any abelian variety of dimension $g$ over
+an algebraically closed field $k$ of characteristic $p$. The relative
+Frobenius $F:B\to B^{(p)}$ is finite of degree $p^g$. Indeed its map
+on completed local coordinates is the inclusion
+$k[[x_1^p,\ldots,x_g^p]]\subset k[[x_1,\ldots,x_g]]$, with basis
+$\prod_i x_i^{a_i}$, $0\le a_i<p$. Multiplication by $p$ has zero
+differential. On a smooth variety over a perfect field, a function
+with zero differential is locally a $p$th power: this follows in
+\'etale coordinates from the same monomial basis. Thus $[p]$ factors
+uniquely through $F$, as $[p]=V F$. The resulting homomorphism
+$V:B^{(p)}\to B$ is an isogeny. Theorem~8.2 of \cite{MilneAV}
+gives $\deg[p]=p^{2g}$, so $\deg V=p^g$. Frobenius is a bijection
+on geometric points; it therefore identifies $B[p](k)$ with
+$\ker V(k)$. A finite scheme of length $p^g$ has at most $p^g$
+geometric points. Since $B[p](k)$ is a finite group killed by $p$,
+it is an $\mathbb F_p$-vector space, and its dimension is between
+zero and $g$. Applying this with $g=2-t$ gives
+$0\le f\le2-t$. Enumerating $t=0,1,2$ yields the six pairs.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-toric-rank}
+Let $A$ be a surface with geometric real multiplication by
+a real quadratic field $E$. Over a local field where all its
+endomorphisms are defined and its reduction is semistable,
+its toric rank is either zero or two.
+\end{lemma}
+
+\begin{proof}
+An endomorphism extends uniquely to the N\'eron model and
+acts on the torus in the identity component of its special
+fiber. The extension follows from the N\'eron mapping
+property, applied to the smooth model, and preservation of
+the torus follows because the image of a connected affine
+algebraic group in an abelian variety is trivial. Consequently
+$E$ acts, with the identity acting as the identity, on the
+rational character space $X^*(T)\otimes\Q$ of a nonzero
+torus $T$. The kernel of this action is an ideal in the
+field $E$ and cannot contain $1$, hence is zero. The
+character space is therefore an $E$-vector space. Its
+$\Q$-dimension is an even positive integer, while the
+toric rank is at most $\dim A=2$. It must be two.
+If the torus is zero the rank is zero. In particular, a semistable
+reduction of a surface in this class cannot have toric rank one.
+\end{proof}
+
+The field in Lemma~\ref{lem:dyadic-fields} is the field
+defining the endomorphisms. The real quadratic algebra $E$ in
+Lemma~\ref{lem:rm-simplicity} is the algebra on which Galois acts.
+These are different roles; when $K$ is real the two fields may be
+isomorphic. Only the endomorphism definition field $K$ can be
+imaginary in this real multiplication case.

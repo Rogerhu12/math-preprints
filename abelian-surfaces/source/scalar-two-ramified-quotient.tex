@@ -1,0 +1,165 @@
+\subsection{Detecting a terminal vector without choosing a unique period}
+\label{sec:asmp-ramified-quotient}
+
+There is another test for the vector in the scalar-two return.
+It uses the coefficient algebra of the unshifted column. It is
+particularly useful when a terminal eigenspace of the local
+Frobenius has dimension two. It allows ramification over the
+weight parameters and does not assume that a local period
+line is unique.
+
+\begin{lemma}\label{lem:asmp-top-radical-test}
+Let $V_0\twoheadrightarrow Q_0$ be a surjection $q_0$ of
+nonzero finite modules over a finite-dimensional local
+commutative $k$-algebra $B_0$ with residue field $k$ and
+maximal ideal $\mathfrak n_0$. Let $h$ be largest with
+$\mathfrak n_0^h V_0\ne0$. Suppose
+$\mathfrak n_0^h Q_0\ne0$. Let the commuting $B_0$-linear
+endomorphisms $\Theta_\tau$ of $V_0$ satisfy
+$q_0\Theta_\tau=bq_0$. If they are semisimple on
+$\mathfrak n_0^hV_0$, then some vector in that subspace
+has simultaneous eigenvalue $b$ and nonzero image. It is
+killed by $\mathfrak n_0$.
+\end{lemma}
+\begin{proof}
+Surjectivity gives
+$q_0(\mathfrak n_0^hV_0)=\mathfrak n_0^hQ_0$.
+The source in this equality is invariant under every partial
+operator and annihilated by $\mathfrak n_0$. Decompose it
+simultaneously after scalar extension. The intertwining kills
+the image of each summand with one wrong eigenvalue. The
+remaining summand must have nonzero image. The joint kernel
+and its image commute with field extension by row reduction,
+so this assertion holds over $k$.
+\end{proof}
+
+Here is a criterion which verifies the equality of the two
+last nonzero orders in this lemma. Put
+$R=k[[X_1,\ldots,X_n]]$, with $\mathfrak m=(X_1,\ldots,X_n)$.
+Use the \emph{joint} parameters centred at the point being
+tested, before passing to the weight-two slice. Let $B$ be a
+finite commutative local $R$-algebra with residue field $k$
+and maximal ideal $\mathfrak n$. In an application it is the
+factor of the completed test algebra through the specified
+character, after a finite residue extension. The corresponding
+idempotents lift because the algebra modulo $\mathfrak m$ is
+Artinian: the polynomial $3T^2-2T^3$ corrects an idempotent
+modulo $\mathfrak m^j$ to one modulo $\mathfrak m^{2j}$, and
+the finite algebra is complete. Two lifts of one idempotent
+coincide since the products of either with the complement of
+the other are idempotents in the Jacobson radical. Hence all
+orthogonality relations and the sum equal to one lift as well.
+
+\begin{proposition}\label{prop:asmp-smooth-coefficient-terminal}
+Suppose $V$ is nonzero finite free over $R$, with a $B$-action,
+and $q:V\twoheadrightarrow Q$ is the $B$-equivariant quotient
+on this factor of Lemma~\ref{lem:asmp-analytic-fourth}, so $Q$
+is finite free over $R$. Assume that after extending to
+$\operatorname{Frac}(R)$ the common fourth projector has
+positive rank on $V$ and kernel $\ker q$ there. Assume
+\[
+                       \dim_k\mathfrak n/\mathfrak n^2\le n.
+\]
+Then $V$ and $Q$ are nonzero free $B$-modules and $q$ has
+a $B$-linear section. Their specializations modulo $\mathfrak m$
+satisfy the order condition of Lemma~\ref{lem:asmp-top-radical-test}
+for $B_0=B/\mathfrak m B$. Consequently that lemma applies as
+soon as the partial operators intertwine with $b$ on the
+quotient and act semisimply on the last nonzero layer.
+\end{proposition}
+
+The tangent-space bound presents the local Hecke algebra as a
+regular ring of the required dimension. Comparing the Koszul
+complexes for the parameter variables and the chosen generators
+shows that the two modules free over the base are also free over
+the Hecke algebra. Lifting a basis then splits the terminal
+quotient.
+
+\begin{proof}
+The positivity of the generic rank gives $Q\ne0$. Since
+$B/\mathfrak mB$ is Artinian local there is some $a\ge1$ with
+$\mathfrak n^a\subset\mathfrak mB$. Select $n$ elements
+$u_1,\ldots,u_n$ generating $\mathfrak n$ by Nakayama's
+lemma, adding zero entries if necessary. Successively expanding
+the coefficients modulo $\mathfrak n$ and using completeness
+gives a surjection
+\[
+               S=k[[U_1,\ldots,U_n]]\longrightarrow B,\qquad
+                                U_i\longmapsto u_i.
+\]
+If $n=0$, this already gives $B=k$. Otherwise a nonzero
+relation of order $e$ would imply for $j>e$
+\[
+ \dim_k B/\mathfrak n^j
+ \le \binom{j+n-1}{n}-\binom{j-e+n-1}{n}=O(j^{n-1}).
+\]
+Indeed multiplication by the relation in $S/(U)^j$ has
+kernel $(U)^{j-e}/(U)^j$, by additivity of initial degree.
+If $V$ has $m$ generators over $B$, its quotient by
+$\mathfrak n^{aj}V$ then has dimension $O(m(aj)^{n-1})$.
+But it maps onto $V/\mathfrak m^j V$, of dimension
+$\operatorname{rank}_R(V)\binom{j+n-1}{n}$, a contradiction.
+Thus $S=B$.
+
+For clarity the passage from $R$-freeness to $B$-freeness can
+be made on two finite complexes. Take $N=V$ or $Q$, and write
+$K(U)$ and $K(X)$ for the Koszul complexes over $B$ on the two
+lists, using the images of the $X_i$. Consider
+\[
+                  K(X)\otimes_B K(U)\otimes_B N .
+\]
+Computing first with $X$ gives only degree zero in this direction:
+$N$ is $R$-free, so each successive variable is injective
+on the quotient by its predecessors. This proves exactness
+in positive degrees by induction, adjoining each variable
+by the cone of multiplication. The total homology therefore
+vanishes in degrees greater than $n$. In the other order let
+$j$ be greatest with $H_j(K(U)\otimes_B N)\ne0$. Every $U_i$
+kills these homology groups, because exterior multiplication
+by its basis vector is a homotopy for multiplication by $U_i$.
+Hence the $X$ differentials on this homology are zero. In the
+resulting homological spectral sequence the term at $(n,j)$
+on the second page is nonzero. No subsequent differential
+can enter it, by the bound on the first index, or leave it,
+since a differential of length $r\ge2$ increases the second
+index by $r-1$. The two filtrations are finite, so the total
+homology in degree $n+j$ is nonzero. This forces $j=0$.
+
+Finally take a free presentation $B^l\to N$ by lifts of a
+basis modulo $\mathfrak n$, with kernel $P$. The exact sequence
+on tensoring the Koszul complex with these modules gives an
+injection $P/\mathfrak nP\to k^l$ since the first homology
+for $N$ vanishes. The image is the kernel of the isomorphism
+$k^l\to N/\mathfrak nN$. Thus $P=0$ by Nakayama's lemma,
+as $B$ is Noetherian. This proves freeness for both modules.
+Lift a basis of $Q$ to get the section. Modulo $\mathfrak m$,
+each nonzero free module has the last nonvanishing radical
+order of the algebra itself.
+\end{proof}
+
+For example, in a tensor comparison on this factor with
+$V=(\bigotimes_\tau W_\tau)\otimes_B M$ as in
+Proposition~\ref{prop:asmp-coefficient-split-fourth}, the
+hypothesis on generic rank requires no terminal maps. After
+inverting the weight differences, suppose each fourth summand
+has rank one at every maximal ideal of the resulting finite
+algebra over the fraction field. On each local factor the
+tensor projector then has image one copy of the multiplicity
+module and the entire tensor has $4^d$ copies. Thus the generic
+rank of the image is $\operatorname{rank}_R(V)/4^d$.
+In the field fibre the last radical layer of $V_0$ is the
+tensor of the residue factors with the corresponding layer
+of $M_0$, because the $W_\tau$ are free. Semisimplicity on
+the residue factors suffices for the last layer. The partial
+operators may have nilpotent parts elsewhere in this fibre.
+
+The tangent inequality in the proposition is an absolute
+one at the chosen joint point. It is a finite linear test:
+in a local presentation by power series in $s$ variables,
+the linear parts of the relations must span a space of
+dimension at least $s-n$. Indeed these are precisely the
+relations among the variables modulo the square of the
+maximal ideal, since only constant multipliers affect a
+linear term. A ramified parameter such as $X_1=U_1^e$ for
+$e>1$ is allowed. A dimension count on the reduced weight-two
+locus alone supplies no such inequality.

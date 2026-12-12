@@ -1,0 +1,91 @@
+\subsection{Multiplicity of the last local row at the original toric point}
+\label{torc:fibre-section}
+
+\begin{lemma}\label{torc:last-row-fibre}
+Let \(K/\mathbf Q_2\) be a finite extension over which the original
+polarized surface is split semistable of toric rank \(r\in\{1,2\}\)
+with constant period lattice. Put \(V=H^1_{\mathrm{\acute et}}
+(A_{\overline K},E)\) for a sufficiently large finite coefficient
+field \(E/\mathbf Q_2\). In the cohomological normalization of
+Proposition~\ref{prop:asmp-toric-one-reading}, the space of
+\(G_K\)-equivariant rows \(V\to E(-1)\) has dimension exactly \(r\).
+The same dimension holds for morphisms of the associated
+\((\varphi,\Gamma_K)\)-modules to the module of \(E(-1)\).
+Every nonzero such row is surjective, and its map on each
+labelled degree-one Hodge graded piece is surjective.
+Consequently the projective choices of the last row with this
+specified character at the field point form one point in rank one
+and a projective line in rank two.
+\end{lemma}
+
+The polarization turns the last-row problem into the calculation
+of invariant vectors. The toric filtration gives their dimension
+and the evaluation at each label then determines the space of
+projective choices.
+
+\begin{proof}
+The rational polarization gives a perfect alternating pairing
+\(V\otimes V\to E(-1)\). Thus pairing with an invariant vector
+identifies \(V^{G_K}\) with \(\operatorname{Hom}_{G_K}(V,E(-1))\).
+In rank one Proposition~\ref{prop:asmp-toric-one-reading} gives a
+filtration
+\[
+   0\subset L\subset L^\perp\subset V,\qquad
+   L=E,\quad L^\perp/L=H^1_{\mathrm{\acute et}}
+       (C_{\overline K},E),\quad V/L^\perp=E(-1)
+\]
+with \(C/K\) the good elliptic quotient. The cyclotomic character
+on \(G_K\) has infinite image, so the last quotient has no
+invariants. The elliptic constituent is crystalline. Its two
+linear Frobenius roots have complex absolute value
+\(\sqrt{\#k_K}>1\), so it has no invariant vector either:
+an injection of the trivial representation would give a nonzero
+Frobenius-fixed period by crystalline comparison.
+Left exactness of invariants yields \(V^{G_K}=L\).
+In rank two the split Raynaud sequences in the proof of
+Lemma~\ref{dto:old} give a trivial Lagrangian \(L=E^2\) and
+\(V/L=E(-1)^2\). The same cyclotomic argument gives \(V^{G_K}=L\).
+
+A nonzero row to a one-dimensional representation is onto.
+For the comparison of morphisms use
+\cite[Theorem~A, \S II.2.6, and Theorem~C(2)]{csBer} as in
+Proposition~\ref{cs:membership}: the source and target are
+semistable over \(K\), with their original filtered modules
+and the coefficient action. The given Galois rows remain
+linearly independent after this comparison, since their
+underlying period maps become the original maps after
+extension to the semistable period ring. Conversely an
+equivariant Robba row is a filtered Frobenius and monodromy
+row by the equivalence. Forget its filtration and restrict
+it to a single residue factor. This determines the row on
+all factors by invertibility of Frobenius and is an eigenrow
+for the linear return of eigenvalue \(\#k_K\). The filtration
+by the toric, abelian and period constituents above gives
+that eigenvalue with algebraic multiplicity exactly \(r\).
+This follows on applying semistable periods to the filtration:
+the functor is left exact and becomes exact here by the dimension
+equalities for the three semistable graded objects and the
+semistable total space. Thus the space of such rows has
+dimension at most \(r\), giving equality and showing that
+every row arises from the Galois representation.
+
+For a nonzero row, tensor the representation map with the
+de Rham period field and take its de Rham realization.
+It is surjective by dimension, since the kernel is semistable.
+For clarity, a subrepresentation and quotient of a semistable
+representation are semistable: left exactness and the dimension
+upper bound on the two period spaces force equality in both
+when the total dimension is attained. The labelled Hodge--Tate
+graded maps are also exact by the same argument, applied to
+the direct sum of the twisted Hodge--Tate period spaces.
+The target has its only graded piece in degree one, so this
+gives the asserted surjectivity at each label. Projectivizing the \(r\)-dimensional row space gives the stated
+parameter spaces.
+\end{proof}
+
+For an ordered family with unramified first parameter of return
+one and fourth parameter exactly \(E(-1)\), this calculates the
+fourth morphism space at the original point, including the
+surjectivity of its nonzero elements. Extending a field-point
+row to an arrow on a given unreduced Hecke algebra requires
+control of the relative morphism space on that algebra.

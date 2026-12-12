@@ -1,0 +1,612 @@
+\begin{proposition}[A strong ordinary scalar-two source gives positive Betti ordinary rank]
+\label{prop:native-ordinary-betti-entry}
+Let $F$ be totally real. Suppose that a cuspidal parallel holomorphic
+scalar-two representation $\pi_0$ of $\operatorname{GSp}_4(\mathbf A_F)$
+with center $|\cdot|^2$ realizes the spin system of an abelian surface
+$D/F$ at the specified good Hecke operators and at every $v\mid3$.
+Use geometric Frobenius and $\operatorname{HT}(\epsilon_3)=-1$.
+Suppose that $H^1(D_{\overline F},\mathbf F_3)$ is absolutely
+irreducible, $D$ has good ordinary reduction at $v\mid3$, and its
+four Frobenius roots there are distinct. Retain a tame level $K^3$
+at which $\pi_0$ has a nonzero vector. Then the good residual block
+contains a fully ordinary cuspidal Betti class of regular
+cohomological weight at the same tame level, with underlying
+local representations spherical at every place above three,
+in the original smooth center $|\cdot|^2$. In particular the
+rank in Proposition~\ref{prop:native-full-torsion-control} is positive
+when the hypotheses of that proposition hold at this level and
+on the prime-to-three compact character of the class.
+\end{proposition}
+
+The unit Siegel translation selects one crystalline Frobenius
+line at each place above three. After removing this line and its
+symplectic partner, the trace on the remaining two-dimensional
+crystalline module detects the second unit root. Continuity of
+that trace on regular hyperspecial specializations supplies the
+two unit translations required for an ordinary Betti class.
+
+\begin{proof}
+Write $q_v=3^{f_v}$ and let $\varpi_v$ be a uniformizer of $F_v$.
+The strong local identity at three gives the unramified parameter
+with these four roots. Purity gives equal complex absolute values,
+so no ratio is $q_v^{\pm1}$. Thus by \cite[Proposition~2.4.6 and
+Definition~2.4.11]{BCGP21} this parameter has the general
+unramified principal series, which is spherical. Fix an unrefined
+holomorphic cusp vector $f_0$ with hyperspecial vector at every $v\mid3$.
+
+First consider how to keep the spherical representations when raising
+the weight. Work at Siegel parahoric level above three for the
+correspondences, and pull $f_0$ to that level. Choose a unit Frobenius
+root $\alpha_{v,0}$ at each $v$. In the adelic norm frames the
+simultaneous projection of the pulled-back vector to these roots
+for the double-coset sums in the fixed smooth center is nonzero.
+If an integral differential frame contributes a unit in the
+comparison below, cut out the corresponding actual eigenvalue of
+that operator on the vector. Only the unit valuation is needed.
+Indeed, work in
+normalized unramified induction with the Borel for which the
+translation contracts its unipotent radical. Evaluation at $1$ sends
+the spherical vector to $1$. The right cosets in the translation
+are $ut$ with $u$ in the positive unipotent: the three translated
+Siegel radical coordinates range over the residue field, the Levi
+coordinates have index one. On evaluating the sum in normalized induction one obtains
+$q_v^3\delta_B(t)^{1/2}\chi(t)=q_v^{3/2}\chi(t)$ times evaluation
+at $1$. This applies at the Siegel parahoric by its opposite
+Iwahori decomposition and the same three radical coordinates.
+Replacing the inducing character by a Weyl conjugate gives each of
+the four roots in \cite[(2.4.8), Proposition~2.4.12 and its proof]
+{ASMPBCGP21}. Irreducibility identifies the resulting spherical lines.
+Taking the tensor product of the evaluation maps proves the
+simultaneous assertion. Conjugating the Borel exchanges the upper
+and lower Siegel conventions.
+
+Use \cite[Propositions~2.11 and 4.6, Corollary~4.9 and Lemma~4.12]{NativeOrdMT15}. Their construction
+at a ramified prime uses the ordinary locus and the auxiliary Siegel
+model as specified in their \S\S2.4--2.6. Here the genus is two,
+so their K\"ocher condition $2[F:\mathbf Q]>1$ holds. Fix a positive Igusa depth $h\ge1$ in
+\cite[\S\S2.5.1, 2.5.3, 3.3]{NativeOrdMT15}.
+On the ordinary tube use the multiplicative subgroup
+as Siegel level and use its canonical continuation
+on the indicated strict neighbourhood, shrinking
+the radius for this fixed depth. The Igusa datum
+trivializes the quotient by this subgroup. In the
+polarized chart this is equivalent by perfect duality
+to a frame of the multiplicative subgroup with its
+dual coefficient lattice. The frame can therefore
+be transported through an isogeny whose kernel is
+disjoint from that subgroup. On the ordinary locus
+its restriction is an isomorphism onto the target
+multiplicative subgroup, by injectivity and equality
+of orders. The continuation is the finite-level
+correspondence of their Proposition~4.4(i).
+
+Here is its degree in the $v$ direction. Trivialize
+the trace dual lattice by a local generator of the
+inverse different. The polarization pairs the two
+rank-two summands perfectly over $\mathcal O_v$.
+On the $v$-torsion use the resulting alternating
+pairing with values in the rank-one coefficient
+line modulo $\varpi_v$. Equivalently identify this
+torsion with the lattice modulo $\varpi_v$ by
+multiplying representatives in $\varpi_v^{-1}$
+times the lattice by $\varpi_v$. This also works
+when the restriction of the ordinary three-Weil
+pairing to the $v$-torsion is degenerate. The
+multiplicative plane is isotropic by polarization
+duality between the connected and \'etale parts,
+and has half the dimension. Choose a complementary
+Lagrangian by lifting a dual basis and subtracting
+half its alternating pairing matrix. The polarized
+kernels in \S\S2.5.1 and 2.5.3 of that reference have rank two
+over the residue field and are isotropic: the
+integrality condition for the new lattice with the
+polarization rescaled by $\varpi_v$ is exactly that
+the pairing of lifts of the plane vanishes modulo
+$\varpi_v$. The order then gives self-duality.
+Disjointness from the marked level is equivalent to
+disjointness from the multiplicative plane since
+$h\ge1$. Such a kernel is a graph from the chosen
+complement to that plane, and isotropy says its
+matrix is symmetric. There are $q_v^3$ graphs.
+The transported frame is determined by the graph.
+Changing the source frame changes the target frame
+equivariantly, so passage to the unframed Siegel
+level on frame invariants adds no degree. In
+particular the ordinary trace on this pullback
+has exactly the parahoric branches counted above.
+The original hyperspecial vector is used by pullback
+to this marked correspondence.
+
+Use the ordinary minuscule correspondence for the ideal $v$, as
+in their Proposition~4.4(i) and \S4.2, with the fixed normalization
+\[
+ U_v=q_v^{-3}\operatorname{Tr}_{\pi_1}\circ\iota^*\circ\pi_2^*,
+\]
+where $\iota$ is its universal isogeny. Multiplying the raw trace by
+this fixed scalar preserves both complete continuity of the controller
+and the specialization diagram. Its classical normalization can be checked at a cusp.
+At a Tate cusp the ordinary \'etale quotient is the identity on the
+torus, so the pullback of its invariant differential frame contributes
+one at every scalar weight $k$. Its branches are indexed by
+$B\in\operatorname{Sym}_2(\mathcal O_v/\varpi_v)$. The coefficient
+of a Fourier index $T$ on a branch has additive factor
+$\psi_v(\operatorname{tr}(TB)/\varpi_v)$ and new index $T/\varpi_v$,
+in the source and target dual cusp lattices. The different is
+included in their trace duality. The pairing on symmetric matrices
+is perfect since $2$ is a three-adic unit. Character orthogonality
+therefore makes the normalized trace send $a(T)$ to $a(vT)$ in
+the transported component. In the balanced scalar slash action,
+the same branch $\left(\begin{smallmatrix}1&B\\0&\varpi_v
+\end{smallmatrix}\right)$ has differential factor $q_v^{-k}$.
+Indeed, in algebraic uniformizer frames the similitude and
+$\det(CZ+D)$ contribute $N_{F_v/\mathbf Q_3}(\varpi_v)^{-k}$;
+using an ideal-norm frame writes its absolute-value factor as
+$q_v^{-k}$. Their ratio $(N_{F_v/\mathbf Q_3}(\varpi_v)/q_v)^{-k}$
+is a three-adic unit. In adelic absolute-value frames $U_v$ is
+$q_v^{k-3}$ times the balanced double-coset sum at weight $k$.
+Keeping different compatible integral frames in this comparison
+leaves the valuation unchanged, which is all that is needed for
+the present unit-root test. On an
+unramified unitary principal series with spin parameters $z_i$ the
+latter sum has eigenvalues $q_v^{3/2}z_i$ by the preceding
+evaluation, or by the normalized Jacquet calculation of
+\cite[Propositions~2.4.3--2.4.4 and 2.4.12]{BCGP21}.
+Consequently the eigenvalues are $q_v^{k-3/2}z_i$, the motivic
+spin roots with paired product $q_v^{2k-3}$. At $k=2$ this is
+exactly the fixed-center calculation above. The same inclusion
+of eigenvalues in the four-element multiset holds on a spherical
+subquotient, by exactness of Jacquet modules. There is no varying
+power of $q_v$ introduced as an analytic function of the weight:
+the normalization just computed is at each classical specialization
+of the single geometric operator.
+
+The individual $U_v$ commute since the kernels at
+distinct primes have independent primary parts.
+For compactness take specifically the geometric
+correspondence of the ideal $(3)$, with the
+normalization from the preceding traces. In
+\cite[Proposition~4.4(ii), Lemma~4.8 and
+Corollary~4.9]{NativeOrdMT15} its second projection
+gives the change of radius from $r$ to $r^3$.
+Composition with the completely continuous restriction
+of their Proposition~4.7 proves complete continuity.
+For an individual $v$ only boundedness on the same
+neighbourhood from Proposition~4.4(i) and the
+finite trace is required.
+
+Explicitly the controller is, up to the unit
+translations in the level and coefficient frames,
+\[
+                     \prod_{v\mid3} U_v^{e(F_v/\mathbf Q_3)} .
+\]
+Indeed the transverse branches for $\varpi_v^a$
+are graphs with symmetric matrix over
+$\mathcal O_v/\varpi_v^a$: the same lattice
+calculation applies with $\varpi_v$ replaced by
+$\varpi_v^a$, since projection onto the complement
+is an isomorphism modulo $\varpi_v$ and hence over
+this local ring. In the translation double coset
+the graph coordinates of a composite of $a$
+one-step branches are $B_0+\varpi_vB_1+\cdots+
+\varpi_v^{a-1}B_{a-1}$ by multiplication of the
+upper triangular representatives. Every coordinate
+occurs exactly once, and the normalized trace
+factor is $q_v^{-3a}$. Taking $a=e(F_v/\mathbf Q_3)$
+leaves the unit $3/\varpi_v^a$ in the frames.
+All polarization components are kept. This
+specifies which operator is meant even when the
+prime ideal product without powers differs from
+$(3)$. Every one-step operator preserves the
+finite slope summand of this controller, by
+commutation, so no choice of a ramification-index
+root of an eigenvalue occurs.
+
+Here are the details of the classical specialization argument used.
+Mok--Tan's lift $E$ of a power of the Hasse invariant is taken at
+prime-to-three level on the minimal compactification. Its pullback
+can be multiplied by $f_0$ before any three-stabilization. In the
+full restriction of scalars realization use Mok--Tan, Remark~4.5:
+the finite positive-unit quotient acts on the Hilbert--Siegel data.
+Take the product of its translates, together with those of any
+fixed finite tame deck group, to get an invariant classical lift
+of a power of the same Hasse section. Where necessary replace the
+initial exponent $k_0$ by a multiple and shrink the weight disk
+for the logarithm; applying the analytic construction with the
+original lift on each translated component, then multiplying,
+retains convergence. The norm in this construction has parallel
+weight, and its compact central action after the norm twist is
+trivial. Work on the invariant components with the fixed central
+character (over the characteristic-zero coefficient field).
+
+The finite slope projector here can be constructed before
+separating the Hecke characters. Work on a small closed weight
+disk about zero with algebra $R$. Use the overconvergent module
+at the fixed radius sufficiently close to one as above. It has
+the orthogonal basis of \cite[Lemma~4.12]{NativeOrdMT15}.
+After scaling the basis vectors by coefficient-field scalars
+so their norms lie between $|3|$ and one, this identifies it
+topologically with a completed free module. Thus it has
+property (Pr) of K.~Buzzard, \emph{Eigenvarieties}, \S2.
+Taking the invariant finite component or character
+projectors preserves this direct summand property.
+The compact controller $U$ has entire characteristic series
+$P(T)=\det(1-TU)$. At weight zero the eigenvalue selected above
+is nonzero. Choose a radius strictly greater than the norm of
+its reciprocal such that one term of $P(0,T)$ strictly dominates
+on the circle of this radius. On a bounded interval of radii
+only finitely many terms can compete with the constant term,
+so the radius can be taken to be $|\eta|$ after finite
+extension. The strict dominance persists in the Gauss norm
+on shrinking the weight disk, by uniform decay of the tail and
+continuity of the finite list of remaining coefficients.
+
+Here are details of the required relatively prime factorization.
+In $Z=T/\eta$, divide by the dominant coefficient, a unit in
+$R$. The result is $Z^h+H$ with $\|H\|<1$ on the unit disk.
+Division by this series with polynomial remainder of degree
+less than $h$ is invertible as a map from the pair consisting
+of quotient and remainder to the dividend. Indeed for $Z^h$
+the inverse separates low and high coefficients with norm one,
+and the perturbation has norm less than one. Dividing $Z^h$
+itself gives quotient within distance less than one of $1$ and
+a remainder $D$ of norm less than one. Hence $Z^h-D$ is the
+required polynomial up to scaling. Its constant coefficient
+is a unit in $R$ since $P(0)=1$ as a series in $T$ and the
+quotient is a unit. Normalize the polynomial in $T$ to have
+constant term one and call it $Q$. It has invertible leading
+coefficient. On each larger closed disk division by $Z^h-D$
+still works, since the relative perturbation norm only decreases.
+The remainders agree by uniqueness and vanish on the first disk.
+Thus $P=QS$ with $S$ entire and invertible on the first disk.
+Reducing its local inverse modulo $Q$ gives a polynomial $B$
+for which $1-BS$ is divisible by $Q$ on that disk, hence also
+in entire series by the same division argument.
+
+Buzzard, loc.\ cit., Theorem~3.3 now gives a finite projective
+summand killed by $Q^*(U)$, with this reversed polynomial in
+$U$ invertible on the complement. Its projector is in the
+operator-norm closure of $R[U]$. These properties persist at
+specialization, so the chosen nonzero primary projection of
+$f_0$ survives. All the commuting operators preserve the
+summand. Their commutative image algebra is finite over $R$,
+being an $R$-submodule of its finite endomorphism module over
+the Noetherian disk algebra. In particular finitely many
+operators suffice. On the central fiber split off the primary
+factor of the chosen good Hecke and individual $U_v$ values.
+For instance a linear combination separating its character
+from the finitely many other geometric characters exists over
+a finite extension by avoiding finitely many hyperplanes.
+The two factors of its characteristic polynomial on that fiber
+are coprime, so the polynomial Bezout identity gives an
+idempotent $e_0$ acting as one on the desired primary part
+and zero on the others.
+
+Lift the polynomial expression for $e_0$ to an operator $b$
+on the summand. In a finite free ambient module for this
+summand the entries of $b^2-b$ vanish at zero, so their norms
+become less than one after shrinking. Iterate $b\mapsto
+3b^2-2b^3$. The new error is the old squared error times
+$4(b^2-b)-3$. Each correction is $(1-2b)(b^2-b)$, so the
+iterates remain bounded by the larger of one and the initial
+norm and converge to an idempotent. Compose this limit with
+the finite slope projector to obtain $e$. Thus $e$ specializes
+to a limit of polynomials in the actual commuting operators.
+The value $e(0)f_0$ is nonzero by the evaluation just proved.
+Mok--Tan, Proposition~4.6, equation (4.2.1), identifies the specialization
+with $e(t)(E^t f_0)$ in classical weight $2+n$, where
+$n=2k_0t$ and $t$ is a positive integer sufficiently close to zero
+three-adically. The specialized vectors are nonzero for $t$
+sufficiently close to zero since a nonvanishing coefficient
+at zero remains nonvanishing by continuity. Each belongs to the span of the spherical
+constituents: $E^tf_0$ is a classical cuspidal hyperspecial vector,
+and its finite-dimensional classical old space is stable under the
+correspondences and closed under the projector defining $e(t)$.
+Use a neat tame sublevel if necessary; for a prescribed normal
+finite tame covering the product of the translates of a Hasse
+lift is invariant and lifts a power of the same Hasse invariant.
+Taking the pullback of the hyperspecial vector then gives the
+same argument in its actual tame invariants. Alternatively the
+finite tame projector acts throughout the finite slope chart
+when it is a supplied correspondence. This argument makes no
+claim of nonvanishing for an arbitrary additional selector.
+
+Choose successive large positive multiples tending to zero
+three-adically, and a simultaneous Hecke character of the nonzero
+classical cyclic span at each weight. The image algebra on the projected
+summand is finite over a disk. Every point of its central fiber
+occurs on the central module, since the module is finite and
+faithful over the image algebra and hence has nonzero fiber at
+each maximal ideal by Nakayama's lemma. Thus the reduced fiber
+has just the chosen point.
+Its points above rational weights have residue degrees bounded by
+the number of module generators of that finite algebra. All
+extensions of bounded degree of a fixed finite extension of
+$\mathbf Q_3$ in a fixed algebraic closure lie in one finite
+extension $E$. Indeed Milne, \emph{Algebraic Number Theory},
+version 3.08, Proposition~7.64 and Remark~7.65 apply in
+characteristic zero with finite residue field. For each degree
+there are finitely many unramified degrees and then finitely
+many totally ramified extensions. Each has finitely many
+embeddings, so their compositum is finite.
+Compactness of the integral points of
+the finite chart over a closed disk now gives a sequence of
+classical cusp systems tending to the chosen system, simultaneously
+on all its operators, including the controlling translation. The individual commuting $U_v$
+can be included in its finite image. One can also deduce the needed
+local unit property using just their product: in the motivic
+normalization the spherical roots of a regular crystalline endpoint
+have nonnegative slopes, since the Hodge weights are all nonnegative.
+A unit product of chosen roots, or of positive powers of these roots,
+therefore makes each chosen root a unit. The crystalline comparison used below will be applied after
+proving global irreducibility. In either
+formulation write $\alpha_{v,t}$ for the actual crystalline unit
+root, using the motivic rather than a local differential frame.
+It has degree at most four over the field of the local Frobenius
+polynomial. After enlarging the common coefficient field once
+and passing to a subsequence its values converge at every $v$. The old vectors were used to select the points; density of all classical points
+on a ramified eigenvariety is unnecessary here.
+
+The motivic central character at scalar weight $2+n$ is a finite
+character times $|\cdot|^{2-2n}$; this is also \cite[Theorem~4.3(2)]{NativeOrdMok14} with $w(0)=-2$.
+After the indicated norm factor is removed the finite characters
+belong to a fixed ray class group, since the tame level is fixed,
+the representations are spherical above three, and parity is fixed.
+On a finite set of good ideals generating this ray class group,
+the normalized central Hecke values tend to their values at
+$t=0$; the norm factors tend to one since $n$ is divisible by
+arbitrarily high powers of three and by two. Thus their finite
+characters are eventually the original one. Twist each packet
+by $|\nu|^n$ to restore the smooth center $|\cdot|^2$ and write
+$r_t$ for its spin representation. The tame level, sphericity,
+and cuspidality persist. At good primes the twist multiplies a root
+by $q_w^{-n}$, tending to one, so all good spin polynomials tend
+to those of $r_0=H^1(D_{\overline F},\mathbf Q_3)$.
+
+Here it is important to have one ramification set before
+testing irreducibility. Let $S$ contain the places over three,
+the bad places of $D$ and all places where the fixed tame level
+is not hyperspecial, enlarging it by the finite exclusions from
+the good operators. Use the representation of
+\cite[Theorem~3.5]{NativeOrdMok14} in the proof of
+\cite[Theorem~2.7.1]{BCGP21}. Indeed $F$ is totally real, the
+twisted representation is cuspidal, and its scalar weight $2+n$
+with $n\ge1$ gives essentially discrete series at each real place.
+In the notation of \cite[\S3.2]{NativeOrdMok14} the central
+character there is $a\mapsto a^{-w}$ with $w=-2$, and
+$m_1=n+1>m_2=n\ge1$. Thus $w+1$ and $m_1+m_2$ are both odd.
+The first assertion of that Theorem~3.5 gives actual
+unramifiedness outside $S$, since the local factors there are
+spherical. This assertion includes the case of a reducible
+attachment. Semisimplified local compatibility alone would
+not rule out monodromy. The equal weights exceed two and the
+global centre is $|\cdot|^2$, so the same semisimple $r_t$ has
+multiplier $\epsilon_3^{-1}$ by
+\cite[Theorem~2.7.1(1)]{BCGP21}.
+
+The good traces belong to $E$. They determine the trace on
+$G_{F,S}$ and it takes values in $E$, since $E$ is closed and
+every conjugacy class in every finite quotient occurs outside
+$S$ by Milne, \emph{Algebraic Number Theory}, version 3.08,
+Theorem~8.31, applied to the corresponding finite Galois
+extension of $F$. This also applies to geometric Frobenius by
+taking inverse classes.
+
+Here is a uniform field of definition argument. Over the
+algebraic closure the span of the group matrices on a
+semisimple representation is the product of the matrix
+algebras on its distinct simple factors, acting identically
+on repeated copies. To see this, evaluate the group algebra on
+a basis of each distinct simple factor simultaneously, taking
+one copy of that factor for each basis vector. If the image
+were proper, a simple quotient of its cokernel would give a
+nonzero map from this direct sum killing the tuple of basis
+vectors. All maps to a simple factor are combinations of the
+projections onto its copies, since a simple endomorphism is
+scalar by subtracting an eigenvalue. Such a map cannot kill
+that tuple. This proves the span assertion. It also shows
+that equal traces of two semisimple representations imply
+isomorphism, by applying the assertion to their direct sum
+and reading the trace on a diagonal matrix unit of each factor.
+
+For $r_t$ the trace form on this product is perfect, since on
+each factor it is the matrix trace form multiplied by a positive
+multiplicity. A basis of group matrices therefore has invertible
+trace Gram matrix over $E$. Pairing with the basis expresses
+every group matrix and every product in this basis over $E$.
+Write $A_t$ for the resulting $E$-algebra, of dimension at most
+sixteen. In $A_t$ choose an element whose matrices on the
+distinct simple factors together have simple disjoint spectra.
+Such elements exist over the algebraic closure by the product
+description, and $E$-points are Zariski dense because $E$ is
+infinite. Over the splitting field of the characteristic
+polynomial of its left multiplication on $A_t$, polynomial
+interpolation on the distinct eigenvalues now gives all its
+individual eigenprojectors. Indeed after scalar extension each
+matrix block of left multiplication consists of copies of the
+corresponding simple action on columns. Each projector $e$ has
+rank one in one block and vanishes elsewhere, so $A_t e$ over
+the splitting field realizes that simple factor. Taking the
+required multiplicities realizes $r_t$ over an extension of
+degree at most $16!$. This model is continuous, since its group
+coordinates are obtained by a fixed linear combination of
+continuous traces. Enlarge $E$ once using the local finiteness
+above and take stable lattices, for example by spanning the
+compact orbit of a lattice basis.
+
+At each fixed precision there are finitely many homomorphisms
+$G_{F,S}\to\mathrm{GL}_4(\mathcal O_E/\varpi_E^j)$.
+Their kernel fields have degree at most the order of this finite
+group and are unramified outside the fixed finite set $S$.
+Milne, loc.\ cit., Theorem~8.42, applies to the number field $F$
+and each of these degrees. Each field has only finitely many
+embeddings and its finite Galois group has only finitely many
+maps to the indicated target. Successively taking constant
+subsequences at each precision and then a diagonal subsequence
+gives uniform convergence on $G_{F,S}$. Its limit has
+semisimplification $r_0$ by the good polynomials and the trace
+argument above. The given absolute residual
+irreducibility makes $r_0$ absolutely irreducible, since the
+lattice intersection with any invariant subspace over a finite
+extension is saturated. Hence the limit itself
+is isomorphic to $r_0$. Scale its lattice into the given lattice
+of $r_0$ so that its reduction there is nonzero. The image
+modulo the uniformizer is stable, hence the entire absolutely
+irreducible reduction, so four vectors of the scaled lattice
+have unit determinant in a basis of the given one. Thus the
+lattices coincide. Uniform convergence now gives the same
+absolutely irreducible reduction for all sufficiently late $r_t$.
+In particular each is absolutely irreducible, since intersection
+with a nonzero proper invariant subspace over a finite coefficient
+extension would give a saturated sublattice of intermediate rank.
+The alternating pairing with the specified multiplier may be
+taken over $E$. Its equations are linear over $E$ and finitely
+many suffice by finite dimension, so a nonzero solution exists
+there by scalar extension. Scale it to be integral and primitive
+on the lattice. It is perfect, since its reduction is nonzero and has invariant
+radical. Taking a further compact subsequence of the matrices
+of the pairings gives a perfect pairing on the limit. This permits
+all orthogonals below to be taken compatibly.
+
+For $v\mid3$, the irreducibility just proved and the spherical
+local parameter give unramified Weil--Deligne representation with
+$N=0$ by \cite[Theorem~2.7.1(2)]{BCGP21}. The de Rham
+representation is therefore crystalline. Its labelled weights for
+the fixed center are $(-n,0,1,n+1)$ by part (3) there. For
+$r_t^{\rm mot}=r_t\otimes\epsilon_3^{-n}$ they become
+$(0,n,n+1,2n+1)$, and $\alpha_{v,t}$ is a crystalline unit root
+in the motivic normalization. In the filtered Frobenius module
+of this last representation, the slope-zero subobject has Newton
+number zero. All its induced filtration weights are nonnegative;
+weak admissibility forces them all to be zero, label by label.
+The unique weight zero in each embedding forces this subobject
+to have rank at most one. Since there is a unit root it has rank
+one and is weakly admissible. The crystalline equivalence gives
+a genuine unramified Galois line. After twisting back, denote the
+line by $L_{v,t}$. Its character is
+$\epsilon_3^{n}\operatorname{unr}_v(\alpha_{v,t})$, where the
+unramified character takes geometric Frobenius to $\alpha_{v,t}$.
+The finitely many $v$ permit a common subsequence. Projective
+space over the fixed local field $E$ is compact, so assume the
+lines converge to $L_{v,0}$. Their Galois equations pass to the
+limit, giving an unramified line in the original ordinary
+representation. In particular it is contained in its slope-zero
+part of rank two.
+
+Put $W_{v,t}=L_{v,t}^{\perp}/L_{v,t}$. On an affine chart of the
+flag variety near the limit, convergent bases of the lines, of
+their orthogonals and of a complementary lift of each quotient
+give convergent matrices on these rank-two spaces. Each $W_{v,t}$
+is crystalline with labelled weights $(0,1)$: the line has weight
+$-n$ and the opposite paired quotient has weight $n+1$ at every
+embedding. At zero the other unit root survives in $W_{v,0}$:
+the two-dimensional slope-zero subspace is isotropic since the
+multiplier has slope one, and the quotient by $L_{v,0}$ retains a
+unit line. Its other slope is one by the determinant.
+
+For clarity, continuity of the crystalline Frobenius trace here
+is applied only to this bounded-weight two-dimensional quotient.
+Use a framed residual deformation space of the convergent matrices
+of $W_{v,t}$ over $F_v$, and a closed affinoid neighbourhood of
+their limit in its rigid generic fiber. Convergence of the matrices
+implies convergence of their framed points: at each coefficient
+precision their homomorphisms coincide eventually, so every formal
+deformation coordinate agrees to that precision. After shrinking,
+the universal matrices give a free rank-two affinoid family. On
+the crystalline locus with weights in $[-1,0]$ in Bellovin's
+sign convention, \cite[Theorems~5.3.14--5.3.15]{ASMBellovin15} gives a
+closed affinoid quotient and a finite projective crystalline
+period module commuting with base change. All $W_{v,t}$ and
+$W_{v,0}$ factor through that quotient. The trace of
+$\varphi^{f_v}$ on one residue-field factor is consequently
+analytic there. Its value at zero is a unit and its determinant
+is $q_v$. Hence for sufficiently large $t$ its trace is a unit,
+giving roots $\gamma_{v,t},q_v/\gamma_{v,t}$ with
+$\gamma_{v,t}$ a unit. The four fixed-center spin roots are thus
+\[
+ q_v^{-n}\alpha_{v,t},\quad \gamma_{v,t},\quad
+ q_v/\gamma_{v,t},\quad q_v^{n+1}/\alpha_{v,t}.
+\]
+
+The next computation checks that this endpoint is detected by the actual inverse
+ordinary translations at a ramified place. Write a cocharacter
+as $(A,B,M)$ for $\operatorname{diag}(x^A,x^B,x^{M-B},x^{M-A})$,
+and put $a=(1,0,0)$, $b=(1,1,1)$, $c=(1,1,2)$. Their sum is
+the strictly positive cocharacter $(3,2,3)$. Put
+$N=N_{F_v/\mathbf Q_3}(\varpi_v)=q_vu$ with $u$ a unit. For
+scalar weight $2+n$ the central-trivial weight is
+$(n-1,n-1;1-n)$ at every embedding. The highest weight
+of the cohomology coefficient includes the fixed twist $\nu^{-1}$
+at each embedding. Its values on $a,b,c$ at $\varpi_v$ are
+$N^{n-1},N^{n-2},N^{-2}$, respectively. Irreducibility and
+purity from \cite[Theorem~2.7.1(4)]{BCGP21} exclude a ratio
+$q_v^{\pm1}$; the four valuations are distinct. Choose the
+Weyl ordering on the spherical principal series which assigns
+$q_v^{-n}\alpha_{v,t},q_v/\gamma_{v,t},\gamma_{v,t},
+q_v^{n+1}/\alpha_{v,t}$ to the spin cocharacters
+$(0,0,1),(1,0,1),(0,1,1),(1,1,1)$, respectively.
+For an inverse translation the unipotent sum supplies
+$q_v^{\langle\rho,\eta\rangle}$ times its normalized inducing
+character at $\eta(\varpi_v)^{-1}$, by the calculation in
+\cite[Propositions~2.4.3--2.4.4 and 2.4.12]{BCGP21}
+with the opposite Borel. Here $\langle\rho,a\rangle=2$ and
+$\langle\rho,b\rangle=3/2$. The inducing values on the four
+spin cocharacters are the displayed roots divided by $q_v^{3/2}$.
+Since $-a=(0,0,1)-(1,0,1)$, multiplying the two inverse
+translations by their highest-weight normalizations gives
+\[
+ U_a=u^{n-1}\alpha_{v,t}\gamma_{v,t},\qquad
+ U_b=u^{n-2}\alpha_{v,t},\qquad U_c=u^{-2}.
+\]
+These are units. Their product acts invertibly on this actual
+refinement line. The control operator formed with $3$ instead
+of $\varpi_v$ differs from the ramification-index power of this
+operator by a compact-unit translation with unit eigenvalue.
+
+At a real place put $k=l=2+n$, so the given
+representation is in the holomorphic discrete series.
+In the usual dominant chamber the coefficient has
+derived highest weight $(n-1,n-1)$ and scalar exponent
+$-2$. The infinitesimal character on the derived algebra
+is $(n+1,n)$ on both sides, from the discrete series
+and from adding $(2,1)$ to the algebraic weight. The
+coefficient scalar cancels the smooth scalar at infinity.
+The lowest $U(2)$-type $\det^{2+n}$ tensored with
+the opposite extremal line $\det^{1-n}$ in the coefficient
+gives $\det^3=\bigwedge^3\mathfrak p^+$.
+Thus the tensor of these cochains gives a nonzero
+cuspidal cochain in degree $3[F:\mathbf Q]$ for the
+chosen finite refinement. This is the scalar case
+of the discrete-series calculation of
+\cite[Chapter~II, Theorem~5.3]{NativeOrdBW00}.
+
+For its image in ordinary cohomology apply the
+restriction argument in the proof of
+Theorem~\ref{ors:fixed-level}. In that argument the
+inequalities on $k,l$ were used to give the lowest
+type and the matching Casimir eigenvalue. Both have
+just been checked, including $n=1$. The scalar acts
+trivially on the combined cochain. A finite right
+translate restricts nontrivially to the group with
+common rational multiplier: at a nonzero value choose
+a rational similitude with the prescribed real signs
+and rescale the positive multipliers by real central
+scalars. All unipotent constant terms of the restriction
+vanish because the two groups have the same unipotent
+radicals. The restricted group has compact real center
+modulo its split scalar line. Hence
+\cite[(1.5.1), Theorem~1.5.2]{WSHarris} gives harmonicity
+and a nonzero interior class for the nonzero restriction.
+Closedness on the full group follows since the differential
+commutes with all translated restrictions, which jointly
+detect cochains by the same pointwise argument. Exactness
+on the full group would imply exactness on that restriction.
+Thus the class survives in ordinary cohomology. This
+argument detects every nonzero finite vector, with the
+map given by the original equivariant cochain construction
+before translation. In particular it preserves the chosen
+Iwahori operators and their normalizations.
+The computed eigenvalues put it in the ordinary summand at the
+given level. Its residual good block is the original one by
+the convergence and irreducibility argument. Proposition
+\ref{prop:native-full-torsion-control} now yields positive rank.
+\end{proof}

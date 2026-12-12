@@ -1,0 +1,445 @@
+\subsection{First Taylor coefficients and the scalar-weight-two section}
+\label{sec:scalar-two-taylor-return}
+
+Fix the original Hilbert--Siegel ground $F$, old tame level,
+finite dyadic character sheet, unpowered ordered torus operators,
+and scalar-two coefficient. Write $\Sigma$ for the embeddings,
+$d=|\Sigma|$, $n=3d$, and $b=-3$ for the common horizontal value
+in this normalization. Let $Y$ be a closed polydisc about the
+original point $o$, with its actual analytic map $z:Y\to Z$ to
+the all-plus Taylor graph, $z(o)=0$. The independent old Borel
+weight variables used in Proposition~\ref{prop:formal-canonical-closed-image}
+have already been specialized to the indicated fixed weights, using
+the quotient formed before specialization. In every compact-shift
+column use its own normalized fixed weight, smooth outside twist
+and full unit phases. Only $y$, and thus $z(y)$, now varies.
+
+The arithmetic and support diagrams enter the return at different
+stages. The following conditions specify their roles.
+
+\begin{enumerate}
+\item For every subset $S\subseteq\Sigma$ retain the actual
+compact-resolution column $C_S$. It admits a perfect model,
+with derived coefficient changes, whose old primary at $o$ is
+zero or concentrated in degree $n$. Write $V=H^nC_\varnothing$,
+$V_\tau=H^n C_{\{\tau\}}$. Use a sufficiently small $Y$ on which
+the arithmetic terms and the analytic closed quotient $q:V\to Q$
+are locally free. Its completions on the pullback jets must
+identify with the actual analytic closed image of
+Proposition~\ref{prop:formal-canonical-closed-image}. The common
+finite tests act by commuting endomorphisms on these columns.
+The maps $D_\tau:V\to V_\tau$ on the formal diagram are the
+actual first compact arrows and commute with all common tests.
+The $\Theta_\tau$ are the compatible analytic partial operators,
+with the specified horizontal comparison on the formal diagram.
+Take a finite direct sum of the compatible old primaries if
+required.
+\item On a determining set of finite-extension points $y$ of
+this same $Y$ there is one joint character $x$ of the actual
+common test algebra such that no singleton $V_{\tau,y}$ has
+$x$ on the common tests and there is
+\[
+       v_y\in V_y[x^\infty],\quad
+       (\Theta_{\tau,y}-b)v_y=0\ \ (\tau\in\Sigma),\quad
+       q_y(v_y)\ne0 .                                        \tag{1}
+\]
+Here $V_y[x^\infty]$ denotes the generalized primary for the
+maximal ideal of $x$ after a finite splitting extension. Thus
+every vector in this primary is killed by a sufficiently large
+power of that ideal. The partial equations in (1), in contrast,
+are literal equations. The set is determining if it is Zariski
+dense after the chosen geometric scalar extension, so every
+nonempty principal open is tested. The absence assertion on a
+singleton concerns its whole primary and uses its actual shifted
+character. The same character and the needed mixed words and
+ordered local readings are selected simultaneously at each $y$.
+The character may vary with $y$.
+
+Here is one sufficient test for (1). Suppose that the common
+algebra acts equivariantly on $q_y$, that $Q_y[x^\infty]\ne0$,
+and that the commuting partial operators preserve
+$V_y[x^\infty]$ and satisfy $q_y\Theta_{\tau,y}=bq_y$ there.
+Surjectivity gives a lift of a nonzero vector of
+$Q_y[x^\infty]$. Applying the primary idempotent to this lift
+leaves its image unchanged. Indeed the distinct maximal ideals
+in the finite commutative image are comaximal, and so are their
+sufficiently high powers, whose product is zero. The idempotent
+is one modulo the indicated power and zero modulo all others.
+If the partial operators are semisimple on this whole primary,
+successively taking their eigenspaces gives a simultaneous
+decomposition. Every summand with one eigenvalue different
+from $b$ has zero image by the intertwining. The remaining
+summand therefore has nonzero image, as required.
+
+Without semisimplicity let $H_x$ stack the maps
+$\Theta_{\tau,y}-b$ on $V_y[x^\infty]$, and let $q_x$ be the
+restriction of $q_y$. The exact replacement test is
+\[
+ \operatorname{rank}\binom{H_x}{q_x}>\operatorname{rank} H_x .
+\]
+Indeed the difference of the ranks equals
+$\dim\ker H_x-\dim(\ker H_x\cap\ker q_x)$.
+The intertwining alone does not imply this inequality.
+For instance on $k[e]/(e^2)$, multiplication by $b+e$ induces
+$b$ modulo $e$ but its literal $b$-kernel maps to zero.
+The same example with the nilpotent acting as a common Hecke
+operator and with all partial operators scalar explains the
+use of a generalized Hecke primary. The local Hom and ordered
+middle tests needed to exclude every matching singleton are
+separate arithmetic inputs.
+\item On every pulled-back Artin jet keep the actual compact
+parabolic resolution, its finite canonical minimal closed
+coefficient $P_j$, and the two-cell canonical coefficient
+complexes $H_{\tau,j}$ in the shifts below. Let $q_N$ denote
+the finite minimal edge from the resolved compact column. Its
+square to the Borel analytic closed edge commutes, including
+the genuine finite-line inclusion and outside character.
+Write $E_\tau:H^0(P_j)\to H^0(H_{\tau,j})$ for the
+first-face maps. For a resolved middle class $u$ there are
+the horizontal identities
+\[
+             E_\tau q_N(u)=r_\tau(\Theta_\tau-b)u,              \tag{2}
+\]
+where $r_\tau$ includes the projection on the restricted
+support to the simultaneous $b$-primary as in
+Proposition~\ref{prop:old-first-face-geometric-square}.
+Any fixed nonzero normalizing scalar is absorbed into the
+corresponding face map at every jet. The compact edge to $V$
+intertwines the labelled actions. For a small extension each
+support complex has the genuine coefficient triangle, whose
+first term is the residue complex tensored with the kernel ideal.
+All these triangles commute with the finite maps (2).
+
+At Taylor augmentation require this \emph{entire} support diagram
+to be the old diagram, or a compatible retract of a finite direct
+sum of old diagrams with the prescribed good primary. In the
+positive marking realization there are two level changes here.
+The effective finite marking is removed by deck coinvariants.
+On the regular marked pushforward, augmentation sends the basis
+section of each lift to the section downstairs, so it is the trace
+to the unmarked auxiliary Iwahori level. One then uses spherical
+restriction and trace at each auxiliary place. In the all-plus
+corner the Weyl sum is restriction after trace. Its opposite
+composite has scalar index tending to $8^q$, where $q$ is the
+number of auxiliary places and the Weyl order in type $C_2$ is $8$.
+At every fixed jet the limiting scalar is invertible in
+characteristic zero. For the separate positive-diamond realization,
+if the integral regular test is written $f=\beta\alpha$ through the $8^q$ old copies, its telescope identifies with that of
+$\alpha\beta$ on those copies via $\alpha,\beta$. On a finite
+window stabilization gives a retract. The required factorization
+and equivariance are on every term of the support diagram. This
+specifies which augmentation identification is used; the
+nonaugmented Taylor diagram still carries its auxiliary
+correspondences.
+\end{enumerate}
+
+\begin{proposition}\label{prop:scalar-two-taylor-return}
+Under these hypotheses the original old primary at scalar weight
+two occurs in a proper canonical holomorphic section, at the
+fixed old tame level and a finite dyadic level.
+\end{proposition}
+
+The determining points give a nonzero minor of analytic
+arithmetic matrices. Its order at the original point specifies
+a single finite jet on which the parabolic resolution has a
+class with nonzero finite minimal image. The first nonzero
+coefficient of that image has zero boundary on every adjacent
+face and hence defines a proper section at finite level.
+
+\begin{proof}
+Set $A_Y=\mathcal O(Y)$, a domain, and keep the given $Y$ and
+its determining set fixed. The modules $V,V_\tau,Q$ are finite
+projective over $A_Y$. For each, choose generators and a split
+embedding in a finite free module: the surjection from a free
+module on the generators has a section by projectivity. Thus a
+list of images of generators can be read in free coordinates.
+After arbitrary coefficient change those generators still span
+and the embedding is still injective.
+
+The $A_Y$-algebra generated by the commuting common tests in
+$\operatorname{End}(V\oplus\bigoplus_\tau V_\tau)$ is a
+submodule of a finite module over the Noetherian ring $A_Y$.
+Choose finitely many actual words $T_1,\dots,T_m$, including
+the identity, spanning this algebra as a module. Their
+specializations span the actual algebra on every fibre, since
+every word is already a linear combination before specializing.
+
+Form a matrix $C$ with $m$ columns. Its $i$th column records all
+images under $T_i$ of the chosen generators of all the $V_\tau$,
+in the preceding free coordinates. Let $r$ be its generic rank
+and choose a nonzero determinant $\Delta$ on $r$ rows $I$ and
+$r$ columns $J$. For $i\notin J$ define $c_i\in A_Y^m$ by
+putting $\Delta$ in position $i$, zero outside $J\cup\{i\}$,
+and
+\[
+               -\operatorname{adj}(C_{I,J})C_{I,i}
+\]
+in the positions $J$. For $r=0$ use $\Delta=1$ and the
+standard basis. On the selected rows $Cc_i$ is zero by the
+adjugate identity. All other entries vanish as bordered
+minors of size $r+1$. On every field fibre with $\Delta\ne0$
+these vectors form a kernel basis, since the coordinates
+outside $J$ are free and the chosen rows solve uniquely for
+the others.
+
+Write $T(c)=\sum_i c(i)T_i$. Let $W$ have as columns the
+vectors $T(c_i)v_j$ in $V$ for all $i\notin J$ and all
+chosen generators $v_j$ of $V$. Write $H$ for the vertical
+stack of $\Theta_\tau-b$ and read $HW,qW$ in the fixed free
+coordinates. At a determining point with $\Delta\ne0$, pass
+to a splitting field of the finite commutative image. The
+idempotent of the simultaneous generalized primary for $x$
+annihilates all singletons and fixes the vector $v_y$ of (1).
+As an element of the actual fibre algebra it is a linear
+combination of the $T_i$ with coefficient tuple in $\ker C_y$.
+Thus $v_y\in\operatorname{im}W_y$, and
+\[
+       \operatorname{rank}
+         \begin{pmatrix}H_yW_y\\q_yW_y\end{pmatrix}
+                     >\operatorname{rank}(H_yW_y).             \tag{3}
+\]
+Indeed the rank difference is the rank of $q_y$ on
+$\operatorname{im}W_y\cap\ker H_y$.
+
+Let $h$ be the generic rank of $HW$. The open where this
+rank is attained and $\Delta\ne0$ meets the determining set:
+use the product of $\Delta$ with any nonzero $h$-minor,
+using the empty minor for $h=0$. By (3) one can select $h$
+rows of $HW$ and one row of $qW$ independent at this point.
+On some $h+1$ columns their determinant $M$, with the
+$qW$ row last, is therefore a nonzero element of $A_Y$.
+Take $v$ to be the sum of these columns of $W$ multiplied
+by the respective signed cofactors of the last row. Then
+$Hv=0$, since replacing that row by any row of $HW$
+gives a zero determinant. The selected coordinate of $qv$
+is $M$. This construction uses no division by $\Delta$,
+which may vanish at $o$.
+
+Put $R=\widehat{\mathcal O}_{Y,o}$ over the geometric field,
+$\mathfrak a$ its maximal ideal and $R_j=R/\mathfrak a^j$.
+Taylor expansion at the centre injects $A_Y$ into $R$,
+since it gives the convergent series of a function on the
+polydisc. Hence the integer
+\[
+                   j_0=1+\operatorname{ord}_o M
+\]
+is finite. For example, if $\|M\|\le K$ on $Y$ and
+$|M(y)|\ge c>0$ at a point of the concentric polydisc with
+radii multiplied by $0<\rho<1$, then
+$j_0\le 1+\lfloor\log(K/c)/\log(1/\rho)\rfloor$.
+Every nonzero Taylor term has degree at least $j_0-1$,
+so its norm on the smaller polydisc is at most
+$K\rho^{j_0-1}$. Only finiteness of $j_0$ is needed.
+
+Make the actual coefficient change to $R_{j_0}$. This
+factors through a finite graph jet since $z(o)=0$.
+For every $i\notin J$, $Cc_i=0$ means $T(c_i)$ is zero
+on each singleton. The same equality holds after this
+coefficient change. The genuine compact arrows on the jet
+commute with the common tests. Consequently the image $v_0$
+of $v$ satisfies
+\[
+       D_\tau v_0=0,\qquad (\Theta_\tau-b)v_0=0
+       \quad(\tau\in\Sigma),\qquad qv_0\ne0.                  \tag{4}
+\]
+The last assertion follows from the coordinate $M\bmod
+\mathfrak a^{j_0}$. No evaluation of a formal compact arrow
+at a determining point was used.
+
+To lift (4), work over this Artin ring in \emph{every}
+column $C_S$. Represent the perfect complex by a bounded
+finite free complex. A unit entry in a differential splits
+off a two-term identity by row and column operations, since
+the preceding and following differentials compose with it
+to zero. After cancellation the residue differentials are
+zero. By the one-degree hypothesis the remaining free
+ranks thus vanish outside degree $n$, and vanish everywhere
+for a zero column. In the finite column spectral sequence
+of the compact resolution there is just this one row.
+Its leftmost kernel in total degree $n$ is the joint
+kernel of the singleton arrows, with no incoming
+differential and no higher differential entering or
+leaving it. The edge therefore identifies the resolved
+middle source with this kernel. The unique lift
+$\widetilde v$ of $v_0$ satisfies
+$(\Theta_\tau-b)\widetilde v=0$ by equivariance and
+injectivity of the edge.
+
+The finite-to-analytic square gives a class
+$p=q_N(\widetilde v)\in H^0(P_{j_0})$ whose analytic image
+is $qv_0\ne0$. Equation (2) gives $E_\tau p=0$ for every
+$\tau$. The same class serves all the adjacent faces.
+Its reduction at the origin may still be zero.
+
+The following description of the residue maps identifies the
+coefficient that detects the proper section. The finite closed coefficient is the actual
+canonical algebraic line
+$\mathcal L=\omega^{(2,2;-2)}$ in the scalar-two convention
+at the old level, with its prescribed outside character.
+Let $I$ be the minimal cell and $J_\tau$ the cell with one
+adjacent factor. Use the support convention of
+\href{https://arxiv.org/html/2502.20645v1#S4.SS6}
+{Boxer--Calegari--Gee--Pilloni, arXiv:2502.20645v1,
+Definition 4.6.11 and Proposition 4.6.13}.
+For the locally closed immersion of the inverse image of a cell
+under the Hodge--Tate map this uses extension by zero \(j_!\).
+The canonical algebraic line gives a finite-dimensional
+algebraic Levi coefficient at each cell. For a cell of length
+\(e\), Theorem 4.6.45 of that version gives lower cohomological
+bound \(e\) on the canonical complex. Theorem 4.6.58 gives the
+same bound on its finite-slope part.
+Hence the open union of cells of length at least two has
+supported $H^0=H^1=0$, and the length-one cells have
+canonical $H^0=0$. The support triangles on the actual
+global variety give the exact sequence
+\[
+ 0\longrightarrow H^0_{\rm proper,can}(\mathcal L)
+   \longrightarrow H^0_{I,\rm can}(\mathcal L)
+   \xrightarrow{(d_\tau)_\tau}
+        \bigoplus_\tau H^1_{J_\tau,\rm can}(\mathcal L).       \tag{5}
+\]
+Here $d_\tau$ is the actual finite-line connecting morphism on
+$I\cup J_\tau$. It is detected by $E_\tau$ on the residue diagram.
+Indeed in the two-cell model let
+$t_\tau:\mathcal L|_{J_\tau}\hookrightarrow\mathcal V_\tau$
+denote the finite-line inclusion in the adjacent analytic
+coefficient. To identify the quotient, use the compact root
+coordinate \(y\) of Section~\ref{sec:finite-first-face-comparison}.
+With the common line twist suppressed, the finite line is
+\(E\subset E\{y\}\) in the analytic germs. Differentiation gives
+\[
+ E\{y\}/E \ \xrightarrow{\ \sim\ }\ E\{y\}\,dy .
+\]
+Indeed its kernel on functions consists of constants, and
+termwise integration of \(\sum a_j y^j\,dy\) divides the
+coefficient of \(y^{j+1}\) by \(j+1\). The bound
+\(|1/(j+1)|_2\le j+1\) makes the resulting series converge
+on every smaller disc. The compact raising and lowering
+operators on functions are \(\partial_y\) and
+\(-y^2\partial_y\). Differentiating their outputs gives on
+the one-form coefficients \(\partial_y\) and
+\(-y^2\partial_y-2y\). The chain rule gives equivariance
+for the group germs, including the factor on \(dy\).
+Thus the quotient is the analytic coefficient for the
+adjacent Levi Verma module with the original outside twist:
+the compact highest weight changes from \(0\) to \(-2\),
+and the outside action is unchanged. The algebraic
+infinitesimal character is the same, since reflection
+in this root sends \(0\) to \(-2\) under the dot action.
+All other labelled coefficients are unchanged.
+
+To check this description in the category used for the
+amplitude theorem, let $e,f,h$ be the compact
+$\mathfrak{sl}_2$ triple, and $v$ the highest vector in
+the weight-zero Verma module after removing the common line.
+The ordered monomials $f^iv$ form its basis. Using
+$[e,f]=h$ and $[h,f]=-2f$ gives
+$ef^iv=i(1-i)f^{i-1}v$ for $i\ge1$. Thus $fv$ is a
+highest vector of weight $-2$. Its successive translates
+are exactly the basis vectors of positive index, so the
+submodule is the Verma module of weight $-2$ and the quotient
+is the finite line. Tensor with the unchanged finite factors
+and restore the line twist. To compare with the outside
+weight $\lambda=(1,1;2)$, use
+$\alpha=(1,-1;0)$, $\beta=(-2,0;0)$ and $\rho=(-1,-2;0)$.
+The inducing weights $\lambda+w^{-1}w_{0,M}\rho+\rho$
+at $w=1,s_\beta$ are respectively $(-2,-2;2)$ and
+$(2,-2;2)$. Their differences from $\lambda$ are
+$3\alpha+3\beta$ and $3\alpha+\beta$. In the second chart
+the compact root is $s_\beta\alpha=(-1,-1;0)$, so subtracting
+it once gives $(3,-1;2)$ and still changes the weight by an
+integral root. All subsequent weights differ by integral
+roots as well. The compensating twists for the first two
+inducing weights are respectively $(3,3;0)$ and $(-1,3;0)$:
+in both cases the restored parameter is $\lambda$ with the
+given smooth character. This verifies the weight condition
+of Definition~3.4.5 of the same arXiv version on the common
+central quotient.
+The exact contravariant functor of Section~4.6.3 takes the
+surjection onto the finite coefficient to the inclusion
+of Lemma~4.6.5 and Proposition~4.6.9, with the common
+outside parameter retained by Proposition~3.4.18.
+Consequently its cokernel is the functor applied to the
+indicated submodule. Theorems~4.6.45 and~4.6.58 therefore
+apply to this coefficient too. As \(J_\tau\) has length one, its
+canonical supported \(H^0\) vanishes. The long exact
+sequence of the inclusion and quotient now makes
+\(t_{\tau,*}\) on \(H^1\) injective. In the canonical
+two-cell triangle the two outer terms are the adjacent
+$\mathcal V_\tau[-(n-1)]$ and the closed $\mathcal L[-n]$,
+before the total shift by $n$. The first arrow induces an
+injection $\iota_{\tau,*}$ from the adjacent $H^1$, since
+the preceding closed $H^{-1}$ vanishes. Up to a nonzero
+scalar $E_{\tau,1}=\iota_{\tau,*}t_{\tau,*}d_\tau$ on
+$H^0(P_1)$. Thus its joint kernel is precisely the image in (5).
+The same triangle gives $H^{-1}(H_{\tau,1})=0$, using
+$H^0_{J_\tau,\rm can}(\mathcal V_\tau)=0$. Also
+$H^{-1}(P_1)=0$ at the minimal cell, and both vanishings
+hold in all lower degrees by the same bounds.
+
+For $1\le i\le j_0$ write $p_i$ for the image of $p$ in
+$H^0(P_i)$. Let $j+1$ be the least index with $p_{j+1}\ne0$.
+All its face images vanish by compatibility under reduction.
+The coefficient triangles for the minimal and all adjacent
+complexes give exact rows
+\[
+ 0\to H^0(C_1)\otimes_k\mathfrak a^j/\mathfrak a^{j+1}
+    \to H^0(C_{j+1})\to H^0(C_j).
+\]
+Here for $j=0$ the last term means zero. Indeed negative-degree
+vanishing on the residue complexes propagates through the
+coefficient triangles by induction, giving the initial zero
+in each row. No surjectivity on the right is required.
+Thus $p_{j+1}$ comes from a unique nonzero tensor in the residue
+finite minimal $H^0$, and all its images under the residue
+$E_{\tau,1}$ vanish by the injections on the adjacent coefficient
+layers. Choose a linear functional on its finite-dimensional
+homogeneous scalar factor giving a nonzero vector. Augmentation
+identifies it with a vector in the joint kernel on an old diagram,
+or in a retract of finitely many such diagrams. In the latter
+case at least one original coordinate is nonzero and lies in (5).
+It has the old generalized good primary and the unique proper
+lift in (5) has the same primary by equivariance.
+
+On the old summand the common kernel in (5) commutes with
+extension of the coefficient field by flatness, since there
+are finitely many adjacent targets. Work over a common
+field of definition of the old summand, its finite character
+data and the prescribed good character. A nonzero kernel
+after extension is already nonzero over that field by
+faithful flatness. By Lemma~\ref{cc:finite-level}, with the fixed
+smooth character, positive finite-slope refinement and
+canonical algebraic line, the proper smooth sections are
+the direct limit over finite dyadic levels, as in
+Section~4.6.1 of the same arXiv version. Choose one finite
+level representing a nonzero section in this kernel.
+Pullback is injective, since this can be tested on the
+dense open finite \'etale cover. All sufficiently good
+Hecke operators preserve this same level. Hence the
+primary generated by the section is finite-dimensional:
+it is fixed by the compact open subgroup at this level,
+and the smooth canonical cohomology is admissible by
+Section~4.6.1 cited above. On this primary the
+maximal ideal of the finite commutative image is nilpotent.
+Its last nonzero power acting on the primary gives a nonzero
+simultaneous eigenvector. The tame level is the original
+one restored in the augmented support diagram.
+\end{proof}
+
+There is a useful special case of the same implication.
+If (1) and the simultaneous singleton exclusions already
+hold at $o$, the determining set may be replaced by this
+one test, with all diagram hypotheses retained. Indeed the
+edge maps $D_\tau$ exist on the residue jet. They preserve
+the generalized primary of the chosen character because
+they commute with the common algebra. Its absence from
+the target gives $D_\tau v_o=0$ for every $\tau$. Thus
+(4) holds on $R_1$ itself and the proof from the compact
+resolution onward applies with $j_0=1$.
+
+Cuspidality, the transfer and descent from $F$ to $\mathbf Q$ are
+subsequent arithmetic assertions about this original good system.
+In particular the simultaneous occurrence and singleton exclusions
+in (1), the full finite-to-analytic square in (2) and the old-level
+augmentation enter the proposition before any application to the
+compatible system of a surface.

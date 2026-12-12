@@ -1,0 +1,261 @@
+\section{The arithmetic tensor on the dyadic graph}
+\label{dft:section}
+
+Work on each nonzero old column of
+Proposition~\ref{dqc:diagram} with its own Borel weights.
+Use the cohomological convention of Lemma~\ref{don:terminal}.
+At the distinguished point let
+\[
+ s_A=H^1_{\rm et}(A_{\overline{\mathbf Q}},
+                 \mathbf Q_2)|_{G_F}\otimes\varepsilon^{-2}.
+\]
+Here $F$ is the totally real Galois field of
+Theorem~\ref{dbr:return}. The old primary has the good
+polynomials of $s_A$. All graph words below use the common
+finite pools, single stage markings and simultaneous precisions
+of Theorem~\ref{dbn:nearby} and Proposition~\ref{dot:linear}.
+The good correspondences include the characteristic coefficients
+and the ordered translations are those of
+Proposition~\ref{don:ordered}. Let $G_*=(G_F)^{\mathcal U}$
+and let $r$ denote its profinite ultralimit to $G_F$.
+
+\begin{lemma}\label{dft:old}
+At the distinguished old point every moving word $g\in G_*$
+has characteristic coefficients on the residue character
+equal to those of $s_A(r(g))$. The assertion holds on all
+the compatible old primary factors.
+\end{lemma}
+
+On the augmented algebraic fibres the moving good tests are
+actual operators at good primes. A uniform bound on these
+matrices permits their characteristic polynomials to be compared
+first along the finite-stage ultrafilter and then at the limiting
+weight. At the original point all their roots thus equal the
+prescribed reading on every retained factor.
+
+\begin{proof}
+First fix a deep algebraic weight $t$ of
+Proposition~\ref{dia:deep} and set $z=0$. The augmented
+diagram is the actual old diagram by
+Proposition~\ref{dqc:diagram}. On it moving good readings
+are the ultralimits on that fixed finite-dimensional space.
+Indeed the deck trace and the spherical restriction and
+trace commute with the probe, whose prime avoids the auxiliary
+level. The scalar index in their composite is divided out in
+the all-positive projection. At any fixed integral precision
+the old cohomology modulo that precision is a finite module,
+so the action is its ordinary ultralimit. Any fixed lattice
+comparison costs finitely many additional digits. By separation
+on a lattice this computes the action in characteristic zero.
+At this weight the good action on interior cohomology is a
+sum of scalar actions by the discrete decomposition of
+Lemma~\ref{don:terminal}. In choosing probes at stage $j$
+include the first $j$ old weights and their finite systems,
+as well as the original representation, to precision tending
+to infinity. Thus at $t$ each scalar on an old system is
+the corresponding characteristic coefficient at $r(g)$,
+by continuity of that system. No cut on the residual
+multiplicities is involved.
+
+There is a uniform bound on the analytic matrices of the
+individual good probes as functions on the old weight ball.
+Pullback and sum over sheets preserve the integral lattices,
+independently of the number of sheets in the nonarchimedean
+norm. The norm and central factors at odd good primes are
+units. The compact-weight powers of these units have a common
+analytic bound on a smaller ball: split off the finitely
+many compact phases and use the convergent binomial expansion
+on a fixed sufficiently deep subgroup. The compression and
+elimination maps in Theorem~\ref{dia:action} are fixed
+bounded maps, giving the asserted bound. Thus for a good
+matrix $T_\mathfrak p$ in a fixed trivialization the norms
+of $T_\mathfrak p(t)-T_\mathfrak p(o)$ tend uniformly to
+zero as $t\to o$, by the power series estimate on a smaller
+disc. At $o$ the characteristic polynomial on this column
+of rank $m$ is $(X-a_\mathfrak p)^m$ for the prescribed
+scalar reading. At $t$ every eigenvalue $\xi$ of this
+operator satisfies
+\[
+   |\xi-a_\mathfrak p|^m\le
+       C\|T_\mathfrak p(t)-T_\mathfrak p(o)\|.
+\]
+Indeed $|\xi|$ is bounded by the matrix norm and the estimate
+follows by subtracting the two determinants at $\xi$, expanding
+one column at a time. The constant uses only the common bound
+and the fixed rank.
+
+Apply this estimate at the primes of the moving probe.
+The values $a_\mathfrak p$ tend along the ultrafilter to
+the stipulated coefficient of $s_A(r(g))$. At each fixed
+$t$ the eigenvalues on the true old systems have the
+ultralimits computed above, so the same bound holds for
+those limits. Let $t$ now run to $o$ on the deep grid.
+Continuity of the characteristic polynomial of the one
+analytic moving operator shows that at $o$ all its roots
+are the specified scalar. This proves the statement
+simultaneously on every factor, without semisimplicity
+at $o$.
+\end{proof}
+
+\begin{theorem}\label{dft:action}
+On a single smaller weight and graph polydisc at each of the
+specified primaries the actual commutative image $B$ carries
+a four-dimensional similitude system $s$ on $G_*$ with the
+moving word readings. On each dyadic local group it factors
+through ultralimit and is continuous. The entire arithmetic
+column has the matrix action and the tensor decomposition
+of Theorem~\ref{dtj:tensor}, with the geometric partial
+operators of Theorem~\ref{dij:jets}. The assertion includes
+the normalized singleton columns.
+\end{theorem}
+
+The ordinary word traces recover the four-dimensional
+representation on the finite Hecke algebra. At the deep weights
+the nonzero adjoint determinant identifies the algebra of mixed
+words and separates the labelled Sen actions. The integral bounds
+on these word operators extend the matrix identities to a common
+disc and its Taylor specializations.
+
+\begin{proof}
+The subgroup $G_F$ has finite index over which the original
+surface still has connected derived group $\mathrm{Sp}_4$
+by the open-image input of Theorem~\ref{dbr:return}.
+The standard and adjoint modules are irreducible there,
+the latter since an invariant subspace in the Lie algebra
+would be an ideal in the simple symplectic Lie algebra.
+Their matrix spans are full by the independent-tuple
+argument of Lemma~\ref{dom:old}. Choose the sixteen and
+hundred basis words in the constant group. By
+Lemma~\ref{dft:old} their determinants $D_4,D_{10}$ are
+nonzero at the original residue character. Shrink once
+to make both units. All joint residue characters are the
+same on the moving good coefficients, and on the ordered
+operators one has retained an individual primary. Hence
+the actual image at the centre is local, after a finite
+extension splitting the ordered data.
+
+Use the trivial unitary central summand throughout. In the
+finite interior arguments write $Z=\sum_{c\in C}[c]$ for
+the integral central sum following Corollary~\ref{dot:tests}.
+In the positive marking its terms are $\xi_2(c)^{-1}[c]_+$.
+The summand supplied by Lemma~\ref{don:terminal} is the
+one on which these terms act trivially. Every test below
+which uses that lemma is multiplied by $Z$ on the
+unprojected finite complex. A good probe or an actual
+group word commutes with $Z$. Its insertion kills the other
+central characters and sends the full interior lattice into
+its intersection with the trivial summand. On each Taylor
+quotient after inverting two, the image of $Z/|C|$ is the
+specified summand. There one divides the resulting zero
+identity by $|C|$. In particular this applies both to the
+scalar comparisons and to the three group tests below.
+
+For every fixed scalar identity in the proof of
+Lemma~\ref{dsf:matrix} use the extra factor $D_4$ after
+clearing its denominators. On a regular interior constituent
+with nonzero determinant, Lemma~\ref{don:terminal} supplies
+the genuine paired system; on a proper constituent the
+extra factor is zero. For $g=(g_n)_{\mathcal U}$ take at stage $n$ the actual
+multiplier $\mu_n=\varepsilon(g_n)^{-5}$ and its inverse.
+The characteristic coefficients and these unit readings
+are obtained in the same finite quotients. Their scalar
+limits for the multiplier and its inverse are
+$\mu(g)=\varepsilon(r(g))^{-5}$ and $\mu(g)^{-1}$ by
+continuity. At any fixed precision the scalars agree with
+their limits on a large set. If a stage requires increasing
+precision, the finite calculation uses $\mu_n$ throughout
+that stage. Equality with $\mu(g)$ at that increasing
+precision is unnecessary. For each fixed
+polynomial the telescoping estimate in
+Corollary~\ref{dot:tests} includes the finite lattice cost
+before choosing the probes. Proposition~\ref{dot:linear}
+therefore gives the identities on all the Taylor orders
+at each fixed deep weight. Products of representatives
+are taken before probing. If two representatives define
+the same group element they agree on a large set, and
+two choices of probe give the same action by this argument
+applied to their difference. Testing the Taylor coefficients
+over the grid gives the identities analytically. This
+proves exactly the identities used for the matrix algebra,
+including the fixed multiplier, even without any pairing
+claim on proper constituents. Lemma~\ref{dsf:matrix} now
+constructs $s$ with its stated characteristic coefficients.
+
+All the trace readings have a common norm bound on the
+joint ball, by the compression argument of
+Theorem~\ref{dia:action} applied to integral good operations
+before the two comparison maps. The same is true of the
+matrices of $s$ and their inverses by Lemma~\ref{dsf:matrix}.
+Realize the entries in the faithful matrix algebra on
+the arithmetic column. On a strictly smaller polydisc
+the matrix group has compact closure, since the coefficient
+tails are uniformly small and the remaining coefficients
+are bounded over a finite extension. The inverse matrices
+have the same property. Use the finite quotient argument
+of Theorem~\ref{dia:action} for this compact group: for
+each finite quotient of exponent $m$, the bounded product
+of $m$th powers for the local absolute group kills the
+kernel of the ultralimit in that quotient. Thus $s$
+descends locally and is norm-continuous. Its entries
+retain this topology in $B$, with its closed image norm.
+No such profinite assertion for the varying global words
+is needed.
+
+Take the conjugate restrictions using the $d$ constant
+embeddings of $F$, acting on $G_*$ by conjugation. For the
+three group tests the whole-interior hypothesis is
+Lemma~\ref{don:terminal}. The true Galois operators and
+products in the tests act on the marked unprojected
+complexes of Theorem~\ref{dia:action}. They commute with
+the deck action, the good operations and the two Koszul
+maps there, and the restriction to the final column uses
+the same coefficient maps. In particular they satisfy
+the equivariance requirement of Proposition~\ref{dot:linear}.
+Corollary~\ref{dot:tests} gives the first hypothesis of
+Theorem~\ref{dtj:tensor} by testing every Taylor order
+as above.
+
+For the single-slot arithmetic Sen matrices apply the
+relative construction used in Theorem~\ref{dia:action}
+to $s$ on the finite algebra $B$ with its selected local
+embedding. The module is free of rank four over $B$,
+the action is norm-continuous as just proved, and the
+conjugations use one common finite local definition
+field. Functoriality of the alternating pairing gives
+infinitesimal similitudes. At the residue the matrices
+are nonscalar since the original $H^1$ has both Hodge
+degrees zero and one, and a common twist preserves the
+difference. At each determining $t$ the characters of the
+actual image at order $b$ are exactly the old ones:
+the monomial filtration has the old module on each grade,
+and a character occurring on a module with a finite stable
+filtration occurs on one grade by triangularization. By
+Lemma~\ref{dft:old}'s calculation at the deep weight and
+the inverse Gram formula the resulting rank-four systems
+are those of the actual old constituents. In particular
+their roots are precisely those of Lemma~\ref{don:terminal}.
+Over the entire Artin image the determinant equals
+$\mu^2=\varepsilon^{-10}$ by the symplectic frame.
+Thus the trace of the Sen matrix is $-10=\sum_j h_{\tau,j}$
+including nilpotent coefficients. At these orders the
+local representations are continuous on finite-dimensional
+coefficient spaces and their Sen operators are the actual
+specializations by functoriality.
+
+Finally Corollary~\ref{dij:total} supplies the simple
+product polynomial on the full arithmetic column. The
+geometric quartics and commutation with the derivative
+come from Theorem~\ref{dij:jets}. At graph order $b$ the
+power $b$ kills the difference of the totals independently
+of weight order there, with the sign of the derivative
+fixed by Proposition~\ref{dce:derivative}. Apply
+Proposition~\ref{dfd:recover}. Its operators commute
+with $B$ since $S$ is functorial for all the commuting
+Hecke actions. This verifies the remaining hypotheses of
+Theorem~\ref{dtj:tensor}. The changes of outside parameter
+in \eqref{dqc:shift} leave the away coefficients unchanged
+and the sum of the four single-slot roots unchanged.
+All the deep tests on a shifted column have used its own
+weight variables, so the same verification applies on
+each of the finitely many nonzero columns.
+\end{proof}

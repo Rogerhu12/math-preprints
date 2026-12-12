@@ -1,0 +1,359 @@
+\section{A three-adic classical source with one unit spin reading}
+\label{cr3:section}
+
+Use the normalization and patch of Section~\ref{jh3:section}.
+The first sum spin character $d_1$ at a place $v$ is the
+restriction to $(0,0,1)$ in the coordinates at the end of
+Section~\ref{pfu:section}. It equals the first triangulation
+character, without an additional cyclotomic twist.
+In particular at the exact scalar weight its restriction
+to the local units is trivial. Write $K=F_v$,
+$q_K=\#k_v$, $e_K=e(K/\mathbf Q_3)$.
+
+\begin{lemma}\label{cr3:simple}
+Take a point of the exact scalar first-root kernel support.
+It need not be augmented. Suppose $d_1(\varpi_K)$ is a unit,
+and that for some $g_0\in G_K$ the corresponding value
+$d_1(g_0)$ by reciprocity is a simple eigenvalue of
+$\rho(g_0)$ at that point. Suppose the rank-four residue
+representation there in characteristic zero is Hodge--Tate.
+On the entire local Artin image $B$ of the prescribed
+primary, the first character gives a $G_K$-stable direct
+summand line of the underlying free module of $\rho$.
+On the $-2$ primary of the labelled Sen operator of $r$,
+over $B_C$ after extending the residue field to $C$, there
+is a basis with
+\[
+                   S_\tau+2=
+               \begin{pmatrix}0&b_\tau\\0&0\end{pmatrix},
+        \qquad b_\tau\in\mathfrak m_{B_C}
+                         \quad(\tau\mid v).
+\]
+The algebra $B_C$ means the local factor at the chosen
+residue embedding.
+\end{lemma}
+
+A simple value of the first character splits off a rank-one
+projector by polynomial division in one Galois matrix. Identities
+at regular weights make its image stable under the whole
+decomposition group on the Artin fibre. The orthogonal filtration
+then identifies the middle action and the possible upper entry of
+its Sen operator.
+
+\begin{proof}
+Take the empty-vertex Borel module before imposing the
+exact compact weight, as in Lemma~\ref{jh3:patch}.
+By projection onto the full local cluster and shrinking
+the weight and patch polydisc, the value of $d_1$ on
+$\varpi_K$ is a constant unit times an element $1+u$
+with $u$ topologically nilpotent in the finite algebra.
+Indeed at the fiber the difference from the residue value
+is nilpotent, so a power of this difference acting on a
+free summand has norm less than one after shrinking.
+Use a matrix norm in a fixed finite free envelope of
+that summand. Its induced topology on the finite image
+is the finite module topology. A power of the constant
+unit is also congruent to one. Thus integer powers give
+a continuous character on $\widehat{\mathbf Z}$:
+on the factor $1+u$ use the binomial series for exponents
+in $\mathbf Z_3$, converging uniformly since $u^m\to0$.
+Together with the actual compact character this gives
+a continuous character $\chi$ of $G_K$ by local
+reciprocity, with the convention of Section~\ref{cs:section}.
+This construction needs no integrality of the other three
+unramified readings.
+
+Write $R=\rho(g_0)$, $a=\chi(g_0)$ and
+$P(T)=\det(T-R)$. In the finite coefficient image perform
+monic division
+\[
+             P(T)=(T-a)Q(T)+P(a).
+\]
+The simplicity condition makes $Q(a)$ invertible after
+shrinking. Put $p=Q(R)/Q(a)$. The identities to be proved
+in this image are
+\[
+ P(a)=0,\qquad
+          (\rho(g)-\chi(g))p=0\quad(g\in G_K).
+ \tag{*}
+\]
+
+Here it is important to test the identities on whole
+deep fibers. Use the proof of
+Proposition~\ref{prop:asm-whole-trianguline} at each
+sufficiently deep weight. It places each entire local
+Artin factor over a patch character on a smooth
+fixed-type crystalline germ with ordered simple roots.
+At this weight the compact part of $\chi$ is
+$\operatorname{Alg}(-h_1)$ on units, and the parameter
+on that germ is
+$\operatorname{Alg}(-h_1)\operatorname{unr}(\beta_1)$.
+Its value at a uniformizer includes the original
+algebraic unit. Shrink the germ so that this value
+stays a unit and $Q(a)$ stays invertible. The same
+character construction is available on this germ and
+pulls back to the given one. At every field point of
+the germ,
+\[
+                 e_K v_3(\beta_1)=\sum_{\tau\mid v}h_{1,\tau}.
+\]
+The eigenline of the first return root has induced
+filtration jump at least $h_{1,\tau}$ at every label.
+The equality just obtained and weak admissibility force
+equality of every jump. The resulting line with coefficients
+is weakly admissible also on forgetting coefficients:
+its total equality is multiplied by the coefficient
+degree with the same normalization on both sides, and
+every rational subobject has the inherited ambient
+inequality. The crystalline equivalence
+\cite[Th\'eor\`eme~A]{afCF} therefore gives a Galois
+line. Its character is $\chi$ by the filtration jumps
+and return value, using \cite[Example~6.2.6(3)]{ASMKPX14}.
+At this point $p$ is the projection onto that line,
+since $a$ is simple. This proves both equations at
+every field point of the reduced germ. Each equation
+consequently holds in the germ and on the entire Artin
+factor. This argument with the smooth germ is made at
+the \emph{deep} weights only.
+
+Act with each entry of these equations on the projective
+Borel head. The independent deep grid is dense with all
+patch characters by the last paragraph of the proof of
+Proposition~\ref{prop:asm-whole-trianguline}. Thus every
+entry vanishes, and faithfulness gives $(*)$ in the
+pre-weight image. From $P(a)=0$ and Cayley--Hamilton,
+\[
+                (R-a)p=0,\qquad p^2=p,
+\]
+the latter since $Q(T)(Q(T)-Q(a))$ is divisible by
+$P(T)$. The residual rank is one. Passing to exact weight
+and the entire primary on the kernel preserves these
+matrix identities, so $\operatorname{im}p$ is a free
+line with the prescribed character. Only the underlying
+module has been split.
+
+Call this line $L$. The symplectic pairing gives a
+filtration $L\subset L^\perp\subset\rho$ with free
+successive pieces and outer characters $\chi$ and
+$\varepsilon_3^{-1}/\chi$. Indeed a generator of the
+primitive line pairs to a unit with some vector, giving
+a hyperbolic direct summand. At the compact character
+in the statement $\chi$ is unramified on the whole
+Artin algebra. Its Sen operator vanishes: after restricting
+to inertia the representation is trivial, including its
+unipotent part. After twisting by $\varepsilon_3^{-2}$
+the two outer operators are $-2,-3$, respectively.
+By functoriality on these free pieces the middle Sen
+polynomial is $(T+2)(T+3)$: multiply the characteristic
+polynomials along the filtration in
+Lemma~\ref{jh3:patch} and cancel the monic outer factors.
+The roots of the middle polynomial differ by a unit, so
+each middle eigenspace is a free line. Taking the exact
+$-2$ generalized projection gives an extension of the
+middle $-2$ line by the first line. On both the operator
+$S_\tau+2$ vanishes. The extension splits as a module
+over the local Artin algebra, giving the indicated matrix.
+At the Hodge--Tate residue point the operator is semisimple,
+so the upper entry reduces to zero.
+\end{proof}
+
+\begin{theorem}\label{cr3:extension}
+Let $B_0/L$ be as in
+Corollary~\ref{cor:asm-potentially-good-three}, with the
+potentially good hypothesis replaced by the following
+local data after finite extension. At each three-adic
+place allow good reduction or split semistable reduction
+of positive toric rank. In the good case fix any complete
+self-dual return flag. There are a preparation $F/L$
+and an original Jacquet primary with these sorted good
+readings and the actual good spherical system of
+$H^1(B_{0,F})$ for which
+\[
+ H^*\mathcal F_\delta
+       \left(\boxtimes_{\tau\in I}\mathcal E_\tau\right)\ne0 .
+\]
+The claim here concerns the horizontal extensions on the
+whole flag. It imposes no bound on the crystalline slopes.
+\end{theorem}
+
+Ordinary and Klingen local support give a disc of joint
+first-kernel characters approaching the strict augmentation.
+Marked period lifts on the good factors and the local extension
+calculation on the toric factors identify the horizontal action
+on its coefficient jets. Specialization of the finite projective
+cluster transfers the resulting nonvanishing to the original
+diagram.
+
+\begin{proof}
+Choose $F$ by Theorem~\ref{thm:asm-prepared-source},
+including the local splitting and semistable fields and
+all old bad primes as in Corollary~\ref{mso:toric}.
+This also works when the elliptic quotient is supersingular:
+the preparation uses the finite local extensions and
+their normal closures, whose solvability is independent
+of the slopes. The original three-adic frame, the old
+unipotent conditions and the good spherical polynomials
+are those in the proof of
+Corollary~\ref{cor:asm-potentially-good-three}. For the
+positive toric ranks the filtrations are those of
+Corollary~\ref{mso:toric} and Section~\ref{klg:section}.
+In particular the supersingular elliptic case has a
+Klingen line with character one and middle determinant
+$\varepsilon_3^{-1}$.
+
+Apply Corollary~\ref{klg:simultaneous} with the specified
+flags and the original old and free coordinates. This gives
+a disc in the joint-kernel support, including one fixed
+choice of the Klingen middle roots. Take a sequence of
+nonzero parameters tending to zero. Their patch-base
+coordinates converge to the strict augmentation, by the
+analytic presentation and Lemma~\ref{lem:augmented-global-hecke}.
+Constant discs are allowed when all choices can stay fixed.
+
+Use Lemma~\ref{jh3:patch} at this limit. The finite
+projective cluster contains the indicated summands of
+all sufficiently close points: the complementary
+characteristic factor of the separating operator is
+a unit at their readings by continuity. Good values
+here are evaluated by the chosen presentation lifts,
+which agree with the good system at augmentation.
+At any one of these nearby points take the simultaneous
+Artin summand of the kernel for the indicated data.
+The scalar image can be enlarged by the finitely many
+matrix readings in Lemma~\ref{jh3:patch}: if this
+splits a summand, take a nonzero local factor. All
+these splittings commute with the operators, since
+the latter use the matrix action over that same
+commuting algebra. Write $A$ for this local Artin
+image after extending coefficients to $C$, and $L'$
+for the multiplicity module there. It is nonzero by
+the matrix-unit description.
+
+At the good places the proof of
+Proposition~\ref{prop:asm-marked-period} applies separately
+to the corresponding labels. Its inputs are the actual
+Artin map to the local trianguline germ, the nonresonant
+ordering and the transverse Hodge planes. The first
+holds on the kernel by
+Proposition~\ref{prop:asm-whole-trianguline}, and the
+others hold on the puncture by the chosen marked discs.
+At the positive toric ranks use Lemma~\ref{cr3:simple}.
+The detecting Galois elements are those constructed
+in Corollary~\ref{klg:toric-disc}: the paired unramified
+values are separated on the rank-two puncture, the
+ordinary elliptic unit root differs from one at rank
+one, and the supersingular middle has no eigenvalue
+one on a nonempty open set of Galois elements. The
+first character is a unit in each case. Semistability
+gives the Hodge--Tate condition at these field points.
+Consequently on the indicated summand the high primary
+has the form
+\[
+   \left(\bigotimes_{\tau\in I} A^2\right)\otimes_A L',
+       \qquad N_\tau=b_\tau e_{12}^{\tau},
+       \qquad b_\tau\in\mathfrak m_A .
+\]
+Take the product of the first basis vectors tensored
+with an element of $L'$ nonzero modulo $\mathfrak m_A$.
+It is killed by every $N_\tau$ and has nonzero reduction,
+whereas every image of $N_\tau$ lies in the maximal
+ideal times the displayed module. This gives a vector
+outside the sum of those images. Its nonvanishing uses
+only Nakayama and the free labelled factors.
+
+The patch-base points converge to augmentation. The
+commuting projections used above give stable complements,
+and $W$ is projective over the base by
+Lemma~\ref{jh3:patch}. Thus the rank test of
+Corollary~\ref{dcd:families} applies, with zero locus
+taken on the whole projective space of that lemma.
+At the limit the localized source is concentrated in
+degree $D$ by Theorem~\ref{jh3:original}.
+The boundedness required for the products of the two
+cohomology objects follows from their presentations
+in the table of Theorem~\ref{pfu:unit} and
+Theorem~\ref{tsb:boundary}; this part uses no slope
+inequality on $\delta$. The external products and signs
+are the ones in the proof of Corollary~\ref{pfu:detection}.
+Corollary~\ref{dcd:families} now proves the assertion.
+\end{proof}
+
+\begin{corollary}\label{cr3:unit}
+Let $L/\mathbf Q$ be totally real, Galois and solvable.
+Let $B_0/L$ be a polarized abelian surface whose paired
+three-torsion image contains $\operatorname{Sp}_4(\mathbf F_3)$.
+Assume that at every place above three, after finite
+extension, either the semistable toric rank is positive
+or there is good reduction with at least one unit
+return root. Then $B_0$ has a holomorphic cuspidal
+source of parallel weight $(2,2)$ over $L$, with
+cuspidal degree-four transfer, realizing its $H^1$
+at every coefficient prime.
+\end{corollary}
+
+At good places a unit eigenvector extends to a self-dual return
+flag, and the split toric filtration supplies the required first
+character at the remaining places. The resulting classical
+comparison holds on an actual finite level with the smooth
+character obtained by removing the algebraic weight. Its good
+polynomials and the full residual image then permit descent to
+the stated ground.
+
+\begin{proof}
+In the good case take an eigenvector with unit eigenvalue
+over a finite coefficient field. Its line is isotropic,
+and its perpendicular is stable since the return preserves
+the alternating form up to a scalar. Lift an eigenline
+in the two-dimensional perpendicular quotient to obtain
+a stable Lagrangian plane, completing the self-dual flag.
+Raising the return to a positive power in any further
+unramified extension preserves the unit property.
+For positive toric rank the first character is already
+a unit by Section~\ref{klg:section}. Apply
+Theorem~\ref{cr3:extension} with these flags.
+On every scalar the sum character agrees with $\Omega$,
+since a scalar has unipotent index one. Hence the product
+of the first and fourth readings is unit valued.
+The cocharacter calculation following
+Corollary~\ref{pfu:detection} gives
+$v_3(\delta(t_\beta))=0$. Theorem~\ref{pfu:unit}
+identifies the nonzero cohomology with the smooth
+classical primary of weight $(1,1;-2)$ at each label.
+
+To pass to one level use the argument of
+Lemma~\ref{cc:finite-level} with the three-adic
+root lattices. In its notation the smooth torus
+character is $\delta\lambda^{-1}$ and the compact
+projection is the trivial one. For deeper opposite
+levels $m'\ge m$ a power of the strictly positive
+$z$ of Theorem~\ref{jh3:original} expands every
+opposite-root lattice of depth $m'$ to contain the
+corresponding one at depth $m$. The cosets in that
+lemma are consequently permuted by $K_{m,b}$, so the
+quotient of the smooth tower by the chosen level is
+a filtered union of $U_z$-nilpotent finite modules.
+Inverting the translation kills this quotient in the
+finite-slope construction. The invariant and trace
+arguments of the lemma are over characteristic zero
+with finite stabilizer quotients and apply to both
+canonical and subcanonical coefficients. This gives
+an actual finite-level coherent class. After removing
+the external algebraic factor the center is $|\cdot|^2$,
+by the formula for $\Omega$ in Lemma~\ref{jh3:labels}.
+
+At every good place $w$ outside the finite excluded set
+the Hecke polynomial $Q_w$ in the proof of
+Proposition~\ref{ncs:native-classical} equals the polynomial
+of $H^1(B_{0,F})$ at geometric Frobenius. All comparisons
+kept the original good action. The scalar operator has
+reading $q_w^{-2}$, so $P_w(X)=q_w^8 Q_w(q_w^{-2}X)$
+has the roots of that representation multiplied by $q_w^2$.
+The required polynomial is therefore the one for the
+twist by $\varepsilon_3^{-2}$. The proof of
+Lemma~\ref{lem:native-nonprincipal-local} gives
+$\operatorname{End}^0_{\overline L}(B_0)=\mathbf Q$
+from the residual image, and $F/L$ is totally real
+solvable Galois. Proposition~\ref{ncs:native-classical}
+with its ground field $L$, extension $F$ and
+$\ell_0=3$ now gives the assertion.
+\end{proof}

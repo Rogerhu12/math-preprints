@@ -1,0 +1,728 @@
+\section{The uniformizer Siegel correspondence on the dyadic Taylor family}
+\label{dts:section}
+
+Fix a totally real field \(F\), a finite extension \(E/\mathbf Q_2\)
+containing the images of its dyadic embeddings, and the marked
+Hilbert--Siegel tower of Section~\ref{sec:actual-hasse-complex}.
+Write \(L=\det\omega\) for the Hodge line. The unflagged dyadic level
+on each PEL chart is the stabilizer of the trace-self-dual symplectic
+lattice. One may take its two summands locally to be
+\(\mathcal O_{F_v}^{\,2}\) and
+\(\mathfrak d_{F_v/\mathbf Q_2}^{-1\,\oplus 2}\).
+The marked charts have prime-to-two polarizations. Use a fixed
+representable neat level, for instance a sufficiently small full
+principal level at an odd prime, before taking the effective
+component identifications. Keep all components of the full
+similitude tower under the correspondences below.
+
+This level is a choice for the Shimura variety on which completed
+and coherent cohomology are computed. The alternating lattice of
+a surface over \(\mathbf Q\) having polarization type \((1,2)\)
+has a two-dimensional radical modulo two. Substituting it for the
+self-dual lattice in the following construction would invalidate the
+Lagrangian calculation. A Hecke eigensystem attached to that surface
+can be treated here once its occurrence on the indicated tower is
+known. This distinction allows for arbitrary polarizations at the
+spectral step without imposing a principal polarization on the surface.
+
+Fix \(v\mid2\). Put \(K=F_v\), \(\pi=\pi_v\),
+\(e=e(K/\mathbf Q_2)\), \(f=[k_v:\mathbf F_2]\), \(q=2^f\), and
+\(v_2(2)=1\). The index of the local factor \(v\) will be omitted
+from the local universal abelian variety \(A\) and its torsion.
+The Siegel parahoric remembers an isotropic plane in \(A[\pi]\);
+the full flag inside that plane plays no role in the correspondence.
+In particular this is the first of \(e\) possible successive
+uniformizer steps in a rational-\(2\) translation.
+
+\subsection{The kernel and the target flag}
+
+Let \(\mathrm{Ha}\) be the total determinant Hasse invariant in
+characteristic two. A lift \(H\) of \(\mathrm{Ha}^{a}\), a section of
+\(L^a\), defines the tube \(V_s\) by boundedness of \(2/H^s\)
+in local integral frames. The Hodge height \(w\) on this tube is
+\(v_2(H)/a\) if \(1/s<1\); the valuations of the local Hasse
+determinants add to \(w\). Increase \(s\) so that
+\(w\le 1/(as)<1/8\) and \((a+1/2)/(as)<1/2\).
+The local summand \(w_v\) is then at most \(w\).
+
+\begin{lemma}\label{dts:plane}
+On the geometric abelian locus of the tube, write \(C\) for the
+\(v\)-part of the level-one canonical group and let \(P=C[\pi]\).
+The module \(C\) is a free Lagrangian summand of rank two over
+\(R=\mathcal O_K/(2)\). The plane \(P\) is Lagrangian for the
+perfect uniformizer pairing on \(A[\pi]\). Every complementary
+Lagrangian plane \(D\) in \(A[\pi]\) equals
+\(\widehat D[\pi]\) for some complementary Lagrangian summand
+\(\widehat D\) to \(C\) in \(A[2]\).
+\end{lemma}
+
+On the ordinary tube the canonical subgroup is a free Lagrangian
+over $\mathcal O_K/(2)$, also along a boundary specialization by
+the semiabelian uniformization. Multiplication by $\pi^{e-1}$
+identifies reduction modulo $\pi$ with the uniformizer torsion. A
+complementary plane is the graph of a symmetric matrix, so
+lifting its three entries gives the required complementary
+summand.
+
+\begin{proof}
+First suppose the abelian variety has good reduction over the
+valuation ring of a classical point, after finite extension. The
+\(v\)-divisible group has height \(4ef\) and dimension \(2ef\).
+For its level-two canonical group \(C_2\),
+\cite[Theorem~1.1(1)--(3), Corollary~1.2]{Hattori12Dyadic} gives
+\(C_2(\overline K')\simeq(\mathbf Z/4)^{2ef}\) and
+\(C_2(\overline K')[2]=C(\overline K')\), where \(K'\) is the
+field of the valued point. The Hodge--Tate kernel description makes
+\(C_2\) stable under \(\mathcal O_K\). Thus it is a direct sum
+of cyclic modules of lengths \(b\le2e\) over \(\mathcal O_K\).
+On one such summand the kernel and the image of \(2\) have lengths
+\(\min(e,b)\) and \(\max(0,b-e)\). The latter is contained in the
+former, and they are equal on \(C_2\) by its \(\mathbf Z/4\)-freeness.
+Every nonzero summand therefore has length \(2e\); comparison of orders
+gives two such summands. In particular \(C\simeq R^2\).
+Its inclusion in \(A[2]\simeq R^4\) is split: if its two basis
+columns were dependent modulo \(\pi\), a relation with a unit
+coefficient, multiplied by \(\pi^{e-1}\), would contradict
+injectivity. Canonical duality
+\cite[Theorem~3.5(1)(b)]{Hattori12Dyadic} and the perfect PEL
+polarization make \(C\) isotropic. Trace duality, after trivializing
+the inverse different, gives the same assertion for the alternating
+\(R\)-pairing, since \(C\) is stable under every multiplier in \(R\).
+
+At a point specializing to the boundary, the Mumford presentation
+\([Y\longrightarrow G]\) has semiabelian part \(G\) with torus \(T\)
+and good abelian quotient \(B\). Its identity formal group gives
+the canonical subgroup in \(G[2]\) as in
+Section~\ref{sec:actual-hasse-complex}. The preceding freeness argument
+applies to \(G[4]_v\) as well: its dimension is still \(2ef\), and
+the toric block of Verschiebung is invertible. The purely multiplicative
+case gives the assertion directly from \(T[4]_v\).
+For isotropy use the filtration
+\(T[2]\subset G[2]\subset A[2]\) on geometric points. The first
+term pairs with the lattice quotient \(Y/2Y\), its orthogonal is
+\(G[2]\), and the induced pairing on \(G[2]/T[2]\) is the one on
+\(B[2]\). The inverse image of \(C_B\) in \(G[2]\) is \(C\):
+its reduction modulo valuation \(1-w_v\) is the Frobenius kernel,
+by functoriality, equality of ranks, and the full torus kernel.
+This is the uniqueness criterion of Hattori's Theorem~3.5(1).
+The isotropy of \(C_B\) therefore gives that of \(C\). This use of
+the Mumford filtration is also described in
+\cite[\S3.3, \S4.1, Remark~4.1.2]{AIP15Siegel}.
+
+Let \(M=A[2]\). Multiplication by \(\pi^{e-1}\) identifies
+\(M/\pi M\) with \(M[\pi]\). Transport the reduction modulo \(\pi\)
+of the perfect \(R\)-pairing to \(M[\pi]\) by this isomorphism.
+The resulting form agrees up to a nonzero residue scalar with
+the one from the self-dual \(\mathcal O_K\)-lattice on its
+uniformizer torsion. In particular it is perfect even when the
+restriction of the two-torsion pairing vanishes there. Complete
+a basis of \(C\) to a symplectic basis of \(M\): choose two dual
+vectors by perfectness, then add a multiple of a vector of \(C\)
+to one dual vector to remove their skew cross entry. In these
+coordinates \(D\) is the graph over the second plane of a symmetric
+\(2\)-by-\(2\) residue matrix. Lift its three independent entries
+to \(R\). Its graph is the required \(\widehat D\).
+\end{proof}
+
+The correspondence has one sheet for each \(D\), hence \(q^3\) sheets
+over a geometric abelian point with its canonical flag. Its second
+map sends \(A\) to \(A/D\) with its transported markings. In a PEL
+chart one may represent the polarization change by a totally positive
+\(\xi\in\mathcal O_F\) of valuation one at \(v\) and zero at the
+other dyadic places; the descended polarization is induced by
+\(\xi\lambda\). Such \(\xi\) exists by approximation, and its other
+ideal factors and the transported markings are retained on the
+labelled components. This is the construction of
+\cite[\S1.4, pp.~2471--2473]{dtsBijakowski}. The choices
+\(\widehat D\) supply estimates for each sheet counted once.
+
+\begin{proposition}\label{dts:target}
+For \(y=A/D\) and \(x=A\), let \(\Phi:L_y\to L_x\) be the
+pullback on Hodge determinants and \(d=v_2(\Phi)\) in integral frames.
+At every abelian point, including points with semistable degeneration,
+\[
+                 0\le d\le w_v/2,\qquad w(y)=w(x)-d.
+\]
+The isogeny maps the geometric canonical plane of \(x\)
+isomorphically onto the geometric canonical plane of \(y\).
+\end{proposition}
+
+At good reduction the maps on invariant differentials compare the
+degrees of the kernels in the factorization of the isogeny. At a
+toric boundary the corresponding comparison takes place on the torus
+and the abelian quotient. Passing to the relevant torsion identifies
+the two planes on the generic fibre.
+
+\begin{proof}
+At good reduction take finite flat closures in \(A[2]\) after an
+extension defining the subgroups. The two isogenies in
+\(A\longrightarrow A/D\longrightarrow A/\widehat D\) have integral
+pullback on invariant differentials. Their composite has determinant
+valuation exactly \(w_v/2\) by
+\cite[Proposition~3.7(1)--(3)]{Hattori12Dyadic} on the \(v\)-factor.
+For the Mumford presentation, the map on its semiabelian part is the
+quotient by the closure of \(D\cap G[2]\), with the lattice enlarged
+by lifts of its remaining elements. Apply the same description
+to \(\widehat D\). As \(C\subseteq G[2]\), the subgroup
+\(\widehat D\cap G[2]\) is a full complement to \(C\) in \(G[2]\).
+The same proposition on the semiabelian \(2\)-divisible group gives
+the same determinant valuation for the composite. For a purely toric
+factor the intersection with \(G[2]\) is zero, so both determinants
+are units. Additivity of the valuations proves the two inequalities.
+
+In frames write \(V_x,V_y\) for the determinants of Verschiebung.
+Naturality on invariant differentials in characteristic two gives
+\(\Phi(V_x-\Phi V_y)=0\bmod 2\), valid on the semiabelian formal
+groups too. It implies \(v_2(V_x-\Phi V_y)\ge1-d>w(x)\) for any
+integral lifts. Hence \(d+w(y)=w(x)\), and all unchanged local
+factors keep their Hodge heights. By
+\cite[Theorem~3.5(3)]{Hattori12Dyadic}, both level-one canonical
+groups are their lower ramification subgroups at index \(1/2\).
+Indeed \(w_v<1/2\) and the permitted interval at two is
+\((w_v,1-w_v]\), also containing \(1/2\) at the target.
+The isogeny carries the kernel of reduction at this index into
+the target kernel. Its geometric kernel \(D\) is disjoint from
+\(C\), since \(D\subset A[\pi]\) is transverse to \(P\).
+The canonical groups have the same geometric order, so the
+inclusion of their images is equality. Taking their \(\pi\)-torsion
+gives the assertion. The argument in the purely toric case uses
+the isomorphism on the torus. All these assertions about flags are
+on the generic fibre.
+\end{proof}
+
+\subsection{One fixed integral scale on the marked levels}
+
+At scalar weight \(k=2+h\) let \(h=aK_0z\), with \(z\) the coordinate
+on a closed unit disc and \(K_0\) a positive integer divisible by
+four and by the fixed tame weight periods. The Hasse trivialization
+identifies a section at such an integral weight with its quotient
+by \(H^{K_0z}\). This description on the integral exponents
+determines the following analytic operator on the weight disc.
+
+\begin{proposition}\label{dts:bounded}
+The supplementary-kernel correspondence for each \(v\mid2\) induces
+a bounded endomorphism on the same-radius scalar Hasse complexes of
+Section~\ref{sec:actual-hasse-complex}. At every classical integral
+weight it acts by
+\[
+            U_{\pi,v}=q^{-3}\operatorname{Tr}_{p_1}
+                          \bigl(\phi_D^*p_2^*(-)\bigr),
+\]
+where \(\phi_D:A\to A/D\) is the universal isogeny. There is a
+single power of two for all \(v\) making these maps and the
+comparison with each marked tame Taylor level integral. It is
+independent of the number of levels, of their degrees and of \(z\).
+The endomorphisms commute on the rational complexes, up to bounded
+homotopy, with one another, the full dyadic compact operator, and the
+prime-to-two operators and level comparisons with their component
+translations.
+\end{proposition}
+
+The two isogeny legs extend on the models attached to their
+respective lattice chains. The tube and weight substitutions
+take values in a fixed finite algebra pulled back to the marked
+level. A single conductor then sends the coefficients into the
+raw module, where one can take the trace. The bound is independent
+of tame level and weight.
+
+\begin{proof}
+Use the finite correspondence for the unflagged lattices and insert
+the sheet condition after restricting its source to \(V_s\). Lemma~\ref{lem:hasse-dyadic-formal-group}
+gives a finite \'etale canonical group on the marked toroidal
+tube since \(1/(as)<1/8\). Its integral endomorphisms preserve
+the formal ball. The idempotent at \(v\) acts on the group killed
+by two through \(\mathcal O_F/2\), and multiplication by \(\pi\)
+on this summand acts through \(\mathcal O_K/(2)\). Thus the
+kernel \(P\) in Lemma~\ref{dts:plane} is finite \'etale on
+the abelian locus: after trivializing the two-torsion both
+operations act on finite locally constant groups. There the
+supplementary-kernel condition is open and closed, being the
+vanishing of the intersection of two such planes. Denote its
+idempotent by \(j\). In local integral frames put
+\[
+         R_D=\Phi^a H_y/H_x,\qquad B_D=H_x/H_y .
+\]
+Proposition~\ref{dts:target} gives \(v_2(B_D)=ad\).
+For any lifts of the Hasse determinants the difference of their
+\(a\)-th powers factors through their difference, with integral
+cofactor. Their errors relative to \(H\) are divisible by two.
+Consequently
+\[
+ v_2(R_D-1)\ge 1-d-aw>1/2,\qquad
+ T_y=B_D^{\,s}T_x,\qquad T_x=2/H_x^s.
+ \tag{1}\label{dts:estimate}
+\]
+In particular \(R_D^{K_0}\) belongs to \(1+4\mathcal O^+\): for
+\(v_2(t)>1/2\) the square of \(1+t\) differs from one by an
+element of valuation \(>1\), and its fourth power by an element
+of valuation \(>2\). The interpolation multiplier
+\(\exp(z\log R_D^{K_0})\) is a bounded convergent power series in
+\(z\). In addition the weight-two determinant factor is integral.
+These estimates use the same-radius target \(V_s\) at an individual
+place. The strictly smaller target needed for compactness comes
+from the original product of full complementary moves.
+
+Work on each marked PEL piece before taking its effective quotient.
+The local multiplier of \(t_v(\pi)\) need not be a rational adele.
+Here is a lattice description that makes both integral projections
+forgetful projections in a common PEL datum. Write the source pairing
+on its rational \(F\)-space as
+\(\psi(x,y)=\operatorname{Tr}_{F/\mathbf Q}b(x,y)\).
+Fix the lattice \(\Lambda_0\) of the marked piece, including its
+fractional ideals and its prime-to-two marking. For one reference
+kernel form the overlattice \(\Lambda_1\) by adjoining at \(v\)
+the lifts in \(\pi^{-1}\Lambda_{0,v}\) of its two residue
+directions and leaving the lattice unchanged away from \(v\).
+This is a global lattice by intersection with the rational vector
+space. The compact stabilizer of the two lattices, with the given
+tame marking and rational multiplier, is the intersection of the
+two single-lattice stabilizers: at \(v\) this says precisely that
+the chosen isotropic residue plane is preserved. On each other
+marked orbit use its transported pair. Once the finite multiplier
+labels are retained, the stabilizers are taken in the
+common-rational-multiplier group as in the component description
+of Section~\ref{gf:section}; changing the reference kernel by a
+derived symplectic element does not change a multiplier label.
+
+On \(\Lambda_0,\Lambda_1\) use respectively the forms \(\psi,2\psi\).
+They are integral: on the enlarged isotropic half the cross pairing
+requires at most one factor \(\pi^{-1}\) locally, and \(2/\pi\)
+is integral. A symplectic lift of the chosen isotropic half at \(v\)
+gives this description even at \(e=1\). They are positive rational
+multiples of one rational pairing as required in
+\cite[\S2, (2.1) and Example~2.4]{dtsLanFlat}. With both marking
+elements \(g_j=1\) these are two lattice indices for that datum;
+both are stable under the maximal order \(\mathcal O_F\).
+The generic isogeny from the first universal abelian scheme to
+the second is the lattice inclusion, with kernel the indicated
+plane. In the notation of
+\cite[Proposition~7.1, (7.2)]{Lan17RamTor}, take the source index
+set \(\{0,1\}\) and level equal to the intersection just described;
+each target has its own singleton index and its own stabilizer.
+The required inclusions and stabilization at all places follow
+from this choice. At the second end one may take \(\Lambda_1\)
+as the ambient reference lattice: the rational group is identical,
+and the remaining index is an \(\mathcal O_F\)-lattice in that
+same rational space. Compatible projective fans are obtained by
+common refinement. This uses two instances of (7.2).
+Changing the reference lattice back to \(\Lambda_0\) gives
+the identical two-index source. Both descriptions carry the
+same universal tuple (2.1), its integral level and the same
+fan in the rational unipotent cone. The universal property of
+\cite[Theorem~6.1(6)]{Lan17RamTor} gives morphisms in both
+directions extending the identity on the dense interior.
+Separatedness makes their composites the identity.
+
+For precision, the polarization specified by the second generic
+leg is the one with pairing \(\psi_\xi=\operatorname{Tr}(\xi b)\)
+on \(\Lambda_1\). This is integral with dyadic degree prime to
+two by the valuation conditions on \(\xi\). The singleton model
+for \((\Lambda_1,2\psi)\) identifies with the one for
+\((\Lambda_1,\psi_\xi)\) after transporting the fan and markings.
+Indeed their rational groups and integral level stabilizers are
+the same: by trace duality, for an \(F\)-linear map having
+rational multiplier is the same condition for \(2b\) as for
+\(\xi b\). The two generic moduli identifications preserve the
+abelian scheme and its \(\mathcal O_F\)-action and replace its
+polarization by \(\xi/2\), respectively \(2/\xi\), times the
+old one. These are actual generic polarizations in the two
+marked moduli problems, since their forms are integral on
+\(\Lambda_1\) and \(\xi\) is totally positive. On each normal
+singleton toroidal model the universal semiabelian scheme and its
+semiabelian dual already exist. The generic polarization for the
+other pairing extends uniquely as a homomorphism between them by
+\cite[Proposition~3.3.1.5, Definition~5.3.2.1]{dtsLanRev};
+the definition of a degenerating family requires the polarization
+and marking on a dense abelian open. These are supplied by the
+generic identification. On a Mumford presentation the
+unpolarized degeneration pairing has arguments \(Y\times X\),
+where \(Y\) is the lattice of periods and \(X\) the torus-character
+lattice. Its valuation is unchanged when the polarizing map
+\(Y\to X\) is multiplied by \(\xi/2\). In symmetric-form
+coordinates obtained by inserting that map in the second argument,
+this replaces the form \(B(y,\phi y')\) by
+\(B(y,(\xi/2)\phi y')\). It is an invertible rational linear
+change of cone coordinates, positive at every real embedding,
+and equivariant for the same cusp stabilizer. The integral lattice
+of unipotent translations is \(U_\Phi(\mathbf Q)\cap H\) for
+the unchanged level and unipotent group. Thus a valuation lies
+in a given cone precisely when its reexpressed valuation lies
+in the transported cone. The universal property in
+\cite[Theorem~6.1(6)]{Lan17RamTor} supplies a morphism in both
+directions. Their composites are the identity on the dense
+generic locus and hence everywhere by separatedness. This proves
+the claimed identification with its reduced boundary and Hodge
+line. All prime-to-two class changes remain on the target
+markings. Thus (7.2) applies on the integral pieces even when
+\(v\) is nonprincipal or its individual multiplier is not rational.
+
+On normal affinoids over the
+source tube extend the bounded functions \(j,jB_D\) and
+\(j(R_D^{K_0}-1)/4\) across the horizontal boundary, putting them
+equal to zero on the other open components before extension.
+Proposition~\ref{dts:target} gives their bounds on every abelian
+point including those specializing to the boundary. Bounded
+extension across the residual nowhere dense analytic closed set
+and uniqueness hold by
+\cite[Proposition~2.13(a),(b)]{Lutkebohmert22Extension}.
+The identities of bounded functions, including the coordinate
+substitution on the \(j\)-component, extend by uniqueness.
+
+In a fixed finite system of affine trivializations write \(B\)
+for the raw source algebra with \(H_x^sT_x=2\), \(B^\flat\)
+for its quotient by its two-power torsion and \(N\) for the
+normalization of \(B^\flat\) in its generic affinoid. Excellence
+gives finite normalization and the generic algebra is normal.
+A power-bounded element is integral over \(B^\flat\): its powers
+are all in a fixed dilate of the open ring of definition and thus
+span a finite \(B^\flat\)-module stable under multiplication by the
+element. In particular the three extended functions belong to \(N\).
+There are integers \(c,m\) with \(2^cN\subseteq B^\flat\) and
+\(2^m B[2^\infty]=0\). Take common maxima on the finite cover.
+Define the \(B\)-linear map
+\[
+          N\longrightarrow B,\qquad
+          b\longmapsto 2^m\,\widetilde{2^c b}.
+          \tag{2}\label{dts:conductor}
+\]
+The right side is independent of the lift from \(B^\flat\).
+In each overlap the prescription is canonical with these common
+exponents. On the generic fibre it multiplies by \(2^{m+c}\).
+For each tame refinement use the tensor of this map to its raw
+source algebra. In particular the construction uses the actual
+map (2) before changing level. It does not require normalization
+to commute with ramified toroidal base change.
+
+In particular, on an affine part of an actual level diagram let
+\(A'_y\) be the target chart before imposing its tube relation,
+and \(B'\) the raw source with \(T_x\). The true target leg
+already gives \(A'_y\to B'\). In frames pulled from the fixed
+lower charts its extension to the tube algebra is
+\[
+ A'_y\langle T_y\rangle/(H_y^sT_y-2)
+ \longrightarrow (j\otimes1)(N\widehat\otimes_B B'),\qquad
+ c\longmapsto(j\otimes1)\,p_2^*c,\quad
+ T_y\longmapsto (jB_D)^s\otimes T_x .
+\]
+Indeed \(H_y^s(jB_D)^sT_x=2j\) holds already in \(N\), where
+\(T_x\) is the original coordinate; pulling it to the actual
+level through the diagram gives the asserted relation. For the
+weight variable, use the convergent series in \(jN\langle z\rangle\)
+and then its base change. Line and cusp coefficients use their
+actual maps on the level diagram. Only after these substitutions
+does the \(B'\)-linear conductor send the resulting coefficients
+to the raw module. This constructs a map to the required tensor
+algebra even if the normalization of \(B'\) is strictly larger.
+
+The substitution in (1) takes all powers of \(T_y\) into the same
+finite algebra before (2) is applied. The logarithm and exponential
+after extracting the factor four have integral convergent
+coefficients over this algebra. Tensor (2) with the source reduced
+boundary ideal and then multiply in the raw algebra. Pullback of
+the target boundary ideal lies in the source boundary ideal,
+since every source boundary component maps to the target boundary.
+On the first leg, trace on the finite Stein algebra takes the source
+ideal into the reduced target ideal: in a normal closure every
+conjugate vanishes at every height-one prime above a target boundary
+divisor, so its trace does too. Thus the construction works for
+both canonical and subcanonical sections.
+
+For either leg \(p\), the two columns for the tube relation use
+\(\mathcal I\otimes p^*L^b\), with the appropriate boundary ideal
+\(\mathcal I\) or with \(\mathcal I=\mathcal O\).
+The higher direct images vanish for these columns by
+\cite[Proposition~7.5, (7.6)--(7.9) and the assertion on higher direct images following (7.2)]
+{Lan17RamTor} and the projection formula. Both the integral ideals
+and their direct images are torsion-free over the coefficient DVR.
+Derived scalar reduction, direct sums of the coordinate powers at
+fixed precision, and the inverse limits of their surjective column
+reductions therefore compute the same derived pushforward. Passing
+to the cone of \(H^sT-2\) gives the maps on the raw tube complexes.
+Here the pulled-back line is always the one belonging to the leg
+being pushed forward; the intervening map of different lines is
+\(\phi_D^*\). The trace factor in
+\cite[Definition~1.7]{dtsBijakowski} is \(2^{-3f}=q^{-3}\), since
+the three symmetric root coordinates each have \(q\) residues.
+Increase the fixed scale by \(2^{3f}\) and take the maximum over
+the finitely many \(v\).
+
+For completeness, on the abelian generic locus the two maps for
+disjoint places compose in either order by taking the indicated
+kernel at each place. At a single place the positive translations
+of respective lengths \(3b\) and \(3b'\) compose in length
+\(3(b+b')\). In a cusp frame their unipotent coordinates are
+the three symmetric entries modulo \(\pi^b,\pi^{b'}\);
+the composed correspondence runs through the entries modulo
+\(\pi^{b+b'}\) with multiplicity one. This is also the
+length-additive Iwahori product, with the same cosets at the
+Siegel parahoric because the translation centralizes its Levi.
+Thus it commutes with the full \([2]\) translation. At every
+disjoint tame level the choices and the component translations
+form the actual pull--trace Hecke diagrams. On common refinements
+the two expressions agree on the torsion-free direct-image
+columns, as they agree on the generic locus. For a raw quotient,
+apply the fixed conductor and the common torsion bound on
+the source ideals of the tube relation as in
+Section~\ref{sec:actual-hasse-complex}. The column comparison
+gives natural equalities in the derived category; the finite
+affine Čech refinements and integral pro-free resolutions there
+give bounded homotopies for representatives. Equivalently one
+may take the two equal maps on the common diagram before choosing
+the lifts to resolutions. Only fixed dyadic conductor maps occur.
+All odd coset sums, regardless of their lengths, are sums of
+integral maps. No normalized tame average enters this bound.
+\end{proof}
+
+In the conventions of this proposition the exact power relation
+uses the unit \(\epsilon=2/\pi^e\):
+\[
+                   U_{[2],v}=[t_v(\epsilon)]\,U_{\pi,v}^{\,e}.
+                   \tag{3}\label{dts:power}
+\]
+Here both sides are unscaled and \(t_v(a)\) denotes the same Siegel
+cocharacter evaluated at \(a\); the notation on the right includes
+its actual action on the marking and coefficient. The \(q^{-3e}\)
+normalization on the left is the product of the \(e\) one-step
+normalizations. Extra powers of two chosen for integral complexes
+are to be restored separately on each side.
+
+\subsection{Arithmetic roots and their joint occurrence}
+
+Use the positive Siegel direction with
+\(t_v(a)=\operatorname{diag}(a,a,1,1)\), changing both Borel and
+right-versus-left action together when using the transposed convention.
+Let \(P_v\) denote its Siegel parahoric. Volumes in a raw finite
+double coset are normalized to give the parahoric volume one.
+For the arithmetic readings in this subsection take the trivial
+\emph{unitary} central character. The integral correspondence of
+Proposition~\ref{dts:bounded} is defined before this restriction.
+On the characteristic-zero space one can select the character by
+averaging over the finite narrow ray quotient of the centre at
+the fixed central level. Indeed the positive real scalars and
+the central level units act trivially in this normalization,
+and the Taylor markings modulo scalar units leave that level
+unchanged. This average plays no role in the integral bound.
+
+At parallel scalar weight \(k\) the correspondence is \(q^{k-3}\)
+times the raw positive double coset in the unitary normalization.
+To check this also for a nonprincipal prime, write \(\Lambda_h\)
+for the rational vectors in \(h\widehat\Lambda\), where \(h\)
+is a finite adelic marking. Put \(s(h)=|\nu(h)|_f\), using the
+product of the normalized finite absolute values. At each real
+place use periods \(x-Zy\). For a rational positive similitude
+\(a=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\)
+put \(Z'=(AZ+B)(CZ+D)^{-1}\). The transformed period is
+\[
+ (A-Z'C)x+(B-Z'D)y
+       =\nu(a)(CZ+D)^{-t}(x-Zy).
+\]
+Indeed the second block is minus the first times \(Z\), and
+multiplication of the first by \((CZ+D)^t\) on the left gives
+\(\nu(a)I_2\) by symmetry of \(Z'\) and the similitude identities.
+The pullback of the \(k\)-th power of the determinant of the
+differentials thus contributes
+\(\nu(a)^{2k}\det(CZ+D)^{-k}\) at this place.
+If \(F_h\) is the geometric coefficient, the coefficient
+\(\varphi_h=s(h)^{-k}F_h\) therefore transforms by the product
+of the unitary slash factors
+\(\nu(a)^k\det(CZ+D)^{-k}\). This follows on substituting
+\(s(ah)/s(h)=\prod_{\tau\mid\infty}\tau(\nu(a))^{-1}\)
+in the pullback law for \(F_h\).
+
+In a local symplectic frame adapted to the plane, put
+\(n(X)=\left(\begin{smallmatrix}I_2&X\\0&I_2\end{smallmatrix}\right)\).
+The quotient leg is the inclusion
+\(\Lambda_h\subset\Lambda_{h g_X}\) for the finite translate
+supported at \(v\) given there by
+\[
+ g_X=n(X)\operatorname{diag}(I_2,\pi^{-1} I_2)
+       =(\pi^{-1}I_4)n(X)t_v(\pi).
+\]
+Indeed the new generators modulo the old lattice are
+\(\pi^{-1}(Xy,y)\), exactly the graph of a supplementary
+Lagrangian as \(X\) runs over lifts of symmetric residue
+matrices. The first plane maps to the first plane in the new
+frame. These are also the three residue coordinates of
+\(P_vt_v(\pi)P_v/P_v\), since conjugation by \(t_v(\pi)\)
+multiplies the upper symmetric block by \(\pi\) and its
+intersection with \(P_v\) retains the full Levi and lower
+parahoric block. In inverse quotient coordinates the matrix is
+\(g_X^{-1}=\pi(n(X)t_v(\pi))^{-1}
+=\left(\begin{smallmatrix}I_2&-X\\0&\pi I_2\end{smallmatrix}\right)\).
+Thus the change of sign permutes the residue coordinates.
+
+The inclusion is the identity on the complex period space, and
+\(s(g_X)=q\). On converting the pullback to unitary coefficients
+each term acquires \(s(hg_X)^k/s(h)^k=q^k\). The trace contributes
+\(q^{-3}\). The central translate \(\pi^{-1}I_4\) acts trivially
+on the specified character. On a general unitary central character
+\(\omega\) the result would instead be
+\(q^{k-3}\omega_v(\pi)^{-1}[P_vt_v(\pi)P_v]\).
+This calculation uses only the ideal norm at \(v\) and assigns
+no archimedean value to the local uniformizer.
+
+There is also a direct check on the integral Betti coefficient
+for regular \(k\). Let \(V\) be the algebraic coefficient actually
+used for the diagonal action on cochains, after the chosen dual.
+Write \(c\) for its parallel central exponent and \(m=k-3\). Its
+derived highest weight is \((m,m)\), so \(c\) is even. In each
+embedding the extreme exponents of \(t_v\) on \(V\) are
+\(c/2-m,\ c/2+m\): the minuscule direction pairs with the two
+signed extremes of \((m,m)\) by \(-m,m\), and its central
+component contributes \(c/2\). The coefficient matrix in the
+normalized coset sum is
+\[
+                q^{-(c/2-m)}V(t_v(\pi)).
+                \tag{4}\label{dts:betti}
+\]
+Indeed the finite adelic frame for a marking \(u\) is
+\(V(u_2)^{-1}\) times its rational value, and translation by \(g\)
+therefore inserts \(V(g_2)\) on reconversion. Passing from the
+unitary finite part to the cohomological finite part inserts
+\(\lvert\nu\rvert_v^{-c/2}\), because the diagonal action of the
+real connected centre on the coefficient pairing is trivial.
+The two scalar factors at \(t_v(\pi)\) have product
+\(q^{-(c/2-m)}q^{c/2}=q^{k-3}\), as above.
+
+On the integral weight basis a vector whose exponents exceed
+the minimum by \(j_\tau\ge0\) carries the factor
+\[
+ \bigl(N_{K/\mathbf Q_2}(\pi)/q\bigr)^{c/2-m}
+                     \prod_{\tau:K\hookrightarrow E}\tau(\pi)^{j_\tau}.
+\]
+Its valuation is \(\sum_\tau j_\tau/e\ge0\). The first factor is
+an actual unit, including its sign. This proves integrality on
+the weight lattice and on the lattices obtained by multiplying
+each entire grade by a power of the coefficient uniformizer,
+since the matrix is diagonal in both. Thus inserting this
+operator as an additional finite test at a regular weight costs
+one fixed scale; there is no inverse nonunit depending on \(k\).
+
+\begin{proposition}\label{dts:spherical}
+Suppose a classical cuspidal packet with trivial unitary central
+character actually occurring at the marked tame level is spherical at every \(v\mid2\). At \(v\)
+write \(s_{v,1},\ldots,s_{v,4}\) for the four spin parameters in
+the unitary normalization, using the Frobenius direction of the
+upper-block positive double coset of \cite[\S2.4]{BCGP21}. Assume
+these have the same complex absolute value. On its Siegel-parahoric
+oldspace the characteristic polynomial of \(U_{\pi,v}\) in the
+local factor is
+\[
+                     \prod_{j=1}^4
+                        (X-q^{k-3/2}s_{v,j}).
+                        \tag{5}\label{dts:polynomial}
+\]
+Each choice of one root for each \(v\) occurs on a nonzero vector
+in the oldspace, with the given away-from-two packet. This includes
+repeated roots.
+\end{proposition}
+
+Purity excludes the exceptional ratios in the inducing characters.
+The Jacquet calculation then lists the readings on the old space with
+multiplicities. Taking a common eigenline inside a nonzero primary
+space works also when several roots coincide.
+
+\begin{proof}
+In Borel coordinates the multiset of spin characters of the normalized
+inducing datum is
+\(\{\sigma,\chi_1\sigma,\chi_2\sigma,\chi_1\chi_2\sigma\}\),
+evaluated at \(\pi\) in the indicated direction.
+Purity excludes all ratios \(q^{\pm1}\).
+By \cite[Proposition~2.4.6(1),(2)]{BCGP21} the normalized
+unramified induction is irreducible and is the spherical local
+constituent. These are statements of smooth characteristic-zero
+representation theory over a local field: one may use a split odd
+coefficient prime different from the residue characteristic and
+transport the scalar field if using the conventions of that
+reference. No assertion on a dyadic integral invariant vector is
+needed here.
+
+For this principal series the Siegel Jacquet module has four Bruhat
+subquotients, indexed by the Weyl cosets for the Siegel Levi. Each
+has one line of hyperspecial Levi invariants: its \(\mathrm{GL}_2\)
+factor is a spherical unramified principal series, whose
+hyperspecial invariants have dimension one by Iwasawa
+decomposition. Normalized Jacquet restriction identifies the
+translation on parahoric invariants with the Levi central element
+on these invariants times \(\delta_P(t_v(\pi))^{-1/2}=q^{3/2}\).
+Indeed conjugation contracts the three parameters of
+\(\operatorname{Sym}_2(\mathcal O_K)\) by \(\pi\).
+The four resulting central characters are exactly the four
+displayed spin values. These are the parahoric Jacquet comparison
+and its four explicit constituents in
+\cite[Proposition~2.3 and \S7.2.1]{dtsMY}; that reference uses the
+inverse uniformizer for its opposite torus representative.
+Taking invariants by the compact Levi subgroup is exact over
+characteristic zero, so this computation gives a characteristic
+polynomial with multiplicities even when the central characters
+coincide. Multiplication by \(q^{k-3}\) proves (5).
+After a finite extension of coefficients each root has a nonzero
+kernel for \(U_{\pi,v}-q^{k-3/2}s_{v,j}\).
+Tensoring one vector in each such kernel with a nonzero vector in
+the chosen away-from-two invariant space gives the asserted
+simultaneous eigenvector in the automorphic representation.
+This argument does not require that a polynomial in \(U_{\pi,v}\)
+applied to a specified single spherical vector generate every
+primary at a collision.
+\end{proof}
+
+\begin{corollary}\label{dts:family}
+Use the original marked Hasse complexes and the compact product
+with tame selector of Section~\ref{sec:positive-translation-lift}.
+Suppose the compact spectral window at its centre contains the
+oldspace vector of Proposition~\ref{dts:spherical}, with nonzero
+selector there, and satisfies the degree-zero concentration in
+Proposition~\ref{prop:window-deformation}. On a smaller polydisc
+its finite projective degree-zero module admits the actual commuting
+\(U_{\pi,v}\). After a finite coefficient extension it has a nonzero
+finite projective summand selecting the prescribed joint
+generalized eigenvalues at the centre. Each unscaled \(U_{\pi,v}\)
+and its inverse are bounded on that summand after further shrinking.
+Consequently the slopes needed in
+Lemma~\ref{lem:old-cusp-comparison-cokernel} admit fixed bounds
+there, including for \(e>1\).
+\end{corollary}
+
+\begin{proof}
+The bounded maps of Proposition~\ref{dts:bounded} preserve the
+Riesz summand in the homotopy category by
+Proposition~\ref{prop:window-deformation}. They therefore act
+and commute on its degree-zero finite projective module, compatibly
+with specialization. The old-to-positive pull--trace
+factorization of Section~\ref{sec:positive-translation-lift}
+commutes with them since the Taylor places are disjoint from two.
+Thus a nonzero old eigenvector retained by this comparison has
+its indicated eigenvalues on the centre.
+
+For each \(v\), factor the centre characteristic polynomial into
+the power of \(X-\alpha_v\) belonging to the chosen root and the
+coprime complementary factor. The map taking two monic polynomials
+of the prescribed degrees to their product has invertible derivative
+there: solving \(A\,dB+B\,dA=0\) with bounded degrees forces
+\(dA=dB=0\) by coprimality. The rigid inverse function theorem gives
+the same coprime factorization over a smaller polydisc. The
+resultant-unit Bezout idempotent on the finite module cuts out
+the first factor by Cayley--Hamilton. The finitely many idempotents
+commute. Their product is nonzero at the centre by the hypothesis
+and is a direct-summand projector. On the selected module the
+constant terms of the selected polynomials are nonzero at the
+centre because every \(s_{v,j}\) is nonzero. After shrinking they
+are units, so Cayley--Hamilton expresses each inverse as a bounded
+polynomial in the actual operator. For every specialized
+eigenvalue its inverse absolute value is then at most the operator
+norm of that inverse in a fixed finite trivialization. This gives
+the desired uniform upper slope bound.
+\end{proof}
+
+At a repeated root the corollary selects its whole primary at the
+centre; its hypotheses supply no distinguished line inside that
+primary. At distinct roots having equal \(e\)-th powers the
+one-step projectors are nonetheless distinct. Thus the available
+separation is determined by the actual polynomial (5), even in
+a case where the single full translation (3) has just one
+eigenvalue. This construction pays for the unpowered Hecke tests
+on an occupied window. Occurrence of an original surface or of a
+congruent auxiliary donor, its local deformation conditions, and
+descent from \(F\) are separate inputs to an arithmetic return.
+
+

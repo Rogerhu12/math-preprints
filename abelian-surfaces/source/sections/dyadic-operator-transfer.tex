@@ -1,0 +1,335 @@
+\section{Operator identities on the entire Taylor fibre}
+\label{dot:section}
+
+This section concerns the cohomological variance. Let $D=3d$,
+and fix one algebraic coefficient from a countable list of
+regular coefficients. Include the first $n$ of this list at
+stage $n$ of the positive tower. The estimates below are
+applied at each fixed coefficient. Write $\mathcal O$ for
+the integers of a sufficiently large finite extension of
+$\mathbf Q_2$ for that coefficient, and $\Delta_n$ for
+the effective positive deck group. Use the actual bounded
+complex $C_n$ of finite free $\mathcal O[\Delta_n]$-modules
+before the graph equations, with all the components and
+the middle operator $x_n$ of
+Proposition~\ref{prop:odd-rm-full-finite-middle}. Put
+\[
+ H_n=H^D(C_n)[1/2],\quad
+ L_n=\operatorname{im}(H^D(C_n)\to H_n),\quad
+ I_n=L_n\cap\operatorname{im}(H_c^D[1/2]\to H_n).
+\]
+In particular $I_n$ is saturated in $L_n$.
+
+\begin{proposition}\label{dot:linear}
+Let $J_n$ be integral operators preserving the interior,
+commuting with $x_n$ and with the positive deck action.
+Assume they act on the cohomological models over the
+coefficient reductions compatibly with the original
+integral cohomology maps. Use the same operations on the
+graph, with a functorial action preserving the last
+column of its Koszul complex. On this column require the
+original action on each copy of the complex before imposing
+the graph equations, in the sign and truncated monomial
+bases below. The operations may contain noncommuting symbols;
+no commutation among the $J_n$ is required. Include their
+integral realizations on the pre-graph, or integral
+realizations after clearing a denominator bounded for
+the coefficient under consideration. Here a realization
+means a chain map on the bounded free model, or a map on
+a complex compared with it by equivariant quasi-isomorphisms
+at the large finite precision. In the latter case require
+the comparisons to stay quasi-isomorphisms under the smaller
+coefficient and deck reductions and the resulting inverse
+systems of complexes to have termwise surjective transitions.
+If a denominator was cleared, the integral conclusion below
+concerns the cleared map. The original map is recovered
+after inverting two.
+
+The finite precisions $m_n$ can be specified after the
+levels and lattices, before the middle and good probes,
+so that the following implication holds. Suppose on a
+set in the stabilization filter
+\[
+                  J_n I_n\subseteq 2^{m_n}I_n .
+\]
+Then $J$ acts as zero on the degree-$D$ cohomology of
+the positive Taylor graph localized at $x$ at every
+finite graph order, including on its all-positive Weyl
+summand after inverting two. A fixed loss in the displayed
+exponent is permitted. The conclusion is an identity
+of operators without taking any positive power of $J$.
+If the action preserves the column filtration and induces
+this same componentwise action on each column, the
+vanishing holds in every cohomological degree.
+\end{proposition}
+
+The middle operator carries an integral class into interior
+cohomology up to an error divisible in the original lattice
+by a controlled power of two. A fixed power of the operator
+factors through one degree. Together these properties convert
+a sufficiently accurate finite-level
+relation into a nullhomotopy after an additional power. The last
+column of the Koszul complex retains the resulting linear
+relation after passage to the Taylor parameters.
+
+\begin{proof}
+Write $\partial_n$ for the map from $H_n$ into rational
+cohomology of the cone of the compact-to-usual map, and
+let $L_{\partial,n}$ be the lattice from integral cohomology
+there. Choose an integer $b_n\ge0$ such that
+\[
+  L_{\partial,n}\cap\partial_n(H_n)
+                   \subseteq 2^{-b_n}\partial_n(L_n).
+\]
+The right and left lattices before scaling have the same
+rational span. Also choose an integer $c_n\ge0$ bounding
+the two-adic valuations of the nonzero elementary divisors
+of the two differentials at degree $D$, calculated over
+$\mathcal O$. In particular $2^{c_n}$ kills the integral
+torsion in degree $D$: a torsion class in the kernel modulo
+the incoming image is a torsion class in the entire
+cokernel of the incoming differential. Take
+$m_n\ge b_n+3c_n+n$ and impose also the previous finite
+requirements of Proposition~\ref{prop:odd-rm-terminal-readings},
+using a maximum over the finite pool. The constants here
+involve neither $J_n$ nor the middle prime.
+
+By Proposition~\ref{prop:odd-rm-full-finite-middle} the
+middle operator can be required to annihilate the boundary
+modulo $2^{m_n}$. The coefficient exact sequence gives
+$x_nL_{\partial,n}\subseteq2^{m_n}L_{\partial,n}$. Thus
+\[
+ x_n L_n\subseteq I_n+2^{m_n-b_n}L_n,\qquad
+ J_nx_n L_n\subseteq 2^{m_n-b_n}L_n.
+\]
+Indeed one lifts the boundary value in the first inclusion
+by the choice of $b_n$ and subtracts that lift; the
+remaining integral class is in the rational kernel.
+Integrality of $J_n$ gives the second inclusion.
+
+By the finite-stage factorization in the proof of
+Proposition~\ref{prop:odd-rm-graph-middle}, for a fixed
+$r$ the operator $x_n^r$ modulo $2^{m_n}$ factors up to
+homotopy as
+\[
+    C_n/2^{m_n}\xrightarrow{\alpha_n} P_n[-D]
+                      \xrightarrow{\beta_n} C_n/2^{m_n},
+\]
+where $P_n$ is free over
+$(\mathcal O/2^{m_n})[\Delta_n]$. The assertion uses
+the upper and lower annihilations on the full positive
+cover; in particular no division by $|\Delta_n|$ is made.
+Consider the matrix $\alpha_n J_n x_n\beta_n$.
+For a deck basis vector the image under $\beta_n$ is a
+cycle in the reduced complex. It differs from the reduction
+of an actual integral cycle by a cycle all of whose
+coordinates are divisible by $2^{m_n-c_n}$: in Smith
+coordinates for the outgoing differential, discard the
+entries corresponding to nonzero elementary divisors.
+The discarded coordinates have just this divisibility.
+The remaining vector lifts in the kernel. The action
+on the discarded reduced cycle costs no precision, since
+a morphism on the bounded free reduced model is represented
+by a chain map over the same ring.
+
+On the actual integral cycle the action of $J_nx_n$
+in cohomology is the reduction of an integral class
+which is a multiple of $2^{m_n-b_n}$ up to integral
+torsion. Under $\alpha_n$ the reduced torsion class
+lands in the kernel of $2^{c_n}$ on the free reduced
+module, hence in $2^{m_n-c_n}P_n$. Boundaries have
+zero image. This proves divisibility of the entire
+matrix by $2^{m_n-\max\{b_n,c_n\}}$ over $\mathcal O$:
+the three errors are added, with respective exponents
+$m_n-c_n$, $m_n-b_n$, and $m_n-c_n$.
+It also proves the divisibility in the deck ring, since
+the coefficients of the images of its basis vectors
+are read in the ordinary group basis. Consequently
+\[
+         x_n^r J_n x_n^{r+1}\simeq0
+                    \pmod {2^{m_n-\max\{b_n,c_n\}}}
+\]
+over the full deck ring. A fixed loss in the hypotheses
+subtracts at most that loss from the last exponent.
+
+For each $n$ choose one such homotopy and reduce this
+choice to all the smaller coefficient and deck jets.
+These homotopies pass to the stabilized pre-graph.
+In detail, at every fixed order the matrix equalities
+hold on a set in the filter and hence after the
+ultraproduct. The choices at smaller orders are the
+reductions of the larger ones for almost all $n$.
+Pass to their inverse limit. In the same manner
+$x^r$ factors through a module in degree $D$.
+Writing $C$ for the pre-graph, this gives
+\[
+ H^i(C)[1/x]=0\quad(i\ne D),\qquad
+ J H^D(C)[1/x]=0 .
+\]
+Here localization means the direct limit under $x$.
+It is exact and the commutation with $x$ is all that
+is needed to cancel its powers.
+
+For use with an action defined on a comparison model,
+the following describes precisely the compatibility
+needed in this step. Work at the single large reduced
+modulus with the equivariant comparison from the bounded
+free cellular model to the coefficient complex carrying
+the action. The comparison must remain a quasi-isomorphism
+after the specified smaller deck and coefficient reductions.
+For a zigzag of such comparisons a map from the bounded
+free model lifts through each backward quasi-isomorphism
+up to homotopy. Indeed the Hom complex from a bounded
+complex of projectives to an acyclic cone is acyclic,
+as follows by the finite filtration by source degree.
+This also lifts the homotopies for each action under
+comparison. The resulting map on the bounded free model
+represents the original cohomology map. Reducing those
+same maps and homotopies gives the required compatible
+choices. At fixed order the comparison cones remain
+acyclic under the exact ultraproduct. For termwise
+surjective towers their inverse limits are acyclic:
+on products the map taking $(v_i)$ to
+$(v_i-\operatorname{res}v_{i+1})$ is surjective by
+recursive lifting, with kernel the limit, and both
+product complexes are acyclic. This explains the
+pre-graph comparison without requiring a contraction
+of the comparison complex.
+
+At order $(z)^b$ take the graph Koszul complex in
+columns $-2q,\ldots,0$ of
+Proposition~\ref{prop:odd-rm-positive-betti-ball}.
+Before the Koszul differential each column is a finite
+sum of copies of $C$, since the sign algebras have basis
+$1,a_i$ and $\mathcal O[[z]]/(z)^b$ is finite free.
+The coefficient-linear actions on these copies are
+componentwise, with the induced graph action as in the
+hypotheses. The Koszul resolution computes derived
+reduction at this order: its columns and its quotient
+are pro-free in $z$, by the successive closed-fibre
+division in that proposition. Alternatively tensor the
+resolution with a finite free resolution of the monomial
+quotient, and take first the cohomology in the monomial
+resolution. In negative column $-j$ the contribution to
+degree $D$ before the horizontal differential is the
+cohomology in degree $D+j$, zero after localization.
+The quotient by the last column therefore has zero
+degree-$D$ cohomology by its finite column filtration.
+Hence the last column surjects on degree-$D$ cohomology.
+The actual operator on this column is killed as proved
+above. Equivariance of the surjection proves the
+assertion on the entire middle cohomology of the graph.
+If the action preserves the column filtration and acts
+componentwise on every column, it also vanishes on every
+other localized cohomology group. Indeed the first page
+after localization has just the row of vertical degree
+$D$. On that row the operator is zero in each column.
+In a fixed total degree only one associated graded piece
+can therefore survive, so its vanishing action gives
+vanishing on the group itself. This additional conclusion
+uses the stated action on all columns. It does not assert
+a null homotopy compatible with the graph relations.
+Any further stable subquotient
+inherits the identity, in particular the indicated
+characteristic-zero summand.
+\end{proof}
+
+\begin{corollary}\label{dot:tests}
+At each fixed regular coefficient, assume the actions in
+Proposition~\ref{dot:linear} include the genuine group
+symbols in Lemma~\ref{lem:asmp-group-tests}, with the
+specified whole-interior decomposition of that lemma.
+For each tested block require the attached continuous
+representations used in the group tests to have the
+prescribed good Frobenius readings of its scalar operators
+outside a finite set. The three group tests multiplied by
+$D_4D_{10}D'$ act as zero on the entire localized
+degree-$D$ graph cohomology at each finite Taylor order.
+If the decomposition is given only on the trivial unitary
+central summand, the same assertion holds on that summand
+after inverting two, using the integral central sum
+described below. More generally this last implication
+holds for every single test satisfying the lattice estimate
+on the intersection with that summand, provided its
+composition with the sum satisfies the realization and
+comparison hypotheses of Proposition~\ref{dot:linear}.
+Here $D'$ denotes the tensor Gram determinant
+called $D$ in that lemma. The scalar symbols are obtained
+from the finite-stage good probes.
+\end{corollary}
+
+\begin{proof}
+Use actual products of the lifted words at each finite
+stage. Form the products on the absolute group before
+passing to the finite joint quotient. In the selection of
+good probes exclude the finite exceptional sets for all
+the proper attachments in the current finite list, as in
+Proposition~\ref{prop:odd-rm-donor-galois}.
+All scalar coefficients of the tests have the
+trace formulas at the end of
+Lemma~\ref{lem:asmp-group-tests}, with fixed denominators
+for each identity. On the rational interior, before
+approximation, the lemma gives an operator identity on
+each entire summand. Fix the two changes of basis between
+the integral interior lattice and a direct sum of stable
+lattices of these summands. The sum of their denominator
+bounds is finite and fixed before the good probes.
+Choose each scalar approximation to the accuracy $m_n$
+plus this sum and the fixed denominator cost. Products
+of integral matrices on a stable summand incur no loss
+depending on the number of factors: subtract the two
+products one factor at a time and take the maximum norm.
+The conjugated difference therefore maps $I_n$ into
+$2^{m_n}I_n$. The finite selections in
+Proposition~\ref{prop:odd-rm-donor-galois} allow precisely
+this extra accuracy after the levels and representations
+are fixed. Apply Proposition~\ref{dot:linear}. This use
+of the good probes approximates the scalar entries of an
+operator identity on the full finite interior.
+\end{proof}
+
+Here is the application when the given decomposition is only
+on the summand with trivial unitary central character.
+Let $C$ be the fixed finite central ray group in
+Proposition~\ref{prop:odd-rm-donor-galois}. Insert
+$Z=\sum_{c\in C}[c]$ in each test on the entire finite
+interior. Under a change of convention
+$[c]_+=\xi_2(c)[c]$ use the integral expression
+$\sum_c\xi_2(c)^{-1}[c]_+$ for the very same operator;
+the change of marking at these representatives is a unit.
+The translations commute with both tower maps, group actions
+and Taylor equations. On every other central character the
+sum is exactly zero, since translating it by a group element
+of nontrivial character multiplies its value by that character
+without changing the sum. This holds also for a nontrivial
+character of two-power order. On the trivial summand the sum
+is $|C|$. Use the two lattice bounds above for the full
+decomposition into this summand with its prescribed blocks
+and its central complement. The estimate for the modified
+test now holds on all of $I_n$, even if the decomposition
+is not integral. Apply Proposition~\ref{dot:linear} to this
+test. On the trivial central summand of the graph the same
+sum acts by $|C|$ at every Taylor order: $Z^2=|C|Z$ and
+the fixed central action commutes with the entire complex.
+Only here, over the coefficient field, divide by $|C|$.
+This gives the three original identities on that summand.
+
+The same convention will apply to every subsequent use of
+Proposition~\ref{dot:linear} with attachments on this central
+summand alone. Explicitly, let $J_n$ be a scalar identity, a
+matrix-word test or a truncated period relation there, cleared
+of the prescribed denominators. If its restriction maps
+$I_n\cap H_n^C$ into $2^{m_n}(I_n\cap H_n^C)$, then
+\[
+     (J_n Z)I_n\subseteq 2^{m_n} I_n
+\]
+since $Z I_n\subseteq I_n\cap H_n^C$. This argument uses
+only stability of the lattice under the prescribed central
+action. The integral realization of $J_n Z$ and its comparison
+maps are obtained by composing with that fixed sum. On the
+graph take the image of the idempotent $Z/|C|$ after inverting
+two. There the vanishing of $JZ$ implies the vanishing of $J$,
+also for a noncommuting test. Neither a selection by residual
+character nor interpolation at reduced points would justify
+removing the other central summands on the finite integral
+complex.

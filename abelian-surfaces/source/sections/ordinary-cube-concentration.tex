@@ -1,0 +1,450 @@
+\section{Concentration on the two upper Bruhat strata in each label}
+\label{uc:section}
+
+Fix the field, group, tame packet, exact compact character
+$\lambda\chi$, and ordinary sum character $\delta$ of
+Section~\ref{cv:section}. Put $I=\Hom(F,E)$ and $D=3|I|$.
+Write $C_i$ for the Siegel Bruhat cell of length $i$ in a
+single absolute label, using the Borel of that section. In the
+split flag variety over $E$ consider the open set
+\[
+ U=\prod_{\tau\in I}(C_{3,\tau}\cup C_{2,\tau}),\qquad
+ C_S=\prod_{\tau\in S}C_{2,\tau}
+       \times\prod_{\tau\notin S}C_{3,\tau}\quad(S\subset I).
+\]
+Each $C_S$ has length $\ell_S=D-|S|$. These are geometrical
+strata over the splitting field. All positively normalized
+operators act through the original $T^+(\Q_2)$.
+
+\subsection{The localization and its finite list of coefficients}
+
+Let $Y$ be the restriction to $U^\dagger$ of the localization of
+$M(\mathfrak g_*)_\lambda(-\lambda)$, with the external twist
+and actions of \cite[\S3.5]{BCGP25}. For the group in one label
+write $Y_\tau$ for this construction with $\lambda_\tau=(1,1;2)$.
+By \cite[Proposition~3.6.6]{BCGP25} its restriction to the two
+cells fits into a triangle
+\[
+ (j_3)_!\operatorname{HCS}_{3,\lambda_\tau}(M_{\lambda_\tau})
+ \longrightarrow Y_\tau\longrightarrow
+ (j_2)_*\operatorname{HCS}_{2,\lambda_\tau}
+                (M_{s_\beta\lambda_\tau})[-1]\longrightarrow .
+\]
+Here $j_2$ is the closed immersion relative to their union,
+$j_3$ its open complement, and $M$ denotes a Verma of the
+indicated conjugate Levi. The open and closed restrictions
+therefore have just the two displayed coefficients, with the
+indicated shifts.
+
+\begin{lemma}\label{uc:localization}
+At $C_S^\dagger$ the restriction of $Y$ is
+\[
+ \mathcal V_{S,\varnothing}[-|S|],\qquad
+ \mathcal V_{S,\varnothing}=
+ \operatorname{HCS}_{w(S),\lambda}
+   (M(\mathfrak m_{w(S)})_{\eta_S}),\qquad
+ \eta_S=\lambda+\sum_{\tau\in S}\beta_\tau .
+\]
+This is an isomorphism for the actual equivariant sheaves with
+the common similitude, including the stabilizer action.
+\end{lemma}
+
+On a product of flag charts the Chevalley--Eilenberg complex
+separates into factors indexed by the absolute embeddings.
+Passing to common similitude removes the complementary scalar
+directions on the marked charts. The remaining closed-cell shifts
+add, giving the cohomological degree prescribed by the subset of
+closed labels.
+
+\begin{proof}
+For the product group first use the presentation
+$\operatorname{Loc}(M_\lambda(-\lambda))=
+R\Hom_{\mathfrak b,*_2}(E(\lambda),\mathcal C^{\rm la})$
+in \cite[proof of Proposition~3.5.23 and Proposition~3.5.24]
+{BCGP25}. The germ algebra on a product chart is the completed
+tensor of the germ algebras: on product polydiscs this follows
+from their monomial expansions, and the products of successively
+smaller discs are cofinal in neighborhoods of the identity.
+The equations defining $\mathcal C^{\rm la}$ are the left
+unipotent invariance in the moving frame, hence are separate in
+the absolute factors (locally take functions on the product of
+the unipotent quotients). The $*_2$ action is componentwise.
+The finite Chevalley--Eilenberg complex of the direct sum of the
+Borel Lie algebras is the total tensor product of their complexes,
+with the tensor signs. The germ terms are locally convex spaces
+of compact type, flat for solid tensor over the field by
+\cite[Lemma~2.2.14]{BCGP25}. These computations give the product
+comparison before passing to cohomology; changes of the
+stabilizer frame also operate on those same analytic functions.
+
+The product of the absolute similitude groups has $|I|-1$ more
+central dimensions than $G_*$. Take a complementary central
+torus up to isogeny; multiplication from its product with
+$G_*$ has invertible differential over $E$. On identity germs
+the isogeny gives analytic product coordinates. The
+Chevalley--Eilenberg factor for the extra central directions is
+the analytic de Rham complex of their germs with the chosen
+scalar character. Multiplication by the character or its inverse,
+according to left translation, untwists the differential.
+The analytic Poincar\'e lemma on germs
+\cite[Lemma~2.3.4]{BCGP25} gives $E[0]$ there. Explicitly in a
+logarithmic coordinate an antiderivative divides the $n$th
+coefficient by $n+1$; restriction to a smaller disc absorbs
+these denominators. Iterate this contraction in the extra
+coordinates. The comparison map on functions is restriction
+to the common group. In the product coordinates it evaluates
+the extra germ at the identity and kills its positive-degree
+forms. The character used to untwist the differential has
+value one there, so this is the augmentation just computed.
+It also commutes with changes of frame in the common group.
+Indeed, in the original function space the complementary
+central factor commutes with each such frame change, and
+the character line restricts along the actual group inclusion
+as in \cite[Lemma~3.5.3]{BCGP25}. In particular a tuple of
+central signs acts by the product of the corresponding original
+character values. This argument uses the isogeny only on
+identity germs and retains the action of every component of
+the center.
+The one-label restrictions above tensor to the asserted sheaf.
+Indeed their PBW monomials give the product conjugate-Levi Verma
+module, and the equations on its completed dual on the Levi germ
+are exactly the right-character equations in
+Lemma~\ref{fi:entrance}. The shifts add to $-|S|$.
+\end{proof}
+
+For $T\subset I$ define the standard coefficients and weights by
+\[
+ r_{S,\tau}=
+ \begin{cases}\gamma_\tau,&\tau\in S,\\ \alpha_\tau,&\tau\notin S,
+ \end{cases}\qquad
+ b_{S,T}=\sum_{\tau\in T}r_{S,\tau},\qquad
+ \mathcal V_{S,T}=
+ \operatorname{HCS}_{w(S),\lambda}(M_{\eta_S-b_{S,T}}).
+\]
+Products of algebraic characters are written additively in weight
+formulas and multiplicatively when evaluated. The entire standard
+list has at most $4^{|I|}$ entries. In \eqref{cv:twists} one has
+\[
+ c_{w(S)}=\sum_{\tau\in S}\beta_\tau,\qquad
+ d\nu_{S,T}=\lambda-b_{S,T},\qquad A_{S,T}=b_{S,T}.
+\]
+Consequently the BP character is
+$\nu_{S,T}=(\lambda-b_{S,T})|_{T_0}\chi$, the BP positive
+eigencharacter is $\delta\,b_{S,T}^{-1}$, and the actual
+sum operator at $t$ is $b_{S,T}(t)U^{\rm BP}_t$.
+These follow by substitution in \eqref{cv:twists} and
+\eqref{cv:operators}. In particular the vertex $T=\varnothing$
+has external correction zero. The smooth character $\chi$ is
+kept on the original finite marking; the Weyl action in the
+weight formula applies only to algebraic coordinates.
+
+For each label use the exact rank-one sequence \eqref{cv:bgg}.
+Tensoring these sequences over $E$ resolves the simple algebraic
+coefficient of highest weight $\eta_S$, with $|T|$th-degree
+summands indexed by the subsets of that size. More generally,
+for disjoint $A,B\subset I$, use the error Verma on $A$, the
+simple quotient on $B$, and the original Verma elsewhere.
+Resolving the simple factors gives the standard summands
+$\mathcal V_{S,A\cup T}$ for $T\subset B$. This description is
+after applying the contravariant HCS sheaf functor to the module
+resolution: exactness on the modules in question follows from
+\cite[Propositions~3.4.3, 3.4.13, Definition~3.4.17]{BCGP25}.
+It specifies the actual finite family to which the boundary
+calculation is applied.
+
+\begin{lemma}\label{uc:finite-map}
+All the standard terms and all the differentials just specified
+admit the finite stages of Lemma~\ref{fi:entrance} simultaneously.
+The differentials commute with its evaluation and with the
+corrected sum operators on the original primary.
+\end{lemma}
+
+The singular vector for a simple wall is obtained by applying one
+negative root vector. On analytic germs its action gives the
+differential map between the two coefficient sheaves, with the
+tensor signs fixed by the order of the embeddings. A common
+system of Gauss domains makes these maps compatible with the
+finite spectral projection.
+
+\begin{proof}
+Choose compatible root vectors. The PBW inclusion in
+\eqref{cv:bgg} sends the singular vector to a single negative
+root operator on the highest vector. On the completed analytic
+dual it is right differentiation in this root direction, as in
+\cite[Lemma~6.2.13, Theorem~6.2.16]{mctHigherColeman}. Conjugation by
+$w(S)$ makes it the fixed Levi direction in each label. With
+the opposite-unipotent Gauss coordinate $z_\tau$ the derivative
+is $\partial/\partial z_\tau$, up to a fixed nonzero scaling of
+the root vector. On a closed polydisc of radius $R$ the Gauss
+norm satisfies
+\[
+ \|\partial_\tau^m f\|_R
+ \le |m!|\,R_\tau^{-m}\|f\|_R
+\]
+by $n(n-1)\cdots(n-m+1)=m!\binom{n}{m}$. It is a bounded
+operator on this same coefficient radius. Its right action
+commutes with the left frame change in \eqref{fi:ev}, and the
+chain rule there conjugates the root vector by precisely $w(S)$.
+The derivative is linear over the Shimura base and commutes
+with its boundary ideal, the face restrictions and marked
+prime-to-two transfers. On the positive modified torsor chart
+the variable changes by $z_\tau\mapsto r_{S,\tau}(t)z_\tau$.
+Thus right differentiation contributes $r_{S,\tau}(t)$ in
+intertwining the uncorrected BP operators, the same factor
+as $b_{S,T\cup\{\tau\}}(t)/b_{S,T}(t)$. This proves the claimed
+commutation for the corrected operators, including the trace
+in \eqref{cv:operators}. The tensor differential has the usual
+alternating signs, since the operators in distinct labels commute.
+
+Use a single finite intersection of the required dyadic groups,
+the finite collection of pregood chart covers, and smaller
+common Gauss domains on every required intersection. The bounds
+just proved and Lemma~\ref{fi:entrance} apply to entire Banach
+balls. The coefficient and differential diagrams exist before
+taking sections. Their strict squares with the two-term
+cusp-to-full arrow give the refinement squares in
+Lemma~\ref{fi:cone}. The fixed-radius maps supply comparison maps;
+exactness of the BGG resolution is used on analytic germs,
+where smaller radii allow antiderivatives. Finite totalization
+preserves the comparison with the germ resolution. For a
+window specified by a polynomial in the common operator at $t$,
+substitute $b_{S,T}(t)X$ on the BP term. Keep the full generalized
+root multiplicity of each of the finitely many individual
+terms, for example by using the largest of the required primary
+exponents on their direct sum. This gives the cohomological
+primary projection for the same root set on every map.
+\end{proof}
+
+\subsection{The primary and the supporting open sets}
+
+For every $S,T$ use Theorem~\ref{sab:boundary} with its stated
+arithmetic and marking hypotheses. Precisely the implication
+needed here is that the specified simultaneous generalized
+primary of the total boundary in Theorem~\ref{fi:injection}
+vanishes, in every degree, for the finite list of standard
+sources in Lemma~\ref{uc:finite-map}. Include in this single
+list the standard resolutions of the all-$(-2)$ simple
+coefficients on the outside cells in Proposition~\ref{cv:outside}
+whenever making the assertion about those cells. They form
+a finite family by the displayed weight table and
+\eqref{cv:bgg}. The same original integral good-Hecke character
+is used everywhere.
+
+Use the following convention for the common projection, denoted
+by $\mathcal P$. Apply the positive derived finite-slope functor
+on the original unipotent invariants and its fixed finite window,
+as in \cite[\S\S4.6.50, 4.6.58, Lemma~4.6.57]{BCGP25}.
+In cohomology take the prescribed commuting torus and good-Hecke
+generalized primary on this window. On finite-dimensional terms
+this is exact: the commutative image in the endomorphisms of a
+finite direct sum is Artinian and its local factors are cut out
+by orthogonal idempotents. Equivalently localize their modules
+at the specified maximal ideal. On a triangle use this exact
+localization of its cohomology sequence. If a term is obtained
+by extension of two finite terms its cohomology is finite on
+the window by that sequence. This convention includes all
+generalized multiplicities, even when no lifting of an exact
+character vector through a quotient is available.
+
+\begin{proposition}\label{uc:vertex}
+For each $S,T$, the map from cuspidal to full higher Coleman
+cohomology for $\mathcal V_{S,T}$ is an isomorphism on $\mathcal P$.
+Both sides vanish outside degree $\ell_S$. These assertions also
+hold for the mixed coefficients with error, simple, and original
+factors on $A,B,I\setminus(A\cup B)$ described above.
+On the original ordinary character, the unshifted $S$-vertex
+identifies with the supported coherent coefficient of weight
+$(1,1;-2)$ at every label and finite character $\chi$, on its
+original Hecke primary, with its sum normalization.
+\end{proposition}
+
+The boundary vanishing identifies cuspidal and full cohomology, first
+for the standard coefficients and then through a finite resolution
+for the mixed ones. Their degree ranges meet only at $\ell_S$. On the
+ordinary summand the wall bound leaves the top algebraic quotient,
+and removing the external twist recovers the compact character
+$\chi$.
+
+\begin{proof}
+The boundary input and Theorem~\ref{fi:injection} give the
+vanishing of the generalized primary on the cone of the actual
+cuspidal-to-full map for every standard coefficient. The long
+exact cohomology sequence proves the isomorphism. For the mixed
+coefficients resolve the simple factors by the finite tensor
+resolution above. The natural transformation from cuspidal to
+full cohomology commutes with the differentials by
+Lemma~\ref{uc:finite-map}. Hence finite totalization of its
+termwise acyclic boundary cones is acyclic on the projection.
+By \cite[Theorem~4.6.62]{BCGP25} the full amplitude of higher
+Coleman cohomology for every indicated Levi module on $C_S$ is
+$[\ell_S,D]$, and the cuspidal amplitude is $[0,\ell_S]$.
+Since the map is an isomorphism, the common groups are
+concentrated in the intersection of these intervals and equal
+their interior image there. This argument also proves concentration
+for partial algebraic quotients, without reading off the possible
+abutting degree from the length of their resolutions.
+
+The coefficient comparison from the simple algebraic top quotient
+to the original Verma on $C_S$ is the one in
+Proposition~\ref{cv:vertices}; its other terms are excluded by the
+ordinary wall bound for the corrected positive action. In the
+algebraic comparison \cite[Lemma~4.6.6, Theorem~4.6.60]{BCGP25},
+initially in external parameter zero, the underlying restricted
+bundle has weight $-w_Mw(S)\eta_S=(1,1;-2)$ at each label.
+Restoring the external parameter $\lambda$ multiplies the
+positive action by $\lambda(t)$
+\cite[Proposition~3.4.18]{BCGP25}; thus the corresponding
+algebraic BP torus eigencharacter is $\delta\lambda^{-1}$, with
+compact restriction $\chi$. On the analytic Verma vertex
+the BP torus eigencharacter is instead $\delta$, with compact
+restriction $\lambda\chi$, as $b_{S,\varnothing}=0$.
+The map between them is equivariant after the indicated external
+twist. It preserves the original good-Hecke packet, since that
+twist changes only the dyadic torus action. This gives an
+identification of supported cohomology on the original tower.
+\end{proof}
+
+For an order ideal $\mathcal A$ in the Boolean lattice of subsets
+of $I$ ordered by inclusion, put $U_{\mathcal A}=\bigcup_{S\in
+\mathcal A} C_S$. This is open in $U$. Indeed in the two-stratum
+factor $C_3$ is open and $C_2$ is closed; a specialization replaces
+a $3$ by a $2$, and closed complements of order ideals are finite
+unions of closed intersections of the corresponding $C_2$'s.
+Let $\mathcal X$ be the original perfectoid Shimura tower and
+$j_{\mathcal A}:\pi^{-1}(U_{\mathcal A})\to\mathcal X$ the open
+immersion. Use the coefficient
+$\mathcal Y=\operatorname{VB}^{\rm red}(Y)$ on $\pi^{-1}U$,
+and its version with the smooth cusp ideal
+$\mathcal I^{\rm sm}$. Denote by $K_{\mathcal A}$ the cohomology
+complex of $\mathcal X$ with coefficient
+$(j_{\mathcal A})_!(\mathcal Y|_{\pi^{-1}U_{\mathcal A}})$,
+followed by the invariant and finite-slope functors above.
+Put $K_{\mathcal A,c}$ for the same construction with the cusp
+ideal. Here the extension by zero is taken on the Shimura variety
+as in \cite[Definition~4.6.13 and Lemma~4.6.14]{BCGP25}.
+For any fixed finite window these objects have the primary in
+cohomology just defined.
+
+\begin{theorem}\label{uc:strict}
+Under the indicated application of Theorem~\ref{sab:boundary},
+$\mathcal P H^i(K_{\mathcal A,c})\to\mathcal P H^i(K_{\mathcal A})$
+is an isomorphism for each $\mathcal A$, and both groups vanish
+unless $i=D$. All inclusions of order ideals give injections in
+degree $D$. If $\mathcal A'=\mathcal A\cup\{S\}$ is an order ideal,
+the quotient of the degree-$D$ groups for $\mathcal A'$ and
+$\mathcal A$ is canonically
+\[
+ \mathcal P H^{D-|S|}\!
+ \left(\operatorname{HC}_{w(S),\lambda}^{\rm fs}
+   (M(\mathfrak m_{w(S)})_{\eta_S})\right),
+\]
+equally with its cuspidal version. The filtration by number of
+closed labels consequently has associated graded the direct sum
+of these groups with the indicated label count. Every Boolean
+subquotient obtained as a difference of two order ideals is
+also concentrated in degree $D$. More precisely, for
+$V_{\mathcal A}=\mathcal P H^D(K_{\mathcal A})$ viewed
+inside the group for the full ideal, one has
+\[
+ V_{\mathcal A}\cap V_{\mathcal B}
+    =V_{\mathcal A\cap\mathcal B},\qquad
+ V_{\mathcal A}+V_{\mathcal B}
+    =V_{\mathcal A\cup\mathcal B}.
+\]
+These equalities also hold with the cusp ideal.
+\end{theorem}
+
+Adding one admissible cell to an order ideal gives an open-closed
+localization triangle. After its shift the new term lies in the
+same degree as the previously attached cells, turning the long
+exact sequence into a short exact sequence. Comparing unions and
+intersections of ideals then gives strictness of the entire
+filtration.
+
+\begin{proof}
+For two ideals differing by $S$, the open-closed localization
+triangle on $\pi^{-1}(U_{\mathcal A'})$ is a triangle of the
+actual coefficient restricted to the open, the coefficient
+itself, and its restriction to the relatively closed stratum
+$\pi^{-1}C_S$. Extending by zero to $\mathcal X$ and applying
+sections gives the supported functor of
+\cite[Definition~4.6.13, Proposition~4.6.15, Remark~4.6.16]
+{BCGP25} on the last term. The reductions used here have their
+original arrow: on a dagger stratum the sheaves are germs from
+neighborhoods, and their smooth-vector and augmentation constructions
+are those of \cite[\S4.5.1, Definition~4.5.13]{BCGP25}
+restricted to these same neighborhoods. To check identification of
+the restricted coefficient, use an affinoid neighborhood on the
+flag and its full period inverse image; shrinking it restricts the
+completed pullback, its group cochains and structural augmentation.
+These neighborhoods and their overlaps present the dagger
+construction, with the compact integrating group allowed to
+shrink as in \cite[Remark~4.5.2]{BCGP25}. After restricting,
+Lemma~\ref{uc:localization} gives just one HCS sheaf shifted by
+$-|S|$; its unipotent radical acts trivially, so its reduced VB is
+its degree-zero VB by \cite[Remark~4.5.14]{BCGP25}. With the
+cuspidal coefficient the same restriction takes the usual
+smooth ideal of the toroidal boundary, by
+\cite[Theorem~4.5.4(5)--(6)]{BCGP25}.
+The finite-slope functor sends triangles to triangles by its
+derived construction. Thus the last term of the resulting
+triangle is exactly the higher Coleman vertex of the theorem,
+shifted by $-|S|$, for both cusp and full; the two triangles
+are related by the original cusp-ideal inclusion.
+
+Start at the empty ideal and add one label set at a time, after
+all its proper subsets. The unshifted new term is concentrated
+in $\ell_S$ by Proposition~\ref{uc:vertex}. Its shift puts it
+in $\ell_S+|S|=D$. With the old term concentrated in degree $D$,
+the localized long exact sequence gives a short exact sequence
+in that degree and zero in all others. The maps on the two
+outer groups from cuspidal to full are isomorphisms. The middle
+map is therefore an isomorphism. This proves the assertions for
+all ideals and all inclusions by induction. Adding at once all
+sets $S$ of the same size gives a disjoint relatively closed
+stratum, so the new quotient is their direct sum. Taking the
+cone for an inclusion gives concentration for its Boolean
+subquotient by injectivity in degree $D$. For any ideal $\mathcal A$
+write $\mathcal Y_{\mathcal A}$ for the extension by zero
+used in $K_{\mathcal A}$. The sequence
+\[
+ 0\to\mathcal Y_{\mathcal A\cap\mathcal B}
+ \xrightarrow{(1,-1)}
+ \mathcal Y_{\mathcal A}\oplus \mathcal Y_{\mathcal B}
+ \xrightarrow{(1,1)}
+ \mathcal Y_{\mathcal A\cup\mathcal B}\to 0
+\]
+is exact on complexes, using one representative for
+$\mathcal Y$. On the overlap it is the split sequence
+with antidiagonal and sum, on either difference it is
+the identity between the two nonzero terms, and off
+the union all terms vanish. The same check works with
+the smooth cusp ideal. After applying the same functors,
+concentration gives a short exact sequence of vector spaces
+with the indicated antidiagonal and sum.
+The image of the sum is the group for the union.
+By injectivity into the group for the full ideal,
+a common vector $v$ gives a kernel element $(v,-v)$,
+hence comes from the intersection. Conversely both
+inclusions of that intersection have the same composite
+in the full group.
+\end{proof}
+
+Finally take the simultaneous generalized horizontal part with
+every label equal to $-2$, when working on the full flag variety.
+On an outside stratum the simple-coefficient resolutions listed
+in Proposition~\ref{cv:outside} use the same sum normalization,
+with their own transported polynomial windows. By the specified
+boundary input, Theorem~\ref{fi:injection} makes the cuspidal
+and full supported maps isomorphisms on those terms as well.
+Proposition~\ref{cv:outside} eliminates their primary in every
+degree for both the localized and the classical coefficient.
+Successive open-closed triangles, or
+\cite[Proposition~4.6.15]{BCGP25}, therefore identify restriction
+to the top open with the original full-flag calculation via
+extension by zero on this primary. This last step uses the
+stated simultaneous horizontal part on the actual complexes.
+The concentration theorem determines the graded terms and their
+filtration. Identification of the horizontal endomorphisms with
+the classical adjacent Cousin maps is a further assertion about
+maps between these groups.

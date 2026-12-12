@@ -1,0 +1,236 @@
+\section{Polarizations, isogenies and compatible systems}
+\label{sec:foundations}
+
+The classification will be applied to abelian surfaces themselves, with
+no choice of principal polarization. This section proves the changes of
+polarization and the comparison of Galois representations that will be
+used in every class. All fields in the geometric arguments have
+characteristic zero.
+
+\subsection{Polarizations in a rational isogeny class}
+For an abelian variety $B$ write $B^\vee$ for its dual. A polarization
+over a field $k$ is a homomorphism $\lambda:B\to B^\vee$ defined over
+$k$ which, geometrically, is induced by an ample line bundle. It need
+not be induced by a line bundle defined over $k$. Its degree is its
+degree as an isogeny. On a surface its type is the ordered pair
+$(d_1,d_2)$ with $d_1\mid d_2$ for which the alternating integral form
+of the polarization has elementary divisors $d_1,d_2$.
+
+\begin{lemma}\label{lem:isogeny-systems}
+Let $f:B\to C$ be an isogeny of abelian varieties over a number field
+$k$. For every prime $\ell$, pullback gives a $G_k$-equivariant
+isomorphism $V_\ell(C)\to V_\ell(B)$. The geometric rational
+endomorphism algebras, together with their $G_k$-actions, are isomorphic.
+\end{lemma}
+\begin{proof}
+Choose $n>0$ annihilating the finite group scheme $\ker f$.
+By \cite[Proposition~8.1]{MilneAV}, $f$ is finite faithfully flat.
+On $B\times_C B$, the two projections differ by an element of
+$\ker f$, so their compositions with $[n]_B$ agree. Descent of
+morphisms, \cite[Lemma~35.35.11]{Stacks}, factors $[n]_B$ as $g f$
+for a morphism $g:C\to B$ over $k$. Compatibility with addition
+can be checked after the faithfully flat cover $f\times f$, where
+it is the compatibility of $[n]_B$. Thus $g$ is a homomorphism.
+Surjectivity of $f$ gives $fg=[n]_C$ from $fgf=f[n]_B=[n]_C f$.
+The identification of first geometric cohomology with the dual of
+the Tate module in \cite[Theorem~15.1(a), Remark~15.5]{MilneAV}
+shows that $[n]^*$ is multiplication by $n$.
+Thus the inverse of $f^*$ is $n^{-1}g^*$, including when $\ell\mid n$.
+In the category whose homomorphisms are tensored with $\mathbb Q$,
+$f^{-1}=n^{-1}g$. The assignment $u\mapsto f u f^{-1}$ is an
+algebra isomorphism of the geometric endomorphism algebras. Both $f$
+and $g$ are rational over $k$, so it intertwines the Galois actions.
+\end{proof}
+
+\begin{proposition}\label{prop:squarefree-polarization}
+Every abelian surface $A/\mathbb Q$ is $\mathbb Q$-isogenous to a
+surface with a rational polarization of type $(1,D)$, where $D$ is
+squarefree. Consequently $D$ is either $m$ or $2m$, with $m$ odd and
+squarefree. This construction preserves the rational compatible
+system and the Galois action on the geometric endomorphism algebra.
+\end{proposition}
+
+The proof first divides a polarization homomorphism by its common
+elementary divisor. It then quotients by the entire $p$-torsion in
+its polarization kernel whenever $p^2$ divides the remaining divisor.
+This subgroup is rational without a choice of a line.
+
+\begin{proof}
+A projective embedding of $A$ over $\mathbb Q$ supplies an ample
+line bundle $L$; existence also follows from
+\cite[Corollary~7.2]{MilneAV}. The homomorphism
+$x\mapsto t_x^*L\otimes L^{-1}$ is a rational polarization by the
+definition in \cite[\S13]{MilneAV}.
+Let its type be $(d_1,d_2)$ and put $d=d_1$.
+Embed $\overline{\mathbb Q}$ in $\mathbb C$. On the period lattice
+$\Lambda=H_1(A(\mathbb C),\mathbb Z)$ the alternating form $E_L$
+has two blocks
+\[
+ \begin{pmatrix}0&d_i\\-d_i&0\end{pmatrix},\qquad i=1,2.
+\]
+In particular $d^{-1}E_L$ is integral. For a point of $A[d]$ represented
+by $v/d$, with $v\in\Lambda$, the pairing $E_L(v/d,\Lambda)$ is
+integral. The analytic description of the polarization kernel
+therefore shows $A[d]\subseteq\ker\lambda$. This is an inclusion of
+finite group schemes over $\mathbb Q$, since both are finite \'etale
+and the geometric inclusion is Galois invariant.
+
+The quotient by $A[d]$ is $[d]:A\to A$. Factoring $\lambda$ through
+it yields a rational homomorphism $\mu:A\to A^\vee$ with
+$\lambda=\mu[d]=d\mu$. Its alternating Tate pairing is
+$d^{-1}$ times that of $\lambda$. Over the algebraic closure,
+\cite[Proposition~16.6]{MilneAV} gives a line bundle $M$ with
+$\mu=\varphi_M$, since the characteristic is zero and the pairing
+is skew-symmetric. Its integral Riemann form is $d^{-1}E_L$.
+The corresponding Hermitian form is $d^{-1}$ times the positive
+form for $L$ and remains positive. The ampleness criterion in
+\cite[Example~16.3]{MilneAV} therefore makes $M$ ample, so $\mu$
+is a polarization. Its elementary divisors
+are $(1,d_2/d_1)$. Write $D=d_2/d_1$.
+
+Suppose now that $p^n\Vert D$ with $n\ge2$. Let
+$G=\ker\mu$ and $H=G[p]$. The notation means the kernel of
+multiplication by $p$ on $G$, rather than all of $A[p]$.
+Both subgroup schemes are rational. Geometrically the $p$-primary
+part of $G$ is
+\[
+ G_p=(\mathbb Z/p^n\mathbb Z)e\oplus
+                  (\mathbb Z/p^n\mathbb Z)f,
+\]
+and the commutator pairing $e^\mu$ is perfect alternating.
+Choose generators with $e^\mu(e,f)=\zeta$, a primitive $p^n$-th
+root. Then $H$ is generated by $p^{n-1}e,p^{n-1}f$ and has order
+$p^2$. Their pairing is $\zeta^{p^{2n-2}}=1$ because $2n-2\ge n$.
+Bilinearity proves triviality on every pair of elements of $H$.
+
+Translations by $H$ act freely on the projective scheme $A$,
+and $H$ is finite \'etale over $\mathbb Q$.
+Thus \cite[Lemma~66.14.2, Tag~07S7]{Stacks} represents the fppf
+quotient by a scheme $A'=A/H$, with quotient map $q$ an $H$-torsor.
+The group law descends; smoothness and properness descend along
+this finite \'etale cover. Its geometric connectedness follows from
+the surjectivity of $q$. Hence $A'$ is an abelian variety and $q$
+is a rational isogeny.
+The hypotheses of \cite[Proposition~16.8]{MilneAV} hold: $q$ has
+degree $p^2$, the characteristic is zero, $H\subseteq\ker\mu$,
+and the pairing is trivial on $H\times H$. That proposition gives a
+polarization $\mu'$ satisfying $\mu=q^\vee\mu' q$.
+It is rational: the geometric descended homomorphism is unique since
+$q$ and $q^\vee$ are invertible in the rational homomorphism spaces,
+and its Galois conjugates satisfy the same equation. Descent of
+morphisms along a finite Galois field of definition gives $\mu'$ over
+$\mathbb Q$.
+
+Its kernel, with its alternating pairing, is $H^\perp/H$.
+Here is the lattice calculation with the current polarization.
+Put $E=E_\mu=E_L/d$ at the first step, and use the form of the
+current polarization at each subsequent step. Define
+\[
+ \Lambda^\#=\{x\in\Lambda\otimes\mathbb Q:
+                         E(x,\Lambda)\subseteq\mathbb Z\}.
+\]
+Then $G=\Lambda^\#/\Lambda$. Let $\Lambda'$ be the inverse image
+of $H$ under $\Lambda^\#\to G$. Isotropy of $H$ says precisely
+that $E$ is integral on $\Lambda'\times\Lambda'$. Its dual lattice
+satisfies $\Lambda'^\#/\Lambda=H^\perp$, because membership means
+pairing integrally with the inverse image of $H$. Consequently the
+new discriminant group is
+$\Lambda'^\#/\Lambda'=H^\perp/H$.
+In $G_p$, pairing $ae+bf$ with the two generators of $H$ shows
+that $a$ and $b$ must be divisible by $p$. Thus
+\[
+ H^\perp_p=pG_p,\qquad
+ H^\perp_p/H\simeq(\mathbb Z/p^{n-2}\mathbb Z)^2.
+\]
+At every other prime the discriminant group is unchanged.
+The new elementary divisors are therefore $(1,D/p^2)$.
+Every step lowers the positive integer $D$, so iteration terminates
+with $D$ squarefree. All quotients are rational isogenies; their
+effect on the compatible system and endomorphism action is exactly
+Lemma~\ref{lem:isogeny-systems}.
+\end{proof}
+
+\begin{remark}\label{rem:polarization-degree}
+The procedure leaves the squarefree primes in $D$. In particular it
+retains the isogeny classes which have no rational principal
+polarization. For $p\mid D$ the alternating pairing on $T_pA$
+is perfect after tensoring with $\mathbb Q_p$, while its reduction
+on the original integral lattice is degenerate. A subsequent use of
+a residual symplectic group must specify an appropriate lattice or
+the filtration of this degenerate pairing.
+\end{remark}
+
+\input{polarization-obstruction}
+
+\subsection{Comparison at all coefficient primes}
+The next statement isolates the passage from a single coefficient
+prime to an entire compatible system. In its applications the
+automorphic realizations are constructed by the specific theorems
+for the sources in question.
+
+\begin{lemma}\label{lem:dense-traces}
+Let $k$ be a number field and let $r_1,r_2$ be continuous semisimple
+representations of $G_k$ over a finite extension $L/\mathbb Q_\ell$.
+Suppose they are unramified outside finite sets and have the same
+Frobenius characteristic polynomial at almost every finite place.
+Then $r_1\otimes_L\overline{\mathbb Q}_\ell$ and
+$r_2\otimes_L\overline{\mathbb Q}_\ell$ are isomorphic.
+\end{lemma}
+\begin{proof}
+First the two characters agree on all of $G_k$. If their difference
+were nonzero at $g$, continuity would give an open neighbourhood
+of $g$ where it is nonzero. It is conjugacy invariant. There is an
+open normal subgroup $N$ such that the union of the conjugates of
+$gN$ is contained in this nonvanishing set. The fixed field of $N$
+is a finite Galois extension of the number field $k$. By the
+Chebotarev theorem, \cite[Theorem~8.31]{MilneANT}, infinitely many
+unramified primes have Frobenius in the conjugacy class of $gN$.
+One lies outside the two ramification sets and the finite exceptional
+set for the polynomial equality. This contradicts the nonvanishing.
+Geometric instead of arithmetic Frobenius changes this class to its
+inverse and leaves the argument valid.
+
+For completeness, equality of these characters determines the
+semisimple representations. The finite-dimensional image algebra
+over $L$ is semisimple: its radical annihilates the faithful
+semisimple sum of the two modules. A semisimple algebra over a
+characteristic-zero field is separable, so extending scalars to
+$\overline{\mathbb Q}_\ell$ preserves semisimplicity.
+Over $\overline{\mathbb Q}_\ell$ let
+$B$ be the finite-dimensional algebra spanned by the image of $G_k$
+on the direct sum of the two representation spaces. Their sum is a
+faithful semisimple $B$-module. The radical of $B$ annihilates every
+simple module, so it annihilates this faithful module and is zero.
+Consequently $B$ is a product of matrix algebras over the algebraically
+closed field. Equality of characters on group elements implies
+equality of traces on every linear combination, and hence on $B$.
+On the central idempotent of a factor $M_{d_i}$, these traces are
+$d_i$ times the respective multiplicities of its simple module.
+The coefficient field has characteristic zero, so the multiplicities
+are equal for every factor. This proves the desired isomorphism.
+\end{proof}
+
+\begin{proposition}\label{prop:compatible-comparison}
+Let $E_0$ be a number field. Suppose two systems of semisimple
+Galois representations over $k$ have, outside fixed finite sets,
+Frobenius polynomials $P_v,Q_v\in E_0[T]$, independent of the
+coefficient prime. Assume that the realizations at each coefficient
+prime exist, are continuous over finite coefficient fields and
+have the prescribed polynomials under the chosen embeddings of
+$E_0$. If the two systems are isomorphic at one coefficient prime,
+they are isomorphic at every coefficient prime under these embeddings.
+\end{proposition}
+\begin{proof}
+At the initial coefficient prime the isomorphism gives
+$\iota(P_v)=\iota(Q_v)$ for all $v$ outside the finite union of
+the exceptional sets and the places above that prime. The embedding
+$\iota:E_0\hookrightarrow\overline{\mathbb Q}_\ell$ is injective,
+so $P_v=Q_v$ as polynomials over $E_0$. At any other coefficient
+prime their images are equal at all these places except possibly
+the places above that prime. Extend the two finite coefficient fields
+to a common finite extension and apply Lemma~\ref{lem:dense-traces}.
+This gives the isomorphism for each prime separately with the same
+polynomials. When one system is constructed from fixed automorphic
+data, those same data therefore realize the other system at every
+coefficient prime.
+\end{proof}

@@ -1,0 +1,44 @@
+\begin{lemma}[A filtration test for the primitive exterior square]
+Let $V$ be a symplectic space of dimension four over an algebraically
+closed field $E$ of characteristic zero. Let $F$ be a semisimple symplectic
+similitude of multiplier $m$. Suppose its eigenvalues, in symplectic
+pairs, are $a,m/a$ and $b,m/b$, and suppose the five numbers
+\[
+ ab,\quad am/b,\quad bm/a,\quad m^2/(ab),\quad m
+\]
+are distinct. Put $P=\ker(\bigwedge^2 V\rightarrow E)$, where the map
+is contraction by the alternating form. There is a nonempty Zariski
+open subset of the Lagrangian Grassmannian such that for each plane $H$
+in it every nonzero $F$-equivariant map from $P$ to a one-dimensional
+$F$-module is nonzero on $\bigwedge^2H$.
+
+In particular, endow $V$ with a decreasing filtration of jumps
+$2,2,3,3$, with $\mathrm{Fil}^3 V=H$, and equip $P$ with the induced
+filtration. For $H$ in this open subset no nonzero filtered
+$F$-equivariant map from $P$ to a line of filtration jump at most five
+exists. The conclusion also applies at any one labelled embedding of a
+filtered Frobenius module, after transporting the eigenvectors of the
+linear return map to that embedding.
+\end{lemma}
+
+\begin{proof}
+Choose a symplectic eigenbasis $e_1,f_1,e_2,f_2$ ordered by the pairs.
+The four wedges using one vector from each pair and the vector
+$e_1\wedge f_1-e_2\wedge f_2$ are a basis of $P$. Their eigenvalues
+are the displayed five numbers. The Pl\"ucker lines of the Lagrangian
+planes span $P$. The four cross-pair wedges already occur as such
+lines, and $(e_1+e_2)\wedge(f_1-f_2)$ is another Lagrangian
+Pl\"ucker vector. Subtracting its cross-pair terms gives the fifth
+basis vector. The Lagrangian Grassmannian is irreducible, being a
+homogeneous space for the connected symplectic group. Its image is
+therefore contained in none of the five coordinate hyperplanes, so the five inverse images cannot cover it. The complement of the inverse images
+of the hyperplanes gives the stated nonempty open subset. Each nonzero
+$F$-equivariant functional with a specified one-dimensional target is a
+multiple of one coordinate functional, since all eigenvalues are
+simple. This proves the first claim. The space $\mathrm{Fil}^6P$ is
+$\bigwedge^2H$, because a Lagrangian plane is isotropic. A map to a line
+whose filtration jump is at most five must kill this space, giving the
+second claim. For several embeddings the same argument applies after
+the linear identifications from the filtered Frobenius module and can
+be imposed independently in the corresponding Grassmannians.
+\end{proof}

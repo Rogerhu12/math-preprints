@@ -1,0 +1,239 @@
+\subsection{Specialization to the original crystalline representation}
+\label{sec:asm-original-jacquet}
+
+\begin{lemma}\label{lem:asm-old-regular}
+In the preparation of Theorem~\ref{thm:asm-prepared-patch},
+each geometric old component on the trivial-character side
+contains a smooth point of dimension ten.
+\end{lemma}
+
+At an old place the unipotent inertia of a lift determines its
+monodromy logarithm, and the exponential recovers the original
+inertia action. This identifies the fixed-multiplier matrix
+deformation problem, with its frames, with the corresponding
+Weil--Deligne deformation functor. The geometry of the latter
+supplies regular points on the required components.
+
+\begin{proof}
+For the neat places this is Lemma~\ref{lem:asm-neat-tame}.
+Let $w\in R$ have residue cardinality $Q$. Compare the raw
+problem with the fixed-multiplier, trivial Weil inertial type
+problem over characteristic zero. By
+\cite[\S7.4.5 and Proposition~7.4.21]{BCGP21} the former
+uses an arithmetic Frobenius $F$ and a generator $S$ of the
+three-primary tame inertia, with
+\[
+ FSF^{-1}=S^Q,\qquad \det(X-S)=(X-1)^4.
+\]
+Indeed the residual representation is trivial, the coefficient
+prime is different from the residue characteristic, and the
+multiplier is unramified. The equations on all other inertia
+elements follow from the same presentation as verified below.
+The comparison can be made on every finite local Artin
+algebra over the coefficient field of a closed point. Put
+$N=\log S$ using the polynomial through degree three in
+$S-1$, whose fourth power vanishes. Then
+$\operatorname{Ad}(F)N=QN$, and $N$ is symplectic since
+symplectic adjunction takes $S$ to $S^{-1}$. Conversely the
+degree $i$ characteristic coefficient of such an $N$ equals
+$Q^i$ times itself, hence is zero for $1\le i\le4$.
+Thus $N^4=0$, $S=\exp N$ is symplectic, and
+$\exp(aN)$ has characteristic polynomial $(X-1)^4$
+for every $a\in\mathbf Z_3$. Indeed all its positive integral
+powers have trace four by the vanishing power sums of $N$,
+and Newton's identities give the polynomial. These constructions
+are inverse and preserve frames, also at nonzero monodromy.
+
+The completed local deformation functors agree
+with those of \cite[\S2.5, Proposition~3.3.2 and its preceding
+paragraph]{csBG} in trivial inertial type. In the latter
+description the finite inertia action is trivial even on
+Artin lifts: a finite-order matrix reducing to one modulo the
+nilpotent ideal is one by the finite logarithm in characteristic
+zero. The group is split reductive $\GSp_4$, its abelianization
+is the prescribed multiplier, and the local field has residue
+characteristic different from three. Thus the fixed-abelianization
+case of \cite[Theorem~3.3.3 and the last paragraph of its
+proof]{csBG} gives reduced generic rings of dimension
+$\dim\Sp_4=10$ on this nonempty problem. Their completed
+local rings are reduced by excellence. The comparison of
+completed stalks gives the same assertion for the rigid
+space of the raw problem, also after any finite coefficient
+extension. In fact a nonzero nilpotent on an affinoid would
+survive at some maximal ideal and in its faithfully flat
+completion. Over a characteristic-zero coefficient field
+the nonsmooth set of a reduced rigid space is nowhere dense
+by \cite[proof of Lemma~3.3.1 and the paragraph following
+Lemma~3.3.2]{ASMRigidComponents}. Pass to a field of definition
+of the geometric components as in
+Proposition~\ref{prop:native-flag-propagation}. Each component
+therefore contains a smooth closed point off the other
+components, as required.
+\end{proof}
+
+\begin{theorem}\label{thm:asm-original-jacquet}
+Retain the preparation of Theorem~\ref{thm:asm-prepared-patch}.
+Let $r$ be an original global lift of $\bar r$ in the given
+residual frame, over the integers of a finite coefficient
+extension, with multiplier $\varepsilon^{-1}$. Suppose it is
+unramified outside $S$, has unipotent inertia at $R$, and
+is crystalline at every $v\mid3$ with labelled Hodge type
+$(0,0,1,1)$. Choose independently a stable self-dual flag of
+return Frobenius at every $v\mid3$. Then the original completed
+cohomology at the indicated tame level, with the full prescribed
+center, has a nonzero locally analytic Jacquet eigenvector
+with the good Frobenius polynomials of $r$. Its torus character
+in the original inverse-reverse spin normalization is
+\[
+  \delta^0_{v,i}(x)=N_{F_v/\Q_3}(x)^{-h^0_i}
+                        \operatorname{unr}(\beta_{v,i})(x),
+ \qquad h^0=(0,0,1,1),
+\]
+where $\beta_{v,i}$ are the ordered roots on the flag. A
+finite coefficient extension is allowed. The assertion is
+about the original finite-slope module, without a classicality
+assertion.
+\end{theorem}
+
+The paired diagonal on each crystalline component produces
+ordered Jacquet support over the full patching base. At the point
+defined by the original global representation, the chosen flag
+parameters lie in this support even when some return roots
+coincide. Dualizing the finite Jacquet summand and applying
+augmentation recovers the eigensystem at the original level.
+
+\begin{proof}
+Use the dual Banach representation of
+Proposition~\ref{prop:asm-full-compact}. The extra compact
+group for its patch variables is $\mathbf Z_3^{b+2q}$, by
+sending a generator to one plus its variable. The dual is
+free over the completed algebra of the product with $K$.
+Thus the analytic modules in
+Proposition~\ref{prop:native-bt-root-projective} apply.
+The action of $P_1$ commutes with the full group. It is
+continuous on the compact tower and the commuting matrices
+at the compact level lie in the completed group algebra
+with patch coefficients. In particular the local presentation
+acts on the analytic modules with the structural patch
+variables given by the lifts in $P_1$. The remaining base
+coordinates are exactly the compact torus characters. The
+regular hyperspecial captures are those in
+Proposition~\ref{prop:asm-full-compact}. Their good action
+and crystalline comparison follow from the regular-capture
+verification in Theorem~\ref{thm:asm-prepared-patch}, since
+a spherical local parameter is unramified with zero monodromy.
+
+The patch and compact weight dimension is
+$11s-1+2q+2d$, and $g=2q-4d+s-1$. On each prescribed
+crystalline component take the paired diagonal of
+Proposition~\ref{prop:asm-root-seeds}. The finite labels
+of every ordering occur by Theorem~\ref{thm:asm-prepared-patch}.
+Lemma~\ref{lem:asm-old-regular} supplies all the old smooth
+points. Proposition~\ref{prop:asm-full-compact} supplies
+the comparison on the whole moment fibers for
+Proposition~\ref{prop:native-sorted-companions}. Consequently
+Corollary~\ref{cor:asm-full-bt-transfer} applies on every
+component product with all the free presentation coordinates.
+
+Take the particular $P_1$-point obtained from $r$ by the
+surjection to the original global ring of
+Lemma~\ref{lem:augmented-global-hecke}. The local hypotheses
+give this map, including the raw old equations for every
+element of inertia. At $l$ unramifiedness follows from
+Lemma~\ref{lem:asm-neat-tame}. This choice fixes even the
+$z_i$ and kills $\mathfrak a$. By the preceding support
+assertion the tuple with the chosen sorted torus character
+is in the actual finite-slope support. All the good
+coefficients there are the specified ones by the same lemma.
+
+For clarity, write $\Pi_\infty$ for the continuous Banach
+dual and $\Pi_0$ for its original counterpart. On a finite
+dual Jacquet window at this point the quotient by the
+maximal ideal of the indicated image is nonzero by Nakayama.
+A nonzero linear functional on that finite-dimensional
+quotient gives a simultaneous eigenvector in the actual
+finite-slope module. Indeed on this finite summand the
+Fredholm transpose projector identifies its dual with the
+finite-slope vectors, and nonzero controlling eigenvalues
+invert the links, as in
+Proposition~\ref{prop:native-bt-root-projective}. It is
+killed by $\mathfrak a$. Strict augmentation gives
+$\Pi_\infty[\mathfrak a]=\Pi_0$ as a closed invariant
+subspace. Analytic vectors in this kernel are exactly the
+analytic vectors of the kernel. In an orbit expansion all
+coefficients lie in the kernel by uniqueness after applying
+its defining operators, and the subspace has its induced
+Banach norm. The patch group acts trivially there.
+The same kernel calculation on the Jacquet module follows
+from \cite[Lemma~3.4.7(ii),(iii)]{aoEmertonJacquet}, applied
+to the kernel inclusion and the induced injection from the
+quotient into a finite direct sum for the generators of
+$\mathfrak a$. Equivalently the finite-slope torus map of
+an eigenvector killed by the generators has all its values
+in the kernel, with the same analytic unipotent invariance
+and positive actions. This gives the asserted original
+eigenvector. The proof required no simplicity of the return
+roots at the given $r$.
+\end{proof}
+
+\begin{corollary}\label{cor:asm-potentially-good-three}
+Let $L/\Q$ be totally real, Galois and solvable, and let $B/L$
+be a polarized abelian surface with full symplectic image on
+three-torsion in a cyclotomic marking. Assume potentially good
+reduction at every place above three. Given a finite Galois
+extension $M/\Q$ containing $L$ and the conjugate three-torsion
+fields, one may choose $F/\Q$ totally real, Galois and solvable,
+with $F\cap M=L$, so that the theorem applies to $H^1(B_F)$.
+The comparison is valid for arbitrary polarization type.
+\end{corollary}
+
+Removing the scalar power of three from the polarization gives a
+perfect pairing compatible with the residual marking. The solvable
+extension can then impose good reduction above three and trivial
+action on the full three-torsion at the other bad places. Crystalline
+comparison gives the required Hodge numbers above three, while the
+torsion congruence forces every inertia eigenvalue at the other bad
+places to equal one.
+
+\begin{proof}
+By Lemma~\ref{lem:native-nonprincipal-local} take the rational
+polarization with its scalar three-power removed. It gives a
+perfect three-adic pairing. Use its reduction for the marking:
+two nondegenerate pairings of the given multiplier differ
+by an invariant automorphism, scalar by absolute irreducibility.
+The symplectic image condition is unchanged. A residual
+symplectic basis lifts by successively normalizing paired
+vectors and projecting onto their perpendicular complement.
+
+In the first use of Corollary~\ref{sp:relative} in
+Theorem~\ref{thm:asm-prepared-source} include at three the
+normal closures of the finitely many local fields giving good
+reduction. Their compositum is still solvable over $\Q_3$
+by the local Galois group calculation of
+Section~\ref{sp:section}. Include every rational prime under
+bad reduction of $B$ away from three in the second preparation.
+Then $B_F$ has good reduction at three and $H^1(B_F)$ is
+crystalline by \cite[Theorem~14.6(i)]{ASMIntegralHodge}.
+Indeed the abelian scheme at $v\mid3$ has proper smooth
+formal completion over the integers of the complete discretely
+valued field $F_v$ with perfect residue field. Apply the
+comparison in degree one. The analytic generic fibre computes
+the same geometric cohomology by proper comparison
+\cite[Theorem~3.7.2]{ASMHuberEtale}, with constant torsion
+coefficients $\mathbf Z/3^n$ at each $n$, followed by the
+inverse limit and inversion of three. The Hodge filtration
+is in degrees zero and one. Its two graded dimensions are
+equal since the perfect pairing identifies the filtered
+dual twisted by $\varepsilon^{-1}$ with the original object.
+They are both two by the dimension of $H^1$. At each old place away
+from three the action on the entire three-torsion is trivial.
+Each inertia eigenvalue on $H^1$ is a root of unity by the Weil--Deligne description of
+\cite[Proposition~2.8.1]{BCGP21} in degree one (on an open
+inertia subgroup the representation is unipotent), and belongs to
+$1+3\mathcal O_{\overline{\Q}_3}$ by the integral matrix
+congruence. The logarithm and exponential are inverse on
+this group, so all these eigenvalues equal one. At all
+remaining places away from three good reduction implies
+unramifiedness. The theorem now applies with the original
+paired lattice.
+\end{proof}

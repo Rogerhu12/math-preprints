@@ -1,0 +1,143 @@
+\section{Identifying all the local extensions with one finite list}
+\label{dmt:section}
+
+Use the common arithmetic chart in
+Theorem~\ref{dbn:nearby}, with all the old frames kept.
+Write $\rho_y$ for the four-dimensional arithmetic system
+at $y$, in the cohomological convention of
+Lemma~\ref{don:terminal}. In particular a covariant Tate
+module matrix is dualized and the resulting $H^1$ matrix
+is twisted by $\varepsilon^{-2}$. Use exactly the same
+convention for the ordinary column and its compact shifts.
+The finite words used below need not be local words.
+
+\begin{proposition}\label{dmt:identify}
+After one shrink of the arithmetic ball $Y$ about $o$,
+finitely many common spherical tests suffice for the following
+assertion. At a finite-extension point $y$ take a character
+$x$ as in Theorem~\ref{dib:window} with those readings.
+Suppose on the unshifted column or a nonzero normalized
+singleton column there is a character with the same tests,
+and use the spin system $s_x$ of Lemma~\ref{dsf:matrix}
+on that column with the specified continuous dyadic
+restrictions. Then one change of basis identifies
+$s_x|_{G_{F_v}}$ with $\rho_y|_{G_{F_v}}$ at every $v\mid2$
+in the chosen based embeddings. It respects the alternating
+form up to scalar. In particular it carries every isotropic
+flag on one side to an isotropic flag on the other and
+identifies the corresponding symplectic middle quotients.
+\end{proposition}
+
+Mixed traces at the auxiliary and dyadic words compare the
+arithmetic representation with the one recovered from a Hecke
+character. The nonzero standard Gram determinant promotes
+equality of these traces to an intertwiner. Keeping the same
+based local words preserves the local extensions and the
+symplectic pairing.
+
+\begin{proof}
+Use the simultaneous word interpretation of
+Theorem~\ref{dbn:nearby}. More explicitly, at every stage
+a constant word of $G_F$ is read in the old-plus-auxiliary
+quotient at that stage. The marked comparison in
+Proposition~\ref{prop:odd-rm-donor-galois} uses the based
+quotient and its integral matrices to every prescribed
+finite precision. On the common arithmetic chart of
+Theorem~\ref{thm:asmp-genuine-common-chart} these entries
+are functions in the stabilized presentation: choosing two
+lifts gives a difference in the stabilized relation ideal,
+which vanishes on the chart by
+Corollary~\ref{cor:asmp-strict-image}. This last assertion
+also follows by testing the difference in the donor
+completion on the dominating component and using injectivity
+of expansion on the connected chart. Products and inverses
+of a fixed finite collection of words give the corresponding
+matrix identities by the same argument. For an old
+decomposition element this gives its literal local matrix
+in the specified relative frame, since the old restrictions
+are part of that presentation. At $o$ the constant words
+give the original representation. These facts use the
+word functions on $Y$; no global ramification set for all
+the auxiliary levels is asserted.
+
+Choose sixteen constant elements $a_i\in G_F$ spanning
+$M_4$ in the original representation. Such a basis is
+available by the Gram choice in Theorem~\ref{dcy:occupied};
+in the symplectic group with similitudes, duality is
+one fixed conjugation followed by multiplication of each
+matrix by its inverse multiplier, so the spanning assertion
+survives both duality and the scalar Tate twist. Keep the
+open ball where their Gram determinant is a unit by shrinking
+at $o$. For each $v\mid2$ choose topological generators
+$u_{v,j}$ of $G_{F_v}$, a finite list by the local generation
+theorem used in Theorem~\ref{dia:action}. Include the
+multiplier on $a_i$ and the traces on
+\[
+              a_i a_k,\qquad a_i a_k a_l,\qquad u_{v,j}a_i
+\]
+for all these indices. These are common tests: at each
+Taylor stage take the joint finite quotient used for the
+arithmetic entries and all the spin representations of
+the finite pools for all the indicated columns. The
+intersection of finitely many open normal kernels is open
+normal. Chebotarev on this quotient supplies an unramified
+prime realizing each prescribed conjugacy class, outside
+the levels at this stage. Use its characteristic coefficients
+as spherical operations, with the same central and dual
+corrections on both sides. This can be done at the enlarged
+precisions in Proposition~\ref{dot:linear} since at each
+stage the list is finite. The primes may vary even though
+the group words above are constant. The old arrows of
+Proposition~\ref{dqc:diagram} intertwine these tests: the
+pullback, translation and trace at an away place commute
+with the coefficient maps at two, with the same outside
+normalizations. Include also finitely many original tests
+separating the desired old factors from the other central
+characters. There are only finitely many such characters,
+and for each distinct pair one test where they differ
+suffices.
+
+Now set $P_i=\rho_y(a_i)$ and $R_i=s_x(a_i)$ over a
+common splitting field. Let $G$ be the common trace Gram
+matrix. The $P_i$ and the $R_i$ are both bases since $G$
+is invertible. The linear bijection carrying $P_i$ to
+$R_i$ respects multiplication: the coordinates of
+$P_i P_k$ are the solution of the linear system with
+matrix $G$ and right side
+$(\operatorname{tr}(P_iP_kP_l))_l$, identical for the
+two bases. Being surjective it sends the unit to the unit.
+If $e_{ij}$ are the images of the usual matrix units, take
+a nonzero vector in the image of $e_{11}$ and apply
+$e_{i1}$ to it. The resulting basis has the $e_{ij}$ as
+its ordinary matrix units, so the bijection is conjugation
+by a single matrix $P$. The same Gram equation using the
+last set of traces gives
+\[
+        s_x(u_{v,j})=P\rho_y(u_{v,j})P^{-1}
+                             \qquad\text{for every }v,j.
+\]
+Continuity gives the equality on the entire local groups.
+Finally pull back the alternating form of $s_x$ by $P$.
+It transforms by the same factor on each $P_i$ as the
+original form by the multiplier tests. Their ratio, viewed
+as an endomorphism using the original form, thus commutes
+with every $P_i$ and is scalar since these span $M_4$.
+The scalar is nonzero by nondegeneracy.
+For an isotropic line $L$ this gives $P(L^\perp)=(PL)^\perp$
+and therefore an isomorphism
+\[
+              L^\perp/L\ \longrightarrow\ (PL)^\perp/(PL).
+\]
+Moreover $\bigwedge^2 P$ takes the kernel of contraction
+to the kernel of contraction, since the two contractions
+differ after transport by that same nonzero scalar. The
+equality $(Pl)\wedge((\bigwedge^2P)u)=(\bigwedge^3P)(l\wedge u)$
+transports the joint incidence of a line and a primitive
+bivector. These identities persist over the period rings by
+scalar extension and equivariance. They give a bijection of
+the possible witnesses for each fixed choice of parameters.
+To conclude equality with a separately marked line one needs,
+for instance, uniqueness for the specified first character.
+When that character is repeated the incidence tests below
+are applied to the transported witness itself.
+\end{proof}

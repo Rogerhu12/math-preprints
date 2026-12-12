@@ -1,0 +1,194 @@
+\subsection{Cuspidality of the classical weight-two section}
+\label{sec:classical-boundary-weight-two}
+
+\begin{proposition}\label{prop:classical-section-spin}
+Let $F$ be totally real and let $A/F$ be an abelian surface with
+$\operatorname{End}_{\overline F}(A)=\mathbb Z$. On the full
+Hilbert--Siegel variety at a finite neat level suppose there is a
+nonzero characteristic-zero simultaneous spherical Hecke eigensection
+of the proper canonical extension of the parallel scalar-weight-two
+bundle, with central character $|\cdot|_F^2$.
+Suppose its complete cohomologically normalized spherical spin
+polynomials at almost all places are those of $H^1(A)$.
+The section is cuspidal, and its good eigensystem occurs in a
+holomorphic cuspidal representation with cuspidal spin transfer.
+\end{proposition}
+
+Restriction to the boundary separates the possible contributions
+from proper Levi subgroups. Their spin parameters are
+incompatible with the irreducible cohomology of the surface,
+leaving an interior class with cuspidal transfer.
+
+\begin{proof}
+Use a smooth toroidal compactification and include all bad primes
+of the level in a finite set. Put
+$G=\operatorname{Res}_{F/\mathbb Q}\operatorname{GSp}_4$ and
+$G^*=G\times_{\operatorname{Res}_{F/\mathbb Q}\mathbb G_m}
+\mathbb G_m$, where the second arrow is the diagonal embedding.
+First, the restriction of the section to the reduced
+toroidal boundary vanishes. The common-similitude group $G^*$
+is of PEL type, by restriction of scalars with the trace alternating
+form, and its connected center is the rational scalar torus.
+Its adjoint group is $\mathbb Q$-simple. Thus it satisfies
+\cite[Hypothesis~1.2.1 and (1.1.7.2)--(1.1.7.3)]{HarrisZuckerIII}.
+
+Here only spherical correspondences of multiplier one are needed on
+the cover. On a component represented by $a\in G(\mathbb A_f)$,
+pull back along $g^*\mapsto g^*a$ at the level
+$G^*(\mathbb A_f)\cap aK_fa^{-1}$. Its image contains the whole
+chosen component: the two groups have the same connected symmetric
+domain. The effective arithmetic stabilizers are commensurable.
+Indeed the full stabilizer has totally positive integral unit
+multipliers. Squares of a finite-index subgroup of units can be
+removed by central scalar units in the level, which act trivially
+on the domain. Such a subgroup exists since the finite level is open.
+The quotient is finite by the unit theorem. Compatible refinements
+of the rational polyhedral decompositions give surjective covers
+of the component closures and of their boundary. A nonzero
+restriction to the reduced boundary consequently has a nonzero
+pullback for some $a$.
+
+Away from the finite set where $a$ or $K_f$ fails to be integral
+or hyperspecial, this pullback respects every spherical operator
+supported on the double coset of a diagonal element of
+$\operatorname{Sp}_4(F_v)$ at one place. Indeed a hyperspecial
+$\operatorname{GSp}_4(\mathcal O_v)$ is the product of its
+symplectic subgroup and the diagonal unit splitting of the multiplier.
+That splitting centralizes each such diagonal element. The coset
+representatives may therefore be taken in
+$\operatorname{Sp}_4(\mathcal O_v)$ for both groups. The unipotent
+radicals governing their normalized Satake transforms are also
+identical. This works one place at a time even above a rational prime
+having several places in $F$. These operators determine the
+unramified Satake character on the Weyl invariants of the
+multiplier-one cocharacter lattice.
+
+For the boundary cohomology of $G^*$ apply
+\cite[(3.2.4), (3.2.7)--(3.2.8), Corollary~3.2.9 and
+(3.3.1)]{HarrisZuckerIII}. In degree zero a nonzero boundary
+eigencharacter occurs in a term for a maximal proper rational
+parabolic, since the boundary is a union of the closed maximal
+strata and restriction to this union of components is injective
+in degree zero. The cited formula identifies the adelic term with
+parabolic induction from the coherent and arithmetic Levi
+cohomologies, retaining their central identifications. Passing
+to a finite level takes compact-open invariants, an exact operation
+over characteristic zero. Choose a simultaneous eigensystem
+of the Levi spherical operators and its commuting adelic center
+above the given character. At fixed level this is a finite-dimensional
+calculation: the induced term has finitely many parabolic double
+cosets and its coefficient factors are cohomologies of finite-level
+arithmetic spaces with algebraic coefficients.
+
+Write $(x_0,x_0x_1,x_0x_2,x_0x_1x_2)$ for the spin coordinates
+and $\mu=x_0^2x_1x_2$ for the multiplier. For the dual Levi acting
+on a line, with line eigenvalue $a_v$, the ratio
+$a_v^2/\mu$ is $(x_1x_2)^{-1}$ up to Weyl conjugacy.
+For the dual Levi acting on a plane, with plane eigenvalues
+$x_v,y_v$, the ratio $x_vy_v/\mu$ is $x_i^{-1}$ up to Weyl
+conjugacy. In the latter case the other block has eigenvalues
+$\mu/x_v,\mu/y_v$. Both displayed monomials are cocharacters
+of multiplier one. In the first case the cocharacter scales the
+two coordinates of a Siegel plane together; in the second it scales
+the isotropic line in a Klingen Levi. Each defines an $F$-split
+one-dimensional subtorus of the center of the corresponding Levi of
+$\operatorname{Sp}_4$. Its restriction of scalars belongs to the
+actual Levi of $G^*$. Neither its definition nor its adelic action
+requires extending the multiplier to an arbitrary finite idele of $F$.
+
+This central action gives a single idele class character on the
+chosen constituent. Indeed the central finite ideles act smoothly
+on the Levi coefficient space. For a rational element the finite
+action is inverse to the archimedean action on the algebraic
+coefficient: multiplication by the rational element on the arithmetic
+quotient is the identity after accounting for that archimedean
+action. These are precisely the rational identifications in
+(3.2.7)--(3.2.8) of the cited formula. The archimedean action on
+this torus is an algebraic character times the half-integral norm
+from normalized induction. After squaring, its weights on the
+positive real factors are integers. The logarithms of the
+totally positive units acting trivially at the finite level span
+the sum-zero hyperplane, so these weights are all equal. Removing
+the corresponding power of the norm and the signs leaves a
+character of a finite ray class group. Thus with one $N>0$, one
+$b\in\mathbb Z$ and one finite Hecke character $\eta$ one has at
+all good $v$
+\[
+ d_v^N=\eta(v)q_v^b,\qquad
+ d_v=a_v^2/\mu\quad\text{or}\quad d_v=x_vy_v/\mu .
+\]
+The scalar twist changing unitary spin parameters to the
+$H^1$ normalization cancels from both ratios. Equality of the
+multiplier-one Satake characters guarantees that one Weyl conjugate
+of the corresponding monomial in the roots of $H^1(A)$ satisfies
+this same equality. Indeed the character of the Weyl-invariant
+coordinate ring determines the point of the projective dual torus
+modulo the finite Weyl group over an algebraic closure. Evaluate the
+monomial at any representative of that orbit and take a Weyl conjugate
+when necessary. On the representation attached to the surface use the
+fixed multiplier given by its polarization. Under a scalar change $u$
+of a lift all four eigenvalues gain a factor $u$ and the multiplier
+gains $u^2$, so both possible ratios give the indicated functions of
+the projective parameter.
+
+Choose a prime $q>3$ prime to $N$. Take an auxiliary prime
+$\ell\equiv1\pmod q$, unramified in $F$, of good reduction for
+$A$, prime to the degree of a polarization and larger than the
+bound of \cite[Theorems~1.3 and~3.19]{Lombardo16}. These conditions
+exclude only finitely many primes of the indicated progression.
+Chebotarev density applied to $\mathbb Q(\zeta_q)/\mathbb Q$,
+\cite[Theorem~8.31]{MilneANT}, gives infinitely many eligible primes.
+That theorem gives full symplectic similitude image on the Tate
+module, and in particular full symplectic image modulo $\ell$
+also on its dual. Transport the displayed algebraic identities
+from $\overline{\mathbb Q}$ to $\overline{\mathbb Q}_\ell$.
+Form the finite joint quotient defined by the residual representation,
+the residual cyclotomic character and the finite character $\eta$.
+The commutator of this quotient projects onto a group containing
+$\operatorname{Sp}_4(\mathbb F_\ell)$, since the latter is perfect.
+Choose an element there with symplectic eigenvalues
+$\zeta,\zeta^2,\zeta^{-2},\zeta^{-1}$, with $\zeta$ of order
+$q$ in $\mathbb F_\ell^\times$. Chebotarev supplies a good place
+$v$ with this conjugacy class and with trivial images in the two
+abelian factors. In particular $\mu=1$ and $q_v=1$ modulo $\ell$.
+The four displayed roots are distinct. Every squared line root
+has order $q$. Every product from a plane and its complementary
+dual block also has order $q$: a product equal to one would make
+the two blocks identical as multisets. This contradicts $d_v^N=1$
+modulo $\ell$ in both cases. Hence the original section vanishes
+on the boundary.
+
+The subcanonical scalar bundle is the canonical bundle of
+automorphic coefficients tensored with the ideal of the reduced
+boundary. Its sections are holomorphic cusp forms. Thus the
+eigenform contributes an actual cuspidal automorphic representation
+$\sigma$ with the specified full central character. At each real
+place its holomorphic vector has lowest compact type $\det^2$;
+the irreducible lowest-weight module with this type is the
+holomorphic limit of discrete series of weight $(2,2)$
+\cite[\S\S2.1.2--2.2]{Weiss22}. In particular
+$\sigma^u=\sigma|\nu|^{-1}$ has real spin parameter
+$D_2\oplus D_2$, where
+$D_2=\operatorname{Ind}_{W_{\mathbb C}}^{W_{\mathbb R}}(z/|z|)$.
+
+It remains to identify the type of its global packet. By
+\cite[Remark~6.1.8, Proposition~6.1.9 and Theorem~7.4.1]{GeeTaibi19}
+the parameter of $\sigma^u$ has one of the listed six types.
+Each type (c)--(f) contains an Arthur block of length at least two.
+At a good place this supplies two roots whose ratio is $q_v$;
+the unitary spin roots of $\sigma^u$ all have complex absolute
+value one by the purity of $H^1(A)$. In type (b) there are two
+cuspidal $\operatorname{GL}_2$ blocks, each with central character
+one. At every real place their parameters must both be $D_2$,
+by the direct-sum description and irreducibility of $D_2$.
+Thus both are regular algebraic, polarized weight-two Hilbert
+cuspidal systems over the totally real field $F$.
+By \cite[Theorem~2.1.1]{BLGGT14}, their motivic normalizations
+have two-dimensional semisimple Galois representations, with
+geometric-Frobenius roots given by the roots of the respective
+unitary block times $q_v^{1/2}$ at all good $v$.
+Their sum would have exactly the good polynomials of $H^1(A)$.
+Chebotarev density and Faltings's semisimplicity and endomorphism
+theorems contradict the absolute irreducibility of $H^1(A)$.
+This leaves type (a), the cuspidal spin transfer.
+\end{proof}

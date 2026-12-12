@@ -1,0 +1,372 @@
+\section{Solvable residual sources and an inert coefficient prime}
+\label{sec:rm-solvable}
+
+Keep the notation $A,M,K,\sigma,r$ of
+Proposition~\ref{prop:rm-odd-extension-bad}. In particular, $K$ is
+imaginary quadratic and $s=\bar\sigma$ is covariant.
+
+\begin{lemma}\label{lem:rm-small-solvable-lifting}
+The conclusions of Propositions~\ref{prop:rm-odd-extension-bad}
+and~\ref{prop:rm-even-solvable-image} also hold for $p=3,5$
+under their other hypotheses when $\mathbf P s(G_K)$ is solvable.
+\end{lemma}
+\begin{proof}
+In the odd extension argument the projective image over
+$\mathbf Q$ contains the solvable image over $K$ with index
+at most two, and its restrictions remain solvable. In the
+$A_4,S_4$ argument the projective group on the auxiliary
+totally real field is either such a restriction or a Klein four
+group. Snowden assumes an odd prime throughout and his
+condition (A2) of \S3 applies only to projective
+$\mathrm{PGL}_2(\mathbf F_5)$ in characteristic five.
+Theorem~2.3 of Allen--Khare--Thorne requires $p>2$; the
+weight-to-level argument over a real quadratic field in
+Proposition~\ref{prop:rm-ramified-coefficients} works at every
+odd prime. In Caraiani--Newton, Theorem~5.2, condition (4) is
+triggered only by cyclotomic projective
+$\mathrm{PSL}_2(\mathbf F_5)$ in characteristic five. Both
+groups appearing in these exceptional conditions are nonsolvable.
+Condition (5) concerns residual determinant of order three,
+whereas the auxiliary CM field contains $\zeta_p$. The
+normalizer and centralizer calculations for a Klein four group
+use only odd characteristic, including the conjugations by
+$x\mapsto ix$ and $x\mapsto(x+1)/(x-1)$ in characteristic three.
+These verify every small-prime hypothesis in the two proofs.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-all-dihedral}
+Suppose $p$ is odd, the projective kernel of $s$ is normal over
+$\mathbf Q$, and the three-way local type of $r$ agrees at
+conjugate places of $K$ over $p$. The latter two hypotheses hold
+whenever $\lambda$ is the unique place of $M$ over $p$.
+If $\mathbf P s(G_K)$ is dihedral and
+$s|_{G_{K(\zeta_p)}}$ is absolutely irreducible, then $r$ has a
+weight-zero cuspidal automorphic source over $K$ at every
+coefficient prime, with the induced source and local parameters of
+Corollary~\ref{cor:rm-finite-parameters}.
+\end{proposition}
+
+The cyclic rotation subgroup distinguishes the inducing
+characters of a dihedral image. The possible actions of
+conjugation on the pair determine which projective extension or
+prescribed local lift is available.
+
+\begin{proof}
+Write $L/K$ for the projective kernel field and
+$D=\operatorname{Gal}(L/K)$ for its dihedral group of order
+$2m$. It embeds via $\mathbf Ps$ in
+$\mathrm{PGL}_2(\overline{\mathbf F}_p)$.
+The rotation subgroup has order prime to $p$: otherwise its unique
+subgroup of order $p$ would be normal in $D$, with a unique fixed
+point on the projective line, contradicting irreducibility.
+Complex conjugation $c$ gives
+$\Gamma=\operatorname{Gal}(L/\mathbf Q)=D\rtimes\langle c\rangle$.
+Choose an $\langle c\rangle$-stable rotation subgroup
+$\langle R\rangle$; it is characteristic for $m>2$. For $m=2$
+the action of $c$ on the three nonidentity elements of $D$ has a
+fixed point, which defines $R$. An irreducible image rules out
+$m=1$. Put
+\[
+ D_0=\mathbf P s(G_{K(\zeta_p)})
+    =\operatorname{Gal}(L/(L\cap K(\zeta_p))).
+\]
+This subgroup is normal in $\Gamma$ and contains $R^2$, since
+$D/D_0$ is abelian. It also contains a reflection $J$, since the
+rotations preserve each of their two eigenlines. In coordinates on
+these lines the generators are $R:x\mapsto ax$ and $J:x\mapsto1/x$, with $a$
+of order $m$. For $m=2$, the independent commuting projective
+involution exchanges the two lines since the diagonal torus has
+only one nontrivial involution. Conjugation by $c$ takes $R$ to
+$R^k$ and $J$ to $R^jJ$, with
+\[
+  k^2\equiv1,\qquad (1+k)j\equiv0\pmod m.
+\]
+Let $C_-$ be the subgroup of rotations $u$ such that
+$cuc^{-1}=u^{-1}$, and put $C_0=C_-\cap D_0$. Both are normal
+in $\Gamma$: conjugation by a reflection inverts rotations, and
+conjugation by $c$ preserves each of the two subgroups. In particular,
+$R^{k-1},R^j\in C_-$, and $R^j\in D_0$ since $J\in D_0$.
+The image of $c$ in $\Gamma/C_-$ is central, as is seen on the
+generators $R,J,c$.
+
+If $C_0=1$ then $j=0$ modulo $m$. The commutator of $c$ with
+$R^2$ gives $R^{2(k-1)}\in C_0$, whence $2(k-1)=0$ modulo $m$.
+If $k\ne1$ modulo $m$ this forces $m$ even and
+$k=1+m/2$ modulo $m$. Invertibility of $k$ forces $4\mid m$,
+so $R^{m/2}$ is a nontrivial element of $\langle R^2\rangle$
+inverted by $c$, a contradiction. Thus $c$ centralizes $D$.
+The projective involution $x\mapsto-x$ commutes with $R,J$.
+Sending $c$ to this involution extends $\mathbf P s$ to an odd
+projective representation over $\mathbf Q$, giving the conclusion
+by Proposition~\ref{prop:rm-odd-extension-bad} and
+Lemma~\ref{lem:rm-small-solvable-lifting}.
+
+Assume henceforth that $C_0\ne1$, and put
+\[
+ H=\langle C_-,J,c\rangle,\qquad F'=L^H.
+\]
+Every $\Gamma$-conjugate of $c$ lies in $C_-c$, so $F'$ is totally
+real. The equality $H\cap D=\langle C_-,J\rangle$ holds because $c$
+normalizes this subgroup and lies outside $D$. Since $J\in D_0$,
+\[
+ H\cap D_0=\langle C_0,J\rangle.
+\]
+This group acts absolutely irreducibly: a nonidentity rotation in
+$C_0$ has distinct eigenlines and $J$ exchanges them.
+Moreover $C_0$ is contained in every conjugate of $H$.
+
+Choose a real quadratic field $U$ with the square class of $K$ at
+$p$ and disjoint from $LK(\zeta_p)$, as in
+Proposition~\ref{prop:rm-prescribed-imaginary}; a positive square
+class with odd valuation at a prime unramified in $LK(\zeta_p)$
+suffices with the prescribed $p$-adic approximation. Put
+$F=F'U$ and $T=FK(\zeta_p)$. The field $F$ is totally real,
+$T$ is CM, and $T/F$ is abelian. To see the CM assertion, take
+the compositum of the totally real normal closure of $F$ and the
+abelian CM extension $K(\zeta_p)$: complex conjugation is central
+and fixes a totally real subfield of index two. It restricts
+nontrivially to $T$ since $K\subset T$.
+The image of $G_{F'K(\zeta_p)}$ in $\Gamma$ is $H\cap D_0$: the
+image of $G_{K(\zeta_p)}$ there is $D_0$, and fixing $F'\subset L$
+imposes exactly membership in $H$. Disjointness of $U$ preserves
+this image after adjoining $U$. Hence
+$\mathbf P s(G_T)=\langle C_0,J\rangle$.
+
+The extension $LF/F$ has group $H$, by disjointness of $U$.
+On $H\cap D$ use the original projective action. Send $c$ to
+$n:x\mapsto b/x$, choosing $b^2=a^j$ in
+$\overline{\mathbf F}_p$. This involution inverts $C_-$ and
+conjugates $J$ to $x\mapsto b^2/x=R^jJ(x)$. This gives
+a projective representation $P_F$ of $G_F$ agreeing with
+$\mathbf P s$ on $G_{FK}$. At every real place of $F$ the
+conjugation maps inside $C_-c$ in $H$ and has antidiagonal image,
+so $P_F$ is totally odd. The projective action on the unordered
+pair of coordinate lines has order two. Its kernel cuts out a
+quadratic extension $N/F$ which is totally imaginary at every
+real place, hence CM. Tate lifting in Allen--Khare--Thorne,
+Lemma~2.7 gives a linear lift $S$ of $P_F$ over a finite residue
+field. Its restriction to $G_N$ is diagonal, with two different
+characters because $C_0\ne1$, and the second coset interchanges
+their lines. Thus $S=\operatorname{Ind}_{G_N}^{G_F}\theta$ for
+one of these finite characters. The CM-type character construction
+in the proof of Proposition~\ref{prop:rm-even-solvable-image}
+applies to this $N/F$ and $\theta$: the corrected character
+$\alpha'$ has reduction $\theta$ and one covariant weight one
+over each real place. With $\chi$ its Hecke character, the
+cuspidal theta series $\operatorname{AI}_{N/F}(\chi^{-1})
+|\det|^{1/2}$ gives a weight-zero witness for $S^\vee$ over $F$.
+
+On $G_{FK}$ write $S=s\otimes\eta$ for the finite scalar
+character given by projective equality. Set
+$\delta=\det S/\bar\epsilon_p$; its Teichm\"uller lift restricts
+to $\widehat\eta^2$ there. For $w\mid p$ of $F$, $U$ ensures
+$(FK)_{w'}=F_w$ at any prolongation $w'$. Thus at $w$ the actual
+local covariant Tate plane twisted by $\widehat\eta$ lifts the
+full restriction of $S$ with determinant
+$\epsilon_p\widehat\delta$ and the definite type in
+Lemma~\ref{lem:rm-definite-local-type}. Agreement of the types at
+the conjugate $K$-places makes this prescription work for all
+$w'$ over $w$. Irreducibility on $G_T$ implies absolute
+irreducibility on $G_{F(\zeta_p)}$. Snowden, Theorem~7.6.1
+with these local types, determinant, and a finite ramification
+set containing the $p$-places and all ramification of $S$ and
+$\widehat\delta$, produces a covariant weight-two lift $t$ of
+definite type at the $p$-places. Its (A1) is the preceding
+irreducibility. Its (A2) cannot occur since the projective image
+is dihedral. Apply
+Allen--Khare--Thorne, Theorem~2.3, to $t^\vee$ with the theta
+witness: it is finitely ramified, de Rham of labelled weights
+$\{0,1\}$ at every $w\mid p$ and has cyclotomically irreducible
+residue. Its weight-zero Hilbert cuspidal source remains cuspidal
+under abelian base change to $T$ by irreducibility of $S|_{G_T}$.
+Twisting there by the Hecke character of $\widehat\eta|_{G_T}$
+gives a donor whose residual representation is $s^\vee|_{G_T}$
+and whose determinant is $\epsilon_p^{-1}$. As in
+Proposition~\ref{prop:rm-odd-extension-bad}, Skinner's
+Theorem~1 before base change, compatibility of full local
+parameters with base change and twisting, and the local calculation
+in the proof of Caraiani--Newton, Lemma~6.1.3(4), verify
+the matching conditions at every $p$-place for this donor. These
+include vanishing monodromy in both potentially crystalline types
+and weight-zero ordinarity in the special case.
+
+Decomposed genericity follows even when $T$ is not
+normal over $\mathbf Q$. Let $\widetilde F'$ be the normal
+closure of $F'$ inside $L$, and write
+$\widetilde T=\widetilde F' U K(\zeta_p)$. Choose $1\ne h\in C_0$.
+It fixes $\widetilde F'$ since $C_0$ is contained in every
+conjugate of $H$. It belongs to $D_0$, so extends to
+$LK(\zeta_p)$ by the identity on $K(\zeta_p)$, and then to
+$LU K(\zeta_p)$ by the identity on $U$. This lift fixes
+$\widetilde T$. By Chebotarev, take a rational prime $q$ with its
+conjugacy class in $\operatorname{Gal}(LUK(\zeta_p)/\mathbf Q)$,
+outside the ramification of the linear residual representation
+and distinct from $p$. It splits completely in $\widetilde T$
+and is $1$ modulo $p$. At every place of $T$ above $q$ the
+projective Frobenius of $s$ is a $\Gamma$-conjugate of $h$,
+hence a nonidentity rotation of order prime to $p$. The two
+eigenvalues are distinct and their ratio differs from the residue
+cardinality modulo $p$. This proves decomposed genericity also
+for $s^\vee$. Caraiani--Newton, Theorem~5.2, applies over the
+CM field $T$: $r|_{G_T}$ is geometric with inverse cyclotomic
+determinant, is de Rham of labelled weights $\{0,1\}$, and has
+the irreducible, decomposed generic residue checked above.
+The cyclotomic image is dihedral, excluding the exceptional five condition; $\zeta_p\in T$ also
+gives trivial residual determinant. The constructed donor
+supplies the weight-zero residual witness with matching local
+types. The actual $r|_{G_T}$ is therefore automorphic.
+
+The field $\widetilde T$ is CM and Galois over $\mathbf Q$, with
+solvable Galois group because it lies in $LUK(\zeta_p)$.
+Proposition~\ref{prop:rm-blocks} gives absolute irreducibility of
+$r$ on every finite extension of $K$. Parts (1) and (2) of
+Allen et al., \emph{Potential automorphy over CM fields},
+Proposition~6.5.13, respectively carry the cuspidal source from
+$T$ to $\widetilde T$ and descend the actual representation to $K$.
+Proposition~\ref{prop:rm-frobenius} and
+Corollary~\ref{cor:rm-finite-parameters} give the asserted
+all-prime and all-place identifications.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-all-solvable}
+Under the projective-kernel and local-type hypotheses of
+Proposition~\ref{prop:rm-all-dihedral}, suppose for some odd $p$
+that $s|_{G_{K(\zeta_p)}}$ is absolutely irreducible and
+$\mathbf P s(G_K)$ is solvable. Then its conclusion holds.
+\end{corollary}
+\begin{proof}
+Write $G=\mathbf P s(G_K)$ and choose a minimal nontrivial
+abelian normal subgroup $V$ of $G$, which is elementary abelian
+of some prime exponent. Such a subgroup exists inside the last
+nontrivial derived subgroup of $G$. Its exponent cannot be $p$:
+a nontrivial abelian unipotent subgroup fixes a unique line,
+which would be $G$-stable. If $V$ is cyclic, its generator has
+two eigenlines which $G$ preserves as a pair. The subgroup fixing
+both lines is cyclic in the diagonal torus and the other coset
+acts by inversion, so $G$ is dihedral by irreducibility.
+If $V$ has rank at least two, a nonidentity element of odd prime
+order would force $V$ into its diagonal centralizer and hence
+make $V$ cyclic. Thus $V$ has exponent two. It contains the
+Klein four group, whose projective centralizer is itself, as
+computed in Proposition~\ref{prop:rm-even-solvable-image}.
+Consequently $V$ has order four and $V\subset G\subset N(V)$.
+The normalizer has order $24$, with quotient $S_3$ over $V$.
+If the image in $S_3$ is trivial, $G=V$ is dihedral. If its order
+is two, the inverse image fixes one nonidentity element of $V$,
+so $G$ again preserves the eigenline pair of that involution and
+is dihedral. For image of order three its inverse image is
+$V\rtimes C_3\cong A_4$, as a lift of a generator of order three
+exists by Cauchy's theorem and cyclically permutes $V\setminus\{1\}$.
+For full image, conjugation of the normalizer on this $A_4$
+embeds it in $\operatorname{Aut}(A_4)=S_4$: the centralizer
+is contained in $V$ and is fixed by the three-cycle, hence
+trivial. Its order then gives $G\cong S_4$.
+Apply Proposition~\ref{prop:rm-all-dihedral} or
+Proposition~\ref{prop:rm-even-solvable-image} with
+Lemma~\ref{lem:rm-small-solvable-lifting}, respectively.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-inert-five-proper}
+If $5$ is inert in $M$, the conclusion of
+Proposition~\ref{prop:rm-all-dihedral} holds whenever
+$s|_{G_{K(\zeta_5)}}$ is absolutely irreducible and
+$\mathbf Ps(G_K)$ is a proper subgroup of
+$\mathrm{PSL}_2(\mathbf F_{25})$.
+For projective image $A_5$ or $S_5$ the indicated
+cyclotomic irreducibility holds automatically.
+\end{proposition}
+
+The classification of proper projective images isolates the
+solvable subgroups and the subgroups defined over the prime
+field. In the latter case the scalar factors measure the descent
+obstruction, which can be tested before applying the
+smaller-image theorem.
+
+\begin{proof}
+Choose the $\mathbf F_{25}$-model supplied by the stable
+maximal-order lattice. Since $\det s=\bar\epsilon_5$ takes
+values in $\mathbf F_5^\times\subset(\mathbf F_{25}^\times)^2$,
+the projective image $G$ lies in
+$\mathrm{PSL}_2(\mathbf F_{25})$.
+Apply X.~Faber, \emph{Finite $p$-irregular subgroups of
+$\mathrm{PGL}_2(k)$}, Theorem~D \cite{Faber23}, with $p=5$, $r=2$.
+The cyclic, dihedral, Klein, tetrahedral, octahedral and
+semi-elementary cases are solvable. The remaining cases (8) and
+(9) give $A_5$ and $\mathrm{PSL}_2$ or $\mathrm{PGL}_2$ over
+$\mathbf F_{5^d}$, $d\mid2$. At $d=2$ the orders exclude both
+groups from a proper subgroup of $\mathrm{PSL}_2(\mathbf F_{25})$.
+Thus Corollary~\ref{cor:rm-all-solvable} leaves just $G\cong A_5$
+or $S_5$.
+
+Let $A_5^0$ be the normal copy of $A_5$ in either group.
+Its six Sylow five subgroups have distinct fixed points on the
+projective line: two fixing the same point would generate at
+least $25$ translations after making that point infinity, whereas
+$25\nmid60$. Normalize the generator of the first to $x\mapsto
+x+1$ and one of the other five points to zero. Its orbit of
+length five exhausts these other points. The fixed-point set is
+therefore $\mathbf P^1(\mathbf F_5)$. The entire $G$ normalizes
+$A_5^0$ and permutes this set. A projective map is determined
+by its action on $0,1,\infty$, so $G\subset\mathrm{PGL}_2(\mathbf F_5)$
+in these coordinates.
+
+Let $d:\mathrm{PGL}_2(\mathbf F_5)\to
+\mathbf F_5^\times/(\mathbf F_5^\times)^2$ be the determinant
+square class, and let $e$ be the square class of
+$\bar\epsilon_5$. Write $\kappa=(d\circ\mathbf Ps)e^{-1}$ on
+$G_K$. The projective kernel is $G_{\mathbf Q}$-normal by the
+semilinear action at the unique coefficient place. Every
+automorphism of $G$ preserves $d|_G$: it is trivial on $A_5$,
+and $S_5$ has a unique nontrivial quadratic character.
+Thus $\ker\kappa$ is normal in $G_{\mathbf Q}$.
+Let $T/K$ be the extension it cuts out. If $[T:K]=2$,
+$\operatorname{Gal}(T/\mathbf Q)$ has order four and complex
+conjugation is an involution outside $\operatorname{Gal}(T/K)$.
+Thus $T$ is biquadratic and CM. Otherwise $T=K$. The unique
+quadratic subfield of $\mathbf Q(\zeta_5)$ is real, so
+$[K(\zeta_5):K]=4$ and $\zeta_5\notin T$.
+
+In the same projective coordinates, lift the change of basis to
+$\mathrm{GL}_2(\overline{\mathbf F}_5)$. For each $g\in G_T$ write
+$s(g)=b_g M_g$ with $M_g\in\mathrm{GL}_2(\mathbf F_5)$. The
+relation $\kappa(g)=1$ implies that
+$b_g^2=\bar\epsilon_5(g)/\det M_g$ is a square in $\mathbf F_5^\times$;
+hence $b_g\in\mathbf F_5^\times$. This gives a single linear
+$\mathbf F_5$-model of the actual residue on $G_T$.
+As $T(\zeta_5)/K$ is abelian, the projective image on
+$G_{T(\zeta_5)}$ contains $[G,G]=A_5^0$. It has no common
+eigenline because two Sylow five subgroups have different fixed
+points. This also proves cyclotomic irreducibility over $K$.
+Choose an element of order three in $A_5^0$ and lift it to
+$G_{T(\zeta_5)}$. Apply Chebotarev over $\mathbf Q$ in the
+compositum of $T(\zeta_5)$ and the projective kernel field,
+excluding ramification of the linear representation. The chosen
+rational prime splits completely in $T(\zeta_5)$, and at every
+place above it in $T$ the projective Frobenius has order three,
+since the projective kernel field is normal over $\mathbf Q$.
+Thus the eigenvalue ratio and its inverse differ from the
+residue cardinality $1$ modulo five.
+
+Apply Caraiani--Newton, Proposition~6.1.5, over $T$ to this
+linear model of determinant $\bar\epsilon_5$ and to the three
+local types of the actual plane, using the avoidance field
+$T(s,\zeta_5)$. The resulting solvable CM extension $L/T$ has
+$\zeta_5\notin L$ and the same cyclotomic residual image.
+Its modular elliptic curve realizes $s|_{G_L}$, is good ordinary,
+good supersingular, or split multiplicative at the prescribed
+five-adic places, and the residue is decomposed generic over $L$
+by part (5) of the proposition. The comparison in
+Proposition~\ref{prop:rm-imaginary-small-residue}, using
+Caraiani--Newton, Lemmas~6.1.4 and 6.1.7, now applies on $L$:
+Lemma~6.1.4 gives condition~(4) of their Theorem~5.2, as the
+elliptic donor has the same projective residue and
+$\zeta_5\notin L$. Condition~(5) is vacuous since the determinant
+order divides four. The three reduction types give the
+matching local conditions (6), and the geometry of $A$ gives
+(1) and (2) for $r$. Theorem~5.2 makes the actual $r|_{G_L}$
+automorphic. Solvable base change to a common Galois closure of
+the CM tower over $K$ and descent by Allen et al.,
+Proposition~6.5.13, apply by the strong irreducibility in
+Proposition~\ref{prop:rm-blocks}. The all-place comparison is
+again Corollary~\ref{cor:rm-finite-parameters}.
+\end{proof}

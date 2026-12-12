@@ -1,0 +1,204 @@
+\subsection{Independent scalar variations and the closed restriction}
+\label{sec:asm-scalar-jets}
+
+Fix a punctured point as in Proposition~\ref{prop:asm-punctured-kernel}.
+Keep the old local points at their given values in specifying the
+point. To take completions, allow variation on the entire old
+spaces, including all branches through those points. Let $A$ be
+the completed local ring of the patch ball at the projection of
+this point. Take a finite coefficient extension over which the
+point is rational. Thus $A$ is a power series ring of dimension
+\[
+              a=11s-1+2q
+\]
+over the coefficient field. Write $\mathcal I$ for the set of
+the $d$ labels. Put
+\[
+ R=A[\epsilon_\tau:\tau\in\mathcal I]/
+              (\epsilon_\tau^2:\tau\in\mathcal I),\quad
+ J=(\epsilon_\tau)_\tau,\qquad e_*=\prod_\tau\epsilon_\tau .
+\]
+The scalar compact character in the source is
+$(1+\epsilon_\tau,1+\epsilon_\tau;2)$ at each label,
+with its original finite restrictions. Concretely use the
+fixed algebraic character times $1+\epsilon_\tau
+\log(\tau(t_1t_2/\nu))$ on the compact torus at that label,
+with the logarithm zero on torsion. This is an actual map
+from the compact character germ to $R$.
+
+\begin{lemma}\label{lem:asm-scalar-idempotent}
+Take the scalar Siegel highest-vector space over this base
+on the finite window containing the punctured point. Its
+finite commuting image has a unique idempotent lifting the
+whole primary of the specified original representation and
+torus point. The selected module $V_R$ is finite projective
+over $R$, with its actual parameter reductions. Let $B_R$
+be the faithful commuting image on this summand, and $B_A$
+the image formed anew on $V_R/JV_R$. For each label there
+are compatible paired period bases on the formal source
+in which the two Sen blocks of the four-dimensional factor
+with twist $\varepsilon^{-2}$ have matrices
+\[
+ \Theta_{\tau,h}=
+ \begin{pmatrix}-2-\epsilon_\tau&b_\tau\\0&-2\end{pmatrix},
+ \qquad
+ \Theta_{\tau,l}=
+ \begin{pmatrix}-3+\epsilon_\tau&0\\-b_\tau&-3\end{pmatrix}.
+\]
+These are identities of the period calculations on all
+finite Artin truncations of the germ. The entries $b_\tau$
+belong to $B_R$ in the chosen period bases. Changing the
+lift of the second high generator by a multiple of the
+first may change $b_\tau$ by a multiple of $\epsilon_\tau$.
+On the slice $\epsilon_\tau=0$ the entry is well-defined
+up to units.
+\end{lemma}
+
+Projectivity of the scalar parabolic kernel keeps the full system
+of first-root equations intact after changing the compact weight
+algebra. On an opposite nonresonant flag the completed
+trianguline map supplies the same ordered parameter on this
+kernel. Nilpotence of the scalar jet ideal makes cancellation a
+finite calculation on the original summand.
+
+\begin{proof}
+The scalar parabolic kernel commutes with the change of
+base and is projective by
+Proposition~\ref{prop:native-bt-root-projective}. This
+uses every first-root map on the same preweight family.
+The specified primary of its special fiber is nonzero by
+Proposition~\ref{prop:asm-punctured-kernel}. For the finite
+commuting image on the whole kernel, reduction to the image
+on the residue fiber is surjective since the same operators
+generate it. The kernel consists of matrices mapping the
+module into the maximal ideal times the module. Every such
+matrix is topologically nilpotent. The finite image is
+closed for the induced topology: it is a submodule of the
+finite endomorphism module over the complete Noetherian
+ring $R$, and the quotient is separated. Starting with a
+lift $x$ of the primary idempotent, use $x\mapsto3x^2-2x^3$.
+The polynomial error $x^2-x$ is squared up to a polynomial
+factor at each step, so the limit is an idempotent. If two
+lifts commute, their difference times either complementary
+projector gives, up to sign, a topologically nilpotent
+idempotent and hence zero. This proves uniqueness and
+compatibility with further reductions. The result selects
+the whole primary, even when several branches meet there.
+Its image $V_R$ is projective as a direct summand. In
+particular $B_R\to B_A$ is onto with nilpotent kernel,
+since each kernel element maps $V_R$ into $JV_R$ and
+$J^{d+1}=0$. No equality of $B_A$ with $B_R/JB_R$ is needed.
+
+The point is opposite and nonresonant, and
+Proposition~\ref{prop:asm-whole-trianguline} gives the
+map from the actual completed trianguline ring, with
+varying compact characters. Apply the period flag
+construction in Theorem~\ref{cs:local} to its finite
+Artin quotients. The lifted flags are functorial by
+\eqref{cs:surjection}. Their free adapted bases can be
+chosen compatibly: lift the basis of $F_1$, extend to
+$F_2$, and take the dual basis in the transverse
+Lagrangian. The pairing of these two planes is perfect
+by reduction. The weight character on the four spin
+cocharacters has exponents
+$(-\epsilon_\tau,1,1,2+\epsilon_\tau)$. Multiplication
+by $\epsilon_K^{1-i}$ and the subsequent Betti twist
+give the ordered exponents
+\[
+ -2-\epsilon_\tau,\quad -2,\quad -3,\quad
+                                       -3+\epsilon_\tau .
+\]
+The high and low quadratics are relatively prime since
+each cross difference is a unit. On the first plane the
+upper triangular period matrix has the indicated diagonal
+increments by the weight calculation of
+Theorem~\ref{cs:local}. Its upper entry is denoted $b_\tau$.
+In the second plane put the vector paired to the first
+high vector first, so the order of its graded lines is
+reversed. The multiplier has fixed Sen exponent $-5$.
+Differentiating the pairing gives the second matrix as
+$-5I-\Theta_{\tau,h}^t$. The exponential calculation of
+Proposition~\ref{prop:asm-marked-period} still applies:
+the diagonal increments are nilpotent and the two
+complementary planes are stable. This proves the formulas
+on each truncation. Taking the inverse limit in the
+finite complete coefficient image gives the asserted
+entries. The formulas describe the period modules of
+the original matrices. Identification with geometric
+operators on a further coefficient diagram requires an
+intertwining comparison.
+\end{proof}
+
+\begin{lemma}\label{lem:asm-scalar-cancellation}
+For each $\tau$, multiplication by $b_\tau$ is injective
+on $V_R/\epsilon_\tau V_R$. The assertion also holds with
+$V_R$ replaced by any finite $B_R$-module $P_R$ projective
+over $R$.
+\end{lemma}
+
+At fixed compact character each first-root period entry is a
+regular parameter on the opposite trianguline germ. A dimension
+bound on the remaining local and patching factors prevents the
+entry from vanishing on any branch finite and dominant over the
+scalar base. This gives cancellation on the projective module
+and, through its finite nilpotent filtration, on the scalar jets.
+
+\begin{proof}
+First work after reduction by $J$. At the fixed compact
+characters the completed local trianguline ring for each
+$v\mid3$ is regular of dimension $10+4[F_v:\Q_3]$.
+The entry $b_{\tau,0}$ of a label at $v$ is a parameter
+there by Corollary~\ref{cs:opposite}. In the above basis
+this statement uses the high block; changing the two
+adapted generators at fixed weight multiplies the entry
+by a unit. Let $D$ be the completed product of these germs,
+the old factors, the neat factors and the $g$ presentation
+variables. It acts on $V_R/JV_R$ through the trianguline
+equations. The map $A\to B_A$ factors through $D$, since
+the frame and diamond parameters are lifts in the original
+presentation in Proposition~\ref{prop:asm-full-compact}.
+Moreover $B_A$ is finite over $A$, so it is finite over $D$.
+
+Each old completed factor has dimension at most ten by the
+fixed-type comparison of Lemma~\ref{lem:asm-old-regular},
+which also computed the functors at singular points. The
+neat factors contribute ten each. In particular
+\[
+ \dim D\le10s+4d+g=a,\qquad
+             \dim D/(b_{\tau,0})\le a-1 .
+\]
+For the second bound one can take power series parameters
+on the regular factors including $b_{\tau,0}$, then delete
+that parameter. To see the bound on the remaining product
+without a smoothness hypothesis, choose a system of
+parameters in each remaining complete local factor.
+The quotient by all of them is the tensor of the individual
+finite-dimensional quotients over the residue field, and
+is finite-dimensional. Thus their union generates an ideal
+of definition and bounds the dimension by their total number.
+
+Let $\mathfrak p$ be a prime of $B_A$ over the zero prime
+of $A$. Then $B_A/\mathfrak p$ is integral finite over
+$A$, of dimension $a$. If it killed $b_{\tau,0}$ it
+would be finite over a ring of dimension at most $a-1$,
+an impossibility. Thus $b_{\tau,0}$ is a unit in
+$B_A\otimes_A\operatorname{Frac}(A)$. This argument uses
+the full fixed-weight germ. Restricting first to a
+crystalline disc would set this entry equal to zero.
+
+For $P_R$ as in the statement, the critical reduction
+$P_A=P_R/JP_R$ need only be a module over $B_R/JB_R$.
+The latter maps onto $B_A$ with nilpotent kernel by
+Lemma~\ref{lem:asm-scalar-idempotent}, so the same entry
+is a unit over the fraction field there as well. Since
+$P_A$ is $A$-projective, multiplication by the entry
+is injective on $P_A$. Filter $P_R/\epsilon_\tau P_R$
+by the ideal of the remaining square-zero variables.
+Projectivity over $R$ identifies each graded piece with
+one copy of $P_A$ per square-free monomial of that degree
+in the remaining variables. The action on each copy is
+the just verified critical action. A nonzero kernel
+element would give a nonzero class in the kernel on some
+graded piece. This proves injectivity, including with all
+the other infinitesimal directions retained.
+\end{proof}

@@ -1,0 +1,394 @@
+\section{The lower horizontal factor and the closed arrow}
+\label{sec:asm-low-horizontal}
+
+Work at one label and omit its subscript. In this section
+$X$ will denote a base matrix and the horizontal operator
+will be denoted by $a_{\rm hor}$. For $m\ge1$ put
+$R_m=E[u]/(u^m)$, $l=1+u$, $\lambda_l=(l,l;2)$.
+Take the scalar Siegel induction $Q_l$ with that highest
+weight. The source is $Q_l(-\lambda_l)$, so its completed
+dual has the external line $E(\lambda_l)$. On the compact
+Levi the change of character on the source twist is
+$\exp(-u\log(\det H/\nu))$ for the Levi block $H$ and
+similitude $\nu$. Use the finite sum through degree
+$m-1$, with logarithm zero on torsion and on the chosen
+uniformizer. The product formula follows by multiplying
+the truncated exponentials. The central scalar is
+unchanged. The exact presentation is
+\[
+ 0\to M_{\mathfrak g}(\lambda_l-\alpha)
+    \xrightarrow{f_\alpha} M_{\mathfrak g}(\lambda_l)
+                  \to Q_l\to0.
+\]
+Indeed the simple coroot pairing is identically zero.
+Ordering the three opposite radical variables before
+$f_\alpha$ as in Proposition~\ref{plh:homology}, the
+first arrow increments the final exponent by one.
+The displayed formula specifies the image of the
+highest vector and the map is extended by module
+linearity. The same external twist is used on both
+Verma terms.
+
+Take the localization complex (3.5.6) of \cite{BCGP25}
+with this coefficient, over $R_m$. This means the relative
+completed dual: in the ordered polynomial basis take
+analytic coefficient germs with $R_m$ coefficients.
+Let $v$ be the inducing vector and $x_1,x_2,x_3$ the
+opposite generators of Proposition~\ref{plh:homology}.
+In the symmetric graph coordinates $(a,b,c)$ below these
+translate respectively the first diagonal entry, the pair
+of off-diagonal entries and the last diagonal entry. Normalize the pairing by $\langle v,f\rangle=f(0)$.
+The scalar action below uses inverse translation on functions,
+so the contragredient identity gives
+\[
+ \langle x_j w,f\rangle
+   =-\langle w,\rho_V(x_j)f\rangle
+   =\langle w,\partial_j f\rangle .
+\]
+Thus the ordered monomial $x^{\mathbf n}v$ pairs with $f$
+by $\partial^{\mathbf n}f(0)$. Here the off-diagonal
+generator translates both equal entries by the same
+parameter and gives a single derivative in $b$. The factorials
+and their inverses grow at most exponentially since
+$v_3(n!)=\sum_{j\ge1}\lfloor n/3^j\rfloor\le n/2$,
+which gives the same germ topology after rescaling radii.
+The coefficient matrices are the finite Taylor expansions
+of the scalar action below. More intrinsically, the
+$u$-adic filtration of this complex has $m$ graded
+terms equal to the original localization at $l=1$.
+Its terms are flat over $R_m$ since they are extensions
+of scalars of the coefficient spaces as modules.
+The external action used here is the one of
+\cite[\S3.5.8]{BCGP25}. The infinitesimal action for the
+differential is the internal one, without differentiating
+the external line.
+
+Set $a_{\rm hor}=\Theta^{\rm hor}(\mu)+3$.
+There is a compatible decomposition into its generalized
+zero and one factors. In fact, modulo $u$ these are
+the two factors computed in Lemma~\ref{phl:orbit}.
+On this quotient a power of $a_{\rm hor}(a_{\rm hor}-1)$
+is zero by the finite algebra of
+\cite[Corollary~3.5.4]{BCGP25}. On a triangle with
+commuting endomorphisms, if a polynomial kills the
+right object its action on the middle factors through
+the left object. A second polynomial killing the left
+object therefore makes the product zero on the middle.
+Applying this to the finite filtration proves the same
+nilpotence with exponent multiplied by $m$. The two
+powers of $T$ and $T-1$ are comaximal. Their polynomial
+projectors split in the derived category of equivariant
+solid modules, for example by taking the telescope of
+each projector. The projectors are independent of any
+larger exponents by reduction of the polynomial
+congruences. Write $J_m$ for the zero factor.
+
+\subsection{The graph chart and the horizontal action}
+\label{sec:asm-graph}
+
+After reversing the last two coordinates of the
+symplectic basis, write $n(X)$ for the upper unipotent
+with symmetric off-diagonal block $X$. Use the matrices
+\[
+ X=\begin{pmatrix}x&y\\y&z\end{pmatrix},\qquad
+ Y=\begin{pmatrix}a&b\\b&c\end{pmatrix},\qquad
+             D_Y=ac-b^2 .
+\]
+The second matrix is the source variable near $X$.
+A differential in $Y$ keeps $X$ fixed. For the lower
+radical take the three symmetric matrices
+$B_\beta=E_{11}$, $B_\gamma=E_{12}+E_{21}$,
+$B_\Delta=E_{22}$ with dual basis $\epsilon_j$.
+Write $\mathcal E_Y=a\partial_a+b\partial_b+c\partial_c$.
+
+\begin{lemma}\label{lem:asm-graph}
+On forgetting the equivariant structure over this chart,
+the localization with its horizontal endomorphism is
+represented by the exterior complex with
+\[
+ d=\sum_j\epsilon_j\wedge L_j,\qquad
+   a_{\rm hor}\big|_{\deg k}=\mathcal E_Y+l+2-k ,
+\]
+where
+\begin{align*}
+ L_\beta&=a^2\partial_a+ab\partial_b+b^2\partial_c+la,\\
+ L_\gamma&=2ab\partial_a+(ac+b^2)\partial_b+2bc\partial_c+2lb,\\
+ L_\Delta&=b^2\partial_a+bc\partial_b+c^2\partial_c+lc .
+\end{align*}
+The comparison of fibers uses a homotopy for the moving
+lift of the Hodge cocharacter.
+\end{lemma}
+
+A moving graph frame turns the lower radical into a conjugate of
+a fixed unipotent group. Gaussian elimination contracts the
+transverse variables in its cochain complex, while insertion of
+the moving cocharacter gives a homotopy for the horizontal
+action. Conjugating back yields the three differential operators
+and their exterior-degree correction.
+
+\begin{proof}
+Let $U$ be the lower radical, $U_X=n(X)^{-1}Un(X)$
+and $\mu_X=\operatorname{Ad}(n(X)^{-1})\mu$ for
+$\mu=\operatorname{diag}(0,0,1,1)$. In the graph frame
+the functions of the full complex are germs of functions
+of $g$ invariant on the left by $U_X$: the left radical
+at $Pn(X)$ is conjugated by $n(X)$.
+This is the principal-frame description of
+\cite[\S3.2.37, (3.5.6), proof of Theorem~3.5.11]{BCGP25}.
+With $V$ the completed dual, the internal complex is
+that of $\mathfrak g$ on these functions tensored with
+$V$, using right differentiation and $\rho_V$.
+Evaluation at $g=1$ on arguments in $\mathfrak u_X$
+is a chain map $F$ to the $\mathfrak u_X$ complex:
+the right derivatives in these directions vanish
+at the identity on the function factor.
+
+Here is the contraction, including its dependence on the
+base. Factor $g=h s$ near $1$ with $h\in U_X$ and $s$
+in the conjugate opposite parabolic. This is block
+Gaussian elimination after conjugating by $n(X)$.
+On left-invariant tangent vectors with entries $Z_j$,
+associate to a cochain $f$ the form with value
+$\rho_V(g)f(Z_1,\ldots,Z_k)(g)$.
+Differentiating gives the internal action, and brackets
+of the left-invariant vector fields give the bracket
+terms in the cochain differential. Pullback by left
+translation by $h$ multiplies the form by $\rho_V(h)$.
+In the product coordinates this identifies the complex
+with forms in $s$ tensored with the radical complex:
+restriction at $h=1$ retains the vertical arguments,
+and extension uses the left-invariant frame on $U_X$
+and the factor $\rho_V(h)$. Thus $F$ is augmentation
+in the $s$ variables. Integrating one Taylor coordinate
+at a time contracts the positive form degrees and
+evaluates functions at the origin. The denominators
+$n+1$ are absorbed by a strict radius decrease as in
+\eqref{eq:asm-source-constants}. All formulas are
+analytic on smaller product charts with passive base
+parameters, proving a comparison over the chart.
+
+The geometric anchor of $\mu_X$ vanishes, so its
+horizontal action on this complex is inverse left
+translation on the function variable. Insertion of
+$\mu_X$ into the first argument gives
+\[
+ [d,\iota_{\mu_X}]
+   = *_2(\mu_X)+\rho_V(\mu_X)
+                          -\sum_j\operatorname{ad}_{\mu_X}^{(j)}
+\]
+with the bracket acting on the respective arguments.
+This follows by expanding the cochain differential,
+canceling the terms involving only the other arguments.
+The base coefficients of $\mu_X$ are constant for that
+differential. At the identity the right derivative
+$*_2$ cancels the inverse left derivative. Consequently
+$\Theta_{\rm red}F-F\Theta^{\rm hor}=[d,F\iota_{\mu_X}]$,
+where $\Theta_{\rm red}$ uses the last two terms
+of the display. For the fiber differential
+$(v,w)\mapsto(dv,a_{\rm hor}v-dw)$ the comparison is
+$(v,w)\mapsto(Fv,Fw+F\iota_{\mu_X}v)$. Changing the
+lift by a radical element adds its Cartan homotopy,
+since $F$ respects insertion of a radical argument.
+
+Conjugate the radical back by $n(X)$. On coefficient
+functions this translates the center from zero to $X$.
+The scalar action on those functions for blocks of
+$g^{-1}$ denoted by $A',B',C',D'$ is
+\[
+ \nu(g)^{-1-l}\det(C'Y+D')^{-l}
+     f\bigl((A'Y+B')(C'Y+D')^{-1}\bigr).
+\]
+Indeed the fractional linear substitution follows
+by multiplying the column $(Y,I)^t$. The lower
+block gives the determinant factor by the scalar
+inducing character. More explicitly the formula
+respects composition by the product rule for these
+lower blocks, has the prescribed translation
+derivatives, and evaluation at zero transforms under
+the lower parabolic by the dual highest character
+$\nu^{l-1}(\det H)^{-l}$ on a Levi element $(H,\nu)$.
+The ordered derivative pairing above therefore
+intertwines every generator by moving it through the
+ordered monomial to the highest vector. For a lower
+unipotent with block $B$ the variable becomes
+$Y(I-BY)^{-1}$ and the scalar is $\det(I-BY)^{-l}$.
+Differentiation gives $YBY$ and $l\tr(BY)$, yielding
+the three displayed operators. The element
+$\operatorname{diag}(I,\exp(t)I)$ acts by
+$\exp((l-1)t)f(\exp(t)Y)$ and $[\mu,B]=B$ on the
+radical. The $k$ argument terms thus subtract $k$.
+Adding three proves the horizontal formula.
+\end{proof}
+
+\subsection{Truncation and reversal on a finite jet}
+
+\begin{proposition}\label{prop:asm-jet-arrow}
+The only cohomology objects of $J_m$ are a flat
+middle-orbit coefficient $D_m$ in degree two and
+a flat closed coefficient $A_m$ in degree three,
+both extended by zero. At $m=1$ these are $D_i,A_i$
+of Section~\ref{sec:asm-total-classical}. On putting
+$K_m=J_m[3]$ the truncation triangle and a unique
+reverse arrow satisfy
+\begin{gather*}
+ D_m[1]\xrightarrow{\iota_m}K_m
+             \xrightarrow{q_m}A_m\longrightarrow D_m[2],
+ \qquad s_m:A_m\longrightarrow K_m,\\
+ s_m q_m=a_{\rm hor},\quad q_m s_m=u,\quad
+ (a_{\rm hor}-u)s_m=0,\quad a_{\rm hor}^2=u a_{\rm hor}.
+\end{gather*}
+These arrows are equivariant and compatible with
+reduction to every smaller jet.
+\end{proposition}
+
+Calculations on the three orbits give two adjacent cohomology
+objects. The horizontal operator acts by zero on $D_m$ and by
+multiplication by $u$ on $A_m$. On each successive quotient
+$u^i A_m/u^{i+1}A_m$ the induced action is zero.
+The vanishing on $D_m$ gives the factorization through $q_m$.
+
+\begin{proof}
+At $D_Y\ne0$, the change of variables $Y\mapsto Y^{-1}$
+makes the vector parts constant translation derivatives
+with a minus sign. A flat frame is
+$D_Y^{-1}\exp(-u\log(D_Y/D_X))$, using the nonzero
+base determinant $D_X$. Differentiating the determinant
+gives precisely the compensating scalar. The de Rham
+contraction on a small polydisc leaves only degree
+zero, with horizontal value $1-u$ after the shift.
+Thus this orbit has no low part.
+
+On the middle orbit take $x\ne0$. The source coordinates
+and two exterior forms are
+\[
+ h=1/a,\quad r=b/a,\quad t=c-b^2/a,\qquad
+ \omega_1=\epsilon_\gamma+r\epsilon_\Delta,\quad
+ \omega_2=\epsilon_\Delta.
+\]
+The base coordinates $x,y/x,z-y^2/x$ are independent.
+Shrink the base normal radius below the source radius,
+so that expansion in $t$ at zero is permitted while
+retaining the whole base germ. In the frame
+$a^{-1}\exp(-u\log(a/x))$ the three operators become
+\[
+ -\partial_h,\qquad -2r\partial_h+t\partial_r,\qquad
+ -r^2\partial_h+rt\partial_r+t^2\partial_t+lt.
+\]
+Indeed the first two vector fields differentiate $a$
+by $a^2,2ab$, canceling their scalar terms. For the
+last only $l(c-b^2/a)$ remains. Applying the vector
+fields to $h,r,t$ gives the displayed coefficients.
+The third exterior generator to use with $\omega_1,\omega_2$
+is $\omega_0=\epsilon_\beta+2r\epsilon_\gamma+
+r^2\epsilon_\Delta$. It has zero differential for the
+vector parts, since $dr=t\omega_1$. Also
+$d\omega_1=t\omega_1\wedge\omega_2$ for those parts.
+Consequently contraction in $h$ removes the
+$-\omega_0\partial_h$ factor, with remaining differential
+\begin{align*}
+ d_0 f&=t\partial_r f\,\omega_1+t(t\partial_t+l)f\,\omega_2,\\
+ d_1(f\omega_1+g\omega_2)&=
+ t\bigl(\partial_r g-(t\partial_t+l-1)f\bigr)
+                  \omega_1\wedge\omega_2 .
+\end{align*}
+The inclusion of $h$-independent terms without $\omega_0$
+is a quasi-isomorphism and intertwines the shifted action
+$t\partial_t+2-k$ in degree $k$. On a monomial $t^n$
+this action has value $n+2-k$. The only zero part is
+degree two, $n=0$. Indeed the complement has an inverse
+for this operator on germs by division by the nonzero
+integers, whose inverse norms grow at most linearly.
+The generalized zero projector on the derived complex
+therefore has zero image on that complement. The surviving
+classes are freely parametrized by germs $f(X;r)$ via
+\begin{equation}\label{eq:asm-middle-frame}
+     a^{-1}\exp(-u\log(a/x))f(X;r)
+                        \epsilon_\gamma\wedge\epsilon_\Delta .
+\end{equation}
+The horizontal action on them is zero. Interchanging
+the two axes gives a chart for $z\ne0$, covering every
+remaining nonzero rank-one matrix. The actual parabolic
+transitions identify the cohomology on the overlap since
+these computations are restrictions of the same complex.
+
+At the closed orbit shrink all three base coordinates
+before choosing the source radius. In homogeneous source
+degree $n$ and exterior degree $k$ the shifted value is
+$n+3-k+u$. On the complement of $n=0,k=3$ invert it by
+$\sum_{j=0}^{m-1}(-u)^j(n+3-k)^{-j-1}$. The polynomial
+growth for fixed $m$ is absorbed by a strict radius
+decrease. The remaining class is represented by
+\[
+ \Phi=\epsilon_\beta\wedge\epsilon_\gamma\wedge\epsilon_\Delta,
+ \qquad f(X;Y)\Phi\longmapsto f(X;0).
+\]
+This arrow kills boundaries because every coefficient
+of $L_j$ vanishes at zero. It has shifted value $u$.
+The Levi determinant factor on the exterior line is
+$\nu^{-3}(\det H)^3$ from the action
+$B\mapsto\nu^{-1}H^t B H$ on the arguments. Multiplying
+by $\nu^{l-1}(\det H)^{-l}$ gives the line of weight
+$(3-l,3-l;-2)$ with the external line still present.
+The base variables have survived evaluation.
+
+These computations suffice on the entire flag. A graph
+chart can be chosen using a Lagrangian complementary to
+both the reference plane and the plane being tested.
+For existence, use the orbit normal forms of
+Section~\ref{phl:section}. In a symplectic basis adapted
+to their common and opposite summands the span of the
+sums of each pair of opposite basis vectors is transverse
+to both coordinate Lagrangians. Transversality is open
+in the affine space of complements to the reference
+plane. Rational points over the infinite coefficient
+field are dense there even for a polynomial test over
+an extension, by induction on the number of variables.
+The shear subgroup translates between such complements.
+
+The sheaf identifications at $m=1$ follow from
+Proposition~\ref{plh:homology} and the stabilizer
+calculation in Lemma~\ref{phl:orbit}: the unipotent
+directions in the intersection are contracted on
+nilradical homology in every degree by exterior
+multiplication, and the right germ action after removal
+of the twist is contracted on the full complex by
+insertion. In degree two the remaining module at $u_2$
+is $M(-2,2;2)$, giving $D_i$, and at the closed orbit
+in degree three it is $L(-2,-2;2)$, giving $A_i$.
+The local descriptions over $R_m$ show flatness,
+including the independent normal germs. Exactness and
+joint conservativity of the orbit restrictions give
+the asserted amplitude and the scalar actions on the
+two hearts globally. Derived reduction preserves the
+truncation triangle since these two objects are flat.
+There is no requirement of an algebraic torus action
+with semisimple weights over $R_m$.
+
+Now work in the equivariant derived category before
+any global realization. Naturality of truncation gives
+$a_{\rm hor}\iota_m=0$ and $q_m a_{\rm hor}=u q_m$.
+For $m>1$ the second induced action is nonzero since
+the closed coefficient is a line over the base germs
+with free $R_m$ coefficients.
+Applying $\Hom(-,K_m)$ to the displayed triangle gives
+an exact sequence
+\[
+ \Hom(A_m,K_m)\xrightarrow{q_m^*}\End(K_m)
+                  \xrightarrow{\iota_m^*}\Hom(D_m[1],K_m).
+\]
+The first vanishing therefore gives $s_m$ with
+$s_m q_m=a_{\rm hor}$. Its ambiguity is an image of
+$\Hom(D_m[2],K_m)=0$, since the source is in degree
+$-2$ and the target in degrees $-1,0$.
+Precomposition with $q_m$ is also injective on
+$\End(A_m)$ by $\Hom(D_m[2],A_m)=0$.
+Thus $q_m s_m=u$, since $(q_m s_m-u)q_m=0$. In particular
+$a_{\rm hor}s_m=s_m(q_m s_m)=u s_m$ and
+$a_{\rm hor}^2=s_m(q_m s_m)q_m=u a_{\rm hor}$.
+The same negative degree vanishings hold
+with the targets shifted by $[-j]$ for $j>0$, so the
+compatible factorizations of the given map form a
+contractible space. Reduction and transport by the
+coefficient arrows give the same factorization by
+uniqueness.
+\end{proof}

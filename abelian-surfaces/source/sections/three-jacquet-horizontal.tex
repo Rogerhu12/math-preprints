@@ -1,0 +1,665 @@
+\section{The horizontal endomorphisms on the three-adic kernel}
+\label{jh3:section}
+
+Retain the field, tame level, residual system and presentation of
+Theorem~\ref{thm:asm-prepared-patch}. Write $d=[F:\mathbf Q]$,
+$D=3d$, $C=\mathbf C_3$. Choose the coefficient field $E$ to
+contain all the embeddings of $F$ and the coordinates of the
+point under consideration. Write $I$ for the set of embeddings,
+using a fixed $\iota:\overline{\mathbf Q}\to C$ and the convention
+$\tau=\iota\circ\sigma^{-1}|_F$ for the conjugate factor indexed
+by $\sigma\in\operatorname{Gal}(F/\mathbf Q)$.
+Work with the original spin representation $\rho$ of multiplier
+$\varepsilon_3^{-1}$ and put
+\[
+                 r=\rho^\vee\varepsilon_3^{-3}
+                         \simeq\rho\varepsilon_3^{-2}.
+\]
+On a patch this notation for $r$ refers only to the actual
+local matrices. On the augmentation it uses the good global
+representation. The following calculation is for trivial
+smooth compact torus part, with the algebraic central twist
+of Proposition~\ref{prop:native-regular-betti-sources} included.
+Finite coset labels and the unramified coordinates are kept.
+
+Let $x$ be a point of the original Jacquet support at strict
+augmentation, with integral good system $\psi$ and sum
+character $\delta$ of compact differential
+$\lambda_\tau=(1,1;2)$ at every $\tau$. For each subset
+$S\subset I$ put
+\[
+ \alpha_S=\prod_{\tau\in S}\alpha_\tau,\qquad
+ \delta_S=\delta\alpha_S^{-1},\qquad
+ \lambda_{S,\tau}=\lambda_\tau-1_{\tau\in S}(1,-1;0).
+\]
+The multiplicative $\alpha_\tau$ is $\tau(t_1/t_2)$ on
+the full diagonal torus. At each vertex take the entire
+finite primary for $\psi,\delta_S$ at exact compact
+character. Denote these spaces in the function convention
+by $J_S$. Use the increasing order of labels for the signs
+of the root maps. Put
+\[
+ K_x=\ker\left(J_\varnothing
+                 \xrightarrow{(f_{\alpha_\tau})_\tau}
+                         \bigoplus_\tau J_{\{\tau\}}\right).
+\]
+The operator is differentiation in the indicated negative
+root of the Levi. For the empty vertex the subscript will
+sometimes be omitted.
+
+\subsection{A common arithmetic action before specialization}
+
+\begin{lemma}\label{jh3:patch}
+On a sufficiently small affinoid of the patch base around
+augmentation, at the exact compact weights just specified,
+there is a finite projective complex of Jacquet modules
+in the function convention with the following properties.
+\begin{enumerate}
+\item Its fiber at augmentation is the indicated entire cube.
+The complex is concentrated in cohomology degree zero with
+finite projective kernel $K$, and its formation, including
+the kernel, commutes with base change.
+\item On all the terms and on $K$ there are compatible
+actions of the tensor of $d$ four-by-four matrix algebras,
+one per label, over the common commuting scalar image.
+At any simultaneous primary for that image with local Artin
+algebra $B$, the corresponding module has the form
+\[
+                  \left(\bigotimes_\tau B^4\right)
+                               \otimes_B L
+\]
+with all products taken over $B$. The arithmetic matrices
+in each factor are those of $r$ at that label.
+\item Over $C$ the individual arithmetic Sen endomorphisms
+$S_\tau$ commute with the differentials and one another.
+On the rank-four factor their characteristic polynomial is
+$(T+2)^2(T+3)^2$, including over the entire coefficient
+image. Put
+\[
+ e(T)=(T+3)^2(-2T-3),\qquad
+ W=\left(\prod_\tau e(S_\tau)\right)K_C,\qquad
+ N_\tau=(S_\tau+2)|_W .
+\]
+Here $K_C$ denotes scalar extension to $C$. Then $W$
+is finite projective, each $N_\tau^2=0$, and all these
+constructions commute with specialization.
+\end{enumerate}
+\end{lemma}
+
+Disjoint spectral factors separate the desired cochain complex
+already at augmentation. Cancelling its acyclic degrees leaves a
+finite projective kernel on a smaller neighbourhood. Integral
+limits of word operators and the polynomial projectors on
+distinct root values act on that same kernel and commute with its
+specializations.
+
+\begin{proof}
+Take the compact representation of
+Proposition~\ref{prop:asm-full-compact}. Its group $K$
+there can be identified with a small derived compact by
+the unique near-identity lift in the proof of that
+proposition. Each formal variable of $S_c$ is the generator
+minus one of an independent copy of $\mathbf Z_3$.
+Thus the projectivity hypothesis of
+Proposition~\ref{prop:native-bt-root-projective} holds with
+all frame coordinates included. First take Borel modules
+before prescribing any compact weight. For a fixed strictly
+positive derived translation, use the nonzero Fredholm
+factors at the finitely many prescribed translated values.
+If a value is missing the corresponding localized term is
+zero on a neighborhood, by invertibility there. On each
+nonzero factor retain the full positive action, good operators
+and presentation. Restrict to the exact compact characters
+only after these constructions.
+
+Here are details of isolating the complex. In each retained
+finite space at augmentation the commuting image has only
+finitely many residual characters in characteristic zero.
+Extend $E$ to split these finite images. Translate the torus
+operators by multiplying by $\alpha_S$ at vertex $S$.
+A finite list of good and translated torus operators
+distinguishes every pair of distinct systems of their joint
+eigenvalues in the union of the fibers. Indeed add one
+differing entry for each such pair, including the requested
+system. One linear combination distinguishes the tuples
+since $E$ is infinite. Factor its characteristic polynomial
+on the direct sum at the fiber according to the chosen value
+and its complement. The two monic factors are coprime, so
+the derivative of multiplication on monic factors of these
+degrees is invertible: an equality $uG+vF=0$ with the
+respective degree bounds forces $F\mid u$ and $G\mid v$.
+Analytic lifting near the point and the Bezout identity
+give one commuting projector on the entire complex. The
+positive intertwining formula in
+Proposition~\ref{prop:native-bt-root-projective} is exactly
+the indicated translation. In particular the projector
+commutes with the differentials on the scalar locus.
+This construction includes \emph{every} fine factor over
+the specified good and torus data. No choice of a single
+residue eigenline is made.
+
+At the augmentation the function model gives
+$\Pi_\infty[\mathfrak a]=\Pi_0$ by
+Proposition~\ref{prop:asm-full-compact}. Evaluation on the
+regular compact factors at the patch character gives the
+full function model of the latter, including the fixed
+central twist. Equivalently use the finite fiber
+identification in the proof of
+Proposition~\ref{prop:native-bt-root-projective}. Thus the
+projector gives precisely $J_S$ there.
+That proposition applied to the translated cube and then
+to its direct summand proves the first assertion. It
+includes the case where several first-root targets are
+nonzero at $x$.
+
+For the matrix assertion take the word limits of
+Lemma~\ref{lem:native-true-matrix-recovery} in the construction
+of the compact patch itself. Its first hypothesis holds by
+Proposition~\ref{prop:asm-full-compact}, including the
+entire hyperspecial captures, and
+Propositions~\ref{prop:native-regular-betti-sources}
+and~\ref{prop:native-deep-parameters}. On a separated capture
+the residual image contains $\operatorname{Sp}_4(\mathbf F_3)$,
+also after the central twist on commutators, and the
+separated weight conditions are exactly those of
+Theorem~\ref{ct:isotypy}. Its tensor is the above $r$ in
+every slot. The third hypothesis follows from
+Proposition~\ref{gf:integral} at split hyperspecial primes
+away from the finite data of each test. The central and
+auxiliary selectors at a fixed Taylor level commute with
+those operators: the levels and traces defining them are
+away from the test prime, and a central idele class has
+a representative trivial at that prime by weak approximation
+and the hyperspecial scalar units. For a fixed good action
+exclude its prime in the tail of the limiting sequence.
+
+Make these choices simultaneously on the finite list of
+windows. At a fixed Taylor level include the original
+augmentation and all separated regular captures at smaller
+three-levels in the countable tests of that lemma. The
+additional tests have the same separated tensor conclusion
+by Theorem~\ref{ct:isotypy}. At each finite stage only a
+finite list is tested. The integral operators on the
+original augmentation are the images of those upstairs,
+by their level compatibilities and the actual augmented
+level identification of
+Proposition~\ref{prop:native-taylor-augmentation}.
+The basis matrices on that quotient can always be taken
+in the original frame by the last frame change in the proof
+of Theorem~\ref{thm:asm-prepared-patch}. For the finitely
+many extra word readings choose simultaneous lifts in the
+presentation as in Lemma~\ref{lem:native-true-matrix-recovery}.
+Their augmented matrices are the original good matrices,
+since this holds before extraction and evaluation on every
+finite quotient commutes with the limit.
+
+Each word operator commutes with the compact action, and
+with changes of level for the full three-adic group. Passing
+to the limit preserves these equations on the compact
+module. On analytic vectors it therefore commutes with every
+root differentiation, by taking the derivative of the
+orbit map. Apply the multiplication tables of the lemma
+first on each full Borel head. All scalar coefficients of
+the tables come from the same lifts and the operators at
+different vertices are the restrictions of the same word
+operators. Thus the relations hold over the joint image
+in the finite direct sum, and the arrows intertwine the
+resulting matrix units. Restrict to the translated exact
+weights and take the joint kernel. With $e_{ij}^\tau$ the
+units, $L$ is the image of $\prod_\tau e_{11}^\tau$ on the
+appropriate summand. The products of the first columns
+give the asserted tensor isomorphism with inverse the
+products of the first rows. In particular $L$ need not
+be free over the scalar image.
+
+For the third assertion one needs endomorphisms varying
+on the patch base. On each pre-weight Borel head take the
+faithful finite scalar algebra, including the local
+matrix entries. The four-dimensional representation
+there is free and continuous, being pulled back from the
+framed local representation. Restrict its conjugate at
+each label to a common finite local field fixing the
+embeddings and the coefficient field. Apply
+\cite[Remark~2.2.16 and Proposition~2.2.17(1)]{jhBellovin}
+to this affinoid family. The integral local frame gives
+a stable lattice, and there are only finitely many local
+representations on the chosen affinoids. After increasing
+the finite local field and the cyclotomic level, the Sen
+module is locally free, with its comparison isomorphism
+after completed scalar extension to $C$. In a small basis
+of this module take a sufficiently deep cyclotomic
+generator $\gamma$ acting trivially on the finite scalar
+field. The matrix
+\[
+             \frac{\log U_\gamma}
+                  {\log\varepsilon_3(\gamma)}
+\]
+uses the convergent logarithm in that basis. The fixed
+basis estimate of the cited remark permits such a
+generator on a finite cover. Transport by the comparison
+isomorphism gives the arithmetic endomorphism. A change
+of Sen basis conjugates this formula, and passing to a
+positive power of $\gamma$ multiplies numerator and
+denominator by the same integer. Under an affinoid
+coefficient map the comparison and its inverse still
+multiply to the identity and the convergent logarithm
+specializes. In particular on an Artin fiber these
+columns still give a Sen basis: they span after extension
+to $C$, are fixed by the cyclotomic kernel over the
+chosen finite extension and have finite-dimensional
+cyclotomic span over the finite scalar field. Restricting
+scalars to $E$ gives the usual full dimension by multiplying
+the rank by the dimension of the Artin algebra. This
+also verifies functoriality on the finite fibers in use.
+Tensoring comparison matrices with a multiplicity module
+preserves their inverse identities without flatness.
+
+For completeness, in standard dominant coordinates $(a,b;2)$
+of a tested algebraic type the polynomial on the $r$ factor
+is
+\[
+ \prod_{\pm}\left((T+5/2)^2-
+                   \frac{((a+2)\pm(b+1))^2}{4}\right).
+\]
+Indeed the weights for $\rho$ are those of
+\cite[Theorem~2.7.1]{BCGP21} with
+$(k,l)=(a+3,b+3)$ and multiplier $\varepsilon_3^{-1}$
+as checked in Proposition~\ref{prop:native-regular-betti-sources}.
+The twist contributes $-2$ to each. This polynomial is an
+identity on the \emph{whole} pre-weight head. At each
+sufficiently deep grid weight the argument of
+Proposition~\ref{prop:asm-whole-trianguline} gives a point
+of the fixed-type crystalline ring over every whole
+Artin primary. In its smooth crystalline germ the Sen
+polynomial has the displayed constant coefficients:
+it does at all field points by the specified filtration
+jumps, and the germ is reduced. Pull back the identity to
+the Artin primary. The analytic functions of $(a,b)$ on
+the weight chart here are the differentials of its two
+characters with the fixed change of chamber. Entries
+acting on the finite projective head vanish identically
+if zero on all these fibers, by the grid argument in that
+proposition. This works also after scalar extension to
+$C$: on a polydisc the coefficients of a convergent series
+can be tested by continuous coefficient projections to $E$
+using a topological $E$-basis of $C$. Faithfulness on the
+finite scalar image persists on extension, since the image
+is an affinoid finite submodule of the endomorphism module
+and the same projections test the inclusion.
+
+In the chamber of Section~\ref{plh:section} the shifted
+pair is the derived weight plus $(-1,-2)$, taken up to
+signed permutation. The two derived weights $(1,1)$
+and $(0,2)$ give $(0,-1)$ and $(-1,0)$. Thus the
+polynomial specializes to $(T+2)^2(T+3)^2$ on every
+vertex. The same arithmetic matrices on the joint image
+give endomorphisms commuting with its arrows by the
+matrix-unit calculation. The polynomial $e$ is one
+modulo $(T+2)^2$ and zero modulo $(T+3)^2$. The
+Cayley--Hamilton identity hence gives the asserted
+commuting projections and square-zero restrictions.
+They are direct-summand operations on the finite
+projective kernel and are preserved under base change.
+\end{proof}
+
+\subsection{Calibration of the labelled operators}
+
+\begin{lemma}\label{jh3:labels}
+On $C\otimes_E J_S$ the negative horizontal operator for
+$\mu_\tau(t)=\operatorname{diag}(t,t,1,1)$ in slot $\tau$,
+in the standard chamber of Proposition~\ref{oc:partial-sen}
+transporting both the parabolic and its Levi element
+as in Lemma~\ref{olo:centres}, is $S_\tau$ of Lemma~\ref{jh3:patch}. This holds on the
+entire primary, for every $S$.
+\end{lemma}
+
+At augmentation the word operators act on the original completed
+cohomology with its full central character. Regular algebraic
+vectors identify their labelled Sen operators with the negative
+horizontal action. Density and the trace on each four-dimensional
+factor remove the possible scalar difference on the entire
+primary.
+
+\begin{proof}
+Let $V$ be the original completed middle cohomology at the
+residual good ideal, with all the prescribed tame selectors,
+before fixing the full adelic center. Take
+\[
+ \Omega(z)=N_{F\otimes\mathbf Q_3/\mathbf Q_3}(z_3)^2
+                         \prod_{w<\infty}|z_w|_w^2 .
+\]
+By Theorem~\ref{thm:native-three-middle-concentration} and
+Proposition~\ref{prop:finite-borel-serre-three} there is
+middle-degree concentration with zero boundary. The central
+quotient in Proposition~\ref{prop:native-regular-betti-sources}
+is the dual of the actual $\Omega$ subspace after twisting.
+Indeed equivariant functionals on the quotient of chains
+are precisely the invariant functionals before twisting, and
+the finite central torsor calculation there shows that taking
+the quotient has no additional homology. On each $J_S$
+the requested compact central character is exact. After
+that character is imposed, the remaining center divided
+by $\Omega$ acts through the finite ray class group of
+the proof of Lemma~\ref{oc:center}, now with the open
+scalar level at three. Its character projection retains the
+whole requested generalized factor in characteristic zero.
+Thus the finite primaries can be calculated in $V_\Omega$.
+This argument for the center does not use any independence
+hypothesis on residual conjugates.
+
+The arithmetic word operators at augmentation in the proof
+of Lemma~\ref{jh3:patch} act already on $V_\Omega$. To see
+the required compatibility independently of any choice of
+subsequence, fix a separated regular algebraic type and
+a small derived level. On its whole finite-dimensional
+capture the word limit is the corresponding matrix in its
+one slot, by the split-prime argument of
+Lemma~\ref{lem:native-true-matrix-recovery} and
+Theorem~\ref{ct:isotypy}. This holds for every such type
+and level by the extra tests in Lemma~\ref{jh3:patch}.
+The level identification after augmentation commutes with
+partial Frobenius at every admissible test prime. It also
+commutes with these limits: modulo a fixed coefficient
+precision on the finite lattice of the capture, convergence
+on the compact endomorphism module gives eventual equality.
+Hence extraction in the patch does not change the
+calibration at augmentation. Expressing the elementary
+matrices in the word basis uses the same original good
+coefficients, so the operators on these captures are the
+actual $e_{ij}^\tau$. They commute with the local group
+and are bounded on the Banach representation.
+
+These tests approximate analytic vectors in a common
+analytic stage. Here are the prime and weight details of
+Lemma~\ref{oc:density} in this application.
+The adjoint compact model of
+Proposition~\ref{prop:native-regular-betti-sources}
+is free on a sufficiently small derived compact.
+Use the polynomial coordinates and the normalized
+highest coefficient $f$ in that lemma with leading weights
+$(8M^j,2M^j)$ for $1\le j\le d$, $M>20d+20$. These
+are adjoint weights, and the central twist gives exponent
+two in each label. Shrink the finitely many translated
+balls to have $\|f-1\|<1$. For $u=f-1$ one has
+\[
+ \|(1+u)^3-1\|\le
+             \max(3^{-1}\|u\|,\|u\|^3),
+\]
+so $f^{3^n}$ tends to one on the same balls. Multiplying
+any fixed polynomial by these coefficients gives precisely
+the large shifted types in the alternating-numerator
+argument of that lemma with $3^n$ in place of $2^n$.
+Their leading centered digits are $\pm5M^j,\pm3M^j$.
+They exclude arithmetic progressions and separate all
+total sums. The bounded shifts do not affect either
+condition for sufficiently large $n$. Truncation of the
+convergent coordinate series followed by these products
+thus gives the asserted analytic-stage approximation.
+The same approximation holds over $C$ by first truncating
+the coefficient expansion in a Banach basis over $E$.
+
+On these captures write $\Theta_\tau$ for the negative
+horizontal operator. The computation of
+Proposition~\ref{oc:partial-sen} with
+\cite[(4.4.3), Theorem~4.4.4 and Lemma~4.4.5]{aoLanPan}
+uses the regular Weyl orbit with central exponent two
+and parabolic half-sum $(3/2,3/2)$. Both are unchanged.
+It gives the four roots of the polynomial in the proof
+of Lemma~\ref{jh3:patch}, on a reduced fiber of the
+Levi center. The operators preserve the full algebraic
+type since they commute with the local group. Their sum
+is the arithmetic Sen operator by
+\cite[Theorems~6.2.6 and~7.2.1, Corollary~7.4.1]{senRCL}
+on the effective marked tower. The common datum used
+here is of Hodge type by the trace pairing, and the
+passage through the marked charts is justified below.
+On the Galois side the same sum is the sum on the tensor
+of Theorem~\ref{ct:isotypy}. Since every possible total
+root determines all its summands, the individual
+operators agree on the entire capture. In particular
+\[
+ [\Theta_\tau,e_{ij}^{\tau'}]=0\quad(\tau'\ne\tau),
+ \qquad \sum_{i,j} e_{ij}^\tau\Theta_\tau e_{ji}^\tau
+                                    =-10\,\mathrm{id}.
+\]
+The continuation of these two equations from analytic
+stages in the proof of Proposition~\ref{oc:partial-sen}
+applies: the word operators are bounded and equivariant,
+and the horizontal operators on analytic vectors are
+continuous from each stage to the ambient Banach space.
+The preceding approximants prove both equations on
+$V_\Omega^{\rm la}$ with $C$-coefficients. Each $\Theta_\tau$
+preserves the exact compact and generalized positive
+and good equations defining $J_S$. For the scalar
+extension, applying continuous $E$-coordinate projections
+on $C$ gives analytic vectors with those very equations,
+which are in $J_S$ by finite-slope adjunction. Their
+convergent expansion belongs to $C\otimes_E J_S$ by
+finite dimensionality.
+
+Finally, the sum of the $S_\tau$ on this space is also
+its arithmetic operator by the augmented tensor action
+in Lemma~\ref{jh3:patch}. The difference
+$\Theta_\tau-S_\tau$ commutes with every other matrix
+factor by the first equation, and with its own by
+writing it as the negative of the sum of the other
+differences. The second equation also holds for
+$S_\tau$ by its polynomial trace $-10$, so subtraction
+gives $4(\Theta_\tau-S_\tau)=0$. This proves the
+assertion in characteristic zero.
+\end{proof}
+
+\subsection{The derived parabolic comparison}
+
+\begin{theorem}\label{jh3:original}
+Use $\mathcal F_\delta$ of Section~\ref{pfu:section},
+with the same good system, full center and tame selectors.
+For the objects $Y_\tau$ of Section~\ref{phl:section} there
+is an isomorphism preserving the indicated endomorphisms
+\[
+ \mathcal F_\delta\left(\boxtimes_{\tau\in I} Y_\tau\right)
+                 \simeq W_{\mathfrak a}[-D].
+\]
+Here $W_{\mathfrak a}$ denotes the strict augmentation
+fiber in Lemma~\ref{jh3:patch}. On the right the operators
+are $N_\tau$, with no auxiliary Lie exterior factor.
+This holds with either the full or the cuspidal coefficient.
+\end{theorem}
+
+Retaining the effective centre first identifies the augmented
+representation on a sufficiently small open subgroup. The finite
+Verma resolution can then be evaluated using its relative Lie
+complex and the actual positive correspondences at three. On the
+two singular Levi orbits this identifies both the cohomological
+shift and the translated nilpotent operators.
+
+\begin{proof}
+First retain all central directions of the original
+cohomology. The marked calculation in the proof of
+Theorem~\ref{tsb:boundary} gives the scalar square condition
+and the component decomposition at three. If a preliminary
+tame refinement is used, take the image of pullback followed,
+in projector order, by normalized return on the finer level:
+on that level the operator is pullback composed with trace
+divided by the degree. It is an idempotent since trace
+after pullback is that degree. These operations commute
+with the group at three, all retained tame operators,
+the support triangles and the horizontal maps. Thus one
+works on precisely the original direct summand. The
+operators at any excluded good primes can equally be
+transported on this summand by pullback and normalized
+return. The multiplication relations follow from the
+same composite identity. All uses of this splitting are
+in characteristic zero.
+
+The argument of Lemma~\ref{opi:separate} applies at three.
+The normal covers within a pro-three compact have finite
+three-groups as effective deck groups. The first nonzero
+localized degree of a deeper mod-three system has nonzero
+invariants, since the augmentation ideal of a finite
+three-group is nilpotent in characteristic three. No
+differential can enter column zero or leave that entry
+in the descent sequence, so each system occurs at the
+initial level. This applies also with compact supports.
+The finite simultaneous separation and complementary
+telescope of the lemma therefore remove every other
+residual ideal on the generalized $\psi$ factor.
+At the prescribed ideal the finite cohomology groups
+are concentrated in degree $D$ and the boundary vanishes
+by the two three-adic results used in Lemma~\ref{jh3:labels}.
+Successive coefficient sequences give concentration
+at every precision and surjections in degree $D$.
+Thus the derived limit has only this degree, since the
+successive difference map on the product is surjective
+by recursive lifting. This applies to the common family
+by evaluation on the extra translation factor in
+Corollary~\ref{mct:exact-slice}.
+
+More explicitly, after removing the ineffective scalars
+the original representation on a small open has the form
+\[
+ V|_{H\times Z_c\times Z'}=C(H\times Z_c\times Z',E)^u .
+\]
+This follows from
+Proposition~\ref{prop:effective-integral-compact-tower}
+on taking the original residual summand and restricting
+to the small product. A finite projective summand is free
+there by the pro-three argument in
+Proposition~\ref{prop:native-bt-root-projective}.
+The subgroup $Z'$ lifts the effective trace-zero directions
+of the scalars and $Z_c$ is the common scalar line.
+The ineffective logarithms have trace zero by the norm
+of global units and the square condition. Multiplication
+by $d$ on the trace of the common line is invertible
+over $\mathbf Q_3$. One takes sufficiently small product
+lattices in these spaces, using the logarithms on
+$1+3(\mathcal O_F\otimes\mathbf Z_3)$. The specified
+character on $Z'$ is trivial. The common representation
+is therefore $V_{\rm tr}=V^{Z'=1}$, free as a continuous
+regular representation on $H\times Z_c$. In particular the
+common center has yet to be evaluated. On the marked
+charts the trace form on the standard space gives a
+nondegenerate alternating form by trace duality, with
+common similitude and with positive Riemann form the
+sum of the positive forms. The Hodge type comparison
+\cite[Theorems~4.4.1 and~4.7.1]{BCGP25} consequently
+applies to these charts. The reciprocity argument of
+Lemma~\ref{olo:reciprocity} uses the same parallel
+cocharacter and the same norm on the scalar factors.
+The marked maps act on a common open local Galois
+subgroup after a finite extension fixing their finite
+labels. This restriction preserves the cyclotomic
+derivative. These are also the marked identifications
+used for the sum comparison in Lemma~\ref{jh3:labels}.
+
+The effective compact dual is finite free, so the
+admissible analytic-vector comparison of
+\cite[Proposition~4.48 and Corollary~4.49]{lfcRJRC}
+gives $(V_{\rm tr})^{\rm la}[-D]$. Resolve the product
+of the Siegel-induced scalar modules $Q_\tau$ by the
+first-root Vermas. At one label the submodule is
+generated by the first power of $f_\alpha$, since the
+Levi coroot pairing of $\lambda$ is zero. PBW freeness
+in the complementary negative roots gives the resolution
+after induction. The tensor resolution has the summand
+of weight $\lambda_S$ in homological degree $|S|$,
+with its external twist fixed at $-\lambda$. The arrows
+on evaluating Hom are exactly the derivatives defining
+$K_x$ with their exterior signs. The twist changes the
+torus labels of the different terms by the full root
+characters, as can also be checked by
+$t f_\alpha t^{-1}=\alpha(t)^{-1} f_\alpha$ in each
+positive trace sum.
+
+Here are details checking the analytic comparison for
+these Vermas at three. The relative Lie-cochain contraction
+in Lemma~\ref{ov:lie} takes place on the open product
+$H\times Z_c$ before fixing the central differential.
+The scalar differential is trivialized by its prescribed
+algebraic character. On each smaller ball integration
+in a coordinate is bounded since
+$|1/(j+1)|_3\,3^{-j-1}\le(j+1)3^{-j-1}$.
+Thus no positive Lie degree remains, including for the
+common scalar. The highest-vector action becomes smooth
+after division by the prescribed compact character and
+compact invariants are exact by finite averaging.
+At $z$ with entries $(3^{-1},3^{-2},3^2,3)$ in each
+place the positive root values are $3,9,27,81$.
+Use the compactness proof of Lemma~\ref{ov:compact} on
+the three-adic principal subgroups of depth $h$.
+The lower-unipotent coordinates are over a
+$\mathbf Z_3$-basis of the local integers. Conjugation
+in the contracting direction takes each radius into
+the one at least one step smaller. In the estimate
+for restriction of analytic functions to the smaller
+balls the terms of degree at least $s$ now have norm
+at most $3^{-s}$ on the unit ball of functions.
+This gives the same compact links and the splitting for
+any nonzero averaged reading at $z$. The proof of
+Proposition~\ref{ov:comparison} then uses only the
+continuous inverse on the complement and the commuting
+finite Taylor matrices on the selected part. The
+averaged reading is the sum reading divided by
+$[N_0:zN_0z^{-1}]$. Thus its exact-character comparison
+applies to each translated actual primary and its arrows.
+
+In this calculation a full positive diagonal $t$ changes
+a marked representative $c$ to $ct$. The positive
+cosets on both sides agree by conjugation with $c$,
+which commutes with $t$. The induced change of basis on
+flags preserves the cells and their neighborhoods as
+systems, so these maps act before the support operations.
+A large power $z^m$ has $z^m t^{-1}$ positive. The two
+positive operators multiply to the invertible operator
+for $z^m$ on the common finite factor. The remaining
+square classes must be retained: $t^2/\nu(t)$ is a
+derived diagonal, and the local unit squares contain
+$1+3\mathcal O_{F_v}$. The square-class quotient is
+finite, and the commuting polynomial projections for
+its representatives on the finite factor are the
+ones of Proposition~\ref{opi:whole}. They keep all
+generalized multiplicities. Impose the remaining center
+as in Lemma~\ref{jh3:labels}. This identifies the full
+completed side with the actual cube shifted by $-D$.
+
+On the geometric side the comparison for this finite
+resolution is termwise the equivariant comparison in
+the proof of Theorem~\ref{olo:complex}. Its coefficient
+identity is differentiation of flag pullback and germ
+translation and commutation of the two translations.
+These are identities in the characteristic-zero Lie
+algebroid. The analytic convergence needed there is on
+the same shrunken logarithm balls, and the structural
+augmentation is \cite[Definition~4.5.13]{BCGP25}.
+The common central germ has twisted de Rham complex
+contracting to its prescribed character in degree zero.
+On the other factors, the direct sum Lie complex uses
+the exterior decomposition of the direct sum, and
+analytic functions on a product of sufficiently small
+closed polydiscs are the completed tensor of the
+corresponding series algebras, by the monomial bases.
+Taking germs gives the external product of the labelled
+localizations before applying the single reduced vector
+bundle functor. These identifications preserve the
+resolution arrows and the moving horizontal action
+by Lemma~\ref{olo:diagonal}. The scalar correction in
+\eqref{olo:central-formula} is $(2-2d/d)/2=0$.
+With the cusp ideal the action on that smooth factor
+has zero differential, so the same comparison holds.
+
+Finally the singular shifted pair $(0,-1)$ has two
+Levi orbits, represented by $(0,-1)$ and $(0,1)$
+up to permutation. They give the two horizontal
+characters distinguished by $-2$ and $-3$ in the
+calculation of Lemma~\ref{jh3:labels}. The character
+of $\kappa$ in Section~\ref{phl:section} is the former
+eigenvalue $-2$. Taking its generalized projector at
+each label gives exactly $\boxtimes_\tau Y_\tau$.
+On the completed side this operation is the product of
+the polynomials $e(S_\tau)$ by Lemma~\ref{jh3:labels}.
+The cohomology is therefore $W_{\mathfrak a}$ in
+degree $D$ by Lemma~\ref{jh3:patch}. The comparison intertwines $S_\tau$ on both sides.
+It therefore intertwines its polynomial projector and
+the restriction of $S_\tau+2$ to that projector, which
+is the translated operator $N_\tau$.
+\end{proof}

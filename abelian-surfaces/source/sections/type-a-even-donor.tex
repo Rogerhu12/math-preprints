@@ -1,0 +1,503 @@
+\subsection{A donor with two marked triples for an even polarization}
+\label{sec:native-even-donor}
+For a polarization $\lambda$ of type $(1,2)$ write
+$D=\ker\lambda$ and $U=\ker\lambda^D$, where
+$\lambda^D\lambda=[2]$. Both are symplectic planes over $\mathbf F_2$.
+Their sets of nonzero elements have three elements each. Keep the two
+sets in this order. For a three-element set $I$ put
+$V_I=\ker(\mathbf Q^I\longrightarrow\mathbf Q)$, the map being summation.
+The projective points indexed by $i\in I$ are the lines spanned by the
+difference of the other two basis vectors.
+
+\begin{lemma}\label{lem:native-richelot-parameter}
+Over characteristic zero the coarse moduli space of surfaces of type
+$(1,2)$ with the two ordered triples labelled is equivariantly birational
+to $\mathbf P(\operatorname{Hom}(V_U,V_D))$. More precisely, the map
+evaluated at the mark $u\in U-\{0\}$ gives the cross ratio of the
+four branch points complementary to the distinguished pair on the
+principally polarized neighbor $B^\vee/\langle u\rangle$. The
+three boundary partitions carry the labels $D-\{0\}$.
+In coordinates $0,\infty,a_1,\ldots,a_4$ on the neighbor
+$B/\langle d_1\rangle$, with distinguished pair $0,\infty$,
+the output for the partition $ij\mid kl$ is
+\[
+ z_{ij}=\frac{a_i a_j+a_k a_l-2r}{a_i a_j+a_k a_l+2r},
+ \qquad r^2=a_1a_2a_3a_4 .
+\]
+Here the boundary labelled $d_1$ has coordinate $1$ and the
+order of the other two boundary labels at $0,\infty$ determines
+one common sign of $r$ for all three values.
+
+For arbitrary prescribed
+Galois actions on the two triples, the twist of this projective
+three-space is the projectivization of a four-dimensional vector space
+over the ground field.
+\end{lemma}
+
+At the geometric generic point the two kernel planes of the
+polarized isogenies can be read from the partition of the branch
+points. Tracking their pairing gives the two residual actions,
+which persist on a suitable open subset.
+
+\begin{proof}
+Work first at the geometric generic point, then restrict to the open
+with only scalar polarized automorphisms on which the finitely many
+principally polarized neighbors below are indecomposable. These are
+open conditions: the decomposable locus in the principally polarized
+moduli space is closed, and each prescribed neighbor varies on its
+finite marked cover. The generic surface is geometrically simple, so
+none of the corresponding closed loci contains the generic point. Fix $d\in D-\{0\}$. The quotient
+$p:B\to J=B/\langle d\rangle$ descends the polarization to a principal
+one. With $J$ identified with its dual, $\ker(p^\vee)=\langle P\rangle$
+where $P$ is the nonzero point in $p(D)$. Conversely, from $(J,P)$ form
+$J/\langle P\rangle$ equipped with the descent of twice the principal
+polarization, and dualize the resulting polarized surface. The quotient
+maps recover $B,p$ and $d$ since $p^\vee p=\lambda$ under the indicated
+identification and the composites with their polarized duals give $[2]$.
+One has $p(B[2])=P^\perp$ in $J[2]$. Indeed for $x\in B[2]$,
+the ordinary two-Weil pairing of $p(x)$ with $P$ is the pairing of
+$x$ with $p^\vee(P)=0$, and both groups have order eight.
+Consequently $p^\vee$ identifies $P^\perp/\langle P\rangle$ with
+$\lambda(B[2])=U$. The same constructions for $B^\vee$ at
+$u\in U-\{0\}$ give a principally polarized $J'_u$ with its distinguished
+point $P'_u$ and remaining quotient $D$.
+
+The six branch points of the genus-two curve of $J'_u$ describe these
+data intrinsically: $P'_u$ is a pair of branch points, and the three
+partitions into two pairs of the other four are indexed by
+$D-\{0\}$. This follows from the description of two-torsion as even
+subsets of the six points modulo complementation, with alternating
+pairing the parity of the intersection. Take the cross ratio of the
+four remaining points with the three boundary partitions so labelled.
+The Klein four group fixes the cross ratio, so this gives a single
+point $z_u$ of the projective line with three distinguished boundary
+points indexed by $D-\{0\}$. Identify it with $\mathbf P(V_D)$
+using these three points. The construction is equivariant in both
+triples. If the three $z_u$ differ they determine a unique projective
+map from the input line to the output line. This defines the rational
+map in the statement, including its field of definition.
+
+Fix $d=d_1$ and choose coordinates on the six branches of $J$ giving
+$0,\infty,a_1,a_2,a_3,a_4$, with $P=\{0,\infty\}$. The three
+partitions of the last four are the three input labels. For the
+partition $ij|kl$, $J\to B^\vee\to J'_u$ is the Richelot quotient
+by the partition $(0,\infty),(a_i,a_j),(a_k,a_l)$. The pullback of
+the final principal polarization is twice the initial one. The three
+dual pairs are the three Wronskians, each omitting one corresponding
+factor, by J.~Yan, \emph{Computing the Cassels--Tate Pairing in the
+Case of a Richelot Isogeny} (arXiv:2109.08257), Prop.~2.1 and
+Rem.~2.2. Indeed the factors are $x$, $(x-a_i)(x-a_j)$ and
+$(x-a_k)(x-a_l)$ over the geometric splitting field. The first
+represents the pair containing infinity by that remark. Their
+coefficient determinant is, up to sign, $a_i a_j-a_k a_l$,
+which is nonzero at the generic point for all three partitions.
+The three inequalities can be imposed on the open used here.
+The last paragraph of her \S2.3 gives
+$e_\phi(P_i,P'_j)=1$ precisely for $i=j$ among the nonzero kernel
+points indexed by these Wronskians. Thus omitting the factor of
+$\{0,\infty\}$ gives the distinguished pair $P'_u$: it is the
+nonzero image of $P^\perp$ in the dual kernel, the unique nonzero
+element annihilating $P$. The other two Wronskians, taken with the
+linear polynomial $x$, have roots
+$\pm\sqrt{a_i a_j}$ and $\pm\sqrt{a_k a_l}$. The partition into
+these two pairs corresponds to the class $d_1$ in the residual
+quotient $D$: its representatives are the other two members of the
+dual Richelot kernel, modulo $P'_u$. Indeed that kernel is the
+image of $J[2]$, and the image of this subgroup under the dual
+quotient $J'_u\to B$ is $\ker(B\to J)=\langle d_1\rangle$.
+Send the boundary point labelled $d_1$ to $1$, and the other two
+to $0,\infty$. If $r^2=\prod a_i$, put
+\[
+ t_{ij}=a_i a_j/r,\qquad s_{ij}=t_{ij}+t_{ij}^{-1},\qquad
+ z_{ij}=(s_{ij}-2)/(s_{ij}+2).
+\]
+Up to inversion, the last quantity is the required cross ratio, by
+squaring $(\sqrt{a_i a_j}-\sqrt{a_k a_l})/
+(\sqrt{a_i a_j}+\sqrt{a_k a_l})$. The orientation can be chosen
+simultaneously in all three formulas. Over ordered general $a_i$
+and $r$ the choices up to simultaneous reversal give a locally
+constant triple of signs modulo its diagonal sign: interchanging the
+two as-yet-unordered output labels reverses all three, and $r$ and
+all the rational expressions are fixed on this base. The base is
+geometrically irreducible, since $\prod a_i$ is not a square in
+the rational function field. Permuting the $a_i$ cyclically permutes
+the three partitions, with complementation changing $t$ to $t^{-1}$
+and fixing $s$. The only sign class invariant under a three-cycle
+is the constant class. Replacing $r$ by $-r$ now chooses its common
+orientation.
+
+Conversely a general triple gives $s_i=2(1+z_i)/(1-z_i)$. Solve
+$t_i+t_i^{-1}=s_i$, normalize $r=1$ by scaling $x$, and set
+\[
+ a_1^2=t_1t_2t_3,\qquad a_{i+1}=t_i/a_1\quad(1\le i\le3).
+\]
+The product is one. Changing the sign of $a_1$ scales all four
+coordinates by $-1$. The Klein four permutations of $a_i$ give
+the even changes $t_i\mapsto t_i^{-1}$, and $x\mapsto1/x$ gives
+the three simultaneous changes. Thus all choices give isomorphic
+$(J,P)$ with the prescribed three partitions. Exactly one ordering
+of the two remaining output labels gives the original general
+triple, since the other inverts all three. These formulas dominate
+the space of triples of distinct points and show the generic fiber
+has one point. They also account for the whole source: fixing
+$d_1$ and the input labels gives precisely the above branch
+configuration modulo the indicated finite permutations and changes
+of coordinates, and the remaining ordering is the $r$ double
+cover just computed. The birationality follows in characteristic
+zero. To twist, replace $V_D,V_U$ by the trace-zero spaces of the
+two corresponding cubic etale algebras. The permutation actions
+used above are honest two-dimensional linear representations,
+proving the last assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:native-richelot-clean}
+In the integral parameter space away from residue characteristics
+two and three and the ramification of the two triples, there is a
+closed set of fiber codimension at least two such that a general
+parameter whose reduction misses this set has potentially good
+reduction. One can take the union of the rank-one matrices with a
+marked kernel or image and the closures of the invertible matrices
+carrying two input marks to two output marks. This union consists
+geometrically of at most $24$ lines. Outside it the inverse
+construction gives either six distinct reduced branches or a single
+proper nonsingleton cluster of size three, after a finite extension
+and a choice of coordinates. Potentially good reduction here means that any polarized surface geometrically
+representing its coarse moduli point acquires good reduction after a
+finite extension.
+\end{lemma}
+
+The exceptional set consists of lines determined by the incidences of
+the marked points with a matrix, its kernel, and its image. Outside
+these lines the inverse cross-ratio formulas give either six distinct
+branch points after reduction or three branch points approaching one
+another to the same depth. The cluster criterion in the second case
+and isogeny invariance then give potentially good reduction for the
+surface.
+
+\begin{proof}
+After an unramified extension use integral marked coordinates
+$0,1,\infty$. Put in the closed set the rank-one matrices with marked
+kernel or marked image, and the closures of the invertible matrices
+mapping at least two input marks to output marks. The former give six
+lines on the rank-one quadric. The latter give at most eighteen lines,
+since each choice of two pairs imposes two independent linear equations.
+These conditions descend under both permutation groups. They define
+the same union in each residue characteristic at least five.
+
+For an invertible reduction the three outputs are pairwise distinct.
+At most one is marked, so choose an unhit mark for the output point $1$.
+All $s_i$ are finite and integral, including $s_i=-2$ when $z_i=\infty$.
+They have distinct residues. The $t_i$ are units with distinct images
+up to inversion in the residue field. In the inverse construction the
+four $a_i$ are units with distinct residues: the ratios among
+$a_2,a_3,a_4$ are $t_i/t_j$, and $a_1/a_{i+1}$ is the product of
+the other two $t_j$. Thus the six-point curve has potentially good
+reduction.
+
+For rank-one reduction, the images of the three inputs reduce to the
+same unmarked point. Each of their pairwise differences has valuation
+$h=v(\det g)>0$ for a primitive integral matrix: the numerators are its
+determinant times the distinct input wedges, and the denominators are
+units in this chart. The fractional-linear change to $s_i$ preserves
+these differences in valuation. Choose all $t_i$ reducing to the same
+root $t$; it is different from $\pm1$ since the common mark is outside
+$0,1,\infty$. Hence $t+t^{-1}$ has unit derivative and the three
+$t_i$ have pairwise differences of valuation $h$. The points
+$a_2,a_3,a_4$ form a depth-$h$ triple and $a_1$ is separated from it
+by the unit ratio reducing to $t^2\ne1$. The point $0$ stays
+separate. In the quintic model the only nonsingleton proper cluster
+is the triple. By T.~Dokchitser, V.~Dokchitser, C.~Maistret and
+A.~Morgan, \emph{Arithmetic of hyperelliptic curves over local fields},
+Thm.~1.9(6) (= Thm.~10.3(6)), its Jacobian has potentially good
+reduction. The surface is isogenous to this Jacobian over a finite
+extension; the criterion of Neron--Ogg--Shafarevich transfers
+potentially good reduction to it.
+\end{proof}
+
+\begin{proposition}\label{prop:native-even-geometric-donor}
+Let $A/\mathbf Q$ be a polarized surface of type $(1,2m)$ with $m$
+odd. Let $\rho_A$ be its integral two-adic representation with its
+polarization form, in a basis identifying this lattice with the
+model of type $(1,2)$ over $\mathbf Z_2$. Include in a label
+$\theta$ any fixed finite Galois representation, and optionally
+a fixed compact two-adic linear representation unramified outside
+a finite set. Write $\Lambda$ for the joint compact image of $\theta$,
+$\rho_A$ and the mod-three cyclotomic character.
+Let $S$ include the infinite place, two, three, bad reduction, and
+all ramification of the prescribed labels away from two. For each
+finite $v\in S$ prescribe a finite Galois $H_v/\mathbf Q_v$ on
+which the odd part of the polarization kernel admits a stable
+maximal isotropic subgroup. At these places and at the real place
+prescribe actual nonempty neighbourhoods, with the two triples fixed,
+of the polarized type-$(1,2)$ quotients by such odd subgroups.
+One may shrink any neighbourhood to specify a marked congruence of
+any fixed finite precision.
+
+There is a totally real solvable Galois extension $E/\mathbf Q$,
+with those old completions, and a type-$(1,2)$ surface $B/E$ satisfying
+every prescribed local condition at the places over $S$. It has good
+reduction away from $S$, and full $\operatorname{GSp}_4(\mathbf F_3)$
+image. For $P$ the two-adic group of similitudes of the given lattice,
+write $\gamma:P\to S_3\times S_3$ for its action on the two triples.
+On the generic parameter space with fixed labels the geometric
+image on the two-adic and mod-three frames, taken modulo the
+simultaneous central sign, is
+\[
+ ((\ker\gamma\cap\ker\nu)\times\operatorname{Sp}_4(\mathbf F_3))/
+ \langle(-1,-1)\rangle .
+\]
+For the surface $B$ the joint \emph{linear} image over $E$ consists
+exactly of the triples
+\[
+\begin{gathered}(\ell,b,c),\qquad \ell\in\Lambda,\quad b\in P,\quad
+c\in\operatorname{GSp}_4(\mathbf F_3),\\
+\gamma(b)=\gamma(\rho_A(\ell)),\quad
+\nu(b)=\nu(\rho_A(\ell)),\quad \nu(c)=\bar\varepsilon_3(\ell).\end{gathered}
+\]
+Here $\rho_A(\ell)$ denotes the corresponding projection of $\ell$.
+In particular the original coordinate retains its full image over
+$\mathbf Q$, and the independent donor kernel contains every symplectic
+lattice automorphism acting trivially on the two triples. These groups
+are fixed before the local congruence precision is selected.
+\end{proposition}
+
+The geometric assertion concerns the marked coarse space, where
+the two frames can only be read up to a common sign. To obtain
+the linear assertion one must descend an actual surface, prescribe
+its local forms and recover the central sign while retaining the
+given image on the old coordinates.
+
+\begin{proof}
+First note the finite detection property used for field preparation and
+specialization. A compact group which embeds up to a finite kernel and
+a finite quotient into a product of two-adic matrix groups has a
+sufficiently small open normal subgroup realized as a closed matrix
+subgroup, in the instances below: for a quotient by simultaneous
+signs choose representatives congruent to $1$ modulo $4$, and for
+finite labels first take their kernel. For such a subgroup put
+$J_s=J\cap(1+2^s M_N(\mathbf Z_2))$, $s\ge2$. The leading coefficient
+spaces $J_s/J_{s+1}$ over $\mathbf F_2$ form an increasing sequence
+inside $M_N(\mathbf F_2)$ since squaring preserves that coefficient;
+they stabilize. For such a stable $s$, a closed subgroup surjecting
+onto $J/J_{s+1}$ meets $J_s$ in representatives of every leading
+coefficient. Their successive squares and products approximate every
+element in $J_s$ by successive correction, hence this subgroup contains
+$J_s$ and equals $J$. This yields one finite test quotient for each of
+the particular compact images in the proof.
+
+Choose a quotient testing $\Lambda$. For each conjugacy class of the
+finite Galois group so obtained choose a distinct unramified rational
+prime representing it, outside $S$. A subgroup meeting every conjugacy
+class of a finite group is the whole group: otherwise the transitive
+action on its proper cosets has a fixed-point-free element, as the
+mean of the fixed-point count is one and the identity fixes more than
+one coset. Insist these witness primes split completely in the preparation
+field. To construct the latter, finite local Galois groups are solvable
+by the wild inertia, tame inertia and residue filtration. Choose for
+each $H_v$ a tower with cyclic prime-degree steps. Starting over
+$\mathbf Q$, prescribe the next step of each tower, one target place
+and prime degree at a time, with full splitting at the remaining old
+places, at all real places and at the witnesses. At each step over the
+current totally real Galois field prescribe at a chosen place the
+compositum of its actual completion with the next layer; it is trivial
+or cyclic of that prime degree since the previous layer already embeds
+there. Prescribe splitting at the other places over the same rational
+prime. The prime-degree Grunwald theorem has no Wang exception.
+For completeness, at degree two weak approximation of square classes
+suffices. For an odd prime $l$, go to the cyclotomic extension by
+$\mu_l$, transfer the local Kummer classes equivariantly to each
+orbit of places, and use weak approximation by an element of the
+global field modulo local $l$th powers. Apply the group-ring
+idempotent for the cyclotomic character of
+$\operatorname{Gal}(K(\mu_l)/K)$ over $\mathbf F_l$; its order
+divides $l-1$. Under a fixed identification $\mu_l\simeq\mathbf F_l$
+this produces the desired invariant additive character. Inflation and
+restriction identifies such characters uniquely with characters over
+$K$ because both higher cohomology groups of this prime-to-$l$ group
+vanish, locally as well as globally. Thus the prescribed local
+characters descend. Take the compositum of all rational conjugates
+of the resulting extension. Over the previous field it is abelian
+of exponent $l$, all the real and splitting conditions persist, and
+all its prescribed old completions stay inside $H_v$ by normality
+of $H_v/\mathbf Q_v$. They now contain the selected layer at the
+chosen place. One can fix one embedding into $\overline{\mathbf Q}_v$
+throughout; normality of the global fields identifies all conjugate
+completion subfields over this place. Iteration gives a totally real
+solvable Galois $T/\mathbf Q$ with the exact $H_v$. Because every
+witness splits completely, the image of $G_T$ meets every conjugacy
+class in the finite test and hence equals $\Lambda$.
+The odd isotropic quotients preserve the two-adic paired lattice and
+both its triples. At a real place complex conjugation on each odd
+primary polarization kernel is an antisymplectic involution; its
+two eigenspaces are maximal isotropic by perfect duality and
+invertibility of two. Thus the stated local models exist whenever
+the finite-place subgroup condition holds. Applying successively
+finer markings to the actual local deformations preserves finite
+congruences, by finite etaleness in characteristic zero.
+
+Over $T$ twist the parameter of Lemma~\ref{lem:native-richelot-parameter}
+by the two triples of $A$. Work on an open with only scalar automorphisms,
+where the birational parameter is an isomorphism. A prescribed actual
+old deformation can be moved into this open while remaining in its specified
+neighbourhood. Indeed impose an auxiliary full level at least three
+twisted by the local level representation of the given surface.
+It supplies a smooth local deformation space with an actual rational
+point and a family. In characteristic zero its forgetful map at a
+general point is etale onto the scalar-automorphism coarse open; the
+finite scalar stabilizer acts trivially on the deformation parameters.
+The local analytic inverse function theorem therefore supplies coarse
+open conditions all of whose parameters have actual representatives
+in the prescribed neighbourhood. At a real place use the real form of
+the same deformation and the locally constant marked homology system.
+
+On this open rigidify the joint two-adic and mod-three framings by the
+\emph{simultaneous} two central signs. Over an algebraic closure the
+image is
+\[
+ ((\ker\gamma\cap\ker\nu)\times\operatorname{Sp}_4(\mathbf F_3))/
+                    \langle(-1,-1)\rangle .
+\]
+Indeed complex period uniformization for a polarized lattice gives
+the Siegel upper half-space modulo the integral symplectic
+automorphisms preserving the two triples. Removing the inverse image
+of the exceptional algebraic loci leaves a connected complex manifold:
+between any two points one can perturb a path away from the proper
+complex analytic subset. The paths to its translates realize every
+integral symplectic automorphism in question; the ineffective group
+on the base is the scalar sign. The closure at two and three is the
+displayed one before dividing by signs. Here is the needed elementary
+approximation. Over either local field symplectic transvections
+$x\mapsto x+s\langle x,v\rangle v$ generate the symplectic group.
+A pair of nonorthogonal nonzero vectors can be matched with a
+transvection in their difference; for an orthogonal pair insert a
+vector nonorthogonal to both. After fixing the first vector $e$,
+two choices of its partner can be matched the same way: their
+difference is in $e^\perp$, and one may insert on the affine
+hyperplane of partners a vector nonorthogonal to each if necessary.
+Then induct on the orthogonal complement of the fixed hyperbolic
+pair. Match the lengths of the two local words by identity factors.
+Approximate their scalar and vector entries simultaneously by
+$\mathbf Z[1/6]$, dense in $\mathbf Q_2\times\mathbf Q_3$ by the
+Chinese remainder theorem after clearing powers of two and three.
+In the rational form of elementary divisors $(1,2)$ the resulting
+word is integral everywhere else. At two and three closeness imposes
+the lattice, the prescribed two markings and both desired finite
+approximations. At three lifting a symplectic basis gives the whole
+finite symplectic group. Comparison of finite etale covers with
+complex topological covers now yields the geometric image. The
+arithmetic fundamental group surjects on $G_T$, hence on $\Lambda$,
+and the image in each fiber obeys the multiplier and triple
+conditions. Those conditions make each fiber a torsor under the
+already realized geometric group. Thus the projective joint image
+is exactly the group in the proposition modulo the simultaneous sign.
+
+Take the finite quotient detecting that projective group. Its
+connected finite Galois frame cover over the parameter admits a
+rational specialization with full image by Hilbert irreducibility
+over the number field $T$. In its fiber choose an unramified
+Chebotarev witness for each conjugacy class as above, away from the
+old places and bad reduction of the finite cover and of the parameter.
+Require the same parameter reductions at these witnesses. The finite
+etale Frobenius classes then agree, ensuring full image for every
+parameter satisfying the conditions. They may all be chosen to
+reduce outside the closed set of Lemma~\ref{lem:native-richelot-clean},
+by discarding its finitely many bad reductions for the chosen
+characteristic-zero witness parameter. These extra conditions do
+not depend on the old precision.
+
+It is possible to impose avoidance at every other place at once. The trace-zero
+lattices from the two cubic etale algebras give integral projective
+bundles away from $S$. Each remaining residue field of size $q\ge5$
+has a point outside the bad union, since it has at most
+$24(q+1)<q^3+q^2+q+1$ rational points, counting even a nonrational
+line by the upper bound $q+1$. First use weak approximation for a
+point $a$ satisfying the old and witness conditions, off the forbidden
+geometric union. It has finitely many remaining bad reductions.
+Choose $b$ reducing outside the forbidden union at those places.
+In addition the line $ab$ can be required disjoint from that union
+in characteristic zero: the cone with vertex $a$ over a union of
+lines has dimension at most two, and weak approximation permits
+avoidance of this proper closed set. The projective closed line
+over the generic point extends by its closure; its intersection
+with the forbidden subset projects to a finite set of remaining
+places by properness. At each of them at least one of $a,b$ already
+avoids the forbidden subset. Weak approximation on this rational
+line gives a parameter close to $a$ at the old and witness places,
+and to a good choice at the finitely many additional places. The
+line automatically avoids the forbidden reduction elsewhere.
+It can also be chosen in the generic coarse open. This gives
+full projective image and potentially good reduction at every
+required place.
+
+Its descent obstruction is in $H^2(T,\mu_2)=\operatorname{Br}(T)[2]$:
+choose polarized isomorphisms from the geometric representative to its
+conjugates and take their composition discrepancies in its central
+automorphism group. If this cocycle is a coboundary the compatible
+isomorphisms provide effective descent of the polarized abelian
+variety and its marked triples. The class vanishes at all specified
+old places. By the Brauer local invariant exact sequence it has finite
+support. Use a totally positive quadratic extension split at every
+old place and nonsplit at the places with nonzero local invariant.
+Weak approximation of square classes provides it; multiplying local
+invariants by the local degree kills the obstruction over this field.
+Retain the finite projective-image test quotient while taking all
+rational conjugates of this extension. Choose a fresh rational prime
+split completely in $T$, odd and unramified in the normal closure
+over $\mathbf Q$ of the finite test field. At exactly one place over
+it prescribe odd valuation of the square class, and at the remaining
+places prescribe even valuation. In the avoided normal field the
+parities of the rational conjugates are consequently independent
+(their columns on these places are distinct coordinate vectors).
+Kummer theory shows that the multiquadratic normal compositum over
+$T$ is disjoint from that test field over $T$. The new field is still
+totally real and solvable over $\mathbf Q$. It preserves the
+projective image and the old completions. Choose the descended
+polarized representative there. Local forms of the same marked
+coarse point differ by $H^1(K,\mu_2)$ at each specified completion
+$K$. A single global square class with those prescribed local square
+classes and signs at infinity corrects them simultaneously by twisting.
+
+At a further odd good place where all original labels and both of
+the current two and three torsion representations are unramified,
+twist by a character ramified there and trivial at all the old places.
+The projective joint group modulo simultaneous signs is unchanged.
+At an inertia element with twist value $-1$ all original coordinates
+were trivial, so the new linear image contains the pure simultaneous
+donor signs $(-1,-1)$. This gives the entire linear inverse image of
+the projective group constructed above. In particular all three-adic
+multipliers occur modulo three, since complex conjugation acts by
+$-1$ on $\mu_3$. Fix one finite quotient testing the whole linear
+joint image. Only finitely many non-old places of the actual
+representative now have bad reduction, and each has potentially good
+reduction by the avoidance calculation and invariance under twist.
+At such a place of odd residue characteristic the image of inertia
+on its two-adic representation is finite. Its reduction acts trivially
+on each of the two planes, so the square of each inertia matrix is
+one modulo two. Squaring again gives one modulo four. The principal
+level-four matrix subgroup of $\mathrm{GL}_4(\mathbf Z_2)$ is
+torsion-free by the convergent logarithm there. The finite inertia
+group therefore has exponent dividing four, hence is a two-group.
+Wild inertia maps trivially and tame inertia is cyclic, of order
+at most four. Take two successive totally positive quadratic
+extensions with all old places split and odd valuation at every
+place over every one of these bad rational primes; at each step take
+the compositum of the rational conjugates. Keep the linear test field
+disjoint using the independent parity conditions at one additional
+fresh split rational prime at each step. At the original bad places
+the composite ramification indices are divisible by four, so the
+restriction of finite tame inertia is trivial. Good reduction follows
+from Neron--Ogg--Shafarevich, and good places remain good after
+restriction. The linear joint test retains its full image. This proves
+all assertions of the proposition.
+\end{proof}
+
+Taking the local fields $H_v$ to split the odd polarization kernel
+supplies the stipulated subgroups even when they did not descend
+over $\mathbf Q$. The prime-to-two isogenies defining the local
+templates preserve the actual integral two-adic lattice with its
+pairing and both labels, since the descended polarization pulls back
+to the original one. The construction supplies a geometric donor.
+Any automorphic assertion about it requires an automorphic source for
+its own full residual-three system, with the local types it actually
+has.
+

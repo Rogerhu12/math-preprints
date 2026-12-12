@@ -1,0 +1,366 @@
+\section{The finite-level residual primary of the ordinary donor}
+\label{ofc:section}
+
+The ordinary construction localizes integral cohomology at the
+residual system of the marked surface. This section uses the
+independent conjugate images to exclude the proper boundary
+strata and to identify the degrees in which the finite-level
+localization can contribute.
+
+\begin{theorem}\label{ofc:concentration}
+Let $L/\mathbf Q$ be totally real and Galois of degree $d$.
+Let $\bar r$ be the sum-zero module in characteristic two
+of a continuous homomorphism $G_L\to S_5$. Conjugate this
+homomorphism by lifts of the $d$ automorphisms of $L$;
+suppose the joint image contains $A_5^d$. This condition is
+independent of the lifts, since changing a lift conjugates
+one permutation action by an element of $S_5$. Consider the
+full Hilbert--Siegel variety $X$ over an algebraic closure
+at neat finite level, with residue coefficients in a finite
+field $k$ of characteristic two. Localize at good spherical
+operators outside a fixed finite set, prescribing the spin
+polynomials of $\bar r$ and its multiplier. Then
+\[
+ H_c^i(X,k)_{\mathfrak m}\longrightarrow
+ H^i(X,k)_{\mathfrak m}
+\]
+is an isomorphism in every degree and both sides vanish for
+$i\ne3d$. This holds at each sufficiently small dyadic level
+with the same tame level and residual system. In particular
+it applies to Proposition~\ref{gd:geometric-seed}.
+\end{theorem}
+
+The proof will use three facts about finite levels. The first
+allows a change of level even when the covering degree is even.
+The second identifies the exact action on each term computing the
+boundary. The third gives one spherical operator at a principal
+prime that annihilates all those terms.
+
+Write $\mathcal H=\operatorname{Res}_{L/\mathbf Q}
+\operatorname{GSp}_4$. On each real
+sign component use the connected symmetric domain of the
+adjoint group $\operatorname{Res}_{L/\mathbf Q}\operatorname{PGSp}_4$
+with its Borel--Serre faces, keeping all the finite labels
+$\mathcal H(\mathbf A_f)/K$. The rational group acts through
+the adjoint group on the real domain, but acts on the finite
+labels by the original group. Equivalently start with the
+union of the domains of all signs before taking the quotient.
+In particular the extra real split directions of the center
+modulo its rational split part in a locally symmetric space
+are not included here.
+Here and below a principal level is the kernel of reduction
+modulo an ideal in the product of the standard hyperspecial
+groups.
+
+\begin{lemma}\label{ofc:levels}
+On every sign component the arithmetic group has image of
+finite index in the arithmetic group cut out by the projected
+level in the adjoint group. For a normal sublevel $K'$ of a
+neat level $K$, the effective group of the cover, including
+on the boundary, is $K/K'$ modulo the image of the rational
+scalar elements in $K$.
+There is a chain $K_2\subset K_1\subset K$ with each subgroup
+normal in the next and $K_2$ principal. At a common good prime,
+vanishing in all boundary degrees and vanishing below $3d$ in
+ordinary interior cohomology after spherical localization both
+descend along this chain. The dual lower bound implies the upper
+compact support bound.
+\end{lemma}
+
+\begin{proof}
+To justify passage to smaller levels, fix a component represented
+by a finite adelic element $b$. The image of its arithmetic
+subgroup in the adjoint group has finite index in the arithmetic
+group cut out by the image of $bKb^{-1}$ and the real component.
+Indeed rational adjoint elements lift to $\mathcal H(\mathbf Q)$
+by Hilbert's Theorem 90 for the scalar torus
+$\operatorname{Res}_{L/\mathbf Q}\mathbf G_m$. For such a lift
+the discrepancy from a finite level lift is scalar. Its class in
+\[
+ L^\times\backslash\mathbf A_{L,f}^\times/
+          (K\cap\mathbf A_{L,f}^\times)
+\]
+is independent of the lifts and multiplicative. The kernel is
+the required image and the target is finite by ray class finiteness.
+Thus \cite[Theorem~9.3]{BorelSerreCorners} for the semisimple
+adjoint group gives a compact quotient and finite stabilizers,
+including on the boundary. Neatness makes these adjoint
+stabilizers trivial. For a normal open sublevel $K'\subset K$
+a deck transformation fixing a point must therefore be
+represented by a rational scalar in $K$. Conversely each such
+scalar fixes every point since it commutes with all finite labels.
+The quotient of $K/K'$ by this scalar image acts freely and
+transitively on the fibers, both on the interior and on the boundary.
+
+Choose a principal subgroup $U\subset K$ in a product of the standard
+hyperspecial groups and let $K_1$ be its core in $K$. A sufficiently deep
+principal subgroup $K_2$ of the same maximal compact lies in
+$K_1$ and is normal there, since $K_1\subset U$. These choices
+can be made hyperspecial outside finitely many places. We may
+include a fixed auxiliary place in that finite set to ensure
+smallness away from the prime $q$ chosen below. Omitting extra
+good operators here is harmless: vanishing after localization
+at the restricted character implies vanishing after imposing
+the remaining operators.
+
+For either normal cover, let $\Delta_0$ be its effective deck
+group. The covering spectral sequence has terms
+$H^a(\Delta_0,H^b(Y',k))$ for the upstairs interior or boundary
+$Y'$ and converges to the cohomology downstairs. Indeed the
+iterated fiber products of the cover are indexed by tuples in
+$\Delta_0$, giving the group cochains. Good correspondences
+away from the changed level commute with the deck action.
+Localization commutes with group cohomology since cochains in
+each degree are finite products and localization is exact.
+Thus vanishing in all boundary degrees and vanishing below
+$3d$ in the interior both descend, first to $K_1$ and then
+to $K$. For the upper compact support bound apply this lower
+bound to the dual character and use finite-level Poincar\'e
+duality as in Theorem~\ref{liv:vanishing}. Inversion preserves
+the genericity used there. This also gives the two bounds at
+a neat level whenever that theorem is first applied at the
+smaller principal level.
+\end{proof}
+
+\begin{lemma}\label{ofc:fibers}
+At a neat principal level and for a proper rational parabolic
+$P=MN$, the open faces of type $P$ contribute compactly
+supported Leray sequences on the arithmetic Levi bases.
+Their fiber systems are the cohomology of the arithmetic
+lattices $\Gamma_N$ in the unipotent radicals. Restriction
+from the dyadic closure gives isomorphisms
+\[
+ H^b_{\mathrm{cts}}(\overline{\Gamma_N}^{\,2},k)
+       \ \xrightarrow{\ \sim\ }\ H^b(\Gamma_N,k)
+\]
+compatible with conjugation and restriction. Here the bar
+with superscript $2$ denotes closure at all places above two.
+At an odd good place the action of a spherical operator $f$
+on these terms is by the Levi correspondence of
+$m\mapsto\sum_{nK_{N,w}}f(mn)$, where $K_{N,w}=N(L_w)\cap K_w$.
+The sequences for the faces, assembled by the finite face
+filtration, compute boundary cohomology.
+\end{lemma}
+
+\begin{proof}
+The induction description in
+\cite[Lemma~3.10]{NewtonThorneDerived} applies to the faces
+with these labels for the following reason. Rational parabolics
+of a fixed type correspond to isotropic flags of fixed dimensions
+over $L$; completing such flags to symplectic bases proves
+transitivity under $\mathcal H(\mathbf Q)$, with stabilizer
+$P(\mathbf Q)$ for the reference flag. Thus one may fix that
+face and take its product with the finite labels modulo
+$P(\mathbf Q)$. Sorting the labels by $P(\mathbf A_f)$-orbits
+gives precisely the induced face description and is compatible
+with right level changes.
+
+Work now at the principal level, denoted again by $K$. For
+a parabolic $P=MN$ with Levi $M$ and unipotent radical $N$,
+local Iwasawa decomposition gives representatives for the finite double
+cosets of the parabolic in the hyperspecial groups at every
+place. The principal subgroups are normal there, and
+$P\cap K=(M\cap K)(N\cap K)$: reduction to the diagonal
+Levi blocks takes a matrix congruent to one to another such
+matrix, and removing the blocks gives the unipotent factor.
+Thus the arithmetic Levi subgroup at a given face lifts
+by the block section, in particular for elements in the
+scalar kernel. Modulo the original scalar center, the
+arithmetic subgroup acts discretely on the Levi space with
+the rational split parabolic directions removed. Indeed
+the adjoint semisimple arithmetic image is discrete; on the
+remaining real central directions the logarithms of units
+form a lattice, and a rational unit with logarithm in the
+removed parallel directions has all absolute values one
+by the product formula. The residual compact stabilizers
+are therefore finite and killed by neatness. Scalars in
+the original center lift as scalars and act trivially on
+the unipotent group. Hence dividing out this kernel still
+leaves the fibers $\Gamma_N\backslash N(\mathbf R)$ over
+the Levi space, where $\Gamma_N$ is the intersection of the
+arithmetic group with $N(\mathbf Q)$. Indeed the unipotent
+coordinate of a face is $N(\mathbf R)$, and the stabilizer
+of a base point acts there through its translations by
+$\Gamma_N$ after removal of the scalar kernel. The projection
+is locally trivial by lifting small open subsets of the base
+to the Levi symmetric space. Ordered root coordinates identify
+the universal covering group of the fiber with real affine space.
+To see compactness, take the central filtration by root height.
+At each step the integral level contains a congruence subgroup
+in the root coordinates and is contained in a fractional lattice.
+Its arithmetic image on each additive layer is thus a full
+lattice. Subtract lattice representatives successively in order
+of increasing height. The corrections change only higher
+coordinates, so the product of closed fundamental boxes maps
+onto the fiber.
+Its cohomology is therefore $H^b(\Gamma_N,k)$. The compactly
+supported Leray sequence on the base with these local systems
+computes compactly supported cohomology of the open face.
+Filtering the compact boundary by closed unions of faces,
+in order of increasing dimension, gives the finite sequence
+of such calculations. The good correspondences respect this
+filtration because they preserve the rational parabolic type.
+
+Use the closure $U_{N,2}$ of the arithmetic unipotent lattice
+at two for each of the finitely many cusp representatives.
+The central filtration by root heights is taken in the rational
+unipotent group. Commutators increase height, even when
+a structure constant is divisible by two. Successive nonzero
+last layers are vector groups and intersection with the
+arithmetic group gives full free abelian lattices. In ordered
+root coordinates the central projection just deletes the last
+coordinates; strong approximation on the unipotent group and
+the central vector group identifies the closures of both the
+projected subgroup and the central kernel with the projected
+compact open and its kernel. Indeed a lift in the compact open
+can be approximated there while imposing the other finite
+level conditions, and for a kernel point the approximations
+can be made in the central group. Thus completion preserves
+the exact sequences in this filtration. On a free abelian
+layer of rank $s$ and its $\mathbf Z_2^s$ completion the
+comparison on cohomology is an isomorphism: the tensor of
+the $s$ resolutions by generator minus one, over the group
+ring and completed group ring respectively, gives exterior
+algebras on the same degree-one characters. The comparison
+preserves these generators and cup products. Hochschild--Serre
+for each central extension gives the comparison on the
+whole fiber, functorial for inclusions and conjugation.
+This uses neither an exponential map on the integral
+unipotent group nor division by two.
+
+At an odd good place $w$ the fiber restrictions are therefore
+isomorphisms since the two-adic compact opens are unchanged.
+Transfer is index times inverse restriction by the trace
+identity. Write $K_w$ for the hyperspecial group and put
+$K_{M,w}=K_w\cap M(L_w)$, $K_{N,w}=K_w\cap N(L_w)$,
+using the local factors of the restriction of scalars.
+In the sum defining a spherical correspondence $f$ use
+Iwasawa representatives $mnK_w$. Fix one $m$ per right
+$K_{M,w}$-coset. For this $m$ the distinct cosets are indexed
+by $nK_{N,w}$, since cancellation of $m$ tests equality in
+$N(L_w)\cap K_w$. Above a fixed Levi sheet they all induce
+the same map on the fiber coefficients: their components at
+two are the identity in the adelic description, and the
+comparison with the closure there is functorial. Thus the
+coefficient of that Levi sheet, including the multiplicity
+of transfer, is $\sum_{nK_{N,w}} f(mn)$. This is the constant
+term with $K_{N,w}$ of volume one.
+All normalizing powers of $q_w^{1/2}$ are one in $k$.
+The integral Satake isomorphism
+\cite[Equation~(3.5) and Proposition~3.6]{livGross}
+applies to these split groups and split Levis, with $q_w$
+invertible. It specializes even though the Weyl group of
+order eight has order zero in $k$: the monomials of the
+cocharacter group ring are permuted, and the invariant
+elements are precisely the linear combinations of the
+distinct orbit sums over any coefficient ring. Consequently
+taking invariants here commutes with reduction, without any
+averaging.
+\end{proof}
+
+\begin{lemma}\label{ofc:annihilator}
+At each such principal level there is a narrow ray modulus
+such that for every odd good $w$ trivial in the corresponding
+ray class group the spherical operator with Satake transform
+\[
+ \Delta=(x_1x_2)^{-6}\prod_{i<j}(v_i-v_j)^2,\qquad
+ (v_1,v_2,v_3,v_4)=(1,x_1,x_2,x_1x_2),
+\]
+where the spin values are $x_0v_i$, kills the Leray terms of
+Lemma~\ref{ofc:fibers} for every proper face.
+\end{lemma}
+
+\begin{proof}
+The four spin weights are permuted by the Weyl group. The
+square of the product of their six pairwise differences,
+divided by the cube of the product of the four weights,
+is unchanged by common scaling and equals $\Delta$.
+The integral Satake calculation above gives the operator.
+Its constant term is
+divisible in the Levi invariant ring by $m-1$, with $m=x_1x_2$
+for the Siegel Levi and $m=x_1$ for the Klingen Levi,
+and either for the Borel. Indeed this is a factor of a
+difference, and $m$ is the monomial of a central cocharacter
+of the Levi, so the quotient remains invariant. Choose a
+narrow ray modulus containing all bad levels and large enough
+at two so that the central cocharacters of its local units
+preserve each $U_{N,2}$ and act trivially on its cohomology.
+Such a modulus exists since representatives of a finite
+basis of continuous cohomology are locally constant on a
+compact domain and factor through finite congruence quotients.
+A sufficiently small unit acts trivially on all those quotients.
+
+For $w=(a)$ with $a$ totally positive and congruent to one
+modulo this modulus, the Levi translation for $m$ acts
+trivially on the Leray terms. In fact its component at $w$
+can use $a_w$ as uniformizer. Removing the rational central
+element attached to $a$ leaves level units elsewhere, acting
+trivially on the fiber cohomology by the choice at two.
+At infinity the remaining positive central translation
+is properly homotopic to the identity along positive powers:
+the inverse translates of a compact set over the closed
+unit time interval have compact union. This works also on
+compactly supported cohomology of the Levi base. Thus
+$\Delta$ acts by zero on the Leray terms of all proper faces.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{ofc:concentration}]
+Choose an embedding of the algebraic closure of the reflex field
+into $\mathbf C$. Invariance and comparison
+\cite[Expos\'e~XVI, Corollary~1.6 and Theorem~4.1]{pfSGA}
+apply to these separated finite type varieties with finite
+constant coefficients in characteristic zero. For compact
+supports apply comparison to extension by zero on a proper
+compactification. The extension by zero agrees after comparison,
+as can be checked on its stalks. These identifications preserve
+the maps in a good Hecke correspondence, since pullback is
+functorial and finite \'etale trace is summation on the sheets.
+Extension from $k$ to its algebraic closure detects vanishing
+by faithful flatness. The proof will use one auxiliary rational
+prime, chosen after the finite level has been fixed.
+By Lemma~\ref{ofc:levels} choose
+a principal sublevel and omit the finitely many additional
+places at which the level changes. At this sublevel use the
+modulus of Lemma~\ref{ofc:annihilator}.
+
+To obtain these conditions simultaneously, take the finite
+extension of $L$ cut out by the joint permutation action
+and the compositum of the conjugates of the narrow ray
+field. Their compositum $P$ is Galois over $\mathbf Q$.
+The image of the commutator subgroup of $G_L$ contains
+$A_5^d$, because this subgroup of the image is perfect,
+and it fixes all the conjugate ray fields because each
+is abelian over $L$. Choose an element of that commutator
+subgroup whose permutation coordinates are all five-cycles.
+Chebotarev for $P/\mathbf Q$ gives an odd good rational
+prime $q$ outside every excluded place with Frobenius
+conjugate to its image. This prime splits in $L$. At
+each $w\mid q$ Frobenius is trivial on the ray field and
+is a five-cycle on the letters: conjugation permutes the
+coordinates and preserves the cycle type. Thus $w$ has
+the required generator by ray class reciprocity. The
+five-letter module is the direct sum of the constant line
+and the sum-zero space, since five is odd. On the latter
+the polynomial is $\Phi_5$, separable in characteristic two.
+The four spin values are therefore distinct, so $\Delta$
+is nonzero. Multiplying them all by a common scalar changes
+neither $\Delta$ nor their ratios.
+
+Localization now kills the Leray terms at every proper
+face. The convergent Leray sequences and the finite face
+filtration give zero localized boundary in all degrees.
+The long exact sequence for the compactification gives
+the asserted comparison. In each of the $d$ factors all
+dual roots, namely the two simple coordinate ratios and
+their product and quotient with their inverses in the
+displayed spin coordinates, are different from one.
+Theorem~\ref{liv:vanishing} applies at this same $q$.
+It kills ordinary cohomology below $3d$ and compact
+cohomology above $3d$, hence both outside $3d$.
+Lemma~\ref{ofc:levels} gives the boundary vanishing and the
+ordinary lower bound at the original level. The comparison
+isomorphism and the dual bound therefore give the assertion
+there too. The choice of the auxiliary prime was made separately at
+the given level; the full set of good operators used to
+define the localization is fixed.
+\end{proof}

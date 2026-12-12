@@ -1,0 +1,157 @@
+\subsection{A five-adic return from nonordinary good reduction}
+
+\begin{proposition}\label{prop:rm-dyadic-five-nonordinary}
+Let $A$ have good nonordinary reduction at five, and suppose
+$5$ splits or ramifies in the real multiplication field $E$.
+The entire compatible plane system is realized by a weight-zero
+cuspidal representation over the original imaginary quadratic
+field $K$ in the following cases.
+\begin{enumerate}
+\item The prime $5$ splits in $K$. This includes
+$K=\mathbf Q(i)$, with arbitrary reduction away from $5$.
+\item $K=\mathbf Q(\sqrt{-2})$ and at least one of the following
+conditions holds:
+\begin{enumerate}
+\item $A$ is potentially toric at two and $-1$ is not a norm
+from $E/\mathbf Q$;
+\item $A$ is potentially good at two, its geometric good
+special fibre has positive $2$-rank, and $(E,-1)$ is a
+division algebra over $\mathbf Q_2$.
+\end{enumerate}
+\end{enumerate}
+There is no restriction on the polarization or on reduction at
+three.
+\end{proposition}
+
+Finite flat inertia restricts the residual characters at five.
+When five is inert in $K=\mathbf Q(\sqrt{-2})$, evaluating a
+putative character on the global unit $-1$ relates the place
+above five to the inertia action at two.
+
+\begin{proof}
+Write $\omega=\bar\epsilon_5$. At a place above five choose a
+coefficient summand with zero \'etale rank, as in the proof of
+Corollary~\ref{cor:rm-three-good-nonordinary}. Let $s$ be the
+semisimplification of the covariant reduction of this summand.
+Its residue field is $\mathbf F_5$. If the
+quadratic completion of $E$ is a field, the entire $5$-rank
+must be zero. For split $E$ the two \'etale ranks add to
+less than two. A local unramified constituent of the selected
+plane is excluded by full faithfulness for finite flat groups
+over the unramified base, exactly as at three
+\cite[Corollary~3.3.6(1)]{Raynaud74}.
+
+If $5$ splits in $K$ and $s$ is reducible over $\overline{\mathbf F}_5$,
+the two characters on the local group of $\mathbf Q_5$ have
+tame inertia of niveau one. Raynaud's digit bound for each
+finite flat constituent allows exponents zero and one
+\cite[Corollary~3.4.4]{Raynaud74}. Their product $\omega$
+forces an unramified constituent, a contradiction.
+
+Now suppose $K=\mathbf Q(\sqrt{-2})$, where five is inert,
+and suppose $s^{\rm ss}=\alpha\oplus\beta$ over
+$\overline{\mathbf F}_5$. At the place above five their inertial
+exponents relative to a fundamental character $\theta_2$ of
+niveau two are in $\{0,1,5,6\}$ by the same digit bound.
+The sum is $6$ modulo $24$ because the determinant is $\omega$.
+The absence of an unramified constituent leaves $\theta_2$ and
+$\theta_2^5$. In particular both global characters take values
+in $\mathbf F_{25}^\times$: coefficient Frobenius squared
+preserves the unordered pair and fixes the two distinct
+inertial labels separately. On the global unit $-1$ the
+local value $\alpha_5(-1)$ is $-1$, since both characters
+are faithful on the residue units of order $24$. There is
+no contribution at the complex infinite place.
+
+For each rational prime $q\ne2,5$ split in $K$, the two local
+contributions $\alpha_w(-1),\alpha_{\sigma w}(-1)$ coincide.
+To verify this, compare at $w$ the plane and its coefficient
+conjugate as in Proposition~\ref{prop:rm-gaussian-three-unit}.
+Conjugating by $\sigma$ groups these two local signs into the
+two coefficient planes; interchanging the constituents has
+no effect since their product is trivial on units. If there
+is only one coefficient prime the signs already agree.
+For two distinct coefficient primes choose a single element
+of a pro-$2$ Sylow of $I_w$ giving the pair of signs for
+$\operatorname{rec}_{K_w}(-1)$. The image of this pair of
+characters need not be a $2$-group, but its Sylow $2$-subgroup
+contains the pair of signs and is the image of a pro-$2$
+Sylow since the character image is abelian. At a potentially
+toric place inertia acts by signs on its rational $E$-lines,
+the same signs at both coefficient primes. At a potentially
+good place the element acts by an automorphism $J$ commuting
+with $E$ on the geometric good fibre. If the two signs differed,
+its action on the full characteristic-zero Tate module would
+have eigenvalues $1,1,-1,-1$, by injectivity of
+reduction on $2$-power roots at five and the determinant.
+Its $+1$ projector would cut out an elliptic curve stable
+under $E$ in the geometric good fibre. This is impossible.
+Indeed the action on that image would be unital and hence
+faithful. The restriction of the polarized Rosati-symmetric
+$E$-action to the invariant elliptic curve is still symmetric
+for the restricted polarization, by functoriality of the dual
+of its inclusion. Symmetric rational endomorphisms of an
+elliptic curve are $\mathbf Q$, since its N\'eron--Severi
+group is generated up to torsion by degree. This proves the
+equality of the two signs.
+
+If $q\ne2,5$ is inert, $8$ divides $q^2-1$, so $-1$ is a
+fourth power of a local unit by Hensel's lemma. A value
+$\alpha_w(-1)=-1$ would force the order of its unit image
+to be divisible by eight. On a pro-$2$ Sylow one could then
+choose an element whose character has order eight. Potential
+toric reduction excludes this on its $E$-rank-one lattices.
+At potential good reduction the special-fibre inertia
+automorphism has a primitive eighth root as eigenvalue on
+one plane. As in Proposition~\ref{prop:rm-dyadic-three-inertia},
+its commutative algebra with $E$ must be $\mathbf Q(\zeta_8)$
+by the degree-four bound. This would give $E=\mathbf Q(\sqrt2)$,
+in which $5$ is inert, contrary to the coefficient hypothesis.
+It follows from global reciprocity on $-1$ that
+$\alpha_2(-1)=-1$.
+
+Over $k=\mathbf Q_2$, the unit $-1$ is not a norm from
+$k'=\mathbf Q_2(\sqrt{-2})$. Such a norm would have to be
+the norm of a unit of $\mathbf Z_2[\sqrt{-2}]$, while
+$x^2+2y^2$ is never $7$ modulo eight. Thus by local transfer,
+as in Proposition~\ref{prop:rm-gaussian-three-unit}, there
+is $h$ in a pro-$2$ Sylow of $I_k$ outside $G_{k'}$ with
+$\alpha(h^2)=-1$. Explicitly, transfer carries
+$\operatorname{rec}_k(-1)$ to $\operatorname{rec}_{k'}(-1)$.
+The pair consisting of the quadratic character of $k'/k$ and
+$\alpha$ composed with transfer takes the value $(-1,-1)$
+on this unit. Its finite abelian image has this pair in its
+Sylow $2$-subgroup, so $h$ can be chosen there as an inertia
+lift. Its transfer is represented by $h^2$.
+The determinant is unramified, hence $\beta(h^2)=-1$ as well.
+Every pro-$2$ subgroup has finite $2$-group image on the full
+$5$-adic lattice, since the kernel of reduction modulo five
+is pro-$5$. Consequently $h^2=-1$ on the characteristic-zero
+plane. If $5$ splits in $E$, then $h$ exchanges the two planes
+and commutes with its square, giving $h^2=-1$ on the other
+plane as well.
+
+For potentially toric reduction the outer element $h$ acts
+on the rational period lattice, an $E$-line, by
+$x\mapsto u\nu(x)$ for $u\in E^\times$ and the nontrivial
+automorphism $\nu$ of $E$. Its square would give
+$N_{E/\mathbf Q}(u)=-1$, contrary to the first local
+hypothesis. In the potentially good case, $h$ induces an
+automorphism of the geometric good fibre with square $-1$
+realizing $\nu$ on $E$. Thus the rational endomorphisms contain
+$(E,-1)$. A division quaternion algebra over $\mathbf Q_2$
+cannot act unitally on a nonzero rational \'etale Tate module
+of dimension at most two. This contradicts the second local
+hypothesis and completes the proof of absolute irreducibility.
+
+Lemma~\ref{lem:rm-good-cyclotomic} gives absolute irreducibility
+on $G_{K(\zeta_5)}$ at this good prime. Apply
+Proposition~\ref{prop:rm-imaginary-small-residue} for the
+$\mathbf F_5$-model. With the embedding of $E$ fixed by this
+choice, Proposition~\ref{prop:rm-frobenius} and semisimplicity
+identify the resulting source at every coefficient prime.
+For the other embedding take its conjugate by the nontrivial
+automorphism of $K/\mathbf Q$: the two planes are exchanged by
+Proposition~\ref{prop:rm-blocks}, as in the last paragraph of
+Corollary~\ref{cor:rm-three-good-nonordinary}.
+\end{proof}

@@ -1,0 +1,303 @@
+\section{The ordered ordinary branch over an arbitrary local field}
+\label{ol:section}
+
+Let $K/\mathbf Q_p$ be finite of degree $n$. The prime $p=2$
+and arbitrary ramification are allowed. Let $E/\mathbf Q_p$ be finite and
+contain the required character values. Write $\epsilon$ for the
+cyclotomic character, with Hodge--Tate weight $-1$. Fix a continuous
+representation $r:G_K\to\operatorname{GSp}_4(E)$, its alternating
+form, its frame and its multiplier $\mu=\epsilon^{-1}$. Suppose
+that it has an ordered isotropic full flag whose graded characters are
+\begin{equation}
+ \alpha_1,\quad\alpha_2,\quad
+ \epsilon^{-1}\alpha_2^{-1},\quad
+ \epsilon^{-1}\alpha_1^{-1},
+ \label{ol:characters}
+\end{equation}
+where $\alpha_1,\alpha_2$ are distinct unramified characters.
+Assume that $r$ is crystalline and pure of Weil weight one.
+At places above two these hypotheses hold for the auxiliary
+surfaces of Proposition~\ref{gd:geometric-seed}. At those places
+the distinction persists after each finite local extension,
+by Lemma~\ref{gd:two-open}.
+
+The deformation functors below are functors on local Artin
+$E$-algebras with residue field $E$. They reduce to $r$ and fix its alternating form and
+the character $\mu=\epsilon^{-1}$ throughout every deformation. A framed deformation
+retains the chosen basis. A flagged deformation also retains a
+lift of the specified flag; it does not merge the two possible
+orders of the ordinary unit-root characters.
+
+\begin{proposition}\label{ol:branch}
+The framed deformation functor without a flag is formally smooth
+of dimension $10+10n$. The flagged framed ordinary functor is
+formally smooth of dimension $10+6n$. Forgetting its flag defines
+a regular closed immersion into the former functor, of codimension
+$4n$. On this formal branch the two ordered full characters are
+uniquely recovered from the representation.
+
+The map from the flagged functor to its two ordered full character
+parameters is formally smooth of relative dimension $8+4n$.
+The map to their restrictions to inertia is formally smooth of
+relative dimension $10+4n$.
+\end{proposition}
+
+A symplectic basis adapted to the flag separates the character
+deformations from the upper triangular extensions. The
+obstruction groups give smoothness with a chosen flag, and the
+equations for the flag identify the kernel after the marking is
+removed.
+
+\begin{proof}
+Choose an adapted symplectic basis with partners in positions
+$(1,4)$ and $(2,3)$. Put
+\[
+ \mathfrak g=\mathfrak{sp}_4(E),\qquad
+ \mathfrak b=\mathfrak g\cap\operatorname{Lie}B,\qquad
+ \mathfrak n=\operatorname{Lie}N.
+\]
+Their dimensions are $10,6,4$. The action is the actual adjoint
+action of $r$, including its extension classes. The root-height
+filtration of $\mathfrak n$ has rank-one quotients with characters
+\begin{equation}
+ \alpha_1/\alpha_2,\quad
+ \alpha_2^2\epsilon,\quad
+ \alpha_1\alpha_2\epsilon,\quad
+ \alpha_1^2\epsilon.
+ \label{ol:positive-roots}
+\end{equation}
+For example, the root vectors $E_{12}-E_{34}$ and $E_{23}$
+have the first and second of these characters. Within a fixed
+root height the torus action gives the stated refinement;
+unipotent conjugation only increases the height. Thus this is a
+filtration of the nonsplit adjoint module. The quotient
+$\mathfrak b/\mathfrak n$ is the trivial two-dimensional module.
+
+Local Tate duality and the local Euler characteristic formula give,
+for any finite-dimensional continuous representation $M$,
+\begin{equation}
+ H^2(G_K,M)=H^0(G_K,M^\vee(1))^\vee,
+ \qquad h^0(M)-h^1(M)+h^2(M)=-n\dim_E M.
+ \label{ol:local-duality}
+\end{equation}
+The finite-module statements are \cite[Chapter~I, Theorem~2.1,
+Corollary~2.3 and Theorem~2.8]{MilneADT}. A stable lattice and its finite quotients give
+these identities: their cohomology groups are finite, so inverse
+limits have vanishing first derived limit; inverting $p$ then
+gives the displayed finite-dimensional identities. This checks the
+hypotheses also at $p=2$.
+
+No character in \eqref{ol:positive-roots} is $\epsilon$.
+The first is unramified whereas $\epsilon(I_K)$ is infinite.
+For the last three an equality would respectively say
+$\alpha_2^2=1$, $\alpha_1\alpha_2=1$ or $\alpha_1^2=1$.
+At geometric Frobenius their complex absolute values are $q_K$,
+because both unit roots have Weil weight one. This rules out
+all three equalities. The trivial quotients also have zero
+$H^2$ by \eqref{ol:local-duality}. Applying the long exact
+sequence along the filtration proves
+\begin{equation}
+ H^2(G_K,\mathfrak n)=H^2(G_K,\mathfrak b)=0.
+ \label{ol:borel-unobstructed}
+\end{equation}
+
+The trace pairing on $\mathfrak g$ is nondegenerate over $E$,
+also when $p=2$, since $E$ has characteristic zero.
+The crystalline Weil module of $\mathfrak g$ is a submodule of
+the endomorphisms of the pure Weil module of $r$.
+Its Frobenius eigenvalues have complex absolute value one.
+After the cyclotomic twist those absolute values are $q_K^{-1}$.
+A $G_K$-invariant vector in $\mathfrak g(1)$ would give a
+Frobenius-fixed vector in its crystalline module, which is
+impossible. Local duality therefore gives
+\begin{equation}
+ H^2(G_K,\mathfrak g)=0.
+ \label{ol:ambient-unobstructed}
+\end{equation}
+
+Here is the deformation calculation with frames included.
+A first-order lift into a smooth matrix group with Lie algebra
+$\mathfrak h$ is written
+$r_t(g)=(1+t c(g))r(g)$, with $t^2=0$.
+The representation equation says $dc=0$. Its framed tangent
+space is therefore $Z^1(G_K,\mathfrak h)$.
+For a small extension with kernel $I$, the multiplication defect
+of arbitrary lifted matrices is a continuous two-cocycle in
+$\mathfrak h\otimes_E I$. Associativity gives the cocycle
+identity; changing lifts adds a coboundary. Thus its obstruction
+lies in $H^2(G_K,\mathfrak h)\otimes_E I$.
+The smoothness of the group allows the initial matrix lifts;
+after the obstruction vanishes the corrected matrices are a
+representation. In particular vanishing $H^2$ proves formal
+smoothness, rather than only a tangent dimension equality.
+
+The opposite big cell in the isotropic flag variety has dimension
+four. A nearby flag has a unique representative $u^-F_\bullet$
+there. Conjugation by $u^-$ identifies its flagged deformation
+with a Borel-valued deformation and four independent flag
+coordinates. By \eqref{ol:local-duality},
+\[
+ \dim Z^1(G_K,\mathfrak b)
+ =h^1(\mathfrak b)+6-h^0(\mathfrak b)=6+6n.
+\]
+Equations \eqref{ol:borel-unobstructed} and
+\eqref{ol:ambient-unobstructed} therefore give the two complete
+local rings
+\begin{equation}
+ E[[X_1,\ldots,X_{10+6n}]],\qquad
+ E[[Y_1,\ldots,Y_{10+10n}]],
+ \label{ol:dimensions}
+\end{equation}
+for the flagged and unrestricted framed functors, respectively.
+These are precisely the completions of the generic fibers of
+the corresponding integral framed deformation spaces.
+For the unrestricted space this is the comparison of
+\cite[Lemma~2.3.3, Section~2.3.4 and Proposition~2.3.5]{Kisin09};
+the fixed alternating form and
+multiplier are closed matrix equations. Adding a flag is represented
+by a closed incidence subscheme of the relative proper flag variety,
+so its completed incidence functor is the one calculated here.
+
+Local class field theory makes the two full character parameters
+formally smooth of dimension $2n+2$. The maximal pro-$p$ abelian
+quotient is a finite group times $\mathbf Z_p^{n+1}$, and the
+finite character choices are \'etale after inverting $p$.
+The inertia parameters have dimension $2n$; a uniformizer gives
+the two extra unramified parameters. If the diagonal characters
+are prescribed in a small extension, the remaining multiplication
+defect is valued in $\mathfrak n\otimes_E I$.
+Its $H^2$ vanishes. Thus the full-character map is smooth.
+Its relative dimension is $(10+6n)-(2n+2)=8+4n$.
+Composing with restriction to inertia adds two to that dimension.
+
+It remains to prove the closed immersion assertion. Choose a
+lift $\phi$ of geometric Frobenius and put
+$a_i=\alpha_i(\phi)$. For $h\in I_K$, the four eigenvalues
+of $r(\phi h)$ are
+\[
+ a_1,\quad a_2,\quad
+ \epsilon(\phi h)^{-1}a_2^{-1},\quad
+ \epsilon(\phi h)^{-1}a_1^{-1}.
+\]
+The first pair and last pair are distinct. A cross equality
+excludes one of finitely many values of $\epsilon(\phi h)$.
+Since its possible values form an infinite coset, choose $h$
+so that all four eigenvalues are distinct, and set $g_0=\phi h$.
+
+Over the unrestricted complete local ring, Hensel's lemma lifts
+these four ordered roots uniquely to roots $b_i$ of the
+characteristic polynomial of $r^{\rm univ}(g_0)$.
+Their pairwise differences are units. The operators
+\[
+ e_i=\prod_{j\ne i}
+ \frac{r^{\rm univ}(g_0)-b_j}{b_i-b_j}
+\]
+are orthogonal idempotents with free rank-one images.
+The similitude identity pairs $b_i$ with $\mu(g_0)/b_i$.
+At the closed point the pairs are $(1,4)$ and $(2,3)$;
+uniqueness of Hensel lifts preserves these partners.
+For nonpartners $b_i b_j-\mu(g_0)$ is a unit, so their
+pairing is zero. Consequently the sums of the first $i$
+eigenlines form an isotropic full flag.
+
+Require this flag to be stable under every $r^{\rm univ}(g)$.
+Writing $E_i=\sum_{j\le i}e_j$, the equations are
+\[
+ (1-E_i)r^{\rm univ}(g)E_i=0
+ \quad (g\in G_K, 1\le i\le3).
+\]
+They generate an ideal in the Noetherian complete local ring,
+and hence finitely many suffice. On this closed locus each
+successive line gives its unique continuous character.
+Conversely, any stable ordered flag lifting the original one
+has the prescribed spectral sums for the operator $r(g_0)$,
+so is this flag. This proves that the closed functor is exactly
+the flagged functor, including on nonreduced Artin rings.
+
+The resulting surjection between the two power series rings
+in \eqref{ol:dimensions} has regular kernel of length $4n$.
+For completeness, lift a regular system of parameters of the target
+to the source. Complete it by $4n$ elements of the kernel
+to a basis of the source cotangent space. Those elements,
+together with the lifts, are a system of formal coordinates:
+the inverse-function theorem for formal power series follows
+by successively solving each homogeneous degree.
+Quotienting by the $4n$ kernel coordinates gives a power series
+ring of the target dimension, mapping isomorphically to the
+target by the same degree-by-degree argument. This identifies
+the kernel and proves regularity.
+\end{proof}
+
+\subsection{The integral ordered image}
+
+Choose a stable self-dual lattice with a symplectic frame,
+its residual representation $\bar r$, and the residual ordered
+characters. Such a lattice exists here. In an adapted symplectic
+basis the representation is upper triangular; its diagonal
+characters have unit values and its matrix entries are bounded.
+Conjugate by
+$\operatorname{diag}(\varpi^{2N},\varpi^N,
+\varpi^{-N},\varpi^{-2N})$ for sufficiently large $N$.
+Every positive-root entry acquires a positive multiple of $N$
+in its valuation, so all entries become integral.
+This conjugating matrix is symplectic; pulling back the standard
+lattice gives the required stable self-dual lattice.
+For a principally polarized surface its original self-dual
+Tate lattice can be retained. Let
+$R^{\square,\mathrm{rep}}$ be the fixed-multiplier framed
+lifting ring and let $\widetilde\Lambda$ carry the two universal
+full characters. In the product of
+$\operatorname{Spec}(R^{\square,\mathrm{rep}}
+\widehat\otimes\widetilde\Lambda)$ with the isotropic full-flag
+variety impose stability and the four specified graded actions.
+These are closed matrix equations. The projection is projective;
+define the ordered ordinary ring by its scheme-theoretic image.
+This is the construction of \cite[Section~6.2]{BCGP25}, with
+$G_K$ in place of the $G_{\mathbf Q_p}$ occurring there.
+Representability follows from the same incidence construction;
+Proposition~\ref{ol:branch} supplies the required general-$K$
+local calculation.
+
+On the open locus where the four full characters are pairwise
+distinct, the projection forgetting the flag and retaining the
+ordered characters is a closed immersion. Write $\chi_1,\ldots,\chi_4$
+for the four characters in \eqref{ol:characters} with the universal
+parameters in place of $\alpha_1,\alpha_2$. At a point of this
+locus choose, for each $i<j$, an element $g_{ij}\in G_K$ at
+which the two residual values differ. Restrict to the open
+neighbourhood on which all six differences
+\[
+ \chi_i(g_{ij})-\chi_j(g_{ij})
+\]
+are units. This argument allows the six elements to differ and
+works also in residue characteristic two.
+
+After arbitrary base change to a test scheme over this neighbourhood,
+let $F_\bullet$ and $F'_\bullet$ be two flags for the same
+representation and ordered characters on the rank-four bundle $V$.
+For $i<j$ every equivariant map
+$F_i/F_{i-1}\to F'_j/F'_{j-1}$ is zero, since equivariance
+at $g_{ij}$ kills the map by a unit. Suppose inductively that
+$F_{i-1}=F'_{i-1}$, starting with the zero subbundle.
+The map $F_i/F_{i-1}\to V/F'_i$ first has zero composite
+with the last graded quotient, hence factors through the
+preceding step of the quotient filtration. Repeating down to
+the quotient of index $i+1$ shows that the map is zero.
+Thus $F_i\subseteq F'_i$. Interchanging the two flags gives
+equality, and induction recovers the entire flag. This proves
+the monomorphism assertion on all test schemes, including
+nonreduced ones. The projection is projective, hence proper,
+so \cite[Tag~04XV]{OLStacks} gives the closed immersion.
+The ideal of the scheme-theoretic image is the kernel of the
+map from the structure sheaf to the direct image of the
+structure sheaf of the incidence scheme. Restriction to an
+open commutes with this kernel and direct image, so on the
+specified locus the ordered ordinary scheme is the incidence
+scheme itself.
+
+The two full characters must be retained in this statement.
+If only their restrictions to inertia are kept, two distinct
+unramified characters have the same inertial label. The two
+possible orders can then give different branches over one
+representation point. Proposition~\ref{ol:branch} concerns the
+completion at the specified full ordered point throughout.

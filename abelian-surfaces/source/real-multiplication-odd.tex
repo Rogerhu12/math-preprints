@@ -1,0 +1,905 @@
+\section{Real multiplication with a ramified odd prime}
+\label{sec:rm-odd}
+
+Let $A/\mathbf Q$ be an abelian surface whose geometric endomorphism
+algebra is a real quadratic field $M$. Suppose that the action of
+$G_{\mathbf Q}$ on $M$ is nontrivial, with kernel $G_K$.
+Here $G_L=\operatorname{Gal}(\overline{\mathbf Q}/L)$, also for
+infinite algebraic extensions $L$. The field $K$ is quadratic.
+An endomorphism fixed as a rational endomorphism is fixed as an
+integral endomorphism whenever it belongs to the integral endomorphism
+ring, since that ring embeds in $M$. Thus $K$ is the smallest field
+of definition of all endomorphisms. The letters $M$ and $K$ refer
+respectively to coefficients and to the base of a Galois representation.
+
+\subsection{The two planes and their Frobenius polynomials}
+
+Put $V_\ell=T_\ell(A)\otimes_{\mathbf Z_\ell}
+\overline{\mathbf Q}_\ell$, using the covariant Tate module.
+Write $\chi_\ell$ for the cyclotomic character and $c$ for the
+nonidentity automorphism of $K/\mathbf Q$.
+For each embedding $\tau:M\hookrightarrow\overline{\mathbf Q}_\ell$
+write $V_\tau$ for the corresponding eigenspace in $V_\ell$ and
+$\tau'$ for the other embedding.
+
+\begin{proposition}\label{prop:odd-rm-planes}
+Both $V_\tau$ and $V_{\tau'}$ have dimension two. For every finite
+extension $L/K$ they are nonisomorphic irreducible $G_L$-modules.
+Each has determinant $\chi_\ell|_{G_K}$. There is an isomorphism
+\[
+ V_\ell\simeq\operatorname{Ind}_{G_K}^{G_{\mathbf Q}}V_\tau ,
+ \qquad V_{\tau'}\simeq V_\tau^c .
+\]
+Dually, the same induction formula holds for $H^1_{\mathrm{et}}$
+with summand $V_\tau^\vee$ and determinant $\chi_\ell^{-1}$.
+\end{proposition}
+
+The rational homology is free of rank two over the real
+multiplication field, and positivity forces the Rosati involution
+to fix that field. Its two eigenspaces are therefore symplectic
+planes. Faltings's endomorphism theorem separates them after
+finite restriction, and the nontrivial coset of the endomorphism
+field interchanges them.
+
+\begin{proof}
+Via complex uniformization, $A(\mathbf C)=\mathbf C^2/\Lambda$ and
+$A[\ell^n](\mathbf C)=\ell^{-n}\Lambda/\Lambda$.
+Thus the underlying $M$-module of $V_\ell$ comes by scalar extension
+from $\Lambda\otimes\mathbf Q$, a four-dimensional rational space and
+therefore a two-dimensional $M$-space. Splitting $M$ over
+$\overline{\mathbf Q}_\ell$ gives the asserted dimensions.
+
+Choose any polarization defined over $\mathbf Q$. Its Rosati
+involution on $M$ is the identity. Indeed, if it were conjugation,
+$u=\sqrt{d}$ for $M=\mathbf Q(\sqrt d)$, $d>0$, would give
+$uu^\dagger=-d$. This has negative trace on rational homology,
+contrary to positivity for this polarization (Milne,
+\emph{Abelian Varieties}, course notes, I, Theorem~14.3).
+The Weil pairing of the polarization gives a nondegenerate alternating
+form on $V_\ell$ with multiplier $\chi_\ell$; passage to rational
+coefficients absorbs its finite kernel. Every $m\in M$ is self-adjoint.
+For vectors in different eigenspaces, moving $m$ across the pairing
+therefore proves orthogonality by taking $m$ with $\tau(m)\ne\tau'(m)$.
+Each plane inherits a nondegenerate alternating form. Its multiplier
+is the determinant in dimension two.
+
+Over every indicated number field $L$ all the geometric endomorphisms
+are defined. Faltings, \emph{Endlichkeitss\"atze f\"ur abelsche
+Variet\"aten \"uber Zahlk\"orpern}, \S5, S\"atze~3 and~4, gives
+semisimplicity and commutant $M\otimes_{\mathbf Q}\mathbf Q_\ell$
+on the rational Tate module. These statements extend to
+$\overline{\mathbf Q}_\ell$: the algebra spanned by the image in
+endomorphisms is finite dimensional and semisimple by its faithful
+semisimple action, hence separable in characteristic zero. The
+commutant is the kernel of the commutators with a finite basis of
+this algebra and commutes with scalar extension. The resulting
+commutant is exactly the two scalar summands. A further irreducible
+summand in either plane would supply another projection; an isomorphism
+between the planes would supply an off-diagonal endomorphism.
+
+For $g\in G_{\mathbf Q}\setminus G_K$, conjugation by $g$ interchanges
+the two idempotents of $M\otimes\overline{\mathbf Q}_\ell$.
+The map from the induced representation given by $x\otimes v\mapsto xv$
+sends its two coset summands onto the two planes, is equivariant,
+and is an isomorphism. Conjugation by a lift of $c$ gives the second
+isomorphism. Dualizing interchanges the dual of a finite direct sum
+and the sum of the duals, with the same coset permutation action.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-compatibility}
+For each good place $v$ of $A_K$ there is a single element $a_v\in M$
+such that the characteristic polynomial of arithmetic Frobenius on
+$V_\tau$, for every $\ell$ different from the residue characteristic,
+is $X^2-\tau(a_v)X+q_v$, where $q_v$ is the residue cardinality.
+In particular $a_{cv}$ is the nontrivial conjugate of $a_v$ in $M$.
+\end{proposition}
+
+\begin{proof}
+Write $M=\mathbf Q(u)$ with $u^2=d>0$ and $u\notin\mathbf Q$.
+On the good special fibre let $F$ be its $q_v$-power Frobenius
+endomorphism and let $u$ also denote its specialization as a rational
+endomorphism. To specialize, clear an integer denominator and use
+the N\'eron mapping property of the abelian scheme at $v$.
+The endomorphisms commute because $u$ is defined over the residue
+field. For $\alpha=F$ and $uF$, let $t_\alpha$ denote the rational
+trace of this endomorphism on a prime-to-residue-characteristic
+rational Tate module. Milne, \emph{Abelian Varieties}, course notes,
+I, Proposition~10.20, gives this rational number independently of
+the coefficient prime, first for an integral endomorphism and then by
+division by a common denominator. Specialization identifies
+prime-to-residue-characteristic torsion equivariantly: the corresponding
+finite group schemes are finite \'etale over the local ring, and over
+its strict henselization their sections identify with the geometric
+special-fibre points. Arithmetic Frobenius acts there by $F$.
+If $t,t'$ are its traces on the two planes, then
+\[
+ t+t'=t_F,\qquad \tau(u)(t-t')=t_{uF}.
+\]
+Consequently $t=\tau(a_v)$ with $a_v=(t_F+t_{uF}/u)/2$.
+The determinant follows from Proposition~\ref{prop:odd-rm-planes}.
+Conjugacy of the two representations under $c$ identifies the trace
+at $cv$ on the first plane with that at $v$ on the second, proving
+the last assertion.
+\end{proof}
+
+This identifies the precise global input needed for induction. Suppose
+a fixed cuspidal representation $\Pi$ of $\mathrm{GL}_2(\mathbf A_K)$
+has a semisimple algebraic compatible system in the cohomological
+normalization. Fix embeddings of its coefficient field and $M$ in
+$\overline{\mathbf Q}$. Suppose one coefficient realization of $\Pi$
+is $V_\tau^\vee$ with these embeddings. At good $v$, the traces of
+arithmetic Frobenius are then the images of $a_v/q_v$ and the
+determinants are the images of $1/q_v$. Equality after an embedding of
+$\overline{\mathbf Q}$ into one coefficient completion gives equality
+of the algebraic numbers themselves at all places of comparison.
+At each other coefficient prime the characteristic polynomials therefore
+agree away from a finite set. In every finite Galois quotient of
+$G_K$, every conjugacy class occurs outside this finite set by
+Neukirch, \emph{Algebraic Number Theory}, VII, Theorem~13.4.
+Continuity of the class functions extends equality of traces to $G_K$. To see the semisimple comparison,
+form the finite-dimensional algebra spanned by the image on the
+direct sum of the two semisimple modules. It acts faithfully and
+semisimply, and splits as a product of matrix algebras over the
+algebraically closed coefficient field. Evaluation of the common trace
+on a rank-one idempotent of each simple factor gives equal
+multiplicities. Thus every realization of $\Pi$ gives the labelled
+plane. Conjugation of places gives the other plane from $\Pi^c$,
+and Proposition~\ref{prop:odd-rm-planes} gives the rational-field
+system by induction.
+
+\subsection{Semistable reduction and the radical extension}
+
+If $A$ has semistable reduction over a local field where $M$ is
+defined, let $T$ be the torus in the identity component of its
+geometric N\'eron special fibre. Each endomorphism extends to the
+N\'eron model and preserves $T$: its composite from $T$ to the
+abelian quotient is zero. Indeed, after splitting the torus it
+suffices to consider a homomorphism from $\mathbf G_m$. This extends
+to $\mathbf P^1$ by properness, and every map from $\mathbf P^1$
+to an abelian variety is constant by the Jacobian universal property
+and $\operatorname{Jac}(\mathbf P^1)=0$. The action on the rational
+character group of $T$ gives a unital homomorphism from the opposite
+of $M$ when $T\ne 0$. A unital homomorphism out of a field is injective,
+so the toric rank is a multiple of $[M:\mathbf Q]=2$. Since
+$\dim A=2$, the rank is zero or two.
+
+Set
+\[
+ P=\mathbf Q\bigl(\mu_{2^\infty},2^{1/2^n}:n\ge1\bigr).
+\]
+At an odd prime each polynomial $X^{2^n}-2$ and $X^{2^n}-1$ has
+unit discriminant. Their splitting fields are unramified there, since
+over the strict henselization all the simple roots of the reductions
+lift. Thus a quadratic $K$ ramified at an odd prime has $K\cap P=\mathbf Q$.
+Conversely, for squarefree $b\ne1$, the discriminant of
+$\mathbf Q(\sqrt b)$ is $b$ if $b\equiv1\pmod4$ and $4b$ otherwise.
+Only $b=-1,2,-2$ give a quadratic field unramified outside two.
+All three occur in $\mathbf Q(\zeta_8)\subset P$, since it contains
+$i=\zeta_8^2$ and $\sqrt2=\zeta_8+\zeta_8^{-1}$.
+
+\begin{proposition}\label{prop:odd-rm-radical}
+Assume $K$ is ramified at an odd prime. Over
+$k=\overline{\mathbf Q}_2$ the Zariski closure of $G_P$ on $V_2$
+has exactly two components. Its identity component is
+\[
+ H=\mathrm{SL}(V_\tau)\times\mathrm{SL}(V_{\tau'}).
+\]
+The other component interchanges the two planes. The $k$-span of
+the image is $\operatorname{End}_k(V_2)$.
+\end{proposition}
+
+The two geometric planes give surjective projections of the
+connected derived Lie algebra onto two copies of
+\(\mathfrak{sl}_2\). A diagonal graph would intertwine the planes
+after finite restriction, contradicting their inequivalence. The
+second derived subgroup therefore retains both factors after the
+metabelian radical field is adjoined.
+
+\begin{proof}
+Take a finite extension $L/K$ cutting out the component group of
+the Zariski closure of $G_K$; the components are open in the image
+for the 2-adic topology since there are finitely many and each is
+closed. Write $J$ for the connected closure of $G_L$ and
+$\mathfrak j$ for its Lie algebra. The two actions of $J$ are
+irreducible and nonisomorphic by Proposition~\ref{prop:odd-rm-planes}.
+The projection of $\mathfrak j$ to the projective Lie algebra on each
+plane is all of $\mathfrak{sl}_2(k)$ (identify projective matrices
+with their traceless parts). Here is the elementary reason. Every
+proper subalgebra of $\mathfrak{sl}_2$ preserves a line in the
+two-dimensional standard module. For an abelian subalgebra use a
+common eigenvector. For a nonabelian proper subalgebra the dimension
+is two and its derived algebra is a line generated by some $n$.
+There is $x$ with $[x,n]=n$ after scaling, so
+$\operatorname{tr}(n^2)=\operatorname{tr}([x,n]n)=0$.
+Thus $n$ is nilpotent and its kernel is a line stable under the
+subalgebra. A line stable under $\mathfrak j$ is stable under $J$,
+as its stabilizer in $J$ has full Lie algebra and in characteristic
+zero hence full dimension, while $J$ is connected.
+
+The image in $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ is either the
+product or the graph of an isomorphism. Indeed, the kernel of projection
+to the first factor maps to an ideal in the second, hence to zero
+or the entire simple algebra. In the former case the image is a
+graph, in the latter it contains both factors. Every automorphism of
+$\mathfrak{sl}_2$ is inner: the image of $h=\operatorname{diag}(1,-1)$
+has adjoint eigenvalues $0,2,-2$ and so is conjugate to $h$.
+After this conjugation the two standard root vectors are carried
+to scalar multiples with product of the two scalars equal to one;
+a diagonal change of basis realizes those scalars. In the graph case,
+the two projective Lie actions would coincide after a change of
+basis. Their scalar parts coincide as well, by equality of the two
+determinants on $G_L$. The change of basis would then intertwine
+the actions of $J$, since its stabilizer in the space of linear
+maps has full Lie algebra. This contradicts nonisomorphism.
+
+It follows that the commutator Lie algebra contains both traceless
+factors, since the projective image is the product, the product is
+perfect and every matrix commutator has trace zero in each block.
+Consequently $H\subset J$: the Lie algebra of $J\cap H$ is all of
+$\operatorname{Lie}H$ and $H$ is connected. The Galois group of $P$
+over $\mathbf Q(\mu_{2^\infty})$ embeds in the inverse limit of the
+cyclic groups $\mu_{2^n}$ by its action on compatible roots of two.
+The cyclotomic quotient is also abelian. Hence the second derived
+subgroup of $G_L$ fixes $P$. The closure of the image of the first
+derived subgroup contains all commutators of $J$, by density applied
+to the commutator morphism on $J\times J$. In particular it contains
+$H$: in each $\mathrm{SL}_2$ every upper or lower elementary unipotent
+matrix is a commutator with a suitable diagonal matrix, and such
+unipotents generate $\mathrm{SL}_2$ by row reduction. Applying the
+same density argument again shows that the closure of the image of
+the second derived subgroup also contains $H$.
+
+Elements of $G_{KP}$ preserve each plane and have determinant one on
+each because $P$ contains all $2$-power roots of unity. Thus their
+closure is exactly $H$. Since $K\cap P=\mathbf Q$, there is an
+element $s$ of $G_P$ inducing the involution of $K$. The other
+coset has closure $\rho(s)H$ and interchanges the planes.
+Finally $H$ spans the block diagonal algebra: subtracting
+$(U,I)$ and $(I,I)$ for elementary unipotents $U$ supplies both
+off-diagonal units in the first block; their products supply both
+diagonal units. Products belong to the span because it is the span
+of a group. The second block follows by taking $(I,U)$. Multiplication
+by the invertible block-interchanging matrix $\rho(s)$ supplies the
+whole off-diagonal space. A linear subspace is Zariski closed, so the
+span of the actual image already contains these matrices.
+\end{proof}
+
+\subsection{Extracting the quadratic source from a cuspidal transfer}
+
+\begin{proposition}\label{prop:odd-rm-cuspidal-transfer}
+Let $K$ be either real or imaginary quadratic in the notation above.
+Suppose $P$ is a unitary cuspidal representation of
+$\mathrm{GL}_4(\mathbf A_{\mathbf Q})$ with real Weil parameter
+$D_2\oplus D_2$, where
+$D_2=\operatorname{Ind}_{W_{\mathbf C}}^{W_{\mathbf R}}
+(z\mapsto z/|z|)$. Suppose that, at almost all rational primes
+$p$, multiplication by $p^{1/2}$ takes the unramified roots of
+$P_p$ to the eigenvalues of geometric Frobenius on $H^1(A)$.
+Then $P$ is the automorphic induction of a parallel-weight-two
+cuspidal representation $\sigma$ of $\mathrm{GL}_2(\mathbf A_K)$.
+After matching the coefficient embeddings at one prime, the Galois
+representations of $\sigma$ give the same labelled cohomological
+plane at all primes. The other plane is attached to $\sigma^c$.
+\end{proposition}
+
+The quadratic self-twist gives automorphic induction from the
+endomorphism field. At a complex place the possible infinity
+types are distinguished by the central character, whose Galois
+avatar is constrained by the independent special linear actions
+on the two geometric planes. This fixes the regular weight-two
+parameter and identifies the same source at the other coefficient
+primes.
+
+\begin{proof}
+Let $\eta$ be the quadratic character of $K/\mathbf Q$. The
+induced representation of Proposition~\ref{prop:odd-rm-planes}
+and its dual are invariant under twisting by $\eta$. Thus the
+unramified parameters of $P$ and $P\otimes\eta$ coincide almost
+everywhere. Strong multiplicity one gives $P\simeq P\otimes\eta$.
+Arthur and Clozel, \emph{Simple Algebras, Base Change, and the
+Advanced Theory of the Trace Formula}, Chapter~3, Theorem~4.2(b),(e)
+and \S6, give a unitary cuspidal $\sigma$ on
+$\mathrm{GL}_2(\mathbf A_K)$, distinct from $\sigma^c$, with
+\[
+ P=\operatorname{AI}_{K/\mathbf Q}\sigma,\qquad
+ \operatorname{BC}_{K/\mathbf Q}P=\sigma\boxplus\sigma^c.
+\]
+At a real place of $K$ the two irreducible summands of the
+base-changed parameter are $D_2$ and $D_2$. Thus each real
+parameter of $\sigma$ is $D_2$.
+
+Suppose $K$ is imaginary. At the complex place the base-changed
+parameter contains two copies each of $\xi(z)=z/|z|$ and
+$\xi^{-1}$. The central character $\omega$ of $\sigma$ therefore
+has complex type $1$, $z/\bar z$ or $\bar z/z$. In particular it
+is an algebraic Hecke character. By global class field theory it has
+a $2$-adic character $\omega_2$ taking geometric Frobenius to its
+unramified value, after a fixed coefficient embedding. Indeed on finite
+ideles multiply the smooth finite part by the algebraic monomial at
+two compensating the infinite component on $K^\times$. This descends
+to the idele class group, is continuous there and, being trivial at
+the connected archimedean component, factors through the profinite
+class group. The opposite reciprocity convention inverts both
+values in this construction.
+
+Write $W=H^1_{\mathrm{et}}(A_{\overline{\mathbf Q}},
+\overline{\mathbf Q}_2)$ and $\mu=\chi_2^{-1}|_{G_K}$.
+At every sufficiently good place $v$ of $K$, base change and the
+assumed normalization give $\omega_2(\mathrm{Frob}_v)\mu(\mathrm{Frob}_v)$
+as an eigenvalue on $\bigwedge^2 W$. Indeed the two roots of
+$\sigma_v$ each acquire the factor $q_v^{1/2}$ and
+$\mu(\mathrm{Frob}_v)=q_v$. This eigenvalue condition is a
+polynomial equation in the joint representation $(W,\mu,\omega_2)$.
+By Chebotarev it holds on its full Zariski closure over $G_K$.
+
+The commutator argument in the proof of
+Proposition~\ref{prop:odd-rm-radical}, up to the introduction of
+the radical extension, shows that this joint closure contains
+$\mathrm{SL}_2\times\mathrm{SL}_2$ acting independently on the
+two planes, with both characters trivial. This conclusion used only
+the two equal determinants and absolute nonisomorphism on every finite
+extension. On the coset of a fixed $g\in G_K$ in the joint closure
+multiply by this product group. Each plane now ranges over all
+matrices with its given determinant $\mu(g)=t$ and the value
+$\omega_2(g)$ is fixed. In particular the four
+eigenvalues can be $x,t/x,y,t/y$ for arbitrary nonzero $x,y$.
+Two of their six pairwise products are $t$ and the other four
+are nonconstant characters of the two-dimensional torus times
+constants. If $\omega_2(g)\ne1$, the four remaining equalities
+with $t\omega_2(g)$ each define a proper closed subset. Their
+union cannot cover this torus. Hence $\omega_2(g)=1$ for every $g$.
+
+On sufficiently small units above two the local smooth parts are
+trivial. The algebraic monomial defining the avatar must therefore
+also be constant on those units. Differentiating at the identity
+shows both exponents vanish. In the nonsplit case the two embeddings
+are linearly independent as functions on $K\otimes\mathbf Q_2$
+(evaluate on $1$ and on any quadratic generator); in the split case
+the two local units vary independently. Hence the complex parameter
+of $\sigma$ consists of $\xi$ and $\xi^{-1}$.
+
+In both signatures the infinitesimal character at each embedding
+is $\{1/2,-1/2\}$. This is the regular algebraic parallel weight
+two for $\mathrm{GL}_2$ in the unitary normalization. The Galois
+existence theorem of Harris--Lan--Taylor--Thorne and Scholze, with
+the good-place normalization of Varma, \emph{Local-global
+compatibility for regular algebraic cuspidal automorphic
+representations when $\ell\ne p$}, \S1, equation~(1.1), applies
+over the totally real or imaginary CM field $K$. Its local
+reciprocity uses $\sigma_v|\det|^{-1/2}$, giving the two
+geometric Frobenius eigenvalues in the assumed weight-one
+normalization. At one coefficient prime the direct sum of the
+semisimple representations of $\sigma$ and $\sigma^c$ therefore
+has the same good Frobenius polynomials as $W|_{G_K}$ with the
+corresponding coefficients. Chebotarev and semisimplicity identify
+the direct sum. Since the latter contains precisely two
+nonisomorphic irreducible planes, each two-dimensional term is one
+of those planes. Fix that coefficient matching. The labelled trace
+comparison following Proposition~\ref{prop:odd-rm-compatibility}
+now identifies the same source at all remaining coefficient primes.
+\end{proof}
+
+\subsection{Uniform integral tests for the two components}
+
+Write $\Gamma$ for the image of $G_P$ on the integral Tate module
+$T=T_2(A)$, and $C_T$ for the compact group of integral
+automorphisms of $T$ preserving the rational polarization up to a
+unit. Compactness follows since it is closed in
+$\mathrm{GL}(T)$. In a fixed integral basis let $D(x)$ be the
+discriminant of the characteristic polynomial of $x$ and let
+$L(x_1,\ldots,x_{16})$ denote the determinant of their matrix
+coordinates. Normalize $v(2)=1$.
+
+\begin{lemma}\label{lem:odd-rm-translates}
+For $K$ as in Proposition~\ref{prop:odd-rm-radical} there exist
+a sixteen-element subset $B\subset\Gamma$, a finite subset
+$C\subset\Gamma$, and an integer $d\ge 1$ with the following
+properties. The elements of $B$ form a matrix basis with
+$v(L(B))\le d$. For every $a\in C$, $b,b'\in B$,
+both $v(D(ab))$ and $v(D(abb'))$ are at most $d$.
+For every $z,z'\in C_T$ and $b\in B$ there is a sixteen-element
+subset $C_0\subset C$ with $v(L(C_0))\le d$ such that
+\[
+  v\bigl(D(azbz^{-1})\bigr)\le d,\qquad
+  v\bigl(D(az'b(z')^{-1})\bigr)\le d\qquad(a\in C_0).
+\]
+\end{lemma}
+
+For each fixed symplectic multiplier matrix, varying the
+independent special linear factors on the two planes makes the
+translated regularity condition a nonempty open condition. Their
+finite intersection therefore contains an actual Galois word by
+density. Taking a maximum over the chosen matrix basis bounds all
+the required valuations.
+
+\begin{proof}
+Over $k=\overline{\mathbf Q}_2$ use symplectic bases of the two
+planes. First fix an arbitrary symplectic matrix
+$Z=\bigl(\begin{smallmatrix}P&Q\\ R&S\end{smallmatrix}\bigr)$
+in these bases. For $U,W\in\mathrm{SL}_2(k)$ the characteristic
+polynomial of $\operatorname{diag}(U,W)Z$ is
+$X^4-tX^3+jX^2-tX+1$, with
+\begin{align*}
+ t&=\operatorname{tr}(UP)+\operatorname{tr}(WS),\\
+ j&=\det P+\det S+\operatorname{tr}(UP)\operatorname{tr}(WS)
+             -\operatorname{tr}(UQWR).
+\end{align*}
+The palindromic coefficients follow by symplectic duality. The
+coefficient $j$ follows by taking half the difference between the
+squared trace and the trace of the square.
+Dividing by $X^2$ and using $X+X^{-1}$ shows that repeated roots occur
+precisely when one of
+\[
+              j+2-2t,\qquad j+2+2t,\qquad t^2-4(j-2)
+\]
+vanishes. If either of the first two were identically zero, averaging
+with respect to the two independent sign changes $U\mapsto-U$,
+$W\mapsto-W$ in their four parity characters would show both
+$\operatorname{tr}(UP)\equiv0$ and $\operatorname{tr}(WS)\equiv0$.
+The matrices of $\mathrm{SL}_2$ span $M_2$: upper and lower elementary
+unipotents give the off-diagonal units by subtraction, and multiplication
+gives the diagonal units. The trace pairing is nondegenerate, so
+$P=S=0$. The constant parity part would then be $2$, a contradiction.
+
+If $P\ne0$, some $U_0P$ is nonscalar. Otherwise taking $U_0=I$
+would make $P$ scalar and then taking a nonscalar $U_0$ would give
+a contradiction. There is a square-zero matrix $N$ with
+$\operatorname{tr}(NU_0P)\ne0$, since square-zero matrices span the
+traceless matrices. For the latter assertion use $E_{12},E_{21}$ and
+$\bigl(\begin{smallmatrix}1&1\\-1&-1\end{smallmatrix}\bigr)$.
+Along $U=(I+xN)U_0$ with $W$ fixed, $t^2$ has degree two and $j$
+has degree at most one. If $P=0$ and $S\ne0$, the same degree
+calculation uses $W=(I+xN)W_0$ with
+$\operatorname{tr}(NW_0S)\ne0$. Finally if $P=S=0$, then $Q,R$
+are invertible, $t=0$ and $j=-\operatorname{tr}(UQWR)$ varies,
+as is seen by fixing $W$ and varying $U$: a constant such trace
+would be zero by the sign change in $U$, and then $QWR=0$.
+The third polynomial is therefore also nonzero on $H$.
+The variety $H$ is irreducible, so the simultaneous nonvanishing
+conditions for any finite list of $Z$ give a dense open subset.
+They give a dense open on $sH=Hs$ as well, by replacing each $Z$
+by $sZ$ with $s$ a fixed symplectic representative of the other
+component.
+
+The span assertion of Proposition~\ref{prop:odd-rm-radical} gives
+a basis $B$ of actual matrices. Fix $z,z',b$ for the moment and
+take for $Z$ the elements of $B$, all products of two elements of
+$B$, and $zbz^{-1},z'b(z')^{-1}$. All are symplectic because the
+two conjugating matrices are similitudes. On each component the
+actual matrices in the required open subset are Zariski dense,
+so their union still spans the matrix space. Choose sixteen forming
+a basis. Every determinant and discriminant in this choice is nonzero.
+Its valuation persists on a 2-adic neighborhood of $(z,z')$ by
+continuity. For each $b$ the compact square $C_T\times C_T$ is
+covered by finitely many such neighborhoods. Taking the union of
+the corresponding bases over the finite set $B$ gives $C$, and the
+maximum of the finitely many valuations and $1$ gives $d$.
+\end{proof}
+
+\begin{lemma}\label{lem:odd-rm-saturation}
+Let $\mathcal O$ be the integers of a finite extension of $\mathbf Q_2$,
+again with $v(2)=1$. Let $\Phi$ be a symplectic automorphism of a
+free rank-four $\mathcal O$-lattice, where the alternating pairing
+is only required to be nondegenerate on its fraction field. Suppose
+$v(D(\Phi))\le d$. In the integral lattice $\mathfrak l$ of
+skew-adjoint endomorphisms preserving the given lattice, put
+\[
+ D_1=\Phi-\Phi^{-1},\qquad D_2=\Phi^2-\Phi^{-2}.
+\]
+If $T_0$ is the saturation in $\mathfrak l$ of their span over
+$\mathcal O$, then it is a rank-two summand and
+$2^{d+2}T_0\subseteq\mathcal OD_1+\mathcal OD_2$. The same
+conclusion holds if the original endomorphisms must preserve a fixed
+lattice chain preserved by $\Phi$ and $\Phi^{-1}$.
+\end{lemma}
+
+\begin{proof}
+The roots of $\Phi$ are distinct and can be written
+$\alpha,\alpha^{-1},\beta,\beta^{-1}$ over a splitting field.
+Indeed a self-inverse eigenvalue would have a nondegenerate
+alternating eigenspace of even dimension. Set
+\[
+ a=\alpha-\alpha^{-1},\quad b=\beta-\beta^{-1},\quad
+ p=\alpha+\alpha^{-1},\quad q=\beta+\beta^{-1}.
+\]
+The trace Gram matrix of $D_1,D_2$ is twice the matrix with rows
+$(a^2+b^2,a^2p+b^2q)$ and $(a^2p+b^2q,a^2p^2+b^2q^2)$.
+Its determinant is $4a^2b^2(p-q)^2$. The discriminants of the
+two reciprocal quadratics are $a^2,b^2$ and their resultant is
+$(p-q)^2$. Thus $D(\Phi)=a^2b^2(p-q)^4$. All roots are units.
+In particular the Gram determinant is nonzero and has valuation
+at most $d+2$. Saturation is the intersection of a two-dimensional
+fraction-field space with a free lattice over a discrete valuation
+ring; the quotient is torsion free and therefore free. For a basis of
+$T_0$, its trace Gram matrix is integral since products preserve the
+original lattice. Its determinant is nonzero since the pairing on the
+two-dimensional space is nondegenerate. The determinant of the
+transition from the basis of $T_0$ to $(D_1,D_2)$ has twice its
+valuation bounded by $d+2$, by the Gram determinant formula. Its
+adjugate now gives the claimed inclusion. In the lattice-chain version
+the trace is still integral and $D_1,D_2$ preserve the chain, which
+are the only integrality assertions used.
+\end{proof}
+
+\subsection{A terminal prime over the field of discriminant thirteen}
+
+\begin{proposition}\label{prop:odd-rm-real-strong}
+If $K$ is real quadratic, each labelled rank-two system of
+Proposition~\ref{prop:odd-rm-planes} is potentially Hilbert modular.
+At every finite place, its Frobenius-semisimplified Weil--Deligne
+representation is compatible across coefficient primes, including the
+residue characteristic.
+\end{proposition}
+
+Potential automorphy supplies a parallel-weight-two source for
+the plane over a totally real extension. At each finite place,
+descent inside the solvable decomposition group identifies the
+local semisimple Weil representations across coefficient primes.
+Purity fixes the monodromy from these data and yields the strong
+local compatibility.
+
+\begin{proof}
+First use the cohomological convention for $V_\tau^\vee$. The
+representations are de Rham at the places of the coefficient
+characteristic and crystalline there at places of good reduction:
+these properties hold for the cohomology of an abelian variety
+(Boxer, Calegari, Gee and Pilloni, \emph{Abelian surfaces over
+totally real fields are potentially modular}, Proposition~2.8.1
+and the definitions in its \S2.8), and pass to direct summands.
+At each embedding of $K$ the four Hodge--Tate numbers of $H^1$
+are $0,0,1,1$ in the convention where the cyclotomic character
+has weight $-1$. The only pair among these with sum one is
+$\{0,1\}$, and the determinant of each summand is
+$\chi_\ell^{-1}$. The restricted alternating form on each plane
+supplies its polarization, with the same multiplier on both and
+value $-1$ at each real conjugation. The system is irreducible for
+every coefficient prime by Proposition~\ref{prop:odd-rm-planes}.
+Proposition~\ref{prop:odd-rm-compatibility} gives the common
+polynomials away from the finite bad set, also after taking duals.
+Over the completion $M_\lambda$ the rank-two realization is obtained
+by tensoring the free rank-two $M\otimes\mathbf Q_\ell$-module with
+$M_\lambda$. These checks give a regular, irreducible, totally odd
+polarized weakly compatible system over the totally real field $K$.
+Barnet-Lamb, Gee, Geraghty and Taylor, \emph{Potential automorphy
+and change of weight}, Theorem~5.4.1 with base and ground field both
+$K$, gives a finite totally real Galois extension $E/K$ on which the
+system is cuspidal automorphic. The labelled weights give parallel
+Hilbert weight two.
+
+For a finite place $v$ of $K$ choose $w$ over $v$ in $E$ and let
+$D$ be its decomposition group. This group is solvable: wild inertia
+is a finite $p$-group, tame inertia modulo wild inertia is cyclic, and
+the unramified quotient is cyclic. With $L=E^D$, the place $v'$ of
+$L$ under $w$ has $L_{v'}=K_v$, since
+$[E_w:K_v]=|D|=[E_w:L_{v'}]$. Solvable descent over $E/L$
+applies to the chosen coefficient representation. Indeed it remains
+irreducible over $E$, is automorphic there, and its dual is its twist
+by the inverse determinant, which has constant value $-1$ on real
+conjugations. These are precisely the hypotheses of Barnet-Lamb,
+Geraghty, Harris and Taylor, \emph{A family of Calabi--Yau varieties
+and potential automorphy II}, Lemma~1.3. This gives a regular
+algebraic essentially self-dual cuspidal representation over the
+totally real field $L$. It realizes every member of the restricted
+system by the common good-place polynomials and trace comparison
+after Proposition~\ref{prop:odd-rm-compatibility} (at a place over
+$v_0$ of residue degree $f$ the roots are the $f$-th powers).
+
+At $v'$ the semisimplified Weil representation therefore agrees at
+all coefficient primes: away from the residue characteristic this
+is Theorem~2.1.1(2) of \emph{Potential automorphy and change of
+weight}; at the residue characteristic it is Theorem~A of the same
+authors' \emph{Local-global compatibility for $l=p$, II}. Both
+apply to this regular algebraic polarized cuspidal representation,
+and use the same twist $|\det|^{-1/2}$. No extra regularity is needed
+for equality of the underlying semisimplified Weil representations.
+Every local Weil--Deligne representation of the plane is pure of the
+same weight: it is a direct summand of the local $H^1$ of $A_L$,
+which is pure by Proposition~2.8.1 cited above. The monodromy
+filtration on a direct sum is the direct sum of its monodromy
+filtrations, so each graded piece inherits the stipulated weight.
+Lemma~1.3.6 of \emph{Potential automorphy and change of weight}
+says that the semisimplified Weil representation of a pure
+Frobenius-semisimple Weil--Deligne representation determines its
+monodromy up to isomorphism. This gives the full assertion at $v'$
+and hence at $v$, whose local field is the same. Duality gives it
+also for the covariant system.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-small-residue}
+Suppose $K$ is real quadratic. Suppose there is a place
+$\lambda\mid p$ of $M$, with $(p,|k_\lambda|)$ one of
+$(3,3),(3,9),(5,5),(7,7)$, such that the semisimplified reduction
+of the labelled plane remains absolutely irreducible on
+$G_{K(\zeta_p)}$. Then there is a parallel-weight-two cuspidal
+Hilbert eigenform over $K$ realizing the labelled cohomological
+system at every coefficient prime. Its conjugate realizes the second
+plane, and either plane induces to $H^1_{\mathrm{et}}(A)$ over
+$\mathbf Q$. In particular the residue-field size requirement is
+automatic at every place of $M$ above three.
+\end{proposition}
+
+\begin{proof}
+Use the cohomological plane defined over $M_\lambda$, as constructed
+in Proposition~\ref{prop:odd-rm-real-strong}. It has a stable
+$\mathcal O_{M_\lambda}$-lattice: take any lattice, take its
+translates by the compact image of $G_K$, and sum them. They are
+bounded inside a fixed dilate, so this sum is again a lattice.
+Its residual trace and determinant are defined over $k_\lambda$,
+and the reduction itself is already absolutely irreducible under
+the given hypothesis. The determinant at each real conjugation
+is $-1$ in odd characteristic by Proposition~\ref{prop:odd-rm-planes}.
+Thus the residual representation is of Serre type: it is absolutely
+irreducible and totally odd. Allen, Khare and Thorne,
+\emph{Modularity of $\mathrm{PGL}_2(\mathbf F_p)$-representations
+over totally real fields}, Theorem~1.1 (restated as Theorem~2.5),
+applies to the \emph{linear} representation over each of the listed
+finite fields. It supplies a cuspidal regular algebraic weight-zero
+witness, in the cohomological convention of their \S2.1.
+Their Theorem~2.3 now applies to the original $p$-adic representation:
+$p>2$, cyclotomic irreducibility is assumed, it is unramified away
+from a finite set by good reduction, it is de Rham with every labelled
+weight pair $\{0,1\}$ by the preceding proposition, and its residue
+has the required witness. This gives automorphy over $K$ of the
+actual characteristic-zero plane. Weight zero in this normalization
+is parallel Hilbert weight two. The good-place trace comparison and
+induction above give the remaining assertions. Finally the residue
+degree in a quadratic coefficient field is at most two, giving
+exactly the two displayed possibilities above three.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-reducible-residue}
+Suppose $K$ is real quadratic, $p$ is an odd rational prime split
+in $K$, and $\lambda\mid p$ in $M$. Suppose the semisimplified
+reduction of the covariant $M_\lambda$-plane is
+$\bar\alpha\oplus\bar\beta$ over $\overline{\mathbf F}_p$.
+Assume $\bar\alpha/\bar\beta$ extends to $G_{\mathbf Q}$ and is
+nontrivial on $G_{K_v}$ for both places $v\mid p$. Then the original
+two planes and the four-dimensional cohomology have the same
+parallel-weight-two and induction descriptions as in
+Proposition~\ref{prop:odd-rm-small-residue}.
+\end{proposition}
+
+\begin{proof}
+Apply Dieulefait, \emph{Some instances of modularity for residually
+reducible representations in the mixed case}, arXiv:2611.04017,
+Theorem~B. The base field $K$ is totally real and abelian over
+$\mathbf Q$, and $p$ splits completely there. The variety $A_K$
+is of $\mathrm{GL}_2$-type because $M$ acts over $K$ and
+$[M:\mathbf Q]=\dim A_K=2$. Its $\lambda$-adic Tate representation
+in that theorem is exactly the covariant plane constructed above.
+The hypothesis (R) in \S1.2 of the cited work consists precisely of
+the specified residual characters, extension of their ratio and
+its nontriviality at each place over $p$. Their order is immaterial
+since these conditions also hold for its inverse. Theorem~B supplies
+a parallel-weight-two cuspidal eigenform for this Tate representation.
+The cohomological convention takes its dual, and
+Propositions~\ref{prop:odd-rm-planes}
+and~\ref{prop:odd-rm-compatibility} give the conjugate system,
+induction, and the comparisons for every coefficient prime.
+\end{proof}
+
+In particular the character conditions are automatic if $p=3$ splits in
+$K$, $k_\lambda=\mathbf F_3$, and the residual plane is reducible
+over $\overline{\mathbf F}_3$. Indeed the cube automorphism permutes
+the two constituent characters because their sum and product are
+defined over $\mathbf F_3$. At any real conjugation they take the
+two distinct values $1$ and $-1$, since the determinant is $-1$.
+These values are fixed by cubing, so the characters cannot be
+interchanged. Both therefore take values in $\mathbf F_3^\times$.
+Their quotient equals their product, which is the reduction of
+the cyclotomic character. This character extends to $G_{\mathbf Q}$
+and is nontrivial on inertia at each $K_v=\mathbf Q_3$ above three.
+
+\begin{proposition}\label{prop:odd-rm-semistable-three}
+Suppose $K$ is real quadratic and three splits in $K$. Suppose
+$A$ has semistable reduction at three and $M$ has a place above
+three with residue field $\mathbf F_3$. Then each original
+cohomological plane comes from a parallel-weight-two cuspidal
+Hilbert eigenform over $K$, for every coefficient prime, and
+induces to $H^1(A)$ over $\mathbf Q$. The same conclusion holds
+for an arbitrary coefficient place above three if its residual
+plane is absolutely irreducible.
+\end{proposition}
+
+The residual inertia calculation and the semistable Hodge type
+put the three-adic plane in the ordinary weight-two setting. In
+the noncrystalline case the monodromy line in the dual filtered
+module supplies the required unramified quotient. The residually
+reducible ordinary modularity theorem then applies with its local
+characters distinguished.
+
+\begin{proof}
+Write $r$ for the covariant three-adic plane at the chosen place.
+If $\bar r$ is reducible over $\overline{\mathbf F}_3$, the assertion
+over $\mathbf F_3$ follows from the character calculation above.
+If the restriction to $G_{K(\zeta_3)}$ is absolutely irreducible,
+apply Proposition~\ref{prop:odd-rm-small-residue}. Suppose now
+that $\bar r$ is absolutely irreducible but this restriction is
+reducible. Put $L=K(\zeta_3)$. A $G_L$-stable line and its translate
+by the nontrivial coset are distinct by irreducibility over $K$.
+Thus $\bar r$ is induced from a character of $G_L$, acting
+diagonally on these two lines. Its finite image has order prime
+to three. At each $v\mid3$, the extension $L/K$ is ramified since
+$K_v=\mathbf Q_3$. The projective inertia image is cyclic, being
+tame, and maps onto the permutation group of the two lines.
+A cyclic generator therefore interchanges the lines. Its square
+is scalar, so the projective inertia image has order two.
+
+The representation $r$ has an unramified one-dimensional quotient at each
+$v\mid3$. The representation is semistable since $A$ is semistable
+there, its determinant is cyclotomic and its Tate weights in the
+covariant convention are those of an elliptic curve. If it is
+crystalline and locally absolutely irreducible, the weight-two
+calculation of Berger, Li and Zhu, \emph{Construction of some
+families of $2$-dimensional crystalline representations},
+Corollary~4.1.3 and Proposition~4.1.4, gives residual inertia
+characters $\omega_2,\omega_2^3$ up to common twist, where
+$\omega_2$ is a tame fundamental character of order eight.
+The projective inertia would have order four. Thus the crystalline
+case is ordinary with unramified quotient. More explicitly, the
+classification and the implication from reducibility to ordinarity
+for these two weights are given in the proof of Lemma~4.4 of
+Demb\'el\'e, Dieulefait, Freitas and Pacetti, \emph{Serre
+modularity over real quadratic fields}.
+
+In the noncrystalline case use the filtered module of $r^\vee$,
+with jumps zero and one. The rank-one image of $N$ is its kernel.
+The relation $N\varphi=3\varphi N$ makes the two Frobenius
+eigenvalues $a,3a$, the first on $\ker N$. Their valuation sum
+is one, so $v_3(a)=0$. Weak admissibility forces the filtration
+jump on $\ker N$ to be zero, hence this subobject is weakly
+admissible and crystalline of weight zero. It supplies an
+unramified line on the dual, as required.
+
+Apply Skinner--Wiles in the corrected formulation of Yoshikawa,
+\emph{Modularity of elliptic curves over abelian totally real fields
+unramified at $3$, $5$, and $7$}, Theorem~4.2. That theorem applies
+to two-dimensional representations. The characteristic-zero $r$ is
+continuous, absolutely irreducible, finitely ramified and totally
+odd, with determinant $\chi_3$. The preceding local argument gives
+the ordinary triangular ordering with quotient of finite inertia.
+The absolute residual irreducibility, local triangularity and
+reducibility on $G_L$ allow Lemma~4.3(1),(2) there to supply both
+distinct local characters and a regular cuspidal ordinary lift
+with these specified residual quotient characters. The CM quadratic
+subfield in Theorem~4.2(3) is $L$, ramified at both triadic places.
+The theorem gives modularity of $r$ itself, with parallel weight
+two by its labelled weights. Duality and the labelled trace argument
+following Proposition~\ref{prop:odd-rm-compatibility} give all
+asserted comparisons.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-thirteen}
+Suppose $K=\mathbf Q(\sqrt{13})$. The system on each plane comes
+from a parallel-weight-two cuspidal Hilbert eigenform over $K$.
+The other plane comes from its conjugate under $K/\mathbf Q$.
+Inducing either cohomological system realizes $H^1_{\mathrm{et}}(A)$
+over $\mathbf Q$ at every coefficient prime.
+\end{proposition}
+
+\begin{proof}
+Apply Demb\'el\'e, Dieulefait, Freitas and Pacetti,
+\emph{Serre modularity over real quadratic fields},
+Hexagon 2611.00071v3, Theorem~1.3, in its covariant
+normalization, in which $\chi_\ell$ has weight one.
+The labellings above give $\{0,1\}$ also in that normalization for
+the covariant Tate plane, whose determinant is $\chi_\ell$ with
+trivial finite-order factor. Its potential modularity, purity and
+strong compatibility are Proposition~\ref{prop:odd-rm-real-strong}
+in the equivalent dual convention. An induced dihedral system would
+split as characters on an index-two subgroup. Irreducibility over
+every finite extension in Proposition~\ref{prop:odd-rm-planes}
+excludes that possibility. A trivial finite-order factor is totally
+even.
+
+The polynomial $X^2-X-3$ of $(1+\sqrt{13})/2$ is irreducible
+modulo two and has the two distinct roots $0,1$ modulo three.
+It generates the full integer ring of discriminant thirteen, so
+two is inert and the terminal prime three splits. The field
+hypotheses of Theorem~1.3 concern all residual representations
+supported at this terminal prime. Theorem~18.8 of the same version
+gives modularity of every absolutely irreducible
+characteristic-three representation of determinant
+$\overline\chi_3$ unramified away from three over this particular
+field. In the reducible case with the same support and determinant,
+Lemma~18.1 gives constituent ratio $\overline\chi_3$. Its values
+on real conjugations are $-1$, and it extends to $G_{\mathbf Q}$
+by the mod-three cyclotomic character. Thus both residual hypotheses
+of Theorem~1.3 hold; they impose no conductor restriction on the
+characteristic-zero system to which the theorem applies.
+It supplies modularity over $K$ itself. The Hodge--Tate weights
+give parallel weight two; a sum of two Hecke characters would
+give a reducible system, so the source is cuspidal. Its full
+coefficient system, its conjugate, and the induction comparison
+over $\mathbf Q$ are the ones established above.
+\end{proof}
+
+\subsection{Three real quadratic fields in which two splits}
+
+\begin{proposition}\label{prop:odd-rm-split-dyadic-fields}
+For $K=\mathbf Q(\sqrt d)$ with $d\in\{17,33,41\}$, the two
+cohomological planes come from conjugate parallel-weight-two cuspidal
+Hilbert representations over $K$, and induction gives the original
+four-dimensional system over $\mathbf Q$ for every coefficient prime.
+\end{proposition}
+
+Splitting of two and the field-specific class-number and scalar
+criteria permit the residual modularity theorem to be applied
+over each listed quadratic field. Each endomorphism plane is
+strongly irreducible, totally odd and regular of weight two. A
+parallel-weight-two residual witness and modularity lifting thus
+identify its compatible system.
+
+\begin{proof}
+All three $d$ are squarefree and $1\bmod 8$, so the ring of
+integers is generated by $(1+\sqrt d)/2$, whose polynomial
+$X^2-X+(1-d)/4$ has the distinct roots $0,1$ modulo two.
+These are the three split cases in Theorem~1.1 of Demb\'el\'e,
+Dieulefait, Freitas and Pacetti, \emph{Serre modularity over real
+quadratic fields}, Hexagon 2611.00071v3. The theorem gives a
+regular algebraic modular witness for every absolutely irreducible
+totally odd residual representation of odd characteristic over
+each of these fields, without a restriction on its conductor.
+
+Here are the field-specific inputs in that theorem. For $d=17,41$,
+the ordinary class numbers are one, the scalar criterion (S) holds
+by Lemmas~14.1 and~14.2 and Table~1 there, and the residual
+base at two is established in \S19.1 and Proposition~19.5.
+The scalar case of Theorem~10.1 uses Dieulefait, \emph{On the
+Fontaine--Mazur conjecture for 2-adic representations}, Hexagon
+2611.00067v1, Theorem~9.4(b). In this application the base is
+abelian over $\mathbf Q$, two splits, the constituent ratio is one
+and extends to $G_{\mathbf Q}$, and both local representations at
+two are absolutely irreducible and regular. For the solvable
+irreducible terminal case, Theorem~10.6 of that work applies with
+no locally reducible dyadic places, as specified in the proof of
+Theorem~10.1. For $d=33$ the ordinary class number is again one.
+The local squareclass condition of Lemma~14.2 and the scalar source
+of Theorem~1.4 provide the scalar case of Theorem~10.1. In the
+proof of Theorem~1.4, \S\S7--8 apply the propagation theorem
+[58, Theorem~5.1] of their bibliography on an auxiliary totally real
+solvable extension of even degree in which two splits completely.
+The residual base is the one in \S22. Its analytic input for the
+unbounded-degree case is the zero-free region
+$\operatorname{Re}(s)>31/32$, supplied for every comparison field
+by Cureton and Thorner, \emph{Report: A quasi-Riemann hypothesis
+for Dedekind zeta functions}, Hexagon 2610.00200v2, Theorem~1.1.
+These are the split-dyadic applications of the cited fixed version.
+
+Choose one cohomological plane. It is a regular rank-two weakly
+compatible system, strongly irreducible by
+Propositions~\ref{prop:odd-rm-planes}
+and~\ref{prop:odd-rm-real-strong}. Lemma~9.1.10(3) of Boxer,
+Calegari, Gee and Pilloni, \emph{Abelian surfaces over totally
+real fields are potentially modular}, gives a density-one set
+of rational primes with large residual image. The primes
+splitting completely in the finite Galois field $KM$ have positive
+Dirichlet density by the density theorem. Thus a prime $p>5$
+can be chosen in both sets. At a place of $M$ above $p$ the
+residue field is $\mathbf F_p$ and the residual image contains
+$\mathrm{SL}_2(\mathbf F_p)$. This subgroup is perfect: if
+$t\in\mathbf F_p^\times$ with $t^2\ne1$, commutators with
+$\operatorname{diag}(t,t^{-1})$ give every upper and lower
+elementary unipotent, and they generate $\mathrm{SL}_2$.
+The quotient through which the image can decrease on restriction
+to $G_{K(\zeta_p)}$ is abelian. Consequently the restricted image
+still contains $\mathrm{SL}_2(\mathbf F_p)$; its standard
+two-dimensional representation is absolutely irreducible because
+the upper and lower unipotent subgroups have distinct unique
+fixed lines. At every real place the determinant is $-1$.
+
+Apply the residual theorem over this particular $K$. Lemma~2.1 of
+the same paper gives a parallel-weight-two cuspidal residual witness:
+$K$ is totally real of even degree, and the residual representation
+is irreducible and already has a regular algebraic cuspidal witness.
+Allen, Khare and Thorne, Theorem~2.3 cited above, now applies to
+the chosen $p$-adic plane. Indeed $p$ is odd, the restriction
+is residually absolutely irreducible over $K(\zeta_p)$, the
+representation is finitely ramified, and its local representations
+at $p$ are de Rham with labelled weights $\{0,1\}$. Thus the
+actual coefficient realization is Hilbert modular over $K$. The
+comparison following Proposition~\ref{prop:odd-rm-compatibility}
+gives the assertion simultaneously for all coefficient realizations.
+\end{proof}
+
+\input{real-multiplication-odd-analytic}

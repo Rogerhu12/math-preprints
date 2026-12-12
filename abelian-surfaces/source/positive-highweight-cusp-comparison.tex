@@ -1,0 +1,248 @@
+\section{Classical cuspidal support on the positive window}
+\label{sec:high-weight-cusp-comparison}
+
+Let $F$ be totally real. Work with the true marked tame levels
+and normalized good Hecke operators of the Hilbert--Siegel tower.
+A scalar weight $k$ in this section is a parallel
+integer on a fixed weight sheet. At the places above $2$, use the
+geometric, unpowered
+Siegel operators. The fixed old level at
+these places can be the Siegel parahoric. At each $v\mid2$ choose
+a bound $s_v$ on the slopes of the minuscule operator in its
+arithmetic normalization. Keep every finite component involved in
+the chosen good correspondences.
+
+Write $P_k^c\subset P_k$ for the characteristic-zero sections of
+the subcanonical and canonical weight-$k$ sheaves on the proper
+old toroidal variety. Write $O_k^c\subset O_k$ for the sections
+on the strict ordinary neighborhood with its canonical Siegel
+flag. One may pass to overconvergent germs when taking finite
+slope: use the full complementary isogeny at rational two
+of Section~\ref{sec:actual-hasse-complex}. It takes the tube
+of index \(s\) into that of index \(2s\). Thus for a germ on
+a tube of index \(s'\), iteration \(j\) with \(2^js\ge s'\)
+followed by the inverse \(j\)-th power on the finite primary
+gives its extension. The primary relation makes these extensions
+agree on overlaps. All four spaces and restriction maps carry the same
+good Hecke operators and their component translations.
+
+\begin{lemma}\label{lem:old-cusp-comparison-cokernel}
+For all $k$ sufficiently large relative to the $s_v$, restriction on
+the simultaneous generalized spaces of slopes at most $s_v$ gives an
+injection $P_k^c\longrightarrow O_k^c$. Its cokernel embeds
+equivariantly in $P_k/P_k^c$. On this slope range the cone of the
+subcanonical restriction has cohomology only in degree zero.
+\end{lemma}
+
+Small-slope analytic continuation extends generalized
+eigenvectors in the canonical sheaf to the proper
+compactification, using the inverse translation on their
+finite-dimensional primary. Projecting this extension to the
+quotient by cusp sections detects precisely the cokernel of
+cuspidal restriction. Higher cohomology vanishing on the proper
+and ordinary sides identifies the cohomological degree of its
+cone.
+
+\begin{proof}
+Use Bijakowski, \emph{Formes modulaires surconvergentes,
+ramification et classicit\'e}, Theorem~4.1. Here are the
+identifications with that theorem. Work over a finite extension
+containing all the dyadic embeddings. On each marked PEL piece
+the algebra in Section~1.2 of that paper is \(F\), with its
+maximal order at two, involution the identity, matrix size one
+and genus two. The lattice at two is trace self-dual, as the
+two halves are dual for the trace pairing. The polarization on
+the moduli chart has odd degree. These are conditions on the
+tower, irrespective of the polarization of the surface giving a
+Hecke character. One can pull back to a full odd level \(N>3\)
+inside the given neat level. At such a refinement the finite
+tame labels are carried along by the quotient isogeny. Its
+kernel is dyadic, so this transport is an isomorphism on the
+\(N\)-torsion. Use the disjoint union of all the marked
+pieces involved. Changing a polarization representative at \(v\)
+uses a totally positive element of valuation one at \(v\)
+and zero at the other dyadic places as in Section~1.4 there.
+It can be chosen integral and prime to \(N\) by imposing the
+finite congruences and then adding a sufficiently large positive
+integer multiple of their common modulus. Use the
+corresponding translated prime-to-two polarization data on the
+target piece. Returning to its chosen lattice representative
+away from two uses a fixed prime-to-two quasi-isogeny. Its
+maps on the integral dyadic Hodge modules in both directions
+are integral, hence isometric. These translations permute the
+finite component labels. They do not enter either the count of
+supplementary kernels or the differential estimate.
+
+The last flag at each place has height \(2f_v\). Every internal
+refinement of the canonical last plane is allowed in the
+multiplicative locus. Here is the verification on the compactification.
+Put \(g=2\) and \(d_v=g f_v\).
+
+Use the functions $\operatorname{Deg}_v\in[0,d_v]$ on the
+toroidal compactification from Bijakowski, Definitions~2.2--2.3.
+They are continuous, as follows from their expressions as norms
+of determinant sections in Proposition~2.4. The first step is to check that
+the simultaneous maximal-degree locus is in the canonical
+ordinary tube with the required flags, including its boundary.
+In the Mumford presentation at a valued point the degree used
+in the definition is the degree of the finite flat part
+$\widetilde H_v$ of the final flag in the semiabelian extension
+$\widetilde G$, obtained by intersecting with $\widetilde G[2]$.
+This is precisely the construction immediately preceding
+Definition~2.2, allowing a lattice part in the full torsion.
+The height of $\widetilde H_v$ is at most $d_v$. If its degree
+equals $d_v$, it has full height, and its Cartier dual has degree
+zero. The latter group is \'etale, since its cotangent module
+has length zero. Thus the entire flag subgroup is of
+multiplicative type.
+
+Over a geometric special fibre, a multiplicative subgroup of
+$\widetilde G[\pi_v]$ belongs to the multiplicative part of
+the $v$-divisible group. Indeed after dualizing, a map to a
+finite \'etale group factors through the maximal \'etale
+quotient, and this quotient at level $\pi_v$ is obtained from
+the \'etale part of the divisible group. The Tate module of
+that dual \'etale group is free over the discrete valuation
+ring $\mathcal O_{F_v}$. Indeed $\pi_v^{e_v}$ is $2$ times a unit,
+and the Tate module is torsion-free over $\mathbf Z_2$.
+Consequently a multiplicative subgroup at level $\pi_v$ of
+height $g f_v$ forces the $\mathcal O_{F_v}$-rank to be at
+least $g$. Summing at the simultaneous maximum gives total
+multiplicative height at least $g[F:\mathbf Q]$. This is the
+dimension of the semiabelian object. Its multiplicative height
+is at most its torus rank plus the dimension of the abelian
+quotient, with equality only for ordinary abelian quotient.
+It follows that the entire special fibre is ordinary. On this
+ordinary tube a multiplicative subgroup maps trivially to the
+\'etale quotient of the integral ordinary divisible group,
+as can be checked after strict henselization on the special
+fibre. The height forces it to be the canonical multiplicative
+$\pi_v$-subgroup. This accounts for every possible internal
+flag over that final subgroup. The same argument applies after
+extension of valued fields, or at general analytic points using
+the determinant norms and their valued geometric fibres.
+
+Consequently the canonical tube contains a neighbourhood of
+the simultaneous maximum. Indeed at each such point the Hasse
+invariant is a unit, the radius condition holds strictly and the
+chosen canonical sheet is open and closed over the tube. For
+the last assertion one can also extend the idempotent of the
+canonical sheet across the horizontal boundary by
+\cite[Proposition~2.13(a),(b)]{Lutkebohmert22Extension} on
+normal affinoids: it is bounded by one and the boundary is
+nowhere dense. Compactness gives a common initial strip
+\(\operatorname{Deg}_v\ge d_v-\epsilon\) for some
+\(\epsilon>0\) at all places. Otherwise a subnet outside this
+neighbourhood with all degrees tending to their maxima would
+limit to a point of the maximum outside the neighbourhood.
+
+Thus restriction to the flag level gives overconvergent forms in Definition~2.5
+of that paper. Each supplementary kernel maps the whole internal
+flag by the same isogeny, so pullback intertwines the operators.
+The trace denominator in Definition~1.7 is \(2^{3f_v}\), and
+every last weight is \(k\). The inequality of Theorem~4.1 is
+therefore \(3e_v f_v+e_v v_2(\alpha_v)<k\). The estimates hold
+on the marked union: each branch has the same pullback on
+differentials as on the underlying PEL chart, the labels are
+permuted, and one takes the maximum norm over the finite list.
+In particular the assertion for eigenvectors includes ramified
+places.
+
+Here the same assertion applies to a finite simultaneous
+generalized eigenspace $W$. Split the eigenvalues by a finite
+extension. On a primary write $U_v|_W=\alpha_v(1+N_v)$, where
+$N_v$ is nilpotent. Then for $r>0$ the finite expansion of
+$(1+N_v)^{-r}$ has coefficients $(-1)^j\binom{r+j-1}{j}$,
+of absolute value at most one. In a fixed norm,
+$\|(U_v|_W)^{-r}\|\le C_v|\alpha_v|^{-r}$ with $C_v$
+independent of $r$. To apply analytic continuation take the
+tautological $W^\vee$-valued section attached to $W$, replacing
+the inverse scalar in the $r$-th Kassaei iterate by this inverse
+matrix to the $r$-th power. The good and bad correspondence
+operators act on the section coordinate and commute with these
+constant matrices. Each iterated estimate in the proof of
+Theorem~4.1 and Proposition~4.9 acquires the factor $C_v$ once
+for the entire iterate. Strictness of the slope inequality still
+gives convergence. Successive continuation at the finitely many
+places and then bounded extension to the toroidal boundary give
+the classical canonical section.
+
+For descent from the Iwahori level, the forgetful map on
+the interior is finite \'etale of degree
+\(\prod_{v\mid2}(2^{f_v}+1)\): a two-dimensional residue space
+has that local number of lines, and the flag torsion is
+\'etale in characteristic zero. Take the field trace of the
+extended section, divided by the degree. This is regular on
+the parahoric toroidal compactification. Indeed use a proper
+common fan refinement above it, trivialize the Hodge line
+below and pull back the frame. At each prime divisor below,
+each valuation extending its valuation has a centre upstairs
+by properness. Every conjugate of the coefficient is integral
+there, so its trace has no pole. Normality gives regularity.
+On the tube the average recovers the original section, since
+all refinements give its pullback there. The same trace
+argument descends from the full tame refinement.
+
+Each marked component meets this tube in a nonempty analytic
+open. In a finite adelic representative choose a rational
+Lagrangian reducing to the prescribed last planes at two.
+Indeed one can approximate prescribed local symplectic changes
+of basis by a rational one. To see this, approximate their
+columns simultaneously by weak approximation in \(F\), then
+pair the first symplectic pair, divide its second vector by the
+pairing and subtract the projections to that pair from the
+remaining columns. Normalize the last pair in the same way.
+The denominators are near one and the resulting basis can be
+made arbitrarily close. For internal flags prescribe the first
+line as well. At the corresponding maximal cusp the torus
+has invertible Hasse invariant and the marked planes are its
+multiplicative planes. The cusp chart therefore contains
+interior points of the tube (take all degeneration parameters
+nonzero and sufficiently small). On the smooth connected
+component a classical section zero on that open is zero:
+at a smooth point its expansion is zero, and the algebraic
+local ring injects into its completion. This proves uniqueness
+and hence equivariance of the extension. Composing the extension
+on \(O_k^c\) with projection to \(P_k/P_k^c\) has kernel precisely
+the restriction of \(P_k^c\).
+
+For proper cohomology let \(X\) be a smooth projective toroidal
+compactification at any of the finite neat levels, \(D\) its
+reduced boundary, and \(L\) the full Hodge determinant. Work on
+a marked PEL piece in characteristic zero. As in
+\eqref{eq:window-relative-cuspidal}, choose a good auxiliary
+prime outside the level and the discriminants so that the
+unramified integral datum has this generic fibre. Apply
+\cite[Theorems~6.4.1.1(3)--(4) and 7.2.4.1(1)--(3)]{dtsLanRev}.
+The boundary is a normal crossings divisor. The logarithmic
+cotangent bundle is the sum over embeddings of the symmetric
+squares of the rank-two Hodge bundles: the endomorphism
+relations in the Kodaira--Spencer module separate embeddings,
+and the polarization identifies the dual abelian scheme's
+differentials with the original ones and imposes symmetry.
+A symmetric square has determinant the cube of the determinant,
+as seen on diagonal entries \(x^2,xy,y^2\). Thus
+\(K_X(D)=L^3\) as lines on the piece. The multiplier
+linearization does not affect the underlying line there.
+The line \(L\) is pulled back from an ample line on the minimal
+compactification. It is nef by the curve degree formula and big
+because the contraction is an isomorphism on the dense interior.
+For \(k>3\) apply
+\href{https://page.mi.fu-berlin.de/esnault/books/vibuch.pdf}
+{E.~Viehweg, \emph{Quasi-projective Moduli for Polarized
+Manifolds}, Theorem~2.28}
+to \(L^{k-3}\), with exponent one and zero auxiliary divisor.
+This gives vanishing in every positive degree for
+\(K_X\otimes L^{k-3}=L^k(-D)\). Finite component invariants
+are exact in characteristic zero. The same threshold works
+at every marked level.
+
+On the open side the canonical flag identifies the domain with
+the unflagged tube. Proposition~\ref{prop:window-old-vanishing}
+applies with \(L^k(-D)\): its projection to the minimal
+compactification is the weight-two projection tensored with
+the descended \(L^{k-2}\) by the projection formula, so the
+same affinoid gives acyclicity. The cohomology sequence of
+restriction and injectivity in degree zero prove the cone
+assertion.
+\end{proof}

@@ -1,0 +1,234 @@
+\section{The source over the endomorphism field and its induction}
+\label{rma:section}
+
+A nontrivial Galois action on the real multiplication algebra
+pairs the two geometric rank-two summands. The proper weight-two
+character obtained over a disjoint totally real field determines
+their automorphic induction and the representation over the
+quadratic endomorphism field.
+
+\begin{theorem}\label{rma:induced}
+Let $A/\Q$ have geometric endomorphism algebra a real quadratic
+field $M$ and rational endomorphism algebra $\Q$. Let $K$ be the
+field defining all the geometric endomorphisms. For either embedding
+of $M$ there is a fixed unitary cuspidal representation $\tau$ of
+$\GL_2(\A_K)$ with trivial central character, realizing the
+corresponding plane in $V_\ell(A)|_{G_K}$ at every coefficient
+prime. For real quadratic $K$ the source has parallel Hilbert
+weight two. For imaginary quadratic $K$ it has cohomological
+weight zero, with complex parameter
+$z\mapsto\operatorname{diag}(z/|z|,\overline z/|z|)$. The other plane comes from the conjugate source.
+The induction $\Pi^u=\operatorname{AI}_{K/\Q}(\tau)$ is cuspidal.
+For every $\ell$ and every finite prime $p$, respectively,
+\begin{align*}
+ V_\ell(A)&\simeq
+   \Ind_{G_K}^{G_\Q} \rho_{\tau,\ell},\\
+ \WD_p(H^1(A))&\simeq
+   \rec_{\Q_p}\bigl(\Pi_p^u\otimes|\det|^{-1/2}\bigr).
+\end{align*}
+The coefficient identifications in the first formula transport the
+chosen embedding of $M$.
+\end{theorem}
+
+The ramification of the quadratic endomorphism field determines
+which comparison supplies the original weight-two eigensystem.
+Over the prepared totally real field its proper section gives a
+spin transfer with the prescribed good polynomials. Restriction
+to the endomorphism field, descent and the identification of the
+two conjugate summands give the required representation and its
+local parameters.
+
+\begin{proof}
+The Galois action on $M$ is nontrivial because its fixed field is
+$\Q$. Its image has order two, so $K/\Q$ is quadratic.
+Proposition~\ref{prop:exhaustive-cases} gives type $\mathbf B[C_2]$.
+If $K=\Q(\sqrt2)$, Corollary~\ref{cor:rational-sqrt2-rm} gives
+the assertions, with the twist by $|\det|$ absorbed here into
+the displayed $-1/2$ in place of $-3/2$. The determinant on each
+plane is $\varepsilon_\ell^{-1}$: Rosati fixes $M$, so the
+two planes are orthogonal for the perfect alternating form,
+whose restriction to either plane is therefore perfect.
+The central character in unitary normalization is consequently
+one at almost all places by comparison of determinants, hence
+trivial by strong multiplicity one for $\GL_1$. Otherwise either an odd
+prime ramifies in $K$ or $K$ is $\Q(i)$ or $\Q(\sqrt{-2})$ by
+Lemma~\ref{lem:dyadic-fields}.
+
+Consider first an odd ramified prime. Take the field $F$ and the
+original arithmetic ball of Theorem~\ref{orr:window}. The field is
+totally real, solvable and Galois over $\Q$, with $F\cap K=\Q$.
+The common old augmentation, ordered probes and scalar-weight-two
+occurrence there are precisely the input of
+Proposition~\ref{rwr:window}. In potential toric rank zero the
+old parameters are independent on the full crystalline chart.
+In rank two the occupied order is the one on the full split
+semistable chart. These are the only ranks by
+Proposition~\ref{prop:rm-toric-rank}. In both cases the original
+marked diagram is the one in Proposition~\ref{dqc:diagram}.
+Corollary~\ref{rwr:odd}, applying Corollary~\ref{rwr:full-old}
+to these data, gives a nonzero primary
+in the proper canonical scalar-weight-two sections over $F$.
+
+For the two imaginary fields unramified at every odd prime,
+take instead the totally real solvable Galois field $F$ of
+Theorem~\ref{irm:graph}. Again $F\cap K=\Q$, since $K$ has
+no real embedding. Theorem~\ref{rwr:exceptional} gives the
+primary in the same proper space for this $F$, using the
+split local slices for the two possible toric ranks. In both
+constructions the original surface and any rationally isogenous
+polarization reduction have identical rational cohomology:
+an isogeny and a reverse isogeny act by mutually inverse maps
+after dividing one map by the integer in their composite.
+This holds over $\Q_\ell$ even for primes dividing that integer.
+
+Take a simultaneous eigenvector on this primary by taking the
+last nonzero power of the radical of the local commutative Hecke
+image applied to the primary over an algebraic closure. The
+central action is the full one of Section~\ref{don:section}:
+on the trivial unitary sheet the twist by $|\nu|$ gives
+$|\cdot|_F^2$ on scalars. The good readings are those of
+$V_2(A)|_{G_F}\otimes\varepsilon_2^{-2}$. Indeed the marked
+augmentation gives the original spherical character, and the
+old comparison of Lemma~\ref{dft:old} on these rank-four
+readings applies by Proposition~\ref{rwr:window}. In particular
+this comparison uses no invertibility of the adjoint trace
+determinant at the original point.
+
+Choose an isomorphism $\overline{\Q}_2\simeq\mathbf C$
+respecting the chosen coefficient embedding. At the fixed neat
+level, formation of the space of sections on the compactification
+commutes with extension of the field of definition. Indeed, a
+finite affine cover expresses this space as the kernel of the
+difference of the two restriction maps on pairwise intersections.
+These are affine by separatedness, and tensoring with a field
+extension preserves the kernel. Pullback commutes with this
+operation. To check the trace, restrict each good correspondence
+to the open Shimura variety. There the maps of neat levels
+are finite \'etale. Locally on the target choose a basis of
+the finite locally free algebra. The trace of a function is
+the sum of the diagonal entries of its multiplication matrix.
+Scalar extension carries this matrix to the multiplication
+matrix in the extended basis. After trivializing the coefficient
+bundle the same calculation applies to every component by the
+projection formula. The two induced sections of the canonical
+extension therefore agree on the open part. They agree everywhere
+because this open is dense in each component of the smooth
+compactification and the extension is locally free. This argument
+also works after a common refinement of the fans. It requires
+no flatness of a refinement at the boundary.
+Thus the eigenvector transports to a nonzero complex section
+with the transported eigenvalues. The good polynomials of $A$
+have rational coefficients and are unchanged.
+
+Write $q$ for the norm of a good
+place $v$ outside the levels and the places above two. In the
+notation of \cite[(2.4.8)]{BCGP21} the spin polynomial for the
+twist by $|\nu|^{-3/2}$ is
+\[
+ Q_v(X)=X^4-T_1X^3+
+  \bigl(qT_2+(q^3+q)T_0\bigr)X^2-q^3T_0T_1X+q^6T_0^2 .
+\]
+The tensor reading is $T_0^{-4}Q_v(T_0 X)$, by the
+coefficient conversion of Section~\ref{don:section}.
+Indeed the spin roots for the central-two representation in
+this normalization have product $q$ in each symplectic pair.
+Duality followed by the twist $\varepsilon_2^{-3}$ replaces
+a root $\alpha$ by $q^3/\alpha$, which is $q^2$ times its
+partner. Thus the multiset is multiplied by $q^2$. Here
+$T_0=q^{-2}$ by the scalar action. Geometric Frobenius has
+value $q^{-1}$ under $\varepsilon_2$, so the roots of the
+tensor reading are the four roots for $V_2(A)$ multiplied by
+$q^2$. Thus $Q_v$ has precisely the roots for $V_2(A)$ with
+their multiplicities. The twist by $|\nu|^{-1}$ kills the
+central character on every finite scalar, and the algebraic
+central weight is parallel and even. The hypotheses of
+Corollary~\ref{cor:full-similitude-proper-spin} hold in degree
+zero for the canonical extension on the full similitude group.
+It gives a degree-four isobaric $\Pi_F$. The ratio of the
+last twist to $|\nu|^{-3/2}$ is $|\nu|^{1/2}$, so its roots
+are those of $Q_v$ multiplied by $q^{-1/2}$. This proves
+\eqref{ws:matching-D} at the places of every residue degree.
+
+Since $F\cap K=\Q$, the image of $G_F$ on $M$ is still
+the full order-two group, and $\End^0_F(A)=\Q$. The normal
+closure of $F$ is $F$. Theorem~\ref{ws:solvable-return}
+now gives a unitary cuspidal source over $\Q$ and the
+labelled sources of Proposition~\ref{ws:quadratic-source}.
+To identify the weight, put $\chi(z)=z/|z|$.
+By Lemma~\ref{ws:infinity} and the local induction calculation
+in Proposition~\ref{ws:quadratic-source}, the parameter at
+infinity is $I(1)\oplus I(1)$. For real $K$ each real place
+contributes one irreducible summand $I(1)$. For imaginary $K$
+restriction to $W_{\mathbf C}$ gives two copies of
+$\chi\oplus\chi^{-1}$. The parameter of $\tau$ is a
+two-dimensional summand of this restriction. Two equal
+characters would have determinant $(z/\bar z)^{\pm1}$,
+contrary to the trivial central character proved in that
+proposition. Thus the two characters occur once each.
+
+In that proposition quadratic base change splits the unitary
+source into $\tau$ and its distinct conjugate. At a split
+place the two degree-two multisets form their union, and at
+an inert unramified place induction replaces each parameter
+$\alpha$ by the two roots of $X^2-\alpha$. These are the
+parameters of the unitary source by the quadratic induction
+in that proposition. Hence this source is $\Pi^u$. The
+holomorphic representation of Theorem~\ref{ws:holomorphic}
+has this cuspidal unitary spin transfer. Twisting it by
+$|\nu|$ gives central character $|\cdot|^2$ and transfer
+$\Pi^u\otimes|\det|$. Its cohomological spin polynomials
+match $H^1(A)$ at almost all primes by \eqref{ws:matching}.
+Lemma~\ref{lem:general-type-local-monodromy} applies over
+$\Q$ in weight $(2,2)$ and proves the second displayed
+formula at every $p$, including the ramified primes.
+\end{proof}
+
+\subsection{Assembly of the four classes}
+
+\begin{proof}[Proof of Theorem~\ref{thm:all-surfaces}]
+Choose a projective embedding over $\Q$. The restriction of its
+hyperplane bundle is ample over $\Q$ and gives a rational
+polarization. No principal polarization is required. Put
+$D=\End^0_{\Qbar}(A)$ and $D_0=\End^0_{\Q}(A)$, and use the
+pairwise disjoint alternatives of
+Proposition~\ref{prop:exhaustive-cases}.
+
+If $D=\Q$, every endomorphism is a rational algebraic integer
+and hence integral, so $\End_{\Qbar}(A)=\Z$.
+Theorem~\ref{dac:main} gives the fixed holomorphic source,
+the cuspidal transfer and all the local parameters for arbitrary
+polarization and arbitrary residual images.
+
+If $D=\Q\times\Q$ and $D_0=\Q$, the primitive idempotents are
+interchanged. Proposition~\ref{prop:split-idempotents} gives the
+two elliptic factors over the quadratic field fixing them.
+The quadratic alternative in Theorem~\ref{thm:split-automorphy}
+gives the induction and the identity at all finite places.
+
+For $D$ real quadratic with $D_0=\Q$, apply
+Theorem~\ref{rma:induced}. In both quadratic induction cases
+the $C$-algebraic representation in
+Definition~\ref{def:modularity} is $\Pi^u\otimes|\det|$:
+the two copies of $I(1)$ at infinity have exponents
+$\pm1/2$ before that integral twist, and subtracting $3/2$
+from the twisted exponents gives integers. At each finite
+place the defining twist $|\det|^{-3/2}$ then gives the
+factor $|\det|^{-1/2}$ of the unitary formula.
+
+In the fourth class Theorem~\ref{thm:established-extra}
+gives the local definition. To specify the compatible system,
+use the alternatives in Section~\ref{sec:other-endomorphisms}.
+In the reducible case Proposition~\ref{prop:other-rational-pieces}
+gives the two rational weight-two sources with the multiplicities
+of the two planes, including multiplicity two when they coincide.
+In type $E[D_n]$ Proposition~\ref{prop:other-dihedral} gives
+the quadratic induction of a restriction twisted by the inverse
+of the specified finite character. In the remaining irreducible
+potentially abelian cases
+Proposition~\ref{prop:other-potentially-abelian} gives the
+quartic character induction or the tensor product of the
+quadratic character induction with its finite factor. Each
+construction keeps its inducing fields, characters and
+multiplicities at all coefficient primes. This accounts for
+every class.
+\end{proof}

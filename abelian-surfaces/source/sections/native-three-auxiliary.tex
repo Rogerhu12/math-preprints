@@ -1,0 +1,183 @@
+\subsection{Two independent local tests at a single auxiliary prime}
+\label{sec:native-three-auxiliary}
+
+Here the cohomology is Galois cohomology. The choice of primes
+can be made in the presence of a prescribed soluble extension,
+even if that extension is ramified at additional places. It is
+useful to retain both dimensions of the local unramified quotient.
+
+\begin{theorem}\label{thm:native-three-two-tests}
+Let $F$ be a totally real number field. Let $S$ be a finite set of
+finite places containing the places above three, and let
+\[
+ \bar r:G_{F,S}\longrightarrow\GSp_4(\mathbf F_3),\qquad
+ \nu\bar r=\bar\epsilon_3^{-1}
+\]
+be surjective. Write $G_{F,S}$ for the Galois group of the maximal
+extension unramified outside $S$ and the infinite places. Set
+$V_0=\mathfrak{sp}_4(\mathbf F_3)(1)$ with action by the adjoint
+of $\bar r$ and the indicated cyclotomic twist. Let $k$ be a finite
+extension of $\mathbf F_3$ containing the fifth roots of unity,
+$V=V_0\otimes_{\mathbf F_3} k$, and $d=\dim_k H^1(G_{F,S},V)$.
+Fix a finite soluble Galois extension $D/F$. For every $N\ge1$
+and $q\ge\lceil d/2\rceil$ one can choose $q$ distinct places
+$Q$ outside $S$ and any prescribed finite avoidance set such that:
+\begin{enumerate}
+\item Each $v\in Q$ splits completely in $D$, has
+$q_v\equiv1\pmod{3^N}$, and has residual geometric Frobenius
+polynomial $\Phi_5(X)=X^4+X^3+X^2+X+1$.
+\item The map
+\[
+ H^1(G_{F,S},V)\longrightarrow
+         \bigoplus_{v\in Q}H^1_{\rm unr}(F_v,V)
+\]
+is injective. In a suitable ordering of $Q$ its projection onto
+the first $j$ terms has rank $\min(2j,d)$ for every $0\le j\le q$.
+\end{enumerate}
+\end{theorem}
+
+Independent dual classes restrict surjectively to the product of
+their adjoint modules over the common residual and cyclotomic
+field. Multiplying a lift of an order-five element by this kernel
+makes its cocycle evaluations independently adjustable.
+Chebotarev then gives split Taylor primes with the prescribed
+unramified evaluations and congruence conditions.
+
+\begin{proof}
+A cocycle with values in $V_0$, together with $\bar r$, defines a
+homomorphism into the fixed finite group
+$V_0\rtimes\GSp_4(\mathbf F_3)$, since the multiplier determines
+the twist. Its kernel cuts out an extension of bounded degree
+unramified outside $S$ and the infinite places. There are finitely
+many such extensions by \cite[Theorem~8.42]{MilneANT}, and
+each finite quotient gives finitely many homomorphisms. Cohomology
+commutes with the finite scalar extension to $k$, by writing
+cochains in a basis of $k$ over $\mathbf F_3$. Choose cocycles
+$z_1,\ldots,z_d$ representing an $\mathbf F_3$-basis before this
+extension. Inflate them to $G_F$; this preserves independence,
+since a coboundary on $G_F$ for an inflated cocycle is already
+a coboundary on $G_{F,S}$.
+
+Let $M$ be the field of $\bar r$, $E'=D F(\mu_{3^N})$ and
+$J=ME'$. Since $F(\mu_3)$ is the multiplier field, it lies in
+$M\cap E'$. The group $\Sp_4(\mathbf F_3)$ is perfect by the
+root group calculation of Proposition~\ref{prop:finite-borel-serre-three},
+so it maps trivially into the soluble quotient
+$\Gal(M\cap E'/F)$. Thus $M\cap E'=F(\mu_3)$ and
+$\Gal(J/E')=\Sp_4(\mathbf F_3)$. On this normal subgroup $V_0$
+is the untwisted symplectic Lie algebra. It is absolutely simple
+and has zero first cohomology there by
+\cite[Lemma~7.5.15 and its proof]{BCGP21}, applied to the full
+symplectic group at the odd prime three. In particular it has
+no invariants. A cocycle of $\Gal(J/F)$ with values in $V_0$
+can be made zero on $\Gal(J/E')$ by subtracting a coboundary.
+Its value at every other element is then invariant under that
+normal subgroup, by evaluating the cocycle on $ng=g(g^{-1}ng)$.
+So $H^1(\Gal(J/F),V_0)=0$.
+
+The simultaneous restriction
+\[
+ Z:G_J\longrightarrow V_0^d,\qquad
+                 t\longmapsto (z_i(t))_{1\le i\le d}
+\]
+is additive because $G_J$ acts trivially. Its image is an
+$\mathbf F_3$-space stable under $\Gal(J/F)$: evaluating on
+$gtg^{-1}$ gives $g Z(t)$. If it were proper, a simple quotient
+of the nonzero cokernel would receive a nonzero map from some
+summand $V_0$, hence would be isomorphic to $V_0$. Every
+endomorphism of that summand commuting with the group is scalar:
+over the algebraic closure an eigenspace is invariant and therefore
+the entire space, and the resulting scalar lies in $\mathbf F_3$.
+Thus a nonzero linear combination of the $z_i$ would vanish on
+$G_J$. It would factor through $\Gal(J/F)$ and be a coboundary,
+a contradiction. This proves surjectivity.
+
+Take $h\in\Gal(J/E')$ of order five. For existence, let a
+five-cycle $h$ act on the sum-zero subspace of $\mathbf F_3^5$.
+The usual dot product is nondegenerate there, and $h-h^{-1}$
+is invertible since a vector fixed by $h^2$ is constant. The
+form $(x,y)\mapsto x^t(h-h^{-1})y$ is alternating,
+nondegenerate and invariant. Choosing a symplectic basis gives
+the required element. Its characteristic polynomial is $\Phi_5$.
+The space $V_0/(h-1)V_0$ has dimension two: over $k$ the
+four distinct eigenvalues occur in two reciprocal pairs, the
+twist is trivial, and the commuting Lie algebra consists of
+diagonal matrices with opposite entries on each such pair.
+The kernel and cokernel dimensions agree by rank-nullity.
+
+Choose a lift $s\in G_F$ of $h$. As $t$ ranges through $G_J$,
+the columns $z_i(ts)=z_i(t)+z_i(s)$ can be prescribed
+simultaneously. For the $j$th place prescribe their images in
+$V_0/(h-1)V_0$ to be the first and second basis vectors at
+indices $2j-1,2j$, respectively, whenever those indices are at
+most $d$, and zero at all other indices. The compositum of $J$
+and the fields of the finite homomorphisms defined by the
+$z_i$ is finite Galois over $F$. Apply
+\cite[Theorem~8.31]{MilneANT} to this extension, using the
+class of $ts$ for geometric Frobenius, and avoid the finitely
+many forbidden and previously chosen places. A choice of place
+above $v$ realizes the given representative itself. The restriction
+to $E'$ is trivial, giving the required splitting and congruence.
+
+At such a place evaluation on geometric Frobenius identifies
+unramified cohomology with $V/(h-1)V$: on the procyclic
+unramified quotient the value on the generator determines a
+cocycle, any value occurs since the corresponding element in
+the finite semidirect product has finite order, and the values of
+coboundaries are exactly $(h-1)V$. The local classes are
+unramified since $v\notin S$. The specified columns give precisely
+the asserted ranks, also after extension to $k$. This construction
+does not assume $D$ unramified outside $S$.
+\end{proof}
+
+\begin{corollary}\label{cor:native-three-presentation}
+Retain the data of Theorem~\ref{thm:native-three-two-tests}. Take
+a fixed-multiplier deformation problem in the sense of
+\cite[\S7.1]{BCGP21} for $\bar r$, with old set $S$ and multiplier
+$\epsilon_3^{-1}$. At the old places take any local deformation
+conditions allowed there. For the auxiliary set $Q$ take the
+unrestricted fixed-multiplier condition and no extra coefficient
+parameters. Let $R^{S,\mathrm{loc}}$ be the completed tensor
+product of the old local rings over the coefficient DVR,
+and $R_Q^S$ the global ring framed at $S$. There is a surjection
+\[
+ R^{S,\mathrm{loc}}[[X_1,\ldots,X_g]]
+       \longrightarrow R_Q^S,\qquad
+ g=2q-4[F:\mathbf Q]+\#S-1.
+\]
+\end{corollary}
+\begin{proof}
+The residual representation is absolutely irreducible: a nonzero
+vector in a stable subspace over the algebraic closure pairs
+nontrivially with some rational direction, so subtracting its
+image under a transvection gives that direction in the subspace.
+The symplectic group is transitive on nonzero rational vectors.
+The set $S$ includes every place above three, the multiplier
+is unramified outside $S$, and the base rings and unrestricted
+conditions off the framing set are those of
+\cite[Proposition~7.2.1]{BCGP21} with total set $S\cup Q$ and
+framing set $S$. The dual kernel in that proposition consists of
+classes unramified outside $S\cup Q$ and zero locally at $Q$.
+Such a cocycle vanishes on all inertia groups at $Q$, since the
+module is unramified there and coboundaries vanish on inertia.
+It then vanishes on their closed normal span by the cocycle identity
+and continuity. It factors through $G_{F,S}$ and vanishes as a
+class by Theorem~\ref{thm:native-three-two-tests}. The global
+twisted invariants are zero by the full symplectic subgroup.
+Each new place contributes two local twisted invariants by the
+calculation with $h$. At each real place complex conjugation
+is an involution of multiplier $-1$. Its two eigenspaces are
+isotropic and pair perfectly, hence are planes. A commuting
+symplectic Lie algebra element is arbitrary on the first plane
+and the negative transpose on the second, giving dimension four.
+Substitution in the cited proposition gives the formula.
+
+At an auxiliary place the three-primary torus quotient can be
+taken in the scalar-trivial coordinates $a^2/c,b^2/c$ on
+$\operatorname{diag}(a,b,c/b,c/a)$. On the derived torus one
+has $c=1$, and squaring is an automorphism of each finite
+three-primary factor. The coordinates are thus independent, and
+each factor has order divisible by $3^N$ by the norm congruence.
+They are unchanged by the scalar units divided out in
+Proposition~\ref{prop:effective-integral-compact-tower}.
+\end{proof}

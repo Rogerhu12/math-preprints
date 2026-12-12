@@ -1,0 +1,118 @@
+\subsection{Transport of support between first-period lines}
+\label{subsec:rm-period-line-transfer}
+
+Fix a characteristic-zero affinoid neighbourhood of a crystalline point of
+a family of symplectic rank-four Galois representations with prescribed
+multiplier. Work over a coefficient field splitting the labelled factors.
+At each place under consideration take the rank-one unramified
+$(\varphi,\Gamma)$-module whose Frobenius reading is the chosen invertible
+parameter. The parameter may vary on the neighbourhood. At its centre
+it reads a specified eigenvalue of the crystalline return. Write $M$
+for the family of maps from this rank-one module to the rank-four module.
+A first period is a line of invariant maps. All the projective spaces
+below parametrize lines, and each marked vector is taken up to a unit.
+
+\begin{proposition}\label{prop:rm-common-herr-line-incidence}
+Suppose that the crystalline centre has labelled Hodge filtration with
+jumps zero and one and $\operatorname{Fil}^2=0$. Fix a finite
+cyclotomic reading of the two-layer differential lattice on which the
+near-one summand $U_\tau$ and its rank-two layer $H_\tau$ are vector
+bundles, with $H_\tau$ Lagrangian. Let $N_\tau$ be the near-one
+logarithm, with its scalar multiplier part removed. Assume it vanishes
+at the centre. There is one finite-type incidence space over the
+affinoid coefficient ring for all the marked first-period lines at
+once. It has the following properties.
+\begin{enumerate}
+\item Its fibre over the chosen centre with the readings fixed is the
+product, over the marked places, of the projective spaces of the
+corresponding crystalline eigenspaces. Its functor on local Artin
+algebras records actual lines of Herr periods with their two-layer
+evaluations.
+\item On this space the equations
+\[
+ N_\tau\ell_\tau=0,\qquad
+ N_\tau\in \ell_\tau\odot H_\tau
+\]
+define closed conditions near the entire central fibre. Here
+$\ell_\tau$ denotes the evaluated first line and $\odot$ denotes the
+image of symmetric multiplication in $\operatorname{Sym}^2 U_\tau$,
+using the symplectic pairing to read the logarithm.
+\item Impose these equations, and let $Z$ be the resulting scheme.
+Let $x_*$ and $x_0$ be points of the central fibre with the same
+readings. Suppose that $\mathcal O_{Z,x_0}$ is a domain. If a coherent
+ideal of $Z$ is zero in $\widehat{\mathcal O}_{Z,x_*}$, then it is zero
+in $\mathcal O_{Z,x_0}$ and in its completion. In particular a finite
+algebra whose structural kernel vanishes at the former completed
+local ring has full support at the latter point.
+\end{enumerate}
+\end{proposition}
+
+A finite projective representative of each Herr complex makes its
+degree-zero lines into a projective incidence space. Evaluation
+of the tautological line transports the differential-period
+condition without choosing a generator, including over an Artin
+base. Integrality of the central product and faithful flatness of
+completion carry vanishing from the indicated germ to the other
+marked lines.
+
+\begin{proof}
+Write $R$ for the affinoid algebra. For each marked place use
+\cite[Theorems~4.4.5(1) and~4.4.3(2)]{ASMKPX14} to choose a complex
+$P^0\to P^1\to P^2$ of finite projective $R$-modules for the Herr
+complex. After any affinoid base change its derived base change computes
+the Herr complex of the specialized family. The closed subscheme of
+$\mathbb P(P^0)$ defined by $d^0\mathcal L=0$, for the tautological line
+$\mathcal L$, represents locally direct-summand lines of cycles. There
+are no incoming boundaries in degree zero. Take the product over $R$ of
+these projective schemes for the marked places.
+
+A map of complexes from $P^\bullet$ to the actual Herr complex
+representing the derived comparison exists because $P^\bullet$ is
+bounded and projective. Its degree-zero term sends a finite set of
+generators of $P^0$ to actual Robba elements. They are all defined on a
+common annulus. After increasing the cyclotomic level once they therefore
+admit one linear evaluation into the differential lattice modulo $t^2$
+for all coefficient specializations in question. On cycles the map
+takes values in invariants and evaluation lies in the near-one
+summand. Derived base change and the absence of boundaries show that
+this evaluation on cycles is intrinsic, including over finite local
+Artin algebras. In particular each reading uses the same map at every
+point of the projective parameter space. An invariant vector spanning
+a line on the special fibre is a primitive element of $P^0$ over a
+local Artin lift by Nakayama's lemma.
+
+On the crystalline fibre the invariant maps identify with the
+eigenvectors for the chosen return. Indeed unramified rank-one
+crystalline $(\varphi,\Gamma)$-modules with arbitrary invertible
+Frobenius reading correspond to filtered Frobenius lines of filtration
+jump zero, and $\operatorname{Fil}^0$ of the target is full. This is
+Berger's filtered-module equivalence, \emph{\'Equations diff\'erentielles
+$p$-adiques et $(\varphi,N)$-modules filtr\'es}, Ast\'erisque
+\textbf{319} (2008), Theorem~A. Evaluation modulo $t^2$ kills no
+nonzero central eigenvector at any label, since divisibility by $t^2$
+would put that vector in $\operatorname{Fil}^2$. Thus on an open set
+containing the entire central fibre the evaluated tautological line
+is a line subbundle at every label.
+
+Choose a generator of the multiplier line to identify the symplectic
+Lie algebra with the symmetric square. Rescaling the generator
+preserves the submodule condition. Multiplication by a nonzero vector
+is injective from $H_\tau$ to $\operatorname{Sym}^2U_\tau$ over
+every residue field. Hence the map from
+$\ell_\tau\otimes H_\tau$ has rank two with a locally invertible
+minor. Requiring $N_\tau$ to belong to its image is closed, for
+example by the augmented three-rowed minors. The other condition is
+the vanishing of a vector-bundle map. Both hold identically on the
+central projective product since $N_\tau=0$ there.
+
+This central product is geometrically integral. Let $\eta$ be its
+generic point. Faithful flatness of completion gives vanishing of the
+ideal in $\mathcal O_{Z,x_*}$ and hence in $\mathcal O_{Z,\eta}$ by
+localization. The latter ring is also a localization of the domain
+$\mathcal O_{Z,x_0}$. That localization is injective, so the ideal is
+zero already there. Completion preserves its vanishing. For a finite
+algebra the image on spectra is the support, defined by the radical of
+the structural kernel. Flat base change to a local completion commutes
+with taking this kernel, and a finite integral injection is surjective
+on spectra by lying over. This proves the last assertion.
+\end{proof}

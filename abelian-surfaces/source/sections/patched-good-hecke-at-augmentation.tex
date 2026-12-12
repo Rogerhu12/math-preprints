@@ -1,0 +1,96 @@
+\begin{lemma}[Good Hecke operators at an augmented global deformation]
+\label{lem:augmented-global-hecke}
+Let $\mathcal O$ be the integers of a finite extension of $\mathbb Q_p$.
+Let $P=R_{\rm loc}^{\square}[[z_1,\ldots,z_g]]$ be the local
+presentation ring of a Taylor--Wiles patch. Take all integral
+deformation rings complete noetherian local over $\mathcal O$, with
+the same finite residue field. Suppose the presentations before
+patching give continuous local surjections
+\[
+ P\xrightarrow{\alpha_n}R_n\xrightarrow{\beta_n}R_0.
+\]
+Here $R_n$ is the global deformation ring at auxiliary set $Q_n$
+with the indicated frames. The quotient $R_0$ forgets the extra
+ramification and sets the additional frame variables to zero.
+It represents the original global problem, with its fixed multiplier
+and local conditions. The augmented maps are the identity on the
+specified original local coordinates, in the convention of the
+chosen frames. Suppose the patched coefficient and deck maps retain
+these presentations at every finite truncation, so that the
+augmentation ideal of $S_\infty$ maps to zero in $R_0$.
+
+At each $n$ suppose $R_n$ acts on the actual integral module. For
+$v\notin S\cup Q_n$ assume that the coefficients of the characteristic
+polynomial of the universal geometric Frobenius at $v$ act there as
+the corresponding normalized good Hecke operators. Assume that
+each $v\notin S$ lies outside $Q_n$ eventually. On every fixed
+finite quotient used to form the patched module, assume the
+cardinalities of the finite modules are bounded independently of $n$.
+Then the subsequence defining the patch can retain a surjection
+$\psi:P\twoheadrightarrow R_0$ and elements $h_{v,j}\in P$ for
+all $v\notin S$ and all four polynomial coefficients. They satisfy
+\[
+  h_{v,j}|_{M_\infty}=T_{v,j},\qquad
+  \psi(h_{v,j})=c_{v,j}(r^{\rm univ}_0).
+\]
+At the lift through $\psi$ of any given original global
+representation, each $h_{v,j}$ therefore has precisely the
+original Frobenius value. If the local points, patch coordinates
+and an accompanying ordered torus character of this lift belong
+to the actual old finite Jacquet support, its primary has these
+good Hecke polynomials.
+\end{lemma}
+\begin{proof}
+For every $n$ at which $v\notin Q_n$ lift
+$c_{v,j}(r_n^{\rm univ})\in R_n$ to $h_{v,j,n}\in P$. Formation
+of the characteristic polynomial commutes with the map $\beta_n$.
+Thus $\beta_n\alpha_n(h_{v,j,n})=c_{v,j}(r_0^{\rm univ})$.
+All maximal-ideal-power quotients of $P$ and $R_0$ are finite.
+For any $k$ the local maps $\beta_n\alpha_n\bmod\mathfrak m_0^k$
+factor through the same finite ring $P/\mathfrak m_P^k$. Stabilize
+these maps and all $h_{v,j,n}\bmod\mathfrak m_P^k$ on a single
+diagonal subsequence of the patch, or take their limits in the
+given ultrafilter. The set of pairs $(v,j)$ and of exponents $k$
+is countable. The compatible maps define $\psi$, and the compatible
+lifts define $h_{v,j}$. Each finite target quotient is still hit.
+Compactness of $P$ makes the full image closed, proving
+surjectivity. For each coefficient and each element acted on by a local or
+deck map, the two proposed images have equal reductions in
+every fixed target quotient. Their difference is zero by
+separatedness. This proves the identities in $R_0$ and
+retains both families of maps.
+
+On a fixed finite patch quotient the image of $P$ in the commuting
+endomorphisms is a finite local quotient. Its cardinality is
+bounded by that of the endomorphism set of the underlying finite
+module. Its maximal ideal therefore has bounded nilpotence index:
+every nonzero successive power decreases strictly until zero by
+Nakayama. Hence the action factors through $P/\mathfrak m_P^k$
+for a single $k$ at this truncation. The stabilized $h_{v,j}$ and
+$h_{v,j,n}$ act identically there. The latter acts by $T_{v,j}$.
+Passing over all truncations proves the claimed patched operator
+identity. Restriction to analytic vectors and a finite Jacquet
+window preserves it. A point of the support of a finite module
+has nonzero localized fiber by Nakayama. In its local Artin factor
+the operators $h_{v,j}$ have the residue values just computed.
+\end{proof}
+
+\begin{remark}
+The hypotheses concern the whole integral old tower. In a
+Barsotti--Tate application the presentation may be taken before
+imposing a crystalline Hodge type; the given global representation
+is a point of this unrestricted problem. The support theorem must
+still place its specified local tuple, the patch coordinates
+obtained by $\psi$, and its own refinement in that same
+finite window. When support contains the whole local product
+and all its free patch coordinates, the last check on the free
+coordinates is automatic. This argument needs a global
+representation only at the finite auxiliary levels and at strict
+augmentation. On a reduced disc already contained in old support,
+every annihilator of the old module after a fixed weight
+specialization vanishes pointwise by Nakayama, hence vanishes
+as an analytic function. The resulting character factors through
+the actual specialized old operator algebra. Nonvanishing
+on a different vertex of the common diagram requires its
+own argument.
+\end{remark}

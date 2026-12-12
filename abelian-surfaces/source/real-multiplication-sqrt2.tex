@@ -1,0 +1,1000 @@
+\section{The seven-adic comparison over the real quadratic field of discriminant eight}
+\label{sec:rm-sqrt2-comparison}
+
+This section constructs a Hilbert modular witness over
+$F=\mathbb Q(\sqrt2)$ when the terminal seven-adic residue is
+absolutely irreducible. It also treats two cases with reducible
+residue and computes a Hecke determinant governing the split
+ordinary case. Write $v_+,v_-$ for the two primes
+$(3+\sqrt2),(3-\sqrt2)$, in either order. Both completions are
+$\mathbb Q_7$. The seven-adic comparison uses covariant
+Tate modules, dual to the summands of $H^1$ in the rest of the paper.
+In this section the cyclotomic character has Hodge--Tate weight $1$; it is denoted by
+$\epsilon_p$, and $\omega_p$ denotes its reduction. Dualizing back
+and restoring the convention $\operatorname{HT}(\epsilon_p)=-1$
+gives the $H^1$-summand with inverse cyclotomic determinant and
+the corresponding dual automorphic realization.
+A weight-two system here has weights $\{0,1\}$ at both embeddings.
+At a good place its Weil--Deligne parameter has trivial inertia and
+zero monodromy, and the member in the residue characteristic is crystalline.
+For absolutely irreducible residue the comparison passes from the seven-adic representation
+to a weight-two system over $F$. A congruence at three then reduces
+the required modular witness to a system good outside one place.
+The global existence and final comparison use two results of
+Demb\'el\'e, Dieulefait, Freitas and Pacetti,
+\emph{Serre modularity over real quadratic fields},
+Hexagon 2611.00071v3. The inputs are their Lemma~2.6(i)
+on prescribed lifts of weight two and their Proposition~15.4 on
+weight-two systems with at most one special prime above seven.
+
+\subsection{Fixed determinant and the eight Serre weights}
+
+\begin{lemma}\label{lem:sqrt2-local-seven}
+Let $h:G_{\mathbb Q_7}\to\mathrm{GL}_2(k)$ have determinant
+$\omega_7$, where $k$ is a finite field of characteristic seven.
+Suppose a stable lattice in a regular potentially semistable
+lift $r$ with determinant $\epsilon_7$ reduces to $h$.
+After a finite extension of coefficients, $h$ has a lift of
+weights $\{0,1\}$, still with determinant $\epsilon_7$,
+of one of the following types.
+\begin{enumerate}
+\item potentially crystalline with scalar inertial type of order
+dividing two.
+\item potentially crystalline with inertial characters
+$\widetilde\omega_7^t,\widetilde\omega_7^{-t}$, $t=1$ or $2$.
+\item scalar inertial type of order dividing two with nonzero monodromy.
+\end{enumerate}
+Here $\widetilde\omega_7$ is the Teichm\"uller lift on inertia.
+The extension class in $h$ is part of the assertion.
+
+\end{lemma}
+
+The extension class of the residual representation matters in
+deciding which lifts occur. Comparing crystalline cycles with the
+cycle for the required inertial type detects a point, and the
+exclusion of crystalline points forces nonzero monodromy.
+
+\begin{proof}
+Use the framed deformation ring for $h$ with determinant $\epsilon_7$
+and a coefficient ring large enough for all the types under discussion.
+In S.-N.~Tung, \emph{On the automorphy of 2-dimensional potentially
+semistable deformation rings of $G_{\mathbb Q_p}$},
+Algebra Number Theory 15 (2021), 2173--2194, Theorem~1.2,
+the determinant is $\psi\epsilon_p$, so here $\psi=1$.
+For Hodge weights $a>b$ the algebraic coefficient representation is
+$\det^b\operatorname{Sym}^{a-b-1}$. Since $a+b=1$ and
+$\det\mathrm{WD}(r)|_I=1$, the algebraic and smooth parts both
+have trivial central character on units. In particular every residual
+constituent of the type of $r$ has trivial central character.
+The theorem expresses the fundamental cycle of the special fibre of
+each potentially semistable or potentially crystalline type ring as
+$\sum_W m_W C_W$, where $m_W$ is the corresponding Jordan--H\"older
+multiplicity and the cycles $C_W$ are common to both formulas.
+
+Over an algebraic closure of $k$ the weights of
+$\mathrm{GL}_2(\mathbb F_7)$ are
+$W(d,b)=\operatorname{Sym}^d k^2\otimes\det^b$ with
+$0\le d\le6$ and $b\bmod6$. For completeness, in the homogeneous
+polynomial representation the upper unipotent invariants form the
+line spanned by the $d$th power of the first basis vector. Indeed,
+invariance under translation gives a constant polynomial for degrees
+less than seven, by comparing the highest nonconstant term with its
+translate. Every nonzero submodule has upper unipotent invariants,
+since the generator of this cyclic group acts unipotently. The
+translates of that highest vector by the lower unipotents span the
+whole representation by Vandermonde interpolation, since all
+$\binom dj$ are units. This proves irreducibility. The dimension
+recovers $d$ and the diagonal characters on this line recover $b$.
+There are $6+\binom62+(49-7)/2=42$ semisimple conjugacy classes,
+according as the eigenvalues are scalar, distinct split, or nonsplit.
+Brauer's count of simple modules by prime-to-seven conjugacy classes
+therefore proves exhaustion. The principal congruence subgroup of
+$\mathrm{GL}_2(\mathbb Z_7)$ acts trivially on each smooth simple
+module since its image is a normal finite $7$-group and its nonzero
+invariants are stable under the entire group.
+
+Trivial central character means $d+2b=0\pmod6$.
+Hence $d=0,2,4,6$ and $j=b+d/2$ is either $0$ or $3$ modulo six.
+Each such $C_W$ is effective in the \emph{same} fixed-determinant
+ring. Indeed, choose Hodge weights $(1+d/2,-d/2)$ and the scalar
+type $(\widetilde\omega_7^j)^{\oplus2}$. The sum of the weights is
+one and the square of the scalar character is trivial. The crystalline
+compact type reduces to the single irreducible $W(d,b)$.
+The crystalline cycle formula now identifies $C_W$ with a fundamental
+cycle, possibly zero. Applied to the original lift $r$, the semistable
+formula gives a nonzero sum because the type quotient has a characteristic-zero
+point and is a nonzero flat local ring with nonempty, equidimensional
+special fibre, by the type-ring theorem recalled in Tung, \S1.
+Consequently at least one of the eight $C_W$ is nonzero.
+
+For $t=1,2$, the distinct-character compact type at weight two is the
+inflation of the principal series of $\mathrm{GL}_2(\mathbb F_7)$
+induced from the Borel characters with exponents $a=6-t$, $b=t$
+(the type description is also given in the proof of Lemma~15.3
+in Demb\'el\'e--Dieulefait--Freitas--Pacetti).
+Set $d=a-b$. Its reduction has factors $W(d,b)$ and $W(6-d,a)$.
+To see this, evaluate Brauer characters using lifted eigenvalues
+$x,y$. On a split regular element put $u=y/x$. The sums for the two
+symmetric powers, divided by $x^ay^b$, have exponents $0$ through
+$d$ and $d$ through $6$. Their sum is $1+u^d$, since $u^6=1$ and
+$u\ne1$. This gives the two fixed-line terms of the induced character.
+On a nonsplit element $y=x^7$ and $u=x^6$ has $u^8=1$, $u\ne1$.
+The two initial monomials have ratio
+$x^{6-2d}(xy)^{a-b}=u^{d+1}$. The sums therefore contain all
+powers from $0$ through $7$ and give zero. A scalar gives eight
+times the common central character. Independence of irreducible
+Brauer characters gives each factor in the table with multiplicity one.
+\[
+\begin{array}{c|cc}
+t & (d,b) & (6-d,a)\\ \hline
+1 &(4,1)&(2,5)\\
+2 &(2,2)&(4,4).
+\end{array}
+\]
+If any of these four cycles is nonzero, effectivity gives a
+nonzero crystalline type ring for its row. Of the other four
+weights, $W(0,0), W(0,3)$ are the scalar crystalline types and
+$W(6,0), W(6,3)$ are the reductions of the corresponding scalar
+semistable compact types. Indeed the latter smooth types are the
+Steinberg twists (Tung, \S1), and the Steinberg reduction is
+$\operatorname{Sym}^6$. Its character on prime-to-seven elements
+is the permutation character of the projective line minus one,
+as follows by the geometric-sum calculation above with $d=6$.
+If one of the two one-dimensional cycles is nonzero, a scalar
+crystalline ring is nonzero. In the remaining case a scalar
+semistable ring is nonzero and its crystalline ring has zero
+special-fibre cycle. A nonzero type ring has nonzero special-fibre
+cycle and nonempty generic fibre by the flatness and dimension
+theorem cited above. Its generic-fibre closed points have residue
+fields finite over the coefficient field (Tung, \S1). The semistable
+ring thus has a point and every such point has nonzero monodromy.
+\end{proof}
+
+\subsection{An irreducible residual representation at the terminal prime}
+
+\begin{proposition}\label{prop:sqrt2-irreducible-terminal}
+Let $r:G_F\to\mathrm{GL}_2(E)$ be continuous and unramified outside
+seven, with $E/\mathbb Q_7$ finite and $\det r=\epsilon_7$.
+Assume $r$ is regular potentially semistable at $v_+$ and crystalline
+of weights $\{0,1\}$ at $v_-$. If the reduction $h$ of a stable
+lattice is absolutely irreducible, then $r$ is the seven-adic
+representation of a cuspidal Hilbert automorphic representation
+over $F$, in the indicated Tate convention.
+
+\end{proposition}
+
+The cyclotomic restriction is first tested at seven. The local
+modifications put the two-adic and odd ramified data in the form
+required for lifting, after which twisting recovers the specified
+representation.
+
+\begin{proof}
+Demb\'el\'e--Dieulefait--Freitas--Pacetti, Lemma~4.6, gives absolute
+irreducibility on $G_{F(\zeta_7)}$ because the prime $7>3$ is unramified
+in the real quadratic field $F$, and at $v_-$ the given lift is
+crystalline of weights $\{0,1\}$ with cyclotomic determinant.
+Total oddness follows from that determinant.
+
+At $v_+$ take a weight-two point supplied by the local assertion.
+Choose a geometric irreducible component through it and at $v_-$ choose
+one through the original crystalline point in the crystalline ring.
+Apply Demb\'el\'e--Dieulefait--Freitas--Pacetti, Lemma~2.6(i), to
+the global residue $h$, the set of seven-adic and archimedean places
+and determinant $\epsilon_7$. The field is real quadratic, the
+cyclotomic restriction is absolutely irreducible, the coefficient
+characteristic is odd and distinct from five, and both chosen
+components have parallel weight two. The global determinant is totally
+odd, is unramified outside that set and lifts $\det h$. This produces
+a potentially modular strongly compatible weight-two system over $F$
+with residual representation $h$ at the chosen prime and the stated
+local conditions. It is pure by potential modularity. If the positive
+component was chosen in the last case of the local assertion, the
+crystalline quotient of that scalar type was zero, so the resulting
+point still has nonzero monodromy. Every companion member is absolutely
+irreducible. Indeed, a global character constituent would be de Rham,
+and locally algebraic at the coefficient prime by Serre,
+\emph{Abelian $\ell$-adic representations and elliptic curves},
+Chapter~III, Appendix~A7, Theorem~3, p.~III-52.
+To check the inertia hypothesis there, view the character over a
+finite extension of the coefficient field and restrict scalars to
+$\mathbf Q_\ell$. Over an algebraic closure it is a sum of the
+conjugate characters and is therefore semisimple on inertia. It
+is Hodge--Tate because de Rham representations have this property
+and restriction of coefficient scalars preserves it. The character
+is finite on inertia away from the coefficient prime, since
+the pro-residue-characteristic units
+have finite image in the units of a coefficient field of different
+residue characteristic. Take an even power of $1+\sqrt2$ killing
+those finite local conditions and belonging to the open subgroups
+of local algebraicity at the coefficient prime. The two labelled
+embeddings of this power are inverses and have infinite order.
+Reciprocity thus equates the two integral exponents of the character
+on units, also when the two embeddings induce the same place.
+After removal of a cyclotomic power the character factors through a
+finite narrow ray class group. Its Frobenius eigenvalues at good
+primes have complex absolute value an integral power of the residue
+cardinality. This contradicts weight-one purity, which gives the
+power $1/2$. The purity weight is one since the determinant is
+cyclotomic.
+
+Write $s=\sqrt2$. The characters of $F(\sqrt{5\pm4s})/F$ ramify
+at just one of the two seven-primes. In fact
+$5+4s=(1+s)(3+s)$, the conjugate product is $-7$, and
+$(1+\sqrt{5\pm4s})/2$ satisfies $X^2-X-(1\pm s)$, irreducible and
+separable modulo the dyadic prime. The remaining odd primes away from
+seven are unramified since the radicands are units there. Use the
+character ramified at $v_+$ when a quadratic scalar must be removed, since
+its restriction to inertia is the unique nontrivial quadratic
+character. In the row $t=1$, the exponents become $4,2$ modulo six. In the row $t=2$ they are already even. Each principal-series
+inertial character now has order three. The twist preserves the
+negative crystalline condition and cyclotomic determinant. Denote
+the resulting system by $S$.
+
+If its three-adic residue is reducible,
+Demb\'el\'e--Dieulefait--Freitas--Pacetti, Lemma~15.2, gives
+modularity of $S$. Its hypotheses hold because $S$ is pure,
+irreducible, totally odd, has weight two and cyclotomic determinant,
+and is good outside the one marked place with the indicated
+seven-types. If the three-adic residue $h_3$ is absolutely
+irreducible, the same lemma gives absolute irreducibility over
+$F(\zeta_3)$. The residue has trivial wild inertia at $v_+$.
+Its tame inertia is trivial or unipotent cyclic of order three. Indeed, the characteristic-zero principal-series inertia is cyclic of
+order three, and the special case has unipotent tame inertia after the
+quadratic correction. In a stable lattice the latter factors modulo
+three through a cyclic additive group of order at most three.
+
+In the case of trivial residual inertia choose an unramified lift
+at $v_+$, lifting its Frobenius matrix and then multiplying by the
+square root congruent to one of the required determinant correction.
+Otherwise put the tame generator in the form $I+tE_{12}$ with
+$t\ne0$. A Frobenius matrix commutes with it since $7=1\bmod3$.
+Its determinant is one, so it has the form $aI+bE_{12}$ with
+$a=\pm1$. Lifting $a$ to the same sign and $b,t$ arbitrarily to
+integers, the matrices
+\[
+ I+x\widetilde t E_{12},\qquad
+ \begin{pmatrix}7a&\widetilde b\\0&a\end{pmatrix}
+\]
+for $x\in\mathbb Z_3$ and arithmetic Frobenius satisfy the tame
+relation $x\mapsto 7x$, realize the entire residual representation,
+and have the required cyclotomic determinant.
+Choose the component through this point. Its inertial type is
+trivial, and a specialization lifting the given nonidentity
+unipotent inertia matrix cannot have trivial inertia. Consequently
+every such specialization is special. This also follows from
+Lemma~4.12 of the same paper.
+
+At the unique prime above three retain the crystalline weight-two
+component of $S$, and impose the preceding component at $v_+$.
+Apply Lemma~2.6(i) again, now to $h_3$, with those finite places and
+the real places. The residue is unramified outside this set,
+its cyclotomic restriction is absolutely irreducible, the determinant
+is totally odd and the weight is two. The exceptional characteristic
+five does not arise. This gives a system $S'$ with the same
+three-adic residue, good outside $v_+$ and good or special there.
+Proposition~15.4 of the same paper applies with $K=F$ and $v=v_+$,
+and proves its modularity. Its parallel-weight-two form witnesses
+modularity of $h_3$. Now $S$ at three is de Rham of labelled weights
+$\{0,1\}$, is totally odd and finitely ramified, and has precisely
+this weight-two witness with irreducible cyclotomic restriction.
+Lemma~2.2(ii) of the same paper therefore gives modularity of $S$.
+Undoing the finite quadratic twist supplies a modular witness for $h$
+over $F$.
+
+Apply Tung, Theorem~4.7, to the original $r$. The prime is odd
+and split completely, $h$ is now modular over $F$, its
+cyclotomic restriction is absolutely irreducible, and the two
+local restrictions of $r$ are potentially semistable with distinct
+weights. This gives $r$ up to character twist. To account for the
+twist, write $r=r_f\otimes\chi$. The character line spanned by the
+intertwining isomorphism in $r_f^\vee\otimes r$ shows that $\chi$ is
+de Rham at both seven-primes. It is unramified wherever both
+representations are unramified. On an open subgroup of the local units
+at each seven-prime it is a power of the cyclotomic character, by
+Tate's locally algebraic character theorem (J.-P.~Serre,
+\emph{Abelian $\ell$-adic representations and elliptic curves},
+Chapter~III, Appendix~A7, Theorem~3, p.~III-52). The theorem applies after restriction of
+coefficient scalars, since a character splits into its conjugates
+and so is semisimple on inertia, and the de Rham character is
+Hodge--Tate. Call the powers $n_+,n_-$.
+At every other finite prime its inertia image is finite. Indeed, local units
+modulo their pro-residue-characteristic subgroup are finite, and that
+pro-group has finite image in the units of a seven-adic coefficient
+field. Choose an even power of $1+\sqrt2$ killing all these finite
+conditions and lying in both chosen seven-adic open unit subgroups.
+The two seven-adic images of that power are mutual inverses of
+infinite order. Global reciprocity on this totally positive unit
+gives $n_+=n_-$. Thus $\chi\epsilon_7^{-n_+}$ is finite on inertia
+at every finite place and unramified at almost all of them. It factors
+through a finite narrow ray class group. It is the realization of
+a finite Hecke character, and $\epsilon_7^{n_+}$ is an algebraic
+norm twist. Twisting the cuspidal automorphic representation of $f$
+accordingly gives $r$ itself.
+\end{proof}
+
+\subsection{Two cases with reducible seven-adic residue}
+
+\begin{proposition}\label{prop:sqrt2-reducible-terminal}
+Keep the hypotheses on $r$ at the finite places in the preceding
+proposition, and suppose $r$ is absolutely irreducible at $v_+$ and
+its residual semisimplification is reducible. Either of the following
+additional hypotheses gives modularity over $F$.
+\begin{enumerate}
+\item $r|_{G_{F_{v_-}}}$ is absolutely irreducible or is a nonsplit
+extension of characters over an algebraic closure of $E$.
+\item $r$ has weights $\{0,1\}$ at $v_+$, has an indecomposable
+Weil--Deligne representation there, and becomes a cuspidal Hilbert
+modular representation over a finite totally real Galois extension.
+\end{enumerate}
+
+\end{proposition}
+
+Finite flatness at $v_-$ and reciprocity applied to the totally
+positive unit $(1+\sqrt{2})^2$ constrain the two residual characters
+at the primes above seven. The class number calculation then makes
+their ratio cyclotomic or inverse cyclotomic. This verifies the
+residual character hypothesis common to the two modularity criteria,
+whose remaining local hypotheses are supplied separately in the two
+cases.
+
+\begin{proof}
+Write $h^{\mathrm{ss}}=\theta\oplus\omega_7\theta^{-1}$. The
+finite-flat inertia characters at the crystalline weight-two prime
+are either $1,\omega_7$ or the level-two pair
+$\omega_2,\omega_2^7$, with $\omega_2$ of order $48$
+(Demb\'el\'e--Dieulefait--Freitas--Pacetti, proof of Lemma~4.6).
+The latter pair is interchanged by Frobenius whereas the two residual
+global characters are individually Frobenius invariant. Relabel so
+that $\theta$ is unramified at $v_-$. A residual character has
+prime-to-seven order, so at $v_+$ its inertia is $\omega_7^a$ for
+some $a\bmod6$. It is unramified at every finite place outside seven.
+Let $e=1+\sqrt2$. The two residues of $e^2$ at the seven-primes
+are $4,2$ in some order, both of order three. This unit is totally
+positive. Reciprocity on $e^2$ gives $3\mid a$. Thus $\theta^2$ is
+unramified at every finite place and trivial at both real places.
+The ordinary class number is one by the Minkowski bound
+$\sqrt8/2<2$, so $\theta^2=1$. The ratio of the two residual
+characters is consequently $\omega_7$ or $\omega_7^{-1}$.
+It extends to $G_{\mathbb Q}$ and is nontrivial on both seven-adic
+decomposition groups.
+
+In the first case apply L.~Dieulefait, \emph{Some instances of
+modularity for residually reducible representations in the mixed
+case}, arXiv:2611.04017, Theorem~A. The field is totally real abelian,
+seven splits completely, and irreducibility at $v_+$ gives global
+absolute irreducibility. The determinant gives oddness. At every
+seven-prime the representation is de Rham with distinct weights.
+Partition the primes by absolute irreducibility after extending
+scalars. The hypothesis in the first case gives nonsplitness at each
+reducible prime, and the preceding ray-character calculation verifies
+condition (R). In the second case the same calculation verifies
+condition (R) of Theorem~B$'$ in that paper. In its convention
+$\epsilon_7$ has weight $-1$, so the two Hodge--Tate numbers are
+$0,-1$ at both primes. The assumed totally real Galois extension
+provides condition (3), and $v_+$ provides the indecomposable
+parameter in condition (4). Theorem~B$'$ now applies even if the
+negative restriction splits.
+\end{proof}
+
+\subsection{A direct criterion at three for a surface with real multiplication}
+
+\begin{proposition}\label{prop:sqrt2-direct-three}
+Let $A/F$ be an abelian surface with
+$M=\operatorname{End}^0_F(A)=\operatorname{End}^0_{\overline F}(A)$
+real quadratic. Let $\lambda\mid 3$ be a prime of $M$.
+If the residual $M_\lambda$-representation on the corresponding
+summand of $H^1$ is absolutely irreducible on $G_{F(\zeta_3)}$,
+that summand is attached to a cuspidal Hilbert form of parallel
+weight two.
+\end{proposition}
+
+Positivity of the Rosati involution makes the polarization pairing
+balanced over the real multiplication field, so its restriction to
+each two-dimensional Tate summand determines the determinant. A
+stable lattice gives a residual representation over a field of order
+three or nine, to which residual modularity applies. The Hodge
+decomposition supplies the two labelled weights needed to lift that
+automorphy to the specified summand.
+
+\begin{proof}
+A polarization over $F$ gives an alternating pairing on the rational
+Tate module, with cyclotomic multiplier. Its Rosati involution is
+the identity on $M$ since the nontrivial conjugation would send an
+element of negative norm to its conjugate and would violate positivity
+of the Rosati trace form. The pairing is thus balanced over $M$.
+After extending scalars, different $M$-eigenspaces are orthogonal
+and on each eigenspace the pairing is nondegenerate. Each is
+two-dimensional, since the rational Betti homology is a vector
+space of dimension two over $M$ and comparison identifies its
+scalar extension with the Tate module. The determinant on each
+Tate summand is consequently cyclotomic, and that on its dual
+in $H^1$ is inverse cyclotomic. These assertions only use the
+rational pairing.
+
+The $M_\lambda$-summand admits a stable lattice over
+$\mathcal O_{M_\lambda}$. Indeed, the span of an orbit of any lattice is
+contained in another lattice by compactness, and the orbit span
+contains the original lattice. The residue field of this DVR has
+order three or nine, also when the integral endomorphism order is
+nonmaximal at three. The residual representation is absolutely
+irreducible by hypothesis, and is totally odd by its determinant.
+P.~B.~Allen, C.~Khare and J.~A.~Thorne, \emph{Modularity of
+$\mathrm{PGL}_2(\mathbb F_p)$-representations over totally real
+fields}, Proc. Natl. Acad. Sci. USA 118 (2021), Theorem~1.1,
+therefore gives a weight-zero cuspidal automorphic witness in
+their normalization. Apply their Theorem~2.3 to the actual
+$H^1$-summand in that same normalization. The coefficient prime
+is odd, the cyclotomic irreducibility is the given assumption,
+and smooth proper base change gives finite ramification. The
+de Rham comparison for the abelian surface gives the labelled
+weights $0,1$ in the convention of their theorem. On each
+$M$-eigenspace the Hodge decomposition consists of conjugate
+$(1,0)$ and $(0,1)$ lines since $M$ is real and acts on homology
+with rank two. The fourth hypothesis is the witness just obtained.
+The resulting weight-zero automorphic representation has parallel
+classical weight two.
+\end{proof}
+
+\subsection{Exclusion of a prescribed ordinary family at seven}
+
+For this calculation use the dual convention
+$\operatorname{HT}(\epsilon_7)=-1$, determinant
+$\epsilon_7^{-1}$ and the local reciprocity map for which
+$\epsilon_7(\operatorname{Art}(u))=u$ on units and
+$\epsilon_7(\operatorname{Art}(7))=1$. Let $B$ be the reduced
+quotient of the fixed-determinant global pseudodeformation ring
+of $1+\omega_7^{-1}$, unramified outside seven, on which there
+are specified subcharacters at both places. The subcharacters
+at $v_+$ and $v_-$ reduce to $\omega_7^{-1}$ and $1$ respectively.
+Concretely, at a globally absolutely irreducible point these
+characters describe genuine stable lines. Specifying a direction
+in a pseudorepresentation uses the ordinary identities of L.~Pan,
+\emph{The Fontaine--Mazur conjecture in the residually reducible
+case}, J. Amer. Math. Soc. 35 (2022), arXiv:1901.07166v2,
+Definition~5.3.2. In a matrix realization the identity is
+$(r(g)-a(g))(r(h)-b(h))=0$, with $a,b$ the specified subcharacter
+and quotient. Equivalence with its trace against all $r(t)$ follows
+from nondegeneracy of the matrix trace pairing and Burnside's theorem.
+To see it specifies the line in families near an irreducible point,
+diagonalize one inertia element with distinct residual eigenvalues.
+The displayed identity with $h$ that element forces its $a$-eigenline
+to be an $a$-line for every $g$. The two characters are unique with
+their given reductions. Their values are recovered from the distinct
+roots at this inertia element and the two traces of $g$ and of its
+product with that element.
+
+Let $\mu_\pm$ be the two subcharacters composed with local reciprocity.
+Write $w_{j,k}$ for the weight given on units by $u^j,u^k$.
+The two restrictions to principal units give the formal weight ring
+$\Lambda=\mathcal O[[T_+,T_-]]$. A component below always carries
+its reduced structure.
+
+\begin{lemma}\label{lem:sqrt2-reverse-family}
+There is no integral closed subscheme $D\subset\operatorname{Spec} B$
+with all three of the following properties.
+\begin{enumerate}
+\item its globally absolutely irreducible characteristic-zero points
+are dense.
+\item on $D$ the entire positive subcharacter is
+$\mu_+=\epsilon_7^{-1}\circ\operatorname{Art}$.
+\item $D$ maps finitely and surjectively to the negative weight
+disc $\operatorname{Spec}\mathcal O[[T_-]]$.
+\end{enumerate}
+\end{lemma}
+
+Finiteness over the weight algebra permits a test at a special
+weight. The extension groups restrict the possible
+specialization, and the integral Hecke determinant below rules it
+out modulo $49$.
+
+\begin{proof}
+Pan, Theorem~5.1.2(1) and \S5.7.12, make $B$ finite over $\Lambda$.
+The field is real abelian, seven splits, the determinant is totally
+odd and de Rham, and the ratio of residual characters extends to
+$G_{\mathbb Q}$ and is locally nontrivial at both primes. Exchanging
+the choice of character on one weight disc amounts to inverting
+that variable's universal character and multiplying by the fixed
+determinant.
+
+Assume that $D$ exists. Choose a globally irreducible closed
+coefficient point $y$ of $D$ outside all components of $B$ which
+do not contain $D$. At $y$ the characteristic-zero deformation
+problem is that of matrices with two stable lines and fixed
+determinant. Put $V=\operatorname{ad}^0r_y$ and let
+$\mathfrak b_v\subset V$ be the traceless endomorphisms preserving
+the chosen line. The complex controlling the deformation problem is
+the shifted cone of the map
+\[
+ C^\bullet(G_{F,S},V)\oplus
+ \bigoplus_{v\mid7}C^\bullet(G_v,\mathfrak b_v)
+ \longrightarrow \bigoplus_{v\mid7} C^\bullet(G_v,V),
+\]
+where the map subtracts the two restrictions. Indeed a lift through
+a square-zero extension consists of matrix lifts in the three
+groups and local changes of basis identifying the restrictions.
+The multiplication errors of the lifts are degree-two cochains
+and the errors of the changes of basis are degree-one cochains.
+Associativity gives the cone cocycle condition, and changing the lifts
+adds a coboundary. Its vanishing is equivalent to being able to
+choose compatible lifts. In degree one the same calculation
+identifies equivalence classes of tangent vectors with $H^1$.
+Absolute irreducibility gives $H^0=0$, and Tate--Poitou duality gives
+$H^3=0$ since the cokernel of the global to local map on $H^2(V)$
+pairs with the global invariants of $V^\vee(1)$, which vanish since
+$r_y\not\simeq r_y(1)$ by their determinants. The global Euler
+characteristic is $-4$ (two negative adjoint eigenvalues at each real
+place). Each seven-place has $\chi(G_v,\mathfrak b_v)=-2$ and
+$\chi(G_v,V)=-3$. Thus the cone has $h^1-h^2=4-2=2$.
+For clarity, one can first use the ordinary pseudodeformation ring
+before reduction in this dimension estimate. At a split absolutely
+irreducible coefficient point, matrix deformations up to conjugacy
+and pseudodeformations agree by G.~Chenevier,
+\emph{The $p$-adic analytic space of pseudocharacters of a profinite
+group and pseudorepresentations over arbitrary rings},
+Theorem~2.22(i). Reduction preserves the component dimensions. A presentation
+of the completed integral ring is justified by B\"ockle--Juschka,
+\emph{Equidimensionality of universal pseudodeformation rings
+in characteristic $p$ for absolute Galois groups of $p$-adic
+fields}, Corollaries~4.8.7 and 4.8.8. Their comparison for
+general profinite groups applies to $G_{F,S}$, whose open
+subgroups have finite-dimensional $H^1(-,\mathbb F_7)$ by
+global class field theory. It commutes with the fixed determinant
+and the closed identities specifying the two stable lines.
+A presentation
+with $h^1$ generators and at most $h^2$ relations gives local
+dimension at least two at every such component. Hence some
+component $A$ containing $D$ has dimension at least three,
+including the DVR dimension. Finiteness over the three-dimensional
+domain $\Lambda$ makes $A$ finite and dominant over $\Lambda$.
+
+Put
+\[
+ g=\operatorname{Norm}_{\operatorname{Frac}A/\operatorname{Frac}\Lambda}
+             (1-\mu_+(7)).
+\]
+This belongs to $\Lambda$, which is normal, since $A$ is finite
+over it. The characteristic polynomial shows that its constant
+term lies in the ideal $(1-\mu_+(7))A$. Surjectivity of $D$ onto
+the negative disc gives a point of weight $w_{-1,6}$, where this
+ideal vanishes. Thus $g(w_{-1,6})=0$. The evaluations at
+$w_{-1,6}$ and $w_{41,6}$ coincide modulo $49\mathcal O$ because
+$u^{42}=1\pmod {49}$ for every $u\in\mathbb Z_7^\times$. Hence
+\[
+                 g(w_{41,6})\in49\mathcal O.                 \tag{*}
+\]
+
+Every geometric point of the characteristic-zero fibre of $A$ at
+$w_{41,6}$ is globally absolutely irreducible. A global constituent
+would have on the two unit groups exponents in $\{41,-42\}$ and
+$\{6,-7\}$. On the two conjugates of the totally positive unit
+$(1+\sqrt2)^2$ their product must equal one. These conjugates
+are inverses of infinite order, forcing the two exponents to agree,
+which is impossible. At each point both ordered subcharacters have
+strictly smaller Hodge--Tate numbers than their quotients, namely
+$-41<42$ and $-6<7$. Write $a,b$ for the subcharacter and quotient
+at a place of weight $j=41,6$. Each equals an unramified character
+times a power of $\epsilon_7$. Indeed its prescribed power on
+principal units also gives the prescribed tame character, since
+$41\equiv-1$ and $6\equiv0\bmod6$ and the lifts of the fixed tame
+characters are unique. Both characters are therefore crystalline.
+The character $a/b$ has weight $-2j-1<-1$. Its invariant space
+and that of its Tate-twisted dual vanish. Local duality and the
+Euler characteristic give $h^1(a/b)=1$, while the crystalline
+Bloch--Kato dimension formula gives $h^1_f(a/b)=1$.
+Consequently every extension of $b$ by $a$ is crystalline.
+Pan, Theorem~5.1.2(2), now gives a character twist of a cuspidal
+Hilbert form over $F$. The local crystallinity just proved makes
+the twisting character de Rham, by its occurrence in the tensor
+product with the dual of the form's representation. The unit
+calculation in the proof of Proposition~\ref{prop:sqrt2-irreducible-terminal}
+identifies the twist with an algebraic Hecke character. Thus the
+point itself has a cuspidal Hilbert form. It cannot be dihedral, since a quadratic
+self-twist of the global representation would also preserve the two
+distinct residual characters, so their ratio would be quadratic,
+whereas $\omega_7$ has order six. Crystallinity gives unramified
+Weil action and zero monodromy at the seven-places. All finite smooth local factors
+are spherical by local--global compatibility. Precisely,
+C.~Skinner, \emph{A note on the $p$-adic Galois representations
+attached to Hilbert modular forms}, equation~(1) and Theorem~1,
+gives the full Frobenius-semisimplified Weil--Deligne parameter
+at every finite place, including the places over seven.
+The infinity weights are $(84,14)$, both at least two and
+even; the unitary central character is trivial and its common
+weight is $w=0$. These check the parity and central-weight
+hypotheses of that theorem. Frobenius semisimplification
+does not discard the monodromy operator.
+
+The geometric points in this fibre all have multiplicity one.
+In fact the fixed-weight tangent space there injects into the
+Bloch--Kato group $H^1_f(F,V)$, for the following reason. At each
+seven-place write $a,b$ for the actual subcharacter and quotient.
+The quotient $V/\mathfrak b_v$ has character $b/a$ of Hodge--Tate
+weight $2j+1$, hence no invariants. Therefore
+$H^1(\mathfrak b_v)\hookrightarrow H^1(V)$ and the invariant
+dimensions of the two modules agree. Local duality and the two
+graded pieces $a/b,1$ give $H^2(\mathfrak b_v)=0$ and
+$H^1(\mathfrak b_v)\twoheadrightarrow H^1(1)$ because the obstruction
+groups for $a/b$ and $1$ vanish since the dual twists have nonzero
+weights. Fixing the weight makes the last class unramified,
+cutting the dimension by one. Thus the local tangent subspace
+has dimension $1+h^0(V)$. Both adjoint modules in this injection
+are crystalline. The crystalline Bloch--Kato dimension formula
+gives $h^1_f(\mathfrak b_v)=h^1_f(V)=1+h^0(V)$ since just $a/b$
+contributes to $D_{\mathrm{dR}}/\mathrm{Fil}^0$. The first
+crystalline group maps to $H^1_f(1)=H^1_{\rm unr}(1)$, so the
+fixed-weight condition gives precisely $H^1_f(V)$. Away from seven
+all deformations are unramified. J.~Newton and J.~Thorne,
+\emph{Adjoint Selmer groups of automorphic Galois representations
+of unitary type}, Theorem~5.4, gives the vanishing of the global
+adjoint Selmer group for this non-CM cuspidal Hilbert form directly
+over $F$. The trace-zero adjoint is a direct summand of the full adjoint
+over the coefficient field.
+Consequently the relative tangent space is zero.
+
+After a residue-field extension, the completed weight ring at
+$w_{41,6}$ thus surjects onto the completed local ring at each
+point of $A$ above it, by Nakayama applied successively to powers
+of the maximal ideal. Both rings have dimension two because $A$ is an
+integral finite extension of the normal weight ring, so going-down
+and incomparability give equality of heights. A nonzero ideal of
+the two-dimensional regular local source would lower dimension.
+The completions are therefore isomorphic. The norm in (*) is the
+product of $1-U_y$ over the geometric fibre, where
+$U_y=\mu_{+,y}(7)$. For each form and each fixed residual ordering
+there is at most one such point, because good Frobenius traces
+determine the pseudorepresentation and the distinct residual
+inertial roots determine the ordered characters.
+
+Let $T^{\rm sm}_+$ be the spherical double coset at $v_+$, with
+unnormalized counting measure on neighbours, and let $\mathcal S$
+be the spherical definite quaternionic space of weights $(84,14)$
+and trivial central character. Jacquet--Langlands with multiplicity
+one includes every preceding packet in $\mathcal S$. At $v_+$ its
+ordinary root is a unit $U_y$ and the complementary root is
+$7^{83}/U_y$. To see the normalization directly,
+write $\mathrm{ur}(z)$ for the unramified character taking
+geometric Frobenius to $z$. The two crystalline characters are
+\[
+    \mathrm{ur}(U_y)\epsilon_7^{41},
+    \qquad \mathrm{ur}(U_y^{-1})\epsilon_7^{-42}.
+\]
+Indeed the values on units give the exponents and
+$\epsilon_7(\operatorname{Art}(7))=1$.
+In contrast, the Frobenius eigenvalue of the crystalline module
+of $\epsilon_7$ is $7^{-1}$, since its invariant basis is
+$t^{-1}e$ for the cyclotomic period $t$ and a Tate basis $e$.
+Exactness on crystalline representations therefore gives roots
+$7^{-41}U_y$ and $7^{42}/U_y$ even for a nonsplit extension.
+Their sum is the unaveraged spherical eigenvalue by Skinner's
+formula~(2), since the twist by $|\det|^{-1/2}$ introduces precisely
+the factor $7^{1/2}$ of the counting double coset.
+Multiplication by $7^{41}$ now gives the two roots asserted above,
+in agreement with Pan, \S5.2.1--5.2.2. Thus
+$1-7^{41}T^{\rm sm}_+$ on this eigenline has eigenvalue
+congruent to $1-U_y$ modulo $49$, since $U_y$ is a unit.
+The full determinant $\det_{\mathcal S}(1-7^{41}T^{\rm sm}_+)$
+is therefore divisible by $49$ if the remaining eigenvalues of
+$7^{41}T^{\rm sm}_+$ are integral. The calculation below proves
+integrality and gives determinant $28$ modulo $49$, a contradiction.
+\end{proof}
+
+\begin{lemma}\label{lem:sqrt2-brandt-determinant}
+In the notation of Lemma~\ref{lem:sqrt2-reverse-family},
+$7^{41}T^{\rm sm}_+$ preserves a seven-integral lattice of
+$\mathcal S$, and
+$\det_{\mathcal S}(1-7^{41}T^{\rm sm}_+)\equiv28\pmod {49}$.
+\end{lemma}
+
+The computation uses the two real embeddings to specify the order
+and the place over seven. Acting on the indicated symmetric
+powers gives an integral matrix, so elimination modulo $49$
+suffices to detect the determinant.
+
+\begin{proof}
+Write $s=\sqrt2$, $R=\mathbb Z[s]$, $\pi=3+s$, and order the
+embeddings so that $(\pi)=v_+$. In $D=(-1,-1)_F$ put $i^2=j^2=-1$
+and $ij=-ji$. It is definite at both real places. At the dyadic
+place its local invariant is twice the invariant of the rational
+Hamilton algebra, hence zero. It splits at every other finite place
+as well. Put $u=(1+i)/s$, $v=(1+j)/s$. The $R$-span
+$O$ of $1,u,v,uv$ is an order, by
+$u^2=su-1$, $v^2=sv-1$ and $vu=su+sv-1-uv$.
+Its reduced discriminant is one, since the change of basis from
+$1,i,j,ij$ has determinant $1/4$ and the latter order has
+reduced discriminant four. Hence $O$ is maximal.
+
+In doubled coordinates $2x=a+bi+cj+dij$, membership in $O$
+is tested by integrality of
+$(a-b-c+d)/2$, $(b-d)/s$, $(c-d)/s$ and $d$.
+For a norm-one element each coordinate and its conjugate have
+absolute value at most two and belong to $R$. The possibilities
+are $0,\pm1,\pm2,\pm s$. For a coordinate $A+Bs$ the two
+inequalities say $|A|+|B|s\le2$.
+The norm equation is $a^2+b^2+c^2+d^2=4$. There are eight
+one-coordinate vectors $\pm2$, sixteen sign vectors with all
+coordinates $\pm1$, and twenty-four vectors with two entries
+$\pm s$ and other entries zero. The other possibility from the sum
+of squares, $(\pm s,\pm1,\pm1,0)$ up to permutation, fails
+$(a-b-c+d)/2\in R$ since its $s$ coefficient is a half-integer.
+All the forty-eight listed vectors pass the integrality tests.
+Call their group $G$. The unit $1+s$ has norm $-1$ and generates
+the free part of $R^\times$. Indeed, a unit $1<x<1+s$ with conjugate
+$\pm x^{-1}$ would have $s$-coefficient
+$(x\mp x^{-1})/(2s)$ strictly between zero and one. Descent by
+powers of $1+s$ proves the assertion. Totally positive units are
+therefore squares. Every unit of $O$ is a central unit times a
+norm-one unit, so its projective unit group has order $24$.
+
+The ideal class number of $R$ is one as above. For the quadratic
+character of conductor eight,
+$\sum_{a=1}^8\chi(a)a^2=16$ and both its zeroth and first
+moments vanish. The generalized Bernoulli formula yields
+$L(-1,\chi)=-1$, hence $\zeta_F(-1)=1/12$.
+J.~Voight, \emph{Quaternion Algebras}, Main Theorem~26.1.5,
+applies to this totally definite maximal order, with empty finite
+discriminant and trivial level. Its total mass is
+$2^{1-2}|\zeta_F(-1)|=1/24$. The class of $O$ already contributes
+$1/24$, so there is a single right ideal class. The full spherical
+quaternionic space is thus the $G$-invariant part of the algebraic
+coefficient module. Its positive symmetric powers exclude
+one-dimensional norm characters, so it equals the cuspidal space.
+
+Put $\beta=1+i+(1+j)/s$, $\alpha=\beta i$. Both lie in $O$
+and have norm $\pi$. At $v_+$, the local right ideals of the
+double coset for $T^{\rm sm}_+$ are determined by the image lines
+modulo seven. The following explicit calculation gives exactly
+six among the forty-eight $g\alpha$ for each line. At all other
+finite places each is a unit, so this is also the global list
+of eight neighbours. A choice of inverse double-coset convention
+gives the same action since quaternion conjugation takes norm-$\pi$
+generators to norm-$\pi$ generators and the scalar centre acts
+trivially. Write
+$W=\operatorname{Sym}^{82}\otimes\operatorname{Sym}^{12}$
+using the two local embeddings, write $\rho$ for this action and
+put $P=48^{-1}\sum_{g\in G}\rho(g)$. On $W^G$ the normalized
+operator is
+\[
+             8\pi_-^{35}P\rho(\alpha).
+\]
+Indeed the two determinant powers are $-41,-6$, respectively,
+giving $7^{41}\pi_+^{-41}\pi_-^{-6}=\pi_-^{35}$.
+The norm-one units act integrally and $48$ is a seven-adic unit.
+The operator maps $W$ into the direct summand $W^G$, so that its
+complementary diagonal block on $W$ is zero. This proves integrality
+and allows the calculation of $\det(1-7^{41}T^{\rm sm}_+)$ on $W$.
+
+Here are explicit entries and a finite recursion for the determinant.
+All computations in what follows are modulo $49$. Take
+$s_+=39$, $s_-=10$, $z=17$ (thus $z^2=-5$), and set
+\[
+ i=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ j=\begin{pmatrix}2&z\\z&-2\end{pmatrix}.
+\]
+These are integral local splitting coordinates. Hensel's lemma
+lifts $z^2=-5$ and the four quaternion basis matrices are
+independent modulo seven, as may also be checked from the
+unit discriminant of $1,i,j,ij$ at seven. Evaluating the doubled
+coordinates for the forty-eight elements above gives pairs
+$(g_+,g_-)$. The images of $\alpha$ are
+\[
+ A=\begin{pmatrix}12&14\\6&35\end{pmatrix},\quad
+ B_0=\begin{pmatrix}35&33\\45&12\end{pmatrix}.
+\]
+For the claimed neighbour count take a nonzero column $(x,y)^t$
+of $g_+ A\bmod7$, recording $y/x$ if $x\ne0$ and $\infty$ otherwise.
+In the order $0,1,2,3,4,5,6,\infty$ the counts are
+$(6,6,6,6,6,6,6,6)$.
+
+Put $U=\left(\begin{smallmatrix}12&0\\6&1\end{smallmatrix}\right)$,
+$V=\left(\begin{smallmatrix}1&14/12\\0&1\end{smallmatrix}\right)$.
+Then $A=U\operatorname{diag}(1,28)V$, with $28^2=0$.
+On $\operatorname{Sym}^{82}$ the middle factor kills all except the
+first two coordinates. Using $\det(1-XY)=\det(1-YX)$ first to move
+the common factors through the sum and then to contract onto these
+two coordinates gives the $26$-row matrix
+\[
+ H=I_{26}-\frac{8\cdot13^{35}}{48}
+        \sum_{g\in G} L(Vg_+ U)\otimes \operatorname{Sym}^{12}(B_0g_-),
+\]
+where $13=\pi_-$ in these coordinates and
+\[
+ L\!\begin{pmatrix}a&b\\c&d\end{pmatrix}=
+ \begin{pmatrix}
+ a^{82}&a^{81}b\\
+ 28\cdot82a^{81}c&28(81a^{80}bc+a^{81}d)
+ \end{pmatrix}.
+\]
+For full reproducibility the following recurrence suffices to evaluate
+every entry. To form column $j$ of $\operatorname{Sym}^{12}(M)$,
+start with $f_0=1$, $f_i=0$ for $1\le i\le12$. Repeat
+$f_i\gets M_{11}f_i+M_{21}f_{i-1}$ exactly $12-j$ times and
+$f_i\gets M_{12}f_i+M_{22}f_{i-1}$ exactly $j$ times, updating
+in descending order $12,\ldots,0$ with $f_{-1}=0$. Insert these
+columns in $H$, in lexicographic tensor basis order. Starting at
+the upper left of the active block, scan its entries row by row
+for the first unit. Swap its row and column to the corner, accumulate
+the product of this pivot and the two permutation signs, and replace
+the remaining block by $H_{ij}-H_{i1}H_{11}^{-1}H_{1j}$ in its
+current indices. This gives $25$ unit pivots, signed product $17$,
+and last entry $42$, hence $\det H=17\cdot42=28\bmod49$.
+\end{proof}
+
+\subsection{Reduction of a geometric real-multiplication system to the terminal member}
+
+\begin{proposition}\label{prop:sqrt2-conductor-reduction}
+Let $A/F$ be an abelian surface with
+$\operatorname{End}^0_F(A)=\operatorname{End}^0_{\overline F}(A)=M$
+real quadratic and fix either prime $v_+$ above seven.
+Write $\mathcal V$ for its system of two-dimensional $M$-linear
+Tate modules. Either $\mathcal V$ comes from a parallel-weight-two
+cuspidal Hilbert form over $F$, or there is a potentially Hilbert
+modular, pure, strongly compatible two-dimensional system over $F$
+with a seven-adic member $r$ satisfying the following conditions.
+\begin{enumerate}
+\item Its determinant is $\epsilon_7$. It is unramified outside $v_+$
+and the other seven-prime, and crystalline of weights $\{0,1\}$
+at the latter prime.
+\item At $v_+$ it is regular potentially crystalline. Its Weil inertia
+is absolutely irreducible and hence so is its restriction to
+$G_{F_{v_+}}$. Its system is good at every finite place except $v_+$.
+\item If $r$ is Hilbert modular over $F$, the original system
+$\mathcal V$ comes from a parallel-weight-two cuspidal Hilbert
+form over $F$.
+\end{enumerate}
+In particular the preceding irreducible-residue proposition and
+either criterion in Proposition~\ref{prop:sqrt2-reducible-terminal}
+apply to this reduction.
+\end{proposition}
+
+First compare the conductor and determinant on the two
+coefficient planes. The possible residual alternatives at three
+and seven then yield a source at one prime, which is fixed at all
+the others by the common Frobenius coefficients.
+
+\begin{proof}
+First verify the input to the conductor reduction. If $\lambda\mid p$
+in $M$, project $V_p(A)$ to the factor over $M_\lambda$ of
+$M\otimes\mathbb Q_p$. Its dimension is two by Betti comparison,
+and its determinant is $\epsilon_p$ by the balanced alternating
+pairing in the proof of Proposition~\ref{prop:sqrt2-direct-three}.
+The rational pairing is perfect for every polarization degree.
+For any finite $L/F$, Faltings,
+\emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber
+Zahlk\"orpern}, \S5, S\"atze~3 and~4, gives semisimplicity and
+$\operatorname{End}_{G_L}(V_p(A))=M\otimes\mathbb Q_p$.
+After extending to an algebraic closure this commutant consists of
+one scalar on each of the two planes. Indeed it is the common kernel
+of commutators with a finite basis of the algebra spanned by the
+group image, and characteristic-zero semisimple modules remain
+semisimple after scalar extension. Reducibility of a plane would
+give an additional idempotent. Thus each plane remains absolutely
+irreducible on every such $G_L$. In particular it is not induced
+from a character of any quadratic extension.
+
+The Tate module is crystalline at good places above $p$ and de Rham
+at all places above $p$, and the plane inherits these properties.
+The Hodge decomposition on each of the two real eigenspaces of $M$
+has one line of each of the types $(1,0),(0,1)$, which complex
+conjugation interchanges. Thus each labelled pair of weights is
+$\{0,1\}$. At a good place of residue cardinality $q$ let $\Phi$
+denote the Frobenius endomorphism of the special fibre. Choose
+$u\in M$ with $u^2=d$ a nonsquare positive integer and
+$M=\mathbb Q(u)$. For $z=\Phi,u\Phi$ let $t_z$ denote its trace
+on the full prime-to-residue-characteristic Tate module. These are
+rational and independent of the coefficient prime by J.~S.~Milne,
+\emph{Abelian Varieties}, in \emph{Arithmetic Geometry},
+Proposition~12.9, clearing denominators
+for a rational endomorphism. Good reduction specializes $u$ over
+the residue field, so that it commutes with $\Phi$.
+The two plane traces have sum $t_\Phi$ and their difference times
+the first image of $u$ equals $t_{u\Phi}$. They are consequently
+the two images of $(t_\Phi+t_{u\Phi}/u)/2\in M$. Together with
+the determinant $q$, this gives one weakly compatible system over
+$M$, pure of weight one by the Weil bounds. The alternating form,
+whose multiplier takes value $-1$ at every real conjugation, supplies
+the required totally odd polarization. Barnet-Lamb, Gee, Geraghty
+and Taylor, \emph{Potential automorphy and change of weight},
+Corollary~5.4.2, now gives a totally real finite Galois extension
+$E/F$ over which the system is cuspidal automorphic. One may apply
+their normalization to the dual system and dualize the result.
+
+Compatibility at the residue characteristic is also needed at each
+individual finite place $v$. Choose $w\mid v$ in $E$, let
+$D=\operatorname{Gal}(E_w/F_v)$ be its decomposition subgroup
+and put $L=E^D$. This group is solvable, since wild inertia is a
+finite $p$-group for the residue characteristic $p$, the tame
+inertia quotient is cyclic and the unramified quotient is cyclic.
+The completion of $L$ at $w|_L$ is $F_v$. Solvable descent for an
+irreducible polarized automorphic restriction, Barnet-Lamb,
+Geraghty, Harris and Taylor, \emph{A family of Calabi--Yau varieties
+and potential automorphy II}, Lemma~1.3, gives a cuspidal Hilbert
+form over $L$ for the restriction of a chosen plane. Irreducibility
+over $E$ was proved above, and its dual is its twist by its inverse
+determinant. This same form realizes every member of the restricted
+system after identifying coefficient embeddings. Indeed the good
+Frobenius roots over $L$ are powers of those over $F$, so the
+identity of good polynomials at the chosen coefficient prime is
+an algebraic identity for all primes. Chebotarev and
+Brauer--Nesbitt identify the semisimple representations.
+At $w|_L$ apply C.~Skinner, \emph{A note on the $p$-adic Galois
+representations attached to Hilbert modular forms}, Doc. Math.
+14 (2009), equation~(1) away from the coefficient characteristic
+and Theorem~1 in the coefficient characteristic. The form is of
+parallel weight two and hence of motivic weight as required there.
+The Frobenius-semisimplified Weil--Deligne representations in both
+comparisons include monodromy and have the same local parameter.
+Since the completion is $F_v$, this gives the required strong
+compatibility for the labelled plane over $F$.
+
+The prime two is ramified in $F$ of discriminant eight and
+$7=(3+\sqrt2)(3-\sqrt2)$ splits. Apply
+Demb\'el\'e--Dieulefait--Freitas--Pacetti, Proposition~6.2,
+with $\ell=7$. The preceding paragraphs verify its hypotheses
+of a nondihedral, potentially modular weight-two system in the
+sense of their \S2. The totally even finite factor of its
+determinant is trivial. The following verification records which features of the chosen
+realization are retained by this application.
+
+In their Lemma~6.1 a prime of split rational norm $q$ is introduced
+with $q>N>7$. The retained order-$N$ inertia at that prime and
+the choice of its Frobenius give nonsolvable residual image in
+each characteristic needed to clear the original conductor, and
+adequate cyclotomic image in odd characteristic
+(their Proposition~3.1). The unique dyadic completion allows a
+single ordinary or potentially nonordinary condition. Their
+Lemmas~4.8, 4.9 and 2.6(iii) give the crystalline replacement
+there, and Lemma~2.3 applies to the old member in its ordinary
+or potentially nonordinary case. At the remaining bad odd
+characteristics use the regular crystalline components of
+Lemma~4.1, with the weight-two replacements at seven in
+Lemma~6.1 whenever the next nonsplit coefficient prime requires
+a weight-two source for the backward lifting theorem. Thus
+each new system has the specified cleared places good.
+
+With the auxiliary place still present, switch in characteristic
+seven. At $v_+$ choose the potentially Barsotti--Tate type of
+their Theorem~4.15, and at $v_-$ a regular crystalline potentially
+diagonalizable component. Lemma~2.6(ii) applies with the adequate
+cyclotomic residue guaranteed by the auxiliary place. The new
+system has a weight-two label at one embedding of $F$, and the
+conjugate of the auxiliary place is good. Enlarge its coefficient
+field to contain $F$. At $q$ one can choose a coefficient embedding
+putting this label at the good conjugate place, since either
+embedding of $F$ extends to the coefficient field. This operation
+conjugates the coefficient values of a fixed Weil--Deligne
+parameter and thus preserves the good condition at that place.
+Keep its crystalline weight-two component and prescribe a regular
+crystalline potentially diagonalizable lift at the auxiliary place.
+The retained Weil inertia at $v_+$ stays absolutely irreducible
+modulo $q$ by Theorem~4.15, since $q>7$. It lies in
+$G_{F(\zeta_q)}$, as $F(\zeta_q)/F$ is unramified at $v_+$.
+For solvable residue the solvable Artin witness and the split-$q$
+lifting step of Proposition~6.2 already prove modularity.
+One can also use the prescribed replacement uniformly at this
+last step. Its cyclotomic image is absolutely irreducible and
+$q>7$, so the rank-two adequacy criterion of Barnet-Lamb, Gee
+and Geraghty, \emph{Serre weights for rank two unitary groups},
+Proposition~A.2.1, gives adequacy. The fixed determinant
+$\epsilon_q$ lifts the residual determinant and both selected
+coefficient-prime components are potentially diagonalizable.
+Lemma~2.6(ii) gives the replacement in either case. It is good
+away from $v_+$, and modularity returns across this characteristic
+by Lemma~2.2(i), since $q$ splits completely.
+
+In the final seven-adic realization, place the preserved
+weight-two label at $v_-$ by the same extension-of-embeddings
+argument. This coefficient choice does not move the finite place
+$v_+$ of the base field carrying its irreducible Weil inertia.
+At $v_-$ the good parameter gives an actual crystalline member.
+At $v_+$ the potentially semistable representation has finite
+Weil inertia of the prescribed type and zero monodromy, and hence
+is potentially crystalline. A Galois-stable line there would give
+a Weil-stable line by exactness of the potentially semistable
+comparison, contradicting irreducibility on inertia.
+The determinant stays cyclotomic. By the backward implications
+of Proposition~6.2, modularity of this member gives modularity
+of the original geometric system over $F$. The original labelled
+weight differences are one, so its form has parallel classical
+weight two. Equality at all coefficient primes follows from the
+common good Frobenius polynomials as above.
+\end{proof}

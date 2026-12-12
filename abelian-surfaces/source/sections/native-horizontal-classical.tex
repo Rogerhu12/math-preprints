@@ -1,0 +1,201 @@
+\section{Classical lifting from the total horizontal kernel}
+\label{sec:asm-total-classical}
+
+Use the cells and stabilizers of
+Sections~\ref{plh:section} and \ref{phl:section}. At each
+absolute label $i$ let $S_i$ be the scalar line of weight
+$(2,2;-2)$ with external character $\lambda=(1,1;2)$.
+Denote by $A_i,O_i,X_i$ its restrictions to $C_0$,
+$C_1\cup C_2,C_3$, respectively, extended by zero.
+All restrictions use the inverse image of the ambient
+structure sheaf. In particular normal germs are retained.
+Put $Q_i^c=S_i/X_i$ and $B_i=\ker(S_i\to A_i)$.
+The support sequences give
+\[
+ 0\to O_i\to Q_i^c\to A_i\to0,\qquad
+ 0\to X_i\to B_i\to O_i\to0 .
+\]
+Write $e_i:A_i\to O_i[1]$ for the first boundary.
+Let $D_i$ be the middle-orbit analytic coefficient for
+the rank-one Verma of weight $(-2,2;2)$ at $u_2$,
+extended by zero. There is a sequence
+\begin{equation}\label{eq:asm-source-constants}
+             0\to O_i\xrightarrow{c_i}D_i\to T_i\to0 .
+\end{equation}
+
+Here are the precise coefficients and degree conventions.
+For the four cells in increasing order of dimension write
+$r_j$ for the positive Levi root and $\nu_j$ for the
+highest weight of the inducing line. The central exponent
+is two throughout the last two columns of weights:
+\[
+\begin{array}{c|c|c|c}
+j&r_j&\nu_j&\nu_j-r_j\\ \hline
+0&\alpha&(-2,-2)&(-3,-1)\\
+1&\gamma&(2,-2)&(3,-1)\\
+2&\gamma&(-2,2)&(-1,3)\\
+3&\alpha&(2,2)&(1,3)
+\end{array}
+\]
+Indeed $\nu_j=-u_j^{-1}w_{0,M}(2,2;-2)$, using
+conjugation followed by the dual on the fiber as in
+Lemma~\ref{phl:orbit}. The line is a character since the
+pairing with $r_j^\vee$ is zero. In the rank-one Verma
+module the first lowering operator on the highest vector
+is therefore singular. Its powers of strictly positive
+degree form a basis of its submodule, identifying this
+submodule with $M(\nu_j-r_j)$. The quotient is the line.
+The completed contravariant functor of
+\cite[Proposition~3.4.13 and Definition~3.4.17]{BCGP25}
+is exact here: all weights are integral, the weight spaces
+are finite, the positive root acts locally nilpotently,
+and the twist extends over the parabolic. It gives a
+resolution of the line by the two analytic columns in
+degrees zero and one. On the middle orbit the first column
+is $D_i$, the second is $T_i$. In analytic coordinates the
+map takes the derivative in the Levi root variable. Its
+kernel consists of the constants in this variable, with
+all base variables allowed. Termwise integration of a
+convergent series on a strictly smaller disc is possible
+because $|1/(n+1)|_3\le n+1$. This description also checks
+exactness on germs. The two middle labels are conjugate
+by the Levi reflection, interchanging the coordinates
+and preserving $\gamma$, so the two columns restrict to
+the stated entries on both cells.
+
+For a product of these diagrams let $\mathcal R$ denote
+the exact derived realization at a common finite spectral
+factor of Theorem~\ref{tsb:boundary}, with the same
+compact and finite labels and positive sum operators.
+Work first on the common Hodge type group before any
+ineffective exterior factors. Each product below is
+formed on the flag variety before applying $\mathcal R$.
+The arguments also apply to perfect realizations over
+a local base whose derived residue diagram is this one.
+
+\begin{lemma}\label{lem:asm-lower-cells}
+The lower bounds on realized cohomological degrees are
+additive as bounds under external products of the following
+factors:
+\[
+ \begin{array}{c|cccccccc}
+     &A_i&D_i&T_i&O_i&X_i&B_i&Q_i^c&S_i\\ \hline
+     &0&1&1&1&3&1&0&0 .
+ \end{array}
+\]
+The all-closed coefficient $\boxtimes_i A_i$ has
+cohomology only in degree zero. Over a local base as
+above its perfect realization is a projective module
+in degree zero and commutes with derived base change.
+\end{lemma}
+
+The support filtration separates the cells, and the two coefficient
+columns on each cell supply the degree estimates. Matching the weight
+compensators makes these bounds apply on the same spectral factor.
+For the closed coefficient the bounds meet in degree zero, giving the
+base change assertion.
+
+\begin{proof}
+Filter by the support rows and on each cell use the two
+columns just constructed. A column of highest weight $\xi$
+at $u_j$ has analytic weight $\xi-h_j$ and sum
+compensator $\lambda-\xi+h_j$ by \eqref{cv:operators},
+where $h_j=u_j^{-1}w_{0,M}\rho+\rho$. Their derived pairs
+for $h_j$ are $(-3,-3),(1,-3),(-2,0),(0,0)$, with
+central exponent zero. Thus the weights have integral
+torus characters with the indicated parity, the total
+compact character remains $\lambda$ times the original
+finite factor, and the common scalar acts with the same
+exponent in every column. The finite differential
+operators are the integral single-root maps above.
+The good character and residual representation are
+those of Theorem~\ref{tsb:boundary}, which gives
+degree $\sum_i j_i$ for each external product of
+analytic columns on the chosen factor. The resolution
+degrees add nonnegative integers. The long exact
+sequences for the filtration now give the table.
+This computation uses a single global cohomology functor.
+
+For the all-closed coefficient apply
+\cite[Lemma~4.6.6 and Theorems~4.6.49, 4.6.62]{BCGP25}
+directly to the finite coefficient. The compact twist is
+integral, the weight $(2,2;-2)$ is Levi dominant with
+zero simple pairing, and the inducing module is the
+one-dimensional algebraic quotient of highest weight
+$(-2,-2;2)$ at every label. The external character is
+carried by the prescribed linearization. The length is
+zero, so the cuspidal upper bound is zero. The
+cuspidal-to-full comparison follows on the actual
+resolution by Theorem~\ref{tsb:boundary}. This proves
+concentration with the given operators.
+
+For the local assertion represent each perfect complex
+by finite free terms. If a matrix entry of a differential
+is a unit, elementary basis changes isolate a two-term
+identity summand, since both adjacent composites are zero.
+After canceling such pairs all differentials vanish on
+the residue field. The remaining free ranks are the
+residue cohomology dimensions, so no term remains below
+the given bound. For the closed coefficient only the
+degree-zero term remains. This proves the base change
+assertion, also on a nilpotent thickening with the same
+residue diagram.
+\end{proof}
+
+For each label take a triangle and an endomorphism
+\begin{equation}\label{eq:asm-horizontal-input}
+ D_i[1]\xrightarrow{\iota_i}K_i\xrightarrow{q_i}A_i
+        \longrightarrow D_i[2],\qquad
+ a_i=\iota_i\,\zeta_i c_i[1]e_i q_i,\quad \zeta_i\in E^\times .
+\end{equation}
+No splitting of this triangle is assumed. The following
+argument needs only the sum of the endomorphisms.
+Write $K,S,A$ for the products of $K_i,S_i,A_i$ and
+$q=\boxtimes q_i$. For a map on one factor use the
+identity on the other factors unless they are specified.
+
+\begin{proposition}\label{prop:asm-horizontal-lift}
+The map $H^0\mathcal R(S)\to H^0\mathcal R(A)$ is injective.
+For every $v\in H^0\mathcal R(K)$ killed by $\sum_i a_i$,
+the class $qv$ has a unique lift to $H^0\mathcal R(S)$.
+The assignment is linear and equivariant for all common
+operators. It is nonzero on $v$ exactly when $qv\ne0$.
+\end{proposition}
+\begin{proof}
+Filter $S$ by the number of factors in $B_i$.
+Explicitly $F^j$ is the sum of the subobjects with
+$B_i$ in a set of $j$ positions and $S_i$ elsewhere.
+Its quotient by $F^{j+1}$ is the direct sum of
+$\boxtimes_{i\in U}B_i\boxtimes_{i\notin U}A_i$
+over $|U|=j$. This follows on restricting to each
+product of closed and nonclosed parts, where each
+inclusion of $B_i$ is zero or the identity. These
+exact restrictions jointly detect isomorphisms.
+In particular $S/F^1=A$. Lemma~\ref{lem:asm-lower-cells}
+gives $H^0\mathcal R(F^1)=H^1\mathcal R(F^2)=0$.
+Thus the asserted restriction is injective, and its
+obstruction group $H^1\mathcal R(F^1)$ injects into
+\[
+             \bigoplus_i H^1\mathcal R(B_i\boxtimes A_{\ne i}),
+ \qquad A_{\ne i}=\boxtimes_{j\ne i}A_j .
+\]
+The component of the obstruction is the corresponding
+one-factor boundary with all spectators closed. Indeed
+the map to that sequence is restriction on precisely
+the spectator factors.
+
+Apply the $q_j$ for $j\ne i$ to $v$, obtaining $v_i$.
+Since $q_j a_j=0$, the hypothesis implies $a_i v_i=0$.
+With these spectators the map $\iota_i$ is injective
+on realized degree zero because $H^{-1}\mathcal R(A)=0$.
+The map $c_i$ is injective on realized degree one because
+$H^0\mathcal R(T_i\boxtimes A_{\ne i})=0$. Hence
+\eqref{eq:asm-horizontal-input} gives $e_i(qv)=0$.
+The map $B_i\to O_i$ is injective on realized degree one
+with the same spectators since $X_i$ has lower bound
+three. The image of the one-factor obstruction under
+this map is exactly $e_i(qv)$ by the quotient by $X_i$.
+All components vanish. Exactness proves existence,
+and injectivity gives uniqueness, linearity and
+equivariance, as well as the last assertion.
+\end{proof}

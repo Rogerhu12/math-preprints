@@ -1,0 +1,209 @@
+\subsection{The canonical closed image over the joint weight and Taylor completion}
+\label{sec:formal-canonical-closed-image}
+
+Fix the common-similitude group over a totally real field $F$,
+$d=[F:\mathbf Q]$ and $n=3d$. Use the actual old scalar-two
+simultaneous primary, the specified old tame level and one compact
+character sheet. Treat each nonzero compact-shift column on its
+own weight and character sheet, carrying the full unit phases,
+outside normalization and ordered torus translations of that column.
+Let $k$ be a characteristic-zero geometric coefficient field carrying
+the comparisons and put
+\[
+ A=k[[w_1,\ldots,w_s,z_1,\ldots,z_t]],\qquad
+ \mathfrak m=(w,z).
+\]
+Here $w$ are genuine old weight coordinates, with the two derived
+directions at every embedding before fixing scalar weight two.
+The $z$ are Taylor parameters of the chosen arithmetic graph.
+They are independent variables in this completion. Finite marking
+characters used to construct the graph have already been accounted
+for at the finite levels.
+
+Impose the following geometric hypotheses on the diagram.
+Let $V$ be the actual arithmetic middle module, finite free
+over $A$, with the old family as its reduction at $z=0$.
+On each finite local coefficient algebra $D$ at this point use
+the Borel canonical closed edge
+\[
+        q_D:V\otimes_A D\longrightarrow H^0(P_{\rm an}(D)).
+                                                        \tag{1}
+\]
+Here the analytic minimal supported complex is written in its
+natural degree after the top exterior shift. Require the chosen
+arithmetic-to-geometric comparison on the \emph{whole} joint
+Artin diagram: it identifies the source in (1), its restriction
+to the minimal closed germ, the arithmetic partial operators
+with the geometric horizontal actions, and the common finite
+correspondences, also for reductions and scalar multiplication
+on the coefficient layers. Require the augmentation to be the
+ordinary old diagram, with its actual compact-to-usual map.
+The Taylor parameters may arise from finite marking covers and
+augmentation. In that case these requirements are on the retained
+summand of the finite marking, invariants and descent diagrams.
+An identification of their scalar fibres alone does not give
+these hypotheses.
+
+\begin{proposition}\label{prop:formal-canonical-closed-image}
+Assume the above geometric comparison and the old arithmetic and
+minimal regular-weight comparison of
+Proposition~\ref{prop:old-extreme-hodge-rank}. In the old low-weight
+field fibre use the actual compact-to-canonical comparison on the
+same cut and the finite-slope realization of the geometric support
+triangles. Let $\Theta_\tau$ be the commuting partial operators with
+their actual quartics on $V$. Suppose the root differences at each
+label are nonzero functions of the old weights. Let $r$ be the
+rank of the simultaneous fourth projector at generic old weight.
+Then the maps (1) have a common finite free rank-$r$ quotient
+$V\twoheadrightarrow Q$ with
+\[
+ Q\otimes_A D\ \cong\ \operatorname{im}q_D
+               \ \subseteq H^0(P_{\rm an}(D)),\qquad
+ q\Theta_\tau=h_{\tau,4}q .
+\]
+Its kernel is the saturation, over $A$, of
+$\sum_\tau(\Theta_\tau-h_{\tau,4})V$.
+The identification is equivariant for the common correspondences
+on the diagram, including the entire ordered-torus cut.
+\end{proposition}
+
+Restriction to the Levi germ followed by the top exterior
+projection defines the map to the minimal face. The original
+fibre supplies a lower bound for its image, and computation at
+regular weights gives the opposite bound. These bounds force the
+integral image to be free and identify it with the canonical
+quotient.
+
+\begin{proof}
+First consider the local map in (1). On the closed flag germ
+restrict the two-sided analytic functions from the full group
+to the Siegel parabolic. Its left unipotent Lie algebra splits
+over $k$ as $\mathfrak u=\bigoplus_\tau\mathfrak u_\tau$ with
+$\dim\mathfrak u_\tau=3$, every summand abelian. The natural
+pullback from the Levi germ to the left-$\mathfrak u$ cochains of
+the parabolic germ is a quasi-isomorphism. In unipotent coordinates
+this is the analytic Poincar\'e lemma on germs: the loss in
+integrating a monomial of degree $m$ is bounded by a polynomial
+in $m+1$, absorbed by passing to a strictly smaller analytic radius.
+This argument works over finite coefficient thickenings, as do the
+analytic character gauge and its inverse. The pullback itself is
+equivariant, irrespective of the homotopy used to check it.
+
+The right radical now acts trivially on the Levi germ. The remaining
+right-Borel Chevalley--Eilenberg complex has a top quotient with
+exterior degree three at every $\tau$, hence total shift $-n$.
+The Levi preserves the top determinant. Changing a Levi lift by
+the unipotent radical can only lower the number of unipotent
+covectors, so no lower multidegree contributes to this quotient.
+The resulting closed character has differential
+$\lambda_\tau-r_{0,\tau}$, $r_{0,\tau}=(3,3;0)$, and the
+determinant is kept as its full algebraic torus character on units.
+The prescribed outside twist therefore restores precisely the
+same external character and ordered translations in (1).
+This computation is over the splitting coefficient field; it
+does not factor the integral ramified dyadic tower by embeddings.
+
+On the Levi germ the horizontal action of a central $X$ is
+the negative of its right derivative: the orbit functions use
+$\exp(-uX)m=m\exp(-uX)$. In the right Borel complex, after
+twisting by the closed coefficient, the right derivative is the
+commutator of the Chevalley--Eilenberg differential with contraction
+by $X$. The adjoint action of $X$ on the Levi algebra is zero,
+so the induced action is its prescribed character value, including
+the determinant shift. Use the actual element
+$H_\tau$ with the diagonal central part as in
+Proposition~\ref{prop:common-multiplier-partial-sen}. If the
+derived right-flag coordinates are $(x_\tau,y_\tau)$ and the
+compatible central lifts have average $c_{\rm av}$, the value on
+the closed quotient is
+\[
+ h_{\tau,4}=\frac{x_\tau+y_\tau-6-c_{\rm av}}2 .
+\]
+Equivalently it is the negative evaluation of the full determinant-shifted
+weight on $H_\tau$. This includes the horizontal sign and the
+central normalization. The contraction is defined on finite cochains
+over every joint Artin coefficient, with all other labels as spectators.
+It proves $q_D\Theta_\tau=h_{\tau,4}q_D$ before taking any limit.
+
+The complex on each coefficient layer is the old closed complex
+tensored with the layer. Indeed the finite right Lie complex,
+restriction and determinant map just described are defined
+coefficientwise on the same germs, and finite support or
+\v Cech totalizations preserve their coefficient triangles. In the
+comparison of the proposition the other operations on the actual
+Artin diagram preserve these triangles, their scalar action and
+residue extension. The canonical supported functor has lower
+amplitude zero at a cell of length zero by
+\href{https://arxiv.org/html/2502.20645v1#S4.SS6}
+{Boxer--Calegari--Gee--Pilloni, Theorem 4.6.58}.
+Consequently $H^{-1}(P_{\rm an}(k))=0$, also after residue extension.
+For every small extension $D'\to D$ with kernel $J$ annihilated
+by the maximal ideal, the first term in the coefficient triangle is
+$P_{\rm an}(k_D)\otimes_{k_D}J$, where $k_D$ denotes the residue
+field. These are exactly the coefficient conditions of
+Lemma~\ref{lem:saturated-edge-image}. No lifting of an arbitrary
+class in the canonical target is needed.
+
+For the required lower bound on the old fibre, apply the
+non-Liouville comparison at its integral weight. For a stratum $u$
+of length $e$, the relevant Verma localization is in degrees
+$0,\ldots,n-e$ and its cohomology sheaves belong to the Levi
+category, by Boxer--Calegari--Gee--Pilloni, Corollary 3.5.20.
+Their Theorem 4.7.2 gives the actual reduced geometric comparison,
+and the cuspidal supported functor on these Levi objects has
+amplitude $[0,e]$ by Theorem 4.6.58. Each stratum contribution is
+therefore in degrees at most $n$, including on the open complement
+of the minimal cell by the finite support filtration. The
+open/closed triangle makes the restriction in degree $n$
+surjective. At length zero the subcanonical supported functor
+is exact in degree zero. The top highest-weight map of Corollary
+3.5.20(3) therefore remains surjective. Its map on the germ is
+the top exterior quotient already calculated. This gives a
+surjection onto the fibre of the projective old \emph{subcanonical}
+minimal module of Proposition~\ref{prop:old-extreme-hodge-rank}.
+
+The natural map from that module to the canonical minimal target
+is injective on degree zero. Locally, multiplication by the
+Cartier boundary equation is injective on the analytic coefficient:
+it is injective on the base, hence on each projective summand of an
+orthonormalizable Banach module by coordinates, and remains injective
+in the filtered germ colimit. Degree zero of the canonical supported
+functor is left exact and the same simultaneous finite-slope cut
+preserves this inclusion. The coefficient-restriction square
+factors the resulting map through $q_k$. The subcanonical fibre
+has dimension $r$ by Proposition~\ref{prop:old-extreme-hodge-rank}.
+It follows that $\dim\operatorname{im}q_k\ge r$.
+
+For the opposite bound, localize $A$ at the prime $(z)$ generated
+by all the Taylor variables. The denominators in
+\[
+ e_4=\prod_\tau\prod_{i\ne4}
+       \frac{\Theta_\tau-h_{\tau,i}}{h_{\tau,4}-h_{\tau,i}}
+\]
+are units there: they remain nonzero in the residue fraction
+field of the old weights. This is an idempotent on the locally
+free module by the commuting labelled quartics. Its image over
+this local ring is free; its residue rank is $r$ by the generic
+old computation. Thus its rank over $K=\operatorname{Frac}A$
+is also $r$. The compatible maps (1) give a map $q_\infty$ to
+the inverse limit of the true target $H^0$'s. The exact horizontal
+identities give $q_{\infty,K}=q_{\infty,K}e_4$, so its generic
+image has dimension at most $r$.
+
+Lemma~\ref{lem:saturated-edge-image} supplies the free image,
+its injection and equality with the actual image at every Artin
+base change. Over $K$ the commuting partial operators diagonalize
+and $\ker e_4=\sum_\tau(\Theta_\tau-h_{\tau,4})V_K$.
+The equal ranks identify this with $\ker q_{\infty,K}$. The
+saturation assertion follows from the same lemma. All common
+operators preserve this actual quotient by functoriality of (1).
+A chosen splitting over $A$ need not be linear over the Hecke image.
+\end{proof}
+
+The quotient specializes to the fixed scalar weight by base
+change of the quotient constructed here. At that weight several
+roots can coincide, and saturation newly taken over a Taylor slice
+would calculate a different operation. The comparison of the full
+joint Artin diagrams remains a geometric hypothesis of this
+proposition. The arguments on the old weight ball and the regular
+Hodge rank do not produce a new Taylor family of closed arrows.

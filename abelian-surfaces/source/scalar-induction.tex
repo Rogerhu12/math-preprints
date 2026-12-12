@@ -1,0 +1,194 @@
+\section{A direct calculation for two scalar inductions}
+\label{sec:asmp-scalar-coinvariants}
+
+Use the roots of Section~\ref{cv:section}. In coordinates
+$e_1,e_2$ on the derived torus they are
+\[
+ \alpha=e_1-e_2,\qquad \beta=-2e_1,\qquad
+ \gamma=-e_1-e_2,\qquad \Delta=-2e_2 .
+\]
+The Siegel radical has roots $\beta,\gamma,\Delta$.
+Write $\mathfrak u_i$ for its conjugate by $w_i^{-1}$,
+where $w_0=1$, $w_1=s_\beta$, $w_2=s_\beta s_\alpha$
+and $w_3=s_\beta s_\alpha s_\beta$. Here the indices on
+$w_i$ refer to lengths, including $w_0=1$. The associated
+positive Levi root is $\alpha$ at the two ends and $\gamma$
+at both intermediate positions. For $k=1,2$ put
+$\lambda_k=(k,k;2)$ and let $N_k$ be the generalized Verma
+module induced from the corresponding one-dimensional Siegel
+representation. Use $M_i(\xi)$ for a Verma of the indicated
+Levi and use $M_i(\xi)^\nabla$ for the restricted dual with
+the anti-involution interchanging opposite simple generators
+and fixing the Cartan. In particular it has the same weights.
+In the table the central coordinate of every highest weight
+is two.
+
+\begin{proposition}\label{prop:asmp-scalar-coinvariants}
+The nonzero Lie homology groups of $N_k$ are precisely
+\[
+\begin{array}{cclc}
+ i & j & H_j(\mathfrak u_i,N_k)& h\\ \hline
+ 0&3& L_0(k-3,k-3)& k-4\\
+ 1&1& M_1(k,k-2)^\nabla&-2\\
+ 1&2& M_1(k+1,k-3)&-3\\
+ 2&1& M_2(k-2,k)^\nabla&-2\\
+ 2&2& M_2(k-3,k+1)&-3\\
+ 3&0& L_3(k,k)&-1-k .
+\end{array}
+\]
+The $L_i$ in the table are lines. The final column gives
+the horizontal scalar after localization.
+\end{proposition}
+
+\begin{proof}
+Take two vectors of variables $u,v$ of length $2k$ and put
+\[
+ x=u\cdot u,\qquad y=u\cdot v,\qquad z=v\cdot v .
+\]
+They are algebraically independent: their differentials are
+independent at the first two coordinate vectors, as seen on
+$du_1,dv_1,dv_2$. The representation is on the polynomial
+ring in $x,y,z$. The opposite radical acts by multiplication
+by these three elements. The positive radical acts by
+\[
+ L_u=\partial_u\cdot\partial_u,\qquad
+ L_{uv}=\partial_u\cdot\partial_v,\qquad
+ L_v=\partial_v\cdot\partial_v .
+\]
+These are choices of root vectors, with scalings specified by
+the formulas. The off-diagonal Levi operators are
+$u\cdot\partial_v,v\cdot\partial_u$ and the diagonals are
+$u\cdot\partial_u+k,v\cdot\partial_v+k$.
+
+To verify the Lie action, in each column take the space
+spanned by its two variables and two derivatives, endowed
+with the alternating commutator pairing. For members $a,b$
+of this space the commutator of $(ab+ba)/2$ with $c$ is
+$[b,c]a+[a,c]b$. This identifies the ten symmetric quadratic
+operators with the symplectic Lie algebra: under the pairing
+the latter is precisely the space of symmetric tensors.
+The commutator with another symmetrized product acts on
+its two entries by the Leibniz rule, so no scalar error
+occurs. Summing over the commuting columns gives the
+displayed operators, including the half-dimension shifts.
+The additional central direction acts with the prescribed
+weight. The constant polynomial is killed by the positive
+radical and the off-diagonal Levi operators and has weight
+$\lambda_k$. The universal map from $N_k$ is an isomorphism
+onto the polynomial subspace in $x,y,z$, by the ordered
+monomials in the three commuting negative radical vectors
+and algebraic independence.
+
+The roots of $\mathfrak u_3$ are the opposite radical roots,
+so its chain complex is the Koszul complex for multiplication
+by $x,y,z$. It has just the line of constants in degree zero,
+as is seen by tensoring the three one-variable complexes.
+For $\mathfrak u_0$ use the pairing in the ambient
+polynomial ring for which distinct monomials are orthogonal
+and the square of a monomial of multi-index $a$ is $a!$.
+It restricts nondegenerately to each homogeneous piece in
+$x,y,z$: over the rationals it is positive definite, and
+the determinant stays nonzero over the coefficient field.
+Multiplication by $x,y,z$ is adjoint to $L_u,L_{uv},L_v$.
+Pairing exterior degrees $j$ and $3-j$ by exterior product
+therefore transposes the multiplication complex to the
+positive radical complex, up to degree signs. This duality
+is taken in finite-dimensional homogeneous pieces: if the
+polynomial degree in $x,y,z$ is $m$, then $m+j$ is
+preserved on the multiplication side and $m+3-j$ on the
+differentiation side. Hence there is just the top class
+of the constant times the volume vector. Its weight is
+$\lambda_k+\beta+\gamma+\Delta=(k-3,k-3;2)$.
+
+For $\mathfrak u_1$ the roots are $-\beta,\Delta,\alpha$,
+and for $\mathfrak u_2$ they are $-\Delta,\beta,-\alpha$.
+The operators in the first list are multiplication by $x$,
+$L=L_v$ and $R=u\cdot\partial_v$. The second list has
+multiplication by $z$, $L=L_u$ and $R=v\cdot\partial_u$.
+Both are covered by the following notation. Put $(X,Z)=(x,z)$
+in the first case and $(X,Z)=(z,x)$ in the second.
+The multiplication direction is injective and its quotient
+is the polynomial ring in $y,Z$. Taking homology there first
+is valid because the three operators commute, so the finite
+double complex for this direction and the other two has just
+one row after the first differential. On the quotient the
+two remaining operators satisfy
+\[
+ \begin{split}
+ L(Z^a y^m)&=4a(k+a+m-1) Z^{a-1}y^m,\\
+ R(Z^a y^m)&=2a Z^{a-1}y^{m+1}.
+ \end{split}
+\]
+Indeed the Laplacian on $Z^a$ gives
+$4a(k+a-1)Z^{a-1}$, its cross term with $y^m$ contributes
+$4am Z^{a-1}y^m$, and its term on $y^m$ contains $X$.
+The two derivatives of $R$ on $Z,y$ are $2y,X$.
+Thus $L$ is surjective, its kernel is the polynomial ring
+in $y$, and $R$ vanishes on this kernel. Taking the $L$
+homology first leaves just one row again. Bases of the
+degree-one and degree-two homologies are respectively
+\[
+     v_m=[L\otimes y^m],\qquad
+     w_m=[(L\wedge R)\otimes y^m]\qquad(m\ge0)
+\]
+in this quotient complex. The projection to the quotient
+intertwines the diagonal torus and the negative Levi vector
+$f_\gamma=y$, since the multiplication direction commutes
+with $y$ and the other brackets below preserve the remaining
+two directions.
+
+In each list $[y,L]=-2R$ and $[y,R]=-X$. In the quotient
+complex the last bracket drops out. The boundary of
+$(L\wedge R)\otimes Zy^m$ gives
+\[
+             4(k+m)[R\otimes y^m]=2v_{m+1}.
+\]
+Consequently
+\[
+        f_\gamma w_m=w_{m+1},\qquad
+        f_\gamma v_m=\frac{k+m-1}{k+m}v_{m+1}.
+\]
+The weights start at those of $L\wedge R$ and $L$ plus
+$\lambda_k$ and decrease by $\gamma$ at each step. Thus
+$w_0$ in this basis generates a Verma, by the one-dimensional
+weight spaces and the absence of any higher weight.
+For $k=2$ the same holds for $v_0$ with highest pairing
+$-2$. This Verma is simple and equals its restricted dual:
+for a highest vector of pairing $a$ the relation
+$e f^j v=j(a-j+1)f^{j-1}v$ has no zero coefficient for
+$a=-2$, $j\ge1$. The contravariant form normalized at the
+top has successive diagonal entries multiplied by these
+coefficients.
+
+For $k=1$, $f_\gamma v_0=0$. The action of the positive
+vector $e_\gamma=-L_{uv}$ must be computed before the
+quotient by $X$, since $[e_\gamma,X]$ can contribute.
+The cycle $L\otimes y$ already lifts literally, since the
+Laplacian of $y$ is zero. As $[e_\gamma,L]=0$ and
+$e_\gamma y=-2$ in the polynomial representation, one gets
+$e_\gamma v_1=-2v_0$. The quotient by the line $v_0$ is
+the simple Verma of pairing $-2$ generated by the image of
+$v_1$. To identify the extension, in the restricted dual of
+the Verma of pairing zero take functionals $a_j$ dual to
+the standard vectors $f^j a$ in that Verma. They satisfy
+$e a_j=a_{j-1}$ for $j>0$ and
+$f a_j=-j(j+1)a_{j+1}$. Send $a_0$ to $v_0$ and $a_1$
+to $-v_1/2$. Define all subsequent images recursively by
+the formula for $f$. The coefficients above are nonzero
+from index one on, so this gives a bijection. It intertwines
+$e$ by the calculation on $v_1$ and induction using
+$ef=fe+[e,f]$. This proves the asserted dual Verma structure.
+
+Finally all the inducing weights are integral and the
+radicals are abelian. Theorem~3.5.11 of \cite{BCGP25}
+applies to these quotients of integral Verma modules, since
+the weights are non-Liouville. For a listed highest weight
+$\xi$ the coherent coordinate pair is
+$\kappa=-s_\alpha w_i\xi$ on the derived part, and the
+horizontal scalar is $(-2-\kappa_1-\kappa_2)/2$
+by \cite[Proposition~3.4.19 and Remark~4.6.8]{BCGP25}.
+At the two intermediate positions the pairs for degrees
+one and two are $(2-k,k)$ and $(3-k,k+1)$. At the ends
+they are $(3-k,3-k)$ and $(k,k)$. This yields the last
+column.
+\end{proof}

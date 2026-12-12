@@ -1,0 +1,220 @@
+\subsection{Recovering the minimal supported quotient from the arithmetic Sen operator}
+\label{sec:odd-rm-sen-closed-quotient}
+
+Let \(G=\operatorname {Res}_{F/\mathbf Q}\mathrm {GSp}_4\).
+Use the simultaneous dyadic tower and its finite component covers by
+the common-similitude tower as in
+Proposition~\ref{prop:odd-rm-effective-component-covers}. A component
+trace is normalized by the degree of its cover. Over a finite local
+ground splitting the labels, the Hodge--Tate map and its closed
+restriction commute with the transported spans. For a map \(u\) from
+level \(a\) to level \(b\), the transported map on the summands is
+\(\pi_b^*u\pi_{a,*}/\deg\pi_a\). Inside each composition the middle
+trace times pullback cancels with its degree. Thus a diagram equality
+on the covers gives the same equality on these summands, including
+an equality with an individual full-similitude correspondence. Use
+all components over the local ground in forming the Galois action.
+
+Use the ordinary function column. The arithmetic Sen operator
+\(S\) always refers to its actual semilinear local Galois realization,
+with derivative in \(\log\epsilon\). A passage from distribution
+cohomology to the complementary function column must first take
+the contragredient, the geometric orientation twist \((-3[F:\mathbf Q])\)
+and the reversed Hecke spans. Keep one Borel column, with its
+integrated unit character and outside twist, throughout the following
+argument.
+
+Write \(A=k[[w,z]]\), where \(w,z\) are tuples of weight and positive
+Taylor graph parameters and \(k\) is the geometric coefficient field.
+Let \(V\) be the finite free arithmetic column on this completion.
+For each label \(\tau\) write \(h_{\tau,j}(w)\), \(1\leq j\leq4\),
+for the four horizontal roots of its right inducing weight, ordering
+\(j=4\) by the top exterior projection on the closed Levi germ.
+For a tuple \(\mathbf j\) put \(H_{\mathbf j}=\sum_\tau h_{\tau,j_\tau}\)
+and \(H_*=\sum_\tau h_{\tau,4}\). In the set \(\mathcal H\) of
+the distinct functions \(H_{\mathbf j}\), two equal weight functions
+occur just once. These equalities are tested on the weight family
+under consideration, before specializing the central weight.
+
+\begin{proposition}\label{prop:odd-rm-sen-supported-kernel}
+Suppose the following comparisons hold on this same marked primary.
+\begin{enumerate}
+\item On the finite joint quotients the Borel period comparison
+gives compatible commuting \(A\)-linear horizontal operators
+\(\Theta_\tau\) satisfying their labelled quartics. The actual
+canonical closed restriction has compatible images given by
+a finite free quotient \(q:V\twoheadrightarrow Q\). On this
+completion its kernel is the saturation of
+\(\sum_\tau(\Theta_\tau-h_{\tau,4})V\).
+\item The arithmetic matrix \(S\) on the completion is induced
+by the finite local actions. It commutes with
+\(T=\sum_\tau\Theta_\tau\). For each \(b\ge1\) an integer \(e_b\)
+independent of the weight order \(a\) satisfies
+\((S-T)^{e_b}=0\) modulo \(((w)^a,(z)^b)\).
+On the entire arithmetic column one has the operator identity
+\[
+                      \prod_{H\in\mathcal H}(S-H)=0 .
+\]
+\item At each label the four roots are distinct as weight functions,
+and \(H_{\mathbf j}=H_*\) as functions only for the all-fourth
+tuple.
+\end{enumerate}
+Then \(S=T\) on \(V\), and the actual geometric closed image is
+the following quotient of the arithmetic module:
+\[
+             Q\simeq V/\operatorname {sat}_A (S-H_*)V,
+             \qquad qS=H_*q .
+\]
+For every Artin specialization for which the first comparison
+identifies the image of the closed restriction, its kernel is the
+base change of this saturated submodule. This includes specializations
+where the scalar \(H_*\) meets other total weights.
+\end{proposition}
+
+\begin{proof}
+Fix \(b\), pass to the inverse limit over \(a\), and let
+\(L=\operatorname {Frac}(k[[w]])\). Before tensoring with \(L\)
+the module at this graph order is free over \(k[[w]]\), using
+the graph monomials of degree less than \(b\) and a basis of \(V\).
+The uniform exponent gives \((S-T)^{e_b}=0\) there. Over \(L\)
+the root quartics are squarefree, so all the commuting
+\(\Theta_\tau\) are simultaneously diagonalizable on the underlying
+finite-dimensional \(L\)-vector space. This retains the entire
+truncated graph action. Their sum \(T\) is diagonalizable also
+when different tuples have the same sum. The displayed arithmetic
+annihilator makes \(S\) diagonalizable. Since \(S\) and \(T\)
+commute, their difference is both diagonalizable and nilpotent,
+hence zero. Freeness gives equality over the weight ring at this
+\(b\). Separation in \((z)\) gives \(S=T\) on \(V\).
+
+Put \(K=\operatorname {Frac}(A)\). On a simultaneous eigenspace
+over \(K\), the image of \(S-H_*\) is the entire eigenspace when
+its total weight differs from \(H_*\), and zero otherwise. By the
+third hypothesis the latter eigenspace is precisely the joint
+all-fourth eigenspace. The sum of the images of the
+\(\Theta_\tau-h_{\tau,4}\) has the identical description. Taking
+intersections with \(V\) inside \(V_K\) proves equality of their
+saturations. The first hypothesis now identifies the quotient and
+yields the scalar identity. The sequence with quotient \(Q\)
+splits as a sequence of \(A\)-modules by freeness. Its base change
+therefore remains exact, and the assumed injection of
+\(Q\otimes_A B\) into the actual target over an Artin algebra \(B\)
+identifies its kernel as asserted.
+\end{proof}
+
+There is a denominator-free expression for this kernel on the
+whole power-series domain. Put
+\[
+              B_*(X)=\prod_{\substack{H\in\mathcal H\\H\ne H_*}}
+                                  (X-H).
+\]
+Then \(\ker q=\ker B_*(S)\). Indeed \(B_*(S)\) is nonzero
+scalar multiplication on the \(H_*\)-space over the fraction
+field and zero on every other eigenspace. Intersect with the
+original free module. In particular the free quotient descends
+from \(C_*[[w,z]]\) to \(C[[w,z]]\) whenever the arithmetic
+module, \(S\), and the indicated root functions are defined over
+the latter ring. The extension of these power-series rings is
+faithfully flat: modulo every power of the parameter ideal it is
+extension of the coefficient field, and the target is Noetherian
+and complete for this ideal. The local criterion for flatness
+then applies, and the resulting flat local map is faithful.
+Flatness commutes with the kernel of this finite matrix. The
+quotient by that kernel is finitely presented and becomes free,
+hence is finite projective by descent, and free over the local
+power-series ring. If \(S\) is already analytic on a joint
+neighborhood, the coherent image of the analytic matrix \(B_*(S)\)
+has precisely this module as its completion. Faithful flatness
+of local completion and openness of the finite locally free locus
+give an analytic quotient on a smaller neighborhood. This
+description concerns the quotient map to its image module.
+At a root collision the inclusion of that image in the ambient
+module can lose rank after tensoring with the residue field.
+
+There is a useful base change in the first hypothesis. Suppose the
+actual quotient and its saturated kernel were first constructed on
+an independent-weight completion \(A'\), as in the joint-weight
+canonical closed-image calculation. Suppose the present parallel
+weight completion \(A\) is a quotient of \(A'\), with the actual
+map on each Artin quotient carried by that construction. If the
+fourth root differs generically on this slice from each of the
+other roots at its own label, the specialized geometric kernel
+has the saturated description in the first hypothesis above.
+Indeed, localize \(A'\) at the prime defining the slice. All
+denominators in the simultaneous fourth projector
+\[
+ e=\prod_{\tau}\prod_{j\ne4}
+       \frac{\Theta_\tau-h_{\tau,j}}{h_{\tau,4}-h_{\tau,j}}
+\]
+are units at that prime. Its image and kernel are projective
+summands there by the labelled quartics. The localized quotient
+annihilates \(1-e\), and the resulting surjection on the image
+of \(e\) is an isomorphism, since its source and target are free
+of the same rank over a local domain. Reduce to the residue field
+of this localization, which is the fraction field of the slice.
+The base-changed quotient is consequently the fourth projector
+there. Its kernel on \(A\) is saturated because its quotient is
+free. This proves the assertion, including its compatibility with
+the originally constructed closed arrows by their Artin base
+change. The argument applies to the parallel family before a
+colliding scalar weight is fixed.
+
+For the native sector with trivial centre take parallel scalar
+weight \(k_0\) and write \(h=k_0-3\). In the right-flag coordinates
+of Proposition~\ref{prop:common-multiplier-partial-sen} the
+inducing weight is \((a_\tau,b_\tau;c_{\rm av})=(-h,-h;0)\).
+The four roots in order are \(h,-1,-2,-h-3\). For an
+ordinary integer \(h>0\), the fourth is strictly smaller than
+each of the other three in the ordinary ordering of integers.
+Replacing any fourth root in the sum therefore increases its
+value at this weight. The third hypothesis of
+Proposition~\ref{prop:odd-rm-sen-supported-kernel} holds on this
+parallel disk, although permuting the labels generally produces
+equal total-weight functions. The low scalar specialization
+\(h=-1\) has fourth root \(-2\) and total fourth value \(-2d\),
+where \(d=[F:\mathbf Q]\). In the convention with the same derived
+weight and \(c_{\rm av}=2\) the four roots all decrease by one.
+Explicitly at
+\((a_\tau,b_\tau;c_{\rm av})=(1,1;2)\) the ordered list is
+\((-2,-2,-3,-3)\), and the last total value is \(-3d\).
+This central change must be carried through the actual character
+and face maps before using a closed restriction in that convention.
+
+There are two independent operator checks in the second hypothesis.
+On an unreduced period diagram with a constant-field descent nerve,
+put \(\partial=d/d\log\epsilon\) on right orbit translation.
+If evaluation of its selected source spans the finite arithmetic
+module after scalar extension and carries \(\partial\) to \(S\),
+then the grade-zero computation
+\(D=\partial-\sum_\tau\Theta_\tau=0\) at \(z=0\), for every
+weight order, implies \(e_b=b\) by the graph filtration. The
+arithmetic annihilator is a stronger input. It is enough to have
+an analytic arithmetic matrix on a weight neighborhood at each
+\(b\), with the full finite-order module Hodge--Tate and its
+weights in \(\mathcal H\) on a determining regular grid there.
+At each grid point the Sen operator on the underlying vector
+space is semisimple; even if several functions agree at that
+point, the product displayed above annihilates it. Every matrix
+entry of every graph coefficient then vanishes on the determining
+set and hence identically. Passing to all \(b\) gives the
+annihilator in the completion. In particular, a bounded-slope
+control comparison furnishing only a classical constituent at a
+regular weight does not verify this test on the whole module.
+Proposition~\ref{prop:odd-rm-algebraic-graph-ht} supplies the
+semisimplicity at a controlled algebraic weight on the actual
+finite-order graph. Its application to a Borel term uses its own
+old comparison and the lifted moment map at that weight.
+Proposition~\ref{prop:odd-rm-sen-restriction-descent} supplies
+commutation and the uniform nilpotence bound on the same primary.
+
+For example over \(k[[w,z]]\) take the rank-one family of continuous
+local characters \(g\mapsto\exp(z\log\epsilon(g))\) on a sufficiently
+small cyclotomic subgroup and a sufficiently small \(z\)-disk.
+Its Sen operator is \(z\). All the augmentation grades have Sen
+operator zero and the difference from the zero operator has
+\(b\)-th power zero modulo \((z)^b\). The squarefree annihilator
+\(X\) of the augmentation does not annihilate the family.
+Consequently old comparison and the uniform-in-weight bound alone
+give neither the displayed arithmetic identity nor an identification
+of a true closed image with a quotient formed using this arithmetic
+operator.

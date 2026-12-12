@@ -1,0 +1,175 @@
+\section{Classical nonvanishing for the marked ordinary surface}
+\label{ocs:section}
+
+On the marked ordinary summand, the partial Sen operators lower
+the filtration indexed by subsets of the real embeddings. The
+components lowering the filtration by one recover the unsigned
+wall maps up to nonzero scalars. This comparison detects a coherent cusp class with the
+prescribed Hecke system.
+
+\begin{theorem}\label{ocs:donor}
+Let $D/F$ be a surface furnished by
+Proposition~\ref{gd:geometric-seed} with the data of
+Section~\ref{og:section}. The three-adic local choice may
+also be that of Corollary~\ref{cor:native-simple-three-seed}.
+There is a nonzero classical
+coherent eigenclass at some finite neat level, in weight
+$(1,1;-2)$ at each label and degree $j$ with
+$2[F:\mathbf Q]\le j\le3[F:\mathbf Q]$, with the good
+spherical character of Corollary~\ref{ors:target}.
+There is a single holomorphic cuspidal automorphic source
+of parallel weight $(2,2)$ over $F$ realizing the system
+of $D$ at every coefficient prime. At three the dual of this cohomological realization has
+a stable symplectic lattice whose reduction is the
+specified covariant marked module $\Sigma$. The
+cohomological realization itself reduces on the dual
+lattice to $\Sigma^\vee$.
+\end{theorem}
+
+On the simultaneous generalized \((-2)\)-eigenspace the partial
+Sen operators have both an arithmetic description on the Artin
+primary and a geometric description on the Cousin filtration.
+One must distinguish the commuting components of these
+operators from the alternating differential of the classical
+complex.
+
+\begin{proof}
+In the alternative construction at three the paired
+marking, the dyadic conditions, the real involutions, the
+geometric endomorphism ring and the joint $S_5$-image are
+unchanged. In the dyadic ordinary argument the places over
+three may all be included in the finite exceptional tame set.
+The auxiliary detecting primes are chosen away from this set.
+Thus neither the dyadic deformation conditions nor the
+comparison at the remaining good places requires the original
+special fibre at three.
+
+Put $d=[F:\mathbf Q]$, and fix an order on
+$I=\operatorname{Hom}(F,E)$. In the space of
+Proposition~\ref{opi:whole} take the simultaneous
+generalized $(-2)_\tau$ summand over $C$. Denote it by
+$\mathcal P$. For $-1\le i\le d$ use the order ideal
+of subsets of $I$ of size at most $i$. Let $F_i$ be
+its image in $\mathcal P$ through
+Lemma~\ref{opi:primary}. Thus $F_{-1}=0$, $F_d=\mathcal P$,
+and Theorem~\ref{uc:strict} gives
+\[
+ \operatorname{gr}_i\mathcal P
+   =\bigoplus_{|S|=i}W_S
+\]
+using the classical identifications of
+Proposition~\ref{uc:vertex}. These are the actual
+supported groups in degrees $3d-i$, with the indicated
+weight twist removed on the classical side.
+
+There are two descriptions of $N_\tau=\Theta_\tau+2$
+on this space. On the original finite Artin primary,
+Proposition~\ref{ofn:donor} gives commutation, square
+zero and a vector killed by all the $N_\tau$ outside
+the sum of their images. The identification of
+Proposition~\ref{opi:whole} carries the individual
+operators to their horizontal actions. Now
+Theorem~\ref{ohw:edges} takes $F_i$ into $F_{i-1}$.
+Its component from $W_S$ to $W_T$, with
+$|T|=|S|-1$, vanishes unless
+$\tau\in S$ and $T=S\setminus\{\tau\}$. In that case
+it is a nonzero scalar depending only on $\tau$
+times the unsigned wall map. By
+Proposition~\ref{cc:wall} this last map is precisely
+$u_{S,\tau}=\epsilon(S,\tau)d_{S,\tau}$ in
+Section~\ref{cc:section}, with $d_{S,\tau}$ the connecting
+map of \eqref{cc:edge}. The normalization is that of
+Theorem~\ref{ohw:edges}. In particular the fixed order on $I$
+gives the differential
+\[
+           \sum_{\tau\in S}(-1)^{\#\{s\in S:s<\tau\}}
+                           u_{S,\tau}
+\]
+with the same signs as in Lemma~\ref{ofn:cube}.
+Indeed, write $A_{S,\tau}=b_\tau u_{S,\tau}$ for the component
+of $N_\tau$. For distinct $\tau,\sigma\in S$ the two
+composites of the $A$'s agree by commutativity on the twice
+lowered graded piece. In the alternating sum their signs are
+opposite, since removing the earlier label decreases the count
+for the later one by one. Moreover multiplication on $W_S$ by
+$\prod_{\sigma\in S}b_\sigma$ intertwines the alternating
+differential formed from the $A$'s with the one formed from
+the $u$'s: on an edge the product at its target times
+$b_\tau$ is the product at its source. These multipliers are
+invertible even when an individual wall map is zero.
+
+Theorem~\ref{cc:cousin} identifies its cohomology with
+the refined direct summand at a finite level. Its
+hypotheses hold by Theorem~\ref{sab:boundary} on the
+finite source list used in Lemma~\ref{opi:primary}.
+It keeps $\psi$ and the finite labels and removes
+$\lambda$ from the dyadic character. In particular
+the smooth finite center has character
+$\prod_{v<\infty}|\cdot|_v^2$. This determines the
+archimedean factor uniquely: the quotient of two
+continuous extensions trivial on $F^\times$ is trivial
+on the dense diagonal image of $F^\times$ in
+$(F\otimes_{\mathbf Q}\mathbf R)^\times$. For this
+density choose a rational basis of $F$, approximate
+its real coordinates by rationals, and use openness
+of the product of the nonzero real factors.
+The norm character has exactly the required finite part.
+
+All hypotheses of Corollary~\ref{ofn:geometric-test}
+are therefore verified on the same $\mathcal P$. It
+gives the asserted nonvanishing and the fixed source.
+In particular the good Hecke data used to obtain the
+automorphic representation are independent of the
+coefficient embedding: if the geometric Frobenius
+polynomial of $D$ has roots $\alpha_i$ at a good
+place of cardinality $q$, the original polynomial has
+roots $q^2\alpha_i$ and the classical normalization
+recovers the $\alpha_i$, as in
+Proposition~\ref{ncs:native-classical}. The coefficients
+of the first polynomial are rational integers. Finally write
+$T=T_3(D)$ and $R=H^1_{\acute et}(D_{\overline F},
+\overline{\mathbf Q}_3)$. The Kummer description of
+first cohomology identifies the integral lattice in
+$R$ with $\operatorname{Hom}_{\mathbf Z_3}(T,\mathbf Z_3)$.
+Indeed multiplication by $3^n$ gives the division cover
+and pushing it out by a character of $D[3^n]$ gives
+the degree-one class, compatibly in $n$, by
+\cite[Theorem~15.1 and its proof]{MilneAV}.
+Thus the dual of the fixed realization at three
+contains the lattice $T$ after transport of structure.
+If a pairing with multiplier $\epsilon_3$ was fixed on the
+dual in advance, both forms identify the rational Tate
+module after scalar extension with its dual twisted by
+$\epsilon_3$. Their quotient is a Galois endomorphism.
+For the abelian variety $D$ over the number field $F$,
+\cite[Satz~4]{Faltings83} identifies the commutant on
+$T$ with $\operatorname{End}_F(D)\otimes\mathbf Z_3$.
+This is $\mathbf Z_3$ by Proposition~\ref{gd:geometric-seed}.
+Every rational endomorphism preserving the action becomes
+integral after multiplication by a power of three.
+Extension of the coefficient field preserves the commutant,
+since the linear equations for commutation in a matrix
+space are spanned by a finite subset. Thus the two forms
+differ by a nonzero scalar. Rescale the isomorphism by the
+appropriate square root after finite coefficient extension
+before transporting the lattice. More precisely, if $f$ is the
+chosen identification from the rational Tate module after
+extension of scalars and $f^*\langle\, ,\,\rangle_{\pi}
+=c\langle\, ,\,\rangle_D$, use $c^{-1/2}f$. Its image of the
+rational Tate module defines a $\mathbf Q_3$-form of the dual
+realization. Take the image of $T$ in that form. Extending this
+lattice to a finite coefficient ring and reducing modulo its
+maximal ideal gives the scalar extension of $T/3T$.
+The principal polarization gives a perfect alternating
+pairing $T\times T\to\mathbf Z_3(1)$, of multiplier
+$\epsilon_3$. The projection $T/3T\to D[3]$ is an
+isomorphism by the surjective division maps, and its
+pairing is precisely the Weil pairing at level three.
+The chosen marking now identifies this reduction with
+$\Sigma$. In the cohomological normalization the reduction
+is instead $\Sigma^\vee\simeq
+\Sigma\otimes\bar\epsilon_3^{-1}$, where the isomorphism
+is induced by the pairing. A further twist by
+$\epsilon_3^{-2}$ has trivial reduction since
+$\mathbf F_3^\times$ has order two.
+\end{proof}

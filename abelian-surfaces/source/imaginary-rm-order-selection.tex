@@ -1,0 +1,512 @@
+\subsection{The second translation and the two toric terminal orders}
+\label{subsec:asmp-rm-second-translation}
+
+Let $K$ be a dyadic local field, let $q=\#k_K$, and split all
+coefficient fields as necessary. At a split totally toric scalar-two
+point the unitary semisimple spin readings are
+$a,a,b,b$, where $a=q^{-1/2}$ and $b=q^{1/2}$. The return on
+$H^1$ has readings $1,1,q,q$. On $H^1\varepsilon^{-2}$ put
+$\lambda=q^2$, $\mu=q^3$, so the return multiplier is $q^5$.
+The formulas below use individual uniformizers. At a terminal with
+additional unramified twist, remove the twist from each spin entry
+and its square from the second translation before applying them.
+
+\begin{proposition}\label{prop:asmp-interleaved-packet-projector}
+Suppose the actual scalar-two local automorphic constituent is VIa
+or VIb in the split toric packet, on its trivial unitary central
+sheet. At full Iwahori level, each constituent has a unique
+one-dimensional joint primary summand of interleaved smooth order
+$(\lambda,\mu,\lambda,\mu)$. In the positive translation convention
+of Miyauchi and Yamauchi the two raw coset sums on that line have
+values $(q,q^2)$. Any other joint primary summand has raw values
+$(q,q)$. In particular the Siegel reading alone fails to separate
+the two orders in VIa.
+\end{proposition}
+
+The two translations can be evaluated on the same ordered Jacquet
+characters. Their joint values distinguish the orders that the first
+translation alone identifies. The separation by the second
+translation also determines the denominator introduced by the
+projection.
+
+\begin{proof}
+Use the upper Borel in the antidiagonal symplectic basis and write
+$U_i$ for the unweighted sum with Iwahori volume one at
+\[
+ t_1=\operatorname{diag}(1,1,\varpi^{-1},\varpi^{-1}),\qquad
+ t_2=\operatorname{diag}(1,\varpi^{-1},\varpi^{-1},\varpi^{-2}).
+\]
+The two simple roots on $\operatorname{diag}(x,y,c/y,c/x)$ are
+$x/y$ and $y^2/c$. Multiplying the absolute values of the four
+positive roots gives $\delta_B(t_1)=q^{-3}$ and
+$\delta_B(t_2)=q^{-4}$. The calculation of Miyauchi--Yamauchi,
+\emph{An explicit computation of $p$-stabilized vectors}, J. Th\'eor.
+Nombres Bordeaux 26 (2014), Proposition~2.3 and Section~7.1.6,
+applies to the unramified inducing characters
+$\chi_1=|\cdot|$, $\chi_2=1$, $\sigma=|\cdot|^{-1/2}$. Their
+parameters $\gamma,\delta$ at $\varpi^{-1}$ are both $a$, and
+$\alpha,\beta$ are both $b$. In the normalized Jacquet module the
+pairs for $(t_1,t_2)$ are $(a,a^2)$ with multiplicity two and
+$(a,ab)$ with multiplicity one in VIa. In VIb only $(a,ab)$
+occurs, with multiplicity one. Proposition~2.3 multiplies these
+entries by $q^{3/2}$ and $q^2$ respectively to give the raw action
+on Iwahori invariants; Section~7.1 computes the full multiplicities
+there. Thus, writing $A=U_1/q$, $B=U_2/q$, the possible joint
+pairs $(A,B)$ are $(1,1)$ and $(1,q)$.
+
+For the unitary ordered entries $r_1,\ldots,r_4$, the normalized
+Jacquet coordinates are $(r_1,r_1r_2)$, with
+$r_1r_4=r_2r_3=1$. Twisting to $H^1\varepsilon^{-2}$
+multiplies each entry by $q^{5/2}$. The first two twisted readings
+are therefore $q^2 A,q^2B/A$, and their reverse duals are
+$q^3 A/B,q^3/A$. Substitution gives the two asserted orders.
+On each of the specified representations the operator
+\[
+                    e_v=\frac{(B-1)^2}{(q-1)^2}
+\]
+is the projection onto the interleaved summand. Its numerator kills
+the entire other primary space by Cayley--Hamilton, even if that
+space contains a Jordan block. On the desired summand $B=q$ since
+its algebraic multiplicity is one. This also proves the assertion
+about an actual simultaneous eigenline. In raw integral coset sums
+the same numerator can be implemented as $(U_2-q)^2$; it acts
+on this line by $q^2(q-1)^2$. Thus the raw implementation has a
+known dyadic loss even though $q-1$ is a dyadic unit.
+\end{proof}
+
+At several dyadic places take the product of these local projectors.
+More precisely suppose a smooth cuspidal representation occurs in an
+actual characteristic-zero automorphic tower, and retain its fixed
+away-from-two vector and archimedean cohomology class. The finite
+local factors of this occurrence form a restricted tensor product.
+At the selected places replacing the vectors by the interleaved
+lines gives a nonzero tensor on the full Iwahori level with all the
+same away readings. One can also start with the Siegel fixed vector
+of each local factor. Its group translates span the irreducible
+representation by irreducibility. Averaging those translates over
+the Iwahori spans its invariant space, since averaging fixes the
+invariant vectors. Applying $e_v$ to that span surjects onto the
+required line. All these averages on a fixed smooth vector are
+finite coset sums in characteristic zero. This argument permits the
+initial Siegel vector itself to have zero projection. The product
+of the raw numerators multiplies the chosen tensor by an element of
+valuation $2\sum_v v_2(q_v)$.
+
+\begin{proposition}\label{prop:asmp-interleaved-spin-transfer}
+For the actual local $\mathrm{GL}_4(K)$ spin transfer given by
+normalized induction of two copies of unitary $\mathrm{St}_2$, the
+Borel Jacquet module has interleaved smooth order with multiplicity
+two and grouped smooth order $(\lambda,\lambda,\mu,\mu)$ with
+multiplicity four. Full Iwahori refinement permits the same joint
+choice on this transfer. Multiplicities here are those of primary
+spaces.
+\end{proposition}
+
+Each Steinberg block contributes an ordered pair of characters.
+Shuffling the two pairs gives six Jacquet factors and records the
+multiplicities of the two translation eigenvalues. The projector must
+separate the corresponding generalized eigenspaces, so its defining
+congruences retain these multiplicities.
+
+\begin{proof}
+On $\mathrm{GL}_2$ take the upper Borel and evaluate the diagonal
+characters on $\varpi$. The normalized Jacquet characters of the
+unitary Steinberg are $(|\cdot|^{1/2},|\cdot|^{-1/2})$, with
+values $(a,b)$. Indeed the unnormalized induction of the trivial
+Borel character consists of locally constant functions on the
+projective line; its constant subrepresentation has Steinberg
+quotient. The two Bruhat cells give the two reversed characters in
+the normalized Jacquet module of this induction, and the constant
+subrepresentation accounts for $(|\cdot|^{-1/2},|\cdot|^{1/2})$.
+Exactness of the Jacquet functor gives the asserted ordered pair.
+Apply Bernstein--Zelevinsky, \emph{Induced representations of
+reductive $p$-adic groups I}, Ann. Sci. ENS 10 (1977), geometric
+lemma~2.12, to the $(2,2)$-parabolic and the Borel. The six minimal
+coset representatives preserve the order within both blocks; each
+gives one one-dimensional Jacquet subquotient. Mark the two places
+occupied by the first block. The subsets $\{1,2\},\{3,4\}$ give
+$(a,b,a,b)$, and the other four subsets give $(a,a,b,b)$.
+The uniform twist restores the stated twisted values. On Iwahori
+invariants the normalized positive translations are identified
+with these coordinates by the Iwahori-to-Jacquet isomorphism
+of \href{https://doi.org/10.5802/jtnb.878}{Miyauchi--Yamauchi,
+\S2, (2.1), Theorem~2.1 and Proposition~2.3}. Here the
+representation is admissible, the group is split, and the
+standard Iwahori $I$ has the required factorization for the
+upper Borel by triangular elimination. Its diagonal subgroup is
+the maximal compact of the torus, acting trivially on the
+unramified Jacquet characters. The translations used here have
+nonnegative valuation on each positive root, so they contract
+the upper unipotent part of $I$ and their inverses contract
+the opposite part. This application does not require a
+hyperspecial fixed vector. For
+$t=\operatorname{diag}(\varpi,\varpi,1,1)$ the first-two-entry
+product is the normalized translation $q^{-2}[ItI]$, since four
+upper root spaces have modulus $q^{-1}$. Thus $B=[ItI]/q$ again
+has eigenvalue $q$ on the interleaved primary space and $1$ on the
+grouped one. The two factors of its characteristic polynomial,
+$(T-q)^2$ and $(T-1)^4$, are coprime. The projector polynomial is
+\[
+ (T-1)^4\left((q-1)^{-4}-4(T-q)(q-1)^{-5}\right);
+\]
+it is zero modulo $(T-1)^4$ and one modulo $(T-q)^2$. A commuting
+family on its nonzero image has a common eigenvector after scalar
+extension, by triangularization. The preceding tensor argument
+then applies to the actual global transfer when it occurs in the
+specified tower.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-high-interleaved-translation}
+Let $k=2+j$ be a regular parallel scalar weight, and use the trivial
+unitary central sheet. Suppose a genuine finite cuspidal terminal
+has local type I, that is, an irreducible unramified principal
+series of $\mathrm{GSp}_4(K)$. Suppose its four conventional
+period returns are its four unitary spin parameters multiplied by
+$q^{j+1/2}$. Mark one return $x$ and the opposite return
+$q^{2j+1}/x$. If $q^j m$ is either one of the two remaining returns,
+there is a full Iwahori refinement with normalized readings
+\[
+           A_j=q^{j-1}U_1=x,\qquad B_j=q^{j-1}U_2=xm.
+\]
+The choices may be made independently at finitely many places of
+the same actual automorphic occurrence. In particular if the
+conventional marked first reading is a unit and the two returns
+of the weight-corrected middle specialize to $1,q$ at a split
+toric centre, the branch $m$ near $q$ gives bounded-slope
+second arithmetic readings specializing to $q$ when $x$ specializes
+to one. With $u=\operatorname{Nm}_{K/\mathbf Q_2}(\varpi)/q$,
+the individual star readings in the transported opposite
+chamber are $u^{j-1}A_j$ and $u^{j-1}B_j$. Both formulas
+include the similitude component of the scalar coefficient.
+\end{proposition}
+
+Fixing the first spin root and its partner leaves two choices for the
+middle order. The Weyl characters realize both choices in the same
+local principal series. Evaluating the translations with the weight
+factors restored then specifies which second reading tends to $q$.
+
+\begin{proof}
+The Jacquet module of the unramified principal series has all eight
+Weyl characters with their Bruhat multiplicities, by
+Miyauchi--Yamauchi, Section~7.1.1. Its inducing characters are
+unramified and its representation is the full induction by the type
+I hypothesis. Fixing the first entry leaves both orderings of the
+middle dual pair. On the selected joint character the two raw
+operators are $q^{3/2}r_1$ and $q^2r_1r_2$, by the modulus
+calculation above. Insert $r_1=q^{-j-1/2}x$ and
+$r_2=q^{-j-1/2}q^j m$. This proves the two equalities, including
+when the Weyl characters collide, since every joint primary
+space has a common eigenvector over a finite splitting field.
+Tensor products give the simultaneous finite-level assertion.
+Use the signed long Weyl element $w_0$, which reverses the
+four diagonal entries in the antidiagonal basis. Transport
+the Borel, the Iwahori and the two legs by this element.
+Multiplying by $\varpi I_4$ and $\varpi^2 I_4$, respectively,
+now gives
+\[
+ g_1=\operatorname{diag}(1,1,\varpi,\varpi),\qquad
+ g_2=\operatorname{diag}(1,\varpi,\varpi,\varpi^2).
+\]
+The central scalars act trivially on the unitary sheet.
+If the opposite convention instead preserves the order
+of the two compact Levi coordinates, conjugate the entire
+diagram once more by the reflection $s$ exchanging those
+coordinates and their partners. It fixes $g_1$ and takes
+$g_2$ to
+$\operatorname{diag}(\varpi,1,\varpi^2,\varpi)$, which is
+$\varpi I_4$ times
+$\operatorname{diag}(1,\varpi^{-1},\varpi,1)$. This
+identifies the two marked sums only after transporting the
+levels. For instance the transported compact root $b/a$
+at $g_2$ and the root $a/b$ after the reflection both
+read $\varpi$. On both moves the quotient $ab/\nu$ of the two top entries
+by the similitude is $\varpi^{-1}$: their similitudes are
+$\varpi$ and $\varpi^2$ while the respective products are
+$1$ and $\varpi$. The same quotient holds on the reflected
+pair. With the uniformizer splitting the compact projection
+of either diagonal is the identity. Thus by Barrera
+Salazar--Williams (3.8) the inverse scalar coefficient
+character $\operatorname{Nm}(ab/\nu)^{-(k-3)}$ therefore contributes
+$\operatorname{Nm}(\varpi)^{j-1}$ to either raw reading. Relative
+to the displayed arithmetic normalization the same unit
+$(\operatorname{Nm}(\varpi)/q)^{j-1}$ occurs for both moves.
+It is retained or removed simultaneously using the fixed weight
+sheet. The assertion of specialization to $q$ uses the arithmetic
+normalization (or the star value divided by this unit).
+
+For the final assertion, write the return polynomial of the
+weight-corrected middle as a monic quadratic on its fixed-type
+period family. At the centre its roots $1,q$ are simple and
+differ by a dyadic unit. By the analytic inverse function theorem
+there are two analytic roots on a neighbourhood; take the one
+with value $q$. Shrinking further gives $|m-q|<|q|$. On this
+neighbourhood the second arithmetic reading $xm$ on the selected
+regular terminals has valuation $v_2(q)$, and the norm correction
+has valuation zero. If $x$ specializes to one, the arithmetic
+reading specializes to $q$. This constructs the choice on the
+actual regular terminal occurrences and identifies its analytic
+candidate on the fixed-type family.
+\end{proof}
+
+For the type I condition one may use a test on the actual terminal.
+Suppose it is Iwahori-spherical with the stated full spin local
+comparison, including the monodromy operator, its Galois
+representation is crystalline, and its $\mathrm{GL}_4$ transfer
+is generic at the place. The spin Weil--Deligne representation has
+trivial inertia and zero monodromy. In the segment description of
+local Langlands all its segments are therefore singleton unramified
+characters: the length of a segment is the size of its Deligne
+Jordan block. By Zelevinsky, \emph{Induced representations of
+reductive $p$-adic groups II}, Theorem~9.7(b), genericity makes
+these singleton segments pairwise unlinked. Consequently no two
+spin values have ratio $q$ or $q^{-1}$. Write the unramified
+inducing characters of the Iwahori-spherical representation as
+$\chi_1,\chi_2,\sigma$ in the conventions of Miyauchi--Yamauchi,
+Section~7.1. Their four spin characters are $\sigma,\chi_1\sigma,
+\chi_2\sigma,\chi_1\chi_2\sigma$. The four characters
+$\chi_1,\chi_2,\chi_1/\chi_2,\chi_1\chi_2$ all occur as ratios
+of these. None equals $|\cdot|^{\pm1}$, since the characters are
+unramified. The irreducibility criterion in their Section~7.1.1
+gives the full type I principal series. Thus on such a terminal no
+separate choice of a dyadic packet member is needed.
+
+\paragraph{Reading the second translation in a finite window.}
+Let $R$ be the affinoid algebra of a base neighbourhood, $o$ a
+rational point, and $M$ a finite locally free module equipped with
+the actual commuting Hecke actions on one fixed level. Suppose the
+normalized second translation $B$ extends as an endomorphism of
+$M$, with the scalar-two convention fixed above. If its central
+characteristic polynomial factors as $(T-q)^m G(T)$ with
+$G(q)\ne0$, the central primary projector extends uniquely to the
+projector from the coprime factorization with these residual factors
+after shrinking about $o$. In fact the multiplication map on pairs
+of monic polynomials of the two specified degrees has derivative
+$(h,k)\mapsto G h+(T-q)^m k$. It is injective by coprimality and
+the degree bounds, and its source and target have the same
+dimension. The analytic inverse function theorem supplies the two
+monic factors. Their resultant is a unit after shrinking; polynomial
+Bezout and Cayley--Hamilton give the two complementary projections.
+All other commuting Hecke actions preserve both images. For a
+finite list of places their projections commute and their product
+is an idempotent with locally free image, of positive rank near
+$o$ if it has positive rank at $o$. Applied to finite complexes,
+this construction works on the terms with compatible factors for
+each differential, or directly on finite projective cohomology when
+that cohomology commutes with specialization. For a finite Hecke
+algebra one may instead separate its central local factors and
+retain their union. This version asserts support at the retained
+central factors; it does not assert flatness of cohomology.
+
+There is a version requiring only support. Let $X$ be a reduced
+marked period neighbourhood carrying the two analytic functions
+$x,m$ just constructed, and $Y\to X$ a finite arithmetic full
+Iwahori window over it with arithmetic readings $A,B$. Suppose a
+determining set in $X$ consists of actual type I terminals and the
+window contains their full Iwahori refinements just computed. In
+$Y$ impose $A=x$, $B=xm$ at each selected place; these are closed
+analytic equations on the same finite space. Its image in $X$ is
+closed by finiteness. It contains the determining set by the
+simultaneous tensor construction and therefore equals $X$ as a
+set of geometric points. In particular the marked centre has a
+simultaneous arithmetic lift with the interleaved readings. This
+support argument permits ramification and variation of the
+terminal eigenspace dimensions.
+
+At the scalar-two fibre a comparison map $S$ between coefficient
+windows transports primary characters whenever it commutes with the
+raw correspondences. In particular, if the operators stored in the
+two windows are $c_i U_i$ and $c'_i U_i$, their identities are
+$(c'_i U_i)S=(c'_i/c_i)S(c_i U_i)$. All scalars must include the
+actual unit character of the chosen uniformizer. Applying this
+identity to the powers of $U_i-u_i$ shows that every nonzero image
+of the selected character has the same raw smooth order. For
+coefficient morphisms equivariant for the positive translation
+semigroup, raw equivariance follows term by term in the finite
+coset sum, since each summand is pullback, the compatible
+coefficient action, and pushforward. These conclusions apply to a
+singleton comparison with that equivariance, or directly to a
+singleton satisfying the same two unpowered raw tests. The
+existence of a central eigencharacter in an automorphic representation
+does not by itself put its second operator or that character on an
+arbitrarily specified distribution complex. In particular an action
+of the Siegel translation on a Siegel-parahoric window supplies only
+the first of the two tests. The order-selection assertion on such a
+window requires its actual full-Iwahori refinement and the stated
+compatibilities, or another determination of its second reading.
+
+\subsection{A labelled filtration test at the toric centre}
+\label{subsec:asmp-toric-labelled-obstruction}
+
+There is a further test using only the polarized local system at the
+original abelian surface. Remove the common twist and keep the
+orthogonal real multiplication planes. On one residue factor choose
+paired return eigenvectors $e_i,f_i$ in the $i$th plane, with
+readings $1,q$, $\langle e_i,f_i\rangle=1$ in a chosen
+multiplier frame, and $N f_i=n_i e_i$, $n_i\ne0$. At a label
+$\tau$ transport the bases from this residue factor by Frobenius
+and extend by $\tau$ to the de Rham fibre. Write its high lines as
+\[
+               E(f_{i,\tau}+h_{i,\tau}e_{i,\tau}).
+\]
+Here and below the same transport and the same semistable-to-de Rham
+comparison are used on both planes. The lower character is of type
+zero, and the strictly filtered quotient in the upper character has
+type one, so the displayed high lines exist uniquely. Put
+\[
+          D_\tau=h_{1,\tau}/n_1-h_{2,\tau}/n_2 .
+\]
+The vanishing of this number is intrinsic. For example changing
+$e_i$ by $d_i e_i$ and $f_i$ by $d_i^{-1}f_i$ divides both
+$h_{i,\tau}$ and $n_i$ by $d_i^2$. A common change of multiplier
+frame scales both terms in the same way. The proof below also
+identifies its zero condition without coordinates.
+
+\begin{proposition}\label{prop:asmp-toric-exact-shifted-labels}
+Fix the actual fourth upper character. Suppose the second parameter
+is a crystalline rank-one $B$-pair of return $q$ with jump one on
+a set $J$ of labels and zero elsewhere, in the untwisted convention.
+The third is its polarized dual. The full projective first-line and
+primitive second-wedge incidence in the interleaved smooth order
+has a geometric point if and only if $D_\tau=0$ for every
+$\tau\in J$. In that event its geometric first-line directions are
+exactly the two isotropic annihilators of the monodromy form and
+each admits a unique projective wedge witness. Thus a nonzero
+$D_\tau$ excludes the singleton shifted at $\tau$ already at the
+original point. The empty set of shifted labels always admits both
+geometric witnesses. This counts points of the full local incidence,
+without asserting that either one is occupied by a global component.
+\end{proposition}
+
+Shifting one compact label changes the algebraic part of its
+middle period and leaves the unpowered smooth reading fixed.
+Applying the filtered-period calculation to the two split toric
+planes determines which degree and return value are compatible at
+that label. These restrictions give the exact condition on a
+shifted occurrence.
+
+\begin{proof}
+A nonzero fourth row onto the actual upper character factors through
+the upper quotient, since the two Galois characters on the upper
+and lower grades differ. Its kernel in the upper grade is spanned
+by $f_z=z_1 f_1+z_2 f_2$. The polarized first line in the lower
+grade $T=Ee_1+Ee_2$ is $L=\ker(z_1,z_2)$, and is a saturated
+actual line. Its orthogonal modulo $L$ has lower line $T/L$ and
+upper return eigenline $E f_z$. The exterior condition on the
+second witness identifies it with a nonzero map of the prescribed
+second parameter into this middle. In a symplectic basis beginning
+with a generator $l$ of $L$, a primitive two-vector annihilated by
+wedge with $l$ is exactly $l\wedge y$ with $y\in L^\perp$;
+changing $y$ by a multiple of $l$ has no effect. This proves the
+identification over the Robba ring and commutes with tensors by
+parameter lines.
+
+The source of the second map is crystalline of return $q$. On
+semistable modules the image on the chosen residue factor must be
+$E f_z$, since the other eigenvalue is $1$. Its monodromy must
+vanish in $T/L$. Under the coordinate $z:T/L\simeq E$ this says
+$n_1 z_1^2+n_2 z_2^2=0$. Both geometric solutions have
+$z_1z_2\ne0$. In the intersection of $L^\perp$ with the high
+filtration the upper coefficients must be proportional to $(z_1,z_2)$.
+Consequently the high line of the middle at $\tau$ is spanned by
+\[
+ f_{z,\tau}+
+       z_1 h_{1,\tau}e_{1,\tau}+z_2 h_{2,\tau}e_{2,\tau}
+                                          \pmod {L_\tau}.
+\]
+In these transported bases the coordinate of its lower term is
+$z_1^2h_{1,\tau}+z_2^2h_{2,\tau}=z_1^2n_1 D_\tau$.
+Thus the upper return eigenline lies in the high filtration at
+$\tau$ precisely when $D_\tau=0$, simultaneously for both
+isotropic directions. This gives the claimed intrinsic criterion.
+The morphism on the one residue factor extends uniquely through the
+Frobenius cycle, up to its initial scalar. At labels of source jump
+one it is filtered exactly under the displayed condition. At source
+jump zero filteredness is automatic. The equivalence for semistable
+$B$-pairs and filtered $(\varphi,N)$-modules
+\cite[Theorems~1.18(2) and~1.36]{Nakamura09} applies since both
+objects are semistable and the coefficient field contains the
+labels. It gives a nonzero map in precisely these cases, including
+when its image at an unshifted label has a larger induced jump.
+Tensoring with the first line gives the projective wedge. The
+one-dimensional return eigenspace gives its uniqueness for each
+first line. Finally the image of the joint projective incidence is
+closed by properness. Its empty fibre at a shifted centre excludes
+that centre from any window supported on this incidence and excludes
+a neighbourhood from its projected image.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-toric-shift-codimension}
+On the local split deformation slice with fixed graded characters,
+fixed nonzero $n_1,n_2$, and independent extensions in the two
+multiplication planes, the support of the full local incidence for
+$J$ is a smooth linear locus of codimension $|J|$ in extension-class
+coordinates. In particular on every open ball of this slice the
+points excluding all nonempty singleton shifts form a determining
+set. On a product of such local slices one may make these exclusions
+at every label simultaneously. If an arithmetic comparison contains
+such a ball with the indicated smooth readings, a singleton supported
+on its joint incidence cannot contain that ball.
+\end{corollary}
+
+A shifted singleton would force one of the explicit filtration
+defects on a split toric plane. The independent local period
+parameters make this a proper closed condition at the shifted
+embedding. Removing the finitely many such loci gives a
+determining set excluding all the prescribed singleton shifts.
+
+\begin{proof}
+Here are actual Galois coordinates for the slice. Mark both grades
+of one plane. With these markings the return eigenline of value $q$
+lifts the upper grade uniquely, since $q-1\ne0$. Its lift of the
+marked generator on one residue factor is transported to all factors.
+The extension of filtered modules is consequently described by the
+single coefficient $n$ of monodromy on that factor and the tuple
+$(h_\tau)_\tau$ of high-line coefficients. Conversely prescribe
+these data arbitrarily. Use the two fixed Frobenius characters on
+the two grades, transport $N$ by $N\varphi=2\varphi N$, and take
+the high lines in the displayed graph form. The monodromy is
+consistent after a full residue cycle because its two return values
+have ratio $q$. The resulting filtered extension is weakly
+admissible. Indeed it is a strict extension of two admissible
+characters. For any stable subobject, its intersection with the
+lower grade and its image in the upper grade have additive Newton
+numbers. The quotient filtration on the image coming from the
+subobject is contained in the filtration induced from the upper
+grade. Its Hodge number is therefore at most the Hodge number for
+the latter filtration, which yields the weak inequality upon
+addition. The total Hodge and Newton numbers agree by strictness.
+The same argument applies after forgetting coefficients. Theorem~A
+of Colmez--Fontaine, \emph{Construction des repr\'esentations
+$p$-adiques semi-stables}, Invent. Math. 140 (2000), now gives
+actual semistable representations, and full faithfulness carries
+the coefficient action and both markings to them.
+
+Addition of two such marked extensions is pullback of their direct
+sum along the diagonal upper grade followed by pushout along the
+sum of the lower grades. This adds the coefficients $n,h_\tau$
+entrywise; multiplication by an element of $E$ in the lower grade
+scales all coefficients. Hence these parameters give a linear
+subspace of $H^1(K,E(1))$, of dimension $1+[K:\mathbf Q_2]$.
+It equals the whole group: Kummer theory identifies the latter
+with $K^{\times,\wedge 2}\otimes_{\mathbf Z_2}E$, whose valuation
+part has rank one and whose deep units have rank $[K:\mathbf Q_2]$
+by the convergent local logarithm on a sufficiently deep unit group.
+Choosing continuous cocycle representatives for an $E$-basis
+therefore realizes the parameters, and all their sufficiently small
+variations, in one analytic family of actual upper triangular
+matrices. An independent choice in each of the two planes preserves
+the alternating form since the determinant of each plane is fixed.
+Changing extension splittings adds only coboundaries. For fixed
+$n_i$, varying $h_{1,\tau}$ independently varies each $D_\tau$
+with nonzero coefficient $1/n_1$. The preceding proposition gives
+exactly the asserted independent linear equations. Their complement
+for all individual labels is the nonvanishing locus of the product
+of the $D_\tau$. A nonzero polynomial on a polydisc has nonvanishing
+points on every open subball by successive one-variable evaluation,
+and those points determine analytic functions by the identity
+theorem. Taking products over places preserves this argument.
+\end{proof}
+
+\input{sections/toric-rm-period-separation}
+
+\input{sections/scalar-crystalline-witness}

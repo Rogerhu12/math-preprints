@@ -1,0 +1,189 @@
+\section{Passing from augmented complexes to a bounded patch}
+\label{sec:asm-bounded-patch}
+
+The following construction is useful for the fixed parallel
+jet. It only needs estimates at trivial diamonds. No
+finite rank estimate on an increasing collection of tame
+covers will be used.
+
+Let $\mathcal O$ be the integers of a finite extension
+$E$ of $\Q_3$, with uniformizer $\varpi$ and finite residue
+field $k$. Write
+\[
+ \Lambda=\mathcal O[[T_1,\ldots,T_b]],\quad
+ \mathfrak n=(\varpi,T_1,\ldots,T_b),\quad
+ \Lambda_m=\Lambda[u]/u^m.
+\]
+The variables include the deck and frame variables to be
+specialized to zero. Let $\Lambda\to\Lambda(n)$ be complete
+local quotients retaining the augmentation to $\mathcal O$,
+so that each kernel is contained in $(T_1,\ldots,T_b)$.
+Assume moreover that the kernels lie in $\mathfrak n^j$
+for every fixed $j$ and all sufficiently large $n$.
+For a complete local ring $L$ let $L^{(I),\wedge}$ be
+families in $L$ indexed by $I$ with only finitely many
+entries outside each power of the maximal ideal.
+Such a module is the completion of the free module on
+$I$. An integral matrix defines a map of these modules
+if each column belongs to the target, since at every
+precision it then acts on direct sums.
+
+\begin{lemma}\label{lem:asm-bounded-centre}
+Let $C_n$ be complexes in a common finite degree interval
+with completed free terms over $\Lambda(n)[u]/u^m$.
+Put $D_n=C_n/(T_1,\ldots,T_b,u)$. Suppose the torsion
+of every $H^i(D_n)$ is killed by a fixed $\varpi^c$,
+and its torsion-free quotient is finite free over
+$\mathcal O$ of uniformly bounded rank. Then over a
+sufficiently small closed ball about the origin the
+patched complex is perfect, including the parameter $u$.
+Its derived fiber at the origin modulo $u$ is the
+limit of the torsion-free quotients tensored with $E$,
+in their respective degrees. In this statement the
+limit of the finite free modules is taken by a common
+ultrafilter at each integral precision and then by
+inverse limit. The cohomology identification is natural
+for the given bounded morphisms.
+\end{lemma}
+
+At augmentation a bounded torsion exponent gives a contraction of
+the acyclic terms with bounded denominators. Rescaling the Taylor
+variables makes the deformation of the differential small enough
+to perturb this contraction. The nilpotent coefficient variable
+contributes only finitely many further corrections.
+
+\begin{proof}
+Use a nonprincipal ultrafilter on the sequence. At each
+fixed precision take the termwise ultraproduct modulo
+$(\mathfrak n,u)^j$. The rings are eventually identical
+finite local rings. The terms remain free even when the
+ranks tend to infinity. Here is a verification. For any
+finite matrix $L$ over the fixed ring the kernel of $L$
+on scalar columns is finitely generated, by columns of
+a matrix $N$. On every free module all solutions of
+$Lx=0$ are $Ny$, so the same holds on the ultraproduct
+by choosing the witnesses termwise. Lift a basis
+modulo the maximal ideal in the ultraproduct. It spans
+because the ideal is nilpotent. If a finite row $L$
+gives a relation among distinct lifts, write their
+column as $Ny$. Modulo the maximal ideal its entries
+are independent, forcing $N$ to have full row rank
+over $k$. Some maximal minor is a unit, hence $N$
+is surjective and $LN=0$ forces $L=0$.
+Reduction to the preceding precision commutes with
+ultraproduct since the kernel ideal is finitely
+generated. A compatible lift of the first basis
+therefore gives completed free terms over $\Lambda_m$
+after taking the inverse limit. This defines the patch.
+A fixed list of maps, homotopies and identities after
+clearing fixed denominators passes through this construction
+by matrix composition at each precision.
+
+To describe the reduction at $T=u=0$, put
+$Z_n^i=\ker d^i$, $B_n^i=\operatorname{im}d^{i-1}$
+in $D_n$. The cycles are closed and complete in the
+induced topology. The boundaries are closed: a cycle
+in their closure gives a cohomology class divisible
+by every power of $\varpi$, since
+$Z_n^i\cap\varpi^j D_n^i=\varpi^j Z_n^i$ by torsion
+freeness of the next term. Such a class has zero
+image in the finite free quotient, and its divisors
+also have zero image there. The torsion bound now
+makes it zero. The induced topology on $B_n^i$ is
+its own $\varpi$-adic topology with loss at most $c$,
+since
+\[
+  B_n^i\cap\varpi^{j+c}D_n^i\subseteq\varpi^j B_n^i.
+\]
+Indeed after division by $\varpi^{j+c}$ the cycle
+has torsion class. Every complete torsion-free
+$\mathcal O$-module with its $\varpi$-adic topology
+is completed free: lift a residue basis, expand
+successively in powers of $\varpi$, and use torsion
+freeness and separatedness for uniqueness.
+
+Lift a basis of $B_n^{i+1}$ to $D_n^i$ to split the
+differential integrally. Inside the cycles split off
+the finite free cohomology quotient by lifting a basis.
+The kernel of this last projection is the saturation
+$\widetilde B_n^i$ of $B_n^i$ in $Z_n^i$. It contains
+$B_n^i$ and is carried into it by $\varpi^c$.
+These choices decompose $D_n$ into the finite free
+quotients with differential zero and complexes
+$[B_n^i\hookrightarrow\widetilde B_n^i]$ in adjacent
+degrees. The projections and inclusions are integral.
+After inverting $\varpi$, the inverses to the displayed
+inclusions have denominator at most $\varpi^c$.
+Thus there is a contraction $(i_n,p_n,h_n)$ to the
+finite graded module, with $p_ni_n=1$,
+$1-i_np_n=dh_n+h_nd$, and $h_ni_n=p_nh_n=h_n^2=0$.
+The ranks are constant on an ultrafilter member and
+the finite coefficient rings have finite underlying
+sets. These formulas pass to the patched reduction
+with the same denominator. For a map of complexes
+the induced map on this graded module is $p_n' f i_n$,
+the original map modulo cohomological torsion.
+This proves naturality after passage to the limit.
+
+It remains to produce the neighborhood. In the chosen
+bases substitute $T_i=\varpi^a W_i$, $a>c$, and take
+the completed free modules for the $\varpi$-adic
+topology over $\mathcal O\langle W\rangle[u]/u^m$.
+Every old column still decays since an entry of
+$(\mathfrak n,u)$-order $j$ becomes divisible by
+$\varpi^{j-m+1}$ for $j\ge m$. This defines a
+coefficient functor on the completed free matrices:
+modulo a fixed power only finitely many entries of
+each column intervene, and substitution respects
+composition. First put $u=0$. The new differential
+is $d+\delta$ with $d$ the constant term and
+$\|\delta\|\le|\varpi|^a$ in the supremum norm.
+Extend the contraction of $d$ above by constant
+matrices and omit its subscripts. Both $1+h\delta$
+and $1+\delta h$ have converging geometric inverses.
+Write
+\[
+ L=\delta(1+h\delta)^{-1},\quad
+ I=i-hLi,\quad P=p-pLh,\quad H=h-hLh .
+\]
+For completeness allow a differential $d_f$ on the
+finite module, initially zero. The relation
+\[
+                    dL+Ld=-LipL
+\]
+follows on multiplying by $1+\delta h$ on the left
+and $1+h\delta$ on the right: the left side becomes
+$d\delta+\delta d+\delta(hd+dh)\delta=-\delta ip\delta$.
+Thus $(d_f+pLi)^2=0$. For the inclusion, expand
+$(d+\delta)(i-hLi)$, use $\delta-\delta hL=L$
+and $dh=1-ip-hd$, then replace $dL$ by
+$-Ld-LipL$. The result is $I(d_f+pLi)$.
+For the projection the expansion uses
+$\delta-Lh\delta=L$, $hd=1-ip-dh$ and
+$Ld=-dL-LipL$, giving $P(d+\delta)=(d_f+pLi)P$.
+Moreover $PI=1$, $PH=HI=H^2=0$ by the original
+side conditions. Expanding $(d+\delta)H+H(d+\delta)$
+leaves
+\[
+ 1-ip+ipLh+hLip+h(dL+Ld)h=1-IP .
+\]
+All matrices act continuously since their entries
+have bounded denominators and their columns decay.
+This is an actual contraction to a finite complex.
+
+Finally extend that contraction by scalars in $u$
+and perturb by the part divisible by $u$. Both
+inverse series terminate after at most $m$ terms.
+The formulas give a finite free complex over
+$E\langle W\rangle[u]/u^m$. The identities remain
+true under specialization. In particular completed
+substitution in the original matrices computes the
+derived fiber of this finite complex, since the
+comparison homotopies also specialize. A bounded
+chain map $f$ transfers as $P'fI$. For two successive
+maps the discrepancy from their composite is the
+boundary obtained by inserting the intermediate
+$H$ between them, by $1-IP=dH+Hd$ for the perturbed
+differential. Thus the given identities in the
+homotopy category are retained.
+\end{proof}

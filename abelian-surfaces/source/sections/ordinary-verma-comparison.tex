@@ -1,0 +1,426 @@
+\section{The two finite slope constructions at an exact weight}
+\label{ov:section}
+
+Use $F,G,V$ and the original localization of
+Sections~\ref{ao:section} and~\ref{oc:section}, under the
+finite-level hypotheses of Lemma~\ref{oc:center}. Write $G_*$
+for the subgroup with a common rational multiplier. Write
+$T_1$ and $T_*$ for the full and common diagonal tori at two,
+using the same letters for their rational points, and $N$
+for the common positive unipotent group. The roots at each
+place use the chamber of Lemma~\ref{ao:ordinary}.
+Put $\mathfrak g_*=\operatorname{Lie}(G_*(\mathbf Q_2))\otimes E$,
+and use the same convention for its Borel $\mathfrak b_*$
+and torus. Fix a locally algebraic character $\kappa$ of
+the full compact torus $T_1^0$ whose restriction to small
+central units is the square of the norm. Denote its
+differential on the common torus by $\eta$.
+
+\subsection{The central direction in the Lie calculation}
+
+The localized representation is free as a continuous
+regular representation on a sufficiently small effective
+compact subgroup, by the integral argument in the proof
+of Lemma~\ref{oc:center}. The following choice of subgroup
+will be useful. In the Lie algebra of central scalars take
+the trace to $\mathbf Q_2$. The ineffective Lie algebra is
+in its kernel: after shrinking into the logarithm domain the
+rational scalars in the level are global units, with norm
+one on a sufficiently small subgroup, and this is a closed
+condition. More explicitly their norm is in $\{1,-1\}$
+and can be required to be one modulo four. The rational
+scalar line is complementary to the kernel even if $2\mid d$,
+since its trace is multiplication by $d$ in characteristic
+zero. In the effective quotient choose small torsion-free
+compact subgroups $Z'$ and $Z_c$ with Lie algebras the
+remaining trace-zero space and the rational scalar line.
+They exist by taking independent lattices after the logarithm,
+shrinking their product into the image of the original
+compact center. On sufficiently small groups the exponential
+and logarithm series converge with mutually inverse values:
+on $4\mathcal O_{F_v}$ their higher terms have strictly
+larger valuation than the linear term, by
+$v_2(j!)\le j-1$. Together with a small derived compact
+subgroup $H$ they give an open direct product
+$H\times Z_c\times Z'$, since the differential of
+multiplication is an isomorphism and all finite intersections
+can be removed by shrinking. This can be done inside the
+original free compact subgroup; restriction to an open
+subgroup just decomposes functions by finitely many cosets.
+Consequently
+\[
+ V_{\rm tr}=V^{Z'=1},\qquad V_{\rm tr}|_{H\times Z_c}
+          \simeq C(H\times Z_c,E)^r .
+\]
+Here the first operation is taking actual constant functions
+in the $Z'$ coordinate. The character $\kappa$ is trivial on
+its chosen lifts, since it agrees with the squared norm there.
+Every finite component label is retained until its character
+is imposed. In particular the common central line is still
+present. Analytic vectors of the closed kernel are exactly
+analytic vectors with values in this kernel: all Taylor
+coefficients of such an orbit lie in the closed subspace by
+difference quotients. Local analyticity in $G_*$ and in the
+full group on $V_{\rm tr}$ agree by the local product and triviality
+on the omitted factors.
+
+Use the Verma module
+$M_\eta=U(\mathfrak g_*)\otimes_{U(\mathfrak b_*)}E_\eta$
+where the nilradical acts trivially. For the integrated
+action on the source use the adjoint action on $U(\mathfrak g_*)$
+and fix $1\otimes1$. This is well defined since the inducing
+functional on $\mathfrak b_*$ is invariant under the Borel;
+its integrated action has differential equal to the ordinary
+action minus $\eta$. This specifies the convention even for
+the action of a noncompact torus element.
+
+\begin{lemma}\label{ov:lie}
+The complex
+$R\operatorname{Hom}_{\mathfrak g_*}(M_\eta,(V_{\rm tr})^{\rm la})$
+is concentrated in degree zero. Highest-vector evaluation
+identifies degree zero with
+\[
+ X_\eta=\{v\in(V_{\rm tr})^{\rm la}:
+       \mathfrak n v=0,\ hv=\eta(h)v\ (h\in\mathfrak t_*)\}
+\]
+with its original Borel action. For a standard sufficiently
+small compact open $N_0\subset N$, the result of taking
+$N_0$-invariants and the exact full compact character
+$\kappa$ is
+\[
+ M=\big((V_{\rm tr})^{\rm la}\big)^{N_0}[T_1^0=\kappa].
+\]
+No higher Lie term nor character derivative is included.
+\end{lemma}
+
+An exterior resolution converts the character condition into a
+complex of analytic derivatives. Integrating in successive
+coordinates contracts the extra terms and leaves the required
+equivariant functions.
+
+\begin{proof}
+Resolve $E_\eta$ by the exterior Lie resolution of
+$\mathfrak b_*$ twisted by $\eta$. Its exactness follows
+by the degree filtration, giving the polynomial Koszul
+resolution on a basis of $\mathfrak b_*$; in each fixed
+filtration degree the filtration is finite. Ordered
+monomials in an opposite root basis followed by a Borel
+basis make induction to $U(\mathfrak g_*)$ free on the
+right by the Poincaré--Birkhoff--Witt theorem. Applying
+Hom therefore gives the Lie cochains of $\mathfrak b_*$
+on $(V_{\rm tr})^{\rm la}$ twisted by $-\eta$. In the regular model
+these are relative analytic de Rham forms along the Borel
+variable in charts $\bar n b$ with opposite unipotent
+parameter $\bar n$. Indeed the infinitesimal right
+translations give the invariant frame, and the bracket
+terms of the exterior differential on that frame give the
+Lie cochain differential. Multiplying functions by
+$\kappa(b)^{-1}$ on a sufficiently small Borel ball removes
+the twist by the product rule. Charts of this form cover
+the compact by finitely many disjoint translated compact
+balls: one may use principal congruence subgroups, where
+the ordered triangular decomposition is given by elimination
+with unit pivots.
+
+For one Borel coordinate on a unit polydisc integrate a term
+$x^j\,dx$ to $x^{j+1}/(j+1)$, leaving other coordinates
+fixed. This gives a bounded operator on restriction to a
+ball of relative radius $1/2$ about the chosen center:
+$|1/(j+1)|_2\,2^{-j-1}\le(j+1)2^{-j-1}$.
+Translate first to each of the finitely many smaller ball
+centers; translation by a unit-ball element is bounded
+on the original Tate algebra by the binomial expansion.
+For a form, put the chosen differential first with its
+exterior sign and integrate only the terms containing it.
+The identity $dh+hd=1-\mathrm{ev}_0$ holds with evaluation
+followed by constant extension in that coordinate. Composing
+successively with evaluation in earlier coordinates and
+summing the resulting homotopies gives the identity minus
+the constant projection in all Borel directions. Thus every
+positive-degree cycle becomes a boundary at a finer analytic
+stage. These are bounded homotopies of the entire restricted
+complexes, so the same conclusion holds in the solid
+filtered colimit: all the maps on positive cohomology become
+zero after refinement. In particular the scalar coordinate
+was contracted before imposing the character.
+
+In degree zero evaluation has the displayed differential
+conditions and conversely such a vector uniquely defines
+a homomorphism by $a\otimes1\mapsto av$. The integrated
+source action fixes the highest generator, so the evaluation
+intertwines the actual group actions without a twist.
+Locally, the untwisted horizontal functions are constant
+in the Borel variable; hence the original space is smooth
+on $N$ and smooth after removing the prescribed character
+on an open torus. The trace for compact subgroups on these
+smooth spaces is defined on each vector by a finite normalized
+sum. It is an exact projector, compatible with refinement.
+The extra compact directions act through finite quotients
+after the given characters are removed, by the central
+product description. Thus exact compact selection is an
+ordinary projector here. Taking $N_0$-invariants is essential:
+a vanishing Lie derivative alone need not give invariance
+under this fixed subgroup. Conversely the exact group
+conditions in $M$ imply all the displayed derivatives.
+\end{proof}
+
+\subsection{A single positive operator on analytic stages}
+
+For $t$ in the positive full torus $T_1^+$, acting by
+contraction on $N_0$, write
+\[
+ U_t v=[N_0:tN_0t^{-1}]^{-1}
+       \sum_{a\in N_0/tN_0t^{-1}} atv .
+\]
+The cosets for $tt'$ are obtained by multiplying those
+for $t$ by the $t$-conjugates of those for $t'$, so
+$U_tU_{t'}=U_{tt'}$. This is the averaged action of
+\cite[Section~4.6.50, Lemma~4.6.51]{ASMPBCGP25}, hence
+also the one used in Section~\ref{ao:section}. The full
+compact torus normalizes the standard $N_0$; hence $M$
+is stable. Choose $z\in T_*$ with
+$(t_1,t_2,\nu)=(2^{-1},2^{-2},1)$ at every dyadic place.
+The positive roots $t_1/t_2,\nu/t_1^2,\nu/(t_1t_2),\nu/t_2^2$
+have values $2,4,8,16$. Use $U=U_z$.
+
+\begin{lemma}\label{ov:compact}
+For any $a\in E^\times$ there is a canonical continuous
+splitting of $M$ as $F_a\oplus Q_a$ such that $F_a$ is
+finite dimensional, $U-a$ is nilpotent there and $U-a$
+is continuously invertible on $Q_a$. It is natural for
+continuous commuting actions and all positive torus
+operators. The latter act invertibly on $F_a$.
+\end{lemma}
+
+The Lie algebra model first imposes the equations on a common
+compact open. Extending by the positive torus operators and using
+the bounded inverse on the chosen part upgrades these local
+equations to the group conditions.
+
+\begin{proof}
+Use the model of Lemma~\ref{ov:lie} on an open common compact
+$K$ of the form $H\times Z_c$. Take a nested sequence of
+principal congruence subgroups $K_h\subset K$ in the common
+group, defined by congruence to one modulo $2^h$ in every
+matrix entry. For $h$ large their coordinate balls are the
+ordered product of opposite unipotent, torus and positive
+unipotent coordinates at this depth. More explicitly the
+open cell multiplication and its inverse are integral on
+these balls: Gaussian elimination divides by leading principal
+minors congruent to one, and each inverse minor has a convergent
+geometric series there. With the basis ordered according to
+the chosen Borel, symplectic similitude forces the two
+triangular factors to be symplectic and the diagonal factor
+to have the specified paired diagonal entries, by uniqueness
+of triangular factorization applied to inverse transpose
+conjugated by the symplectic form. For the unipotent coordinates
+one may extract the successive root entries, subtracting
+products of previous entries in increasing height. These
+operations use no division by a root structure constant.
+Coordinates over $F_v$ are expanded in a $\mathbf Z_2$-basis
+of its integers; all radii here refer to rational powers of two.
+
+Choose $N_0$ of depth $m$ such that $N_0\subset K$ and
+$z^{-1}N_0 z$ is integral, for instance by increasing $m$
+past four and past the depth of $K$. Use $h>m$ large enough
+that $\kappa$ on $T_*\cap K_{h-1}$ is analytic on the whole
+ball. Let $M_h$ be the subspace of $M$ with orbit map on
+$K_h$ analytic on this closed coordinate ball, with the
+Banach norm of the vector-valued power series. In the regular
+model the ambient analytic vectors on this ball are exactly
+the functions analytic on the finitely many translates
+$gK_h$ in $K$. Evaluation of the orbit at each representative
+gives one implication; conversely, on $gK_h$, substitution
+of the group multiplication into a convergent series gives
+a convergent series in both variables, hence a continuous
+function valued analytic orbit. These inverse maps are
+bounded because all rescaled coordinate substitutions have
+Gauss norm at most one. The actions of fixed elements of
+$N_0$ and $T_1^0$ are continuous on these Banach spaces:
+they normalize $K_h$ and act by bounded operators on $V_{\rm tr}$.
+Thus $M_h$ is closed. The translates at finer depth are
+balls of relative radius $1/2$ in each coordinate. Restriction
+to them is compact: after translating each center, discard
+the terms of total degree at least $s$ with operator norm
+error at most $2^{-s}$. The scalar function model has
+finitely many components, so these truncations have finite
+rank. Restriction to the closed subspaces gives compact
+maps $j_h:M_h\to M_{h+1}$.
+
+The union with these maps gives $M$ also with its analytic
+topology. To see the compact conditions directly, on each
+$gK_h$ write the input as $\bar n t n$. Right $N_0$-invariance
+and the exact torus character prescribe the function there
+as its values on $\bar n$ times $\kappa(t)$. These conditions
+for $N\cap K_h$ and $T_*\cap K_h$ are recovered by restriction
+to the opposite ball with bounded inverse extension. The
+remaining conditions are finite-quotient character projectors
+at each stage, since $N_0$ normalizes $N\cap K_h$, the
+compact torus normalizes both, and the deep trace-zero lifts
+act trivially. Equivalently the full conditions are kernels
+of differences for finitely many topological generators on
+the ambient analytic stages: these compact groups have open
+subgroups given by finitely generated logarithm lattices,
+or, on $N_0$, by finitely many root subgroups. Filtered
+colimits commute with finite kernels in the solid category.
+The ambient stages compute the locally analytic representation
+by the regular model, so this also computes its exact
+character subobject.
+
+There are bounded maps $A_h:M_{h+1}\to M_h$ given by $U$.
+In fact $z$ carries a $K_{h+1}$-analytic vector to one
+analytic on $zK_{h+1}z^{-1}$ with transported coordinates.
+Each representative in the sum preserves that analyticity
+because $z^{-1}N_0z$ is integral and normalizes $K_{h+1}$
+by integral conjugations. The sum is finite; its denominator
+is allowed in $E$. On a negative root with corresponding
+positive exponent $b\ge1$, conjugation by $z$ sends the
+depth $h+1$ parameter to $2^{h+1-b}\mathcal O_{F_v}$,
+containing $2^h\mathcal O_{F_v}$. Restriction to the
+opposite ball of depth $h$ is therefore bounded on the
+resulting orbit series. For positive unipotent and torus
+coordinates use $U v\in M$: the orbit at $\bar n t n$ is
+$\kappa(t)\bar n Uv$. This proves bounded analyticity on
+$K_h$ without needing an improvement of the free torus
+radius. The identities
+\[
+ A_h j_h=U|_{M_h},\qquad j_h A_h=U|_{M_{h+1}}
+\]
+give compactness and identify the nonzero spectral pieces
+of neighboring stages.
+
+More precisely over the finite extension $E/\mathbf Q_2$
+the Banach spaces admit orthonormal bases up to equivalent
+norm, by rounding the norm to its discrete value group and
+lifting a residue basis. Compact maps are completely
+continuous there, by uniform approximation on compact sets
+with finite coordinate projections. Apply
+\cite[Propositions~11 and~12]{Serre62Compact} at the reciprocal
+$a^{-1}$ to obtain the unique split into the finite
+generalized $a$-space and a closed complement with $U-a$
+invertible; include the zero generalized space if the
+Fredholm determinant is nonzero there. The two intertwining
+maps preserve the splittings. Indeed a map from the
+invertible part to a part killed by $(U-a)^s$ vanishes by
+factoring through $(U-a)^s$ on the source, and a map in the
+opposite direction vanishes by injectivity on the target.
+On the finite part $j_h$ has inverse $U^{-1}A_h$.
+The projections and inverses on the complementary parts
+are compatible, giving the asserted continuous splitting
+in the filtered colimit. For any intertwiner the off-diagonal blocks vanish:
+one factors through a zero power on the target and the other
+lands in the kernel of an invertible power. Thus the
+projections commute with the intertwiner without requiring
+it to preserve the chosen analytic norms. Finally
+for each $t\in T_1^+$ one has $z^b=tt'$ for some $b$
+and $t'\in T_1^+$ by strict positivity of every root
+of $z$. Thus $U_t$ is invertible on the finite factor,
+with inverse $U^{-b}U_{t'}$. This also extends the
+action to $T_1$, since $T_1^+$ generates it.
+\end{proof}
+
+\subsection{Comparison of the entire primary}
+
+Let $\mathcal L$ denote the left finite slope construction
+of \cite[Section~4.6.46]{ASMPBCGP25}: extend scalars from
+the solid positive torus algebra to the analytic algebras
+on the affinoids of the character space in the derived
+sense, then take derived sections. Use the common torus
+and retain the full compatible operators. A primary below
+is a simultaneous generalized eigenspace in cohomology,
+with the compact character already imposed exactly.
+
+\begin{proposition}\label{ov:comparison}
+At a specified rigid full torus character over a finite
+extension of $E$, denoted by $\delta_{\rm av}$ with
+compact part $\kappa$ and a specified good Hecke character,
+the primary of $\mathcal L M$ is zero outside degree zero
+and in degree zero agrees canonically with the entire
+corresponding primary in $J_B(V^{\rm la})$. The identification
+commutes with all commuting Hecke and Galois actions on the
+original representation. In particular it identifies the
+faithful Artin image algebras. With the original cohomology
+complex in degree $3d$ the comparison is in degree $3d$.
+\end{proposition}
+
+Extend the coefficients to contain the finitely many character
+values and perform the comparison on the full generalized
+eigenspace. The Lie algebra resolution fixes the cohomological
+shift and keeps the nilpotent operators.
+
+\begin{proof}
+Extend $E$ finitely as necessary to contain the chosen values.
+Use Lemma~\ref{ov:compact} with $a=\delta_{\rm av}(z)$.
+On $Q_a$ the inverse of $U-a$ is a positive torus module
+map: it commutes with each of the commuting operators by
+uniqueness. Thus $U-a$ remains invertible on
+$\mathcal L Q_a$ in every degree, excluding this primary
+even in higher cohomology. This argument uses an inverse
+on the whole complement, not an assertion about a derived
+fiber at $a$.
+
+On $F_a$ the actual torus acts locally analytically: the
+compact action is the given character and the valuation
+group is discrete. It is a module supported on a finite
+analytic subspace of the common character space. Explicitly,
+after a finite splitting extension, decompose the commuting
+invertible valuation generators into simultaneous primary
+blocks. On one block a generator acts by $c_i+R_i$ with
+$c_i\ne0$ and the $R_i$ in a nilpotent ideal. Evaluate the
+compact coordinates at the fixed character and the analytic
+Laurent coordinates at $c_i+R_i$ by finite Taylor expansion.
+This defines the finite length coherent module with these
+operators; by restriction to an affinoid containing the
+finite support its derived sections are just $F_a$ in
+degree zero. Indeed it is the pushforward from a finite
+union of Artin affinoids, and on a cofinal affinoid exhaustion
+the sections are constant once all these points are included.
+Writing this finite sheaf as $\mathcal D$, the underlying
+positive torus module is therefore $f_*\mathcal D=F_a$.
+By the triangular identity for the adjunction of
+\cite[Section~4.6.46]{ASMPBCGP25}, the counit after applying
+$f_*$ splits the unit on $F_a$. Thus it is a retract of
+$\mathcal L F_a$. By the localization property in
+\cite[Remark~4.6.47]{ASMPBCGP25}, the unit on $\mathcal L F_a$
+is an isomorphism. The unit on its retract is a retract of
+this isomorphism, hence itself an isomorphism. Thus the full primary on the left
+is its simultaneous summand in $F_a$; all nilpotent actions
+survive.
+
+On the right, apply
+\cite[Proposition~3.2.4(ii)]{aoEmertonJacquet} to the
+positive full torus action on $(V^{\rm la})^{N_0}$.
+It is a continuous action on a compact type space with the
+averaged operators above: the compact part acts by restriction,
+and each discrete representative by a fixed finite sum.
+The finite torus module $F_a$ is locally analytic and of
+compact type. Its actual inclusion by evaluation into
+$(V^{\rm la})^{N_0}$ therefore lifts uniquely to Jacquet,
+injectively since evaluation recovers that inclusion.
+Conversely the given Jacquet primary is finite by
+Theorem~\ref{ao:occurrence} at the points under consideration;
+the argument also works on each finite torus submodule
+of a generalized primary. The evaluation kernel inside
+such a module is stable under the positive torus. Each
+positive element acts invertibly on the ambient finite
+module and hence also on that kernel by finite dimensionality.
+The kernel is therefore a full torus module. Its inclusion
+into Jacquet corresponds under the same adjunction to the
+zero map, so it is zero. The evaluated vectors lie in $V_{\rm tr}$
+by the compact character, belong to $M$ and are killed by
+a power of $U-a$. Thus they lie in $F_a$, and uniqueness
+in the adjunction identifies the lift with the original
+inclusion. An individual generalized torus eigenvector
+with exact compact character lies in a finite such module:
+there are finitely many generators modulo the compact part
+and each satisfies a polynomial with nonzero constant term
+on its cyclic span. This proves the stated comparison.
+
+All maps on the retained finite factor are given either by
+evaluation or by the unique natural spectral projection.
+They therefore preserve every commuting action, including
+the full good Hecke algebra and discrete torus labels.
+An operator acts by zero on one side exactly when it does
+on the other. The final shift follows from Lemma~\ref{ov:lie}
+and the stated cohomological degree.
+\end{proof}

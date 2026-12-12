@@ -1,0 +1,345 @@
+\subsection{Detecting a genuine RM source at the conductor}
+\label{sec:asmp-rm-jacobi}
+
+Let the geometric endomorphism algebra \(M\) of \(A/\mathbf Q\) be
+a real quadratic field. Assume that its field of definition \(K\)
+is quadratic, with nonidentity automorphism \(c\). The field \(K\)
+may be real or imaginary. Put \(N_A=\operatorname{cond}(A)\).
+Automorphic representations here have unitary normalization.
+If \(\alpha,\beta\) are unramified unitary-normalized Satake roots
+at \(w\) of residue cardinality \(q_w\), the corresponding
+weight-two arithmetic roots are
+\(q_w^{1/2}\alpha,q_w^{1/2}\beta\). They are compared with
+arithmetic Frobenius on the covariant Tate module, equivalently
+with geometric Frobenius on its dual.
+
+\begin{lemma}\label{lem:asmp-rm-determinant}
+Let \(r_1,r_2\) be the two covariant geometric summands over
+\(G_K\) of Proposition~\ref{prop:rm-blocks}, at a fixed prime
+\(\ell\), with scalars in \(\overline{\mathbf Q}_\ell\).
+Let \(\delta:G_K\to\overline{\mathbf Q}_\ell^\times\) be a
+continuous character. Suppose, at all but finitely many places
+\(w\), that \(\delta(\operatorname{Frob}_w)\) is an eigenvalue of
+\(\bigwedge^2(r_1\oplus r_2)(\operatorname{Frob}_w)\).
+Then \(\delta=\det r_1=\det r_2=\varepsilon_\ell|_{G_K}\).
+\end{lemma}
+
+Chebotarev turns the exterior-square eigenvalue condition into a
+polynomial identity on the joint algebraic monodromy group. The
+two real multiplication summands contribute independent traceless
+Lie algebras. Varying their two diagonal tori independently
+forces the specified eigenvalue to be their common determinant.
+
+\begin{proof}
+The determinant of
+\(\bigwedge^2(r_1\oplus r_2)(g)-\delta(g)I_6\)
+vanishes on \(G_K\) by Chebotarev and continuity. Let \(H\)
+be the joint Zariski closure of \((r_1,r_2,\delta)\) inside
+\(\mathrm{GL}_2^2\times\mathbf G_m\) over
+\(\overline{\mathbf Q}_\ell\). This determinant vanishes on all of
+\(H\). The first two determinants agree everywhere on \(H\).
+
+In fact \(H\) contains
+\(\mathrm{SL}_2\times\mathrm{SL}_2\times1\).
+Here is a logarithmic proof which also keeps the possibly
+disconnected components of the joint image. Take an open subgroup
+of \(G_K\) on which all matrices of the three representations
+are within the convergence range of the mutually inverse logarithm
+and exponential at the identity, for instance with every entry of
+the difference of valuation greater than two. Its log span
+\(\mathfrak l\) over \(\overline{\mathbf Q}_\ell\) is closed under
+brackets. Indeed for two logarithms \(X,Y\) take the logarithm of
+the commutator of \(\exp(\ell^m X)\) and \(\exp(\ell^m Y)\) and
+divide by \(\ell^{2m}\). The power series has limit \([X,Y]\)
+as \(m\to\infty\), by multiplying the terms through degree two.
+A linear subspace in the finite matrix space is closed, being a
+kernel of linear equations. This also shows that a line preserved
+by the log span of a factor is preserved by the corresponding
+open subgroup, by exponentiation.
+
+Discard scalar parts on each two-dimensional factor. Each
+projection of \(\mathfrak l\) to \(\mathfrak{sl}_2\) is
+surjective. In fact a proper subalgebra preserves a line:
+in dimension at most one use an eigenvector. A two-dimensional
+abelian algebra has a common eigenvector by restriction to an
+eigenspace. A nonabelian two-dimensional algebra has a basis
+\(X,Y\) with \([X,Y]=Y\), by choosing \(Y\) in its derived
+line and rescaling \(X\). Then
+\(\operatorname{tr}(Y^2)=\operatorname{tr}([X,Y]Y)=0\)
+by cyclicity, so the nonzero traceless \(Y\) is nilpotent
+and its kernel is preserved by \(X\). Each possibility
+contradicts Proposition~\ref{prop:rm-blocks} on the chosen
+finite-index subgroup.
+
+The joint traceless projection is either the product or the
+graph of an automorphism. Indeed the image of the kernel of
+one projection under the other is an ideal, and
+\(\mathfrak{sl}_2\) is simple: bracketing by the diagonal
+element \(\operatorname{diag}(1,-1)\) separates its three
+weight spaces, and bracketing any one of the three basis
+elements with the opposite root elements generates all three.
+Every automorphism is inner. The image of the diagonal element
+has adjoint eigenvalues \(0,2,-2\), so it is diagonalizable
+with eigenvalues \(1,-1\); after conjugation fixing the
+diagonal element, the two root vectors rescale by reciprocal
+scalars, another diagonal conjugation. In the graph case the
+original logarithms are therefore conjugate as well: their
+traces agree because the determinants agree. Here
+\(\det(\exp X)=\exp(\operatorname{tr}X)\) follows by
+triangularization. Exponentiating would identify the two
+representations on this open subgroup, contradicting
+Proposition~\ref{prop:rm-blocks}.
+
+Thus the projection is the product. Taking brackets shows
+that \(\mathfrak l\) contains both traceless summands
+independently with zero character coordinate, since brackets
+have zero scalar part and the two simple algebras are perfect.
+To see the assertion on the group, let \(F\) be any polynomial
+vanishing on \(H\). For each logarithm \(X\) as above and
+\(h\in H\), the series \(F(h\exp(tX))\) vanishes at
+\(t=\ell^m\) for every positive integer \(m\), and hence its
+coefficients vanish by the first nonzero term test. Its
+linear coefficient is the right translation derivative
+\((D_XF)(h)\). This derivative is polynomial in the entries
+of \(h\), and linear in \(X\), so \(D_X\) preserves the
+vanishing ideal for every \(X\in\mathfrak l\). For an
+individual elementary root matrix \(X\) in either summand,
+the polynomial \(F(h(1+tX))\) has all derivatives zero at
+zero, because the derivatives are \((D_X^jF)(h)\) and
+\(X^2=0\). It vanishes for all \(t\). These elementary
+unipotents generate each \(\mathrm{SL}_2\) by row reduction:
+the product of upper, lower and upper transvections with
+parameters \(t,-1/t,t\) gives the antidiagonal matrix with
+entries \(t,-1/t\); products of these also give every
+determinant-one diagonal. This proves the subgroup assertion
+in the ambient invertible matrix group.
+
+Take \((B_1,B_2,b)\in H\) and write
+\(d=\det B_1=\det B_2\). Right multiplication by the subgroup just
+found permits arbitrary matrices of determinant \(d\) in both
+positions while preserving \(b\). In particular take diagonal
+matrices with eigenvalues \(x,d/x\) and \(y,d/y\).
+The six exterior-square eigenvalues are
+\[
+ d,\quad d,\quad xy,\quad xd/y,\quad dy/x,\quad d^2/(xy).
+\]
+Choose \((x,y)\in(\overline{\mathbf Q}_\ell^\times)^2\) outside
+the four proper closed curves on which one of the last four values
+equals \(b\). Such points exist by irreducibility of the torus.
+The polynomial identity on \(H\) then forces \(b=d\). This holds
+in every component, in particular for every \(g\in G_K\).
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-rm-conductor-jacobi}
+Under these hypotheses the following are equivalent.
+\begin{enumerate}
+\item A cuspidal parallel-weight-two representation of
+\(\mathrm{GL}_2(\mathbf A_K)\) realizes one geometric RM summand
+over \(K\), with the normalizations of
+Propositions~\ref{prop:rm-blocks} and~\ref{prop:rm-frobenius}.
+\item At level \(N_A\), for some Fricke sign,
+the Jacobi spaces \(V_d\) of
+Theorem~\ref{thm:asmp-finite-jacobi} are nonzero for unbounded \(d\).
+\end{enumerate}
+The first assertion gives both coefficient embeddings and recovers
+the four-dimensional system by induction at every coefficient prime.
+\end{proposition}
+
+A paramodular eigenform passing the Jacobi tests gives a spin
+transfer whose quadratic base change separates the two geometric
+summands. The archimedean types and good traces identify the
+required weight-two constituent. Conversely, induction from this
+constituent gives the simple spin packet, and its local conductor
+determines the paramodular level.
+
+\begin{proof}
+Suppose first that the second assertion holds. The Jacobi theorem
+gives a genuine weight-two paramodular cusp form. Take a simultaneous
+eigenvector for the remaining spherical Hecke operators as in
+Section~\ref{sec:asmp-original-paramodular-test}.
+Brumer et al., \emph{On the paramodularity of typical abelian
+surfaces}, Proposition~4.3.2, identifies its type as (G), by the
+absolute values of the four good roots at any one good prime.
+Write \(\Pi^u\) for its unitary cuspidal spin transfer to
+\(\mathrm{GL}_4(\mathbf A_{\mathbf Q})\). Let \(\chi_K\) be the
+quadratic Hecke character associated with \(K\).
+Proposition~\ref{prop:rm-blocks} identifies the Tate representation
+with the induction of either of its \(G_K\)-summands. Tensoring this
+induction with \(\chi_K\) leaves it isomorphic to itself, since
+\(\chi_K|_{G_K}=1\). Hence the two unramified parameters of
+\(\Pi^u\) and \(\Pi^u\otimes\chi_K\) agree at almost every prime.
+The arithmetic-to-unitary shift is the same for both. Strong
+multiplicity one gives
+\(\Pi^u\simeq\Pi^u\otimes\chi_K\).
+
+Quadratic base change now gives a unitary cuspidal representation
+\(\sigma\) of \(\mathrm{GL}_2(\mathbf A_K)\) such that
+\[
+ {\rm BC}_{K/\mathbf Q}(\Pi^u)=\sigma\boxplus\sigma^c,\qquad
+ \sigma\not\simeq\sigma^c,\qquad
+ \Pi^u={\rm AI}_{K/\mathbf Q}\sigma .
+\]
+Here and below the automorphism \(c\) acts on places and
+coefficients of ideles by its action on \(K\). These statements
+are Arthur--Clozel, \emph{Simple algebras, base change, and the
+advanced theory of the trace formula}, Chapter~III, Theorem~4.2(b)
+and~(e), Theorems~5.1 and~6.2: the base change is an orbit of two
+cuspidal representations and is strong at every place.
+For \(\xi(z)=z/|z|\) on \(\mathbf C^\times\), put
+\(I(1)=\operatorname{Ind}_{W_{\mathbf C}}^{W_{\mathbf R}}\xi\).
+The spin parameter of the unitary scalar-weight-two archimedean
+member is \(I(1)\oplus I(1)\), by Brumer et al., equation~(4.3.3)
+with \((w;m_1,m_2)=(0;1,0)\).
+If \(K\) is real, strong base change at the split infinite place
+places one copy of \(I(1)\) at each real place of \(\sigma\):
+each two-dimensional real Weil parameter in the isobaric sum is
+a summand of two copies of the irreducible \(I(1)\).
+This gives parallel Hilbert weight two.
+
+If \(K\) is imaginary, restriction to \(W_{\mathbf C}\) gives the
+characters \(\xi,\xi,\xi^{-1},\xi^{-1}\). Thus the two characters
+of \(\sigma_\infty\) belong to \(\{\xi,\xi^{-1}\}\), counting
+multiplicity. Write \(\omega\) for the central character of
+\(\sigma\). At the complex place \(\omega_\infty\) is \(1\),
+\(z/\bar z\), or \(\bar z/z\). In the real case the determinant
+of \(I(1)\) is trivial. In both cases \(\omega\) is an algebraic
+Hecke character since its archimedean exponents are integral.
+For a choice of coefficient embedding take its \(\ell\)-adic avatar
+\(\omega_\ell\), with the reciprocity convention in which at an
+unramified arithmetic Frobenius its value is the embedded
+\(\omega_w(\varpi_w)\). Set
+\(\delta=\varepsilon_\ell\omega_\ell\) on \(G_K\).
+
+At almost every \(w\) the arithmetic roots on \(r_1\oplus r_2\)
+are those of \(\sigma_w\boxplus(\sigma^c)_w\), multiplied by
+\(q_w^{1/2}\). For a degree-two unramified place over \(p\)
+this follows by squaring the four Satake roots over \(p\), and for
+a degree-one place it is immediate. The product of the two roots
+from \(\sigma_w\) is \(q_w\omega_w(\varpi_w)\) in this arithmetic
+normalization. Thus \(\delta\) satisfies
+Lemma~\ref{lem:asmp-rm-determinant}. It follows that
+\(\omega_\ell=1\). Equality at almost all places and strong
+multiplicity one for \(\mathrm{GL}_1\) give \(\omega=1\).
+In the imaginary case the two characters of \(\sigma_\infty\)
+must consequently be \(\xi,\xi^{-1}\). This is parallel Bianchi
+weight two (Berger--Demb\'el\'e--Pacetti--\c Seng\"un,
+\emph{Theta lifts of Bianchi modular forms and applications to
+paramodularity}, Theorem~4.1, with \(k=2\)). It verifies regular
+algebraicity before appealing to a Galois representation for
+\(\sigma\).
+
+In either case \(\sigma,\sigma^c\) are regular algebraic cuspidal
+representations of weight zero in the cohomological weight notation.
+Theorem~A of Harris--Lan--Taylor--Thorne, \emph{On the rigid
+cohomology of certain Shimura varieties}, supplies their semisimple
+representations with the unramified comparison at almost all places.
+In the cohomological convention the comparison is with
+\(\operatorname{rec}_{K_w}(\sigma_w\otimes|\det|^{-1/2})\);
+dualize to use arithmetic Frobenius on the covariant Tate module.
+The two dual representations in direct sum have the same traces as
+\(r_1\oplus r_2\) at almost all \(w\), by the preceding base change
+formula. Chebotarev and Brauer--Nesbitt identify the semisimple
+direct sums. Since \(r_1,r_2\) are irreducible, inequivalent and
+two-dimensional, each of the two-dimensional automorphic summands
+is one of \(r_1,r_2\).
+
+Choose an embedding identifying \(\sigma\) with \(r_1\) at one
+coefficient prime. Its normalized good traces, viewed through
+that embedding, are the traces \(a_w\) in \(M\) from
+Proposition~\ref{prop:rm-frobenius}. Since these generate \(M\)
+even after finitely many omissions, they identify the good trace
+field of \(\sigma\) with \(M\). The same algebraic equalities,
+under each coefficient embedding, and the same unramified
+comparison at the new prime identify the corresponding geometric
+summand at every coefficient prime, by Chebotarev again.
+Conjugation by \(c\) interchanges the geometric summands, and
+induction gives the original four-dimensional system.
+
+Conversely let a weight-two \(\sigma\) as in the first assertion
+be given in unitary normalization. Its unramified central character
+is trivial because a geometric summand has determinant
+\(\varepsilon_\ell\) in the covariant normalization. Hence its
+central character is trivial by strong multiplicity one for
+characters. Also \(\sigma\not\simeq\sigma^c\), since otherwise
+its two conjugate systems would be isomorphic on \(G_K\), contrary
+to Proposition~\ref{prop:rm-blocks}.
+For real \(K\) apply the Main Theorem of Johnson-Leung--Roberts,
+\emph{Siegel modular forms of degree two attached to Hilbert modular
+forms}, with \(n=0\). For imaginary \(K\), apply the aforementioned
+Theorem~4.1 of Berger--Demb\'el\'e--Pacetti--\c Seng\"un with \(k=2\).
+Its temperedness hypothesis holds at every finite place by
+Allen et al., \emph{Potential automorphy over CM fields},
+Theorem~1.0.2, for the weight-zero cuspidal representation
+\(\sigma\). At infinity the stated unitary Bianchi parameter is
+tempered. These theta lift theorems supply a holomorphic cuspidal
+Siegel representation of scalar weight two and trivial unitary
+central character. Its good spin parameters are the inductions of
+those of \(\sigma\). The theta construction thus supplies the
+symplectic realization of the induction. The transfer to
+\(\mathrm{GL}_4\) is the cuspidal \({\rm AI}_{K/\mathbf Q}\sigma\)
+by the noninvariance just checked and quadratic automorphic induction.
+In particular the Siegel packet has general type. Its good spin
+polynomials in arithmetic normalization equal those of \(A\) by
+Proposition~\ref{prop:rm-blocks}.
+
+For the level, use Lemma~\ref{lem:general-type-local-monodromy},
+whose geometric hypothesis allows any abelian surface. Twisting the
+unitary Siegel representation by \(|\nu|\), where \(\nu\) is the
+similitude, restores algebraic central character \(|\cdot|^2\).
+At every finite place the cohomological normalization of the spin
+transfer then has the full Weil--Deligne parameter of \(H^1(A)\),
+including the monodromy operator. Unramified norm twists preserve
+the conductor. As in the proof of
+Corollary~\ref{cor:asmp-conductor-jacobi}, keep the holomorphic
+infinite member of the stable general-type packet and take the
+generic finite members. Their newvectors have level exponents the
+Artin conductor exponents of \(A\), by Boxer--Calegari--Gee--Pilloni,
+\emph{Modularity theorems for abelian surfaces}, Proposition~7.5.1
+(1)--(3) and \S1.8.22. This gives a nonzero form of level \(N_A\)
+and one Fricke sign. Theorem~\ref{thm:asmp-finite-jacobi} finishes
+the implication.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-rm-conductor-single-depth}
+For a surface with real multiplication as in
+Proposition~\ref{prop:asmp-rm-conductor-jacobi}, the first
+assertion there is equivalent to $\mathcal K(A)\ne0$ in the
+notation of Theorem~\ref{thm:asmp-conductor-kernel}. It is
+also equivalent to $V_{d_*}\ne0$ for at least one sign,
+at the single computable depth of
+Corollary~\ref{cor:asmp-one-jacobi-depth}.
+\end{corollary}
+\begin{proof}
+A source over $K$ gives a paramodular eigenform at the
+conductor by Proposition~\ref{prop:asmp-rm-conductor-jacobi}
+and Theorem~\ref{thm:asmp-finite-jacobi}. Its truncation
+and its Hecke eigenvector give the two nonzero spaces,
+using injectivity at the specified depth. If $h=0$ neither
+space can be nonzero. For $h>0$ the separating-coordinate
+argument of Corollary~\ref{cor:asmp-one-jacobi-depth}
+takes a nonzero truncated solution to a nonzero element of
+the finite kernel. This step concerns the level alone.
+
+In the reverse direction, from that kernel take a simultaneous
+Hecke eigenvector as in Theorem~\ref{thm:asmp-conductor-kernel}.
+The test at $q$ still gives type (G), and the rational first
+Hecke matrices still give a trace field of degree at most $h$.
+Proposition~\ref{prop:asmp-uniform-finite-trace} identifies
+the dual of the representation of
+\cite[Theorem~3.3(i),(ii)]{Weiss22} at two with $V_2(A)$.
+At every common good prime outside $S$ the spin polynomials
+are therefore those of $A$, by the unramified comparison
+of part~(iv) of that theorem, with the same dual convention.
+The comparison here only needs the unramified semisimple
+parameters. The eigenspace with these polynomials is
+Fricke stable: the Fricke operator normalizes the level and
+acts at primes dividing $N$ up to central and level elements
+at the other finite places, so commutes with the good
+operators. Equivalently take one nonzero projection by
+$(1\pm\mu_N)/2$ on the spherical eigenspace. Thus one
+sign gives nonzero truncations at every sufficiently large
+depth. Proposition~\ref{prop:asmp-rm-conductor-jacobi}
+recovers the required source over $K$. No elimination of
+the quadratic self-twist by the scalar-endomorphism lemma
+is used.
+\end{proof}

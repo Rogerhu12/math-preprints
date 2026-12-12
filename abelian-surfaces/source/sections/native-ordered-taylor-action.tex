@@ -1,0 +1,142 @@
+\begin{corollary}[The two Taylor diamond actions on the arithmetic compact module]
+\label{cor:native-ordered-taylor-action}
+In Proposition~\ref{prop:native-regular-betti-sources} let $Q$ be a
+fixed Taylor set. For $v\in Q$ suppose $q_v\equiv1\pmod3$ and
+$\bar r(\operatorname{Frob}_v)$ has distinct eigenvalues
+$\alpha_1,\alpha_2,\alpha_2^{-1},\alpha_1^{-1}$ in the residue
+field, in this chosen symplectic order. Let $I$ be the upper
+Iwahori, $D_v$ the three-primary quotient of the residue units,
+and $J$ the kernel of the homomorphism
+\[
+ I\longrightarrow D_v^2,\qquad
+ (a,b,c/b,c/a)\longmapsto
+                    (\langle a^2/c\rangle_3,\langle b^2/c\rangle_3)
+\]
+on its diagonal quotient. Take $J$-level and the residue chamber
+of \cite[\S2.4.29]{BCGP21} given by $(\alpha_1,\alpha_2)$.
+On a nonzero ordered compact module write $T_Q$ for the closed
+algebra of good operators away from $S\cup Q$. Its good
+representation has two uniquely ordered Taylor characters
+$\gamma_{v,i}$ lifting the unramified residual characters with
+Frobenius values $\alpha_i$, for $i=1,2$. With geometric local
+reciprocity, put $g_i(u)=\gamma_{v,i}(\operatorname{Art}_v(u))$
+for residue units $u$, inflated or projected to $D_v$ as appropriate.
+On the compact dual use the transpose of each labeled cohomological
+diamond action; conversion from a right action to a left action
+inverts the accompanying group label as well. The action of each
+geometric deck element $(u_1,u_2)\in D_v^2$
+on this module belongs to $T_Q$ and equals
+\[
+      (g_1g_2)^{1/2}(u_1)\,(g_1g_2^{-1})^{1/2}(u_2).
+\]
+The roots here are unique among characters of the three-group
+$D_v$. Hence the unrestricted fixed-multiplier global deformation
+ring, unramified outside $S\cup Q$, acts through $T_Q$ as an
+$\mathcal O[\prod_{v\in Q}D_v^2]$-algebra with this geometric
+coordinate convention. One can impose any closed old deformation
+condition that holds on all its classical captures. The statement
+puts no crystalline or ordinary condition at the places above three.
+\end{corollary}
+
+On a regular classical constituent the two Taylor diamonds can be
+read directly from the normalized Jacquet character of the
+selected chamber. Distinct residual Frobenius roots give ordered
+idempotents in each finite Artin quotient. Applying the classical
+identities to these summands identifies both inertia characters
+in the integral good Hecke representation.
+
+\begin{proof}
+The full central normalization and the adjoint integral model were
+given in Proposition~\ref{prop:native-regular-betti-sources}.
+For clarity, the chamber is imposed by the actual commuting tame
+torus translations. At $v\nmid3$ the normalized translations on
+pro-unipotent Iwahori invariants are integral units by
+\cite[Proposition~2.4.2]{BCGP21}. On the adjoint group the kernel
+of the map of the finite residue torus to $D_v^2$ has order prime
+to three: this map is its maximal three-primary quotient, since
+squaring is invertible there. Averaging over this kernel therefore
+preserves the translations and the integral lattice on the adjoint
+$J$-level. Equivalently this follows from their compatible action
+on the actual double cosets. On passing back to the full central
+slice the residue chamber is unchanged up to the specified
+unitarizing twist; $q_v\equiv1\pmod3$. One chooses $q_v^{1/2}$
+congruent to one for the normalized translations. Localizing in
+their prescribed residual readings is an actual commuting summand:
+on the finite residual base complex lift its primary idempotent
+as a polynomial in those translations and take factorial powers
+on the finite quotients of its free compact model. This is the
+same limiting idempotent argument as in
+Proposition~\ref{prop:effective-integral-compact-tower}; it
+commutes with the good operators and the torus diamonds in the
+derived category. The summand is finite projective over the
+remaining derived compact algebra, so its good algebra is
+faithfully detected by the same deep regular captures.
+
+Over a classical capture the local representation $\pi_v$ has a
+vector fixed by the pro-unipotent Iwahori. By
+\cite[Propositions~2.4.3--2.4.4]{BCGP21} its normalized Jacquet
+module there has torus characters from the Weyl orbit of a tame
+principal series $\chi_1\times\chi_2\rtimes\sigma$. Write the
+chosen character on $(a,b,c)$ as $\chi_1(a)\chi_2(b)\sigma(c)$.
+The four spin values are
+$\sigma\chi_1\chi_2,\sigma\chi_1,\sigma\chi_2,\sigma$ composed
+with $\operatorname{Art}_v^{-1}$, by
+\cite[Proposition~2.4.6]{BCGP21}, with the common unramified
+spin normalization understood. The positive translations at
+$(a,b,c)=(\varpi_v,\varpi_v,\varpi_v)$ and
+$(\varpi_v^2,\varpi_v,\varpi_v^2)$ have readings in the chosen
+residue chamber $\alpha_1,\alpha_1\alpha_2$.
+The second torus element divided by the first has coordinates
+$(\varpi_v,1,\varpi_v)$ and reading $\alpha_2$. Thus the
+first two spin characters on this chamber are ordered as
+$\sigma\chi_1\chi_2,\sigma\chi_1$. Modulus and norm factors are
+trivial on units and congruent to one on the uniformizer. No
+Weyl stabilizer remains on the residual chamber. In particular
+the Jacquet module here is semisimple: each Weyl character has
+multiplicity one and distinct residue translations separate its
+line from all other lines. This agrees with
+\cite[Proposition~2.4.30 and Remark~2.4.31]{BCGP21}. These are
+local assertions at a place away from the coefficient prime;
+their proofs use the local Iwahori and principal-series results
+just cited, regardless of the ramification above three in $F$.
+
+Let $\xi_1,\xi_2$ be the eigencharacters of the two geometric
+diamonds on this line. Then on units
+\[
+ \chi_1=\xi_1^2,\qquad \chi_2=\xi_2^2,\qquad
+                         \sigma=(\xi_1\xi_2)^{-1}.
+\]
+Consequently the first two ordered spin inertia characters
+composed with reciprocity are $\xi_1\xi_2$ and
+$\xi_1\xi_2^{-1}$. This calculation is unchanged by the
+unramified twist $|\nu|^{-3/2}$ in Galois normalization.
+By Proposition~\ref{prop:native-regular-betti-sources} the good
+spin representation on every such capture is absolutely
+irreducible; hence \cite[Theorem~2.7.1(2)]{BCGP21} supplies
+its full local compatibility. Its local ordered characters are
+therefore the ones just computed. In particular these identifications
+use the full joint character on the chosen torus line.
+
+Now take the good representation over $T_Q$ from
+Lemma~\ref{lem:captured-good-hecke-realization}. In each finite
+Artin quotient the distinct unramified residual Frobenius lines,
+the congruence $q_v\equiv1\pmod3$, and the unramified multiplier
+are the hypotheses of \cite[Lemma~7.4.4 and the paragraph following it]
+{BCGP21}. This gives the four characters in paired order, with
+inertia through $D_v$ and the required unique first two lifts.
+Their uniqueness makes them compatible in the inverse limit.
+The two displayed geometric diamond characters computed from
+these lifts are therefore defined over $T_Q$. Their values as
+operators agree with the original deck values on every deep
+regular capture, by the calculation over each torus line.
+Capture separation on the integral module proves equality there.
+The good representation gives the map from the global deformation
+ring: the compatible maps into its finite local quotients define
+a map to $T_Q$ even before any Noetherianity of that target is
+known. Unframed equivalence uses the fixed residual symplectic
+basis. A prescribed old local frame may be chosen after the usual
+formally smooth framing extension. Equations for an old closed
+condition descend from the captures by their faithful product.
+Thus the map respects all the stated labels and both independent
+diamond coordinates.
+\end{proof}

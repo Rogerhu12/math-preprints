@@ -1,0 +1,900 @@
+\section{The strict framed global equations at two}
+\label{sec:asmp-strict-global}
+
+The first calculation uses the covariant Tate module, with multiplier
+$\nu=\epsilon_2$. For the geometric cohomology convention take the dual
+of the whole marked system: $g\mapsto{}^tg^{-1}$, the Lie differential
+$X\mapsto-{}^tX$, and the dual alternating form and frames. This is a group
+isomorphism to the model on the dual lattice, so based words, conjugation,
+commuting inertia, divided derivatives and the two tame directions are
+transported by the same isomorphism. In particular the fixed multiplier
+becomes $\epsilon_2^{-1}$. For the form
+$J_{d'}=\operatorname{diag}(J,d'J)$ below, the scaled dual
+form in the dual basis is
+$-d'J_{d'}^{-1}=\operatorname{diag}(d'J,J)$.
+Thus interchange the planes when putting that form back in
+the original elementary-divisor order. Dualizing back uses
+the inverse interchange on every marking and frame.
+The Cartier dual of either chosen adjoint still
+has its one Tate twist. Crystalline and de Rham periods below are periods
+of geometric $H^1$. Normalize $v_2(2)=1$.
+
+Let $F$ be totally real, $S$ contain the old places including every dyadic
+and real place and all ramification, and write $G=G_{F,S}$. At $q$ distinct
+auxiliary odd places work about a genuine unramified finite-order-coefficient
+system at the given precision. The residual matrix action may be reducible.
+Let $L$ be the fixed-multiplier integral Lie lattice of rank ten, $M=L^\vee(1)$.
+Use coefficients $\mathcal A=\mathcal O_E$ for a finite extension of
+$\mathbf Q_2$, or $\mathcal A=\mathbf Z_2[u]/(f)$ for a monic polynomial.
+Set $\mathcal A_j=\mathcal A/2^j$, $L_j=L\otimes\mathcal A_j$ and
+$M_j=M\otimes\mathcal A_j$. These finite modules are Cartier dual: in the
+DVR case pair coefficients by the trace times a generator of the inverse
+different, and for a monic polynomial by the coefficient of the top basis
+power in a product. The latter Gram matrix reverses to a triangular matrix
+with unit diagonal. Compose with the perfect additive pairing
+$\mathbf Z/2^j\to\mathbf Q/\mathbf Z$ and the Tate twist. The representation
+and all its needed higher-level actions are genuine through the specified
+finite precision.
+
+A common polynomial reading through $2^N$ means a continuous
+matrix action with values over $(\mathbf Z/2^N)[u]$ with its
+discrete topology, before reduction by any monic $f$. Its
+image is finite by compactness. The two endpoint actions are
+kept in the same list of finite readings. The words and
+tests below must work simultaneously on this list. The
+resulting assertions over a coefficient DVR use integral
+specializations of the list. An auxiliary prime represents a
+based word at a prescribed precision if a choice of place
+above it gives that Frobenius image in the specified finite
+quotient. Any additional restrictions on realizing the words
+in an arithmetic source are separate hypotheses.
+
+\begin{lemma}\label{lem:asmp-strict-dual}
+On a self-dual polarized lattice suppose that genuine common norm-one
+words $h_i$ have first digits $1+2^t p_i$ modulo $2^{t+1}$ with $t\ge2$.
+In the binary symplectic space take, for every orthogonal decomposition
+into planes $U,W$ and all nonzero $x\in U,y\in W$,
+\[
+ p_i=N_x|_U\oplus(1+N_y|_W),\qquad N_x(z)=(x,z)x.
+\]
+This table is on the entire polynomial line, up to a single simultaneous
+integral change of basis. Fix $h_0$ in it,
+$\mathcal B=(1,h_i^2,h_i^2h_j^2)_{i,j}$ and $\mathcal C=h_0\mathcal B$.
+There is a finite set of based Taylor tests $ab,abb',agbg^{-1}$, with
+$a\in\mathcal C$, $b,b'\in\mathcal B$ and $g$ running over representatives
+of a finite quotient of $G$. Write $c=10t+13$, take $N\ge2c+2t+4$.
+At each test there is a rank-two commuting direct summand of
+the integral Lie lattice. It is the differential of an
+integral norm-one commuting family $T$ at $1$, in the
+coordinates $(T-1)/2$, and that family parametrizes the
+whole characteristic-zero commuting germ. For a Frobenius
+lift of the prescribed test, of multiplier $1\bmod 2^N$,
+the two columns may be read through $2^{N-2t}$.
+For $j\le c+2$, let $Y_j\subset H^1(G,M_j)$ consist of the
+classes whose Frobenius values kill these lattices. Then
+\[
+         2^cY_j=0,\qquad 2^c H^0(G,M_j)=0 .
+\]
+\end{lemma}
+
+The full table of first digits spans the binary symplectic
+Lie algebra. The actual test products all have the same first
+digit, and their two commuting directions reduce to the same
+plane. Products of the differences $h_i^2-1$ give the matrix
+span needed in the trace calculation after clearing a fixed
+denominator. A dual cocycle annihilating the tests defines a
+derivation of the ordinary matrix algebra after multiplication by
+a fixed power of two. Innerness of that derivation, followed by
+projection to the symplectic lattice, bounds the annihilator
+uniformly.
+
+\begin{proof}
+Every $p_i$ is cyclic with minimal polynomial $X^2(X+1)^2$. They span
+the symplectic Lie algebra in characteristic two: for $(x,x')=1$ varying
+the first vector in its plane yields $N_x+N_{x'}$ in their span.
+The graph of these pairs on the nonzero vectors is connected, since for
+different orthogonal vectors their two pairing conditions admit a common
+solution. In a three-space the sum of its seven nonzero $N_x$ is zero
+by summing entries of degree two over three binary variables. Thus the
+common class of the $N_x$ modulo the span is zero. They span all symmetric
+matrices under the symplectic identification. Their products span the
+full matrix algebra since $N_xN_y=(x,y)x(y,-)$ and for each $x$ the
+vectors with $(x,y)=1$ span the space.
+
+All test words have first digit $p_0$. On the original group first take
+the finite quotient retaining the polynomial and multiplier through $2^N$
+and any prescribed endpoint representations there. Divide its open kernel
+by the kernel of its maximal abelian exponent-$2^N$ quotient. This is
+finite by class field theory: on the finite ground the class group and
+the finite exponent quotients of the unit groups at the fixed old primes
+are finite. Every coefficient cocycle restricts to an additive character
+on the initial kernel, including at the higher levels below. The final
+quotient thus permits a finite representative list. To realize actual
+based Frobenii at an increasing sequence of finite levels require their
+images in these finite quotients, both endpoint systems and finite norm
+(or radical) levels simultaneously. Where necessary assume actual joint
+norm-one test elements in the desired conjugacy/regular open sets with
+these finite images. Chebotarev applied to their image in the compositum
+gives primes outside each finite avoidance set; the place above fixes the
+based representative. Distinct slots can repeat a prescribed reading.
+
+At a test lift the norm-one Frobenius through $2^N$ in the smooth integral
+model. Write $\Phi=1+2^tP$, $\nu=1+2^{2t}c_0$ and $R=c_0-PP^*$,
+$D=P-2^{t-1}R$. Multiplying $\Phi\Phi^*=\nu$ gives $P+P^*=2^tR$,
+$[P,R]=0$, $R^*=R$, $D^*=-D$, and $P^2=2^tRP-c_0+R$.
+A self-adjoint endomorphism in dimension four satisfies the monic quadratic
+of its alternating pencil: the characteristic determinant is the square
+of the quadratic Pfaffian and on the dense open with two distinct roots
+the orthogonal eigenspaces are planes on which a self-adjoint operator
+is scalar. The polynomial identity extends by density and is integral
+(the form here is unimodular). In the binary model $R=p_0^2$. The four
+reductions of $1,P,R,RP$ are the first four powers of the cyclic $p_0$;
+they are independent. In particular $D,RD$ commute with $\Phi$ and their
+reductions $p_0,p_0^3$ make their span a direct summand of $L$. Their
+readings through $2^j$ depend only on the advertised accuracy: the largest
+division is by $2^{2t}$, and $N\ge2c+2t+4$ suffices also at $j+c$.
+In the quadratic algebra of $R$ put $T=1+2(A+BP)$. Then $TT^*=1$ after
+division by four is
+\[
+ A+2^{t-1}RB+A^2+2^tRAB+(c_0-R)B^2=0 .
+\]
+Its differential in $A$ at zero is one. Solve integrally by recursion in
+the two coordinates of $B$; the differential of $(T-1)/2$ is $D,RD$.
+Over characteristic zero the cyclic centralizer is the four-dimensional
+polynomial algebra and the implicit equation therefore parametrizes the
+whole symplectic commuting germ near $1$.
+
+Set $m=2^{2t+2}$. The matrices $(h_i^2-1)/2^{t+1}$ reduce to the $p_i$,
+since $t\ge2$. Their pairwise products span all matrices after reduction;
+choose a unit minor on free integral lifts. Multiplying by $m$ shows that
+the two lists each span at least $mM_4$ over every coefficient quotient.
+One never cancels $m$ in that quotient. The trace map $\tau:L\to L^\vee$
+has an integral reverse $\pi=2\tau^{-1}$ by the block formula
+$2\operatorname{tr}(AA')+\operatorname{tr}(BC'+CB')$ with $B,C$ symmetric;
+the elementary divisors divide two. Both composites are two. The involution
+projection $\Pi(X)=X-X^*$ doubles a Lie element and kills scalars.
+
+Here is the calculation in the ordinary matrix algebra, also used for
+other lattices below. Take a dual cocycle $Z$ annihilating the tests.
+For norm-one words put $\dot a=i(\pi Z(a))a$. It satisfies
+$\dot{ab}=\dot a b+a\dot b$. Every tested word has $\operatorname{tr}\dot a=0$:
+$\Phi=1+2^{2t-1}R+2^tD$, the self-adjoint terms are trace orthogonal to
+skew-adjoint terms (over the integral lattice before reduction), and the
+remaining trace is a multiple of $Z(\Phi)(D)=0$. Choose for each matrix
+unit a linear expression of its $m$-multiple in the list $\mathcal B$.
+Replacing its terms by dots gives a linear operator $E(X)$ for all matrices.
+The $ab$ and $abb'$ tests yield
+\[
+ \operatorname{tr}(m\dot aX+aE(X))=0,\qquad
+ \operatorname{tr}\big(m^2\dot aXY+
+                   ma(E(X)Y+XE(Y))\big)=0 .
+\]
+Subtract $m$ times the first identity at $XY$ from the second. The left
+list spans $mM_4$ and ordinary trace pairing on $M_4$ is perfect; thus
+$m^2E$ is a derivation. For any derivation $d$ set $W=\sum_i d(e_{i1})e_{1i}$.
+Applying Leibniz to $e_{kl}e_{i1}$ and summing after multiplication by
+$e_{1i}$ gives $d(X)=[W,X]$. For $d=m^2E$, substituting back in the first
+identity gives $m^3\dot a=[W,a]$ for all $a\in\mathcal C$. Applying
+the mixed tests and the same span once more shows that for each
+$b\in\mathcal B$ and each of its conjugates
+\[
+                       m^4\dot b=[mW,b].
+\]
+Multiplying by $b^{-1}$ on the right and applying $\Pi$ shows that the
+twisted cocycle
+\[
+  2m^4\pi Z(g)-
+   \big(P_1-\epsilon_2(g)\operatorname{Ad}(\rho(g))P_1\big),
+       \qquad P_1=\Pi(mW),
+\]
+vanishes on these words. Expanding at $gbg^{-1}$ makes its value at $g$
+commute with $g\mathcal B g^{-1}$, so $m$ times that value is scalar.
+Applying $\Pi$ kills the scalar and doubles the Lie value; applying $\tau$
+then kills the class by $8m^5=2^c$. For an invariant the matrix $i\pi Z$
+already commutes with $\mathcal B$, giving annihilator $4m$ in the same
+way. This proves both estimates.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-strict-relative-rank}
+Fix $c\ge1$. At each based Taylor slot $v$ use an arithmetic
+Frobenius $f_v$. Require
+\[
+        Nv\equiv\epsilon_2(f_v)\equiv 1\pmod {2^{2c+2}} .
+\]
+Suppose a rank-two direct summand $\mathcal T$ of the integral
+Lie lattice commutes with the common Frobenius lift through
+this precision, including level $c+j$ for $j=c+1,c+2$.
+Suppose for $1\le j\le c+2$ that $2^c$ kills
+$Y_j$ and $H^0(G,M_j)$, with $Y_j$ imposing annihilation at these
+slots. Use a based presentation of the actual fixed-multiplier matrices,
+their old symplectic frames including the real frames, and
+a tame graph whose divided derivative
+at unramified inertia has exactly these two columns and zero Frobenius
+derivative. Fix the first old frame to be the identity, fix the
+old local matrices, and include two tame coordinates per slot.
+Write $J$ for the divided derivative in these relative
+coordinates with $n$ columns, before imposing any old local
+geometry. For each of $j=c+1,c+2$ the image of
+$\ker(J\bmod 2^j)$ in $\ker(J\bmod 2)$ has order
+$|\mathcal A_1|^{2q}$. In particular over a coefficient DVR
+at the given parameter exactly $n-2q$ Smith valuations are
+at most $c$ and the other $2q$ are at least $c+2$, counting
+missing pivots as infinite valuations.
+\end{proposition}
+
+Local duality and the Greenberg--Wiles formula compare the sizes
+of the framed Selmer group and its strict dual at consecutive
+precisions. Controlling the connecting classes identifies when
+the reduction images stabilize. The Smith invariants of the
+actual matrix derivative then give the claimed relative rank and
+bound the remaining denominators.
+
+\begin{proof}
+Write $X_j$ for global adjoint cocycles on $G_{F,S\cup Q}$ with chosen
+old trivializations, subject at the Taylor places to unrestricted
+unramified variation and tame values in $\mathcal T_j$, modulo one
+common Lie gauge. An old trivialization is a specified vector whose
+coboundary is the old cocycle; this includes the real places. At a
+Taylor place inertia acts trivially. For a Frobenius $f$ and tame
+two-primary generator $\tau_v$, the cocycle condition on
+$f\tau_v f^{-1}=\tau_v^{Nv}$ gives
+$\operatorname{Ad}\Phi\,z(\tau_v)=(Nv)z(\tau_v)$.
+On $\mathcal T_j$ both sides are $z(\tau_v)$, by commutation
+on the left and the norm congruence on the right. Every such
+value and any value on Frobenius define a cocycle on the tame quotient,
+the wild odd subgroup contributing no two-primary cohomology. In the
+Cartier pairing the two unramified parts pair to zero; unramified on
+one side pairs with the opposite tame value by Frobenius evaluation
+and the residue map with one Tate twist. This follows from
+inflation--restriction for inertia and the cup-product pairing of the
+procyclic residue group with its fixed vectors; perfect local duality
+identifies the annihilator of the full unramified part with the dual
+unramified part (equivalently local Tate duality, Milne,
+\emph{Arithmetic Duality Theorems}, I, Corollary~2.3 and Theorem~2.6; the module is finite and unramified here and its two-power order is prime to the odd residue characteristic). Annihilation of all $\mathcal A_j$-multiples of a test
+vector is precisely zero evaluation in $\mathcal A_j$ by the perfect
+coefficient pairing. Hence the orthogonal consists of unramified
+cocycles annihilating $\mathcal T_j$. At the old places zero local
+classes have full dual orthogonal. This proves that the dual Selmer
+group is exactly the stated subgroup $Y_j$ on $G_{F,S}$.
+
+Set $A_j=|H^0(G,M_j)|$, $A_0=1$. Apply A.~Smith,
+\emph{Galois cohomology and the Greenberg--Wiles formula}, CRM
+minicourse, Theorem~1.8, with the finite continuous module $L_j$ on
+the number field $F$, the unramified conditions outside $S\cup Q$,
+zero at $S$ and the displayed conditions at $Q$. All but finitely
+many primes are unramified and use the ordinary unramified subgroup,
+so the theorem applies. Its invariant ratio is
+$|H^0(G,L_j)|/A_j$; its local factor is the allowed subgroup size
+divided by $|H^0(F_v,L_j)|$. At a Taylor place the full unramified
+part has the latter size by kernel--cokernel equality for $f-1$;
+the admissible tame values multiply this by $|\mathcal A_j|^2$.
+At an old place the numerator is one. In particular at a real place
+with involution $\iota$ the degree-one condition uses
+$H^1=\widehat H^1=\ker(1+\iota)/(\iota-1)L_j$, but the denominator
+in this formula is $|L_j^\iota|$, the ordinary invariant size.
+Restoring each old trivialization multiplies by the product of the
+old local invariant sizes divided by $|H^0(G,L_j)|$, because their
+fibres are torsors for these groups modulo the diagonal global
+invariants. This includes the actual real frame and gives the exact formula
+\[
+                       |X_j|=|\mathcal A_j|^{2q}|Y_j|/A_j .
+\]
+
+For the first reduction normalize the first old frame to zero by the
+global Lie gauge. No residual gauge survives. A framed element reducing
+to zero in $X_1$ then has each vector and cocycle value divisible by
+two. The unique divided entries in $L_{j-1}$ satisfy the same cocycle
+and framing identities. The Taylor condition divides because the test
+lattice is a direct summand at the required levels. Conversely
+multiplication by two gives such an element. Thus the reduction kernel
+is the embedded $X_{j-1}$ for $j\ge2$.
+
+For the dual use
+$0\to M_{j-1}\xrightarrow{2}M_j\to M_1\to0$. Work on the old group,
+hence its classes are already unramified at the Taylor slots.
+If a class in $Y_j$ reduces to zero, adjust its cocycle by a lifted
+global coboundary and divide its values by two. At a slot the adjustment
+annihilates each test vector since it lifts commuting and the twist
+is trivial there. Reduction of the integral tests is onto the tests
+at $j-1$, so the resulting class is in $Y_{j-1}$. Conversely the
+image of $Y_{j-1}$ is in the reduction kernel. The kernel of
+$Y_{j-1}\xrightarrow{2}Y_j$ consists of the connecting classes from
+$H^0(G,M_1)$: lift an invariant to $M_j$, take its coboundary and
+divide by two; evaluation on the actual lifted commuting test
+vanishes before division, proving that each such class is allowed.
+By the invariant terms this kernel has size $A_1 A_{j-1}/A_j$.
+Dividing the two framed size identities at consecutive levels gives
+\[
+ |\operatorname{im}(X_j\to X_1)|=
+   |\mathcal A_1|^{2q}|\operatorname{im}(Y_j\to Y_1)|/A_1 .
+\]
+
+For $j=c+1,c+2$ the dual reduction image is precisely the connecting
+image of $H^0(G,M_c)$ for
+$0\to M_1\xrightarrow{2^c}M_{c+1}\to M_c\to0$.
+Indeed $2^cZ=\partial w$ for a class in $Y_j$, and reduction of
+$w$ to level $c$ is invariant; reducing the identity to $c+1$
+identifies the connecting class with $Z\bmod2$. Conversely lift a
+$c$-invariant to $M_{c+j}$ and divide its coboundary by $2^c$.
+This defines a class modulo $2^j$. On every slot the action and
+twist lift through that same upper precision; evaluating on the
+commuting test there before division shows that the class is allowed.
+Its reduction is the required connecting class. The image has size
+$A_c A_1/A_{c+1}=A_1$: every invariant at level $c+1$ is killed by
+$2^c$, hence belongs to $2M_c$, and invariants in this image correspond
+exactly to invariants in $M_c$. Thus both successive primal reduction
+images have cardinality $|\mathcal A_1|^{2q}$.
+
+It remains to identify the kernel with the actual relative matrix
+derivative. At the finite moving level impose a pro-two kernel on the
+finite residual group image $H$. Its Frattini generator number is
+bounded uniformly: over its fixed finite residual field a binary
+character unramified outside the old places and the new primes maps
+by tame inertia to at most one binary coordinate per new odd place.
+The kernel injects into the old binary character group, finite by class
+field theory. There are at most $q|H|$ new places there. Add finitely
+many lifts of generators of $H$ and pad to a common generator count.
+Every finite coefficient representation with this residual quotient,
+also over square-zero coefficients, factors through this quotient since
+its congruence kernel is a finite two-group. Use a free profinite
+presentation on these generators, the matrices at specified multipliers,
+the old frames with first equal to one, and the two tame variables per
+slot. Hold all old local matrices fixed in the relative derivative.
+Vary each matrix by its smooth coordinates $2\eta Y$ with $\eta^2=0$.
+Left word differences divided by two give exactly adjoint cocycles;
+imposing every genuine relator is precisely descent to the actual
+group. The old based identities give their specified trivializations.
+At the unramified centre the derivative of the tame graph in $\Phi$
+is zero and the two new coordinates give exactly its two primitive
+columns, with unique coefficients. Conversely each framed cocycle
+provides these coordinates and passes every relator. This identifies
+$\ker(J\bmod2^j)=X_j$ compatibly with reductions. Finite row
+representatives through this precision suffice whenever the coefficient
+polynomial image is finite: the product rule writes a derivative as
+a sum from finitely many left and right coefficient factors, with
+fixed bounded possible extra divisions in the tame columns.
+
+Over $\mathcal O_E$ extend the Smith valuations $s_i$ by infinity up
+to $n$. The base-$|\mathcal O_E/2|$ logarithm of the reduction image
+is $\sum_i\min(1,\max(0,s_i-j+1))$ by directly reducing the kernel
+of multiplication by a uniformizer power from $2^j$ to $2$.
+This is reduction by two even for a ramified coefficient field.
+Equality at $c+1,c+2$ excludes every $c<s_i<c+2$, and the common
+value $2q$ counts those $s_i\ge c+2$. The rest are at most $c$.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-strict-integral-order}
+Let $\Lambda$ be the actual polarized Tate lattice. Remove its common
+scalar elementary divisor and write the form in an integral basis as
+$J_{d'}=\operatorname{diag}(J,d'J)$, with $J$ the alternating plane
+and $d'=2^{a_0}$. There is a smooth fixed-multiplier integral model
+on its lattice chain. Use four independent order coordinates
+$(A,B,C,D)$ with ordinary matrix
+$\left(\begin{smallmatrix}A&d'B\\ C&D\end{smallmatrix}\right)$.
+Write $X^\#=J^{-1}{}^tXJ$. For $a_0>0$ assume common
+norm-one words with first digits $(U,-W^\#,W,V)$ in the
+order on both true marked endpoints and on the polynomial line.
+Here $(U,V)$ runs over $(N_x,I+N_y)$ and $(I+N_x,N_y)$
+for all nonzero binary plane vectors $x,y$, and $W$ over all
+binary two by two matrices. For $a_0=0$ use
+Lemma~\ref{lem:asmp-strict-dual}. With $t\ge2$ fixed
+before the donor precision put
+\[
+ m=2^{2t+2+a_0},\quad r_0=2d',\quad
+ c=10t+13+8a_0,\quad N\ge2c+2t+4 .
+\]
+The dual bound and the two framed Smith conclusions hold in this
+model. For the analytic assertion suppose the residual
+polynomial image is fixed and finite, the diagonal residual
+blocks are constant, and the lower-left residual block may
+vary affinely. Work at fixed central precision with a
+bounded number of generators, integral polynomial central
+lifts from a fixed finite list, and small transverse
+coordinates. Then all profinite word readings and their
+based derivatives are uniformly bounded on a common strict
+enlargement of the unit parameter disc. At fixed precision
+the derivative rows admit finitely many representative types
+on the disc. Their stabilized representatives are analytic
+on a common strict enlargement.
+\end{proposition}
+
+Writing the endomorphism order in four integral plane blocks
+makes its alternating adjoint visible even at a nonprimitive
+polarization. Explicit residual digits furnish primitive
+Frobenius directions in that order, and the commuting tame
+directions remain saturated. Applying the cocycle calculation
+inside this integral realization retains a uniform bound along
+the varying residual line.
+
+\begin{proof}
+Write $A^\#=J^{-1}A^tJ$ for the plane adjugate. The integral algebra
+$\mathcal R$ uses four independent blocks with ordinary realization
+and adjoint
+\[
+ i(X)=\begin{pmatrix}A&d'B\\ C&D\end{pmatrix},
+ \qquad X^*=\begin{pmatrix}A^\#&d'C^\#\\B^\#&D^\#\end{pmatrix}.
+\]
+Take tensor products in these four independent blocks, including when
+$i$ need not be injective modulo a power of two. The block product is
+integral and the adjoint is an anti-involution. A unit similitude
+preserving the original lattice satisfies $X^*=\nu X^{-1}$ on the
+rational space; integrality of this matrix forces divisibility of the
+original upper right block by $d'$. Thus it is in this model, at the
+cost of $a_0$ digits if comparing only ordinary matrices. The group
+equations are
+\[
+ \det A+d'\det C=\nu,\quad \det D+d'\det B=\nu,\quad
+ A^\#B+C^\#D=0 .
+\]
+Indeed these are the two diagonal and one independent off-diagonal
+blocks of $X^*X=\nu$. To make the precision assertion explicit,
+let $R^+$ be a two-torsion-free integral model on which the
+ordinary matrices are integral similitudes of $J_{d'}$.
+Two such matrices equal modulo $2^{j+a_0}$ have equal order
+coordinates modulo $2^j$: the only extra assertion is
+$d'(B-B')\in 2^{j+a_0}M_2(R^+)$, which permits cancellation
+in $R^+$. Thus on the finite image of any such family at the
+higher precision, taking order coordinates modulo $2^j$ is
+a well-defined homomorphism. Indeed products and the three
+displayed equations hold on integral lifts in $R^+$ and
+therefore after reduction. In applying
+Proposition~\ref{prop:moving-finite-jets}, take the higher
+ordinary image, including its multiplier, as the finite
+target first and compose the resulting finite-stage maps
+with this homomorphism. Further base change, even to a
+nonflat quotient at precision $j$, requires no division.
+This keeps the original lattice at both ends.
+A left inverse gives a two-sided inverse in
+the finite free algebra by applying it to its regular representation.
+When $a_0>0$, in the special fibre $A,D$ are invertible and the
+last four equations solve for $B$. One independent determinant entry
+in each of $A,D$ solves the other two equations. The generic fibre
+is the ordinary similitude group, so this gives smoothness at every
+point and fibre dimension ten over the multiplier, with explicit
+charts around each residue point. For $a_0=0$ use the usual smooth
+symplectic group. The Lie lattice is the direct summand
+\[
+ L_0=\left\{\begin{pmatrix}U&-d'W^\#\\W&V\end{pmatrix}:
+                  \operatorname{tr}U=\operatorname{tr}V=0\right\};
+\]
+reading $U,V,W$ splits its injection into ordinary matrices.
+
+When $a_0>0$ take all digits $(U,V,W)$ where $(U,V)$ is
+$(N_x,I+N_y)$ or $(I+N_x,N_y)$ for nonzero plane vectors $x,y$,
+and $W$ is arbitrary. Their ordinary binary matrices are lower
+block triangular and cyclic because the two diagonal cyclic blocks
+have coprime minimal polynomials $X^2,(X+1)^2$. Varying $W$ spans
+every lower block; the three $N_x$ are a basis of $\mathfrak{sl}_2$
+and sum to $I$, so differences span the even-coordinate subspace in
+each diagonal block. The two displayed choices have respective
+coordinate parities $(1,0),(0,1)$ and therefore span the remaining
+two dimensions. In the abstract binary order the once and twice
+products of these Lie matrices span the whole order. Within either
+diagonal block the trace-zero matrices and their products span all
+matrix units, by multiplying the two off-diagonal units. Its block
+identity already has trace zero in characteristic two. Left multiplying
+the crossed Lie blocks by each of the two block projectors separately
+therefore recovers the independent abstract upper-right and lower-left
+blocks. This calculation precedes application of $i$.
+The same words $\mathcal B,\mathcal C$ as in the lemma have ordinary
+span containing $mM_4$: the squares minus identity divided by
+$2^{t+1}$ have the required reductions, their linear and quadratic
+terms after multiplication by $2^{2t+2}$ belong to the word span,
+and $d'M_4\subset i(\mathcal R)$. Use free integral lifts and a unit
+minor, also after one simultaneous change of frame. Primitivity at
+every specialized coefficient follows even if the unit minor chosen
+varies with the point.
+
+For the two tame columns the formulas for $P,R,D$ remain valid.
+In the rational plane decomposition any self-adjoint order element
+has diagonal blocks $aI,bI$ and upper and lower blocks $d'B,B^\#$.
+It satisfies the integral monic quadratic $(X-a)(X-b)-d'\det B$.
+The four powers of the ordinary binary cyclic digit thus again give
+a unit minor for $1,P,R,RP$ and for $D,RD$ in $L_0$. The integral
+norm-one equation and its proof in the lemma apply at all the
+required upper lifts. For the trace pairing each diagonal Lie
+block has elementary divisors $1,1,2$, while the cross pairing is
+$-2d'\operatorname{tr}(W^\#W')$, perfect after dividing by $-2d'$.
+Thus $\pi=r_0\tau^{-1}$ is integral with both composites $r_0$.
+The equivariant map $\Pi(X)=d'(X-X^*)$ sends ordinary matrices
+integrally to $L_0$: writing out the adjoint gives integral lower
+block and upper block divisible by $d'$. It kills scalars and
+$\Pi i=r_0$ on $L_0$. These are identities on free integral
+lattices, available after reduction without applying the rational
+adjoint to a truncated ordinary matrix.
+
+The proof in the lemma up to $m^4\dot b=[mW,b]$ uses only the ordinary
+trace and the displayed span. Projecting now gives the twisted cocycle
+\[
+   r_0m^4\pi Z(g)-
+   \{\Pi(mW)-\epsilon_2(g)\operatorname{Ad}(\rho(g))\Pi(mW)\}
+\]
+vanishing on all the basis words and their conjugates. After applying
+$i$ its $m$-multiple is scalar at every $g$. Applying $\Pi$ and
+then $\tau$ proves the annihilator $r_0^3m^5=2^c$; the invariant
+annihilator is $r_0^2m$. The exact two-level proof of
+Proposition~\ref{prop:asmp-strict-relative-rank} applies in this
+free Lie lattice with its actual saturated two-column tests.
+
+Write $H'$ for the finite polynomial residual group in the
+analytic assertion. Proposition~\ref{prop:asmp-paired-path}
+will furnish such data from two given systems. On
+$G_{F,S\cup Q}$ take its
+extension with maximal pro-two kernel over $H'$. The Frattini
+bound in the preceding proof applies with its fixed residual field.
+At finite precision choose lifts of the finitely many central polynomial
+matrix values; recover the remaining six entries by the smooth charts
+above (diagonal blocks have fixed residue) or by Newton with the
+polynomial lift of the inverse mod-two Jacobian. All converge on
+a common slight enlargement. A different exact multiplier congruent
+to the specified central multiplier only alters this by a constant
+near-one factor, available in the model, for example by acting by
+$\operatorname{diag}(\nu,1)$ in each symplectic plane. Left translate
+by unit-neighbourhood coordinates $2Y$. For each residual $g\in H'$
+fix one integral polynomial representative $s_g$, with $s_1=1$.
+Shrink the enlargement and the transverse radius so that
+$\|s_g\|,\|\text{generator}^{\pm1}\|\le B<\sqrt2$ with $B>1$ and
+all multiplication-table errors $s_gs_h-s_{gh}$ and generator
+errors relative to their representatives have norm at most $B/2$
+(or any bound strictly below $1/B$). On the unit disk this follows
+by mod-two congruence; there are finitely many required estimates.
+For $\|x\|'=\max_h\|xs_h\|$ one has $\|x\|\le\|x\|'\le B\|x\|$,
+and $\|xs_g\|'\le\|x\|'$ by expanding $s_gs_h$. The generator
+and inverse errors act with norm strictly less than one in this
+norm; the generators and inverses are therefore contractions and
+hence isometries. Thus all words are uniformly bounded on the
+enlargement. On the unit disk the images modulo each $2^j$ are
+finite: from one finite level use a finite set of Schreier generators
+for its kernel, whose next-level additive image is finitely generated
+of exponent two. Consequently word readings extend to profinite
+words there. Uniform bounds on the enlargement and coefficientwise
+convergence imply convergence on every slightly smaller enlargement
+by truncating by degree. This also bounds the derivatives:
+on a closed polydisc of radii $r_i$ differentiation in the
+$i$-th variable has norm at most $r_i^{-1}$ by the
+coefficient formula, since the integers have absolute value
+at most one. The divided rows cost only the fixed extra
+powers of two. At each fixed precision the derivative
+rows range over finitely many polynomial types, by the product
+rule applied to a bounded number of generators and a finite
+matrix image (include $2t$ extra digits for divided columns).
+Use one genuine row of each eventual type. A subsequence, or the
+same stabilization filter for all the other readings, gives their
+coefficientwise limits; the uniform enlarged bounds give analytic
+limits. This argument allows a common parameter-dependent first
+frame conjugation and adds no comparison place to the final old
+frame list. Genuine matrices at both endpoints must satisfy all
+specified integral comparison hypotheses.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-strict-image}
+At an actual automorphic donor work with a based genuine stabilized
+matrix reading and $q$ moving Taylor slots as above. Take the
+characteristic-zero completion at a closed point with finite residue
+extension. Suppose the following are supplied on the same family and
+with the same local frames.
+\begin{enumerate}
+\item The genuine positive Hecke source has a horizontal germ finite
+above the weight and $2q$ effective tame parameters. Its closure with
+the actual projective Herr lines has a point over this scalar-two
+donor on a dominating component of dimension at least $2q+1$. This follows, for example, from finite domination over the weight and $2q$ effective parameters together with the closure of the graph of the actual lines on its determining open strata.
+On finite integral marked jets the actual matrices satisfy the
+finite-stage based equations and old incidences. At scalar two its
+fixed multiplier determines any imposed ray reading. At every slot
+the actual effective parameters are eigenvalue readings integral over
+the inertia matrices, or are recovered from their symmetric coefficients
+by monic equations and fixed positive powers. Alternatively
+allow coordinates $z_1,z_2$ for which the actual tame matrix
+$T_i$ and Frobenius $\Phi$ in the slot satisfy
+\[
+ T_i=a I+b'\Phi+z_1 U+z_2\Phi U,\qquad
+ U=\Phi+\nu(\Phi)\Phi^{-1},
+\]
+with four distinct Frobenius roots at the donor and scalar
+coefficients $a,b'$ in the source ring. The scalar source is
+finite over the indicated effective parameters. The donor has sixteen based words
+spanning ordinary $M_4$. The retained projective coordinates are the
+actual lines of the corresponding Herr maps and transform by the same
+frame changes on the entire kernel. These are assumptions on the
+arithmetic source and the finite-stage comparisons.
+\item Relative equations with solved Jacobian at the actual donor are
+taken over the unrestricted old base before an old period-line condition
+is imposed. At the donor each Taylor graph is the true commuting germ,
+as in the preceding results. Let $T$ be the selected completed
+arithmetic ambient with the indicated actual line incidence imposed.
+Include $s$ independent symplectic frames and one free interpolation
+variable on source and target in this fixed-multiplier convention.
+Assume the old line test supplies either a tangent upper bound
+$\operatorname{edim}T\le b$, or a surjection $P\twoheadrightarrow T$
+from a complete local domain of dimension $b$, where $b=10s+2q+1$
+in the scalar comparison. The same assertion holds in a convention
+with additional actual parameters when both sides of the count are
+changed equally.
+\item The actual unmarked final old cut has regular chart completion
+$C_0$. At a critical line require the local forgetting calculation:
+there is a quotient $T\twoheadrightarrow C$, with $C$ reduced and
+$C_0\hookrightarrow C$, whose pullback to the indicated source read
+without its auxiliary line factors through the unmarked cut. In the
+split-toric case one can use $C=C_0$ when the reached order, crystalline
+middle incidence and analytic $1+b_v$ are supplied. At a simple centre
+one can use the unmarked dimension bound directly.
+\end{enumerate}
+The genuine completed line source is finite over $T$. There is a
+component of the scalar-two fibre at this point for which the
+map $T\to D$ to its completed ring with the added frames and
+variable is injective. The unmarked source on the final cut gives
+a finite injective map out of $C_0$ in this completion.
+\end{corollary}
+
+The action on the positive component gives a map of actual
+completed matrix algebras, with the solved minor taken relative
+to the unrestricted old variables. Cutting by the auxiliary
+equations lowers dimension by at most their number. The tangent
+or power-series bound on the arithmetic target then forces
+injectivity.
+
+\begin{proof}
+The source arrow is an arrow of actual matrices. On an integral
+affinoid model use the genuine finite-level old matrices and frames
+on every finite integral jet. The finite Taylor relation is
+$\Phi T_i\Phi^{-1}=T_i^{Nv}$ there; the norm tends to one, hence on
+each fixed finite jet it stabilizes to commutation. More explicitly,
+the orders of all values in the finite jet divide a fixed integer;
+include its odd part in the Frobenius conditions if it is needed
+(the tame inertia values here lie in a two-group). The multiplier,
+old and conjugacy identities are identities on the finite jets.
+A profinite free relation vanishes there whenever its representing
+stabilized tuple is the identity, since otherwise choosing a violating
+entry at each offending stage contradicts the finite-jet identity.
+Equivalently use all actual stabilized rows already equal to zero on
+the analytic unframed matrix source. Now invert two, complete at the
+actual point and conjugate by the formal symplectic frames, adjoining
+$u$ formally on both sides. All the equations still hold. The
+characteristic-zero Artin quotients of this completion are not finite
+sets; the integral finite-jet argument occurs before this step.
+The frame chart may use near-one Cayley coordinates
+$(1+2^k X)(1-2^k X)^{-1}$ in the actual Lie lattice at sufficiently
+large $k$; after inverting two this has invertible differential.
+
+Write $n$ for the number of relative coordinates. Select the
+$n-2q$ equations and dependent coordinates of the solved minor.
+Over the completed unrestricted old base the selected equations
+leave $2q$ free relative variables. Indeed, centre the coordinates
+at the given point. If the dependent coordinates have been found
+modulo the $k$-th power of the maximal ideal of the base with
+the free variables adjoined, the error at order $k$ is corrected
+uniquely by the inverse residual Jacobian. The terms quadratic
+in the correction belong to the next power since $k\ge 1$.
+Completeness gives a solution. Subtracting its equations from
+the original ones expresses their difference as a matrix times
+the differences of the dependent coordinates. This matrix reduces
+to the same invertible Jacobian, proving the claimed description
+of the quotient by the selected equations. It commutes with
+imposing any old quotient. The variable $u$ is adjoined separately.
+Further relators can still cut out a proper quotient at this
+stage. For example, a row $2^{c+2}Y=0$ is invisible in both
+reduction counts but kills $Y$ after inverting two.
+
+Consider the component of the line closure through the specified
+point before taking scalar weight two. Its local dimension there
+is at least $2q+1$. Indeed, take the indicated affinoid component
+through the point with its reduced structure. Its coordinate
+domain is finite over a Tate algebra of its dimension $d$ by
+S.~Bosch, \emph{Lectures on Formal and Rigid Geometry},
+\S2.2, Corollary~11. The Tate algebra over the complete coefficient
+field is Noetherian and normal and every maximal ideal has height
+$d$ by Propositions~14, 15 and 17 there. The closed point lies
+over a maximal ideal by integrality. Going down along this
+integral inclusion of domains lifts a chain of length $d$ ending
+at that maximal ideal to a chain ending at the given point
+(\emph{Stacks Project}, Proposition~10.38.7, Tag 00H8).
+The local ring is Noetherian, so completion preserves dimension
+by Lemma~15.44.1 of the same work. The scalar-weight equation belongs to
+its maximal ideal. By Lemma~10.60.13 there, the dimension of
+the quotient is at least $d-1\ge 2q$. Choose a component of
+this completed fibre of dimension at least $2q$, and denote
+its ring after adding the $s$ frames and $u$ by $D$.
+The frame charts each have ten independent coordinates, so
+$\dim D\ge 2q+10s+1=b$. This choice uses no prior dominance
+of a particular scalar fibre component over the tame parameters.
+One may equivalently supply the same lower bound directly on the
+actual scalar source.
+
+For the finite map, compute
+the reduced closed fibre as a ring. Holding the arithmetic entries fixed,
+every eigenvalue of inertia satisfies the monic characteristic polynomial
+of the fixed matrix. Every retained positive power, product of such
+eigenvalues, or its specified root is likewise integral over the
+coefficient field. In the alternative matrix description the
+four columns obtained by listing the entries of $I,\Phi,U,\Phi U$
+are independent at the donor. Indeed, multiplying a relation
+with coefficients $A,B,C,D$ by $\Phi$ gives the polynomial
+\[
+ DX^3+(B+C)X^2+(A+D\nu(\Phi))X+C\nu(\Phi)
+\]
+at $\Phi$. Its four distinct roots force it to be zero,
+and the nonzero multiplier forces all four coefficients of
+the relation to vanish. A four-row minor is thus a unit
+in the local ring. Its inverse recovers all four scalars
+from the fixed entries of $T_i$ and $\Phi$, even before
+reducing the fibre. This argument requires no separation of
+inertia eigenvalues at the donor. Therefore the subalgebra
+generated by the finitely many effective readings in the
+reduced fibre is finite; so is the
+underlying scalar Hecke algebra there by the assumed finiteness. Any
+ray coordinate must be recovered from the fixed multiplier as assumed.
+The relative frames and $u$ are visible in the target; the remaining
+first frame intertwines the two now fixed matrix systems. After finite
+residue extension and projection to a reduced scalar fibre factor,
+divide it by its fixed value at that point. It centralizes sixteen
+matrices spanning all matrix units and is scalar over the residual
+coordinate ring. Its symplectic equation is scalar square one; in
+the characteristic-zero identity completion it is one. This proves
+the claim for functions in the reduced fibre ring, not merely for
+its set of closed points. With lines retained the same frame identifies
+the actual projective kernel coordinates on a chart with a unit
+homogeneous coordinate. The linear change on the full kernel is
+invertible, so prescribing the target actual line fixes the source
+projective ratios. Even if the period kernel has dimension four this
+argument fixes the reached coordinate point; it does not assert
+quasi-finiteness of an unmarked exceptional projective fibre.
+Thus the reduced closed fibre is finite. The full closed fibre
+is Artinian because the completed local algebras are Noetherian.
+Lift a finite basis for it: successive reduction modulo powers of
+the target maximal ideal expresses every element in their span.
+Indeed the target ideal in the source is maximal-primary by the
+Artinian fibre, so the source is complete for that topology. This
+proves finiteness. The identical argument without the lines proves
+finiteness over the unmarked arithmetic completion on the cut.
+
+In the tangent-bound case a complete local algebra over its residue
+field is a quotient of a power series domain in at most $b$ variables.
+In the other case use the stated complete domain $P$ of dimension $b$.
+The composite $P\to D$ is finite and $\dim D\ge b$, so its kernel is
+zero: a nonzero ideal in this finite-dimensional Noetherian local
+domain has quotient dimension at most $b-1$. Hence $P\simeq T$ and
+$T\hookrightarrow D$. For a critical crystalline line the tangent
+dimension may exceed $b$; the actual domain of dimension $b$ supplied
+by the local calculation is essential in this case. For $I=\ker(T\to C)$
+lying over for this finite injection yields
+$C\hookrightarrow D/\sqrt{ID}$ (since $C$ is reduced).
+The composite from $C_0$ factors through the unmarked source
+on the stipulated cut. Its injection proves full unmarked occupation
+by the finite map just established. At a simple centre a finite
+map from the regular unmarked completion to an actual source of at
+least its dimension is injective by the same dimension argument.
+\end{proof}
+
+\subsection{A fixed donor on an arbitrary invariant lattice}
+The preceding finite-word bound is uniform only with its prescribed
+common leading directions. There is also a one-donor assertion with a
+constant depending on its actual representation. It applies before any
+comparison on a polynomial line and does not imply such uniformity.
+
+\begin{lemma}\label{lem:asmp-strict-fixed-lattice}
+Fix one genuine symplectic similitude representation $r:G\to
+\operatorname{GSp}(V)$ over a dyadic local field $E$. Choose an actual
+invariant lattice $\Lambda$ and a nondegenerate rational alternating
+form. Let $L_0=\operatorname{End}(\Lambda)\cap\mathfrak{sp}(V)$ and
+$M_0=L_0^\vee(1)$. Suppose there is a normal subgroup
+$H\subset\ker\epsilon_2$ whose matrix image and the images of all
+subgroups of finite index used for avoiding additional finite tests are
+Zariski dense in $\operatorname{Sp}(V)$. Suppose one may select the
+necessary distinct-root tests from actual words of $H$, with all further
+source selectors and simultaneous Frobenius labels available at those
+words. Then finitely many such tests, each with its primitive integral
+two-dimensional commuting lattice, kill the rational kernel of the dual
+evaluation map. There is a constant $c$ on this fixed donor for the
+two reduction estimates of Proposition~\ref{prop:asmp-strict-relative-rank}.
+After this constant is fixed, the selected words can be replaced
+by sufficiently close based Frobenii through every precision
+needed in those two estimates, including the higher lifts
+of their primitive columns.
+These statements hold after extending the coefficient DVR. They allow
+arbitrarily degenerate polarization elementary divisors on the integral
+Tate lattice.
+\end{lemma}
+
+The fixed integral lattice supplies saturated centralizer planes
+at regular group elements. Evaluating rational dual cocycles on
+these planes detects their classes by density, so finitely many
+evaluations suffice. A bound for the torsion in integral
+degree-two cohomology transfers this detection to all finite
+congruence levels.
+
+\begin{proof}
+The lattice $L_0$ is stable under conjugation by the compact image of
+$r$, is full in the rational Lie algebra, and saturated in
+$\operatorname{End}(\Lambda)$ by its defining rational linear equations.
+One can begin with any invariant lattice: a compact subgroup stabilizes
+one by taking the span of a bounded orbit of an initial lattice. Fixed
+rational commensurabilities with the standard Lie lattice and its trace
+dual introduce a finite denominator, independent of the precision.
+At a regular word $h\in H$ with four distinct roots the rational
+skew-adjoint centralizer has dimension two: over a splitting field the
+two inverse pairs give two independent opposite diagonal values.
+Intersect this centralizer with $L_0$. The intersection is saturated of
+rank two and hence split over the DVR, and genuinely commutes.
+
+For rational coefficients consider the joint kernel of evaluation of a
+dual cocycle on these centralizer planes at regular elements of $H$.
+Use the rational inverse trace map to regard it as an adjoint cocycle.
+Writing the derivative along $H$ as $\dot a=(\pi Z(a))a$ now has the
+ordinary derivation product rule. Vanishing on the centralizer implies
+$\operatorname{tr}\dot a=0$ at tested words because $a-a^*$ belongs to
+that centralizer. For a given finite list of right factors in the
+symplectic group the left factors at which all products are regular
+form the intersection of finitely many nonempty Zariski opens; their
+matrix span is $M_4$ by density and absolute irreducibility. This also
+holds after a specified conjugation. Choose a right matrix basis
+$\mathcal B$ in $H$. For any conjugate $gbg^{-1}$ use a left basis
+satisfying the regularity of this product and of every $ab,abb'$.
+Use the derivation computation in Lemma~\ref{lem:asmp-strict-dual}
+over $E$ with $m=1$ and the same right expressions for all left
+choices. It produces a single $W$, independent of each choice. The
+corrected cocycle obtained by skew projection then centralizes every
+matrix unit, and the only scalar in the rational symplectic Lie algebra
+is zero. Thus the class vanishes. This needs evaluations only in $H$,
+including $agbg^{-1}\in H$ by normality. Extra selectors are permitted
+if left and right choices still realize the stated tests on this
+subgroup; they are an arithmetic existence hypothesis. The same
+density proves $H^0(G,M_0\otimes E)=0$.
+
+The space $H^1(G,M_0\otimes E)$ is finite dimensional; finite global
+cohomology (Milne, \emph{Arithmetic Duality Theorems}, I, Corollary~4.15,
+applied to finite two-primary coefficients with $S$ containing the
+primes above two and infinity) and inverse limits give the required
+finite generation for $H^1(G,M_0)$ and $H^2(G,M_0)$. In detail the
+finite-level groups satisfy Mittag--Leffler, so continuous cohomology
+of the compact module has the inverse-limit topology; the exact
+coefficient sequence injects $H^i(G,M_0)/2$ into the finite cohomology
+at level one, and compact Nakayama gives finite generation. After
+inverting two this computes rational cohomology by scaling continuous
+cochains on the compact Galois groups. A finite subcollection of
+the preceding evaluations is injective on rational cohomology by
+descending dimension. In the integral free part this map has finite
+index in the saturation of its image. No surjectivity onto all test
+coordinates is needed. On a fixed finite set of regular words the
+saturated commuting bases persist to any fixed required precision in
+a sufficiently close regular Frobenius. Indeed the rational centralizer
+has constant rank near such a matrix. Choose a nonzero minor for its
+kernel equations and a unit minor for the original saturated columns.
+Solving by that fixed rational minor gives nearby kernel vectors
+arbitrarily close to the original ones; they remain integral and their
+unit minor makes them a basis of the saturated centralizer. Make all
+approximations after the fixed denominator bounds and required higher
+commuting precision have been chosen. In particular take $c\ge1$
+and require the cyclotomic label through level $2c+2$.
+Every test word lies in $\ker\epsilon_2$, so this forces
+$Nv\equiv1\bmod 2^{2c+2}$. For each $j\le c+2$ also keep
+the values of cocycles representing the finite group
+$H^1(G,M_0/2^j)$. These are finite quotient conditions:
+the cocycle together with the action is a homomorphism to
+a finite semidirect product. Evaluation on the commuting
+columns is unchanged, including under a change of representative
+by a coboundary, by the norm congruence. This comparison
+works after scalar extension by taking the base representatives
+and extending linearly. An odd Frobenius with multiplier
+near one uses the same skew-adjoint commuting centralizer. Smooth local
+coordinates in the rational similitude group converge on a fixed
+sufficiently deep ball by, for example, the near-identity exponential
+and logarithm on these integral lattice matrices.
+
+For a class in the finite-level kernel scale by a fixed power of two
+annihilating $H^2(G,M_0)_{\rm tors}$; the coefficient long exact
+sequence then makes it the reduction of an integral $H^1$ class.
+The corresponding evaluations of that lift are divisible by $2^j$.
+The finite index in the saturation bounds the loss in recovering
+its coordinates in the free part of $H^1$ uniformly in $j$.
+Multiplying also by a fixed power killing $H^1(G,M_0)_{\rm tors}$
+therefore kills the original finite-level class with fixed total loss.
+The identical coefficient sequence in degree zero, using vanishing of
+rational invariants, bounds the invariants by $H^1(G,M_0)_{\rm tors}$.
+Flat finite-free scalar extension preserves the cochain calculation
+(finite direct sums commute with cohomology), the common-annihilator
+bound and saturation comparisons. Finally the frame and dual reduction
+arguments use the actual higher commuting lifts, giving the asserted
+one-donor conclusions. The normal-density assumption and this fixed
+$E$-cohomology argument do not furnish the same bound for arbitrary
+interpolations or a prescribed global RM endpoint.
+\end{proof}

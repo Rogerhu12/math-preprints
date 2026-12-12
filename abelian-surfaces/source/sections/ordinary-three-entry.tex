@@ -1,0 +1,225 @@
+\section{The three-adic entry from the ordinary auxiliary surface}
+\label{ose:section}
+
+The ordinary auxiliary surface carries a low-weight system whose
+spin representation is known at every prime. Its good reduction
+at three singles out a spherical packet member, allowing the same
+system to enter regular Betti cohomology with the prescribed
+residual marking.
+
+\begin{proposition}\label{ose:strong}
+For the fixed surface $D/F$ of Theorem~\ref{ocs:donor}
+let $\pi^M=\pi^u|\operatorname{sim}|$ be the source
+of Theorem~\ref{ws:native-return}, with central character
+$|\cdot|^2$. At every finite place $v$ of good reduction
+of $D$, the representation $\pi^M_v$ is spherical.
+In the spin normalization of
+Proposition~\ref{ncs:native-classical}, with the
+cyclotomic twist removed, its local parameter is
+unramified with zero monodromy and polynomial $P_v(D,T)$.
+This includes all places above three and does not
+require the four roots to be distinct.
+\end{proposition}
+
+At a good place the unramified surface parameter is pure, so no
+ratio of its Frobenius roots can support nonzero monodromy.
+Local-global compatibility transfers the semisimple roots and
+their multiplier to the automorphic parameter. A symplectic
+eigenbasis identifies its unramified conjugacy class and the
+spherical packet member.
+
+\begin{proof}
+Fix $v$ and take a coefficient prime different from its
+residue characteristic. Good reduction makes the action
+unramified: over the integers of the maximal unramified
+extension the prime-to-residue-characteristic division
+groups of the abelian scheme are constant, since they
+are finite \'etale over a strictly henselian ring.
+By \cite[Proposition~2.8.1]{BCGP21} applied to
+$H^1(D)$ as in Section~\ref{sec:systems}, the geometric
+Frobenius eigenvalues have absolute value $q^{1/2}$,
+where $q$ is the residue cardinality. Their multiset
+is stable under $x\mapsto q/x$ by the polarization,
+with even multiplicity at a fixed eigenvalue because
+the corresponding eigenspace of the semisimple part
+is symplectic.
+
+Use \cite[Theorem~4.14, (4.19)]{Mok14arXiv} on the
+simple generic packet with the parallel archimedean
+parameters checked in Theorem~\ref{ws:native-return}.
+The fixed cohomological system has just been identified
+at the chosen prime, so this equality at \emph{every}
+finite place gives the semisimple Weil action on the
+spin parameter of
+$\pi^M_v\otimes|\operatorname{sim}|_v^{-3/2}$.
+Its four eigenvalues are those just described. Its
+inertial action is trivial: on inertia a Weil--Deligne
+representation has finite image, hence restriction to
+inertia is semisimple in characteristic zero, and the
+spin embedding is faithful. The monodromy operator
+carries a Frobenius eigenspace to one with eigenvalue
+multiplied by $q^{-1}$ in geometric convention. Such
+a pair cannot occur by the common absolute value.
+Thus the Frobenius-semisimple parameter has $N=0$.
+
+For the spherical assertion use the reciprocity
+convention of \cite[Proposition~2.4.6]{BCGP21}.
+The multiplier of this parameter at Frobenius is $q$:
+the original central character $|\cdot|^2$ is multiplied
+by $|\cdot|^{-3}$ under the twist, and
+\cite[Main Theorem (iii),(iv)]{GT11} identifies the
+similitude and the twist for this local field of
+characteristic zero. Order the four values as
+$x,y,q/y,q/x$. Define unramified characters
+$\sigma,\chi_1,\chi_2$ by their values
+$x,y/x,q/(xy)$ on a uniformizer, respectively.
+Then
+\[
+        (\sigma,\sigma\chi_1,\sigma\chi_2,
+                      \sigma\chi_1\chi_2)(\varpi_v)
+             =(x,y,q/y,q/x).
+\]
+None of $\chi_1,\chi_2,\chi_1\chi_2^{\pm1}$ is a
+norm character of exponent $1$ or $-1$, since all
+their values on $\varpi_v$ have modulus one.
+Parts (1)--(3) of that proposition give an irreducible
+unramified principal series with precisely these
+eigenvalues and zero monodromy. It has a hyperspecial
+fixed vector: in normalized induction the section
+equal to one on the hyperspecial group extends by
+the inducing transformation law since the characters
+and modulus are trivial on its Borel intersection.
+The decomposition into Borel times hyperspecial follows
+by choosing a symplectic lattice basis adapted to a flag:
+intersect each rational subspace with the lattice, extend
+a basis of the primitive isotropic line to its primitive
+Lagrangian, choose dual vectors by unimodularity, and
+add a multiple of one Lagrangian basis vector to one
+dual vector to make the dual pair perpendicular.
+
+Two such semisimple Frobenius elements with the same
+multiplier and eigenvalues are conjugate by a symplectic
+basis change. Pair opposite eigenspaces by dual bases
+and choose symplectic bases on the self-paired ones.
+The centralizer in the symplectic group is therefore
+a product of general linear groups on the distinct
+pairs and symplectic groups on the self-paired spaces.
+These factors are connected: invertible matrices form
+a nonempty open in affine space, and symplectic bases
+can be chosen by successively choosing a nonzero vector,
+a partner pairing to one in an affine hyperplane and a
+symplectic basis of their common perpendicular. These
+choices are locally products on the opens where a
+pairing minor is nonzero, by symplectic elimination.
+Induction gives irreducibility of the basis variety.
+Over $\mathbf C$ every similitude is a scalar times an
+isometry by taking a square root of its multiplier;
+thus the similitude centralizer is connected as well.
+The component group modulo scalars is trivial. By
+\cite[Main Theorem (ii)]{GT11} this parameter has a
+single member. The constructed principal series must
+therefore be the indicated twist of $\pi^M_v$. Undoing
+the unramified twist preserves sphericality and gives
+the asserted spin normalization.
+\end{proof}
+
+\begin{corollary}\label{ose:entry}
+Let $K/\mathbf Q$ have a totally real solvable normal
+closure $L$. Let $B/K$ be an abelian surface with a
+polarization of degree prime to three. Assume that
+$G_K$ acts on $B[3]$ with image containing
+$\operatorname{Sp}_4(\mathbf F_3)$ in a marking for
+this polarization. This image assumption follows in
+particular from the projective hypothesis of
+Proposition~\ref{ft:persistence}. Fix a finite Galois
+extension $M/\mathbf Q$ containing $L$ and the
+three-division fields of all conjugates of $B$.
+At two and three prescribe arbitrary finite local
+extensions to be contained in the completions.
+
+There is a totally real solvable Galois extension
+$F/\mathbf Q$ with $F\cap M=L$, containing the
+prescribed local extensions at all places in question,
+and a Jacobian $D/F$ with a paired marking
+$D[3]\simeq B[3]|_{G_F}$. At a tame level away from
+three for the source of $D$, the good residual Hecke
+system of $H^1(B_F)$ occurs in a fully ordinary
+regular cuspidal Betti class whose underlying local
+representations are spherical at every place above
+three, in the fixed smooth center
+$|\cdot|^2$. The class can also be used at any
+smaller neat tame level with the corresponding
+restriction of the good operators.
+\end{corollary}
+
+A solvable totally real field is chosen with the required
+completions and disjointness from the residual marking field. On
+it the marked surface can be chosen ordinary at three with four
+distinct return roots. Its spherical holomorphic system and a
+neat tame vector satisfy the hypotheses for the ordinary Betti
+specialization.
+
+\begin{proof}
+At two take a finite Galois local field containing
+$H_2^0$, the prescribed fields and all completions
+of $M$ above two. At three take one containing the
+prescribed fields, all completions of $M$ above
+three and the three-division fields of both local
+templates $J_3$ and $J'_3$ of
+Proposition~\ref{gd:geometric-seed} and
+Corollary~\ref{cor:native-simple-three-seed}.
+Finite normal closures of the indicated composita
+suffice. Apply Corollary~\ref{sp:relative} with these
+two local fields. The polarized module $\Sigma=B[3]|_{G_F}$
+is trivial at the specified completions. Its pairing is
+perfect by the prime-to-three degree. The extension
+$F/K$ is Galois with solvable group, so
+Proposition~\ref{ft:persistence} preserves the full
+symplectic subgroup. In particular $\Sigma$ and
+$\Sigma^\vee$ are absolutely irreducible by
+Lemma~\ref{ft:finite-group}.
+
+Use the dyadic, real and joint permutation conditions of
+Proposition~\ref{gd:geometric-seed}, with the second
+template $J'_3$ at three as in
+Corollary~\ref{cor:native-simple-three-seed}. To check
+the use of Theorem~\ref{ocs:donor} with this change,
+the inputs to Section~\ref{og:section} are the original
+good ordinary dyadic representations with distinct
+unit roots and the five-letter action with nontrivial
+even complex conjugations. The additional inputs to
+Proposition~\ref{ofn:donor} and
+Theorem~\ref{sab:boundary} are the simultaneous
+five-letter image, its characteristic-zero tensor
+comparison and the rational branch point. The proof
+of Proposition~\ref{gd:monodromy} uses the simultaneous
+image and geometric endomorphisms, unchanged here.
+At the tame places over three the dyadic calculation
+can enlarge its fixed exceptional set and shrink its
+tame level; it prescribes no Frobenius root of $J_3$.
+Thus all these inputs remain in force for this $D$.
+The resulting holomorphic source has center $|\cdot|^2$
+in the normalization of Proposition~\ref{ose:strong}.
+That proposition gives the strong local identities
+above three. The new template supplies good ordinary
+reduction and distinctness of all four roots there.
+
+Choose a neat tame level fixing a nonzero vector away
+from three. Such a compact open exists because the
+finite part is smooth and the restricted tensor product
+is spherical outside finitely many places. Intersect
+it with a neat level if necessary. The absolute
+irreducibility required in
+Proposition~\ref{prop:native-ordinary-betti-entry} is
+that of $\Sigma^\vee$, by the duality in
+Theorem~\ref{ocs:donor}. That proposition applies now
+to this very source and supplies the stated regular
+class. Its residual good polynomials agree with the
+ones for $B_F$ since the inverse dual of the marking
+identifies the two cohomological reductions. The same
+identification holds after the common Tate twist used
+in the Betti realization. For a smaller tame level
+apply the proposition with the same initial vector,
+which is still fixed, and omit the additional bad
+places from the good algebra.
+\end{proof}

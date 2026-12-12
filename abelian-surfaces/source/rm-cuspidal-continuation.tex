@@ -1,0 +1,550 @@
+\subsection{Preservation of the cusp condition under small-slope continuation}
+\label{subsec:rm-cuspidal-continuation}
+
+Let $F$ be totally real and let $g=2$. Use the full-similitude
+Hilbert--Siegel varieties with all the transported components at a
+fixed tame level. Write $D$ for the reduced toroidal boundary, and
+work at the standard dyadic Siegel parahorics, or at their full
+Iwahori flag refinements. Set $d_v=g f_v$ with
+$f_v=[k(v):\mathbf F_2]$ and $e_v=v(2)$ for the integral valuation
+of $F_v$. In the following proposition a cusp section on the strict
+tube is a section of the Hodge line with the ideal of $D$. The
+tube includes the toroidal inverse image of the ordinary locus
+with its canonical final Lagrangian, on all the marked components.
+
+\begin{proposition}\label{prop:rm-small-slope-cusp-continuation}
+Let $W$ be a finite simultaneous generalized eigenspace on the
+strict tube of scalar integral weight $k$, with nonzero geometric
+Siegel eigenvalues $\alpha_v$. Assume
+\[
+                 v_2(\alpha_v)+3 f_v<k/e_v
+                        \qquad(v\mid 2).
+\]
+Every element of $W$ whose whole simultaneous Hecke subspace
+consists of cusp sections has a classical cuspidal extension.
+In particular the bounded-slope restriction of proper cusp
+sections to open cusp sections at this weight is an isomorphism.
+\end{proposition}
+
+The multiplicative flag identifies an initial neighborhood where
+the analytically continued section already vanishes on the
+boundary. Properness of the isogeny correspondences lets the
+interior Hecke identity be evaluated at boundary limits. The
+small-slope bound contracts the remaining boundary norm at one
+dyadic place at a time.
+
+\begin{proof}
+It suffices to use the full flag level: the pullback from the
+parahoric preserves the cusp ideal and every internal refinement
+of the canonical final Lagrangian occurs in the full flag tube.
+The classical canonical extension and its equivariance on the
+simultaneous generalized space are supplied by
+Lemma~\ref{lem:old-cusp-comparison-cokernel}. Equivalently apply
+Bijakowski, \emph{Formes modulaires surconvergentes, ramification
+et classicit\'e}, Ann. Inst. Fourier \textbf{67} (2017),
+Theorem~4.1 and its proof, with the bounded inverse powers of
+the unipotent parts as in that lemma. Thus the finitely many
+components of the evaluation section $S$ of the chosen cuspidal
+subspace are already classical sections of the canonical extension
+of the scalar Hodge line. They are continuous in the integral Hodge norm
+on the proper toroidal analytification and bounded there.
+Their restriction to $D$ vanishes, as follows.
+
+By the calculation of \(\operatorname{Deg}_v\) in
+Lemma~\ref{lem:old-cusp-comparison-cokernel}, the initial
+closed rectangle of degrees at least \(d_v-\epsilon\) lies
+in the marked tube. There \(S\) already vanishes on the
+boundary. The remainder of the argument extends this vanishing
+to all boundary charts.
+
+To pass to the boundary in the pointwise Hecke identity,
+fix $N$ and take the compactified correspondence
+of chains of $N$ isogenies at $v$, on a common fan with all the
+projection maps. Existence follows by the common refinement
+argument in Bijakowski, Section~1.4 after Definition~1.7,
+applied to the finitely many intermediate maps. Equivalently
+take the closure of the chain in the product of the proper
+compactifications. If the starting points in the interior tend
+to a boundary point, all accumulating terminal points lie on
+the boundary. On the common fan the two isogenous semiabelian
+presentations have the same torus rank, and the induced maps
+of their rational degeneration cones are isomorphisms. A
+nonzero boundary cone cannot map into the zero cone. Hence when
+the endpoints are restricted to a closed degree set on whose
+boundary $S$ vanishes, their values of $S$ tend uniformly to
+zero. Otherwise a subnet of those chains would yield a terminal
+boundary point with nonzero norm. At fixed $N$ the pullback
+norms and trace denominators are bounded independently of the
+interior point; the nonarchimedean triangle inequality thus
+applies to the whole sum. All sums in this argument are taken
+over interior points. Properness is used only for their limits.
+
+Process the places one by one. Suppose boundary vanishing has
+been proved with the previously processed degrees unrestricted
+and with the other degrees near their maxima. During the
+$v$-step keep those other unprocessed degrees in a slightly
+smaller closed rectangle. A finite list of successively
+smaller initial widths avoids endpoints of the preceding
+inequalities, while leaving a positive width. The degrees
+at $u\ne v$ are preserved along $U_v$ by Bijakowski,
+Proposition~2.8.
+
+First consider a boundary point with
+$\operatorname{Deg}_v>d_v-1/e_v$. Choose
+$\beta<1/e_v$ with $\operatorname{Deg}_v>d_v-\beta$.
+Bijakowski, Corollary~2.10, applied as in the proof of
+Proposition~4.2 there with the upper endpoint \(g f_v\),
+gives a fixed \(N\) taking every terminal point of $U_v^N$ on this closed
+range into the already known initial $v$-strip. Choose the
+terminal width strictly inside that strip. The identity
+$S=(U_v|_W)^{-N}U_v^N S$ on the interior and the preceding
+proper-limit argument give zero at the chosen boundary point.
+
+For the remaining boundary let $M$ be the maximum of the norm
+of $S$ on the boundary rectangle with $v$ now unrestricted.
+Take a joint primary over a finite coefficient extension.
+For this single place equip its finite coefficient space with
+a norm in a Jordan basis for which the unipotent part of
+$U_v|_W$ and its inverse have norm at most one. The coefficient
+norm can be chosen anew at each step since the induction
+assertion is vanishing. Choose a rational $r$ satisfying
+\[
+         d_v-1/e_v<r<d_v,\qquad
+         v_2(\alpha_v)+3 f_v < k(d_v-r).
+\]
+This is possible by the strict slope hypothesis. Approach a
+point attaining $M$ by interior points of the toroidal space.
+Such points are dense in every neighbourhood, and the other
+degree coordinates tend to the prescribed values. Evaluate the
+single step $S=(U_v|_W)^{-1}U_v S$ there. For branches with
+terminal $v$-degree greater than $r$, every terminal limit has
+degree at least $r$ and gives zero by the step just proved.
+For branches with degree at most $r$, write $\widetilde L$
+for the finite flat part of the complementary kernel in the
+semiabelian presentation. The degree computation in the proof
+of Bijakowski, Proposition~2.8, gives
+\[
+  \operatorname{Deg}_v(y)
+     =\deg(\widetilde G[\pi_v]/\widetilde L)
+     = d_v-\deg\widetilde L .
+\]
+Indeed multiplication by $\pi_v$ on the $v$-part of the Lie
+algebra has determinant valuation $g f_v$ by the characteristic
+zero labelled dimensions. In scalar weight $k$ pullback of the
+Hodge determinant to the power $k$ has norm at most
+$2^{-k\deg\widetilde L}$, by the exact cotangent calculation
+of Bijakowski, Section~3.2, Proposition~3.4. The other factors
+are unchanged. The geometric trace denominator has norm
+$2^{3f_v}$ by Definition~1.7. Every terminal accumulation
+point again lies in the same boundary rectangle, since the
+other degrees are preserved. Thus the limsup of the norms
+of its terminal sections is at most $M$. The two classes of
+branches in this interior identity give
+\[
+        M \ \leq\ 2^{\,v_2(\alpha_v)+3f_v-k(d_v-r)}M .
+\]
+Its coefficient is strictly less than one, so $M=0$. This
+removes the $v$-constraint. Finitely many repetitions prove
+vanishing on all of $D$.
+
+The boundary is reduced, so a canonical section with this
+vanishing is a section of the subcanonical sheaf. A parahoric
+canonical section whose pullback has zero boundary restriction
+also has zero boundary restriction, by surjectivity of the
+flag cover over every boundary component (or by its trace
+after descent on a common refinement). Uniqueness of
+continuation gives the asserted isomorphism.
+\end{proof}
+
+\subsection{Passage to the marked positive levels}
+
+\begin{proposition}\label{prop:positive-cusp-comparison-gram}
+Suppose a positive finite projective Hasse window over a closed
+polydisc in the effective diamond and scalar weight coordinates
+contains a genuine donor $B$ at the joint center. Suppose its
+four-dimensional characteristic-zero system $r_B$ over $G_F$ is
+absolutely irreducible. Use the integral good correspondences on
+the varying levels and the following properties of the given
+window.
+\begin{enumerate}
+\item Their normalized action before one Riesz projection is
+uniformly bounded, and the true good operators commute with the
+comparison maps and with the pull--trace old-level factorizations.
+\item At a fixed high weight the proper and open subcanonical
+comparison has a finite perfect Riesz cone. At diamond
+augmentation, on each side separately, \(F=fU\) factors
+through a fixed finite sum of copies of the corresponding old
+complex, with the old compact product in the middle. Use the
+same pullbacks and sheet traces on both sides, commuting with
+restriction and the dyadic moves up to bounded homotopies
+uniform in the auxiliary levels at this weight. Here $f$ is the tame selector, $U$ is the
+chosen compact product of dyadic moves, and $F$ is invertible on the spectral
+window under consideration. The commuting moves have the fixed
+bounds $s_v$ there and in the corresponding old slope comparison.
+\end{enumerate}
+On a positive-rank direct summand through $B$ over a smaller joint
+polydisc the following holds. At each sufficiently large determining
+weight, classical cuspidal comparison holds near every retained
+diamond augmentation. In particular any identity of analytic Hecke readings on the
+proper high-weight cusp window holds on the reduced support of
+the corresponding open high-weight Hecke image throughout that
+summand.
+\end{proposition}
+
+The boundary estimate gives comparison on the old complex
+without classifying any boundary parameter. The factorization
+at augmentation transports this comparison to the positive
+levels. A separate trace determinant selects the summand used
+to retain absolutely irreducible systems.
+
+\begin{proof}
+At a fixed sufficiently large weight the old comparison cone
+is acyclic on the prescribed simultaneous slope range by
+Proposition~\ref{prop:rm-small-slope-cusp-continuation} and
+Lemma~\ref{lem:old-cusp-comparison-cokernel}. At augmentation
+let \(r:P\to O\) denote restriction on cohomology before
+the spectral cut, and \(r_0:P_0\to O_0\) its old version
+on the fixed finite sums. For \(Z=P,O\) put
+\[
+ A_Z=U_{\rm old}\alpha_Z:Z\longrightarrow Z_0,\qquad
+ B_Z=\beta_Z:Z_0\longrightarrow Z ,
+\]
+where \(\alpha_Z,\beta_Z\) are the outgoing and returning
+maps of the factorization. Then
+\[
+ B_ZA_Z=F_Z,\qquad A_O r=r_0 A_P,\qquad r B_P=B_O r_0 .
+\]
+Here is the verification when the maps are defined on
+bounded sequences. Work over the fixed local coefficient field
+before scalar extension. The old compact chain map takes
+bounded sequences to sequences having a limit along the
+ultrafilter: its image on a bounded set is relatively compact
+by uniform approximation with finite-rank maps. The limit commutes
+with the fixed differential. Thus the map \(U_{\rm old}\alpha_Z\)
+into the old ultrapower has values in the constant subcomplex.
+It defines the asserted cohomology map to the old complex.
+Indeed the constant inclusion is injective on cohomology.
+If a constant cocycle is a boundary in the ultrapower, its
+distance from the ordinary boundaries is zero. Those boundaries
+are closed on the finite proper model. On the old open model
+in Section~\ref{sec:actual-hasse-complex} the same proof of
+closedness applies in weight \(k\): the affinoid coefficient
+quotients are finite modules, higher cohomology vanishes as
+above, and among degree-zero cocycles the kernel of projection
+to the local section values consists exactly of boundaries.
+These are kernels of continuous maps. The asserted injectivity
+follows in every degree. For \(B_Z\) use constant old inputs.
+The uniformly bounded homotopies yield the three equalities
+in cohomology with old ultrapowers as intermediate objects.
+Injectivity on the old side now gives the displayed equalities
+with ordinary old cohomology. This uses no limit of the
+homotopies themselves.
+
+The maps \(A_Z\) respect all individual dyadic primaries.
+Indeed the pullbacks and sheet traces at the auxiliary odd
+places intertwine the dyadic moves: the two orders sum over
+the same pairs of kernels of coprime order with the same
+map on differentials. As above this identity descends from
+the old ultrapower. On a simultaneous primary with eigenvalues
+\(\alpha_v\ne0\) the image is therefore killed by powers of
+\(U_v-\alpha_v\). No compactness assertion for an individual unpowered move
+is required here. The image of the selected primary is
+finite-dimensional over the coefficient field and lies in
+the corresponding simultaneous generalized eigenspace.
+In particular it has the same individual slope bounds.
+If the old compact product uses rational two, the same
+argument applies. Writing \(2=\epsilon_v\pi_v^{e_v}\), the
+product at \(v\) uses the unit translation \(t_v(\epsilon_v)\)
+and \(e_v\) copies of the unpowered move. Indeed on a
+supplementary kernel free of rank two over
+\(\mathcal O_{F_v}/(\pi_v^{e_v})\) the successive kernels
+are its subgroups killed by \(\pi_v^j\), uniquely determined.
+Conversely the successive supplementary conditions identify
+the projections onto the complementary plane at each grade,
+and hence on the full module by reduction modulo \(\pi_v\).
+The trace denominators multiply to \(2^{3e_v f_v}\).
+Thus on a joint primary of the unit translations with
+values \(\eta_v\) the nonzero eigenvalue of the old compact
+product is \(c\prod_v\eta_v\alpha_v^{e_v}\), where \(c\)
+is the fixed nonzero scaling used for the integral operator.
+The marking action is retained in \(\eta_v\).
+Thus \(r_0\) is invertible
+on the old range used by \(A_P,A_O\).
+
+On the retained summands \(F_Z\) is invertible. If \(r x=0\)
+there, then \(r_0 A_P x=0\), so \(A_P x=0\) and \(F_P x=0\).
+Conversely for \(y\) in the retained open summand take
+\[
+             x=B_P\,r_0^{-1} A_O F_O^{-1}y .
+\]
+The displayed identities give \(r x=y\). Projecting \(x\)
+back to the retained proper summand preserves this equality:
+restriction intertwines \(F\) and all the dyadic moves, hence
+their spectral projectors, by the same polynomial calculus on
+the two sides. This proves the isomorphism in every degree.
+In particular the specialized cone is acyclic. Only the two
+individual factorizations on cohomology have been used.
+
+Over the local ring of a point at augmentation,
+represent the perfect cone by a bounded finite free complex.
+A differential with a unit entry splits off a contractible
+pair by row and column operations. When no such entry remains,
+reduction makes the remaining differential zero. Acyclicity
+of the fibre forces the remaining ranks to be zero. These
+finitely many splittings hold on a neighbourhood since the
+pivots remain units there.
+
+Here is the determinant construction. For an absolutely
+irreducible \(m\)-dimensional representation \(r\) in
+characteristic zero, the span of its matrices after extending
+to an algebraic closure is the full matrix algebra. Indeed,
+let \(V\) be the space and \(A\) the span, which is an algebra.
+For independent \(v_1,\ldots,v_i\), the image of
+\(a\mapsto(av_1,\ldots,av_i)\) in \(V^i\) is all of it.
+For \(i=1\) this follows by simplicity. Inductively it surjects
+onto the first \(i-1\) factors. Its kernel there is either
+the whole last copy or zero by simplicity. In the latter case
+the last entry is an \(A\)-linear function of the others.
+Each endomorphism commuting with \(A\) is a scalar since the
+kernel after subtracting an eigenvalue is nonzero and stable.
+The last entry is therefore a scalar combination of the others,
+contradicting independence at \(a=1\). Taking a basis proves the
+assertion. Thus \(m^2\) actual group elements form a matrix
+basis. The trace pairing pairs each matrix unit with its
+transpose, so their Gram determinant is nonzero. Conversely,
+if there is a proper invariant subspace the matrices lie in a
+proper block triangular subspace and this determinant is zero.
+
+Apply this with \(m=4\), \(r=r_B\), obtaining words \(l_i\)
+and determinant \(D_B\).
+Choose the weights $k_1,k_2,\ldots$ tending to the central weight
+two-adically and to infinity in the real ordering. At stage $n$
+first fix the actual Taylor levels, the first $n$ weights, the
+lattices and the precision $m_n$ required for that finite stage.
+Include in its finite pool $r_B$ and any prescribed finite
+list of continuous semisimple systems with the indicated
+normalized good readings, including the actual proper systems
+needed for the subsequent comparison. Over finite
+coefficient extensions choose stable lattices separately. Require precision modulo $2^{m_n}$ in each such lattice using
+the absolute valuation $v_2(2)=1$, with $m_n$ tending to infinity.
+Their finite images jointly factor through a finite quotient of
+$G_F$. For every pair $i,j$ choose a good prime outside all
+excluded places matching the conjugacy class of $l_i l_j$ in
+that quotient. Here one uses the Chebotarev theorem for the finite Galois
+extension cut out by that joint kernel, with a finite excluded
+set including the ramified primes and every exception for the
+systems in the pool. Use the corresponding genuine normalized first
+spin coefficient $T_{ij,n}$ in the fixed-multiplier convention,
+and put
+\[
+                  D_n=\det(T_{ij,n})_{1\le i,j\le16}.
+\]
+Each summand is a product of sixteen true integral good operators
+before compression. The norm bound is independent of $n$, of
+the chosen primes and of the size of the finite pool. A single
+fixed compression suffices. Thus the same bounded sequence defines
+an endomorphism $D$ of the positive window and compatible operators
+at augmentation. Its value at $B$ is $D_B$. This construction uses
+only the already known classical systems in finite pools. It also
+works when the required $m_n$ exceed losses which depend on the
+Taylor level: the Chebotarev primes are chosen after that level
+and precision.
+
+Shrink the polydisc as follows. In a local basis of the finite
+projective window factor the characteristic polynomial of $D$ at
+the joint center as $X^a q(X)$ with $q(0)\ne0$. The two monic
+factors are coprime. The differential of multiplication on their
+coefficient vectors is invertible by their nonzero resultant, so
+the nonarchimedean implicit function theorem lifts the factorization
+on a sufficiently small closed polydisc. The resultant and the
+constant term of the lift of $q$ are units there. The B\'ezout
+idempotents, evaluated at $D$ using Cayley--Hamilton, split the
+module into two finite projectives stable under all commuting
+operators. On the factor killed by the lift of $q$, $D$ is a
+unit. It contains the $D_B$ eigenvector and hence has positive
+rank. It is finite free on a further shrinking at the center.
+The cases with only one factor use the corresponding trivial
+idempotent. A tail of the original weights remains in this disk.
+
+At any reducible member of the specified list the simultaneous
+congruences give \(D_n=0\bmod 2^{m_n}\), since the trace
+determinant of its matrices is zero. This includes any supplied
+reducible attachment of a boundary character. No attachment of
+a boundary character is needed for acyclicity above.
+
+At a fixed high weight put \(R\) equal to the diamond polydisc
+algebra and \(A\) equal to the actual image on the finite free
+open module, modulo its nilradical. This algebra is finite over
+\(R\) since the matrix module is finite and \(R\) is Noetherian.
+It is torsion-free: if \(c\ne0\) in \(R\) and \(cX\) is
+nilpotent, then \(c^j X^j=0\) for some \(j\), whence \(X^j=0\).
+Each minimal prime contracts to zero. Indeed for any one
+minimal prime take a product of elements of the others avoiding
+it. This product is nonzero, and every element of the chosen
+prime kills it by reducedness. Thus every component is finite
+dominant over the base and meets augmentation by lying over.
+An analytic identity of Hecke readings on the proper window
+transports by comparison on a neighbourhood of that fibre.
+On each component, a function vanishing there maps to zero
+in the completion at a point over augmentation. The component
+ring is a domain, so it embeds in its localization there, and
+the Noetherian local ring embeds in the completion by Krull
+intersection. This proves the identity on the reduced image.
+\end{proof}
+
+For a donor with Zariski-dense derived $\mathrm{Sp}_4$ image, the
+trace determinant used in this proposition can be chosen entirely
+in the spherical Hecke algebra of the derived group. This gives
+a version using only derived spherical operators on a marked component. Let $\nu_B$ be the
+multiplier of $r_B$. The five-dimensional summand
+\[
+ W_B=\bigl((\textstyle\bigwedge^2 r_B)\otimes\nu_B^{-1}\bigr)
+                   /\,\mathbf 1
+\]
+denotes the quotient by the invariant symplectic line in
+characteristic zero. It is the irreducible standard representation
+of $\mathrm{SO}_5$ under the exceptional isogeny. At an unramified
+place the trace character is $b_2/\nu_B-1$, where $b_2$ is the
+second characteristic coefficient of the spin parameter.
+The identity is polynomial in the torus weights and their
+inverses. Viewed under the Satake isomorphism for
+$\mathrm{Sp}_4(F_v)$ it is precisely the genuine standard
+$\mathrm{SO}_5$ Hecke character. Its cocharacters have similitude
+one, so the corresponding local double cosets occur in the
+derived local factor of the common-similitude group. To see this
+on double cosets, write the common hyperspecial as its derived
+hyperspecial times the diagonal section of the common unit
+similitudes. That section normalizes the derived hyperspecial and
+centralizes the coweight. Consequently the right cosets in the
+ambient double coset have representatives in the derived double
+coset, with the same multiplicities. Their similitude is one,
+so they commute with the finite central translations and restrict
+to any subspace defined by these central translations.
+
+For clarity, the standard representation here is irreducible
+already on \(\mathrm{Sp}_4\). In a symplectic basis \(e_i,f_i\)
+the nonzero torus weights of this quotient are the four lines
+spanned by \(e_1\wedge e_2,f_1\wedge f_2,e_1\wedge f_2,
+e_2\wedge f_1\). The Weyl group permutes them transitively.
+The remaining line is generated by the difference of
+\(e_i\wedge f_i\). The shear \(e_1\mapsto e_1+e_2\),
+\(f_2\mapsto f_2-f_1\) adds twice \(e_2\wedge f_1\) to this
+difference, and its action on \(e_1\wedge f_2\) has nonzero
+projection to the difference line. A stable subspace splits
+into torus weights, so a nonzero one contains all five.
+Zariski density now gives the assertion for \(W_B\).
+
+There is a direct count of the required spherical element.
+Write \(q=q_v\), let \(K\) stabilize the self-dual standard
+lattice \(\Lambda\), and use the ordered basis
+\(e_1,e_2,f_2,f_1\). For
+\(t=\operatorname{diag}(\pi,1,1,\pi^{-1})\) the cosets
+modulo \(K\) on the right in \(KtK\) correspond to the self-dual lattices \(M\) for
+which both indices at \(\Lambda\cap M\) are \(q\).
+Indeed the image of \(\pi M\) modulo \(\pi\Lambda\) is a
+line \(\ell\), and the intersection is the inverse image
+\(L_0\) of \(\ell^\perp\), by integrality of the pairing
+and the index. For a fixed lift \(v\) of a generator of
+\(\ell\), all possibilities are
+\[
+             M=L_0+\mathcal O(\pi^{-1}v+y),
+             \qquad y\in\Lambda/L_0 .
+\]
+The indicated lattices are integral by alternation and the
+definition of \(L_0\), and self-dual by their covolume. The
+parameter is unique: two normalized generators differ by a
+unit congruent to one modulo \(\pi\) and an element of \(L_0\),
+and \(v+\pi y\in L_0\). Completing the primitive vector
+\(v+\pi y\) to a symplectic basis of \(\Lambda\) removes
+the parameter and identifies the lattice with a translate
+of \(t\Lambda\). For the completion, pair the primitive
+vector to one, take the orthogonal complement of this pair
+and choose a symplectic basis of that unimodular plane.
+
+The diagonal valuations in an upper triangular representative
+are the successive changes of covolume along the initial
+coordinate spaces. Indeed the intersection flag in \(M\) is
+saturated and its first two terms are isotropic. Complete a
+basis of this plane adapted to its first line by the two
+dual vectors in reverse order, subtracting a multiple of a
+plane vector to make their mutual pairing zero. This gives
+the required upper triangular symplectic basis.
+If the last nonzero coordinate of \(\ell\) is \(i\), there
+are \(q^{i-1}\) such lines. Put \(j=5-i\). Passing to \(L_0\)
+adds one at position \(j\), the first coordinate on which
+the orthogonality condition is nonzero. Choose \(v\) supported
+through \(i\) and represent \(y\) on coordinate \(j\).
+For \(i>j\) all \(q\) choices enlarge at \(i\). For \(i<j\)
+only \(y=0\) enlarges at \(i\), while the other \(q-1\)
+choices enlarge at \(j\) and cancel the loss. In fact a
+new generator has to lift \(\ell\), and a nonzero \(y\)
+in the latter case cannot be removed before \(j\) by
+adding an element of \(L_0\), since the orthogonality
+functional vanishes on the earlier coordinates.
+
+Thus the counts for the first two diagonal valuations
+\((1,0),(0,1),(0,-1),(-1,0),(0,0)\) are
+\(q^4,q^3,q,1,q^2-1\). On the normalized unramified
+induction the value of the spherical vector at an upper
+triangular representative with exponents \((a,b)\) is its
+torus monomial times \(q^{-2a-b}\): the four positive roots
+have exponents \(a-b,2b,a+b,2a\). Summing gives coefficient
+\(q^2\) on each nonzero weight and constant \(q^2-1\).
+Consequently the operator
+\[
+                  q^{-2}(\mathbf 1_{KtK}+\mathbf 1_K)
+\]
+has exactly the standard trace as its eigenvalue and is
+integral at two for every odd \(q\).
+
+For a list of systems with parameters through a proper dual
+Levi the standard representation is reducible. An isotropic
+line and its opposite split off two lines, leaving the
+three-dimensional orthogonal quotient. An isotropic plane
+and its opposite give two dual planes and their orthogonal
+line. In either case the twenty-five matrices of any such
+system lie in a proper subalgebra. For \(W_B\) choose
+twenty-five basis words by the matrix argument above.
+At level \(n\) use the joint finite quotient of the stable
+lattices of these five-dimensional systems modulo \(2^{m_n}\)
+and the displayed integral operator at primes representing
+the \(25^2\) products. The determinant is a sum of products
+of twenty-five integral operators, so one compression gives
+the same uniform bound by the nonarchimedean triangle
+inequality. Its limit is zero on the specified reducible
+systems and is the nonzero trace determinant at \(B\).
+The coprime factorization at zero used above therefore cuts
+out the desired positive-rank summand. This argument
+selects a summand using only derived correspondences.
+Recovering spin matrices on it still uses the actual
+four-dimensional readings.
+
+\begin{corollary}\label{cor:rm-high-cusp-augmentation}
+In the setup of Proposition~\ref{prop:positive-cusp-comparison-gram}
+suppose the finite perfect high-weight comparison cone and its
+two old-level pull--trace factorizations are given. At each sufficiently
+large determining weight its bounded-slope old comparison cone
+is acyclic. At the positive-level diamond augmentation the
+corresponding nonzero window of the comparison cone is acyclic,
+and it remains so in an analytic neighbourhood of that
+augmentation. This conclusion uses no trace-matrix
+irreducibility condition.
+\end{corollary}
+
+\begin{proof}
+Proposition~\ref{prop:rm-small-slope-cusp-continuation} gives
+the isomorphism in degree zero.
+The large-weight proper vanishing and open vanishing in
+Lemma~\ref{lem:old-cusp-comparison-cokernel} give the assertion
+in all degrees. On the augmented cohomology the two factorizations
+satisfy \(B_Z A_Z=F_Z\) and the two restriction identities
+of the preceding proof. The kernel of restriction on the
+retained summand is killed by \(F_P\). Every retained
+open class \(y\) has a preimage obtained by projecting
+\(B_P r_0^{-1} A_O F_O^{-1}y\). Thus the specialized cone
+is acyclic. The finite perfect
+complex therefore has empty support at the augmentation, hence
+on an open neighbourhood. The local splitting of the complex in the preceding proof
+uses only the specialized acyclicity, so it applies separately
+at each such integer weight without using the determinant.
+\end{proof}

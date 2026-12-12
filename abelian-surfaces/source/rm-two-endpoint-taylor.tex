@@ -1,0 +1,561 @@
+\subsection{Two endpoint tests for a quadratic real-multiplication field}
+\label{sec:asmp-rm-two-endpoint-tests}
+
+Write $M$ for the geometric real multiplication algebra and $D$
+for the quadratic field of definition of its endomorphisms.
+Put $\mathcal P=\mathbf Q(\mu_{2^\infty},2^{1/2^j}:j\ge1)$.
+The new case in this section has $D\not\subset\mathcal P$,
+equivalently $D$ ramified at some odd prime. The three quadratic
+fields contained in $\mathcal P$ are precisely $\mathbf Q(i)$,
+$\mathbf Q(\sqrt2)$ and $\mathbf Q(\sqrt{-2})$: it contains
+$\mathbf Q(\mu_8)$ and is unramified outside two, and the quadratic
+discriminant formula gives this complete list.
+
+\begin{lemma}\label{lem:asmp-rm-matrix-tables}
+Let $A/\mathbf Q$ have geometric endomorphism algebra $M$ and
+quadratic endomorphism field $D\not\subset\mathcal P$. Choose
+an integral basis of any polarized Tate lattice at two. Let
+$H_0=r_A(G_{\mathcal P})$, and $K$ be the compact group of
+integral similitudes of this marked polarized lattice. There
+are a sixteen-element list $\mathcal B\subset H_0$, a finite list
+$\mathcal C\subset H_0$, and an integer $d\ge1$, independent of
+the later donor and its ground, with the following properties.
+\begin{enumerate}
+\item In the ordinary matrix coordinates $\mathcal B$ is a
+basis of $M_4(\mathbf Q_2)$ of determinant valuation at most $d$.
+Every $ab$ and $abb'$ with $a\in\mathcal C$, $b,b'\in\mathcal B$
+has characteristic polynomial of discriminant valuation at most $d$.
+\item For every $z,z'\in K$, $b\in\mathcal B$, some sixteen entries
+of $\mathcal C$ form a basis of determinant valuation at most $d$
+such that both $azbz^{-1}$ and $az'b(z')^{-1}$ have discriminant
+valuation at most $d$ for every selected $a$.
+\end{enumerate}
+\end{lemma}
+
+The geometric real-multiplication planes yield two inequivalent
+irreducible factors, and the connected derived monodromy acts
+through their two special linear groups. Its image remains
+Zariski dense after imposing the metabelian Kummer data.
+Regularity after each of finitely many multiplications is an open
+condition, so the same words can meet all the prescribed tests.
+
+\begin{proof}
+Over $\overline{\mathbf Q}_2$ decompose the rational Tate space
+as the two $M$-eigenplanes $U,W$. The conjugation action of
+$G_{\mathbf Q}/G_D$ interchanges them, so they both have dimension
+two. The Rosati involution fixes $M$, as its nontrivial involution
+sends any nonzero trace-zero element $x$ to $-x$ and would violate
+positivity on $x x^\dagger$. Consequently the planes are
+orthogonal and symplectic and each has determinant the multiplier
+on $G_D$. Over every finite extension of $D$, Faltings,
+\emph{Endlichkeitssätze für abelsche Varietäten über Zahlkörpern},
+1983, Sätze~3 and~4 (also reproduced in J.~S.~Milne,
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf}{\emph{Abelian
+Varieties}}, IV, p.~159, Theorems~3 and~4), applies to this
+number field and abelian surface: its rational Tate module is semisimple and its commutant
+is exactly $M\otimes\mathbf Q_2$. Scalar extension preserves
+semisimplicity in characteristic zero, by the semisimple
+enveloping algebra and separability. Its commutant becomes the
+two scalar algebras. Hence the two planes are absolutely irreducible
+and inequivalent on every such finite extension.
+
+Pass temporarily to a finite extension of $D$ where the algebraic
+monodromy group is connected. Its unipotent radical acts trivially:
+on each irreducible plane it has nonzero fixed vectors by the
+unipotent triangularization theorem, and their space is stable
+under the whole group. The connected group is therefore reductive.
+Its derived Lie algebra projects onto $\mathfrak{sl}_2$ in each
+plane. A zero projection would factor the irreducible action
+through a torus, while a nonzero semisimple subalgebra of
+$\mathfrak{sl}_2$ is the whole algebra. A Lie subalgebra
+surjecting onto two simple factors is either their direct sum
+or the graph of an isomorphism, by taking the kernels of its
+two projections. In the graph case the two modules are equivalent
+on the connected derived group by uniqueness of the irreducible
+two-dimensional $\mathfrak{sl}_2$-module. They also have the same
+scalar action of the connected centre since the ratio of the
+two scalar characters has square one by their equal determinants.
+This contradicts inequivalence on that finite ground. The
+derived group is thus $H=\operatorname{SL}(U)\times
+\operatorname{SL}(W)$.
+
+The Galois group of $\mathcal P/\mathbf Q$ is metabelian by Kummer
+theory over the cyclotomic field. The twice derived group of the
+chosen finite ground's Galois group lies in $G_{\mathcal P}$;
+its Zariski closure contains $H$ by density of commutators
+of the original connected group and perfection of $H$.
+The multiplier is trivial on $G_{\mathcal P}$, so its subgroup
+fixing the two eigenplanes is contained in $H$. Since
+$D\not\subset\mathcal P$ the other coset is present, interchanging
+the two planes. The closure of $H_0$ is therefore $H\cup sH$
+for some actual interchange $s$. The linear span of $H$ is the
+eight-dimensional block-diagonal algebra: $(1,1)$ and $(1,-1)$
+separate its two summands, and the standard $\operatorname{SL}_2$
+matrices span the two-by-two algebra. Multiplication by $s$
+gives the entire off-diagonal space. Descent of matrix rank to
+$\mathbf Q_2$ now permits a basis $\mathcal B$ from $H_0$.
+If $D\subset\mathcal P$ only the block-diagonal span is available.
+
+The argument requires regular elements after several specified multiplications.
+For any symplectic matrix $Z$ over the algebraic closure, write it
+in blocks $A_1,B_1,C_1,D_1$ for this decomposition. Set
+$v=\det A_1$. The two-dimensional identity $X^tJX=(\det X)J$,
+applied to both the symplectic column and row equations, gives
+$\det A_1=\det D_1=v$ and $\det B_1=\det C_1=1-v$.
+For $P,Q\in\operatorname{SL}_2$, the characteristic polynomial
+of $\operatorname{diag}(P,Q)Z$ is $X^4-tX^3+cX^2-tX+1$,
+where
+\[
+ \begin{aligned}
+ t&=\operatorname{tr}(PA_1)+\operatorname{tr}(QD_1),\\
+ c&=2v+\operatorname{tr}(PA_1)\operatorname{tr}(QD_1)
+                       -\operatorname{tr}(PB_1QC_1).
+ \end{aligned}
+\]
+These follow from the trace and the two-by-two principal minors.
+Writing the reciprocal quartic in $X+X^{-1}$ shows it has a
+repeated root exactly on the union $c+2=2t$, $c+2=-2t$,
+$t^2=4(c-2)$. None holds identically. For the first two, averaging
+at $P,-P$ gives $2v+2=\pm2\operatorname{tr}(QD_1)$ identically.
+Averaging at $Q,-Q$ would give $v=-1$ and then
+$\operatorname{tr}(QD_1)=0$ for all $Q$, forcing $D_1=0$
+and $v=0$, a contradiction. If $A_1\ne0$ one can vary
+$P=P_0(1+u e_{12})$ or use $e_{21}$ so that its trace against
+$A_1$ is nonconstant: otherwise $A_1P_0$ is diagonal for every
+$P_0$, forcing $A_1=0$ by right upper and lower elementary
+operations. In this variation $t^2$ is quadratic and $c$ at
+most linear. If $D_1\ne0$, right multiplication of $Q_0$ by the two
+elementary unipotents detects the off-diagonal entries of
+$D_1 Q_0$. Vanishing for every $Q_0$ would make both a
+nonzero diagonal matrix and its two elementary translates
+diagonal, which is impossible. Thus one such variation of
+$Q$ gives a nonzero quadratic term in $t^2$ and none in $c$.
+If both diagonal blocks vanish then $t=0$, both other blocks
+are invertible and $\operatorname{tr}(PB_1QC_1)$ varies.
+Thus regular elements form a nonempty open for each prescribed
+right translate. The same assertion holds on $sH=Hs$, by using
+the right multiplier $sZ$.
+
+For each fixed triple $(z,z',b)$ apply these opens to all right
+multipliers $b_1,b_1b_2$ and to $zbz^{-1},z'b(z')^{-1}$.
+All these multipliers are symplectic, including the conjugates
+by similitudes. Each component retains a dense open, hence the
+actual elements in their union span the same full matrix algebra.
+Select sixteen of them as a left basis. Bound its nonzero
+determinant and the finitely many nonzero discriminant valuations
+by an integer. The same choice and bound work on a neighbourhood
+of $(z,z')$ by continuity. Compactness of $K^2$ and finiteness
+of $\mathcal B$ give finitely many choices. Their union is
+$\mathcal C$; increase $d$ to bound them all and the determinant
+of $\mathcal B$.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-rm-nonprimitive-rank}
+Use the based fixed-multiplier arithmetic presentation and all
+old frames of Proposition~\ref{prop:asmp-strict-relative-rank},
+in the polarized integral order with $d'=2^{a_0}$; for $a_0=0$
+use the standard symplectic lattice. At a fixed finite-extension
+integral parameter assume the determinant and discriminant bounds
+of Lemma~\ref{lem:asmp-rm-matrix-tables} for the actual tests.
+Specifically include all $ab,abb'$ and for every conjugate
+$gbg^{-1}$ a chosen left basis of sixteen $a$ giving its mixed
+tests. Each chosen left determinant and the right basis determinant
+have valuation at most $d$, as do all the tested discriminants.
+Require the Frobenii to agree with their based test words in
+a finite quotient recording the matrices, the multiplier and
+the values of every old adjoint dual one-cocycle through the
+specified precision. The tested words have multiplier one
+there. With $q$
+Taylor slots and $n$ relative coordinates put
+\[
+ m=2^d,\qquad r_0=2d',\qquad c=5d+3+3a_0,\qquad
+ f=d+2,\qquad C=c+f .
+\]
+Then at least $n-2q$ elementary divisor valuations of the actual
+divided relative derivative are at most $C$, using the two
+integral columns
+\[
+ D_1=\Phi-\Phi^*,\qquad D_2=\Phi^2-(\Phi^*)^2
+\]
+at each slot. It suffices to know the arithmetic data to
+$N\ge 2(C+4)$ in the integral order.
+\end{proposition}
+
+At each coefficient point the centralizer of the regular
+Frobenius gives a saturated pair of tame directions. The integral
+matrix-basis determinant bounds the strict dual Selmer classes
+and hence the defect of the derivative with those saturated
+columns. Restoring the actual tame columns costs only the
+controlled index of their inclusion.
+
+\begin{proof}
+Take at the parameter a genuine integral symplectic lift of each
+norm-one Frobenius matrix through $2^N$ using the smooth charts.
+The four roots are units $x,x^{-1},y,y^{-1}$, distinct by the
+discriminant bound. Write $p=x-x^{-1}$, $q'=y-y^{-1}$,
+$u=x+x^{-1}$, $v=y+y^{-1}$. On pairing the two skew-adjoint
+columns by trace and taking the determinant one obtains
+$4p^2(q')^2(u-v)^2$. Indeed the four entries of the first
+column in diagonal coordinates are $p,-p,q',-q'$, and in
+the second are $pu,-pu,q'v,-q'v$. The quartic discriminant
+is $p^2(q')^2(u-v)^4$, by the discriminants and squared
+resultant of the two reciprocal quadratics. The first determinant
+has valuation at most $d+2$: all factors are integral.
+The span of the columns has saturation $T$ of rank two in the
+Lie lattice $L_0$, a direct summand over the coefficient DVR.
+It commutes with the lifted Frobenius since commutation is linear
+and torsion free. Write $H$ for the two-by-two inclusion matrix
+of the given columns in a basis of $T$. The trace determinant
+of their pairing is $(\det H)^2$ times the integral trace
+determinant on that basis. Hence $v(\det H)\le (d+2)/2$.
+In particular $2^f T\subset\langle D_1,D_2\rangle$. This
+saturation is used at this coefficient point only.
+
+With the saturated tame conditions take the old dual classes
+$Z$ of the proof of Proposition~\ref{prop:asmp-strict-relative-rank}.
+Use $i$ for the map from the integral order to matrices in the
+given Tate basis, $\tau$ for the trace map on $L_0$,
+$\pi=r_0\tau^{-1}$ and $\Pi(X)=d'(X-X^*)$, as in
+Proposition~\ref{prop:asmp-strict-integral-order}; when $a_0=0$
+the same maps are twice the inverse trace form and $X-X^*$.
+The fixed Tate twists are understood. For an integral linear
+functional $\zeta$ and a Frobenius matrix there is the identity
+\[
+ \operatorname{tr}(i\pi(\zeta)\Phi)
+                =(r_0/2)\,\zeta(\Phi-\Phi^*).
+\]
+Over the fraction field this follows by skew-adjointness and
+the defining trace pairing. Both expressions are integral in
+the indicated free lattices, so the identity holds after every
+coefficient reduction. This avoids cancellation of two in a
+two-primary quotient. For a dual class annihilating the
+saturated tame conditions, local orthogonality kills the
+evaluation on $D_1$ since $D_1\in T$. In passing from this
+unramified calculation to the based test word, both the
+matrix and the value of a representing cocycle agree in the
+prescribed quotient. Thus all the tested traces of
+$\dot b=i(\pi Z(b))r(b)$ are zero. On norm-one words this dot
+satisfies the ordinary product derivation rule.
+
+The determinant bounds mean each chosen basis spans a module
+containing $mM_4$, by the adjugate identity in ordinary matrix
+coordinates. Use the same $\mathcal B$ for all the linear
+expressions of $mX$ in the trace calculation of
+Lemma~\ref{lem:asmp-strict-dual}. Its two displayed identities
+use precisely $ab$ and $abb'$ with all $a\in\mathcal C$.
+They give one matrix $W$ and $m^3\dot a=[W,a]$ for every such
+$a$. For a specified $b'=gbg^{-1}$, the $a$'s
+from its chosen left basis suffice. Testing $ab'$ yields
+$\operatorname{tr}(a(m^3\dot b'-[W,b']))=0$
+on this basis. Its span bound gives $m^4\dot b'=[mW,b']$.
+For $b'=b$ the same follows using $ab$. Applying $\Pi$ after
+right multiplication by $(b')^{-1}$ gives the identical
+corrected twisted cocycle and scalar-centralizer calculation
+of Proposition~\ref{prop:asmp-strict-integral-order}. It gives
+$r_0^3m^5[Z]=0$ and kills dual invariants by $r_0^2m$.
+The former is $2^c$.
+
+The saturated columns supply compatible genuine commuting
+lifts through $j+c$ for $j=c+1,c+2$: use the same $T$ and
+norm-one lift, and the norm and matrix congruences at precision
+$N$. At the finite Taylor place the actual Frobenius acts as
+that lift at these levels. Consequently the strict old framed
+Greenberg--Wiles computation and the two reduction exact
+sequences of Proposition~\ref{prop:asmp-strict-relative-rank}
+give the reduction image of order $|\mathcal O/2|^{2q}$ at both
+levels. Their Smith consequence gives $n-2q$ valuations at most
+$c$ for the derivative with saturation basis substituted only
+in these tame columns.
+
+Return to the genuine derivative. In that saturated matrix right
+multiply the two columns at each slot by its $H$, using the identity
+on all other columns. The resulting image contains $2^f$ times the
+old column image since each $H$ contains $2^f\mathcal O^2$ in
+its image. This bounds each ascending Smith valuation of the new
+matrix by the corresponding old one plus $f$. For example over
+a DVR with uniformizer $\varpi$, the number of Smith valuations
+(in uniformizer units) at most $k$ for a lattice image $I$
+equals the dimension of the image of $I\cap\varpi^k\mathcal O^l$
+in $\varpi^k\mathcal O^l/\varpi^{k+1}\mathcal O^l$.
+This is immediate in diagonal coordinates and monotone under
+inclusion. The scaled columns agree with the genuine divided
+derivative through $2^{C+2}$: at inertia equal to one only the
+two indicated input coordinates occur in its derivative, and
+the normalization is $(T-1)/2$. The accuracy fixes all Smith
+valuations at most $C$, including fractional ones for a ramified
+coefficient field. One may first take the full relator list
+with the finitely many genuine tame equations, use finitely
+many row representatives at the required precision, and compute
+this pointwise bound there. Subsequently discarding duplicate
+\emph{genuine} row types on the parameter line retains the
+same genuine row module at that precision. No assertion that
+the saturation basis varies analytically is needed.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-rm-gauss-chart}
+Let $A,D$ and the polarized order be as above. First fix the two finite tables
+and $d$. With $C$ as in Proposition~\ref{prop:asmp-rm-nonprimitive-rank} put
+\[
+ h=C+6,\qquad P=h+C+5,\qquad N\ge100(d+a_0+3).
+\]
+Increase $N$ at this stage for any fixed lattice, old model or frame loss.
+Assume the following arithmetic preparation at this accuracy.
+\begin{enumerate}
+\item Supply on the preparation ground the simultaneous based linear label
+$(X,X,1)$ for each table entry $X$ in the two order markings through $2^N$
+and the chosen finite radical quotient. Use the hypotheses of
+Propositions~\ref{prop:asmp-paired-path} and \ref{prop:asmp-paired-radical}:
+old and comparison places split relatively, or the indicated subgroup is
+chosen inside the radical image of the linear kernel at the prescribed
+final dyadic completions. Require a common totally real ground $F$ with
+solvable totally real normal closure $F^{\rm nor}$ satisfying
+$F^{\rm nor}\cap D=\mathbf Q$, and an actual
+automorphic donor with the specified old local data. Match the divided
+block of the integral order. Allow a single simultaneous change of integral
+basis separately at each endpoint.
+\item Both actual old points belong to the same smooth framed old polydisk
+of dimension $e_0$, whose matrix variation is divisible by $2^N$ in Gauss
+norm and converges on a slight enlargement. Retain the actual old frames,
+finite central data and root choices of that comparison.
+Explicitly, if $R_v(z)$ denotes its local matrix system, use
+paired integral symplectic frames $B_{v,i}$ carrying the based
+$r_i|_v$ to $R_v(z_i)$ at the actual ends $i=0,1$. In the
+paired propositions take as the prescribed old frame the
+reduction of $B_{v,0}^{-1}B_{v,1}$ in the order. Require its
+whole binary reduction for $a_0=0$, or both diagonal reductions
+for $a_0>0$, to be the identity. At a real place for $a_0=0$
+one may instead supply directly the conclusions of both paired
+propositions with the given endpoint frames and a polynomial
+binary path of frames in the centralizer of the common real
+involution. Only the binary frame condition at these real
+places is then relaxed.
+Use the based
+fixed-multiplier stabilized word presentations with bounded finite-image
+reduction and uniform convergence on a strict enlargement, as constructed
+in Proposition~\ref{prop:asmp-strict-integral-order}.
+\end{enumerate}
+There are finitely many moving Taylor slots, their number $q$ fixed after
+$F$, and a graph of selected genuine stabilized equations on a connected
+punctured disk with strict enlargement. It contains both arithmetic systems
+and has $2q$ free relative variables over the $e_0$ old parameters and the
+one interpolation variable. The limiting Taylor Frobenii have four distinct
+roots at both endpoints. At the donor completion each tame pair gives the
+actual commuting symplectic inertia germ. The assertion
+allows the Frobenius words in the presentation to involve
+the inertia variables of any of the slots, including their own.
+
+More precisely use the two columns of
+Proposition~\ref{prop:asmp-rm-nonprimitive-rank} as Cayley
+coordinates, with zero parameters at both marked ends.
+On the stabilized graph write $P_4(X)$ for the reciprocal
+characteristic polynomial of a Taylor Frobenius, and put
+$V=X+X^{-1}$ in its monic algebra. The four coefficients
+of the tame variation $T-1$ in $1,X,V,XV$ exist as strictly
+small analytic readings, zero at both ends, including at
+noncyclic interior fibres. On those fibres the asserted
+readings are given by the monic algebra, without a uniqueness
+claim for coefficients of the specialized matrix.
+
+If the dimension and finite-fibre
+hypotheses on the actual unmarked source on this same old cut in
+Corollary~\ref{cor:asmp-strict-image} (or its toric version) hold, the
+donor germ occupies this graph, and the remaining arithmetic equations
+vanish throughout it.
+\end{proposition}
+
+A finite quotient retains the actual polynomial representation
+and both marked endpoints to the precision of the Taylor
+equations. After adjoining the necessary kernel characters, based
+primes supply regular Frobenius matrices and the common minor
+solves the equations on one graph. Reciprocal monic algebras
+transport the inertia readings across the graph even when the
+specialized matrix no longer determines its polynomial uniquely.
+
+\begin{proof}
+The two paired propositions supply a genuine finite-image polynomial
+representation with fixed multiplier through $2^N$. Indeed
+$R_v(z_0)=R_v(z_1)$ at this precision, so $B_{v,0}^{-1}B_{v,1}$
+intertwines $r_1$ with $r_0$. For the resulting path of
+intertwiners $D_{v,u}$, the frame $B_{v,0}D_{v,u}$ takes the
+polynomial to $R_v(z_0)$ and has endpoints $B_{v,0},B_{v,1}$.
+Here at a transported embedding the two frames are transported
+with their respective endpoint actions and the same change of
+target basis. Their ratio then has exactly the transport law in
+Proposition~\ref{prop:asmp-paired-path}. The comparison primes
+are distinct and outside the old set. Normalize the first old
+frame at a finite place by conjugating the whole polynomial by
+that frame and multiplying every frame on the right by its
+inverse. This is one simultaneous conjugation at each end.
+On the closed unit old polydisk the matrix error is divisible by
+$2^N$ in Gauss norm and has norm at most $2^{1-N}$ after
+division by two. The bound on the unit polydisk is the one
+used below. As $N-1>P$, convergence on a slight enlargement
+retains the strict bound $2^{-P}$ there after shrinking the
+enlargement. Indeed the tails tend uniformly to zero on a
+smaller enlargement, and the finitely many remaining weighted
+coefficients vary continuously with the radii.
+The normal open subgroup
+in the radical quotient is contained in the radical image of the kernel of
+the original linear marking at each prescribed dyadic completion. Correct
+each comparison Frobenius by an element of that kernel with inverse radical
+image. Its based local frame identity throughout the interpolation makes
+the correcting word the identity polynomial through $2^N$. This uses the
+relative splitting or the final completion condition of
+Proposition~\ref{prop:asmp-paired-radical}. There are therefore actual
+words of $G_F\cap G_{\mathcal P}$ giving each prescribed $X$ at both
+endpoints. Their interior readings may have different based frames.
+Conjugation by an integral similitude preserves the ordinary matrix lattice
+with determinant a unit. Absorb the separate endpoint changes into $z,z'$
+when choosing mixed tests. The right basis at the original endpoint spans
+the full matrix algebra, proving absolute irreducibility over $F$. Over its
+normal closure use disjointness from $D$: the two irreducible inequivalent
+planes persist over the compositum with $D$ and an element interchanges them.
+
+Take a single finite quotient of the old $S$-ramified Galois group
+remembering the polynomial, multiplier and both endpoint matrices through
+$2^N$. Enlarge it by the maximal abelian quotient of exponent $2^N$ of
+its open kernel. Class field theory gives finiteness via the class group and
+the finite exponent quotients of the local unit groups at $S$; the new
+kernel is characteristic in the old kernel. On the first kernel each old
+adjoint dual cocycle restricts to an additive homomorphism through level
+$N$ at every coefficient specialization. Hence the same quotient works for
+all these coefficients, including both upper dual levels $j+c\le 2c+2$. This quotient is fixed before choosing the slots and the moving depth. Include every $ab,abb'$. For each representative
+$g$ of this quotient and each $b$ take the left subset determined by both
+endpoint conjugating matrices of $g$ and include its $agbg^{-1}$.
+All these actual words have trivial radical image. For each word choose
+based unramified Frobenii approaching it in the two endpoint systems, the
+common quotient and every finite radical quotient. At a stage all labels
+are the image of one actual word in the compositum of finite normal
+extensions. Chebotarev supplies infinitely many good primes in its
+conjugacy class, and a choice of prime above realizes the exact based
+representative. Avoid old and comparison primes and earlier stages. Repeat
+slots if needed for the relative presentation. Their number is now fixed.
+The norms tend to one $2$-adically and both endpoint matrices converge to
+regular symplectic matrices.
+
+Use the polynomial as centre and vary the generator and frame matrices in
+their based smooth order charts by twice the relative variables. At a slot
+use the varying Frobenius $\Phi$ and set
+\[
+ L=B_1(\Phi-\Phi^*)+B_2(\Phi^2-(\Phi^*)^2),\qquad
+ T=(1+L)(1-L)^{-1}.
+\]
+At each finite stage use the actual multiplier in the adjoint and the actual residue norm in the tame word relation.
+Keep the full tame power relation before stabilization. For
+$I=1+2Z$, successive squaring gives
+$I^{2^j}\equiv1\bmod 2^{j+1}$ by induction. Hence on every
+fixed finite precision the power by the residue norm eventually
+acts as the identity on these inertia matrices, as the norms
+tend to one. This gives the commuting equation in the limit
+and does not parametrize the full finite-stage inertia space. The order is stable under the adjoint, $\Phi^*=\nu\Phi^{-1}$ with scalar
+multiplier, and $L^*=-L$. Thus $T$ is symplectic and commutes with $\Phi$,
+the stabilized norm being one. Its divided variation $(T-1)/2=L(1-L)^{-1}$
+is integral with precisely the two stated linear columns. If a Frobenius
+word involves inertia, retain the inertia matrix temporarily as an independent
+variable at every slot. For simultaneous divided variations
+$Z_v=(T_v-1)/2$ write $\Psi_v(Z)=L_v(1-L_v)^{-1}$,
+using the word $\Phi_v(Z)$ in $L_v$. In the ring of
+integral series in the coordinates $B_{i,w}$ put
+$\mathfrak b=(B_{i,w})_{i,w}$. The entries of every $L_v$
+belong to $\mathfrak b$. If all input differences belong
+to $\mathfrak b^j$, substitution into the integral word
+functions preserves that congruence, so each difference of
+$L_v$ belongs to $\mathfrak b^{j+1}$. The identity
+\[
+ \Psi_v(Z)-\Psi_v(Z')=
+ (1-L_v(Z))^{-1}(L_v(Z)-L_v(Z'))(1-L_v(Z'))^{-1}
+\]
+preserves the latter congruence. Iterating simultaneously
+from zero therefore gives the unique solution with zero
+constant term. Its first-degree terms are those obtained by
+setting $Z=0$ in the Frobenius words. On a polydisc of
+$B$-radius $\rho<1$ the tail from degree $j$ has norm at
+most $\rho^j$, giving strict convergence. Equivalently one
+can perform the iteration in the smooth inertia charts,
+since the Cayley expressions are symplectic for every
+input and are the identity modulo the coordinate ideal.
+All other factors are integral group charts and word products. Dividing a
+word difference by two costs at most one power of two; its linear coefficient
+is integral since every relative matrix variation has a factor two. Thus a
+degree-$j$ term, $j\ge2$, has the required bound $2^{j-1}$. The constant
+and old variations have norm at most $2^{1-N}$ on the unit polydisks. Uniform convergence on a
+slight enlargement in the nonconstant residual case follows from the
+finite-image renorming in Proposition~\ref{prop:asmp-strict-integral-order}.
+
+Linearize the entire genuine list and retain one genuine row for each row
+type through $2^{C+2}$. There are finitely many: any derivative is a sum
+of the finitely many generator derivatives with left and right factors
+drawn from the finite polynomial group image; taking this sum modulo the
+specified exponent gives finitely many possibilities. The new columns are
+integral polynomials in existing Frobenius readings and adjoints. Reduction
+after any specialization thus preserves the full row module at this
+precision. The pointwise saturation argument can use the full equations
+before doing this, while the retained rows always use the original columns.
+Use a common stabilization for these rows, the words and the
+two endpoints. Indeed the subset of row types occurring at a
+stage is drawn from a finite set of subsets. After stabilizing
+it, take representatives at each stage and pass to the same
+coefficient limits as for the word presentations. Uniform
+bounds on a strict enlargement give convergence on a slightly
+smaller enlargement by truncating the tails. Thus each retained
+equation is a limit of actual equations vanishing at the marked
+points, with the prescribed derivative type.
+
+Write $r=n-2q$ and let $M_j$ be the largest Gauss norm of a $j$-minor of
+the retained matrix, $M_0=1$. Polynomial lifts of the finite list of test
+discriminants and ordinary basis determinants have endpoint absolute values
+at least $2^{-d}$, hence the same lower bound at every radius of the Gauss
+paths centred at zero and one. At a nonzero radius of rational logarithm
+scale to a unit disk over a finite extension. Each of these finitely many
+polynomials attains its norm at any point whose reduction avoids the zero
+set of its nonzero normalized reduction. The same holds for each nonzero
+minor of sizes $r,r-1$: the normalized convergent series has nonzero
+polynomial reduction. Choose one point over a finite residue extension
+outside the union of their zero sets and lift it integrally. At that point
+all required norms are attained and the actual tests satisfy
+Proposition~\ref{prop:asmp-rm-nonprimitive-rank}. The determinantal divisor
+formula gives for $r>0$
+\[
+ M_r\ge2^{-rC},\qquad M_{r-1}\le2^C M_r .
+\]
+Use the true endpoint at radius zero and continuity for irrational
+logarithms. If $r=0$ no minor is needed. These are the two-path hypotheses
+of Lemma~\ref{lem:asmp-common-minor}; pointwise ranks on the complementary
+residue disks are immaterial.
+
+The chosen precision gives $N-1\ge P$, $h\ge1+C+5$ and $P\ge h+C+5$.
+The divided true endpoint deviations have norm at most $2^{1-N}$, with
+both inertia coordinates zero. Proposition~\ref{prop:asmp-common-analytic-chart}
+therefore constructs the claimed connected smooth selected graph and its
+strict enlargement. At the donor the four distinct roots make the centralizer
+the four-dimensional polynomial algebra in $\Phi$, whose skew-adjoint part
+has basis $D_1,D_2$ by their Gram determinant. The characteristic-zero
+inverse Cayley expression $(T-1)(T+1)^{-1}$ near $T=1$ gives the true
+commuting symplectic inertia germ.
+
+To transport the effective readings, write the stabilized characteristic
+polynomial as $P_4(X)=X^4-tX^3+sX^2-tX+1$ and $V=X+X^{-1}$.
+The free monic algebra with relation $P_4=0$ has
+$X^{-1}=-X^3+tX^2-sX+t$ and $XV=X^2+1$. Thus $1,X,V,XV$ is a basis
+integral in both directions over the power basis. Compute $T-1$ in this
+algebra with $X^*=X^{-1}$. Its coefficients are strictly small since the
+$B$'s are strictly small and monic polynomial division preserves integrality;
+a slight enlargement preserves the strict margin by convergence. Its four
+coefficients in $1,X,V,XV$ give analytic functions throughout the graph,
+with the actual effective readings on cyclic fibres and zero for $T-1$ at
+both endpoints. This construction also applies at a noncyclic interior
+matrix. The true unpowered split-toric old reading on the full old chart
+is $1+b_v$, with endpoint values one under the marked split normalization
+by Proposition~\ref{prop:odd-rm-toric-hyperbolic}. Here the polynomial construction specifies the readings at a noncyclic matrix; it does not recover four coefficients uniquely from that matrix.
+
+The relative minor is invertible at the donor before any old quotient.
+Under the source hypotheses repeat the dimension argument of
+Corollary~\ref{cor:asmp-strict-image} for these selected genuine rows.
+The regular completed chart ring on the same old cut with the freely
+adjoined line variable and $2q$ relative variables maps onto the completed
+unmarked image. The finite-map bound and matching lower dimension force
+zero kernel in this local domain. Every remaining stabilized arithmetic
+equation thus vanishes in that completion and on the connected smooth graph
+by analytic continuation. Producing an actual automorphic endpoint further
+requires the stated positive-source and endpoint inputs.
+\end{proof}

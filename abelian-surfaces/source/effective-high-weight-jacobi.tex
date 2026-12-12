@@ -1,0 +1,249 @@
+\section{An effective Fourier basis in large even weight}
+\label{sec:asmp-high-weight-jacobi}
+
+Use coordinates \((e_1,e_2,f_1,f_2)\) with
+\(\langle e_i,f_j\rangle=\delta_{ij}\). For integral \(N\geq1\) put
+\[
+ \Lambda_N=\mathbf Z e_1+\mathbf Z e_2+\mathbf Z f_1+N\mathbf Z f_2,
+ \qquad K(N)=\operatorname{Stab}_{\operatorname{Sp}_4(\mathbf Q)}(\Lambda_N).
+\]
+Thus the group consists of the symplectic matrices in
+\[
+ \begin{pmatrix}
+ \mathbf Z&N\mathbf Z&\mathbf Z&\mathbf Z\\
+ \mathbf Z&\mathbf Z&\mathbf Z&N^{-1}\mathbf Z\\
+ \mathbf Z&N\mathbf Z&\mathbf Z&\mathbf Z\\
+ N\mathbf Z&N\mathbf Z&N\mathbf Z&\mathbf Z
+ \end{pmatrix}.
+\]
+These are the conventions in the introduction of H.~Aoki,
+T.~Ibukiyama and C.~Poor, \emph{Formal series of Jacobi forms},
+arXiv:2412.18746, hereafter AIP. The normalizing Fricke matrix is
+\[
+ F_N=N^{-1/2}\begin{pmatrix}0&1\\-N&0\end{pmatrix},
+ \qquad \mu_N=\operatorname{diag}(F_N^{-t},F_N).
+\]
+Here \(F_N^{-t}=(F_N^{-1})^t\), \(\det F_N=1\), and
+\(\mu_N^2=-I_4\). Thus \(\mu_N\) acts as an involution on scalar
+forms. Write \(S_k(K(N))^\epsilon\) for the eigenspace of sign
+\(\epsilon\in\{1,-1\}\).
+
+\begin{proposition}\label{prop:asmp-high-weight-jacobi}
+Given \(N\), an even integer \(k\geq18\), and \(\epsilon\),
+there is a terminating algorithm that computes the dimension of
+\(S_k(K(N))^\epsilon\), a basis of that space with rational Fourier
+coefficients, and every specified finite list of Fourier coefficients
+of its basis elements. Its output includes an integer \(D\) for
+which restriction of the Fourier--Jacobi expansion to \(m\leq D\)
+is an isomorphism onto the explicitly computed space
+\(U_D^\epsilon\) below. The two signs together give a basis for
+the entire cusp space.
+\end{proposition}
+
+Finite Fourier--Jacobi truncations satisfying the Fricke symmetry
+give computable rational upper bounds. Projected Poincar\'e
+series supply lower bounds, since explicit estimates for their
+tails certify linear independence at finitely many points. Once
+the dimensions agree, the compatible truncations recover a
+rational basis and its requested coefficients.
+
+\begin{proof}
+For \(I\geq1\) write \(J^{\rm cusp}_{k,I}\) for the space of
+Jacobi cusp forms for the full Jacobi group with trivial character.
+At a depth \(d\) define \(U_d^\epsilon\) as the space of tuples
+\(\phi_m\in J^{\rm cusp}_{k,Nm}\), \(1\leq m\leq d\), with
+\(\phi_0=0\), subject to
+\[
+ c(n,r;\phi_m)=\epsilon c(m,-r;\phi_n)
+ \qquad(1\leq m,n\leq d,\quad r^2<4Nmn).
+\]
+Here \(c(n,r;\phi)\) is the coefficient of
+\(e^{2\pi i(n\tau+rz)}\). AIP equation~(1) writes the right side
+with \(r\) and the factor \((-1)^k\). These expressions agree
+because \(c(n,-r;\phi)=(-1)^k c(n,r;\phi)\). For cusp forms the
+other proposed equations, including those involving \(m=0\) or
+\(n=0\), have zero on both sides. The matrix \(F_N\) carries
+\(t=\left(\begin{smallmatrix}n&r/2\\r/2&Nm\end{smallmatrix}\right)\)
+to \(F_NtF_N^t=\left(\begin{smallmatrix}m&-r/2\\-r/2&Nn\end{smallmatrix}\right)\).
+
+Each \(U_d^\epsilon\) is the kernel of a computable rational
+matrix. Indeed, by Eichler--Zagier, \emph{The theory of Jacobi
+forms}, Theorem~9.4 and the structure theorem for elliptic modular
+forms, the ring of weak Jacobi forms of even weight and integral
+index is
+\[
+ \mathbf C[E_4,E_6,\phi_{-2,1},\phi_{0,1}].
+\]
+For fixed \((k,I)\) use the monomials
+\(E_4^aE_6^b\phi_{-2,1}^c\phi_{0,1}^e\) with
+\(c+e=I\), \(4a+6b-2c=k\), and \(a,b,c,e\geq0\).
+These are a finite basis. Rational coefficients of the generators
+are computable to every finite order, for example by the theta
+function and eta product formulas for the two Jacobi generators
+in V.~Gritsenko and H.~Wang, \emph{Graded rings of integral Jacobi
+forms}, equations~(2.1)--(2.2), and the Eisenstein divisor sums.
+To impose the cusp condition it suffices to set
+\[
+ c(n,r)=0\qquad
+ (|r|\leq I,\quad 0\leq n\leq\lfloor I/4\rfloor,\quad r^2\geq4In).
+\]
+In fact the elliptic translation gives
+\(c(n,r)=c(n+\lambda r+I\lambda^2,r+2I\lambda)\).
+Reduce the second index to absolute value at most \(I\). A negative
+first index gives zero by weakness. For nonnegative first index and
+nonpositive discriminant the displayed inequalities then hold.
+This proves the assertion about \(U_d^\epsilon\), including exact
+coefficient computation for any tuple it contains.
+
+Put \(d_0=\max(1,\lceil Nk/6\rceil)\). For \(d\geq d_0\) the
+projection \(U_{d+1}^\epsilon\to U_d^\epsilon\) is injective.
+Indeed this is the restriction of the projection on all Jacobi
+forms proved injective by AIP, proof of Corollary~1.2 following
+Lemma~9.7, using their Proposition~4.5. Identify the successive
+spaces with a descending chain in \(U_{d_0}^\epsilon\).
+The complex dimensions \(u_d=\dim U_d^\epsilon\) eventually
+stabilize. Each vector in the stable image has compatible,
+unique preimages in every later truncation. Such a sequence
+satisfies every Fricke relation. By AIP, Theorem~9.6 (including
+its cusp assertion and Lemma~3.2), it is the Fourier--Jacobi
+expansion of an element of \(S_k(K(N))^\epsilon\). Conversely
+every element of that space yields such a compatible sequence.
+It follows that
+\begin{equation}\label{eq:asmp-high-upper}
+ u_d\geq h:=\dim_{\mathbf C} S_k(K(N))^\epsilon\quad(d\geq d_0),
+ \qquad u_d=h\quad\hbox{for all sufficiently large }d.
+\end{equation}
+The next construction gives a certificate that the value \(h\) has
+been reached.
+
+Let \(Z=X+iY\) be in the Siegel upper half space \(\mathbb H_2\).
+For \(\gamma=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\)
+write \(W_\gamma(Z)=AZ+B+i(CZ+D)\). For each monomial \(\nu\) in
+the four entries of a \(2\)-by-\(2\) matrix take
+\[
+ P_\nu(Z)=
+ \sum_{\gamma\in K(N)}
+ \nu\!\left((AZ+B-i(CZ+D))\,W_\gamma(Z)^{-1}\right)
+ \det\!\left(W_\gamma(Z)/(2i)\right)^{-k}.
+\]
+S.~\v Zunar, \emph{Construction and non-vanishing of a family of
+vector-valued Siegel Poincar\'e series}, arXiv:2405.02966,
+Theorem~1.1 (= Theorem~6.7), asserts that the series are holomorphic
+cusp forms and span \(S_k(K(N))\). Indeed the group is
+commensurable with \(\operatorname{Sp}_4(\mathbf Z)\): their
+intersection stabilizes a finite-index sublattice inside
+\(\mathbf Z^4\) on one side and a finite-index overlattice of
+\(\Lambda_N\) on the other, in either case with finite orbit.
+The scalar representation is \(\det^k\), with lowest component of
+the highest weight \(k>2\cdot 2\). Polynomials in that theorem may
+be replaced by monomials by linearity.
+
+The following bound controls the truncation error at any fixed \(Z\). Use the spectral
+norm \(\|\ \|_2\) and \(H(\gamma)=\max_{i,j}|\gamma_{ij}|\). Put
+\[
+ g_Z=\begin{pmatrix}Y^{1/2}&XY^{-1/2}\\0&Y^{-1/2}\end{pmatrix},
+ \qquad C_Z=\frac{2\|g_Z^{-1}\|_2}{\sqrt{\det Y}}.
+\]
+The matrix \(g_Z\) is real symplectic and \(g_Z(iI_2)=Z\).
+Writing \(V=\gamma Z\), the argument of \(\nu\) is
+\(L=(V-iI_2)(V+iI_2)^{-1}\). It has all entries of modulus at
+most one because
+\[
+ I_2-L^*L
+ =4(V+iI_2)^{-*}(\operatorname{Im}V)(V+iI_2)^{-1}>0 .
+\]
+Here \(M^{-*}=(M^*)^{-1}\). Hence the absolute value of every
+monomial in the sum is bounded by one.
+
+For any \(g=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)
+\in\operatorname{Sp}_4(\mathbf R)\) one has
+\[
+ \left|\det\!\left(W_g(iI_2)/(2i)\right)\right|\geq\tfrac12\|g\|_2 .
+\]
+To verify this, take
+\(U=2^{-1/2}\left(\begin{smallmatrix}I_2&iI_2\\I_2&-iI_2\end{smallmatrix}\right)\).
+The upper left block of \(UgU^*\) is
+\((A+D+i(C-B))/2=W_g(iI_2)/(2i)\).
+Write \(g=k_1\operatorname{diag}(e^{t_1},e^{t_2},e^{-t_1},e^{-t_2})k_2\)
+with \(t_1\geq t_2\geq0\) and \(k_j\) orthogonal symplectic.
+For completeness, \(g^tg\) is positive symmetric symplectic.
+The standard complex structure pairs its eigenspaces for
+\(\lambda\) and \(1/\lambda\) isometrically. Choose an orthonormal
+basis in the eigenspaces with \(\lambda>1\) and complete with an
+orthonormal unitary basis of the \(1\)-eigenspace and the complex
+structure partners. In the resulting orthogonal symplectic frame
+\((g^tg)^{1/2}\) has the indicated positive diagonal entries, while
+\(g(g^tg)^{-1/2}\) is orthogonal symplectic. This gives the
+decomposition. Since the \(k_j\) commute with the standard complex
+structure, \(Uk_jU^*\) is block diagonal unitary. The singular
+values of the upper left block of \(UgU^*\) are therefore
+\(\cosh t_1,\cosh t_2\). Their product is at least
+\(e^{t_1}/2=\|g\|_2/2\), as claimed.
+
+Direct block multiplication gives
+\(W_{\gamma g_Z}(iI_2)=W_\gamma(Z)Y^{-1/2}\). Consequently
+\[
+ \left|\det\!\left(W_\gamma(Z)/(2i)\right)\right|
+ \ \geq\ \frac{\sqrt{\det Y}}2\|\gamma g_Z\|_2
+ \ \geq\ H(\gamma)/C_Z .
+\]
+For \(R\geq1\), \(j\geq0\), the number of elements in the shell
+\(2^jR<H(\gamma)\leq2^{j+1}R\) is at most
+\((4N2^jR+1)^{16}\leq(5N2^jR)^{16}\), since every entry belongs
+to \(N^{-1}\mathbf Z\). Thus the tail discarded by truncation at
+\(H(\gamma)\leq R\) has absolute value at most
+\begin{equation}\label{eq:asmp-high-tail}
+ \frac{(5N)^{16} C_Z^{\,k}}{1-2^{16-k}} R^{16-k}.
+\end{equation}
+This geometric series converges for \(k>16\). At algebraic \(X,Y\)
+a rational upper bound for \(C_Z\) can be computed by replacing
+the spectral norm with the Frobenius norm. The finite inner sum
+is computable with algebraic arithmetic by enumeration of all
+entries in the box, followed by the symplectic and lattice
+conditions. Every denominator is invertible. For example,
+\(W_\gamma(Z)=(V+iI_2)(CZ+D)\) is a product of invertible
+matrices. Thus \eqref{eq:asmp-high-tail} yields certified
+approximations to arbitrary prescribed accuracy.
+
+The projected series
+\(P_\nu^\epsilon=(P_\nu+\epsilon\,P_\nu|_k\mu_N)/2\)
+span \(S_k(K(N))^\epsilon\). For \(\mu_N\), the scalar slash
+factor is \(\det(F_N)^{-k}=1\), and \(\mu_N Z\) is an algebraic
+point whenever \(Z\) is algebraic. The two tail bounds at \(Z\)
+and \(\mu_N Z\) thus also give certified approximations to
+\(P_\nu^\epsilon(Z)\). Enumerate all finite lists of monomials
+\(\nu_1,\ldots,\nu_r\) and all tuples \(Z_1,\ldots,Z_r\) of
+points with rational \(X_j,Y_j\), \(Y_j>0\). For each such pair
+of lists enclose the determinant
+\(\det(P_{\nu_i}^\epsilon(Z_j))_{i,j=1}^r\) using complex
+intervals of decreasing diameter. Whenever the interval excludes
+zero, register \(r\) as a lower bound. Start with the lower bound
+zero. These searches and the computations of \(u_d\) are performed
+in parallel, by giving successively longer finite runs to each of
+the first successively more enumerated searches. Thus a zero
+determinant never delays the remaining searches.
+
+If \(h>0\), some \(h\) of the projected monomials are linearly
+independent. Evaluations at rational \(X,Y\) span the dual of
+their linear span: a continuous function vanishing at every such
+point vanishes identically by density. There is therefore a list
+of \(h\) points with nonzero evaluation determinant. Its interval
+eventually excludes zero by \eqref{eq:asmp-high-tail} and continuity
+of the determinant. The largest registered lower bound eventually
+equals \(h\). By \eqref{eq:asmp-high-upper} the decreasing upper
+bound also eventually equals \(h\), including when \(h=0\).
+
+Stop at the first equality of the two bounds and let \(D\) be the
+depth of the recorded upper bound. Projection sends the true
+complex cusp space injectively to \(U_D^\epsilon\) and the
+dimensions coincide, so it is an isomorphism. Take a rational
+echelon basis of the latter space. For any \(d'\geq D\), projection
+\(U_{d'}^\epsilon\to U_D^\epsilon\) is also an isomorphism:
+it is injective, and its image contains the truncation of the
+entire cusp space. Solve these rational linear equations for the
+unique extension of each basis element. In particular, to recover
+\(c(n,r;\phi_m)\), take \(d'\geq\max(D,m)\) and expand the
+corresponding rational Jacobi form to order \(n\). This gives a
+single basis consistent across all requested cutoffs and proves the
+proposition.
+\end{proof}

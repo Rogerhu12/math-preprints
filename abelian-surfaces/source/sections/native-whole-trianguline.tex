@@ -1,0 +1,266 @@
+\subsection{Trianguline equations on the entire finite primary}
+\label{sec:asm-whole-trianguline}
+
+Support alone does not control period operators on a generalized
+eigenspace. For example, over $E[u]/u^2$ the matrix
+$u\operatorname{diag}(1,-1)$ has square zero, characteristic
+polynomial $X^2$ and zero reduction, but its image equals its
+kernel. The following argument keeps the equations on the
+original finite module before imposing a singular compact
+weight.
+
+\begin{proposition}\label{prop:asm-whole-trianguline}
+Use the full patch of Proposition~\ref{prop:asm-full-compact}.
+On an adapted Borel window about a locally algebraic point with
+algebraic compact character, let $M$ be the finite projective
+dual Jacquet module over the compact-weight and patch base.
+Take the finite commuting image in its endomorphisms of the
+base, the original presentation and all torus coordinates.
+After shrinking about the point its map to the product of
+the framed local representation and character spaces factors
+through the symplectic trianguline spaces at three, with the
+specified multiplier. Use the original representation and
+the normalized characters
+$\delta_i=(\delta^{\rm sum}\circ\iota_i)\epsilon_K^{1-i}$
+where $\iota_i$ are the four spin cocharacters of
+Proposition~\ref{prop:native-sorted-companions}. Each translated
+module uses its own characters. This is an assertion about the finite
+image itself, including its nilpotents. It remains valid on
+any quotient or stable subquotient on which these operators
+act, and after a change of the coefficient base.
+\end{proposition}
+
+At a deep algebraic weight the local crystalline matrices and
+ordered torus readings satisfy common polynomial identities on
+genuine cuspidal constituents. Uniform annihilators allow these
+identities to be tested on generalized eigenspaces. At distinct
+Frobenius roots the ordered cover is \'etale, so the resulting
+equations retain the full Artin primary after base change.
+
+\begin{proof}
+Take a connected sufficiently small compact-weight and patch
+polydisc as in Proposition~\ref{prop:native-flag-propagation}.
+Use a finite spectral summand on it. One can work with the
+whole cluster over a given point of the base, separating
+different points of the finite algebra when necessary.
+Indeed a separating linear combination of the finitely many
+coordinates has relatively prime characteristic factors at
+distinct points of the fiber. Lift the coprime factorization
+after shrinking, by the invertible differential of multiplication
+of monic coprime polynomials. Its idempotents split the finite
+projective module. This permits all the relevant local equations
+to be taken on fixed ambient affinoids. The only points tested
+below are sufficiently deep integral weights of the same compact
+torsion, each with the whole patch fiber. At a fixed weight
+use constant exponents $h_{i,\tau}$ in the normalization of
+Proposition~\ref{prop:native-deep-parameters}.
+In fact
+$\beta_i=\delta_i(\varpi_K)\prod_\tau
+ \tau(\varpi_K)^{h_{i,\tau}}$.
+A root shift multiplying $\delta_i$ by
+$\prod_\tau\tau^{m_{i,\tau}}$ replaces $h_{i,\tau}$
+by $h_{i,\tau}-m_{i,\tau}$ and leaves $\beta_i$ unchanged.
+For finitely many shifts increase the lower bound for the
+depth by the maximum change of any gap.
+
+\smallskip
+\noindent\emph{A uniform annihilator at a fixed weight.}
+Fix $v\mid3$, put $K=F_v$ and let $Q$ be the residue
+cardinality. At the true algebraic Iwahori levels write
+$\beta_i$ for the four commuting smooth torus readings in
+the spin normalization of that proposition. These are the
+Weil readings, after removing the algebraic powers and the
+fixed modulus. On the smooth Iwahori module these operators
+are invertible. Indeed the Iwahori comparison
+\cite[Propositions~2.4--2.5]{TypeA-CasselmanSpherical}
+identifies the normalized operators with torus translations
+on the compact-torus invariants of the smooth Jacquet module.
+Define the Laurent polynomial
+\[
+ D_v=\prod_{i\ne j}
+          (\beta_i-\beta_j)(\beta_i-Q\beta_j).
+\]
+Let $I_v$ define the framed linear crystalline quotient of
+this fixed Hodge type, and lift the coefficients $c_{v,j}$
+of its monic return Frobenius polynomial to the unrestricted
+ring with three inverted, as in
+Proposition~\ref{prop:native-deep-parameters}. Write $p_j$
+for the coefficient of $X^{4-j}$ in $\prod_i(X-\beta_i)$.
+On the entire rational capture at each Taylor level one has
+\begin{equation}
+             D_v^8 I_v=0,\qquad
+             D_v^8(p_j-c_{v,j})=0\quad (1\le j\le4).
+ \label{eq:asm-annihilator}
+\end{equation}
+Here the equations of $I_v$ are evaluated on the actual
+framed matrices in the common presentation.
+
+To verify these identities, use the cuspidal decomposition
+of Proposition~\ref{prop:native-regular-betti-sources}.
+On each automorphic summand the good algebra acts by its
+character. The Galois representation there, before formal
+changes of frame, is its genuine spin representation by
+Lemma~\ref{lem:captured-good-hecke-realization}. Take an
+irreducible local factor with Iwahori invariants. By
+\cite[Propositions~2.1 and 2.6]{TypeA-CasselmanSpherical}
+it embeds into an unramified principal series whose Iwahori
+space has dimension eight. The group here is split, the
+Borel is the chosen one up to conjugacy and the coefficient
+field has characteristic zero. The normalized Jacquet
+semisimplification of this induction has the eight Weyl
+readings by \cite[Propositions~2.4.3--2.4.4]{BCGP21}.
+Thus every reading on the submodule has the same unordered
+spin list. At an excluded ratio the sole eigenvalue of
+$D_v$ is zero, so its eighth power kills this local space.
+It acts only on that factor, independently of every other
+place and every multiplicity.
+
+Otherwise the two inducing characters and their product
+and quotient avoid the two absolute-value powers of exponent
+$\pm1$: their values are quotients of the four spin entries
+by the explicit list in \cite[Proposition~2.4.6(2)]{BCGP21}.
+They are unramified. Parts (1) and (3) of that proposition
+therefore give the irreducible spherical induction with
+zero monodromy. The four entries are distinct and all Weyl
+readings are different. The commuting translations are
+semisimple there, since a separating linear combination
+has eight simple eigenvalues. Their symmetric polynomial
+is the actual normalized spin polynomial by the same list.
+The regular cuspidal system satisfies the irreducibility,
+weight, parity and center hypotheses checked in
+Theorem~\ref{thm:asm-prepared-patch}. Its full local
+compatibility at $v$ identifies this polynomial with
+crystalline Frobenius and kills $I_v$. Indeed the de Rham
+representation has trivial Weil inertia and zero monodromy,
+so its potentially semistable period module descends to
+the crystalline module over $K$: with monodromy zero,
+inertia acts trivially on the period basis and the remaining
+unramified semilinear descent preserves dimension.
+This proves \eqref{eq:asm-annihilator} on all summands.
+Conjugating by the formal frame matrices preserves the
+crystalline ideal and its characteristic coefficients.
+Equivalently, specialize the frame parameters arbitrarily
+in their open ball and test each entry there. The identities
+hold with the frame parameters still free.
+
+Each identity can be transported integrally at this fixed
+weight. Clear the Laurent denominators in the translation
+variables first by a common positive monomial. Such a
+monomial exists since each cocharacter is a difference of
+two dominant cocharacters, by adding a sufficiently large
+multiple of a strictly dominant one. The fixed central
+translations are units up to fixed scalars. Clear the
+remaining fixed scalar denominators of the normalized
+translations and the chosen $c_{v,j}$ by a power of three.
+For generators of $I_v$ there are only finitely many such
+relations. The resulting expressions involve the integral
+positive correspondences and the presentation, with no
+denominator depending on the Taylor set. A rational zero
+operator is now zero on the torsion-free lattice. The
+relative capture and the finite-precision comparison of
+Proposition~\ref{prop:asm-full-compact} send these identities
+to the entire patched Iwahori capture. Invert three and
+the translation monomial on the nonzero finite-slope part.
+
+\smallskip
+\noindent\emph{Generalized eigenvectors on the grid.}
+Specialize the patch parameters at any field point of this
+fiber and extend the field to split the finite image. The
+compact torus character is exact, since it is part of the
+coefficient base. The positive operators can still have
+generalized eigenvectors. The singular-vector argument of
+Proposition~\ref{prop:native-deep-parameters} applies to the
+entire simultaneous primary in the function model. Indeed
+a singular-vector map intertwines the controlling sum with
+its scalar translate. It takes the kernel of any power of
+$U_t-a$ into that of the same power for the shifted eigenvalue.
+At the selected depth the latter eigenvalue has negative
+valuation. A unit-ball-preserving operator minus that scalar
+is invertible by the geometric series on the Banach space.
+Thus the whole primary factors through the algebraic
+highest-weight module. The projection of its smooth
+multiplicities to unipotent coinvariants is injective there:
+a vector in the kernel would be killed by a sufficiently
+large power of the controlling sum by the averaging argument
+of that proposition. That sum is invertible on the primary.
+The smooth multiplicities are admissible by compact freeness
+at the fixed patch character. The Iwahori comparison just
+used therefore transports \eqref{eq:asm-annihilator} to this
+whole space, including its commuting presentation. Changing
+the averaging subgroup uses the two finite averages in
+Proposition~\ref{prop:native-sorted-companions}. Taking the
+finite-dimensional transpose gives the same identities on
+the dual primary.
+
+On the bounded window all fixed-weight eigenvalues at this
+depth satisfy the strict gap inequalities of
+Proposition~\ref{prop:native-deep-parameters}. In particular
+$D_v$ is invertible on the primary, even when its scalar
+reduction is accompanied by a nilpotent. Hence $I_v$ and
+$p_j-c_{v,j}$ vanish on the entire primary.
+
+\smallskip
+\noindent\emph{The reduced space used to test the Artin point.}
+Write $B$ for the local finite image acting faithfully on
+this primary over the field just chosen. The preceding
+calculation gives a $B$-point of the crystalline space and
+four ordered roots there. The fixed-similitude condition
+on the linear crystalline space cuts out a smooth germ
+at the point. Here is a direct check. The linear framed
+crystalline space is smooth in characteristic zero by
+\cite[Theorem~3.3.8]{TypeA-KisinPST}. The involution
+\[
+           R\longmapsto
+      \varepsilon^{-1} J_0^{-1}R^{-t}J_0
+\]
+preserves the Hodge type since its labels are complementary,
+and preserves crystallinity by duality and twisting. It
+acts on the germ since the given reduction is paired, with
+$J_0$ its alternating matrix. Its fixed equations are exactly
+the pairing equations over every Artin algebra. At the
+fixed closed point choose a cotangent eigenbasis and lift
+each basis vector to the corresponding sign eigenspace by
+the averaging projectors $(1\pm\iota)/2$. These parameters
+generate the complete regular ring as a power series ring.
+The fixed subscheme is obtained by killing the negative
+parameters, proving smoothness.
+
+On this germ the ordered-root cover is \'etale at the
+selected roots. Indeed the Jacobian of the elementary
+symmetric functions is a Vandermonde determinant up to
+sign. Paired orderings form an open and closed part there,
+since paired partners are unique and persist under lifting
+simple roots. On the cover take the open subset on which
+the first $j$ eigenlines have the first $j$ filtration
+jumps at every embedding, for $1\le j\le3$. These are
+open maximal-rank conditions for the projection onto the
+quotients by the Hodge filtration. They hold at the closed
+point by the weak-admissibility computation in
+Proposition~\ref{prop:native-deep-parameters}. Retain also
+the nonresonance conditions used there. At every field
+point of this reduced open space, the eigenflag with its
+induced filtrations supplies a saturated paired triangulation
+by the crystalline construction in that proposition.
+The ordered parameter is
+$\operatorname{Alg}(-h_i)\operatorname{unr}(\beta_i)$.
+Consequently the map of this open space to representation
+and character coordinates kills the trianguline ideal:
+on a reduced affinoid a function vanishing at every closed
+point is zero. The given $B$-point factors through the
+same open space because its closed point does. Its ordered
+characters are exactly that formula over $B$, by the exact
+compact character and the definition of the four uniformizer
+readings. Thus the ideal vanishes on the full Artin primary.
+
+At each test weight these arguments apply at every patch
+character and to every primary. The finite projective
+module on the weight-and-patch base admits local matrix
+coordinates. Equivalently embed it as a direct summand of
+a finite free module on the polydisc. Each entry of the
+action of each local trianguline equation vanishes on
+the entire deep grid times the patch polydisc. Analytic
+density on this base, proved in
+Proposition~\ref{prop:native-flag-propagation}, gives zero
+for the entry itself. This proves the assertion about the
+finite image and its asserted stability under base change.
+\end{proof}

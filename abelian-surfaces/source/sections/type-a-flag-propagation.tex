@@ -1,0 +1,186 @@
+\begin{proposition}[Propagation along the Barsotti--Tate flag spaces]\label{prop:native-flag-propagation}
+Take the actual compact-projective Jacquet system and its local presentation
+as in Proposition~\ref{prop:native-deep-parameters}. Let its framed presentation
+parameters be the original local representation factors, old factors and $g$ formal
+patch variables. Assume its parameter action factors through that presentation, the
+structural weight-and-patch map factors through the resulting ambient together with
+the compact and unramified torus coordinates, and
+\[
+       \begin{gathered}g=2q_{\rm TW}-4d+s-1,\qquad d=[F:\mathbf Q],\\
+       \quad D=\dim(\text{patch/compact-weight base})
+          =11s-1+2q_{\rm TW}+2d.\end{gathered}
+\]
+At every place $v\mid3$ take the trivial framed residual
+representation and the crystalline type of
+Theorem~\ref{thm:native-symplectic-diagonal}. For each specified
+product of its geometric components, old components and a patch
+ball, choose a nonresonant paired diagonal as in
+Proposition~\ref{prop:asm-root-seeds} at each $v\mid3$.
+Require a smooth old point of dimension ten in each old factor.
+Assume that above this diagonal tuple, with the chosen old
+points and one patch point, every combination of the eight
+sorted orderings at each place occurs in the original Jacquet
+support.
+
+Then over that entire base product every sorted ordered list
+of roots is in original Jacquet support. In particular the
+conclusion holds at collisions for every stable self-dual
+flag. At any such flag there is a pointed analytic disc in
+support whose punctured part has opposite flags and simple
+nonresonant eigenvalues at all places over three. The old
+points and the patch parameters can be held at their values
+at the chosen flag throughout this disc.
+\end{proposition}
+
+The closed Jacquet support pulls back to the ordered flag space.
+Deep regular weights put its branches in the symplectic
+trianguline closure, where equality of dimensions gives a full
+neighborhood at each supported diagonal. Pushing the defining
+ideal along the finite ordered-root map spreads vanishing to the
+other fibres without assuming that the cover is connected.
+
+\begin{proof}
+Consider closedness in the entire ambient; a single chosen Fredholm window need
+not cover the flag component. On a weight and patch affinoid choose a strictly
+positive $t$. At an ambient torus point the coordinate for $t$ is nonzero. After
+shrinking around its value, the Fredholm determinant either has no zero there or
+splits off a finite factor containing all roots near that value. In the former case
+the support is empty nearby. In the latter,
+Proposition~\ref{prop:native-bt-root-projective}, or directly \cite[Appendix,
+Proposition~5.3 and Lemma~3.10]{TypeA-BHS-Eigen} on the Borel modules before
+imposing a weight, gives a finite projective head $M$ over the weight-and-patch base
+$A$. The commuting bounded local presentation, torus and Hecke coordinates act on
+$M$. Their image $B\subset\operatorname{End}_A(M)$ is finite over $A$, as $A$ is
+Noetherian. Locally over the ambient it defines a finite support algebra: the
+natural map $A$ into it factors through the ambient by the hypotheses, and the
+endomorphism values of the finitely many framed, old, patch and torus coordinates
+generate the ambient image. A further fine good-Hecke image, if retained, is finite
+over this image and has the same projected support by lying-over. On these
+neighborhoods ordinary joint support is the analytic vanishing set of the
+annihilator of $M$. All smaller finite factors are selected by their canonical
+commuting idempotents, hence the supports agree on overlap. This gives a closed
+analytic support in the whole original ambient, and its pullback to any ordered flag
+space is closed analytic as well.
+
+At a supported ordered diagonal one can use a connected regular weight and patch
+affinoid with this finite head. Its image algebra acts faithfully on a finite
+projective $A$-module. Every minimal prime of the image contracts to zero in the
+domain $A$: a minimal prime is an associated prime of $B$, and any nonzero element
+of $A$ is a nonzerodivisor on $\operatorname{End}_A(M)$ and hence on $B$.
+Integrality shows each reduced branch is finite surjective onto the base, with
+dimension $D$. This also holds on geometric scalar extension and on completion at a
+selected point: the base local ring there is regular of dimension $D$, the finite
+algebra remains faithful inside a finite free matrix algebra by completion, and its
+factors are torsion-free as base modules. In particular no branch supported over a
+proper analytic subset of the weight-and-patch base contributes to this dimension
+argument.
+
+Each such reduced branch belongs to the product symplectic trianguline closure.
+Indeed independent dominant integer weights of arbitrarily large labelled gaps are
+Zariski dense in a weight polydisc about the given algebraic compact character, even
+if it is singular. To check this take a sufficiently large integral congruence in
+the allowed character lattice retaining all torsion labels, vary by its independent
+multiples in the dominant chamber, and apply the rigid one-variable identity theorem
+successively to each coordinate: holding the preceding choices fixed, take the next
+gap to infinity in its congruence class and tending $3$-adically to any prescribed
+integral value there. Equivalently choose coordinates in the dominant cone generated
+by independent multiples of the fundamental weights; in those coordinates one
+obtains a product of infinite one-variable sets. The weight characters obtained from
+the labelled algebraic coordinates have invertible differential after scalar
+extension, by splitting $F_v\otimes E$ into the embeddings; a finite-index parity
+lattice is handled by taking a further multiple. The patch variables are independent
+and can take the whole base fiber at each of these weights. A proper analytic subset
+of a finite integral branch has finite image of smaller dimension, since the finite
+map preserves dimensions. Therefore the points over the dense grid accumulate
+Zariski on every branch, retaining the full patch-coordinate freedom. By
+Proposition~\ref{prop:native-deep-parameters} their local parameters all lie in the
+actual saturated symplectic trianguline locus. Its defining ideal thus vanishes on
+each reduced branch.
+
+At each of the chosen ordered diagonals the product refined ambient has dimension
+\[
+ \sum_{v\mid3}(10+6[F_v:\mathbf Q_3])
+       +10(s-\#\{v\mid3\})+g
+       =10s+6d+g=D.
+\]
+The completed local ring here is the completed tensor product of
+the individual completed local rings over a finite coefficient
+field making all the points rational. In fact the equations of a
+product chart are those of its separate factors in disjoint
+sets of local variables. Reducing modulo a power of the maximal
+ideal of each factor gives the tensor of the finite jets, and
+these quotients are cofinal with the total jets.
+Proposition~\ref{prop:asm-root-seeds} applies to the fixed
+multiplier trianguline germs, and the smooth old germs and
+the patch ball give power series rings. Thus the completed
+product is a domain of the displayed dimension by
+Lemma~\ref{lem:asm-products-arc}. A nonzero ideal in this finite-dimensional
+Noetherian local domain lowers its dimension. The supported branch has dimension $D$
+and factors through the refined ambient as just proved. Its image ideal in this
+domain must therefore be zero. This only requires that the image in the refined
+ambient be closed, with $D$-dimensional branch, as established by the finite-image
+construction. Coherence and faithful flatness of analytic completion now give an
+entire actual supported neighborhood of the ordered diagonal in the refined ambient.
+
+Let $X$ be the reduced unflagged base product in the assertion,
+and $\pi:Z\to X$ the product over $X$ of the ordered-root
+spaces of Proposition~\ref{prop:asm-root-seeds}. Work over a
+finite extension over which the geometric components and the
+chosen tuple are defined. Such a field for each old component
+exists by \cite[Theorem~7.16(ii),(iv),(v)]{ASMDucrosRoots},
+applied to the old analytic space and the normalization of
+the relevant component. The chosen crystalline and old
+components are geometrically irreducible, and the patch ball
+is geometrically irreducible by its exhaustion by nested
+polydiscs. Hence $X$ is irreducible by successive applications
+of \cite[Corollary~8.4]{ASMDucrosRoots}, with both factors
+nonempty at every step. For the rigid spaces used here the
+same analytic closed sets are obtained on passing to the
+associated Berkovich spaces. Indeed on each affinoid they are
+defined by the same ideals up to radical, and the restrictions
+agree on an affinoid covering of each overlap.
+
+Pull the coherent ideal of Jacquet support back via the
+sorted character map and take its image $\mathcal J$ in
+$\mathcal O_Z$. The map $\pi$ is finite free of degree
+$8^{\#\{v\mid3\}}$ even over repeated roots. Above the chosen
+unflagged tuple it is \'etale, and the base is smooth there.
+At every point of this fibre, a neighborhood in $Z$ is
+therefore reduced. Its sorted image lies pointwise in the
+refined ambient by Proposition~\ref{prop:asm-root-seeds}.
+Shrinking around that point, the supported neighborhood in
+the refined ambient proved above makes every section of
+$\mathcal J$ vanish at every closed point there. It vanishes
+as a function by reducedness. Thus $\pi_*\mathcal J$ vanishes
+near the unflagged tuple. To see this directly, the completion
+of the finite module at that tuple is the product of the
+completions at the finitely many points over it, by the
+Chinese remainder theorem at each finite order. Each factor
+is zero, so the finite module has zero stalk by Nakayama's
+lemma.
+
+Consider the coherent ideal on $X$ obtained as the image of
+\[
+   \pi_*\mathcal J\otimes_{\mathcal O_X}
+       (\pi_*\mathcal O_Z)^\vee\longrightarrow\mathcal O_X .
+\]
+Its zero locus contains this nonempty neighborhood. A proper
+closed analytic subset of the irreducible space $X$ has empty
+interior by \cite[Lemma~4.24]{ASMDucrosRoots} applied to its
+nonempty Zariski open complement. The ideal is therefore zero
+since $X$ is reduced. Testing against the dual basis of the
+finite free algebra gives $\pi_*\mathcal J=0$ and hence
+$\mathcal J=0$. This proves the support assertion even on the
+ordered-root algebra over points where it ramifies. No
+connectedness of the ordered cover was used.
+
+Finally, for a given system of stable flags use the discs of
+Proposition~\ref{cs:membership} simultaneously, restricting to
+a common smaller parameter disc and keeping the other factors
+constant. The crystalline component cannot change along a
+connected disc because distinct crystalline components are
+disjoint and open. The analytic eigenvalues on the flags give
+the maps to the ordered-root algebras. Their sorted images
+are in support by the preceding argument and the required
+openness conditions hold off the origin by construction.
+\end{proof}

@@ -1,0 +1,637 @@
+\section{Changing the local auxiliary surface at three}
+\label{nd3:section}
+
+The surface for which the two-adic argument needs a
+characteristic-zero automorphic point is auxiliary.
+At the old places of residue characteristic three
+one can prescribe its two-power torsion to the required
+finite precision even if its Newton polygon differs from
+that of the original surface. Two features of the
+construction matter. The local field at three can be
+chosen after the precision is fixed. At a good old
+place the unramified equations have a particularly
+simple parameter space even when both Frobenius
+polynomials have multiple roots.
+
+\begin{lemma}\label{nd3:local}
+Let $K/\mathbf Q_p$ be finite, $p=2$ or $3$, with residue
+field $k$ of order $q=p^f$. Let $B_0/K$ be an abelian
+surface with good reduction. On $T_\ell B_0$ for
+$\ell\ne p$ the polynomial of arithmetic Frobenius is
+integral, independent of $\ell$, and has roots of complex
+absolute value $\sqrt q$. It equals the polynomial of
+$\varphi^f$ on the crystalline module of $H^1$ at $p$.
+
+Write $\Phi_0$ for the arithmetic Frobenius matrix at five and put
+\[
+ h=v_5\det(\operatorname{Ad}(\Phi_0)-q\mid M_4(\mathbf Q_5)).
+\]
+This is a finite nonnegative integer. Suppose $B/K$ is any
+abelian surface and $B[5^m]\simeq B_0[5^m]$ as $G_K$-modules,
+where
+\[
+ m>h,\qquad 5^m>2\max_{0\le i\le4}\binom4i q^i.
+\]
+Then $B$ has good reduction and the same crystalline return
+polynomial over $K$ as $B_0$.
+\end{lemma}
+
+The precision in the first inequality controls inertia.
+The second inequality distinguishes integral polynomials after
+good reduction has been established. Both bounds use only the
+original local object.
+
+\begin{proof}
+Let $D/k$ be the special fibre of the abelian scheme for $B_0$.
+For $\ell\ne p$, reduction identifies the two geometric
+$\ell^n$-torsion groups equivariantly for all $n$. Indeed
+multiplication by $\ell^n$ has invertible differential and is
+proper with finite fibres, so its kernel is finite \'etale.
+Over the strict henselization its sections lift the distinct
+special points uniquely. Arithmetic Frobenius on the points is
+the $q$-power endomorphism of $D$. By
+\cite[Theorem~15.1(a)]{MilneAV} over $\bar k$ at this
+invertible prime, its pullback on $H^1$ is the transpose of
+its action on the Tate module. Equivalently this is the
+cohomological action of geometric Frobenius.
+
+The variety $D$ is smooth, projective and absolutely irreducible:
+it is an abelian variety, and the irreducible components of its
+smooth geometric fibre are disjoint and that fibre is connected.
+Apply \cite[D1 and Theorem~1]{ndKatzMessing} in degree one to
+$D/\mathbf F_q$ for rational crystalline and $\ell$-adic
+cohomology. This gives integrality, the asserted absolute
+values and equality of the two polynomials, reversing
+$\det(1-TF)$ to $\det(X-F)$ in both theories. On rational
+crystalline cohomology the $q$-power operator is the $f$-fold
+iterate of the semilinear $p$-power operator. The abelian
+scheme is a smooth proper model over $\mathcal O_K$, so
+\cite[Theorem~11.4]{ndGilles} identifies this cohomology with
+the crystalline module of $H^1_{\rm et}(B_{0,\bar K},\mathbf Q_p)$
+by taking $G_K$-invariants in the comparison over
+$B_{\rm cris}$. The isomorphism respects Frobenius and,
+over $K$, the de Rham filtration. The latter has degrees
+$0,0,1,1$: in degree one the de Rham complex gives only
+degrees zero and one, and the perfect polarization pairing
+to $\mathbf Q_p(-1)$ identifies each graded piece with the
+dual of the complementary piece. The total dimension is four
+by the same Tate module calculation over $\bar K$.
+
+Choose five-adic bases lifting the given torsion identification,
+and let $\Phi$ denote the action on $T_5B$ of a fixed arithmetic
+Frobenius lift. Thus $\Phi\equiv\Phi_0\bmod 5^m$ and every
+inertia matrix is congruent to $1$ modulo $5^m$. The eigenvalues
+of $\operatorname{Ad}(\Phi_0)$ are ratios of the four roots,
+even for repeated roots, by triangularization. Their complex
+absolute values are one. Hence the integral determinant defining
+$h$ is nonzero, and congruence modulo $5^m$ gives
+\[
+ v_5\det(\operatorname{Ad}(\Phi)-q)=h.
+\]
+
+For every inertia matrix $T$ one has $\Phi T\Phi^{-1}=T^q$.
+Indeed, in any finite torsion field $K(B[5^n])$ the inertia
+image is a five-group by the successive matrix congruence
+quotients. For a uniformizer $\pi$ of that field, the character
+$\sigma\mapsto\overline{\sigma(\pi)/\pi}$ on inertia is
+independent of $\pi$, since inertia fixes unit residues.
+Its kernel is a $p$-group: at each depth $r\ge1$ where
+$\sigma(\pi)/\pi\equiv1\bmod\pi^r$, the coefficient of
+$\pi^r$ in this ratio minus one is additive under composition,
+with kernel the next depth. The filtration terminates since
+inertia fixes the unique lifts of nonzero residue classes to
+roots of unity of order prime to $p$, and these lifts together
+with $\pi$ give convergent expansions of all integers.
+The character is therefore injective here. Conjugation by the
+lift acts on its values by the $q$-power map. Passing to the
+limit gives the relation.
+
+If $X=T-1\ne0$, let $s\ge m$ be the least valuation of its
+entries. Then
+\[
+ (\operatorname{Ad}(\Phi)-q)X
+     =\sum_{i=2}^{q}\binom qi X^i\in 5^{2s}M_4(\mathbf Z_5).
+\]
+Multiplication by the integral adjugate gives $h+s\ge2s$,
+contrary to $s>h$. Thus $T_5B$ is unramified. The field $k$
+is perfect and $5\ne p$, so \cite[Theorem~1(c)]{ndSerreTate}
+gives good reduction over $K$. The first assertion now applies
+to $B$ as well. Both monic polynomials have integral coefficient
+of index $i$ bounded in absolute value by $\binom4i q^{i/2}$,
+by expanding the elementary symmetric function. They agree
+modulo $5^m$, hence are equal by the second bound.
+\end{proof}
+
+\begin{lemma}\label{nd3:model}
+There are a smooth genus-two curve $C/\mathbf Q_3$
+and a surface $P/\mathbf Q_3$ of polarization type
+$(1,2)$ such that $J(C)$ and $P$ have good reduction
+with a unit crystalline return root. Both assertions
+persist under any finite local extension.
+\end{lemma}
+
+The two models are chosen so that an elliptic factor with ordinary
+reduction can be detected directly. Its unit eigenvalue persists
+under residue field extension. This supplies the one bounded reading
+required in the construction for either polarization type.
+
+\begin{proof}
+Take the smooth completions of
+\[
+ C:\ y^2=x^6+x^4+1,\qquad E:\ y^2=t^3+t^2+1 .
+\]
+Modulo three the derivatives of the two polynomials
+are $x^3$ and $-t$. Neither has a common zero with its
+polynomial. At infinity the first double cover has
+equation $v^2=1+u^2+u^6$ in $u=1/x$, $v=y/x^3$;
+the second is a smooth Weierstrass curve at infinity.
+The smooth double cover in the first case has six
+simple branch points in each geometric fiber, so it
+has genus two. These smooth proper models with geometrically connected
+fibers give good reduction of the Jacobians by
+\cite[Chapter~III, Theorem~8.1 and p.~111]{ndMilne}. The base is the
+spectrum of the discrete valuation ring $\mathbf Z_3$,
+and the points at infinity give sections. The map $t=x^2$,
+with $y$ unchanged, gives a degree-two morphism
+$C\to E$: the extension has degree at most two
+and the involution $x\mapsto-x$ is nontrivial.
+The pullback on degree-zero divisor classes followed
+by pushforward is multiplication by two, since a
+point pulls back with total degree two. Thus $H^1(E)$
+is a direct summand of $H^1(J(C))$ with rational
+three-adic coefficients, by functoriality and the
+Tate module description used in
+Theorem~\ref{ocs:donor}. Take $P=E\times E$ with
+the product of the principal polarization and its
+double. The two elementary divisors are $1,2$.
+
+The numbers of affine points of $E$ at $t=0,1,-1$
+over $\mathbf F_3$ are $2,1,2$. Including infinity
+gives six points. In particular there is a geometric
+point of order three in the special fiber. Its
+three-divisible group has a nontrivial \'etale
+quotient, necessarily of height one since the
+group has height two and dimension one. The
+connected--\'etale sequence over the local integers
+\cite[\S2.2, (4)]{Tate67} thus gives an unramified
+line in $H^1(E)$ by dualizing the Tate module of
+the quotient. Its return scalar is a unit by
+\cite[Example~6.2.6(3)]{ASMKPX14}. The same line
+after restriction is unramified, and its return
+scalar is raised to the residue degree. The two
+direct summands just constructed give the claim.
+\end{proof}
+
+\begin{example}\label{nd3:slopes}
+The models of Lemma~\ref{nd3:model} have different numbers of unit
+roots. This matters when applying Corollary~\ref{cr3:unit}, which
+requires only one such root in the good case.
+
+There is a second degree-two quotient
+\[
+       C\longrightarrow E',\qquad
+       u=x^{-2},\quad v=y/x^3,\qquad v^2=u^3+u+1.
+\]
+Substitution proves the equation, and recovering $x$ requires
+adjoining a square root of $1/u$. The involution
+$(x,y)\mapsto(-x,-y)$ fixes $u,v$ and is nontrivial, so the
+degree is exactly two. The rational map extends over the smooth
+completion by properness of $E'$ at the discrete valuation ring of
+each missing point. The derivative of the cubic is one modulo three
+and the point at infinity is smooth. Hence this quotient has good
+reduction as well. The two degree-two maps induce injections on
+rational $H^1$ by the pullback and trace identity of the lemma.
+The involution $(x,y)\mapsto(-x,y)$ acts on the two images by
+$+1$ and $-1$, respectively, since it fixes $t,y$ and acts by
+elliptic negation on $u,v$. Their dimensions add to four, so these
+images give a direct sum.
+
+At $u=0,1,-1$ the second cubic has respectively $2,1,0$ choices of
+$v$ over $\mathbf F_3$. Including infinity gives four points.
+For either elliptic curve the determinant of geometric Frobenius
+on $H^1$ is three by the alternating pairing. Its trace is
+$4-\#E(\mathbf F_3)$ with the respective curve in place of $E$.
+Indeed $1-\operatorname{Frob}_3$ on the curve is separable with
+kernel the rational points, and its degree is its determinant
+on the prime-to-three Tate module by the Weil pairing. The latter
+calculation uses arithmetic Frobenius on the Tate module, dual
+to the inverse of geometric Frobenius on cohomology.
+Thus the return polynomials on $J(C)$ and $P$ are respectively
+\[
+                 (X^2+2X+3)(X^2+3),\qquad (X^2+2X+3)^2.
+\]
+Here the surfaces are defined over $\mathbf Q$ by the displayed
+models and have good reduction at three, so strict compatibility
+in \cite[Proposition~2.8.1]{BCGP21} identifies the prime-to-three
+polynomials with those of crystalline return. The first quadratic
+reduces to $X(X-1)$ with distinct roots modulo three. Their lifts
+have valuations zero and one, since their product is three.
+Both roots of $X^2+3$ have valuation $1/2$. Consequently the
+respective numbers of unit roots, counted with multiplicity, are
+one and two. Raising the roots to any positive residue degree
+preserves these counts.
+\end{example}
+
+\begin{lemma}\label{nd3:unramified}
+Use the polarized order $\mathcal R_a$ of
+Section~\ref{sec:asmp-prepared-pair} with $a=0$ or $1$.
+Fix $N\ge2$ and a local field $H/\mathbf Q_3$ of residue
+cardinality $q$. Suppose two good abelian surfaces
+give framed integral covariant two-adic representations
+of the given polarization type at two, trivial in the
+ordinary matrix lattice modulo $2^{N+8}$. There is a
+single closed ten-dimensional analytic polydisc with a
+strict enlargement of fixed-multiplier unramified
+representations containing both systems. On the
+enlargement each group element has matrix equal to
+the first one modulo $2^N\mathcal R_a$ in integral
+analytic norm. At either endpoint the completed
+characteristic-zero germ of unrestricted framed lifts
+with this multiplier agrees with the unramified germ.
+\end{lemma}
+
+Once both marked representations are unramified at three, a
+framed representation of fixed multiplier is specified by its
+Frobenius matrix. A sufficiently deep local extension makes the
+two finite torsion representations trivial. Their Frobenius
+matrices then lie on one small smooth ball of the symplectic
+group with uniform control of all word evaluations.
+
+\begin{proof}
+At two write the alternating form in the basis
+$J\oplus2^aJ$, $J=\left(\begin{smallmatrix}0&1\\-1&0
+\end{smallmatrix}\right)$, and denote adjunction by $*$.
+The order consists of integral two-by-two blocks with
+upper-right block divisible by $2^a$. It is stable under
+$*$ since the interchange of the off-diagonal blocks
+multiplies one by $2^a$ and divides the other by $2^a$.
+It is an algebra, so orders of divisibility in this
+lattice add under multiplication as lower bounds.
+The lattice
+\[
+         \mathfrak s_a=\{X\in\mathcal R_a:X^*=-X\}
+\]
+is free of rank ten. Indeed the diagonal blocks each
+have trace zero and the lower-left block is arbitrary,
+determining the upper-right block by adjunction. Fix
+a basis $X_1,\ldots,X_{10}$ of this lattice.
+
+Let $\Phi_0,\Phi_1$ be the actions of arithmetic
+Frobenius. Both lie in $1+2^{N+7}\mathcal R_a$ since
+passing to the order loses at most one power of two.
+Their multipliers are $q$, and their actions are
+unramified by good reduction. Put
+\[
+ \Phi(z)=\Phi_0\exp\left(2^{N+2}
+                         \sum_{i=1}^{10}z_iX_i\right).
+\]
+Use the closed unit polydisc and its enlargement
+$|z_i|_2\le2$. In the latter Gauss norm the logarithm
+argument for the inverse coordinates and the exponential
+argument above have valuation at least $N+1$, with
+the logarithm taken on one plus that ideal. The series
+converge there since $v_2(j!)\le j-1$ and
+$v_2(j)\le j-1$ for every $j\ge1$. They preserve
+that ideal and are mutually inverse by the one-variable
+series identities. Adjunction takes the exponential to
+its inverse. Conversely
+$\log(\Phi_0^{-1}\Phi_1)$ belongs to
+$2^{N+7}\mathfrak s_a$, by applying adjunction to the
+logarithm and using $\log U^{-1}=-\log U$.
+Thus both endpoints lie on the smaller polydisc.
+For $g\in G_H$ let $n(g)\in\mathbf Z_2$ be the
+two-adic component of its unramified exponent, with
+arithmetic Frobenius sent to one. The formula
+\[
+                     \exp(n(g)\log\Phi(z))
+\]
+gives the full continuous family. It has cyclotomic
+multiplier by equality on integer powers, and the
+asserted integral bound follows from the same series
+estimates. The fixed-multiplier inverse coordinates
+are given by the logarithm relative to $\Phi_0$.
+In particular the unramified framed germ has ten
+parameters at each endpoint. This is also valid
+on local Artin coefficient rings about those points:
+the analytic coordinate maps are inverse on open
+neighborhoods, or one can use the finite nilpotent
+series relative to the endpoint itself.
+
+Now take an Artin lift at an endpoint, with maximal
+ideal $\mathfrak m$ in a finite local algebra over
+a finite extension of $\mathbf Q_2$. The action of
+inertia lies in $1+M_4(\mathfrak m)$, a group filtered
+by additive two-adic vector spaces. Each compact
+subgroup is pro-two: in each successive quotient a
+compact subgroup lies in a finite free
+$\mathbf Z_2$-lattice, and the filtration has finite
+length. Thus wild inertia at three and all prime-to-two
+factors of tame inertia act trivially. Write $T$ for
+the image of a generator of the remaining pro-two
+tame quotient. Arithmetic Frobenius acts on that
+quotient by the $q$-power map, as follows by its
+action on the roots of unity multiplying compatible
+prime-to-three roots of a uniformizer. Consequently
+\[
+                (\operatorname{Ad}\Phi-q)\log T=0 .
+\]
+The eigenvalues of $\operatorname{Ad}\Phi$ on all
+matrices after reduction modulo $\mathfrak m$ are
+ratios of the Frobenius eigenvalues. These have
+complex absolute value one by
+Lemma~\ref{nd3:local} at $p=3$, $\ell=2$ for the good
+surface in the covariant convention. Hence
+$q>1$ is absent. The determinant is a unit in the
+Artin algebra and $\log T=0$, so $T=1$. This proves
+the statement on unrestricted germs. The calculation
+uses invertibility only at the individual endpoints.
+The family itself has inertia identically trivial on
+the entire enlarged polydisc.
+\end{proof}
+
+\begin{theorem}\label{nd3:pair}
+In Theorem~\ref{thm:asmp-simultaneous-geometric-pair}
+one can obtain the same simultaneous interpolation, finite
+readings, image and disjointness conclusions with the
+following additional properties. The auxiliary surface
+$B$ has a holomorphic cuspidal source of parallel weight
+$(2,2)$ with cuspidal degree-four transfer and the actual
+$H^1$ at every coefficient prime, over both $T$ and $F$.
+The prescribed local neighborhoods away from three are
+unchanged. At three the following choices are made.
+\begin{enumerate}
+\item If $A$ has potentially good reduction, the completion
+at three may be enlarged depending on $N$ before the
+global construction. On it both surfaces have good
+reduction. Their local two-adic representations belong
+to the single ten-dimensional polydisc of
+Lemma~\ref{nd3:unramified} at each place. The source
+of $B$ can be taken at hyperspecial level there.
+\item If $A$ has positive potential toric rank, one can
+use arbitrarily small neighborhoods of the original
+odd-degree local quotient, as in the geometric construction.
+\end{enumerate}
+In both cases the actual old comparison is in the
+polarized order, including when $a=1$. The first case
+does not impose closeness of the two moduli points at
+three, or prescribe the original completion there
+independently of $N$.
+\end{theorem}
+
+In the potentially good case a marked neighbourhood at three
+controls inertia and preserves the reduction type of a chosen
+nonsupersingular model. In positive toric rank the old split
+semistable model supplies the local condition. The global
+construction preserves the required finite image while the
+modularity result at three supplies the characteristic-zero
+system of the auxiliary surface.
+
+\begin{proof}
+Choose the two-adic completion and any prescribed finite
+data away from three as in
+Theorem~\ref{thm:asmp-simultaneous-geometric-pair}.
+In the open-image case the preliminary depth for the
+common digits can be chosen by
+Lemma~\ref{lem:asmp-uniform-open-before-donor} before
+$N$: its proof uses the original compact image, the
+full diagonal and the independent kernel in the two
+geometric theorems. The last two image properties
+are preserved below. Fix $N$ and the finite tests,
+including the finite radical quotient used in
+Proposition~\ref{prop:asmp-paired-radical}. Its construction
+uses the fixed dyadic completion, so no field at three
+is used to choose that quotient.
+
+\smallskip
+\noindent\emph{The potentially good case.}
+Use $B_*=J(C)$ for $a=0$ and $B_*=P$ for $a=1$ in
+Lemma~\ref{nd3:model}. Choose a finite Galois
+$H_3/\mathbf Q_3$ on which $A$ has good reduction,
+containing the normal closures of the local fields
+required in the geometric construction, the fields
+of all $2^{N+8}$-torsion of both $A$ and $B_*$, and
+the fields of their five-torsion. Include the branch
+letters of $C$ and the fourth roots of unity. Such an
+extension is solvable by the inertia argument of
+Section~\ref{sp:section}. These fields do not prescribe
+a corresponding global division field inside $T$.
+Indeed Proposition~\ref{sp:exact} accepts any such local
+Galois extension while keeping the initial field
+disjoint from the finite detection field, including
+all the constant quotients. All the local binary labels
+are split. Choose the identification of the six labels
+or of the two triples by a paired integral identification
+of the two lattices at two, in the bases specified in
+Section~\ref{sec:asmp-prepared-pair}. At this place
+both actions are trivial at the claimed precision in
+every integral basis.
+
+Here is a neighborhood condition ensuring the reduction
+assertions for the actual surface to be chosen.
+Write $q$ for the cardinality of the residue field of
+$H_3$. Require equality of the marked $2^{N+8}$-torsion
+and of the $5^m$-torsion with those of $B_*$ for $m$
+sufficiently large. Both can be imposed on a neighborhood
+of the local object by the finite \'etale isomorphism
+spaces and \cite[Example~2.8 and Proposition~2.9(a)]
+{CesnaviciusRM15} as in the proof of
+Theorem~\ref{thm:rm-even-geometric-donor}. The torsion
+schemes have invertible orders on the characteristic-zero
+parameter space. The isomorphism spaces have rational
+points at the initial object, and the maps are \'etale
+there. One can intersect the two resulting open neighborhoods.
+
+In Lemma~\ref{nd3:local} take $K=H_3$ and $B_0=B_*$.
+Fix $m$ exceeding the determinant valuation there and
+satisfying $5^m>2\max_{0\le i\le4}\binom4i q^i$.
+Every object in the indicated neighborhood has good reduction
+and the crystalline return polynomial of $B_*$ over $H_3$.
+By Example~\ref{nd3:slopes} this polynomial has a unit root.
+The field $H_3$ is fixed before choosing $m$, and no further
+extension is used to trivialize the $5^m$-action.
+
+It remains to justify replacing this local input in
+the two global constructions. For $a=0$ all six labels
+are rational over $H_3$. The indicated curve with its
+chosen labelling is a smooth configuration. Normalize
+three letters and retain the square class of the
+local cover. If necessary move in this open chart to
+a general smooth configuration within the torsion
+neighborhood. Such points exist since a nonzero
+polynomial on a local ball cannot vanish on a subball,
+by restriction to coordinate lines. Now
+Lemma~\ref{lem:odd-local-lines} supplies a line whose
+four simple intersections are in this very neighborhood.
+Its hypotheses at three are split letters and fourth
+roots of unity, both included in $H_3$. In the proof
+of Theorem~\ref{thm:odd-geometric-donor} prescribe this
+open of lines at every place over three. The selected
+root and all its conjugates then preserve the local
+condition and the completions. The conic splits there
+since the configuration is on the split projective
+line. The local quadratic correction of the double
+cover is chosen to recover that same local object.
+
+For $a=1$ the product model may have extra automorphisms.
+The marked deformation chart in the proof of
+Theorem~\ref{thm:rm-even-geometric-donor} applies to
+this polarized product: it has type $(1,2)$ in
+characteristic zero with both labelled triples. On a
+twisted auxiliary full-level chart there is a rational
+lift given by the original level representation. The
+chart is smooth of dimension three and is \'etale over
+the moduli stack. Its nonempty local ball meets the
+general open of Lemma~\ref{lem:rm-paramodular-matrices}
+by geometric irreducibility of the marked moduli
+space there and openness of the chart. More explicitly
+the inverse image of the exceptional closed subset is
+proper locally, and its defining nonzero germs cannot
+vanish on an analytic ball in smooth coordinates.
+At a point with only the scalar stabilizer, this
+stabilizer acts trivially on deformation parameters,
+so a smaller open ball gives coarse parameters with
+actual local representatives satisfying both torsion
+conditions. Use that open in
+Lemma~\ref{lem:rm-paramodular-integral-lines}. The
+rational point condition for the obstruction class is
+satisfied by those representatives.
+
+In both proofs the covering that tests the joint
+image uses the original constant readings and the
+twist by the original labels. Neither has changed.
+The witness places are chosen away from the finite
+old set, and the integral avoidance conditions are
+only outside it. All later quadratic extensions in
+the two constructions split at the prescribed old
+places. In particular the twists used for linear signs
+can still be taken trivial there after the prescribed
+local correction. This verifies each use of the
+modified local input. Thus all image, real comparison
+and new-prime good reduction assertions in the two
+geometric theorems hold with this choice. At three
+the comparison of the ordinary matrices is trivial
+modulo $2^{N+8}$. Passing to the order costs at most
+one binary digit. The local frame in
+Proposition~\ref{prop:asmp-paired-path} can be the
+identity, even on the full lattice in the case
+$a=1$. Its local model is constant modulo
+$2^N\mathcal R_a$, and Lemma~\ref{nd3:unramified}
+supplies the stated enlarged ball.
+
+\smallskip
+\noindent\emph{Positive potential toric rank.}
+Retain the original local quotient and enlarge $H_3$
+initially to split the semistable reduction and to trivialize
+the five-torsion of the chosen quotient itself. In making this
+choice take a finite local field defining the quotient and its
+isogeny, adjoin the required torsion there, then take the Galois
+closure over $\mathbf Q_3$. This includes the case in which
+five divides the degree of the isogeny. The quotient is isogenous to the
+original surface over this field, hence has the same
+rational five-adic representation and the same positive
+toric rank. Prescribe the neighborhood of this quotient
+in the applicable geometric theorem, with the required
+paired two-power comparison. Write $B_0$ for the quotient,
+$K$ for this completion and $q$ for its residue cardinality.
+Impose also a $G_K$-equivariant identification of $B[5^m]$
+with $B_0[5^m]$, with
+\[
+        m\ge 1,\qquad 5^m>2\max_{0\le i\le4}\binom4i q^i.
+\]
+This condition is available on shrinking, since the torsion
+cover is finite \'etale in characteristic zero. In detail, on
+a local chart carrying the abelian scheme the scheme of
+isomorphisms to the fixed finite \'etale group is finite
+\'etale as well, as can be checked after splitting both.
+The identity over the reference point extends to a section
+on a smaller analytic neighborhood by the local inverse
+function theorem. Only this marked finite module is fixed.
+The determinant condition in Lemma~\ref{nd3:local} is specific
+to good reduction and is not imposed here.
+
+Indeed inertia acts trivially modulo five on the new surface.
+For an inertia matrix $T$ and arithmetic Frobenius lift $\Phi$
+one has $\Phi T\Phi^{-1}=T^q$ by the finite inertia calculation
+in Lemma~\ref{nd3:local}, which used only that triviality and
+residue characteristic different from five. Thus the eigenvalues
+of $T$ are roots of unity, since raising to $q$ permutes their
+finite set. Each lies in $1+5\mathcal O_{\overline{\mathbf Q}_5}$
+because $(T-1)/5$ is integral. The logarithm and exponential
+are inverse there, so all are one. This gives unipotent
+inertia and semistable reduction by
+\cite[Expos\'e~IX, Proposition~3.5 and Corollary~3.8]{SGA7I}
+on the henselian trait $\operatorname{Spec}\mathcal O_K$,
+with five invertible.
+
+For either semistable surface \(B'\) use the covariant
+rational Tate module \(U=T_5 B'\otimes_{\mathbf Z_5}\mathbf Q_5\).
+Its dual after scalar extension is \(V_5(B')\) in the
+convention of the introduction. Put
+$V=U^I$ for inertia $I$, and let $W$ be the rational Tate
+module of the torus in the connected special fibre of the
+N\'eron model. By \cite[Expos\'e~IX, (2.2.3.3), 2.2.4 and
+Proposition~2.2.5]{SGA7I}, $V$ is the rational Tate module
+of this connected special fibre. Thus $V/W$ is that of the
+abelian quotient. Indeed a torsion point of the quotient
+lifts over the algebraic closure and its multiple in the torus
+can be removed by divisibility of the torus. This gives exactness
+at every five-power level and the kernels have surjective
+transition maps. By part (iii) of the same Proposition~3.5,
+$W=V^\perp$ under the rational polarization pairing, whence
+$U/V=W^\vee(1)$. Here a polarization need only be an isogeny,
+since the calculation is rational.
+
+For torus rank $r$, the cocharacter lattice has rank $r$ with
+finite Frobenius action, since the torus splits over a finite
+residue extension. Thus $W$ has arithmetic Frobenius roots $q$
+times roots of unity, and $U/V$ has roots of unity. Both
+polynomials are integral by the integral lattice action.
+On $V/W$ the roots have absolute value $\sqrt q$ and the
+polynomial is integral by the finite-field argument in
+Lemma~\ref{nd3:local}, valid in every dimension, with polynomial
+one for dimension zero. These three subquotients are unramified,
+so every Frobenius lift gives the same product. Its coefficient
+of index $i$ has absolute value at most $\binom4i q^i$. The
+marked torsion gives congruence of the two products modulo
+$5^m$, hence equality by the strict bound. The number of roots
+of absolute value $q$ is therefore the same positive rank $r$
+for both surfaces. The middle factors also agree. Arbitrary
+further shrinking preserves these conditions.
+
+\smallskip
+\noindent\emph{The common field and the actual source.}
+Use the full linear diagonal and the original finite
+radical quotient in the proof of
+Theorem~\ref{thm:asmp-simultaneous-geometric-pair}.
+The comparisons just verified give the local frames
+at three. Every other finite frame and the real
+comparison paths are the ones in that proof. The
+interpolation uses the same avoidance extension,
+including both two-power towers and the auxiliary
+three-torsion. It is unramified away from a finite
+set because both surfaces have good reduction outside
+the prescribed set. Consequently
+Propositions~\ref{prop:asmp-paired-path}
+and~\ref{prop:asmp-paired-radical} give the asserted
+polynomial on $F$, retaining the prescribed elements,
+their common digits when required, and the original
+dyadic completion. In the quadratic endomorphism case
+the diagonal still includes the constant character
+of its field of definition, and the same disjointness
+argument keeps that field outside $F$.
+
+Both $T$ and $F$ are totally real solvable Galois
+over $\mathbf Q$. The three-torsion image of $B$
+contains $\operatorname{Sp}_4(\mathbf F_3)$ over both,
+and its polarization has degree prime to three. The
+local hypotheses of Corollary~\ref{cr3:unit} hold
+by the two constructions, also over $F$ since the
+old places split relatively. Applying it separately
+over the two fields gives the prescribed sources.
+In the first case Corollary~\ref{dhs:spherical}
+applies to these same representations and gives the
+hyperspecial assertion. The spherical polynomials
+here are those of $B$; no equality in characteristic
+zero with the original $A$ is inferred from the finite
+comparison.
+\end{proof}

@@ -1,0 +1,413 @@
+\subsection{A full three-torsion image with all six original labels}
+\label{subsec:odd-geometric-donor}
+
+\begin{theorem}\label{thm:odd-geometric-donor}
+Let $A/\mathbf Q$ be a geometrically simple abelian surface with a
+rational polarization of odd degree. Let $\Delta$ be its paired
+two-torsion, $\rho$ its action on the polarized two-adic Tate
+lattice and $\theta$ any finite Galois quotient of $G_{\mathbf Q}$.
+Take a finite set $S$ containing infinity, two, three and the bad
+places. After a fixed finite enlargement of $S$ there are finite
+Galois extensions $H_v/\mathbf Q_v$ at the finite places of $S$,
+which may include prescribed finite local data, with the following
+property. At each such place choose an arbitrarily small neighborhood
+of the locally marked principally polarized quotient of $A$ specified
+in the proof. There exist a totally real solvable Galois extension
+$T/\mathbf Q$ with these exact completions and a genus-two Jacobian
+$B/T$ satisfying the following conditions.
+\begin{enumerate}
+\item At each finite old place, at all primes over it, $B$ is in the
+specified neighborhood. At every finite place outside $S$ it has
+good reduction. The Galois module $B[2]$ has a specified symplectic
+identification with $\Delta|_{G_T}$.
+\item In compatible paired bases the image
+$(\theta,\rho,\rho_{B,2})(G_T)$ contains both
+\[
+ \{(\theta(g),\rho(g),\rho(g)):g\in G_{\mathbf Q}\},\qquad
+ \{(1,1,b):b\in\ker(\operatorname{Sp}_4(\mathbf Z_2)
+             \to\operatorname{Sp}_4(\mathbf F_2))\}.
+\]
+At every real place the two conjugations are integrally symplectically
+conjugate. The reduction of a comparison frame can be joined to the
+identity by a polynomial path in the symplectic centralizer of the
+common residual involution.
+\item The linear image on $B[3]$ is $\operatorname{GSp}_4(\mathbf F_3)$
+and stays so on every totally real extension of $T$ with solvable
+normal closure.
+\end{enumerate}
+No principal polarization in the rational isogeny class is needed.
+\end{theorem}
+
+Intersecting a line with the quartic model of labelled branch
+configurations permits simultaneous control of the local
+Jacobians and of a finite quotient of their joint torsion image.
+A simple tangency gives the transposition needed to determine the
+monodromy on the four intersections. Specializing the line with
+prescribed local conditions and choosing the quadratic twist then
+recovers the required linear markings.
+
+\begin{proof}
+At each finite old place first split the odd polarization kernel.
+In the direct sum of its paired cyclic planes take one cyclic factor
+from each, a maximal isotropic subgroup. The polarization descends
+under the quotient to a principal polarization, and the isogeny
+identifies the paired two-adic lattices because its degree is odd.
+At a real place one can take the positive eigenspace of conjugation:
+two is invertible on the kernel, the two eigenspaces are isotropic
+by anti-symplecticity and hence dual by perfection.
+All these quotients are geometrically simple, since an elliptic
+subvariety would pull back to a positive-dimensional proper connected
+subvariety. Thus they are polarized Jacobians over the respective
+fields by Howe, Nart and Ritzenthaler,
+\emph{Jacobians in isogeny classes of abelian surfaces over finite
+fields}, \href{https://arxiv.org/abs/math/0607515}{Theorem~1.3}
+(the statement there is over any field; both other alternatives
+split geometrically).
+
+Use the twist of $X$ in Lemma~\ref{lem:paired-odd-quartic} with
+labels given by $\Delta$. Outside a fixed finite set the labelled
+model splits over an unramified extension, with the bracket
+coordinates giving the integral model there. Indeed choose a
+rational basis of the descended five-space, extend to the finite
+splitting field, and exclude all denominators and primes where
+the change of basis or its inverse is not integral. This and
+the fixed small residue characteristics in the avoidance argument
+below determine the enlargement of $S$ before prescribing any
+neighborhood. At each finite place take $H_v$ to contain the
+fields splitting the kernel and all labels, the indicated local
+data and the fourth roots of unity; take a normal closure.
+The construction of Lemma~\ref{lem:odd-local-lines} now works to
+arbitrary precision on these fixed fields. A neighborhood in the
+configuration chart lifts to curves by fixing three branch letters
+and using the resulting degree-five equation, times the fixed
+square class of the chosen local double cover. At the real places
+with a fixed letter use a local real chart of the split marked line:
+one may fix three real letters, or one real letter at infinity and
+a conjugate pair at $i,-i$. These normalizations are unique on a
+neighborhood. The isomorphism scheme of any prescribed finite
+paired torsion with the relative torsion in this family is finite
+\'etale in characteristic zero, and has an identity lift at the
+specified object. Openness on local points
+\cite[Example~2.8 and Proposition~2.9(a)]{CesnaviciusRM15}
+therefore permits any fixed finite paired comparison with the chosen
+marking. At a real place with no fixed label the last assertion of
+Lemma~\ref{lem:odd-local-lines} supplies actual real curves instead.
+
+\paragraph{The finite quotient to preserve.}
+Include the mod-three multiplier in $\theta$. The compact image
+$D_0=(\theta,\rho)(G_{\mathbf Q})$ prescribes the multiplier and
+the reduction modulo two of the second two-adic matrix. Form the
+closed group of triples
+\[
+ ((n,r),[b],[c]),\qquad (n,r)\in D_0,\quad
+ \nu(b)=\nu(r),\quad b\bmod2=r\bmod2,\quad
+ \nu(c)=\bar\epsilon_3(n).
+\]
+Here $b$ is integral at two, $c$ is in
+$\operatorname{GSp}_4(\mathbf F_3)$ and each bracket divides
+only by the two scalar signs. Choose a finite quotient detecting
+the whole group and all its quadratic characters. Such a quotient
+exists by the congruence argument in the proof of
+Theorem~\ref{thm:rm-even-geometric-donor}: in the kernel of the
+finite coordinates a projective representative congruent to one
+modulo four is unique, and on each sufficiently deep congruence
+layer squaring induces the identity on leading matrices.
+The finite quotient can be taken to be a truncation of all the
+coordinates. Apply Proposition~\ref{sp:exact} to obtain a totally
+real solvable Galois field $T_0$ with the prescribed $H_v$ and
+disjoint from the finite field of these constant readings.
+Include also a quotient detecting all of $D_0$ in that field.
+
+The torsion towers modulo signs over the configuration open are
+actual finite local systems at each finite stage: fixing all six
+letters leaves only the hyperelliptic involution, acting by a sign.
+The complex geometric joint image is
+\[
+ \bigl(\ker(\operatorname{Sp}_4(\mathbf Z_2)\to
+               \operatorname{Sp}_4(\mathbf F_2))/\{\pm1\}\bigr)
+       \ \times\ \operatorname{PSp}_4(\mathbf F_3).
+\]
+Here is the comparison with the full Siegel parameter space.
+The genus-two Torelli morphism is an immersion by Landesman,
+\emph{The Torelli map restricted to the hyperelliptic locus},
+\href{https://arxiv.org/abs/1911.02084}{Theorem~1.2}; every
+genus-two curve is hyperelliptic by its canonical pencil.
+Its image contains the geometrically indecomposable open by
+the preceding polarized classification. In level two the ordered
+letters are exactly symplectic markings by the pair description.
+In the complex uniformization remove the decomposable locus and
+the loci with extra automorphisms. These are proper analytic
+subsets locally, and paths between a base point and any translate
+by the integral level-two stabilizer may avoid them. For example
+one may cover a path by finitely many coordinate balls, choose
+intermediate points in their overlaps off the excluded loci, and
+use complex lines through neighboring points in a ball, bypassing
+the discrete intersections there. The resulting loops realize
+the integral level-two stabilizer modulo signs. Strong approximation
+\cite[Theorem~7.12]{PlatonovRapinchukRM94} gives its full simultaneous
+closures at two and three, since the rational symplectic group is
+simply connected, absolutely almost simple and noncompact over
+$\mathbf R$, and the prescribed conditions are integral opens.
+Reduction at three is onto by lifting a symplectic basis.
+The algebraic comparison is
+\cite[Expos\'e~XII, Theorem~5.1 and Corollary~5.2]{SGAOneRM}.
+At the arithmetic level the constants retain the entire image
+$D_0$, and the two indicated geometric kernels fill each fibre
+of the group of triples. Thus its chosen finite quotient occurs
+over the configuration space over $T_0$.
+
+\paragraph{Retaining the finite quotient after adjoining all roots.}
+Parametrize a line by an ordered independent pair in the ambient
+five-space. The incidence with one selected smooth intersection
+has purely transcendental function field over $X$: through a point
+the lines are a projective three-space, and choosing a basis adds
+a rational general linear group. Thus the triple cover on a
+selected root still has its full arithmetic image. The geometric
+permutation group of the four roots is doubly transitive, since
+the ordered incidence for two distinct smooth roots is an open
+of the bundle of frames of their span over the ordered pair space,
+hence geometrically irreducible.
+
+Here are details that it contains a transposition. At a smooth
+configuration $a$ write $v$ for the vertex of its rank-three
+form on the four-dimensional quotient used in
+Lemma~\ref{lem:paired-odd-quartic}. The linear map
+$W\to(k^4)^\vee$, $D'\mapsto D'v$, has kernel the single line
+of $a$. Indeed the projected five coordinate classes in
+$\mathbf P(k^4/kv)$ lie on the corresponding smooth plane conic,
+and are distinct since all $d_{ij}$ are nonzero. Any other conic
+through them agrees with this one: its restriction to the smooth
+conic is a binary quartic with five zeros, hence zero. Consequently
+the linear map is onto. In a basis starting with $v$, the tangent
+condition on $D'$ is that its first diagonal entry be zero.
+The complementary ternary block of $a$ is invertible; the
+determinant expansion used in Lemma~\ref{lem:odd-local-lines}
+now shows that the second form on the projective tangent space
+is nondegenerate. For the fourfold tangent direction $u$ used
+there, perturb the direction inside the tangent space to
+$u+\epsilon u'$, with nonzero polar pairing between $u$ and $u'$.
+The residual quadratic after dividing the line equation by the
+square of its local coordinate has constant term of order one
+in $\epsilon$, linear term of order at least one and leading
+coefficient a unit. Its discriminant has order one. Thus a
+general such tangent has just one double root and two simple
+roots, all in the smooth open by specialization to $a$.
+A transverse translation with nonzero derivative of the constant
+term splits the double root with ramification index two, fixing
+both other roots. This proves the transposition assertion, and
+double transitivity gives $S_4$.
+
+Use restriction of scalars from $T_0$ to $\mathbf Q$ on the space
+of ordered pairs. Over $T_0$ the conjugate variables are independent
+and their joint geometric root group is the product of the $S_4$'s:
+over an algebraic closure each root cover is geometrically integral
+after ordering all its roots, and the product of these integral
+varieties is integral. Select one root in one factor. In its
+function field the remaining splitting group is a product of
+$S_3$ with the other $S_4$'s, geometrically and arithmetically
+over $T_0$. This extension is disjoint from the finite triple
+cover for the selected root. Indeed, in the distinguished factor
+use the just-constructed degeneration colliding two \emph{other}
+roots while the selected root stays smooth. In each other factor
+use one simple collision, holding the selected variable general.
+In all cases the selected-root cover is unramified there, as the
+torsion covers are finite \'etale on the smooth configuration
+open and constants are unramified at these geometric valuations.
+The common Galois quotient therefore kills a transposition in
+each separate factor. Their normal closures generate all the
+factors. This proves disjointness and in particular preserves
+the constant readings even after adjoining all conjugate roots.
+
+\paragraph{One specialization with avoidance at every other prime.}
+Take the finite Galois closure of these extensions over the
+rational parameter field, including $T_0$. On a nonempty open
+it is finite \'etale. Obtain a rational specialization with full
+group there, by \cite[Proposition~3.3.1, Theorem~3.5.3 and
+Lemma~3.5.5]{SerreTopicsRM08}: the proper subgroup quotients
+give a thin exceptional set and the parameter space is an
+open of affine space. Exclude also the locus of lines meeting
+one of the fifteen singular lines. For each conjugacy class
+of the specialized group choose an unramified rational prime
+with that Frobenius class by
+\cite[Chapter~VII, Theorem~13.4]{Neukirch}, avoiding $S$ and
+the finitely many primes where this specialization is not
+integral and in the indicated open for some conjugate.
+After spreading the finite \'etale cover and the group action
+over a localization of the integers, the same reduction fixes
+that Frobenius class. These witness conditions alone force full
+image for any specialization in the open: a proper subgroup
+cannot meet every conjugacy class since the average number of
+fixed cosets is one, and the identity fixes more than one coset.
+In particular the finite group comparison just proved in
+function fields holds on the specialized root fields. More
+explicitly, the full specialized Galois image identifies the
+subgroups fixing a root and fixing all roots with their original
+stabilizers, and identifies their projections to the finite
+triple group.
+
+To impose the remaining infinitely many local conditions, in the
+affine ten-space of ordered pairs let $Z$ denote the union, over
+the fifteen boundary lines, of the conditions that the two images
+in the three-dimensional quotient by that line's vector plane be
+dependent. Each is a rank-at-most-one locus of a three-by-two
+matrix, hence has codimension two. This also excludes dependent
+pairs. These conditions descend as a union. At a prime outside
+$S$ the model splits over an unramified extension. Even without
+splitting, an admissible residue pair exists for residue size
+greater than $30$: choose one nonzero two-row minor polynomial
+for each line over an algebraic closure. Their product is nonzero
+of degree $30$ and cannot vanish at every pair over that residue
+field, by induction using the univariate root bound. Include the
+rational primes at most $30$ in the original $S$.
+
+Choose $P\in\mathcal O_{T_0}^{10}$ satisfying all the prescribed
+finite old opens of Lemma~\ref{lem:odd-local-lines} and all witness
+conditions, outside $Z$ in characteristic zero. Scaling both vectors
+by the same scalar at a finite old place permits an integral open.
+The Chinese remainder theorem gives an entire lattice coset in
+which to choose $P$, so finitely many proper algebraic conditions
+can be excluded. Only finitely many nonold primes have $P$ bad
+on reduction, since some defining polynomial is nonzero at $P$.
+Choose $V\in\mathcal O_{T_0}^{10}$ so $P+V$ is good at all those
+primes. At each real embedding require $V$ to be in the open cone
+of pairs giving the four real roots of Lemma~\ref{lem:odd-local-lines}.
+Require also that the affine line $P+xV$ miss $Z$ geometrically.
+The bad directions lie in a closed set of dimension at most eight
+in projective nine-space, by projecting $Z$ from $P$. These
+requirements can be imposed together: a lattice coset in the
+product of all real coordinate spaces meets every nonempty open
+cone, since a ball in the cone expands to arbitrarily large radius
+under positive scaling. First remove the proper algebraic direction
+conditions from this cone.
+
+The equations of $Z$ restricted to this affine line generate the
+unit ideal over $T_0[x]$. Clearing denominators gives a nonzero
+integer of $\mathcal O_{T_0}$ outside whose prime divisors the
+entire integral line is admissible. At the finitely many relevant
+nonold primes choose $x$ congruent to zero if $P$ is good, one
+otherwise. At the old and witness primes choose $x$ sufficiently
+divisible to retain their open conditions. Add sufficiently large
+positive rational integer multiples of a common modulus to a
+Chinese remainder solution. The resulting pairs approach the
+specified real directions simultaneously. They also lie in the
+required characteristic-zero open: take $P$ there initially,
+so only finitely many values on the one-parameter rational
+progression can be excluded if that progression is not contained
+in its complement. To ensure this last condition for the
+restriction-of-scalars open, impose additionally that $V$ lie
+outside the zero locus of the highest homogeneous part of a
+nonzero rational polynomial defining a principal open contained
+in it. This is a proper real algebraic exclusion in the product
+of archimedean spaces, homogeneous under common scaling; along
+the progression the leading coefficient is then nonzero.
+
+Let $T'$ be the compositum of $T_0$ and the splitting fields of
+all the conjugate quartics. It is normal over $\mathbf Q$,
+solvable since $S_4$ is solvable, and totally real by the four
+real roots condition. The completions at old finite primes are
+unchanged: every conjugate polynomial splits at every prescribed
+completion because the opens were imposed at \emph{all} places
+and the original local extensions were Galois. Fix one resulting
+root. It retains the full finite detection quotient over $T'$,
+and therefore the full compact group of triples. At every place
+outside $S$ the pair gives a projective line on reduction missing
+the fifteen lines even geometrically. A root specializes on this
+line because the pair remains independent. Thus
+Lemma~\ref{lem:odd-reduction-lines} guarantees potential good
+reduction there.
+
+\paragraph{Descent of the curve, linear signs and reduction.}
+The labelled configuration descends to a degree-six divisor on
+a conic: the unique projectivities between conjugate labelled
+configurations satisfy the cocycle condition since three distinct
+points determine a projectivity. The conic is split at the old
+places and at infinity. Apply the square-class construction in
+Theorem~\ref{thm:rm-even-geometric-donor} to its Brauer class
+over $T'$. In detail, prescribe a totally positive square class
+locally square at every old place and nonsquare at the finitely
+many remaining places with invariant $1/2$. Adjoining its square
+root kills the class by the local invariant and global injectivity
+statements of \cite[Chapter~III, \S2, (29), and Chapter~VIII,
+Theorem~4.2]{TSBCFT}. At a fresh rational prime split
+completely in $T'$ and unramified in the normal closure of the
+detection field prescribe odd valuation at exactly one place
+and even at the others. The conjugate valuation vectors are
+independent even over the detection field. The rational normal
+closure of this quadratic step hence preserves the full finite
+quotient, exact old completions and total reality. On the split
+line the sextic divisor gives an actual double cover; any two
+such equations with these labelled branches differ up to
+isomorphism by a scalar square class. Weak approximation gives a
+single twist realizing the required local models everywhere old.
+
+For the remaining linear sign at two choose another quadratic
+character split at the old places, ramified at a fresh place
+unramified in the finite detection field. It cannot factor through
+the compact triple image, since every quadratic character of that
+image factors through its finite quotient. On a kernel element
+where it is nontrivial, the current curve or its twist therefore
+has action $-I$ at two, with trivial constant readings. Choosing
+that curve lifts each projective two-adic coset to both signs.
+This gives the asserted diagonal and pure congruence subgroup.
+The multiplier-one subgroup at three maps onto
+$\operatorname{PSp}_4(\mathbf F_3)$. A proper lift would be an
+index-two subgroup of $\operatorname{Sp}_4(\mathbf F_3)$, impossible
+since the generating transvections have order three. Total reality
+supplies the other multiplier. The perfect symplectic subgroup
+survives restriction to a solvable normal closure and total reality
+again supplies the other multiplier on the stated subfield.
+
+Retain a finite detection quotient for the full linear joint
+image, using the same congruence argument. At a new bad place
+the two-adic inertia image is finite by potential good reduction,
+and acts trivially modulo two since the original marking is
+unramified. Its squares lie in the torsion-free group
+$1+4M_4(\mathbf Z_2)$ (squaring a nonidentity element of depth
+at least two increases the depth exactly by one).
+Thus inertia is a tame cyclic group of order at most two.
+In one further quadratic step prescribe odd valuation at every
+place above each such rational prime, with total positivity,
+splitting at all old places and a new independent witness as
+above. On taking the normal closure each of these ramification
+indices is even. The tame characters disappear, so the Jacobian
+has good reduction by \cite[Expos\'e~IX, 2.2.9]{SGA7I}.
+Good reduction elsewhere persists. This gives $T$ and $B$.
+
+\paragraph{Real comparison frames.}
+For a fixed letter the real construction can keep the full
+comparison modulo four, with prescribed reduction modulo two,
+by the openness of the finite torsion comparison above. In fact
+it can match the integral actions: for every depth the torsion
+local system is constant on a common contractible real chart
+of the chosen family. Each finite \'etale covering is a local
+covering space there (on complex points with the real involution),
+and uniqueness of path lifting respects all transition maps and
+the pairing. This gives a comparison reducing to the identity.
+
+For three transpositions the image of $\bar c-1$ has dimension
+two in the even-subset model: it consists of unions of an even
+number of whole pairs modulo complementation. For either lift
+$c_i$ the positive eigenlattice is primitive Lagrangian by
+anti-symplecticity. Its reduction contains
+$\operatorname{im}(\bar c-1)$, since $(1+c_i)$ maps into the
+positive lattice. Both have dimension two. Use the same basis
+of this reduction for both integral positive lattices and lift
+a common symplectic complement. This is possible by lifting
+the complementary vectors first, correcting the invertible
+pairing matrix to the identity and then subtracting multiples
+of the positive basis to kill their mutual skew pairings.
+The corrections are even since the residual basis was symplectic.
+In these bases
+\[
+ C_i=\begin{pmatrix}I&H_i\\0&-I\end{pmatrix},\quad
+ H_i=H_i^t,\qquad H_1-H_0=2Z.
+\]
+The form of $C_i$ follows by pairing with the positive vectors
+and then pairing the complementary vectors with each other.
+For $U(Z)=\left(\begin{smallmatrix}I&Z\\0&I\end{smallmatrix}\right)$
+one has $U(Z)C_1U(Z)^{-1}=C_0$. Its reduction need not be the
+identity. Rather, $U(u\bar Z)$ centralizes $\bar c$ over
+$\mathbf F_2[u]$ and connects the identity to this reduction.
+Conjugating by the common residual basis change gives the
+required polynomial path in the original marking.
+\end{proof}

@@ -1,0 +1,159 @@
+\subsection{Descent of the holomorphic weight-two system}
+\label{sec:scalar-two-solvable-descent}
+
+\begin{proposition}\label{prop:scalar-two-solvable-descent}
+Let $A/\mathbb Q$ be an abelian surface with
+$\operatorname{End}_{\overline{\mathbb Q}}(A)=\mathbb Z$.
+Let $F$ be a totally real number field whose normal closure $K$ is
+totally real and solvable over $\mathbb Q$. Suppose that
+$\sigma_F$ is a cuspidal automorphic representation of
+$\operatorname{GSp}_4(\mathbb A_F)$ with central character
+$|\cdot|_F^2$, scalar weight $(2,2)$ at each real place,
+and cuspidal spin transfer $\Pi_F$. At almost all places $v$ of
+$F$ suppose the Satake polynomial of
+$\Pi_{F,v}|\det|_v^{-3/2}$ is the geometric Frobenius polynomial
+on $H^1(A)$ at $v$. Then there is a holomorphic cuspidal
+representation of $\operatorname{GSp}_4(\mathbb A_{\mathbb Q})$
+with the same weight, central character $|\cdot|^2$, and cuspidal
+spin transfer, whose normalized spin polynomials at almost all
+rational primes are those of $H^1(A)$.
+\end{proposition}
+
+The compatible system makes the transfer invariant under the
+descent group. A comparison of poles singles out a twist of a
+descent with the required symplectic multiplier, and its
+archimedean packet supplies the desired holomorphic member.
+
+\begin{proof}
+Fix a prime $p$, an isomorphism
+$\iota:\overline{\mathbb Q}_p\simeq\mathbb C$, and put
+$r=H^1_{\mathrm{\acute et}}(A_{\overline{\mathbb Q}},
+\overline{\mathbb Q}_p)$. For every number field $M$ the
+restriction $r_M=r|_{G_M}$ is absolutely irreducible.
+Indeed, Faltings's semisimplicity and endomorphism theorems
+\cite[\S5, S\"atze~3 and~4]{Faltings83} give semisimplicity
+and scalar commutant, since $\operatorname{End}^0_M(A)=\mathbb Q$.
+In particular, $r_M$ has no twist by a nontrivial finite character
+$\delta$ isomorphic to itself. An intertwiner would commute with
+the subgroup $\ker\delta$, on which $r_M$ remains absolutely
+irreducible, and would thus be scalar. A polarization gives
+$r_M^\vee\simeq r_M\varepsilon_p$.
+
+Put $P_F=\Pi_F|\det|^{-1}$. This is the unitary spin transfer
+of $\sigma_F|\nu|^{-1}$, with trivial central character. At every
+real place its parameter is $D_2\oplus D_2$, where
+$D_2=\operatorname{Ind}_{W_{\mathbb C}}^{W_{\mathbb R}}
+(z/|z|)$. At almost every finite place, the parameters of
+$P_F|\det|^{-1/2}$ are those of $r_F$.
+By \cite[Proposition~6.1.9 and Remark~6.1.8(a)]{GeeTaibi19},
+$P_F$ defines a simple generic parameter with trivial similitude.
+Here strong multiplicity one identifies the cuspidal transfer
+with the single $\operatorname{GL}_4$ block. The public trace-formula inputs and their finite exceptional
+sets are checked in Section~\ref{sec:packet-foundations}. The partial
+exterior-square $L$-function has a pole at one.
+
+Ascend from $F$ to $K$ along a tower of cyclic extensions of
+prime degree, using a composition series of
+$\operatorname{Gal}(K/F)$. At a step $L/M$, assume that the
+unitary cuspidal $P_M$ has these properties. The cyclic
+cuspidality criterion \cite[Chapter~III, Theorem~4.2(a),(b)]{AC89}
+gives a cuspidal base change $P_L$. Indeed, a nontrivial
+base-change self-twist of $P_M$ would give the same twist of $r_M$
+by equality of good Frobenius polynomials and Chebotarev density.
+Base change restricts the unramified parameters, so the normalized
+polynomials of $P_L$ are those of $r_L$. Every real place splits,
+and strong lifting \cite[Chapter~III, Theorem~5.1]{AC89} gives
+the same real parameter there. The preservation of the simple
+generic parameter with trivial similitude is precisely
+\cite[Proposition~2.4 and Remark~2.5]{Mok14arXiv}, whose
+cuspidality hypothesis was just checked. This gives $P_K$.
+
+Descend along a composition series of
+$\operatorname{Gal}(K/\mathbb Q)$. At a step $L/M$ of this second
+tower assume that $P_L$ has the properties above. The representation
+$r_M$ supplies the complete good polynomials of $r_L$ and their
+invariance under $\operatorname{Gal}(L/M)$. Strong multiplicity one
+therefore gives this invariance for $P_L$.
+By \cite[Chapter~III, Theorems~4.2(d) and~5.1]{AC89} it has a
+unitary cuspidal descent $P$ with the same real parameters.
+Let $X$ be the character group of $\operatorname{Gal}(L/M)$,
+viewed also as finite Hecke characters of $M$. Off a finite set
+$S$ containing all ramification, the Euler products satisfy
+\[
+ L^{S_L}(s,P_L,\wedge^2)=
+ \prod_{\eta\in X}L^S(s,P,\wedge^2\otimes\eta).
+\]
+At a place of residue degree $f$, the values of $\eta$ at
+Frobenius run over the $f$-th roots of unity with multiplicity
+$[L:M]/f$. Applying the polynomial identity
+$\prod_{\zeta^f=1}(1-\zeta X)=1-X^f$ to the six
+exterior-square eigenvalues proves the identity by meromorphic
+continuation. The removed additional unramified factors are finite
+and nonzero at one, since the roots of the unitary $P_L$ there
+have absolute value one by the purity of $H^1(A)$. One factor
+on the right thus has a pole. Set $\chi=\eta^{-1}$ for such a
+factor. The character $\chi$ is trivial on $G_L$ and at every
+real place.
+
+The odd-case Main Theorem of
+\cite[\S6, with Remark~2.2.2(1)]{HundleySayag}
+applies to this single unitary cuspidal block of degree four:
+the pole is exactly its required $\overline\chi$-symplectic
+condition. It gives a globally generic cuspidal representation
+with center $\chi$ and weak spin transfer $P$. Its parameter is
+simple generic by \cite[Remark~6.1.8(a), Propositions~6.1.9
+and~7.3.1]{GeeTaibi19}, and $P^\vee\simeq P\otimes\chi^{-1}$.
+Here the character $\chi$ is an arbitrary finite-order unitary Hecke
+character. If it is a square, \cite[Theorem~2.6.1]{GeeTaibi19}
+applies. For all other $\chi$ the cuspidal $\chi$-symplectic
+$\mathrm{GL}_4$ block is case~(1) in the proof of
+\cite[Theorem~7.4.1, pp.~513--514]{GeeTaibi19}. Proposition~7.3.1
+there gives local symplectic parameters. Equations~(7.4.4)--(7.4.6)
+use ordinary stabilization (Theorem~4.3.2) and twisted stabilization
+(Theorem~4.3.3, quoting M\oe glin--Waldspurger, X.8.1). The twisted
+space in \S4.2 is that attached to $\mathrm{GL}_4\times\mathrm{GL}_1$
+with twisting character $\omega=1$ for every $\chi$. The spectral
+central character therefore leaves the cited fundamental-lemma inputs
+unchanged. The local character identity of Theorem~3.1.1(1) and the
+triviality of the global component group give all the restricted
+products in this packet with multiplicity one.
+Thus the holomorphic member of weight $(2,2)$ may be chosen at every
+real place, keeping the finite members. Its real parameter is the prescribed $D_2\oplus D_2$
+with multiplier one. The resulting discrete representation is
+cuspidal by Wallach's theorem in
+\cite[Theorem~2.3]{Mok14arXiv}, since all its real components
+are tempered. Denote it by $\sigma^u$.
+
+The representation $\sigma=\sigma^u|\nu|$ has central character
+$\chi|\cdot|^2$. Its parameters in
+\cite[\S4, Theorem~4.14]{Mok14arXiv} are
+$(w;m_1,m_2)=(-2;1,0)$ at all real places. They satisfy the
+parity and central-character hypotheses, and the global parameter
+is simple generic. The theorem supplies a continuous semisimple
+representation $t$ of $G_M$ with good polynomials those of
+$P|\det|^{-1/2}$. Restriction to $G_L$ gives $t|_{G_L}\simeq r_L$:
+their semisimplifications have the same good polynomials, and the
+latter has one irreducible constituent of the full dimension.
+Identify these restrictions. For $g\in G_M$, the two operators
+$t(g)$ and $r_M(g)$ implement the same conjugation on $r_L(G_L)$,
+so they differ by a scalar $\theta_p(g)$. These scalars form a
+character of $\operatorname{Gal}(L/M)$. Write $\theta$ for the
+corresponding finite Hecke character.
+
+At good places the self-duality of $P$ identifies
+$t^\vee$ with $t\otimes\chi_p^{-1}\varepsilon_p$ by Chebotarev,
+where $\chi_p$ corresponds to $\chi$. Substituting
+$t=r_M\theta_p$ and $r_M^\vee\simeq r_M\varepsilon_p$ gives
+$r_M\simeq r_M\otimes\theta_p^2\chi_p^{-1}$.
+The absence of finite self-twists proves $\chi=\theta^2$.
+Now $P_M=P\otimes\theta^{-1}$ and
+$\sigma_M=\sigma\otimes(\theta^{-1}\circ\nu)$ have the
+required good polynomials, and the central character of
+$\sigma_M$ is $|\cdot|^2$. The correcting character is trivial
+at all real places. The unitary spin transfer $P_M$ again has an
+untwisted exterior-square pole since
+$\wedge^2(P\otimes\theta^{-1})
+ =\wedge^2P\otimes\chi^{-1}$ at the unramified parameters.
+This completes the descent step. At $M=\mathbb Q$ the result is
+the asserted holomorphic cuspidal representation.
+\end{proof}

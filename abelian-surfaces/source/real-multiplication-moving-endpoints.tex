@@ -1,0 +1,287 @@
+\subsection{Simultaneous low characters over the arithmetic Taylor map}
+\label{sec:odd-rm-moving-endpoints}
+
+Write $D^+$ for the enlarged arithmetic affinoid, $U$ for the
+occupied comparison ball, and $o$ for the original point. Use $Y$
+for a closed arithmetic polydisc about $o$ and $z:Y\to Z$ for
+its actual map to the Taylor graph. The finite locally free algebra
+of unpowered first readings defines $\pi:\mathcal L\to D^+$, of
+degree $m$. In particular $Y$ is on the base of this cover.
+Normalization, the central twist and the effective levels are fixed
+as in Proposition~\ref{prop:odd-rm-occupied-terminal}.
+
+For the disk with holes of Theorem~\ref{thm:analytic-propagation}
+the needed moving-target estimate uses exactly its original exponent.
+In its proof the final Gauss norm has centre $(0,\alpha)$ and
+radius $r_0$ less than every distance to an omitted disk. The
+entire final closed ball lies in the domain. Iteration of the
+Gauss-norm inequalities gives $v_{\rm last}(f)\ge
+\theta v_U(f)$ before evaluating at the centre. Every point of
+that ball has valuation at least $v_{\rm last}(f)$. Shrinking $Y$
+inside it imposes the additional valuation and graph-radius
+conditions simultaneously.
+
+\begin{proposition}\label{prop:odd-rm-moving-endpoints}
+Use the occupied section, integral readings $a,B_i$ and the single
+sequence of genuine regular middle cohomology determinants of
+Proposition~\ref{prop:odd-rm-occupied-terminal}. Suppose the
+propagation estimate on the chain of balls holds for the Gauss
+valuation of a last ball containing $Y$, with exponent $\theta>0$.
+Take $z(Y)$ and $z(U)$ in the common small determinant ball.
+Require that on it the determinants are those of the specialized
+degree-$D$ cohomology with the full Weyl projector. The tests
+$B_i$ act on these same complexes. They include the unpowered
+first readings, with their integral scalings. Any moving word
+included among them uses one fixed sequence of good approximants
+acting on all the relevant regular cochains and on their
+weight-compatible distribution window. Its donor-section reading
+is required to be the evaluation of this actual operator.
+Use the uniform coefficient estimates of
+Proposition~\ref{prop:odd-rm-graph-coefficients} for these tests,
+including the full operator with the identity test on the original
+sequence. Suppose each target lift has $v_2(a)=s<\infty$.
+This last condition holds after shrinking if it holds on the
+whole fibre of $o$.
+
+At every finite-extension point $y$ of $Y$ and for every finite list
+of readings there are a lift $\ell\mid y$ and simultaneous regular
+characters at the actual graph coordinate $z(y)$ converging on
+this list to the values at $\ell$. Their complete leading values
+converge to $a(\ell)$.
+
+For the low-weight conclusion use a single finite window over
+weight and graph coordinates, fixed before choosing $y$ or the
+tests, which contains the candidates of leading slope $s$ for
+all sufficiently late regular weights at these coordinates.
+Assume its high comparison carries the given operators, and that
+on the retained compatible old factors its middle cohomology is
+finite projective and computes the derived fibres. Then at every
+such $y$ a single lift and a single character of the actual
+scalar-two window at $z(y)$ realize all the readings at once.
+\end{proposition}
+
+\begin{proof}
+Apply the proof of
+Proposition~\ref{prop:odd-rm-occupied-terminal} on $U$.
+For a finite list of integral unit tests $T=1+\sum_i t_i B_i$,
+$|t_i|<1$, this gives common subsequential limits
+$c_{i,T}(z)$ of the degree-$i$ reciprocal coefficients and
+\[
+                \sum_{i\ge0} c_{i,T}(z)(aT)^{-i}=0
+\]
+on the occupied section. The leading operator includes the
+residual and central selectors on both sides of this comparison.
+The coefficients of the integral graph series lie in the integers
+of one finite coefficient field for this finite list. Coefficientwise
+convergence in those integers gives uniform convergence at fixed
+reciprocal degree on each strictly smaller graph polydisc by
+truncation in total graph degree. The uniform estimates
+$v_2([X^i]P_{j,T})\ge L\max(0,i-C_L)$ hold at both $z(U)$ and
+$z(Y)$ for every $L>0$. Here $P_{j,T}$ is the high middle
+determinant at weight $k_j$.
+
+Fix $y$. On a nonzero leading slot the individual readings are
+integral. This also follows, when integrality is expressed in terms
+of endomorphism determinants, by inserting arbitrarily large
+positive powers of the individual test into the full leading
+operator. Thus each $T$ is a unit there and at each lift.
+Write $b=aT$. Take the finite-algebra norm of
+$\sum_{i=0}^N c_{i,T}(z)b^{N-i}$. It has norm at most one
+on $D^+$ by integrality. On the section use the omitted tail.
+For $N\ge C_L$ this factor has valuation at least $L(N-C_L)$
+when $L>v_U(b)$, with $v_U(b)$ denoting the common valuation
+on the section. All other factors are integral. At $y$ the norm
+therefore has valuation at least $\theta L(N-C_L)$. Divide by
+the norm of $b^N$ at $y$. The result is
+\[
+ \prod_{\ell\mid y}
+  \left(\sum_{i=0}^N c_{i,T}(z(y))b(\ell)^{-i}\right)^{e_\ell},
+ \qquad
+ v_2(\text{product})\ge\theta L(N-C_L)-mNs .
+\]
+The exponents are the geometric local Artin lengths. Filtering
+each local fibre algebra by its maximal ideal computes this norm,
+including ramified fibres. Choose $L>s$ and $\theta L>ms$, in
+addition to the donor bound. Each series converges and the product
+has limit zero. A lift $\ell_T$ therefore satisfies
+$P_{j,T}(z(y),b(\ell_T)^{-1})\to0$ along the selected sequence.
+The uniform tail estimate justifies taking this limit in the high
+determinants at the indicated graph point.
+
+There is a uniform integer $r$ bounding the number of high
+simultaneous slots of leading valuation at most $s$. Scale $X$
+in the single determinant $P_{j,1}(z(y),X)$ by a scalar of
+valuation $-s$. Its constant term is one, and for $i>C_L$
+the coefficient valuation is at least $(L-s)i-LC_L$. The
+largest index attaining the Gauss norm is uniformly bounded.
+Factoring the scaled polynomial gives the count, with algebraic
+multiplicity. Commuting operators admit simultaneous upper
+triangularization, so equal leading eigenvalues still count every
+diagonal slot. In the test determinant the factors from slots of
+valuation greater than $s$ have absolute value one. As the
+product tends to zero and at most $r$ factors remain, at least
+one slot approximates the indicated product reading with error
+tending to zero.
+
+For $l$ readings use $mrl+1$ tests
+$T(t)=1+\sum_{i=1}^l t^i B_i$ at distinct $|t|<1$. At each late
+weight some pair consisting of a slot and a lift serves at least
+$l+1$ tests. Inverting their Vandermonde matrix gives convergence
+of the leading value and of all products with the individual
+readings. There are only finitely many inverses. After retaining
+one lift on a subsequence, divide by its nonzero $a$ and undo each
+fixed integral scaling. The leading valuations eventually equal $s$.
+
+For the last assertion let $M$ be the stated finite projective
+middle module on the full cut (or the direct sum of its retained
+factors). Its commutative endomorphism image $B$ is finite over
+the weight--graph affinoid, since that affinoid is Noetherian.
+Over the common finite coefficient extension for $y$ and its
+lifts, the associated finite affinoid space is compact in the
+Berkovich topology. The regular characters give points of it.
+A cluster point lies over $(2,z(y))$. For each operator in the
+finite list its evaluation equals the asserted value, since the
+absolute value of the difference from that scalar tends to zero.
+The fibre is finite. Moreover its points occur in the actual
+module. Indeed $M$ is a faithful finite $B$-module and hence
+has support all of $\operatorname{Spec}B$. At each maximal ideal
+over the fibre, Nakayama gives a nonzero composition factor of
+the required character in the specialized module. This reasoning
+allows nilpotents in the fibre of $B$ and uses no base-change
+identity for an image algebra. Finally the finitely many pairs
+of a lift and a low character have the finite intersection
+property for the required readings, by applying the result to
+unions of finite lists. One pair realizes the full collection.
+\end{proof}
+
+The two finite cuts in this application deserve to be recorded.
+For the full parahoric operator $wUx^M C_+G$ one cuts strictly
+above $s$, avoiding all term slopes at the origin, before shrinking
+the disk. On the all-plus summand
+Proposition~\ref{prop:odd-rm-positive-weight-window} supplies
+the graph moment comparison at the regular weights. To discard
+a different sign in the full determinant one uses the uniform
+norm bound on $a_v^2-1$ tending to zero with $|z|$, where $a_v$
+is a Taylor sign generator. On its negative sector the reading of
+$1+a_v$ tends to zero uniformly, since $a_v-1$ has the absolute
+value of $2$ there on a sufficiently small ball. The remaining
+factors have integral product. Shrinking excludes such slots from
+leading slope $s$. To use a strictly interior Borel cut one also
+needs the lift from each bounded first refinement to that cut
+on the same small graph. In the positive raw convention the local
+bounds for the two translations in residue-size valuation are
+$a_v'+1$ and $2a_v'$, respectively, with $a_v'$ the slope of
+the unpowered arithmetic Siegel reading. With the actual
+Levi-to-Iwahori comparison these give a single cutoff by undoing
+the fixed averaging factors. A parahoric moment isomorphism by
+itself only supplies the preceding parahoric conclusion.
+
+\begin{lemma}\label{lem:odd-rm-moving-interior-cut}
+At a regular algebraic weight $k$ and a finite graph point use the
+ordinary raw Iwahori cochain actions and their smooth unitary central
+normalization. Fix a joint parahoric tuple on the genuine middle
+fibre with nonzero first readings $S_v$. Assume the parahoric to
+Iwahori pullback is the usual trace summand on this same graph.
+With $Q$ the residue size and $a'=v_Q(S_v)$, $v_Q(Q)=1$, the tuple
+admits a simultaneous completion whose two unaveraged, algebraically
+normalized positive readings have valuations at most $a'+1$ and
+equal to $2a'$, respectively. Here the normalizations are the ones
+adding $k-3$ and $2(k-3)$ to the smooth unitary valuations of
+$t_2$ and $t_1^2$ below. Averaging subtracts $4$ and $6$,
+respectively.
+\end{lemma}
+
+\begin{proof}
+Work one place at a time in paired upper triangular coordinates.
+For the unnormalized sums write $[g]=[IgI]$, and put
+\[
+ t_1=\operatorname{diag}(1,1,\varpi^{-1},\varpi^{-1}),\quad
+ t_2=\operatorname{diag}(1,\varpi^{-1},\varpi^{-1},\varpi^{-2}),
+ \quad c=\varpi^{-1} I_4 .
+\]
+Pullback from the Siegel parahoric is injective by the nonzero
+trace index. The $t_1$ sum on this image is the same at both
+levels: it commutes with the compact Levi and has the same three
+symmetric radical parameters modulo $\varpi$. Its unpowered
+raw eigenvalue $l$ has $v_Q(l)=a'-(k-3)$ in the stated unitary
+normalization. The central reading $[c]$ is a unit in this
+normalization. For the genuine global coefficient this valuation
+also follows by raising the central idele to a ray-class power,
+expressing that power as a rational scalar times compact units,
+and applying the cancelling algebraic scalar and unitary
+similitude factors.
+
+Let $s$ interchange the two Levi coordinates and their partners,
+and put $A=[s]$, $B=[s t_2]$, and $X=[t_2]$. On the whole
+Iwahori graph the raw sums satisfy
+\[
+ (A+1)(A-Q)=0,\quad X=AB,\quad B^2=[c][t_1]^2,qquad
+ [A,[t_1]]=[B,[t_1]]=0,
+\]
+where the last two brackets denote commutators. On the $Q+1$
+Levi flags, $A$ sums over the other flags, giving its quadratic
+identity. The numbers of right cosets for $s,t_1,t_2,s t_2$
+are $Q,Q^3,Q^4,Q^3$. Indeed the positive-root valuations of
+$t_2$ on $a/b,b^2/\mu,ab/\mu,a^2/\mu$ are $1,0,1,2$;
+multiplying by $s$ interchanges the positive and negative Levi
+root groups and cancels its one unit of root length. The other
+root contributions sum to three. For the squares and mixed
+products, $(s t_2)^2=ct_1^2$ has index $Q^6$, and the products
+of $t_1$ with $s$ and $st_2$ have indices $Q^4$ and $Q^6$ in
+either order. These products have full product index. Summing
+over right coset representatives therefore gives the asserted
+single double coset with multiplicity one. The same identities
+hold on the marked cochains: each pair of lifts transports the
+coefficient by the product of its two representatives, and
+changing a representative gives the original marking relation.
+
+Restrict to a nonzero common eigenspace for the first, central
+and specified away readings; the space is stable under $A,B$.
+If it has dimension $d'$, invertibility and the displayed
+identities give
+\[
+ v_Q(\det A)\le d',\qquad v_Q(\det B)=d'v_Q(l),\qquad
+ v_Q(\det X)\le d'(1+v_Q(l)).
+\]
+Some $X$-eigenvalue therefore has valuation at most $1+v_Q(l)$.
+Retain its eigenspace. The other places preserve it, so this
+choice can be made at every place in succession. The positive
+torus sums commute and have a common character there. Adding
+$k-3$ for $t_2$ and $2(k-3)$ for $t_1^2$ yields the claims.
+Their right-coset counts are $Q^4,Q^6$ and give the conversion
+for the averaged operator. The fixed residue and ramification
+degrees in the full restriction of scalars multiply these
+local bounds by fixed positive integers. Bounded first slopes
+thus give a common interior cutoff before $k$ varies.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-generic-matching-pair}
+Under the low-weight conclusion of
+Proposition~\ref{prop:odd-rm-moving-endpoints}, on an integral
+arithmetic polydisc there is a finite integral cover dominating the
+polydisc on which one lift and one generic low Hecke character
+satisfy all the specified equations simultaneously. This character
+occurs on the pullback of the same arithmetic window.
+\end{proposition}
+
+\begin{proof}
+Set $A=\mathcal O(Y)$. Pull the scalar-two middle module back along
+the actual $z$, and take its common finite Hecke image $B_Y$ after
+this base change. Let $L_Y$ be the first-reading algebra over $A$.
+In the finite algebra $L_Y\otimes_A B_Y$ quotient by all
+differences between corresponding readings, including the leading
+reading. The ideal is finitely generated, even for an infinite
+set of matched tests. Every finite-extension point is in the
+image on spectra by Proposition~\ref{prop:odd-rm-moving-endpoints}.
+The image is closed by finiteness, and these points are Zariski
+dense. The finitely many minimal components have closed images
+whose union is $Y$. Irreducibility gives a minimal prime with
+image $Y$. Its reduced quotient is finite integral over $A$.
+The two projections give the promised lift and Hecke character
+over its fraction field. Faithfulness of the middle module for
+its actual image, localization and Nakayama give occurrence.
+All further tests whose matched values have been included already
+hold on this component. The construction requires neither an
+analytic section through a prescribed lift of $o$ nor dominance
+of the map $Y\to Z$.
+\end{proof}

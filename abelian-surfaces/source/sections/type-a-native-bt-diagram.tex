@@ -1,0 +1,195 @@
+\begin{proposition}[Realization of the scalar evaluation and first-face diagram]
+\label{prop:native-bt-scalar-diagram}
+On the native common-multiplier tower of
+Proposition~\ref{prop:canonical-native-deck-graph}, take critical compact character
+$\lambda=(1,1;2)$ at every embedding, its specified outside character and its
+original smooth finite labels. For the old scalar source use the independent
+synchronized trace jets of Proposition~\ref{prop:bt-jet-evaluation}. The evaluation,
+reverse evaluation, horizontal operators, first-face coefficient inclusions and
+connecting maps used in Proposition~\ref{prop:bt-punctured-standard-return},
+together with the finite Hodge-line proper complex and its support terms, belong to
+one bounded perfect diagram of that proposition. The evaluation and its reverse have
+their original identities, strict augmentation gives the actual original canonical
+realization, and its all-closed row has the projectivity and base change of
+Corollary~\ref{cor:bt-closed-row-projective} on the indicated primary near strict
+augmentation.
+\end{proposition}
+\begin{proof}
+Put $l=1+\epsilon$, $\epsilon^2=0$ at one embedding, and $\alpha=(1,-1;0)$ for the
+Siegel Levi root. The exact presentation of the scalar parabolic source by the
+Borels of weights $(l-1,l+1;2)$ and $(l,l;2)$ has differential $f_\alpha$ by PBW, as
+in Proposition~\ref{prop:bt-jet-evaluation}. On analytic charts this is a fixed
+first-order differential operator. On a compact frame the varying character is the
+original fixed character times $1\pm\epsilon\log(\det A_0/\nu)$. Its inverse is
+bounded too, and its pairing with the outside character fixes the compact central
+and smooth finite labels. It therefore defines a coefficient on the original induced
+torsor. Taking the completed dual reverses the BGG arrow. The closed map is
+restriction in the source variable $Y$ followed by projection to its top exterior
+coefficient,
+\[
+ f(X;Y)\,dY_1\wedge dY_2\wedge dY_3\longmapsto f(X;0).
+\]
+The frame $X$ is still present. Before the outside character this coefficient
+transforms as $\nu^{-4+l}(\det A_0)^{3-l}$: the scalar dual source contributes
+$\nu^{-1+l}(\det A_0)^{-l}$ and the top exterior $\nu^{-3}(\det A_0)^3$. It gives
+the closed rank-one Levi module of weight $(l-3,l-3;2)$ with the same completed-dual
+outside line. Its BGG presentation uses its shift by $-\alpha$ and the same fixed
+root derivative.
+
+Write $u=(1,s_\beta,s_\beta s_\alpha,s_\beta s_\alpha s_\beta)$, with $s_\alpha$
+swapping the two entries and $s_\beta$ changing the sign of the first. Use
+$\rho=(-1,-2;0)$. On the four Bruhat cells the finite Hodge-line highest weights are
+$-u^{-1}w_{0,M}(2,2;-2)$. In their order the weights and roots for the two BGG
+columns are
+\[
+\begin{array}{c|c|c|c}
+ j & \mu_j & r_j & c_j=u_j^{-1}w_{0,M}\rho+\rho\\ \hline
+ 0&(-2,-2;2)&(1,-1;0)&(-3,-3;0)\\
+ 1&(2,-2;2)&(-1,-1;0)&(1,-3;0)\\
+ 2&(-2,2;2)&(-1,-1;0)&(-2,0;0)\\
+ 3&(2,2;2)&(1,-1;0)&(0,0;0).
+\end{array}
+\]
+These are obtained by applying the two indicated reflections. The transformed Levi
+coroot pairs to zero with each $\mu_j$, yielding a two-term rank-one BGG resolution
+with inducing weights $\mu_j,\mu_j-r_j$. Its completed germ differential is the
+rank-one derivative on the transported chart. The constant solutions give the finite
+coefficient. A primitive on a smaller ball is given by termwise integration with
+denominator $n+1$ on a monomial of degree $n$. On the first face the germ and its
+quotient by constants are the two induced dual-Verma coefficients computed in
+Proposition~\ref{prop:bottom-siegel-face} and
+Corollary~\ref{cor:finite-first-face-injections}. Thus the first-face quotient and
+line inclusion are genuine induced coefficients and the actual derivative row.
+
+For highest weight $\mu$ at this vertex the inducing differential is $\mu-c_j$ and
+the torus compensation is $\lambda-\mu+c_j$. Their sum is $\lambda$. This is the
+normalization of \cite[Theorems~4.6.60--4.6.61]{TypeA-BCGP-author} in the 241-page
+author version, on its finite and Verma terms respectively. On the closed trace jet
+replace $\mu_0$ by $(l-3,l-3;2)$ and $\lambda$ by $(l,l;2)$. The two inducing
+weights become $(l,l;2)$ and $(l-1,l+1;2)$ and the compensations are $0$ and
+$\alpha$. The fixed differences $\lambda-d\nu$ are external algebraic characters of
+$T$. Apply \cite[Proposition~3.4.18]{TypeA-BCGP-author} to the same cell module with
+its two external twists:
+\[
+ \operatorname{HCS}_{w,d\nu}(M)\otimes E(\lambda-d\nu)
+       =\operatorname{HCS}_{w,\lambda}(M).
+\]
+The character is pulled back along $\operatorname{Stab}_B(w)\to B\to T$ and retains
+the full value on the original compact subgroup and the chosen positive uniformizer,
+including $E(\alpha)$ in the second closed column. The common change of both
+inducing weights on the closed jet is $(\epsilon,\epsilon;0)$, the differential of
+the genuine small-chart Levi character $1+\epsilon\log(\det A_0/\nu)$. Only this
+common change uses multiplication by the inverse character on Levi functions. It
+transports the right transformation rule and its outside factor reciprocally and
+commutes with conjugation since it factors through the Levi abelianization. For the
+fixed positive-generator representatives use the same extension as in the original
+analytic family, so the reciprocal factors cancel. The noncentral fixed $\alpha$ is
+used solely on the external torus. The middle low degree-two coefficient is the
+rank-one analytic variable $r$ of Proposition~\ref{prop:bt-jet-evaluation}. At
+$\epsilon=0$ it is the degree-zero dual Verma coefficient with its outside line. Its
+two-step nilpotent filtration has two copies of that coefficient as graded pieces.
+The actual extension is defined by the bounded coordinate changes and the displayed
+$1+\epsilon\log$ factors on the torsor. This middle object can also be represented
+by the cone of the preceding evaluation; its extension need not split.
+
+To verify boundedness of the representatives of the reverse map, consider the
+arbitrarily large Taylor degrees whose three-adic valuations can approach the low
+weight. On the scalar source the relative quartic
+\[
+ G(A)=A(A-\epsilon)(A-1)(A-1+\epsilon)
+\]
+has a bounded nullhomotopy on shrinking charts. On the group germ use its two
+commuting translation actions. Resolve the inducing parabolic character by its
+finite Chevalley complex induced to $U(\mathfrak g)$. Its terms are finite free over
+$U(\mathfrak g)$ with the finite jet coefficients, and PBW shows it is a resolution
+since induction is free over the right parabolic enveloping algebra. For the left
+moving radical the action on full group functions is free translation in the radical
+coordinate of a local product chart. Relative de Rham integration computes its
+invariants in degree zero and is bounded on smaller balls. On these invariant
+functions the relative Harish--Chandra equality of
+Lemma~\ref{lem:separate-geometric-quartic} is an equality of differential operators
+comparing left and right translations. In the relative Harish--Chandra algebra the
+orbit polynomial for the Levi center vanishes after imposing the right character.
+Consequently $G(A)$ is a sum of horizontal-center polynomials times
+$Z-Z(\lambda+\rho)$ for finitely many right central $Z$. Their scalar values are
+those of the scalar generalized Verma, which is a quotient of the Borel Verma. Each
+of these central differences induces zero on the module resolved by the above free
+resolution. Successively lift the zero map to a nullhomotopy in its finite free
+complex. Its matrices have entries in the enveloping algebra over the finite jet
+algebra. Precomposition with the homotopies and postcomposition with the horizontal
+polynomials gives the required homotopy on the group-germ complex. The entries act
+by finite-order differential operators and the free translation integration
+introduces only positive integer denominators.
+
+These homotopies transport along the specified restriction diagram: a conjugate of a
+chosen free-resolution lifting homotopy differs from the prescribed transport by a
+cycle of negative degree in the Hom complex of the two resolutions. Negative
+cohomology is zero, since its resolved objects are modules in degree zero. Fill the
+cycle, then fill the successive negative-degree cycles on the finite strings of
+arrows in the bar unrolling. On a chart of group-arrow parameters tensor the
+resolution with its analytic coefficient algebra. It stays a finite free resolution
+over the enlarged enveloping algebra by the same PBW and Chevalley argument. The
+lifted matrices are finite sums of enveloping-algebra elements with analytic
+coefficients and are bounded on smaller affinoids. The argument applies to a map
+between two different inducing modules as well. Take cones after these comparisons.
+Computing the double Lie complex by its right parabolic de Rham contraction instead
+gives the scalar $Y$-coordinate model from Proposition~\ref{prop:bt-jet-evaluation}.
+Pullback and integration on nested radii give the bounded comparison homotopies,
+including the insertions between successive factors when transporting a polynomial
+in $A$.
+
+Choose a polynomial $e$ equal to one modulo $A(A-\epsilon)$ and zero modulo
+$(A-1)(A-1+\epsilon)$, using the unit resultant. Since $\epsilon^2=0$, $A^3e=Gg$ for
+a polynomial $g$. On the closed chart the raw scalar on Taylor degree $n$ and
+exterior degree $j$ is $A=n+3-j+\epsilon$, and its differential preserves $n-j$. The
+projection to $n+3-j=0$ retains exactly the constant top coefficient. On the other
+shells $A^{-3}$ exists termwise: $(N+\epsilon)^{-1}=N^{-1}-\epsilon N^{-2}$ for
+nonzero $N$. This is bounded on a strictly smaller radius because $|N^{-1}|_3\le
+|N|_\infty$. On this complement compose $A^{-3}$ with the nullhomotopy of
+$G(A)g(A)$, projecting to the complement on both sides. The result contracts $e(A)$
+there and $e(A)$ acts by identity on the retained shell. On the middle chart after
+$u$-integration use $A=n+2-j$, where $n$ is the $t$-degree; its zero shell is
+precisely $t$-degree zero in degree two. The full-rank chart is an ordinary bounded
+de Rham contraction with a high scalar on its surviving coefficient. All operations
+retain the base variables and the off-diagonal incidence data.
+
+On the resolved surviving hearts the two diagonal horizontal actions are zero and
+$\epsilon$. Computing on the explicit orbit representatives gives these actions up
+to the same bounded contractions. Extend the diagonal contractions over the bounded
+directed support and \v{C}ech diagram by the finite perturbation series for its
+strictly upper-triangular incidence differential. In the fixed finite bar unrolling
+off-diagonal terms increase bar degree; keep those terms and the original coordinate
+changes acting on the source variables. The resulting differential and horizontal
+action have the form
+\[
+ d_J=\begin{pmatrix}d_D&k\\0&d_C\end{pmatrix},
+ \qquad A_J=\begin{pmatrix}0&n\\0&\epsilon\end{pmatrix},\qquad q=(0,1).
+\]
+If diagonal transfers were initially only homotopic to the indicated scalars,
+subtract the commutator of the differential with those diagonal homotopies. This
+retains their derived horizontal action and corrects $n$ by the actual incidence
+compositions through $k$. Commutation gives $d_Dn-nd_C+\epsilon k=0$. Hence
+$s=(n,\epsilon)^{\rm t}$ is a chain map with $sq=A_J$ and $qs=\epsilon$. The
+uniqueness in Proposition~\ref{prop:bt-jet-evaluation} identifies it with the actual
+reverse. The first-face identity uses the bounded overlap primitive and its actual
+ambient variables from Proposition~\ref{prop:bottom-siegel-face}.
+
+The contractions have at most polynomial loss in Taylor degree, absorbed by
+$(r/R)^n$ on nested radii $r<R$. Compactness of the acting group bounds analytic
+changes of coordinates on these finitely many charts. The finite positive
+transitions are inverted only in the chosen nonzero spectral window, using its
+original coordinate inverse; if a power is used, retain the original unpowered
+operator through the finite geometric-sum identity. Pullback along an away-level
+marking only extends the bases and their finite labels, since the prime-to-three
+isogeny transports the three-frame integrally and finite-sum trace preserves the
+bounds. Form all exterior products on the diagram of coefficient sheaves before
+global realization. Apply Proposition~\ref{prop:canonical-native-deck-graph} once to
+this finite diagram, retaining the actual open--closed triangles, original canonical
+finite Hodge line and its finite Bruhat filtration. Derived reduction of this one
+diagram gives the required synchronized jets. At the strict critical weight,
+Proposition~\ref{prop:finite-bp-supported-boundary} gives the canonical finite-line
+concentration, and the cancellation argument in
+Corollary~\ref{cor:bt-closed-row-projective} gives projectivity on the finite jet
+neighborhood. The comparison with the original local arithmetic tensor factors
+applies only to its designated whole arithmetic source.
+\end{proof}

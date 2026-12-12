@@ -1,0 +1,494 @@
+\subsection{Finite Fourier inversion and traces on a positive spectral window}
+\label{sec:fourier-spectral-traces}
+
+The goal is to transport a polynomial identity in finitely many moving
+good readings from proper classical cohomology to a reduced positive
+Hecke algebra. The cochain ranks at auxiliary level may grow. The
+bounded degrees of the complexes, the fixed old factorization at
+augmentation and the integral actions before spectral projection are
+part of the input.
+
+Fix the ring of integers $\mathcal O$ in a finite extension $E$ of
+$\mathbf Q_2$, a uniformizer $\varpi$, and the valuation $v(\varpi)=1$.
+Write $\Delta_n=\prod_{j=1}^t\mathbf Z/2^{a_{j,n}}$ with
+$a_{j,n}\to\infty$ for each $j$, and put $S_n=\mathcal O[\Delta_n]$.
+Choose a generator $\delta_{j,n}$ for each factor. At a fixed regular
+weight suppose the proper positive-level complex $C_n$ is represented
+in a common finite range of degrees by based finite free $S_n$-modules.
+Suppose $F_n$ and the good readings are integral degree-zero chain
+maps. Their actions commute up to integral homotopy, including for the
+moving words in the readings used below. A common bound after clearing
+one fixed denominator in a homotopy suffices for the subsequent analytic
+construction. A simultaneous packet means a character of the commuting
+cohomological image over an algebraic closure, in any degree and at any
+diamond character.
+
+\begin{lemma}\label{lem:fourier-positive-level}
+Let $b_n$ be integral good expressions such that $v(\lambda(b_n))\ge L_n$
+on every simultaneous packet at level $n$, where
+$L_n-v(|\Delta_n|)\to+\infty$. For any integral good word $z_n$ and
+any fixed $Q(T)\in E[T]$, every coefficient of
+\[
+     \operatorname{str}_{S_n[1/\varpi]}
+           (z_n b_n Q(F_n)\mid C_n[1/\varpi])
+\]
+has valuation at least $L_n-v(|\Delta_n|)-c_Q$. Here $c_Q\ge0$ is
+any integer clearing the denominators of $Q$ by multiplication by
+$\varpi^{c_Q}$.
+\end{lemma}
+
+\begin{proof}
+The supertrace on cochains is the sum of the matrix traces with sign
+$(-1)^i$ in degree $i$. If $h$ has degree $-1$, the terms of the
+supertrace of $dh+hd$ cancel in adjacent degrees by
+$\operatorname{tr}(AB)=\operatorname{tr}(BA)$ for rectangular
+matrices. This identity follows by summing $A_{ij}B_{ji}$. The
+supertrace thus depends only on the homotopy class and commutes with
+scalar extension. At a character $\xi$ of $\Delta_n$, characteristic-zero
+specialization is exact since the group algebra over a splitting field
+is the product of its character factors. Choose bases of boundaries,
+lift bases of cohomology to cycles, and lift bases of the next
+boundaries to cochains. The two boundary contributions of a chain
+map have equal traces in consecutive degrees. The specialized supertrace
+is therefore the alternating trace of the induced cohomological maps.
+Each integral map has integral eigenvalues since it preserves the
+finite $\mathcal O$-lattice in rational cohomology given by integral
+cohomology modulo torsion.
+
+The commuting cohomological matrices are simultaneously triangular
+over an algebraic closure. An eigenspace of one nonscalar operator
+is a proper invariant space, and induction on the dimensions of this
+space and its quotient gives a common flag. In a common diagonal
+entry the factor from $b_n$ has valuation at least $L_n$. Thus for
+the indicated supertrace $t_n$ one has $v(\xi(t_n))\ge L_n-c_Q$ for
+every $\xi$. For $\delta\in\Delta_n$, Fourier inversion gives
+\[
+       [\delta]t_n=|\Delta_n|^{-1}
+                   \sum_{\xi}\xi(\delta)^{-1}\xi(t_n).
+\]
+Indeed the sum of a nontrivial character of the dual group is zero
+by translation, while the sum of the trivial character is $|\Delta_n|$.
+The character values are units. This proves the estimate independently
+of all ranks, cohomological multiplicities and packet coefficient fields.
+\end{proof}
+
+Here is a finite-level criterion for the valuation hypothesis. Suppose
+that modulo $\varpi^{m_n}$ the good actions have image $T_{n,m_n}$ in
+derived endomorphisms, and that the integral readings for each of the
+finitely many words and multiplier values in a test are given modulo an
+ideal $I_n$ with $I_n^h=0$, for a fixed $h$. Assume that on every
+characteristic-zero packet these readings, after specialization modulo
+$\varpi^{\lfloor m_n/h\rfloor}$, are those of an actual integral
+symplectic similitude representation on the specified words. This
+condition concerns the finite-stage Galois law and its identification
+with the packet. A polynomial test which vanishes on the actual tuples
+gives $b_n$ by evaluating the same polynomial on arbitrary integral
+lifts of its readings, after clearing a fixed coefficient denominator.
+Then $L_n=\lfloor m_n/h\rfloor$ works. Indeed, evaluation of a good
+expression on a packet defines a homomorphism on $T_{n,m_n}$ with
+values in the splitting integer ring modulo $\varpi^{m_n}$. An
+expression zero in the derived reduction is null-homotopic on the
+bounded free reduction. Lift its homotopy term by term. Subtracting
+this boundary gives $\varpi^{m_n}$ times an integral chain map, since
+the cochains are $\varpi$-torsion-free. Its cohomological eigenvalues
+are divisible by $\varpi^{m_n}$. The image of an element of $I_n$ has
+$h$-th power zero in the target, hence valuation at least $m_n/h$ up
+to the truncation. After the indicated reduction the choice of lift
+disappears. Substitution into the integral polynomial preserves the
+congruence. One can choose $m_n$ before the words so that
+$\lfloor m_n/h\rfloor-v(|\Delta_n|)\to\infty$. Direct packet estimates
+for the chosen readings give the same criterion.
+
+For trace and multiplier readings the required packet identification
+follows from a finite-stage continuous law with the actual good
+Frobenius coefficients, provided the packet has its compatible
+integral representation with the same good coefficients. In fact,
+compose the law with the packet evaluation just constructed, at
+precision $\lfloor m_n/h\rfloor$. Its trace and multiplier and those
+of the packet reduced to that precision are continuous class functions
+with values in a finite ring (take a finite coefficient field for
+this packet). Every such function on a profinite group factors as a
+set map through a finite group quotient: its finitely many fibers
+are compact open sets and have a common refinement by cosets of
+one open normal subgroup. Take a common quotient for the functions
+being compared. Chebotarev supplies a good Frobenius in each conjugacy
+class of that finite Galois quotient, outside the finitely many excluded
+places. Agreement of the indicated Frobenius coefficients gives
+agreement on the full quotient, hence on every specified word at
+this level, however its letters were chosen. Identical unit
+multipliers have identical inverses modulo the same ideal. This
+argument applies to a law on the stage group or to its pullback
+along a surjection from the relevant absolute Galois group.
+
+For moving letters $g=(g_n)$ in an ultraproduct
+$G^*=\prod_{\mathcal U}G_n$ the tuples in this criterion use the
+same letters $g_n$ in every occurrence at level $n$. Matrix identities
+valid for arbitrary tuples in $\mathrm{GSp}_4$ then hold on every
+packet tuple. More generally, suppose the actual packet representations
+are representations of the $G_n$ and a polynomial identity is valid on
+all representations of $G^*$ in $\mathrm{GSp}_4$ over algebraically
+closed extension fields of $E$. It holds on all packet tuples on a set
+in $\mathcal U$. Otherwise choose one violating packet on a set in
+$\mathcal U$. Their matrices define a representation of $G^*$ over the
+ultraproduct of the algebraically closed coefficient fields. This is a
+characteristic-zero field containing $E$ diagonally. Nonzero elements
+have termwise inverses on a set in $\mathcal U$, and each nonconstant
+polynomial of fixed degree has a root by choosing a root at each index.
+A nonzero polynomial evaluation on the chosen set stays nonzero in
+this field, a contradiction. Discarding its complement has no effect
+on the subsequent ultralimits. For a rational matrix formula with
+a Gram determinant in its denominator, clearing the denominator and
+multiplying by one additional copy of the determinant gives a polynomial
+test vanishing also at tuples where that determinant is zero.
+
+\paragraph{A trace on sequences of matrices.}
+Fix a nonprincipal ultrafilter $\mathcal U$. For sequences of
+nonnegative integers $s=(s_n)$ and $r=(r_n)$ let
+\[
+   \mathcal L^{+}_{r,s}=\varprojlim_{j}
+       \prod_{\mathcal U}\operatorname{Mat}_{r_n,s_n}
+                                      (\mathcal O/\varpi^j).
+\]
+Composition is rectangular matrix multiplication at each precision.
+Reduction from the inverse limit onto a fixed precision is
+surjective by lifting entries. Its kernel at precision $j$ is
+$\varpi^j\mathcal L^{+}_{r,s}$. Indeed, at precision $j+k$ divide
+the entries, on a set in $\mathcal U$, by $\varpi^j$ and reduce
+modulo $\varpi^k$. The result is independent of the choices and
+compatible in $k$. The same calculation shows that multiplication by
+$\varpi$ is injective in the inverse limit. Consequently
+$\mathcal L_{r,s}=\mathcal L^{+}_{r,s}[1/\varpi]$ is a Banach space
+with this lattice as unit ball. Multiplication has norm at most one
+on unit balls. At precision $j$ the trace of a square matrix has
+a unique prevailing value in the finite ring $\mathcal O/\varpi^j$.
+These values are compatible and define a norm-at-most-one functional
+$\tau_r:\mathcal L_{r,r}\to E$ with $\tau_r(XY)=\tau_s(YX)$.
+For fixed $r_n=r$, $s_n=s$, the entire rectangular space is
+$\operatorname{Mat}_{r,s}(E)$, because a matrix of fixed size over
+$\mathcal O/\varpi^j$ takes one prevailing value. In this corner
+$\tau$ is the ordinary trace.
+
+Put $R_j=\mathcal O[[X_1,\ldots,X_t]]/(\varpi,X_1,\ldots,X_t)^j$.
+The substitution $\delta_{i,n}\mapsto1+X_i$ identifies the
+corresponding augmentation jet of $S_n$ with $R_j$ for all large
+$n$. Indeed the coefficient of $X_i^a$, $1\le a<j$, in
+$(1+X_i)^{2^{a_{i,n}}}-1$ has $2$-adic valuation at least
+$a_{i,n}-v_2(a)$, and higher monomials already vanish in $R_j$.
+The group ring presentation by these relations gives the asserted
+identification in both directions. Each jet has unique monomial
+coefficients of degree $|\gamma|<j$ taken modulo
+$\varpi^{j-|\gamma|}$. Expanding the matrix jets in these monomials
+identifies their compatible ultraproducts with formal series
+$\sum_\gamma M_\gamma X^\gamma$ with
+$M_\gamma\in\mathcal L^{+}_{r,s}$. For a fixed $\gamma$, the
+precision $j=k+|\gamma|$ gives its coefficient modulo $\varpi^k$;
+conversely finitely many such coefficients reconstruct each jet.
+These identifications commute with finite sums and composition.
+
+For $c\ge1$, put $A=E\langle y_1,\ldots,y_t\rangle$ and
+$X_i=\varpi^c y_i$. The evaluated series belong to the complete
+space $\mathcal L_{r,s}\langle y\rangle$ of restricted series with
+the coefficient supremum norm. The tail of degree at least $l$ has
+norm at most $|\varpi|^{cl}$ on integral input. Continuous
+coefficientwise extension of $\tau$ gives maps to $A$ with the
+same rectangular cyclicity, since polynomial truncations converge.
+These operations act on the patched Banach terms. At finite
+constant precision a rectangular matrix ultraproduct acts on the
+corresponding ultraproduct of column modules and preserves its
+unit lattice. Taking limits and then restricted series gives its
+bounded action. This also identifies these terms with the family
+constructed from the original free jets: expand each column module
+over $R_j$ in the finitely many monomials of degree $<j$. Its
+coefficient of $X^\gamma$ belongs to the corresponding column
+ultraproduct modulo $\varpi^{j-|\gamma|}$. On choosing compatible
+lifts of a basis of the column ultraproduct modulo $\varpi$,
+these descriptions identify the column jets with free jets on
+that same basis. Indeed, successive reduction by powers of
+$\varpi$ gives surjectivity of the basis map at each fixed constant
+precision. Independence follows by taking a coefficient of least
+valuation in a finite relation, dividing by its power of $\varpi$
+in the constant precision modules and reducing modulo $\varpi$.
+Thus the restricted series act on the Banach family in compatible
+constant bases. Products, homotopies and inclusions computed in the
+matrix-sequence spaces act by the same maps there. The analytic
+substitution takes place after passage to the jets and their limit.
+
+\begin{proposition}\label{prop:fourier-patched-window}
+Assume that at diamond augmentation the maps $F_n$ are chain
+homotopic, with a common integral bound, to
+$K_n=\beta_n\alpha_n$, where the chain maps $\alpha_n,\beta_n$
+go to and from one fixed bounded complex of finite free old
+$\mathcal O$-modules and are uniformly bounded. The old complex may
+include a fixed number of copies of the original level. Fix an
+$E$-rational union of nonzero primary factors of the common
+characteristic polynomial of the old composites, as specified in
+the proof. On a sufficiently small diamond polydisc this selects
+a finite free graded spectral subcomplex $N^\bullet$. Every
+bounded good word acts on it in the homotopy category. For $z_n,b_n$
+as in Lemma~\ref{lem:fourier-positive-level}, with patched actions
+$z,b$, one has
+\[
+                      \operatorname{str}_A(zb\mid N^\bullet)=0 .
+\]
+If the old complex over $E$ has cohomology only in degree zero,
+then after shrinking $N^\bullet$ is homotopy equivalent to a
+finite free module in degree zero. It has positive rank whenever
+the selected primary part of the old composite on $H^0$ contains a
+nonzero eigenclass with nonzero eigenvalue.
+\end{proposition}
+
+Lifting the augmentation homotopy bounds the spectrum using
+operators that factor through the finite old complex. A
+polynomial in the compact action approximates its finite spectral
+projector uniformly, and a convergent correction produces an
+idempotent commuting with the differential. Fourier bounds on the
+finite-level traces then identify the supertrace on this summand.
+
+\begin{proof}
+Using the bases of the free terms of $C_n$, lift the given
+augmentation homotopy to the group ring by lifting its matrix
+as a constant matrix. If its sign is chosen so that
+$F_{n,0}-K_n=d_{n,0}H_{n,0}+H_{n,0}d_{n,0}$, replace $F_n$ by
+$F'_n=F_n-d_nH_n-H_nd_n$. It is a chain map in the same homotopy
+class, and its constant term is exactly $K_n$. The group-ring
+coefficients of the new maps have a common bound. Consequently
+their patched matrices $F$ satisfy $\|F-K\|\le C|\varpi|^c$ after
+strict substitution, with $C$ fixed and $K=\beta\alpha$ the
+constant matrix of the augmented maps. This follows from the jet
+expansion, since every term of positive degree acquires at least
+one factor $\varpi^c$. The rectangular maps $\alpha,\beta$ exist
+in the constant matrix-sequence spaces. The matrices
+$J_n^i=\alpha_n^i\beta_n^i$ have fixed size and common bound, so
+their limits $J^i=\alpha^i\beta^i$ are ordinary matrices over $E$.
+With integral maps they are over $\mathcal O$.
+
+Let $\chi(T)=\prod_i\det(T-J^i)$ over all the finitely many degrees.
+Cayley--Hamilton and $(K^i)^l=\beta^i(J^i)^{l-1}\alpha^i$ for
+$l\ge1$ imply $K^i\chi(K^i)=0$ in the sequence algebra itself.
+Factor $T\chi(T)=H(T)G(T)$ into coprime factors, putting the full
+primary powers selected for the window into $H$ and all others,
+including the entire zero primary part, into $G$. Choose by
+B\'ezout $q(T)\equiv1\bmod H$ and $q(T)\equiv0\bmod G$. In
+particular $q(0)=0$. The element $p=q(K)$ is a chain idempotent for the augmented
+differential $d_0$. Over the polydisc its constant extension is a
+graded idempotent. The idempotent for the varying differential
+$d(y)$ will be obtained from $F$ below.
+Put $p_J=q(J)$, $W^i=p_J^i E^{\dim J^i}$ and define
+\[
+ i_0=\beta|_{W},\qquad
+ r_0=(J|_{W})^{-1} p_J\alpha .
+\]
+The nonzero primary part is invertible, so $r_0i_0=1$.
+Writing $q(T)=T l(T)$, one has $l(J)=(J|_W)^{-1}p_J$ with its
+image included back in the old module. This follows on $W$ from
+$Jl(J)=1$, on the other nonzero factors from $Jl(J)=0$, and on the
+zero primary part from divisibility of $q$ by the full zero power
+of $T\chi$. Thus $i_0r_0=p$. These are actual bounded rectangular
+maps in the sequence spaces, including in degrees with $W^i=0$.
+
+Set $z_0=q(F)$. As $c$ increases, $\|z_0-p\|\to0$ uniformly over
+the polydisc by the finite telescoping formula for a polynomial.
+Starting from $z_0$, iterate $z_{l+1}=3z_l^2-2z_l^3$. If
+$a=z_l^2-z_l$, then $z_{l+1}-z_l=(1-2z_l)a$ and
+$z_{l+1}^2-z_{l+1}=(4a-3)a^2$. For
+$M=\max(1,\|p\|+1)$, take $c$ so large that $\|z_0\|\le M$,
+$\|z_0^2-z_0\|=\eta<1$ and $M\eta$ is arbitrarily small.
+Then all iterates have norm at most $M$, successive defects have
+norm at most $\eta^{2^l}$, and successive differences at most
+$M\eta^{2^l}$. These estimates use $|2|,|3|,|4|\le1$ and hold
+also at residue characteristic two. The limit $e$ is an idempotent
+commuting with $F$ and the differential. It is the norm limit of
+fixed polynomials $Q_l(F)$ over $E$, with each $Q_l$ independent of
+$n$. Both $\|e-z_0\|$ and $\|e-p\|$ can be made arbitrarily small.
+The invertible element
+\[
+         u=ep+(1-e)(1-p),\qquad u-1=(e-p)(2p-1)
+\]
+has inverse given by the geometric series and satisfies $up=eu$.
+Degreewise, $i=ui_0$, $r=r_0u^{-1}$ therefore satisfy $ri=1$ and
+$ir=e$. The image of $e$ is identified with the fixed finite module
+$A\otimes_E W^i$ in each degree, with differential $rdi$.
+There is no requirement that $u$ commute with the varying
+differential. At the center this is the original primary summand.
+Since $F$ is invertible on its central finite summand, its finite
+determinant remains a unit on a sufficiently small polydisc.
+
+Here is the descent of the good action to this complex. Write
+$N=eC$, $L=(1-e)C$ for the two summands of the Banach complex,
+and let $A_1=z_0|_N$, $B_1=z_0|_L$. The bound
+$\|e-z_0\|<1$ gives $\|A_1-1\|<1$ and $\|B_1\|<1$ for the
+induced norms on the subspaces. Hence $\|A_1^{-1}\|\le1$.
+For a good chain map $h$ write $Fh-hF=\partial H$, where
+$\partial H=dH+Hd$. This bounded homotopy is obtained by
+patching the finite homotopies and adjusting by the one replacing
+$F_n$ by $F'_n$. For $q(T)=\sum_j q_jT^j$, one has
+\[
+   z_0h-hz_0=\partial H_q,\qquad
+   H_q=\sum_{j\ge1}q_j\sum_{a=0}^{j-1}F^a H F^{j-1-a}.
+\]
+The constant term contributes zero. For $t=e h|_L$ this gives
+$A_1t-tB_1=\partial(eH_q|_L)$. Thus
+\[
+       t=\partial\left(\sum_{a\ge0}
+             A_1^{-a-1}(eH_q|_L)B_1^a\right).
+\]
+The partial sums telescope, with error $A_1^{-a-1}tB_1^{a+1}$
+at the last index $a$, tending to zero. The reverse block
+$(1-e)h|_N$ has homotopy
+$-\sum_{a\ge0} B_1^a((1-e)H_q|_N)A_1^{-a-1}$ by the same
+telescoping. Only the fixed bound $\|B_1\|<1$ controls the
+convergence ratio. The common polydisc therefore works for all
+the good words, even if individual homotopy bounds differ.
+Both off-diagonal blocks are null-homotopic. It follows that the
+assignment $h\mapsto e h|_N$ respects composition in the
+homotopy category: the difference from the compression of a
+product factors through such a block. It respects homotopies
+by projecting their homotopy operators at both ends.
+
+Let $\tau^{\rm alt}$ denote the finite alternating sum of the
+degreewise sequence traces. For fixed $l$ the Fourier bound
+implies that the full finite group-ring supertrace of
+$z_n b_n Q_l(F_n)$ vanishes modulo any fixed $\varpi^j$ for
+all sufficiently large $n$ (or on a set in $\mathcal U$).
+Replacing $F_n$ by $F'_n$ preserves the supertrace by homotopy
+invariance. Passing to a fixed matrix jet commutes with trace
+and with composition. For rational map coefficients one first
+multiplies by a common denominator for this fixed $l$. It follows
+that every coefficient of the resulting formal trace is zero at
+every precision. Strict substitution then gives
+$\tau^{\rm alt}(zb Q_l(F))=0$. Only now pass to $l\to\infty$.
+Norm continuity gives $\tau^{\rm alt}(zb e)=0$, with no uniform
+denominator requirement on the approximating polynomials $Q_l$.
+In each degree rectangular cyclicity gives
+\[
+       \tau(zb e)=\tau(zb\,ir)=\operatorname{tr}(r\,zb\,i)
+         =\operatorname{tr}\bigl(r_0u^{-1}zb\,u i_0\bigr).
+\]
+The last trace is the ordinary trace on the fixed finite corner.
+The compressed chain map $r\,zb\,i$ induces the product of the
+original good actions on the finite complex. Alternating gives the
+desired finite supertrace.
+
+At the center $K=\beta\alpha$ factors through the fixed old
+complex by chain maps. Thus if old cohomology is concentrated in
+degree zero, its action on cohomology in other degrees is zero.
+On its chosen primary summand it is invertible, so this summand
+has cohomology only in degree zero. If a nonzero old class $w$
+satisfies $Jw=\lambda w$ with selected $\lambda\ne0$, then
+$\beta w\ne0$ by $\alpha\beta w=\lambda w$, and
+$q(K)\beta w=\beta q(J)w=\beta w$. This gives positive rank.
+To obtain the relative concentration, choose bases for the finite
+central complex in which the differentials consist of identity
+pairs and zero blocks. The corresponding pivots stay invertible
+on a smaller polydisc. Eliminate each acyclic pair by row and
+column operations (the two neighboring differentials compose to
+zero with that pivot). Repeating in the finitely many degrees
+leaves only a finite free module in degree zero of rank
+$\dim_E H^0(N_0)$. All these splittings persist after base change.
+\end{proof}
+
+\begin{corollary}\label{cor:fourier-positive-reduced}
+At the fixed regular weight, let the Hecke algebra be the actual
+commutative image generated by the same good readings on the finite
+complex in the homotopy category, together with base scalars. In
+each geometric fiber every character of nonzero alternating
+multiplicity annihilates $b$. In a degree-zero window $b$ vanishes
+on the entire reduced Hecke image.
+\end{corollary}
+
+\begin{proof}
+Specialize the finite complex at a geometric point, and extend the
+residue field to an algebraic closure. For the finite set of
+cohomological characters $\lambda$, let $m_{\lambda,i}$ be the
+dimension of the simultaneous generalized eigenspace in degree $i$.
+The trace identity, triangularization and the boundary cancellation
+give
+\[
+      0=\sum_{\lambda}\lambda(z)\lambda(b)
+                         \sum_i(-1)^i m_{\lambda,i}.
+\]
+It holds for every word in the readings by the construction with
+that word as $z_n$, and for every linear combination of their
+specializations over the residue field by linearity. Fix $\lambda$.
+For each other character $\mu$, choose a generating word $z_\mu$
+whose values at $\lambda$ and $\mu$ differ. Insert the product
+\[
+       \prod_{\mu\ne\lambda}
+        \frac{z_\mu-\mu(z_\mu)}{\lambda(z_\mu)-\mu(z_\mu)} .
+\]
+Its value is one at $\lambda$ and zero at each other character.
+The resulting equation in characteristic zero gives
+$\lambda(b)=0$ whenever the alternating multiplicity is nonzero.
+For a degree-zero window of rank $r>0$, each occurring character
+has positive multiplicity. The matrix of $b$ on the geometric
+fiber is therefore nilpotent, with $r$-th power zero by
+Cayley--Hamilton. The entries of $b^r$ vanish at every geometric
+point of the reduced base polydisc, hence vanish in its Tate
+algebra. Equivalently its reduced functions are detected at closed
+points by the affinoid Nullstellensatz. This shows $b^r=0$ in the
+actual image algebra, and proves the claim for its reduction.
+\end{proof}
+
+\paragraph{Transfer to a varying positive family.}
+Suppose the positive open window is a finite projective module of
+constant rank $r>0$ over a product of a diamond polydisc with a
+weight polydisc. Assume the integral good readings and their
+products specialize to the same good correspondences and the same
+moving words in the fixed-weight construction. Suppose that at a
+Zariski-dense set of sufficiently high weights, proper cuspidal and
+open windows compare near every retained Hecke character above
+diamond augmentation, equivariantly for these readings. The proper
+window at these characters is assumed to have the fixed old
+factorization and the degree-zero concentration just proved. The
+comparison and the source of the packet estimates are geometric
+hypotheses about these particular complexes.
+
+Fix one such weight. Its open Hecke image $D\subset
+\operatorname{End}_{A}(M)$ is finite over the diamond algebra $A$:
+the ambient endomorphism module is finite and $A$ is Noetherian.
+Its reduction $D_{\rm red}$ is torsion-free over the domain $A$.
+Indeed, if $a\ne0$ and $a d$ is nilpotent, then $a^m d^m=0$ for
+some $m$. The endomorphism module is torsion-free by projectivity of
+$M$, so $d^m=0$. Each minimal prime of $D_{\rm red}$ contracts to
+zero. For an explicit check, if $a\ne0$ belonged to one minimal
+prime, multiply elements from each other minimal prime which are
+outside the first. Their product is nonzero but its product with
+$a$ lies in every minimal prime, contrary to torsion-freeness.
+The empty product covers the single-prime case. Thus every
+irreducible component is finite and dominant over the diamond
+base and meets augmentation by lying-over.
+
+On each comparison neighborhood the proper trace result makes
+$b$ vanish on the reduced open image. This forces vanishing on
+the entire component. To make the continuation explicit, on a
+component with domain $D'$ choose an augmentation point and a
+comparison neighborhood of that point. A function vanishing on the
+neighborhood has zero image in the completed local ring of the
+component there: restriction to any affinoid neighborhood of a
+rigid point induces the same completed local ring, as follows by
+adjoining rational-domain coordinates with denominators nonzero at
+the point and eliminating those coordinates modulo each power of
+its maximal ideal. Such rational neighborhoods form a neighborhood
+basis. The domain $D'$ injects into its localization there and then
+into its completion by Krull intersection. The function therefore
+vanishes in $D'$. Applying this to each component proves the
+fixed-weight identity on the entire reduced slice, even when the
+comparison neighborhoods depend on weight.
+
+On the full positive projective module the same $b$ is an analytic
+endomorphism. At every geometric point of each tested slice it
+has only zero eigenvalues, since every character of its finite
+image is then on the reduced zero set of $b$. Hence $b^r=0$ on
+each tested slice. Embed the projective module as a summand of
+a finite free module and extend $b^r$ by zero on a complement.
+Every entry of this matrix is a restricted series in the diamond
+variables with coefficients analytic in weight. All its coefficients
+vanish on the Zariski-dense weight set, so each is zero in the
+reduced weight algebra. It follows that $b^r=0$ on the joint family.
+In particular the polynomial test holds in its reduced Hecke image.
+This works one finite test at a time on the same positive source.
+It uses the comparison at every retained augmentation character,
+the integral Fourier estimate for every finite diamond character,
+and degree-zero concentration at the high weights. In general the
+finite supertrace detects precisely the characters for which the
+alternating multiplicity used above is nonzero.

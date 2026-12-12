@@ -1,0 +1,699 @@
+\section{Two unramified periods at a split crystalline point}
+\label{sec:asmp-two-unramified-periods}
+
+Let $K/\mathbf Q_2$ be a finite extension of degree $g$ and
+$E$ a finite coefficient field containing the images of the
+embeddings of $K$. Write $\mathcal R$ for its coefficient Robba
+ring over $K$ and use the character convention in
+\cite[Construction~6.2.4 and Example~6.2.6]{ASMKPX14}.
+Thus $x_\tau:K^\times\to E^\times$ is the embedding $\tau$,
+with Sen exponent $1$ at $\tau$ and zero at the other
+embeddings. This is the negative of the filtration jump.
+
+\begin{lemma}\label{lem:asmp-unsaturated-two-periods}
+Suppose $\mathcal D=U\perp W$ is the orthogonal sum of two
+symplectic rank-two $(\varphi,\Gamma_K)$-modules over
+$\mathcal R$ with the same multiplier. Suppose the labelled
+Sen polynomial of each plane is $X(X+1)$ at every label.
+Let $\alpha,\beta$ be unramified parameters. Assume there
+are nonzero morphisms
+\[
+ l:\mathcal R(\alpha)\longrightarrow\mathcal D,\qquad
+ v:\mathcal R(\alpha\beta)\longrightarrow
+                      \bigwedge\nolimits^2_0\mathcal D,
+                      \qquad l\wedge v=0 ,
+\]
+where the subscript means kernel of symplectic contraction.
+Each plane receives a nonzero morphism from one of
+$\mathcal R(\alpha),\mathcal R(\beta)$. If $l$ takes values
+in just $U$, there is a unique morphism
+$w:\mathcal R(\beta)\to W$ with $v=l\wedge w$.
+No saturation hypothesis on $l$ is needed.
+\end{lemma}
+
+If the first period projects nontrivially to both symplectic
+planes it already gives a period on each. Otherwise contraction
+of the primitive alternating period with the receiving plane
+produces a line in the other plane. The rank-one character
+calculation tracks the algebraic shifts introduced by saturation
+and recovers the original wedge relation.
+
+\begin{proof}
+If both projections of $l$ are nonzero they suffice. Otherwise
+name the receiving plane $U$; this naming imposes no restriction
+on either of the two planes. Over each fraction field of
+$\mathcal R$, the component of $v$ in $\bigwedge^2W$ is zero
+because wedging it with $l$ is injective. The component in
+$\bigwedge^2 U$ is zero because contraction on that line is
+an isomorphism and contraction on $U\otimes W$ is zero.
+The remaining component lies in $\operatorname{span}(l)\otimes W$
+by the wedge equation. These calculations are valid on every
+factor since the coefficient Robba ring is a finite product of
+B\'ezout domains and Frobenius permutes its field factors
+transitively, as in \cite[Notation~6.2.7 and the proof of
+Proposition~6.2.8]{ASMKPX14}. Nonzero morphisms out of the
+character modules therefore have rank one on each factor.
+
+Let $L$ be the saturation of the image of $l$ in $U$, and
+$M$ the saturation in $W$ of the image obtained by contracting
+$v$ with $U^\vee$. These are rank-one direct summands as
+modules. Indeed on each factor divide a nonzero vector spanning
+the fractional line by a generator of the ideal of its
+coordinates. The resulting primitive vector is part of a
+basis by a B\'ezout identity and generates the intersection
+of that fractional line with the integral module. The
+saturations are stable under the group and under linearized
+Frobenius: the rational lines are preserved and the pullback
+of a direct summand remains a direct summand with the same
+fractional span. The quotient modules are free on each factor.
+The summand $L\otimes M$ therefore contains $v$ integrally,
+by the fractional calculation.
+
+By \cite[Lemma~6.2.13]{ASMKPX14} over the coefficient field
+write $L=\mathcal R(\delta)$ and $M=\mathcal R(\xi)$.
+Apply \cite[Proposition~6.2.8(1)]{ASMKPX14} to the nonzero
+maps into $L$ and $L\otimes M$. It gives integers
+$a_\tau,b_\tau\ge0$ with
+\[
+    \delta/\alpha=\prod_\tau x_\tau^{-a_\tau},\qquad
+    \delta\xi/(\alpha\beta)=\prod_\tau x_\tau^{-b_\tau}.
+\]
+Hence $\xi/\beta=\prod_\tau x_\tau^{a_\tau-b_\tau}$ as
+characters on the entire multiplicative group. There is
+no remaining smooth character. Since $M$ is saturated in $W$,
+its labelled Sen polynomial divides that of $W$: on the
+differential fibre modulo the period variable the sequence
+remains exact because its quotient is projective, and the
+open cyclotomic operator and its logarithm are block triangular.
+By \cite[Example~6.2.6(3)]{ASMKPX14} and the unramifiedness of
+$\beta$, the corresponding Sen exponent of $M$ at $\tau$
+is $a_\tau-b_\tau$. Thus $a_\tau-b_\tau\in\{0,-1\}$.
+Proposition~6.2.8(1) of that reference gives a nonzero
+morphism $w:\mathcal R(\beta)\to M$. Its exterior product
+with $l$ is nonzero and lies in the one-dimensional morphism
+space from $\mathcal R(\alpha\beta)$ to $L\otimes M$.
+Rescaling $w$ gives $v$. Uniqueness follows from injectivity
+after passage to each fraction field and torsion freeness
+on each factor.
+\end{proof}
+
+\begin{lemma}\label{lem:asmp-wedge-proper}
+In an affinoid family of finite projective Robba modules and
+invertible character parameters, the simultaneous existence
+of $l,v$ as above with $l\wedge v=0$ defines a closed image
+on the base, before imposing a splitting. The marked morphisms
+are projectivized in the coefficients. On a reduced base the
+condition holds everywhere if it holds on a set determining
+analytic functions.
+\end{lemma}
+
+Degree zero in the relative cohomology complexes realizes each
+required period as a kernel. Projectivizing the two kernels makes the
+exterior relation a closed incidence with proper projection. This
+permits specialization even when the dimensions of the kernels
+increase.
+
+\begin{proof}
+Apply \cite[Theorems~4.4.3(2) and~4.4.5(1)]{ASMKPX14} to
+the two Hom modules and to the target of their exterior
+product, namely the third exterior power twisted by
+$(\alpha^2\beta)^{-1}$. They are finite projective families:
+the primitive summand is split by the symplectic tensor
+divided by two, a unit on this characteristic-zero base.
+As in Proposition~\ref{prop:rm-common-herr-line-incidence}
+use strict finite projective complexes in degrees zero
+through two, with derived change of coefficients. In each
+source take the projective kernel of the first differential.
+The product of these projective schemes carries the two
+tautological lines. Their exterior product is computed by
+a chain representative of the cup product followed by the
+exterior map. To see explicitly the base change here,
+write the Herr complex on the finite-torsion invariants
+as the two-operator Koszul complex for $\varphi-1,\gamma-1$.
+For either operator $T$ the rule on a product is
+\[
+     (T-1)(xy)=((T-1)x)\,Ty+x((T-1)y).
+\]
+Thus in the single-operator complex the degree $(1,0)$
+product uses the translate $Ty$, the degree $(0,1)$ product
+uses $x$, and the degree $(0,0)$ product is ordinary
+multiplication. Totalizing for the two commuting operators
+with the interchange sign gives a chain pairing agreeing with
+the exterior product of invariant vectors in degree zero.
+Taking finite-torsion invariants is a direct summand by
+averaging. All formulas commute with coefficient maps. The
+finite projective models represent this pairing by a chain
+map, since their bounded tensor product is projective term
+by term. The comparison to the original pairing is by
+homotopy on this source, and thus also after specialization
+using the derived fibre comparison. There is no incoming
+boundary in degree zero. Consequently vanishing of the
+product is the vanishing of a bundle map out of the tensor
+of the tautological lines into the target degree-zero bundle,
+a bihomogeneous closed condition. The projection is projective,
+hence closed. These local constructions agree as existence
+conditions on overlaps. If the image contains a determining
+set, its defining ideal vanishes on that set and hence is
+zero on the reduced base. This proves the assertion on field
+points; it does not promote a fibrewise choice of a period
+to a global section.
+\end{proof}
+
+\subsection{The local dimension including the critical directions}
+
+\begin{proposition}\label{prop:asmp-plane-critical-bound}
+Let a two-dimensional representation of $G_K$ be crystalline
+of labelled filtration degrees $0,1$, with pure Frobenius
+return and fixed determinant $\varepsilon^{-1}$. In its
+framed deformation space retain labelled Sen polynomials
+$X(X+1)$, an independent varying unramified parameter, and
+a projective nonzero morphism from the corresponding character
+module. At any point over the stated crystalline representation
+the completed incidence has dimension at most $3+g$.
+This bound includes the projective variable and the parameter,
+even for a scalar return and a line meeting one or more
+positive filtration lines.
+\end{proposition}
+
+The marked period is a vector in a two-dimensional period module
+and may meet the filtration line at a critical label. Local
+coordinates for the failure of transversality and the logarithmic
+part satisfy a product relation at each such label. Counting
+these pairs bounds the entire incidence, including its nonreduced
+structure.
+
+\begin{proof}
+The marked morphism is represented by the projective kernel
+of the degree-zero differential as in
+Lemma~\ref{lem:asmp-wedge-proper}. Work at a finite coefficient
+extension containing the chosen point, and normalize one
+nonzero projective coordinate to one. In the two-layer
+differential module modulo $t^2$, take at each labelled
+embedding the spectral summand $P$ near one for an open
+cyclotomic generator $\gamma$ fixing the finite cyclotomic
+field used for the evaluation. At the central point the four
+eigenvalues on the two layers are
+$1,\chi(\gamma)^{-1},\chi(\gamma),1$. Choose $\gamma$ of infinite
+order. The coprime factorization into the factor at one
+and its complement lifts over the complete local ring by
+successive correction of the coefficients using their
+invertible resultant. The corresponding projector is a
+polynomial in $\gamma$ by the B\'ezout identity. Thus $P$
+is free of rank two, and
+$H=P\cap(tD_{\rm dif}^+/t^2)$ is a line, since the projector
+also acts on the submodule and the quotient with rank one
+there. The determinant pairing has its neutral component
+in the $t$-layer of the determinant, acted on trivially
+because the determinant is fixed. It gives a perfect
+alternating form on $P$: at the central crystalline point
+an adapted degree-zero and degree-one basis has nonzero
+pairing in that layer, so the determinant remains a unit.
+The same choice of finite level and local evaluation as in
+Proposition~\ref{prop:odd-rm-critical-completion} works:
+the relative differential lattice and its two-jet are
+formed after restricting to one common annulus, and the
+finite factorization and projector commute with passing to
+every Artin quotient.
+
+The period gives a primitive vector $l$ in $P$ since its
+central evaluation is a nonzero return eigenvector and
+$\operatorname{Fil}^2=0$. The unramified source is trivial
+on the cyclotomic subgroup, so $\gamma l=l$. The endomorphism
+$N=\log(\gamma)/\log\chi(\gamma)$ on $P$ has trace zero
+and preserves $H$. The logarithm is defined on each
+Artin quotient by a finite series, since $\gamma$ is the
+identity on the central crystalline summand. Trace zero
+follows by the determinant pairing, or by exponentiating
+the determinant. In a symplectic basis beginning with $l$,
+the first column of $N$ is zero and its second diagonal
+entry is zero. Consequently for a unique scalar $w$ one has
+\[
+                       N(x)=w\langle x,l\rangle l.
+\]
+For a generator $h$ of $H$ put $z=\langle h,l\rangle$.
+The condition $N(h)\in H$ gives $wz^2=0$. Both $z$ and
+$w$ are functions on this local chart. At a noncritical
+label $z$ is a unit, so $w=0$ there.
+
+The quotient by all $w$'s represents exactly crystalline
+deformations with the marked eigenline. Here are the checks
+in rank two. In a local Artin quotient where they vanish,
+the two vectors of $P$ are fixed by $\gamma$. In each
+higher layer of degree $j\ge2$ the operator $\gamma-1$
+is invertible, since its residual eigenvalues are
+$\chi(\gamma)^j-1$ and $\chi(\gamma)^{j-1}-1$. Correcting
+the error separately in each layer gives invariant lifts
+over the same finite cyclotomic field in the complete
+differential lattice. A generator of $H$ lifts in the first
+$t$-layer. The two lifts have independent leading directions
+of degrees zero and one by reduction to the crystalline
+basis. They span after inversion of $t$, and their invariant
+filtration has the two stated jumps. Thus the differential
+comparison and Artin criterion
+\cite[Theorem~1.1.1(2) and Proposition~4.1.3]{ASMBellovin15}
+give de Rham admissibility, using finite semilinear descent
+as in Lemma~\ref{lem:rm-first-period-zero-log}. Its proof
+of crystallinity applies to this two-dimensional filtration:
+on successive coefficient layers the potentially semistable
+inertial action is trivial, so the finite group acts by
+unipotents and hence trivially. The return has no two
+eigenvalues with ratio the residue cardinality by purity,
+so the monodromy equation has zero kernel modulo the maximal
+ideal and therefore zero kernel over the Artin algebra.
+Conversely the adapted crystalline basis supplies two
+invariant two-layer vectors, so $N=0$ on this locus.
+
+By the filtered-module comparison in
+Lemma~\ref{lem:rm-first-period-zero-log}, including its
+Artin coefficient argument, the marked period in this
+quotient is an eigenline with its eigenvalue, since
+$\operatorname{Fil}^0$ is the entire target at every
+embedding. In a frame on one crystalline factor a line
+has one parameter, and a fixed-determinant return preserving
+the line has two: in an adapted basis take a nonzero
+diagonal entry and the upper entry, the other diagonal
+being determined. The marked value is read off that line,
+not added again. Each filtration line contributes one more
+parameter. This is smooth of dimension $3+g$ even when
+the original return is scalar. To pass between the two
+frames add the Galois frame on this side and the crystalline
+frame on the other. Both sets of bases with determinant
+fixed are smooth torsors of dimension three. Strict filtered
+Artin lifts give admissible underlying filtered modules by
+successive extensions of the central one; the exact
+crystalline equivalence transports the free coefficient
+modules, their determinants and the frame changes as in
+the cited lemma. Thus the marked crystalline framed ring is
+regular of dimension $3+g$.
+
+At every critical label, moving the filtration line with
+the eigenline and the return fixed gives an arbitrary
+first-order change in $z$, since the two central lines
+agree and the symplectic plane is nondegenerate. Different
+labels vary independently. These differentials descend
+through the extra frame because a simultaneous change of
+basis preserves the equality of the two lines. The critical
+$z_\tau$ can therefore be included among a regular system
+of parameters of the crystalline quotient. Lift that system
+to the full incidence using the actual $z_\tau$'s. Together
+with the $w_\tau$'s at the critical labels they generate
+the maximal ideal modulo its square, hence topologically
+generate by completeness. If there are $c$ critical labels
+the incidence is a quotient of
+\[
+ E[[x_1,\ldots,x_{3+g-c},z_1,\ldots,z_c,w_1,\ldots,w_c]]
+                /(w_i z_i^2:1\le i\le c).
+\]
+Each prime of this ring contains either $w_i$ or $z_i$
+for each $i$, and each independent choice of one variable
+per pair gives a power series quotient of dimension $3+g$.
+This proves the bound without a reducedness assumption.
+\end{proof}
+
+\subsection{The relative tangent count for a preserved pair of planes}
+
+Here an ordered pair is fixed at the central point, but the
+global action may interchange it. Let $F$ be totally real
+Galois of degree $d$, with the imaginary quadratic endomorphism
+field split locally at two. Let $S$ contain the $s_2$ dyadic,
+$s_o$ old odd and $d$ infinite places and all ramification,
+and set $s=s_2+s_o+d$. Use the module
+$J=\mathfrak{sl}(U)\oplus\mathfrak{sl}(W)$ for the two
+symplectic planes of the original system. It has the conjugation
+action including interchange; take any stable full lattice
+$J_0$. In this subsection $\Gamma_i$ denotes the moving global
+group at the $i$th Taylor set, with the finite-by-pro-two
+quotient of Proposition~\ref{prop:moving-finite-jets} chosen
+to record the original residual action and the permutation.
+Take the old representation on this quotient, by including
+a sufficiently deep initial finite quotient of its compact
+image so that the remaining kernel is pro-two. The maximal
+pro-two construction on the open kernel then retains the
+original representation. Denote the ultraproduct of the
+$\Gamma_i$ by $\Gamma^*$.
+
+\begin{lemma}\label{lem:asmp-block-relative-tangent}
+The tests of Corollary~\ref{cor:asmp-scaled-relative-rank}
+can also be required to have the following property. Consider
+a finite-dimensional $E$-space of $J$-cocycles on $\Gamma^*$
+with old trivializations, modulo one common $J$-coboundary.
+Require that all values of each cocycle be bounded, that the
+old trivializations hold on the full moving local subgroups,
+and that the Taylor action on the coefficient module be
+the original unramified action. Then this space of classes
+has dimension at most $2q$.
+\end{lemma}
+
+Word evaluations on the two real multiplication planes give the
+block-diagonal tangent conditions at the selected auxiliary
+primes. The finite word tests detect their annihilators on both
+blocks at once. After quotienting by changes of frame this bounds
+the number of relative parameters needed for the split trace
+deformation.
+
+\begin{proof}
+The argument of Lemma~\ref{lem:asmp-contracted-rational-dual}
+also works for $D$ on $\mathfrak d^\vee$ alone. The derivatives
+of $T_1$ span $\mathfrak d$ by the block Cayley curves; the
+Killing-form derivation calculation for the two simple factors
+gives innerness, with no vector radical. The proof of
+Proposition~\ref{prop:asmp-scaled-uniform-dual} applies with six
+normalizing rows, six logarithm columns for the original
+projection, and the auxiliary donor projection. Thus the same
+fixed-threshold method with a larger discriminant bound and a
+larger abelian-exponent quotient kills the kernel of the dual
+evaluations and the dual invariants by $2^{c_0}$ on
+$J_0^\vee(1)/2^j$ for $j\le c_0+2$. In making the common
+table take the larger of the bounds before the final
+finite quotient and accuracy. Enlarging the set of permitted
+tests never weakens the earlier conclusion. At each chosen
+word the two commuting skew columns belong to $J$ because the
+radical kernel preserves the two planes. They span the full
+commuting plane: the four eigenvalues are distinct, so in
+each plane the skew centralizer has dimension one and the
+two-column trace determinant computed in that corollary is
+nonzero. Use the saturated intersection with $J_0$.
+
+For clarity, tangent inertia values at the moving primes
+indeed belong to these saturated planes in the limit.
+In the original system inertia acts trivially. Its wild odd
+part has trivial image under an additive continuous map to
+a finite two-group, and the tame two-part has one topological
+generator. For finite precision the values under consideration
+come from such continuous maps by the argument below. The tame
+relation gives
+$\operatorname{Ad}\Phi_{i,v}\,u_{i,v}=(Nv_i)u_{i,v}$.
+The matrices converge to the tested $\Phi_v$ and the norms
+to one. Passing at each precision and then to the inverse
+limit gives $\operatorname{Ad}\Phi_v\,u_v=u_v$. Integral
+$u_v$ therefore lies in the saturation at the limiting word.
+At any fixed precision the stage matrices and norms agree
+with these limiting data on a set in the ultrafilter.
+
+To justify passing the tangent data, normalize the first old
+trivialization to zero by a common coboundary, leaving no
+further gauge. For integral cocycles at any fixed precision
+combine the coefficient action and the crossed homomorphism
+in the finite semidirect product. On the open residual
+kernel the image is a two-group, by the choice of initial
+quotient and the additive coefficient kernel. Apply
+Proposition~\ref{prop:moving-finite-jets} simultaneously to
+these maps and the actual coefficient actions. This supplies
+continuous finite-stage cocycles and preserves all fixed
+finite linear relations. Equality on a whole ultraproduct of
+old decomposition subgroups imposes the full stage equality:
+otherwise choose a violating element at every failing stage,
+obtaining a violating moving element. Thus the old
+trivializations pass as well. The same argument on inertia,
+or evaluation on its chosen generator, proves the
+finite-precision assertion used above. This is why imposing
+the old equations only on constant local words would require
+a further continuity argument.
+
+Take a basis of the proposed finite-dimensional tangent
+space and scale to make all evaluations and all frame vectors
+integral. Replace its lattice by the vectors in its $E$-span
+with all coordinates integral. This is a full finitely
+generated lattice: finitely many separating coordinate
+evaluations give an invertible square matrix, bounding
+it inside a fixed free fractional lattice. A basis of the
+new lattice reduces freely over $\mathcal O/2$ as functions
+and frame vectors. Indeed divisibility of every coordinate
+by two gives divisibility in the lattice by its definition.
+If its rank is $b$, the reductions produce
+$|\mathcal O/2|^b$ different framed elements. Finitely many
+evaluations distinguish them, so their finite-stage realizations
+are still distinct on a set in the ultrafilter. Take stages
+lifting them through $j=c_0+1,c_0+2$, with the additional
+commuting precision $j+c_0$.
+
+The proof of Proposition~\ref{prop:asmp-strict-relative-rank}
+applies to $J_0$ with these saturated planes: it uses the
+Cartier dual of the chosen lattice, the old zero classes
+with their trivializations, and the two-dimensional tame
+summand. The local unramified size equals the invariant
+size by the kernel-cokernel identity for Frobenius minus one;
+the tame summand contributes $|\mathcal O/2^j|^2$ per
+slot. Restoring the old frames cancels the old invariant
+denominators including at real places. Thus in its notation
+$|X_j|=|\mathcal O/2^j|^{2q}|Y_j|/A_j$. Its two reduction
+sequences apply unchanged since the saturated planes are
+direct summands, commute through $j+c_0$, and the dual
+kernel and invariants are killed by $2^{c_0}$. They give
+$|\operatorname{im}(X_j\to X_1)|=|\mathcal O/2|^{2q}$.
+Hence $b\le2q$.
+\end{proof}
+
+\subsection{The coefficient algebra and the dimension of the split locus}
+
+Here is a version in which the coefficient subalgebra and
+the relative differential are intrinsic. Let
+$P=E[[z_1,\ldots,z_{2q}]]$ be the completed scalar-two
+Taylor base. Let $B$ be a complete local domain finite
+over $P$ with residue field $E$, obtained on a branch
+through the original point. The map $P\to B$ need not
+be injective. Make the following assumptions on the actual
+readings.
+\begin{enumerate}
+\item A symplectic representation on $\Gamma^*$ with fixed
+multiplier specializes to the original one. All its word
+matrices have bounded projections in each finite-dimensional
+coefficient jet, as for a quotient of the affinoid
+realization of Proposition~\ref{prop:bounded-marked-matrices}.
+On moving local elements at old places the action is through
+their ordinary limit in the local absolute group, continuously
+on every jet. A finite Taylor precision records its actual
+Frobenius and tame generator words. At slot $v$ the two
+coordinates $z_{v,1},z_{v,2}$ are the coefficients of
+$V,\Phi V$ in
+\[
+        T=a_0+a_1\Phi+z_{v,1}V+z_{v,2}\Phi V,\qquad
+        V=\Phi+\Phi^{-1},
+\]
+where $\Phi$ and $T$ are the Frobenius and inertia matrices
+on that branch, of limiting norm one, and $T=1$ at the
+central point. The Frobenius polynomial has distinct roots
+there. Here $a_0,a_1$ are auxiliary scalar coefficients.
+\item For the quadratic character $\eta$ of the endomorphism
+field, the trace of every word with $\eta=-1$ is zero in
+$B$. At each old dyadic place the central representation
+is crystalline as above. The two planes have labelled Sen
+polynomials $X(X+1)$, and the unramified parameters and two
+nonzero periods with the wedge equation of
+Lemma~\ref{lem:asmp-wedge-proper} are available fibrewise
+on the branch, with their proper incidence. More precisely,
+one may take a branch of the completion of a reduced
+analytic locus where these conditions hold and the
+interchange character acts by the indicated splitting.
+\end{enumerate}
+
+\begin{proposition}\label{prop:asmp-split-trace-dimension}
+Under these assumptions, after the simultaneous choice of
+slots of Lemma~\ref{lem:asmp-block-relative-tangent}, one has
+\[
+                             \dim B\le 2q-d.
+\]
+If the bound is negative no such branch exists.
+\end{proposition}
+
+The word traces recover a graded matrix algebra whose degree-zero
+blocks separate after adding symplectic frames. A relative
+tangent bound limits the number of additional parameters beyond
+the local deformations. Including the projective period lines in
+the local dimension count and finally removing the frames gives
+the loss of at least one dimension per label.
+
+\begin{proof}
+Let $C$ be the subalgebra of $B$ generated over the image
+of $P$ by all word traces. It is a finite module over $P$
+because $B$ is finite and $P$ is Noetherian. It is complete
+and local: the inverse image of the maximal ideal of $B$
+is its only maximal ideal by integrality and lying over,
+and the topology from $P$ is the maximal-ideal topology
+by finiteness and the Artinian closed fibre. Also $B$ is
+finite over $C$. The word traces have bounded image in
+every jet of $C$. Indeed by Artin--Rees for the inclusion
+of finite $P$-modules $C\subset B$, for any fixed $j$
+there is a $k$ with
+$C\cap\mathfrak m_B^k\subset\mathfrak m_C^j$.
+To see the needed inclusion directly, the graded module
+$\bigoplus_{i\ge0}(C\cap\mathfrak m_P^i B)$ is a submodule
+of the finite Rees module of $B$ over the Noetherian Rees
+ring of $\mathfrak m_P$, so is generated in bounded degrees.
+For $i$ large the intersection is then in
+$\mathfrak m_P^j C$; use equivalence of the two adic
+topologies on $B$. The image of $C$ in $B/\mathfrak m_B^k$
+is a finite-dimensional $E$-space and its linear map to the
+$j$th jet of $C$ is bounded. This proves the claim.
+
+Take the sixteen matrix words of
+Proposition~\ref{prop:rm-global-gram-words}, choosing each
+to have a definite permutation sign. The Gram determinant
+is a unit in $C$. The $C$-span of their matrices in $M_4(B)$
+is a free algebra $\mathcal A$ of rank sixteen containing
+all word matrices: for a word solve for its coefficients
+by the inverse Gram matrix applied to its traces against
+the basis, and apply this also to products. It reduces
+to $M_4(E)$ and becomes $M_4(B)$ after base change.
+It is a matrix algebra over $C$: lift a primitive diagonal
+idempotent using the iteration
+$e\mapsto 3e^2-2e^3$, which squares the error ideal of
+$e^2-e$. The direct summand $\mathcal A e$ is free of
+rank four over the local ring by reduction, and the map
+$\mathcal A\to\operatorname{End}_C(\mathcal A e)$ is an
+isomorphism by the central fibre and equality of ranks.
+On extension to $B$ this realization agrees with the
+original representation up to one change of basis, since
+$e$ becomes a rank-one projector on $B^4$ and evaluation
+on a generator of its image identifies $M_4(B)e$ with
+$B^4$.
+
+The rule $r(h)\mapsto\eta(h)r(h)$ defines an algebra
+involution on $\mathcal A$. Indeed the trace pairing
+between opposite signs is zero, and the two diagonal Gram
+blocks are invertible. Thus the coordinates of each word
+have only its own sign; the sign rule respects products.
+It is conjugation by a matrix $I$ lifting the original
+grading matrix up to scalar: for an automorphism of a
+matrix ring over this local ring take the image matrix
+units $f_{ij}$, choose a generator $v$ of the image of
+$f_{11}$, and use the basis $f_{i1}v$. Now $I^2$ is
+a unit scalar as it commutes with the full algebra.
+Normalize the central matrix to the original grading and
+take the square root of the scalar by the binomial series
+in the maximal ideal to get $I^2=1$. The polarization
+adjoint is defined on $\mathcal A$, since the adjoint of
+any word is the inverse word multiplied by its fixed
+multiplier. A matrix anti-automorphism is transpose followed
+by an inner automorphism by the same matrix-unit argument.
+Its defining form is alternating: its transpose differs by a
+scalar of square one and reduction gives the negative sign,
+which forces the negative sign over the local ring since
+two is invertible. The sign automorphism commutes with this
+adjoint, so $I^*$ is a scalar multiple of $I^{-1}$. The
+scalar has square one and equals one at the centre.
+Thus $I$ is self-adjoint. The two idempotents $(1\pm I)/2$
+give orthogonal symplectic planes over $C$, lifted in the
+prescribed order. Choose symplectic bases by lifting the
+central ones and dividing each second vector by its unit
+pairing with the first. This realizes the representation
+in the fixed block normalizer over $C$. All word entries
+remain bounded in any fixed coefficient jet: the finitely
+many basis changes are fixed and the only word-dependent
+coefficients in the construction use the inverse Gram
+matrix and the bounded traces.
+
+Adjoin $s$ independent block symplectic frames to $C$,
+giving a power series ring $C'$ in $6s$ variables. Map
+from the completed product of old framed local representation
+rings by conjugating the restrictions by these frames.
+For a relative tangent vector, differentiate the global
+matrix and multiply on the right by its central inverse.
+The fixed permutation and multiplier put this derivative
+in $J$, and the old frame derivatives give trivializations.
+Its values are bounded by the preceding jet assertion.
+The relative tangent maps injectively to the space of
+Lemma~\ref{lem:asmp-block-relative-tangent}. Indeed if its
+cocycle is a common coboundary with the corresponding
+trivializations, every trace derivative vanishes. Moreover
+at each Taylor place the inertia derivative vanishes because
+the central inertia is one. At the centre the matrices
+$1,\Phi,V,\Phi V$ form a basis of the centralizer: the
+fourth-degree reciprocal characteristic polynomial gives
+$\Phi^{-1}$ with nonzero cubic coefficient, and
+$\Phi V=\Phi^2+1$. Distinct roots imply independence of
+$1,\Phi,\Phi^2,\Phi^3$. The central values of the three
+nonconstant-basis coefficients of $T$ are zero. Differentiating
+the displayed expansion with zero inertia derivative thus
+gives zero derivatives for all the $z_{v,i}$. The vector
+therefore kills $P$ and all trace generators and hence $C$.
+Its original global matrix derivative over $C$ is consequently
+zero. The common coboundary vector is invariant, and must be
+zero because the two simple plane Lie algebras have no
+invariants under the dense original derived group. The
+frame derivatives are zero as well.
+
+It follows that $C'$ is a quotient of the old local product
+ring with at most $2q$ power series variables adjoined.
+Indeed lift generators of the relative cotangent space;
+together with the images of the source maximal ideal they
+generate the target maximal ideal by Nakayama, and
+successive approximation in the complete ring gives the
+surjection. At an old odd place the local dimension is at
+most six. In detail, after a semistable extension the original
+Weil--Deligne graded pieces in monodromy degree $j$ are pure
+of weight $1+j$. A morphism to its Tate twist commuting
+with monodromy respects the filtration centered at zero,
+and the target up to degree $j$ has weights at most $j-1$.
+Hence such an equivariant morphism is zero by the generalized
+Frobenius eigenspaces, as in the old odd calculation of
+Theorem~\ref{thm:actual-donor-occupation}. The trace form
+on $J$ is nondegenerate in characteristic zero, so local
+duality gives $h^2(J)=0$. The local Euler formula then
+gives framed tangent dimension
+$h^1(J)+6-h^0(J)=6$. This bound remains valid if the local
+group interchanges the planes since vanishing was tested
+after restriction. At a real place the involution exchanges
+the planes and has multiplier $-1$. It is fixed by specifying
+one of the maps between the planes with determinant $-1$,
+the other being its inverse. This is smooth of dimension
+three, including on Artin coefficients.
+
+It remains to bound the dyadic local contribution without
+losing the projective parameters. Lemmas~\ref{lem:asmp-wedge-proper}
+and~\ref{lem:asmp-unsaturated-two-periods} give at each field
+point a choice from the two unramified parameters for each
+plane. The finite union of the resulting proper images
+covers the reduced locus. These are proper incidences over
+the local representation and the independent invertible
+parameter, then pulled back by the actual parameter.
+Over the complete local branch one may therefore choose a
+component dominating it: the finite union contains the
+generic point and properness gives a point over the closed
+point. Equivalently one can first take the proper images on
+the reduced analytic space; their defining ideals have
+product zero there, hence also in the completed domain.
+The images are unchanged set-theoretically on base change
+since nonempty fibres remain nonempty. For the eigenparameters
+used here the central fibres are the crystalline eigenline
+spaces by the two-layer comparison above.
+
+Apply the relative presentation just obtained, first
+adjoining \emph{independent} unramified values and affine
+projective coordinates on both sides at a chosen closed
+point of this dominating incidence. Then impose the
+dyadic Sen and period equations on the local factor
+and their pullbacks. Next take the finite extension from
+$C'$ to $B[[\text{frames}]]$, and impose equality of the
+independent parameters with the actual readings. These are
+finite base changes and quotients of the local presentation;
+the period equations pull back because the strictly perfect
+Herr complexes compute the marked kernels after every
+base change. Hence the dimension of the completed incidence
+at the selected point is at most
+\[
+             2q+6s_o+3d+\sum_{v\mid2}(6+2[F_v:\mathbf Q_2])
+                    =2q+6s-d
+\]
+by Proposition~\ref{prop:asmp-plane-critical-bound} on
+each plane. Here one can equally use the complete tensor
+product of the local presentations: the displayed power
+series quotient for each plane uses disjoint variable
+pairs, and summing the bounds follows by choosing one
+variable from each pair in a prime ideal.
+
+For the lower bound choose a closed point of the dominating
+component over the closed point of the base, after a finite
+coefficient extension if necessary. Properness ensures
+existence. A component of a projective scheme dominant over
+a local domain of dimension $m$ has a point on its closed
+fibre of local dimension at least $m$: take a chain of
+primes of length $m$ starting at the generic point, lift its
+first point to the generic fibre and successively take the
+closed image of the closure of the last lift. This contains
+each specialization of its image, so the chain lifts, and
+one may further specialize to a closed point in the last
+fibre. Use such a point for the upper bound above. Completion
+preserves local dimension. With the frames restored this
+gives $\dim B+6s\le2q+6s-d$, proving the result.
+\end{proof}

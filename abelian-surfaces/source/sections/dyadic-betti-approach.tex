@@ -1,0 +1,371 @@
+\section{The old Betti systems with simultaneous moving tests}
+\label{dba:section}
+
+The integral graph determinants in
+Proposition~\ref{prop:odd-rm-graph-middle} live on the Betti
+tower. The passage to that tower can be made at the old level.
+It is important here to control readings at good places that
+depend on the Taylor stage, even though the approximating
+weights are chosen only once.
+
+\begin{lemma}\label{dba:uniform}
+In Proposition~\ref{prop:odd-rm-old-refinements} the regular
+characters can be chosen with convergence uniform over the
+entire set of integral good spherical generators, in the fixed
+star and central normalization. This includes their integral
+polynomials, with no bound on the number of terms or the degree,
+using the same scalar coefficients at the two weights. It holds
+together with the specified finitely many unpowered dyadic and
+finite central readings.
+\end{lemma}
+
+The ordinary Hasse comparison bounds the failure of the
+approximating vectors to be eigenvectors uniformly over integral
+good operators. Their classical intersection has bounded
+dimension. A finite Vandermonde argument therefore chooses a
+single character controlling every generator, and telescoping
+gives the same error bound for integral polynomials.
+
+\begin{proof}
+Use the section $H$, the finite compact window $W$, the vector
+$f$ and the projected classical vectors $g_m$ of that proposition.
+Write $k=2+a m$ there. Use ordinary norms after dividing by
+$H^m$. These vectors have norms bounded above and bounded
+away from zero and converge to $f$. A spherical double coset
+away from the excluded primes is a finite sum over prime-to-two
+isogenies, including the component and marking changes. On
+each branch the action on the ordinary integral Hodge lattice
+is an isomorphism. The ratio for the two transported Hasse
+sections lies in $1+2\mathcal O$ at every integral ordinary
+point: on the special fibre over $\mathcal O/2$ the map on
+differentials intertwines Verschiebung, and the chosen lift
+reduces to the same power of its determinant. All denominators
+from the prime-to-two degree are units. In the fixed central
+normalization of
+Proposition~\ref{prop:odd-rm-old-refinements} each further
+weight change is a power of a norm unit, with exponent an
+integral multiple of $am$ after choosing the weight step
+even. The rational norm units belong to $\mathbf Z_2^\times$.
+The same bound applies to the finite set of chosen component
+trivializations, increasing the step once to remove their
+residue orders. For $z\in1+2\mathcal O$ one has
+\[
+                |z^m-1|_2\le 2^{-1-v_2(m)}
+\]
+by repeated squaring and the integral geometric sum.
+Thus the norm of the difference of the two branch factors
+tends to zero uniformly in the prime, coset and ordinary
+point. The nonarchimedean triangle inequality introduces
+no factor for the number of branches. In particular every
+good generator has operator norm at most one in these norms.
+Spherical normalizations by powers of odd residue sizes
+preserve this bound. If normalized Satake generators are used,
+the square roots of odd rational units can be taken in a
+fixed finite extension: the square classes of such units
+are determined modulo eight.
+
+It follows that
+\[
+ \sup_{T\ {\rm good}}\|(T_m-b(T))g_m\|_{\rm ord}
+                  \longrightarrow 0 ,
+\]
+where $b(T)$ denotes the value at $f$. Indeed one may first
+replace $g_m$ by $f$ on this ordinary locus, then use the
+branch comparison and $T_0 f=b(T)f$. The finitely many
+individual dyadic moves have a common bound and convergence
+by the individual calculations in that proposition. Include
+the central translations representing the finite narrow ray
+group of Proposition~\ref{prop:odd-rm-donor-galois} as well.
+All the operators act on the common classical intersection
+in the compact window since they preserve the classical
+space and commute with the compact operator. After multiplying
+the finitely many noncontracting operators by one fixed
+nonzero scalar, let $\eta_m$ be a common bound tending to zero
+for the preceding errors. All operators in this list have
+norm at most one and the readings of $f$ are integral.
+
+Here is the uniform selection of one character. Write
+$r=\operatorname{rank}W$, and let $r_m\le r$ be the dimension
+of the classical intersection at $m$, which is nonzero for
+large $m$. After scalar extension take its simultaneous
+upper triangularization; this is possible even for an infinite
+commuting set since its image algebra is finite dimensional.
+For any integral linear combination $T$ of the scaled list,
+the characteristic polynomial $P$ on this space has degree
+$r_m$ with integral coefficients, by the norm bound on its
+eigenvalues. The identity $P(T_m)g_m=0$ and the difference
+of powers give
+\[
+          |P(b(T))|\,\|g_m\|_{\rm ord}\le\eta_m.
+\]
+Thus for each such $T$ some diagonal slot has error at most
+$\delta_m=(\eta_m/\|g_m\|_{\rm ord})^{1/r}$ for large $m$.
+
+Fix $r(r-1)+1$ distinct integral scalars $t$ in the ground
+field and let $C$ bound the norms of the inverses of all
+$r$-row Vandermonde submatrices on the powers from zero
+to $r-1$. For an arbitrary list $T_1,\ldots,T_r$ try
+$\sum_{i=1}^r t^{i-1}T_i$ at those scalars. Some slot occurs
+at least $r$ times, so it has error $\le C\delta_m$ on
+every member of the list. If no slot worked for the entire
+collection of generators, choose one failing test per slot,
+padding by zero to length $r$. The last conclusion for this
+list is impossible. This proves simultaneous uniform
+convergence, undoing the fixed scaling for the finite list.
+Finally the difference of two evaluations of an integral
+polynomial on integral inputs is bounded by the largest
+input difference, by telescoping each product. This gives
+the last uniformity assertion.
+\end{proof}
+
+\begin{theorem}\label{dba:approach}
+Let $F/\mathbf Q$ be as in Theorem~\ref{nd3:pair} and
+suppose that $A$ has geometric endomorphism ring $\mathbf Z$.
+Require $B$ to have split semistable reduction at the dyadic
+places. Use Siegel parahorics there and one fixed neat tame
+level carrying the specified member of its simple holomorphic
+packet. For good reduction choose a root $S_v$ of slope at
+most $1/2$ in residue-cardinality units. For positive toric
+rank choose $S_v=1$. Use the based Taylor tests of
+Theorem~\ref{thm:asmp-genuine-common-chart} when forming the
+strict arithmetic comparison.
+
+One can make the old Betti choices in
+Propositions~\ref{prop:odd-rm-positive-weight-window} and
+\ref{prop:odd-rm-donor-galois} on this same ground and with
+these unpowered readings. The middle operators $x$ and
+central factors $G$ there can be chosen with nonzero readings
+on both the donor and the original arithmetic system. The
+latter assertion requires no automorphic representation of
+$A_F$. In particular there is a finite dominant weight and
+graph source near $B$ of dimension $2q+1$ carrying the actual
+stabilized matrices and Taylor readings of
+Proposition~\ref{prop:odd-rm-marked-taylor}.
+\end{theorem}
+
+The parahoric vector of the auxiliary surface determines the
+first return at every dyadic place. Uniform approximation on the
+ordinary locus produces regular classes at the same level.
+Choosing the discriminant and trace tests after the finite
+marking, and taking the finite-stage limit before the weight
+limit, preserves their values on this sequence.
+
+\begin{proof}
+Use the unitary packet and central character in the proof of
+Theorem~\ref{nd3:pair}. The images on $B[3]$ give geometric
+endomorphism ring $\mathbf Z$ as in Corollary~\ref{cr3:unit}.
+In particular the spin system at two is absolutely irreducible:
+the common open norm-one subgroup in
+Lemma~\ref{lem:asmp-uniform-open-before-donor} has Zariski
+closure $\operatorname{Sp}_4$, which acts irreducibly.
+For the last assertion, every nonzero vector can be completed
+to a symplectic basis, so its orbit over the algebraic closure
+contains every nonzero vector. The same reasoning applies
+to $A_F$. The dyadic member has the simultaneous eigenvector
+of Lemma~\ref{dso:local}; in the toric cases that lemma
+checks the actual local member, including the alternative
+packet members in rank two. The realization of this vector
+as an algebraic cuspidal section on the original parahoric
+level is the one in Proposition~\ref{dso:occurrence}, using
+\cite[Theorem~3.10.1(3), (3.10.3)]{BCGP21} before residual
+localization. Its star readings $s_v$ are the chosen $S_v$
+times the fixed units in
+Proposition~\ref{prop:odd-rm-old-refinements}.
+In particular none is zero. The rational full translation
+is the product of their ramification-index powers with
+the corresponding compact-unit factors. Keep these finite
+markings throughout.
+
+Apply Lemma~\ref{dba:uniform}, taking $k_j=2+a m_j$
+with $m_j\to+\infty$ and $m_j\to0$ two-adically,
+on the parallel sheet of
+Proposition~\ref{prop:odd-rm-dyadic-period-slice}. The high
+characters have trivial unitary centre after discarding
+a finite initial segment: the archimedean sign is fixed
+and the finite central characters on this level belong
+to one finite set, as in
+Proposition~\ref{prop:odd-rm-donor-galois}.
+Convergence of the full translation to a nonzero reading
+gives the required slope bound. All choices concern a fixed
+parahoric level and one fixed tame compact group.
+
+Here are the Betti classes realizing these regular readings.
+At a regular scalar weight $k=k_j\ge3$ the algebraic
+coefficient has derived highest weight $(k-3,k-3)$ and
+trivial central character, using the linearization
+$\operatorname{Nm}(ab/\nu)^{k-3}$. The real discrete series
+has infinitesimal character $(k-1,k-2)$, the sum of this
+derived weight and $(2,1)$. Its lowest compact type
+$\det^k$ times the opposite extremal line $\det^{3-k}$
+is $\det^3=\bigwedge^3\mathfrak p^+$.
+Thus \cite[Chapter~II, Theorem~5.3]{NativeOrdBW00}
+gives the degree-three discrete series calculation at
+each real place, with the centre canceled. The tensor
+cochain of degree $D=3[F:\mathbf Q]$ of the finite eigenvector
+is nonzero. The last restriction argument of
+Proposition~\ref{prop:native-ordinary-betti-entry} applies:
+the holomorphic discrete series, its matching Casimir and
+the cancellation of the scalar were just checked. More
+explicitly a finite translate is nonzero on the common
+rational-similitude group, by adjusting the signs of the
+real similitudes by a rational element and the positive
+parts by real central elements. Its constant terms there
+vanish since the unipotent radicals are unchanged. The
+real centre modulo its split scalar is compact there.
+Hence \cite[(1.5.1), Theorem~1.5.2]{WSHarris} gives a
+nonzero interior class on that restriction. The differential
+commutes with all translated restrictions, which detect a
+cochain by the same adjustment. Exactness upstairs would
+give exactness on this restriction. This proves occurrence
+on the full Betti level with its actual right translations;
+no ordinarity assumption is used for this cochain argument.
+For the finite correspondences the slash and coefficient
+actions match by the displayed normalization in
+Proposition~\ref{prop:odd-rm-old-refinements}, including
+the unit $(\operatorname{Nm}(\varpi_v)/Q_v)^{k-3}$ on a
+uniformizer move. This realizes the regular Betti
+characters $b_j$ with the stated convergence.
+
+For clarity, make the moving choices as follows.
+
+\smallskip
+\noindent\emph{The operator through the middle degree.}
+Choose an odd rational prime $p$ split completely in $F$
+by \cite[Chapter~VII, Theorem~13.4]{Neukirch} for the
+identity of $\operatorname{Gal}(F/\mathbf Q)$, outside the
+bad and fixed level places of both systems. At its
+hyperspecial level $f$ of
+Proposition~\ref{prop:odd-rm-newton-test} is nonzero on both
+systems since their good Frobenius ratios have complex
+absolute value one. Take the list $A_F,B$ in
+Proposition~\ref{prop:odd-rm-finite-middle}. Choose a fixed
+finite Galois $L/\mathbf Q$ containing $F$ and any fixed
+normal comparison extensions needed there. Each projection
+of the commutator group of $G_L$ contains a Zariski dense
+subgroup of $\operatorname{Sp}_4$. Indeed the closure of
+the image of $G_L$ contains $\operatorname{Sp}_4$ by the
+open subgroup above, and the closure of the commutator
+image contains all commutators of this algebraic subgroup
+by continuity of the algebraic commutator map for the
+Zariski topology. The transvections are commutators:
+conjugate their root group by a diagonal element with
+root value different from one and divide the desired
+root parameter by this difference. The transvections
+generate $\operatorname{Sp}_4$. Indeed a transvection along
+$v-u$ sends $u$ to $v$ when $\langle u,v\rangle\ne0$,
+by choosing its scalar appropriately. For a pair of nonzero
+vectors with zero pairing use an intermediate vector outside
+the two orthogonal hyperplanes. After matching a first basis
+vector $e$, match its partners in the affine hyperplane
+$\langle e,v\rangle=1$ by the same procedure within that
+hyperplane. Neither of the two orthogonality conditions
+fills it, and all the differences are perpendicular to $e$.
+The remaining pair is matched in the symplectic orthogonal
+complement.
+The connected component of the joint closure still
+projects densely in each symplectic group since there
+are finitely many components and the targets are
+irreducible. On that component the two distinct-root
+conditions therefore define intersecting nonempty open
+sets. Take a genuine element $h$ of $[G_L,G_L]$ there.
+For the finite datum at each stage the prime used for
+the discriminant in
+Proposition~\ref{prop:odd-rm-finite-middle} is chosen
+after specifying the actual levels, the dyadic markings
+trivializing the jets and the finite lattices.
+Its limiting discriminants are nonzero at both points.
+The same holds for the resulting operators
+$x_n=2^c f^e D_n^l$ with the fixed possible increases of
+Proposition~\ref{prop:odd-rm-full-finite-middle}. The
+coefficient action on ineffective scalars is trivial
+by the central linearization above.
+
+\smallskip
+\noindent\emph{Taylor and central readings.}
+Use the genuine finite based tests on the radical kernel
+and their regular lifts in Lemma~\ref{dso:selection}, as in
+Theorem~\ref{dcy:occupied}. This selection uses only the
+marked geometric pair and the Lie digits; it is independent
+of reduction type at two. Take the simultaneous sixteen
+elements of that lemma. The Gram determinant on their
+products is nonzero at both points. Taking transposes and
+reversing Frobenius to read the dual system gives the same
+trace determinant, since $\operatorname{tr}(XY)=
+\operatorname{tr}(YX)$. The two residual semisimple laws
+agree. In the self-dual case this follows from the marked
+binary action. In the other case the two diagonal actions
+on the graded planes agree, so the determinant of every
+linear combination of words is the same product of the two
+diagonal determinants, also after coefficient extension.
+Use the residual cutoff and actual lifted product readings
+of Proposition~\ref{prop:odd-rm-donor-galois}, including
+the two endpoint systems in the finite test list. Take the
+trivial-central sum described in that proof. The resulting
+integral good factor $G$ has at the endpoints the nonzero
+Gram determinant times the order of the finite ray group,
+the residual factor having limit one. For the original
+arithmetic endpoint the trivial centre is read from the
+prescribed multiplier, so this evaluation only uses the
+specified central character and Galois coefficients.
+
+\smallskip
+\noindent\emph{Order of limits.}
+At stage $n$ take the first $n$ regular weights and their
+actual old and positive levels, including the finite weight
+and coefficient jets of
+Proposition~\ref{prop:odd-rm-positive-weight-window}.
+The Taylor primes with the required based comparisons are
+chosen first. The middle prime can then avoid these primes
+and use the finite lists just specified. Finally take the
+good-prime probes of
+Proposition~\ref{prop:odd-rm-terminal-readings} and
+Proposition~\ref{prop:odd-rm-donor-galois} after fixing
+the finite lattices, their needed accuracy and the actual
+absolute lifts of the word products. In particular the
+residual cutoff is a polynomial at the finite stage.
+There is no prescribed length bound on it. All tests can
+be put in the same filter by making these finitely many
+choices together at each stage. Their restrictions on the
+untwisted old spaces are integral good polynomials, allowing
+also the fixed central translations. The ordered positive
+translations themselves are retained on the positive levels.
+At the strict all-positive augmentation the additional
+operator $wC_+$ acts by $8^q2^q$.
+
+For each fixed $j$ the values of the good polynomials on
+$b_j$ lie in the integers of a fixed finite extension
+depending on $j$. Indeed the old coefficient cohomology
+has finite dimension over a fixed finite field extension
+of $\mathbf Q_2$, so its simultaneous character is defined
+over a finite extension, and the integral Satake scalars
+can be taken in the field of Lemma~\ref{dba:uniform}.
+Thus the indicated filter limits exist. The error bound
+between those values and the readings on $B$ is uniform
+in $n$ by that lemma. Taking first the limit in $n$,
+then $j\to\infty$, gives exactly the nonzero limiting
+middle and central readings on $B$. This also applies
+to every fixed good test and the unpowered dyadic
+readings. The powers $M$ of the middle operator are
+fixed independently of weight by
+Proposition~\ref{prop:odd-rm-graph-middle}. Consequently
+the readings of $V=wUx^MC_+G$ on the regular old
+systems have a nonzero limit.
+
+All hypotheses of
+Proposition~\ref{prop:odd-rm-positive-weight-window}
+are now satisfied with the indicated central sheet,
+untwisted sign and genuine algebraic Betti systems.
+The resulting finite dominant cover has the given
+dimension. Its donor point has the lattice of $B$ and
+the absolutely irreducible representation above, with
+the dual convention on $H^1$. This is its actual
+good system by the packet identity of Theorem~\ref{nd3:pair}.
+The central and residual cuts, the Gram basis and all
+moving readings were included in the same filter.
+Thus Proposition~\ref{prop:odd-rm-donor-galois} gives
+the genuine matrices on stabilized finite jets. Finally
+the limiting Frobenii have four distinct roots by
+Lemma~\ref{dso:selection}, so
+Proposition~\ref{prop:odd-rm-marked-taylor} supplies
+the actual Taylor equation on the ordered cover.
+\end{proof}

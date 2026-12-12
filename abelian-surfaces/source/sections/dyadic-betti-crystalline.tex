@@ -1,0 +1,240 @@
+\section{Crystalline occupation on the Betti graph}
+\label{dbc:section}
+
+The coherent occurrence of a crystalline period does not by
+itself put the same reading in Betti cohomology. The finite Hecke
+algebra at the auxiliary point and its framed period-line
+incidence compare the actual Betti component with the arithmetic
+root cover.
+
+\begin{lemma}\label{dbc:conventions}
+In Theorem~\ref{dba:approach} use the covariant dual of the
+cohomological matrices for the arithmetic presentation. At a
+Taylor slot take arithmetic Frobenius and the inverse of the
+tame generator used for the cohomological character. The
+two arithmetic graph coordinates of
+Theorem~\ref{thm:asmp-genuine-common-chart} then coincide with
+the two graph parameters of
+Proposition~\ref{prop:odd-rm-positive-betti-ball} near the
+donor. In these parameters the source near the donor is on
+the sign branch through $a=1$ at each slot.
+\end{lemma}
+
+Passing from cohomology to the covariant system and inverting the
+based generators turns both matrices into their transposes. The tame
+matrix is a polynomial in Frobenius, so this operation transports the
+two coordinates together. The integral comparison then uses the
+precision appropriate to the polarization.
+
+\begin{proof}
+Let $\Phi,T$ denote the matrices for geometric Frobenius and
+the cohomological tame generator on the ordered locus of
+Proposition~\ref{prop:odd-rm-marked-taylor}. The covariant
+matrices on the indicated elements are $\Phi^t,T^t$ because
+inverting a group element cancels the inversion in the
+contragredient. If a change of paired basis is made, both
+are conjugated by the same matrix. An inverse tame generator
+is still a generator of the pro-two quotient, with exactly
+the same power relation for arithmetic Frobenius. This
+choice can be made at the finite stages before taking jets.
+
+By that proposition $T=P(\Phi)$ for the polynomial relation
+\[
+ P(X)=a+z_1(X+\nu/X)+X\{b+z_2(X+\nu/X)\}.
+\]
+Here $\nu$ is the common multiplier of the indicated
+Frobenius and is one at the stabilized slot. The formula
+commutes with transpose since all terms are functions of a
+single invertible matrix. For four distinct roots, the
+four matrices $1,\Phi,\Phi+\nu\Phi^{-1},
+\Phi(\Phi+\nu\Phi^{-1})$ are independent: multiplying a
+linear relation by $\Phi$ gives a polynomial of degree at
+most three, and vanishing of its coefficients successively
+gives zero for the four scalars since $\nu\ne0$. Independence
+persists in the entire local completion by its nonzero
+minor at the donor. Thus the arithmetic graph recovers the
+same four coefficients. At unramified inertia they are
+$a=1$, $b=z_1=z_2=0$. The two equations in the quadratic
+algebra of Proposition~\ref{prop:odd-rm-positive-betti-ball}
+determine $b$ and $a$ locally there: the coefficient of
+the linear variable has derivative one in $b$, and the
+constant coefficient has derivative two in $a$, with the
+other two first derivatives zero at that point. This gives
+the stated branch in characteristic zero.
+
+This identification also works for the marked based
+presentation. The comparison of the finite-stage maps in
+Proposition~\ref{prop:odd-rm-donor-galois} allows the full
+residual donor action and the specified donor lattice.
+The covariant action on its dual is integral with the
+prescribed marking. The uniform congruence to the true
+donor matrices in the proof there can be taken to any
+fixed depth by shrinking the affinoid. Taking one extra
+binary digit if $a_0=1$ gives congruence in the polarized
+order by Section~\ref{sec:asmp-prepared-pair}. In the
+characteristic-zero completion all changes of paired
+basis use the actual nondegenerate symplectic form.
+\end{proof}
+
+\begin{theorem}\label{dbc:occupied}
+For $A$ as in Theorem~\ref{dcy:occupied}, the crystalline
+arithmetic chart and monic cover there can be chosen so that
+an analytic section on a polydisc arbitrarily close to
+the donor is occupied by the scalar-two \emph{Betti graph}
+of Theorem~\ref{dba:approach}. Its effective variables are
+the arithmetic graph coordinates. The good readings and the
+individual star-normalized Siegel readings on this section
+belong to one character at each point.
+\end{theorem}
+
+On the Betti component the regular weights determine both the
+first period and the effective Taylor coordinates. A finite
+comparison of completed framed rings proves dominance on the
+crystalline line incidence. Passing to an analytic sheet yields a
+simultaneous Betti character for the good and Siegel operators.
+
+\begin{proof}
+Choose all the finite data of Theorem~\ref{dcy:occupied},
+including the local balls and values $S_v$, and use also
+the finite tests and marking levels of
+Theorem~\ref{dba:approach}. The two selections are
+compatible. The fixed dyadic field and numerical depth
+precede the geometric construction. The finite Taylor
+quotient then uses the actual marked polynomial. The
+additional middle discriminant prime and good probes
+are taken after the finite positive levels. The selected
+relative equations and the Betti source use these same
+slots, based decomposition maps and stabilization filter.
+In particular the relative minor is a unit over the
+coefficient field with unrestricted framed old variables,
+as proved in Theorem~\ref{dcy:occupied} before the step
+using its coherent source.
+
+Write $b$ for the weight-two Betti donor. Use the finite
+projective middle cohomology in
+Proposition~\ref{prop:odd-rm-positive-weight-window} and
+its commuting Hecke image. A reduced irreducible component
+through $b$ dominates the weight and graph base. To check
+this, the Hecke algebra acts faithfully inside a finite
+free module of endomorphisms after localization on the
+polydisc, so it is torsion-free over the base domain.
+Every minimal prime contracts to zero: in the localization
+at a minimal prime each element in that prime is nilpotent
+and hence a zero-divisor in the unlocalized algebra.
+Finiteness then gives dimension $2q+1$ on such a
+component. The genuine symplectic systems of
+Proposition~\ref{prop:odd-rm-donor-galois} have the
+specified multiplier and all finite marked jets.
+The good and Taylor tests concern the joint Hecke action
+on this component, by
+Propositions~\ref{prop:odd-rm-ordered-readings} and
+\ref{prop:odd-rm-marked-taylor}. Use
+Lemma~\ref{dbc:conventions} for their arithmetic matrices.
+
+The determining regular slices have the dyadic periods of
+Proposition~\ref{prop:odd-rm-dyadic-period-slice}: the
+compact group is the Siegel parahoric, the central
+character is the prescribed one, and the scalar Levi
+exponent is $k-3$. In particular this step does not require
+every regular slice to be crystalline. Retain the
+individual uniformizer operators of
+Theorem~\ref{dba:approach}. By
+Proposition~\ref{prop:odd-rm-first-period-jet} the closure
+with the actual unramified Herr lines dominates this
+component and has a point over $b$ by projectivity.
+Its scalar-two fibre at that point has local dimension
+at least $2q$: a single weight equation is imposed on
+a dominating component of dimension $2q+1$. Each
+line at the donor lies in the $S_v$ eigenspace by the
+individual reading and the fixed norm-unit conversion.
+The two-layer equation in that proposition is imposed
+on the family, including at a critical line; the scalar
+equation is $\langle l_\tau,v_\tau\rangle=0$.
+These are the hypotheses of
+Proposition~\ref{prop:odd-rm-critical-completion}.
+Purity and semisimplicity of the central return follow
+from Lemma~\ref{dcy:local}.
+
+Here are the completion and finiteness checks for this
+particular source. Add $s$ symplectic frames and the
+independent interpolation variable to the scalar slice.
+Take a completed local domain $D$ at the point with
+lines on a component of dimension at least
+$b_0=10s+2q+1$. In the target use the old local
+incidences with lines, the unrestricted odd factors
+of Proposition~\ref{oob:balls} at the donor, the real
+orbits and the selected relative equations. Denote
+the resulting completed ring by $T$. The invertible
+relative minor leaves $2q$ free variables in addition
+to the interpolation variable, even after the line
+base change. By
+Proposition~\ref{prop:odd-rm-critical-completion}
+and the product argument in Theorem~\ref{dcp:occupation}
+there is a surjection $P\twoheadrightarrow T$ from a
+domain of dimension $b_0$. Explicitly the dyadic factor
+has dimension $10+4[F_v:\mathbf Q_2]$ in $P$, the odd
+and real factors have dimensions ten and six, and the
+critical equations are independent rank-four quadrics
+on disjoint variables in the associated graded ring.
+These dimension and domain assertions do not refer to
+the nature of the global cohomology source.
+
+The map $T\to D$ is finite. In the closed fibre its
+specified matrices fix the graph parameters by
+Lemma~\ref{dbc:conventions}, so the unmodified scalar-two
+Hecke source has finite fibre by finiteness over the graph.
+The relative frames and interpolation parameter are
+fixed. For each resulting unframed point the remaining
+common conjugating frame is determined up to the
+centralizer of the sixteen Gram words. These form a
+matrix basis at $b$, so this centralizer in the symplectic
+group consists of scalar signs, with only the identity
+in its formal neighbourhood. Finally the retained
+projective coordinates are those of the actual Herr lines,
+in the same frames as in $T$. When the representation
+and period parameter are fixed, the degree-zero kernel is
+a fixed vector space extended from the field, by the
+first-differential description of
+Proposition~\ref{prop:odd-rm-critical-completion}. Fixing
+the line in $T$ fixes its projective coordinates in $D$.
+Thus the completed closed fibre is Artinian and successive
+expansion in the target maximal ideal gives finiteness as
+in Theorem~\ref{dcp:occupation}. The finite composite
+$P\to D$ is injective by dimension since $P$ is a domain
+of dimension $b_0$. In particular $P=T$.
+
+Now set the transverse variables of all labelled factors
+to zero. The resulting quotient $C$ is the crystalline
+line incidence. The unrefined crystalline completion
+$C_0$ embeds in $C$ by the local forgetting assertion
+of Proposition~\ref{prop:odd-rm-critical-completion}
+and the completed tensor product argument in
+Theorem~\ref{dcp:occupation}. For $I=\ker(T\to C)$,
+lying over gives $C\hookrightarrow D/\sqrt{ID}$ since
+$C$ is reduced. The composite from $C_0$ therefore
+remains injective after factoring through the unmodified
+Betti source on its crystalline cut. This source is
+finite over $C_0$: the preceding closed-fibre argument
+without the projective coordinates uses precisely the
+same recovery of the graph parameters. The unpowered
+period identities on the cut hold on its image from
+the incidence. Equivalently one can take the reduced
+closed image there, finite over $C_0$, to retain these
+identities on the whole selected component.
+
+All these unmarked maps are maps of analytic germs.
+The old crystalline conditions are analytic by
+Lemma~\ref{dcy:local}, and the ordered Taylor recovery
+has a nonzero determinant at $b$. Thus
+Lemma~\ref{lem:asmp-analytic-finite-ball} and the finite
+germ argument at the end of Theorem~\ref{dcp:occupation}
+apply. The unused global relations vanish first in the
+donor completion by injection, then on the common
+connected chart by Theorem~\ref{thm:asmp-genuine-common-chart}.
+Off the discriminants of Lemma~\ref{dcy:monic}, the finite
+dominant image has an analytic sheet on a sufficiently
+small polydisc, after a finite coefficient extension.
+One may take it arbitrarily near $b$. The map to the
+unmodified Hecke image gives one simultaneous character
+there, with precisely the asserted readings.
+\end{proof}

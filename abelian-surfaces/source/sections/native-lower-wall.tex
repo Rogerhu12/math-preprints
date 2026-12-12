@@ -1,0 +1,196 @@
+\subsection{The extension at the lower wall}
+\label{sec:asm-lower-wall}
+
+Specialize to $u=0$, suppressing the jet subscript.
+Use $A,O,D,Q^c$ for the single-label coefficients of
+Section~\ref{sec:asm-total-classical}. Let $c_O:O\to D$
+be the inclusion in \eqref{eq:asm-source-constants}.
+The operator on $J$ has zero action on both its
+cohomology sheaves. For its fiber with differential
+$(v,w)\mapsto(dv,a_{\rm hor}v-dw)$ put
+$\mathcal E=\mathcal H^3\operatorname{fib}(a_{\rm hor})$.
+There is an exact sequence
+\[
+          0\to D\xrightarrow{j_y}\mathcal E
+                     \xrightarrow{p}A\to0 ,
+\]
+where $j_y$ uses the second coordinate without changing
+its sign.
+
+\begin{theorem}\label{thm:asm-lower-wall}
+With the graph generators of Lemma~\ref{lem:asm-graph},
+the extension $\mathcal E$ is the pushout of
+$0\to O\to Q^c\to A\to0$ along $-c_O$.
+In particular the specialized $K=J[3]$ satisfies
+\eqref{eq:asm-horizontal-input}, and
+$s=\iota\,\zeta c_O[1]e$ with the same nonzero scalar
+for the fiber-triangle convention.
+\end{theorem}
+
+Local representatives of the horizontal operator define the same
+class on the overlap by an explicit logarithmic primitive. Their
+restrictions to the middle and closed orbits identify the
+resulting extension as a pushout. The connecting morphism then
+gives the reverse arrow with its specified sign.
+
+\begin{proof}
+The fiber of the full localization has the same
+cohomology as the fiber on $J$ since the shifted
+operator is invertible on the other summand.
+Use the chart comparison on this full fiber.
+In the graph frame a map from the classical sheaf
+is given by
+\[
+                 f(X)\longmapsto [(f(X)\Phi,0)] .
+\]
+It is closed by the degree-three formula, is linear
+over the ambient coefficient ring, and has image $f(X)$
+under closed evaluation. Its target is supported on
+the rank-at-most-one locus. Thus it factors through
+$Q^c$ by the open-closed sequence. On the two
+rank-one charts put
+\begin{align*}
+ t_a&=a^{-1}\epsilon_\gamma\wedge\epsilon_\Delta,
+ & p_a&=\log(a/x)t_a,\\
+ t_c&=c^{-1}\epsilon_\beta\wedge\epsilon_\gamma,
+ & p_c&=\log(c/z)t_c .
+\end{align*}
+Here $c$ in the second row is a matrix coordinate.
+On the first chart $L_\beta$ sends $1/a$ to zero
+and $\log(a/x)/a$ to one. On the second chart
+$L_\Delta$ sends $1/c$ to zero and $\log(c/z)/c$
+to one. Moving $\epsilon_\Delta$ past two factors
+preserves the sign. Thus $dp_a=dp_c=\Phi$ and
+$a_{\rm hor}p_j=t_j$ for $j=a,c$. In the fiber
+$[(\Phi,0)]=-[(0,t_j)]$.
+
+The two classes agree on the full overlap. Indeed $b$
+is invertible after shrinking there. On $|D_Y/b^2|<1$
+put
+\[
+ w=-\frac{\log(1+D_Y/b^2)}{D_Y}\epsilon_\gamma .
+\]
+Its coefficient has convergent expansion
+$-\sum_{n\ge0}(-1)^nD_Y^n/((n+1)b^{2n+2})$.
+The vector parts of $L_\beta,L_\Delta$ send $D_Y$
+to $aD_Y,cD_Y$ respectively, so the scalar terms
+cancel the derivatives of $D_Y^{-1}$. On
+$\log(ac/b^2)$ the vector parts give $-D_Y/c,-D_Y/a$.
+Consequently $dw=t_c-t_a$, with $a_{\rm hor}w=0$
+by homogeneity. These computations identify classes
+in the cohomology sheaf. They do not glue the primitives
+$p_j$ to a primitive on the whole orbit.
+
+It remains to verify that the arrow just constructed
+has the claimed equivariant meaning. First consider
+a finite parabolic arrow $g$. Write
+$n(X)g=p(X,g)n(X')$ on the common domain. On full
+cochains the group argument transforms by conjugation,
+with the diagonal coefficient and exterior actions as
+in \cite[\S3.5.8, proof of Theorem~3.5.11]{BCGP25}.
+Evaluation at the identity respects conjugation.
+Transport by the two graph frames therefore uses
+$\rho_V(p(X,g))$ on coefficients and
+$\operatorname{Ad}(p(X,g)^{-1})$ on radical inputs,
+by the displayed factorization. The external character
+of $g$ is retained on both sides. A change from a
+transported lift of $\mu$ to the new lift differs
+by $\xi$ in the radical since $\mu$ is central
+in the Levi. For transport $T$ on the reduced complex
+the Cartan identity of Lemma~\ref{lem:asm-graph}
+gives the fiber transition
+\[
+                  (v,w)\longmapsto(Tv,Tw+\iota_\xi Tv).
+\]
+In particular the correction vanishes on $j_y$ and is
+invisible under $p$. The successive differences of lifts
+add after transport, giving the cocycle on triple
+overlaps.
+
+Compute on the middle heart using
+\eqref{eq:asm-middle-frame}. The projection first
+discards $\omega_0$, then takes source degree zero
+in $t$ and evaluates at the $h$ anchor. Equivalently
+on $Y=a vv^t$, $v=(1,r)^t$, evaluate the two-form
+on the basis
+$B_\gamma-2rB_\beta,B_\Delta-r^2B_\beta$ of
+$\ker(B\mapsto v^tBv)$. This step leaves untouched
+all base variables in $p(X,g)$. For a Levi block
+$(H,\nu)$ write $H^{-1}v=kv'$ with $v'$ of first
+coordinate one on the target chart. The determinant
+of $B\mapsto\nu^{-1}H^t B H$ in dimension three is
+$\nu^{-3}(\det H)^3$ by the symmetric square formula
+(or by triangularizing $H$). On the quotient detected
+by evaluation at $v'$ the factor is $(\nu k^2)^{-1}$.
+Thus the determinant on the two inputs is
+$\nu^{-2}(\det H)^3 k^2$. The scalar in the function
+action is $(\det H)^{-1}$ and $a'=\nu ak^2$.
+The net factor on the constant class $t_a$ is therefore
+$\nu^{-3}(\det H)^2$, the classical graph character.
+For the lower shear of block $B$, the radical inputs
+are unchanged, and
+$a'=a/(1-a v^tBv)$ cancels the scalar
+$(1-a v^tBv)^{-1}$ in the expression for $1/a'$.
+These formulas hold wherever the corresponding
+intermediate chart is defined. The shear can always
+be applied before the linear change in the pullback:
+its denominator is then precisely the nonvanishing
+denominator for the product up to an invertible
+linear factor. Interchanging charts is permitted
+by the computed overlap. The same computation
+with a general ratio function replaces its argument
+by the projective ratio of $H^{-1}v$. Constants
+are exactly the map of the finite quotient into
+the completed dual Verma in
+\eqref{eq:asm-source-constants}: in the ratio
+coordinate the map evaluates on the highest vector
+and kills every positive power of the lowering root.
+Choose its generator with value one. At the closed
+orbit the top evaluation has the same classical
+character by Proposition~\ref{prop:asm-jet-arrow}.
+
+For the geometric germ action the internal diagonal
+Lie action of a fixed $Z$ can be added to the
+geometric action on cohomology. Indeed on the full
+fiber use the homotopy
+$\operatorname{diag}(\iota_Z,-\iota_Z)$.
+Its commutator with the differential is the diagonal
+internal Lie action, since the horizontal operator on
+the full complex acts on the function variable and
+commutes with insertion. The sum of the geometric and
+internal actions differentiates precisely conjugation
+on the group germ with the coefficient and exterior
+actions. Thus the calculation with the compensator
+applies infinitesimally as well, without the external
+finite twist for this geometric action. Equivalently
+the identities on analytic germs follow by Taylor
+expansion on smaller charts. All logarithms above
+are on anchored unit discs. Their denominators are
+bounded by the Taylor index in ordinary absolute
+value after taking the three-adic inverse norm, so
+one strict decrease suffices for the displayed maps.
+
+On the middle orbit $j_y$ is an isomorphism and
+the constructed arrow is $-j_y c_O$. On the closed
+orbit $p$ is an isomorphism and its composite is the
+marked evaluation with coefficient one. Consequently
+the arrows agree on every chart overlap and respect
+both actions: differences of heart maps vanish if
+their restrictions to both parts vanish, as in
+Section~\ref{phl:section}. For a Lie direction apply
+this test to the linear defect of the Leibniz rule.
+The transverse derivatives are defined on the
+inverse-image germs here. This gives an equivariant
+map $Q^c\to\mathcal E$ on the translated charts.
+Together with $j_y$ it induces an isomorphism
+\[
+     (D\oplus Q^c)/\{(c_O(z),z):z\in O\}
+                         \ \xrightarrow{\ \sim\ }\ \mathcal E
+\]
+because it is the identity on both endpoints.
+Lemma~\ref{ohw:ghost} applied after shifting by two
+now gives \eqref{eq:asm-horizontal-input}, with the
+sign of the chosen connecting morphism absorbed into
+$\zeta$. Uniqueness in Proposition~\ref{prop:asm-jet-arrow}
+gives the formula for $s$.
+\end{proof}

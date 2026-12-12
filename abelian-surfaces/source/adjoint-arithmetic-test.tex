@@ -1,0 +1,728 @@
+\section{An adjoint test away from a real-multiplication point}
+\label{sec:asmp-adjoint-open}
+
+The test in this section is imposed at a variable point of a
+framed arithmetic family. It does not require an adjoint matrix
+basis at the original abelian surface. All matrix spans are linear
+spans over a field of characteristic zero. Extend the finite
+coefficient field $E/\mathbf Q_2$ when necessary. Write
+$\mathfrak s=\mathfrak{sp}(V)$ for a four-dimensional symplectic
+space $V$, so $\dim\mathfrak s=10$. The multiplier of a
+similitude $h$ is denoted by $\nu(h)$.
+
+\subsection{Six logarithms}
+
+\begin{lemma}\label{lem:asmp-six-logarithms}
+Let $A/\mathbf Q$ have geometric endomorphism algebra a real
+quadratic field. Assume its Galois action on this algebra is
+nontrivial and write $D$ for the quadratic fixed field of the
+kernel. Let $F$ be a number field not containing $D$. There
+are sixteen words and six further words of $G_F$ with the following
+property. Suppose $r$ is a symplectic similitude representation
+of a group containing $G_F$, or of a group receiving a homomorphism
+from $G_F$. Its values on these words are sufficiently close, in
+one symplectic frame, to the corresponding values of $H^1(A)$ at
+two. No continuity outside the specified local subgroups is
+required. Then either the adjoint matrices of $r$ span
+$\operatorname{End}(\mathfrak s)$, or its image preserves an
+unordered decomposition of $V$ into two orthogonal symplectic
+planes over a finite extension of $E$.
+\end{lemma}
+
+Six logarithms on the two real multiplication planes detect the
+two simple Lie factors, and sixteen matrix words detect
+irreducibility. After diagonalizing a suitable adjoint element
+the crossed block becomes an irreducible tensor product for the
+two factors. A nonzero crossed component therefore forces the
+full symplectic alternative.
+
+\begin{proof}
+The two eigenspaces for real multiplication are the orthogonal
+symplectic planes $V_1,V_2$ of the proof of
+Lemma~\ref{lem:asmp-rm-matrix-tables}. Its connected derived
+group calculation used only the real quadratic algebra, its
+endomorphism field and the invariance of the two irreducible
+inequivalent planes over every finite extension of $D$.
+It gives $\mathrm{SL}(V_1)\times\mathrm{SL}(V_2)$ after
+restriction to $FD$. Since $[FD:F]=2$, restriction maps
+$G_F$ onto $\operatorname{Gal}(D/\mathbf Q)$. A lift of its
+nonidentity element exchanges the two idempotents of the split
+endomorphism algebra and hence the two planes. The linear span of the image contains both full diagonal
+blocks: in each $\mathrm{SL}_2$, the differences of upper and
+lower elementary unipotents from the identity give both matrix
+units off the diagonal, and multiplication supplies both
+diagonal units. This argument applies to the Zariski closure
+since a linear span is closed and the span of a group is an
+algebra. Right multiplication by an interchanging matrix gives
+both off-diagonal blocks. Select sixteen original group elements
+giving a basis. The determinant remains nonzero nearby.
+
+On a sufficiently small open subgroup of $G_{FD}$ the original
+matrices $h$ lie in a common ball where the logarithm and
+exponential are inverse. Their traceless logarithms
+\[
+       X(h)=\log h-\tfrac14\operatorname{tr}(\log h)I
+\]
+lie in $\mathfrak k=\mathfrak{sl}(V_1)\oplus\mathfrak{sl}(V_2)$:
+the two determinants coincide, so the two traces of logarithms
+coincide. Their span is stable under the subgroup and hence
+under the displayed product in its algebraic closure. The
+projection to each summand is nonzero since otherwise an open
+subgroup acts there by scalars. Invariance under the first
+factor gives a nonzero vector supported on the first summand
+by subtracting a conjugate. Its span under conjugation is all
+of that summand: differentiating conjugation gives an ideal,
+and bracketing a nonzero element of $\mathfrak{sl}_2$ with the
+diagonal and the two off-diagonal matrix units generates all
+three directions. Applying the second factor gives the other
+summand. Select six elements spanning $\mathfrak k$.
+
+For a nearby representation let $\mathfrak h\subset\mathfrak s$
+be the Lie algebra of its projective algebraic image. The
+identification uses trace removal from the similitude Lie
+algebra. All six $X(h)$ for the new matrices belong to
+$\mathfrak h$: the convergent exponentials $\exp(t\log h)$
+project into the closed algebraic image for nonnegative integers
+$t$, hence for $t\in\mathbf Z_2$ by continuity; differentiate at
+zero. Fix a linear combination of the original six which in
+symplectic bases of the two planes is diagonal with entries
+$1,-1,4,-4$ in paired order. For the same combination $H$ at
+the new point the four eigenvalues are still simple. They can
+be ordered $a,-a,b,-b$ near those four values, by simple-root
+lifting and skew adjointness. The spectral projections are
+polynomials in $H$ with continuous coefficients in this ball.
+Project the original basis onto these four lines and normalize
+the two pairings. All other pairings vanish because their
+eigenvalues do not sum to zero.
+
+In these coordinates $\operatorname{ad}H$ on $\mathfrak s$
+has a two-dimensional zero space and eight simple eigenvalues
+\[
+              \pm2a,\quad\pm2b,\quad\pm a\pm b .
+\]
+They are distinct and nonzero off the zero space by the choice
+$1,4$. The zero space consists of the two diagonal directions,
+the first four simple spaces are the four matrix units internal
+to the paired planes, and the last four form the cross block;
+this follows by subtracting the eigenvalues in each matrix
+entry and using skew adjointness. The polynomial projectors of
+$\operatorname{ad}H$ preserve $\mathfrak h$. At the original
+point the six elements project onto a spanning set of the zero
+space and nontrivially onto each of the four internal spaces.
+These finite open conditions persist. Thus $\mathfrak h$
+contains both copies of $\mathfrak{sl}_2$ in the new frame.
+
+The cross block is the tensor product of the two standard
+planes, since its other half is determined by skew adjointness.
+It is irreducible under their two Lie algebras: the associative
+algebra on each factor generated by the off-diagonal units
+contains all four matrix units. Therefore either
+$\mathfrak h=\mathfrak s$ or $\mathfrak h$ consists of the two
+internal summands. In the latter case the full group normalizes
+$\mathfrak h$ and must permute its two simple ideals, which
+recover the two planes by taking the spans of their images on
+$V$. In the former case the adjoint module is absolutely
+irreducible. Indeed any invariant subspace is an ideal of
+$\mathfrak s$ by differentiation. Under the two internal Lie
+algebras the three summands are irreducible of distinct types.
+A nonzero ideal contains a simple submodule, necessarily one
+of these three by the equivariant projections. Either internal
+summand brackets nontrivially with the cross block and so gives
+the entire cross block. Brackets of cross terms give both
+internal summands: for $v\in V_1,w\in V_2$ let the cross
+operator be
+\[
+             x\longmapsto
+       \langle v,x\rangle w+\langle w,x\rangle v.
+\]
+Keeping $v$ fixed and taking two $w$'s pairing to one gives
+the bracket $x\mapsto 2\langle v,x\rangle v$; keeping $w$
+fixed gives the corresponding second-plane operators.
+Such transvections at Lie level span the internal summands.
+Thus the ideal is all of $\mathfrak s$.
+
+For clarity, the matrix-span implication used here and below
+has an elementary proof. For a unital algebra acting irreducibly
+on a finite-dimensional space over an algebraically closed
+field every commuting operator is scalar, by taking an
+eigenspace. For independent $v_1,\dots,v_k$ the submodule
+of tuples $(av_1,\dots,av_k)$ projects onto the first $k-1$
+coordinates by induction starting with irreducibility. Its
+kernel in the last coordinate is either everything or zero.
+In the latter case it is the graph of a module map from the
+first coordinates, a sum of scalar multiples of the coordinates,
+contradicting independence on setting $a=1$. Thus every tuple
+is attained, and taking a basis gives the full matrix algebra.
+Full rank descends by testing minors. Applied to the adjoint
+span this proves the first alternative.
+\end{proof}
+
+\begin{remark}\label{rem:asmp-log-mixed-traces}
+For fixed multipliers the neighborhood up to symplectic frame
+can be imposed using only finitely many traces.
+For the sixteen basis words $b_i$ retain the traces of $b_i$,
+$b_i b_j$ and $b_i b_j b_k$, and for any additional $h$ those
+of $b_i h$. The matrix $(\operatorname{tr}(b_i b_j))$ is
+invertible by the trace pairing on $M_4$. Solving with it recovers
+the multiplication table, the unit and the coordinates of all
+the specified $h$. In particular two realizations with equal
+data are intertwined by the same change of basis: the table
+isomorphism sends ordinary matrix units to matrix units, and
+applying the first column to a nonzero vector in the first
+diagonal image gives a conjugating basis. If the generating
+words identify the groups and the prescribed multipliers agree,
+the two forms are proportional, since the quotient of their
+identifications with the dual commutes with the whole matrix
+algebra. There is also a local choice of matrices for nearby trace data
+which come from representations. Work in the recovered algebra
+of structure constants with basis $b_i$. Express the original
+matrix units as linear combinations of that basis and call the
+same combinations at nearby points $u_{ij}$. The characteristic
+polynomial of $u_{11}$ on the four-dimensional representation
+has coefficients continuous in the data: Newton identities use
+only the traces of its first four powers. At the centre its
+factors $T-1,T^3$ are coprime. For nearby data split off the
+simple root near one by Hensel lifting. The spectral idempotent
+$e$ of this root is the complementary monic cubic evaluated
+at $u_{11}$ divided by its value at the root. It has rank one,
+and $u_{i1}e$ form a basis of the left ideal $M_4 e$, by their
+independence at the centre and its dimension four. Left
+multiplication in this basis recovers nearby matrices, since
+in the original representation evaluation at any nonzero
+vector in the image of $e$ identifies the ideal with that
+representation. The alternating form is the unique solution
+up to scale of the linear equations for the sixteen prescribed
+similitudes by the same commutant argument. Fixing one nonzero
+entry, a maximal minor yields its entries continuously. Rescale
+the first paired vector, project the remaining pair to its
+orthogonal complement and rescale once more to restore the
+original symplectic matrix by a change near the identity.
+If the resulting intertwiner is required to be symplectic
+rather than a similitude, adjoin a square root of its scalar
+multiplier and divide by that square root. No topology on the
+larger abstract group is required.
+\end{remark}
+
+\subsection{One dyadic restriction}
+
+\begin{proposition}\label{prop:asmp-one-adjoint}
+In Lemma~\ref{lem:asmp-six-logarithms}, suppose that the group
+receives a homomorphism from $G_K$ for a finite extension
+$K/\mathbf Q_2$ and that the local representation is continuous.
+Let $Q$ be its residue cardinality. After a common character
+twist assume the local representation is semistable, of filtration
+numbers $0,0,1,1$ at every embedding and multiplier
+$\varepsilon^{-1}$. Denote by $\Phi$ the linear return on a
+residue factor. Either of the following tests implies full
+adjoint matrix span.
+\begin{enumerate}
+\item The representation is crystalline. The four roots have
+distinct squares, and for one embedding the positive filtration
+plane is transverse to both planes spanned by a pair of roots
+with product $Q$.
+\item The monodromy has rank two. The return roots are
+$S,S^{-1},QS,Q/S$ with $S$ a unit and $S^4\ne1$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Twist does not affect the action on planes. Suppose the unordered
+decomposition were preserved. The stabilizer of each plane in
+$G_K$ is closed by continuity, of index at most two, hence open.
+Over its fixed field $K'$ each plane gives a semistable direct
+summand, since the projectors commute with the Galois action and
+act compatibly on the period comparison isomorphism. Under the
+extension of scalars to $K'_0$ from the maximal unramified
+subfield $K_0$, the same period basis is still a basis by the
+comparison isomorphism over the period ring. Thus the linear
+return becomes the first or second power of $\Phi$ and the
+filtration at an extended embedding is the old one after scalar
+extension. These powers still have four distinct roots in both
+tests; in the second this follows from the unit condition and
+$S^4\ne1$. Any invariant plane is a sum of two eigenlines, and
+nondegeneracy forces them to be paired. The two resulting planes
+are the original paired planes, since taking powers has not
+identified two roots.
+
+In the first case the positive filtration must be the direct
+sum of its intersections with these planes, contrary to the
+transversality. In the second case the paired planes have root
+sets $\{S,Q/S\}$ and $\{S^{-1},QS\}$. The relation
+$N\Phi=Q\Phi N$ permits only the two arrows $QS\to S$ and
+$Q/S\to S^{-1}$, and both occur by rank. Neither plane is
+stable under $N$. This contradiction proves the proposition.
+\end{proof}
+
+\subsection{A simultaneous filtration test}
+
+Let $D_0$ denote a symplectic four-dimensional period space over
+a splitting field, with return $\Phi$ of multiplier $\mu$ and
+eigenvalues $a,\mu/a,b,\mu/b$ of pairwise distinct squares.
+Let $H$ be a Lagrangian plane. Put
+\[
+        P_0=\ker\bigl(\wedge^2D_0\longrightarrow E\bigr),
+\]
+where the pairing line on the right has return $\mu$ and the
+coefficient field has been enlarged to contain the roots.
+The decomposition into this primitive part and the inverse
+pairing line is equivariant: the contraction of the latter
+generator is $\pm2$, invertible here.
+
+\begin{lemma}\label{lem:asmp-five-directions}
+The return on $P_0$ has five distinct eigenvalues. The condition
+that a generator $\eta$ of $\wedge^2 H$ satisfy
+\[
+      \eta,\ (\wedge^2\Phi)\eta,\ \ldots,\
+                          (\wedge^2\Phi)^4\eta
+        \quad\text{span }P_0
+\]
+defines a nonempty open subset of the Lagrangian Grassmannian.
+On this subset $H$ is transverse to every plane spanned by two
+of the four eigenlines, including the symplectic planes.
+\end{lemma}
+
+\begin{proof}
+Use a paired basis $e_1,f_1,e_2,f_2$. The eigenvalues on the
+primitive part are $\mu$ and the four products taking one root
+from each pair. Equal products sharing a factor would give
+equal roots. Equal complementary products would have value
+$\pm\mu$, making one root equal up to sign to the partner of
+a root of the other pair. Neither is possible. This also rules
+out a cross product equal to $\mu$.
+Apply the primitive exterior square lemma of
+Section~\ref{sec:integral-comparisons} to these five distinct
+values. Its open condition has a simultaneous minor description.
+In addition to the four cross wedges a basis contains
+$e_1\wedge f_1-e_2\wedge f_2$. In that basis the determinant
+of the five vectors is a nonzero Vandermonde factor times
+the five coordinates of $\eta$. For a concrete simultaneous
+choice, take the plane spanned by
+$e_1+e_2+2f_2$ and $f_1+e_2+f_2$. The pairing of the two
+vectors is $1+1-2=0$, and their six two-row minors are all
+nonzero. For any plane in the asserted open, the four cross
+minors are nonzero, and the two internal minors are opposite
+and nonzero. The kernel of projection onto any two coordinate
+axes is the complementary coordinate plane, proving all the
+transversality assertions.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-independent-flag-open}
+On a product of free framed crystalline period balls with
+prescribed multiplier and arbitrary labelled Lagrangian
+filtrations, the five-direction test can be imposed at all
+embeddings at once, together with distinct squares and absence
+of root ratios $Q^{\pm1}$ at each place. On the split toric
+charts of Proposition~\ref{prop:odd-rm-toric-hyperbolic} the
+second adjoint test can instead be imposed. In either case the
+resulting points over finite extensions determine analytic
+functions on the balls. The assertion on a further arithmetic
+chart requires these directions to be free there.
+\end{corollary}
+
+The relevant discriminants and transversality minors are analytic
+functions of the independent framed dyadic variables. Each local
+test cuts out a proper closed subset in its factor. Their
+simultaneous complement is therefore dense in the product and
+remains so when the additional free parameters are adjoined.
+
+\begin{proof}
+In the crystalline case the consecutive Frobenius matrices are
+free subject to their prescribed multipliers, so keeping all
+but the closing matrix fixed allows arbitrary return in a
+neighborhood in its similitude coset. The square discriminant
+and the resultant testing the forbidden ratios are nonzero
+polynomials there: diagonal paired roots with independent
+parameters avoid the finitely many equalities. More explicitly,
+the algebraic coset is irreducible. After translation to the
+symplectic group, any two nonempty Zariski opens can be reached
+by the same word map in symplectic transvections: each of two
+specified matrices is a product of such transvections, and one
+pads the shorter word with identities. To see generation, two
+nonorthogonal vectors can be matched by a transvection in their
+difference, and for orthogonal vectors insert a third avoiding
+both orthogonals. After matching a vector $v$, match its paired
+partner in $\langle v,z\rangle=1$. The differences used there
+are orthogonal to $v$, and the intermediate vector can be
+chosen off the two vanishing hyperplanes in this affine space.
+Continue on the orthogonal complement. The parameters of a
+word range over an affine space, so its two nonempty open
+preimages intersect. The same argument gives irreducibility
+of the variety of Lagrangians since an adapted basis extends
+to a symplectic one.
+
+In the symplectic group a neighborhood of any point contains
+a translated open ball in Cayley coordinates
+$X\mapsto(1+X)(1-X)^{-1}$ on the skew Lie algebra, with
+rational inverse $(g-1)(g+1)^{-1}$. Lagrangian planes have
+symmetric graph coordinates. A nonzero regular function on
+either irreducible variety cannot vanish on such a ball:
+clear denominators and apply the one-variable polynomial
+identity successively in the coordinates. With the return
+chosen, the lemma therefore applies in every labelled open
+ball. Transport around the residue cycle is an isomorphism;
+it makes no difference on which residue factor each test is
+made. For a split toric place avoid the finitely many values
+$(1+b)^4=1$ and retain the nonzero monodromy minor at the
+centre. All the open conditions can thus be met in every
+smaller product ball, passing to a finite splitting field.
+If a convergent function vanishes at these points, continuity
+gives vanishing throughout the ball, and successive restriction
+to coordinate lines gives zero coefficients. This proves
+the determination assertion.
+\end{proof}
+
+\subsection{Excluding a change in a single labelled weight}
+
+Write $\mathcal R_X$ for the relative Robba ring for $K$ over a
+reduced dyadic affinoid $X$. Let $\mathcal D$ be a rank-four
+$(\varphi,\Gamma_K)$-module on it with a perfect alternating
+pairing to a rank-one module $\omega$, and $L_3,L_4$ two
+rank-one parameter modules. All the modules are finite projective
+over their Robba rings with invertible linearized Frobenius.
+Put
+\[
+       \mathcal P=\ker(\wedge^2\mathcal D\longrightarrow\omega).
+\]
+A determining set below means a set of field-valued points on
+which vanishing detects zero in the affinoid algebra.
+
+\begin{proposition}\label{prop:asmp-singleton-wedge}
+Suppose that on a determining set the fibres of $\mathcal D$
+have a stable full flag by direct summands with Lagrangian
+second step and last two quotients $L_3,L_4$, in this order.
+Then at every field-valued point there are nonzero morphisms
+\[
+        \mathcal D_x\longrightarrow L_{4,x},\qquad
+        \mathcal P_x\longrightarrow L_{3,x}\otimes L_{4,x}.
+\]
+In particular a point with the following data cannot occur.
+The four-dimensional fibre is crystalline as a $B$-pair,
+its four return roots have distinct squares and at one
+embedding its filtration numbers are $a,a,a+1,a+1$ with
+high plane passing Lemma~\ref{lem:asmp-five-directions}.
+The target $L_{3,x}\otimes L_{4,x}$ is crystalline of
+filtration number strictly less than $2a+2$ at that embedding,
+possibly after a totally ramified extension. In particular
+the test excludes the change to numbers $2,3$ on the last two
+parameters when the source numbers are $2,2,3,3$.
+\end{proposition}
+
+The last quotient and the primitive exterior-square quotient
+give two separate closed nonvanishing conditions on morphism
+spaces. At the shifted label the second morphism must kill
+the highest filtration line. Its generator is cyclic for the
+return on the primitive part, which excludes that morphism.
+The two specialized maps need not be chosen in a common flag.
+
+\begin{proof}
+The inverse pairing splits the primitive kernel as above, so
+it is finite projective and commutes with base change. On each
+flagged fibre take the last quotient, and the exterior square
+of the quotient by the Lagrangian. The latter is nonzero on
+the primitive part: locally choose a complementary Lagrangian
+by dualizing bases and subtracting half the skew pairing of
+the lifts. Its two basis vectors wedge to a primitive vector
+mapping to a generator. No stability of the complement is
+needed.
+
+For either internal Hom the relative Herr complex is perfect
+in degrees $0$ through $2$ and computes the fibre cohomology
+by derived base change by \cite[Theorems~4.4.3 and~4.4.5]{ASMKPX14}.
+Here the coefficient algebra is affinoid and the Hom modules
+are finite projective with the induced commuting actions, as
+required. Degree zero is the space of morphisms. Vanishing of
+all full column minors of a first differential is the desired
+closed test. To see that this is a global algebraic condition,
+take a bounded finite projective representative over the
+affinoid algebra. Split off its initial injective differentials
+in negative degrees: at each step injectivity on residue
+fields gives a locally split injection by a unit minor, and
+the cokernel is projective. Its new first term is therefore
+finite projective. On clopen components of fixed first rank
+take the exterior power of the differential of that rank.
+This is a homomorphism of finite projectives, hence its
+vanishing on the determining set implies vanishing everywhere
+by embedding in finite free modules. This proof also covers a
+rank-zero first term, whose zeroth exterior power is the
+identity and precludes any determining set of witnesses.
+
+Pass to the alleged fibre and restrict to the indicated totally
+ramified extension if necessary. Restriction of $B$-pairs is
+faithful since it only restricts the group action. For a finite
+inertial character one can always arrange such an extension:
+take an open normal subgroup $U$ of $G_K$ whose intersection
+with inertia $I$ lies in the character kernel. This exists by
+the subspace topology on $I$. The closed subgroup generated
+by $U\cap I$ and a Frobenius lift has finite index and maps
+onto the unramified quotient. Its intersection with inertia
+is exactly $U\cap I$: that subgroup is normal, and the closed
+cyclic group generated by the lift maps isomorphically onto
+$\widehat{\mathbf Z}$, since the map has an inverse sending
+one to the lift. The return and the indicated high plane
+at a prolonged embedding are unchanged. Apply
+\cite[Theorems~1.36 and~1.18(3)]{Nakamura09} to these field
+coefficients, enlarged to contain all embeddings, and to the
+two crystalline $B$-pairs. The nonzero second morphism gives
+a nonzero filtration-preserving Frobenius row. On all residue
+factors the row is nonzero since the consecutive Frobenius maps
+are isomorphisms. On the selected factor it is an eigenrow of
+the return. It cannot annihilate the cyclic vector
+$\eta\in\wedge^2H$, since it would then annihilate its first
+four translates as well. Yet $\eta$ lies in filtration
+$2a+2$ and the target has zero filtration in that degree.
+This contradiction proves the assertion. On the entire exterior
+square the contraction itself would kill $\eta$; removal of
+that line is essential.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-unshifted-last-row}
+Suppose instead that at a fibre of the preceding family the
+source and $L_{4,x}$ are crystalline, the return roots of
+the source have distinct squares and at every embedding the
+source has numbers $a,a,a+1,a+1$ and passes the five-direction
+test, with target number $a+1$ (allowing $a$ to vary by
+embedding). Then the last quotient has
+\[
+       \dim\operatorname{Hom}_{\varphi,\Gamma_K}
+                        (\mathcal D_x,L_{4,x})=1 .
+\]
+Its row is onto on the filtered vector spaces, including each
+filtration step. In a neighborhood of this fibre the last
+morphism space forms a line commuting with arbitrary affinoid
+base change and with Artin specialization.
+\end{corollary}
+\begin{proof}
+Nonvanishing was proved above. A filtration-preserving
+Frobenius row is determined on a single residue factor and
+there belongs to one simple eigenrow space. Its restriction
+to the high plane at each embedding is nonzero: all two-row
+minors of a basis of the high plane in eigenline coordinates
+are nonzero by Lemma~\ref{lem:asmp-five-directions}. Since
+the target has its only jump at $a+1$, this gives surjectivity
+at every filtration step. In the perfect presentation above
+invert a minor of rank one less than the first column count.
+After elimination the remaining single column vanishes by
+the full column minor identities already proved. Its free
+kernel consequently commutes with every indicated base
+change. This is a statement about the row on this family;
+it imposes no saturation condition at the original
+real-multiplication point.
+\end{proof}
+\subsection{The five-direction test in the presence of monodromy}
+\label{sec:asmp-monodromy-five}
+
+The semistable case admits the same exterior-square test, even
+though a return ratio $Q$ is now compulsory. The essential
+point is that the enlarged split toric chart permits arbitrary
+labelled Hodge filtrations locally. Its old divisor alone does
+not have this property together with separated eigenvalues.
+
+\begin{proposition}\label{prop:asmp-full-toric-germ}
+In the setting of Proposition~\ref{prop:odd-rm-toric-hyperbolic}
+the full unmarked framed semistable deformation functor of
+fixed multiplier and labelled type $0,0,1,1$ is smooth of
+dimension $10+3g$ at the split rank-two point. The map from
+either hyperbolic chart to this functor induces an isomorphism
+of completed local rings, after the field extension used to
+order the two lines. On each of these arithmetic charts, and
+also on the rank-one chart of
+Proposition~\ref{prop:asmp-toric-one-germ}, the following tests
+hold on a determining open set:
+\begin{enumerate}
+\item the four return roots have distinct squares;
+\item at every embedding the high plane satisfies
+Lemma~\ref{lem:asmp-five-directions}.
+\end{enumerate}
+Here the charts are restricted to sufficiently small connected
+balls at their centres. Products of these open conditions with
+the crystalline tests of
+Corollary~\ref{cor:asmp-independent-flag-open} are allowed.
+\end{proposition}
+
+The image of rank-two monodromy is Lagrangian and its nonsingular
+symmetric pairing determines the remaining monodromy data.
+Lifting this pairing, Frobenius and the filtrations in period
+frames gives smooth coordinates. Separating the return roots on a
+dense open relates these coordinates to the two marked hyperbolic
+charts.
+
+\begin{proof}
+Use the period and Galois frames, Artin comparison and strict
+filtrations of Proposition~\ref{prop:asmp-toric-one-germ}.
+Write $\Phi$ for the linear return, and use cohomological
+normalization. At the split rank-two centre the return has
+two roots one and two roots $Q$, counted with multiplicity.
+Over any Artin lift its two monic degree-two clusters are
+coprime, giving summands $U_0,U_1$ of rank two. The operator
+on each block of $N$ in $N\Phi-Q\Phi N=0$ is invertible by
+reduction except on the block $U_1\to U_0$, and this block
+of $N$ itself is invertible by reduction. Thus $N^2=0$,
+and $U_0$ is its kernel and its image as a direct summand,
+also over nonreduced coefficients. Neither $U_i$ pairs with
+itself since the corresponding products of reduced return
+roots, $1$ and $Q^2$, are different from the multiplier $Q$.
+In particular the image of $N$ is Lagrangian. The same statements
+hold around the residue cycle by Frobenius transport.
+
+On each factor, such a monodromy operator is specified by its
+Lagrangian image $U$ and an invertible symmetric map $U^\vee\to U$,
+using the symplectic identification of the quotient with
+$U^\vee$. Symmetry is exactly skew adjointness of $N$.
+These choices are smooth of dimension $3+3=6$. Between
+successive factors a Frobenius map of the specified multiplier
+intertwining $N$ up to the factor of two has three free
+symmetric unipotent coordinates, and its action on $U$ carries
+one invertible symmetric matrix to a prescribed nonzero
+multiple of the next. This leaves one further dimension.
+Explicitly, for a symmetric unit matrix $M$ in the sense
+$\det M\in R^\times$ over the Artin coefficient ring $R$,
+the differential of the congruence action at the identity is
+\[
+                   X\longmapsto XM+MX^{\mathrm t}.
+\]
+For arbitrary symmetric $Y$ a solution is $X=YM^{-1}/2$.
+Translations give surjectivity at every invertible change
+of basis. Thus the congruence lifts over each square-zero
+extension and has smooth fibres of dimension $4-3=1$.
+This includes the closing Frobenius step. The labelled
+filtrations are independent Lagrangians with three parameters
+each. Admissibility and the frame calculation used in the
+rank-one proof now give
+\[
+                   6f+4f+3g+10-10f=10+3g .
+\]
+
+For the entire four-dimensional family use the matrix
+$\rho_b$ at the end of the proof of
+Proposition~\ref{prop:odd-rm-toric-hyperbolic}.
+The two diagonal entries of the extension cocycle $Z_b$
+are crystalline and the off-diagonal entry is the original
+semistable Kummer class. Pulling back these extensions from
+the graded characters and pushing out to the two graded
+planes gives their sum in the semistable category, with the
+asserted filtration numbers. Thus the closed fixed-type ideal
+vanishes at all field points of the reduced chart and hence
+on the chart and its completion. The tangent injection in
+the last paragraph of that proof uses inertia to recover the
+Lagrangian. At $b=0$ the infinitesimal return on that plane
+from $b$ is conjugate, up to sign, to $\operatorname{diag}(1,-1)$,
+whereas the old directions keep the return scalar. A tangent
+in the kernel therefore has zero $b$-coordinate and all
+remaining coordinates vanish by
+Proposition~\ref{prop:odd-rm-toric-tangent}.
+It follows that the homomorphism from the full semistable
+completion to the chart completion is a map of power series
+rings in the same number of variables with invertible linear
+term. Its formal inverse is obtained recursively, at each
+degree solving with that very linear matrix. In particular
+the change of order does not produce two distinct unmarked
+branches at the split point.
+
+For the split rank-two chart the squared-root discriminant
+is not identically zero by taking $(1+b)^4\ne1$. For rank one,
+in a basis of the extreme lines and the paired middle,
+keep the extreme Frobenius maps and vary the closing map
+on the middle by an arbitrary determinant-one matrix near one.
+This respects all monodromy and multiplier equations. The
+middle trace is nonconstant: if its matrix has a nonzero
+off-diagonal entry, multiply by the opposite elementary
+unipotent; otherwise multiply by
+$\operatorname{diag}(1+t,(1+t)^{-1})$, giving a nonconstant
+trace since the two diagonal entries are nonzero. At fixed
+nonzero determinant only finitely many traces cause equality
+of squares with one another or with either extreme root.
+Thus the discriminant is nonzero in the formal local ring.
+
+Work temporarily with period bases as well. Pass to the
+fraction field of the formal return coordinates, where the
+squares are distinct. For each embedding the symmetric
+graph parameters of its high plane are independent variables.
+The five-direction determinant is a nonzero polynomial in
+these variables up to an invertible change of volume and
+coordinate denominators, by Lemma~\ref{lem:asmp-five-directions}
+and the irreducibility proved in
+Corollary~\ref{cor:asmp-independent-flag-open}. Consequently
+the product of the determinants and the discriminant is
+nonzero in this completed ring. Forgetting the auxiliary
+period bases cannot turn a vanishing germ into a nonvanishing
+one: changing a basis multiplies the determinant section by
+a unit. The product is therefore nonzero in the framed
+Galois completion and hence in the actual chart completion.
+
+For the last implication to analytic points, on the fixed-type
+semistable locus the period spaces, return and filtration
+are analytic locally. Indeed, trivialize the rank-four
+cohomological family on small affinoids. Its Galois action
+is continuous and semistability is over $K$ itself.
+The filtration indices are $0,0,1,1$. The cyclotomic
+character has weight $1$ in the convention of the published
+\cite[p.~376]{ASMBellovin15}, so the corresponding
+Hodge--Tate interval is $[-1,0]$. Every finite Artin
+specialization on this fixed-type quotient has these periods
+by \cite[Theorem~1.1.3]{ASMBellovin15}. Thus
+\cite[Theorem~1.1.4]{ASMBellovin15} for semistable and de Rham
+periods gives projective period modules commuting with
+base change. Frobenius and monodromy act on the former by
+their actions on the period ring. The comparison from its
+scalar extension to the latter is an isomorphism since it
+is so at every point between bundles of equal rank.
+For the filtration use the fixed polygon with slopes
+$0,0,1,1$ in \cite[Definition~5.1.12 and
+Corollary~5.1.13]{ASMBellovin15}: it is the polygon on
+all the Artin tests, so the high planes are subbundles
+and specialize to the indicated planes.
+Trivialize the period bundles and high exterior lines near
+the centre. The analytic product just constructed cannot
+vanish identically, since its expansion in the completion is
+nonzero. A nonzero convergent series on a ball does not
+vanish on a smaller open ball, by the one-variable identity
+theorem successively in each variable. Hence in every open
+subball one can find a finite-extension point where the
+product is nonzero. This proves determination, also on
+products and after adjoining any number of other free
+coordinates.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-singleton-monodromy}
+In Proposition~\ref{prop:asmp-singleton-wedge} and
+Corollary~\ref{cor:asmp-unshifted-last-row} the fibre tests
+hold for semistable objects as well as crystalline ones.
+Thus at the determining points of
+Proposition~\ref{prop:asmp-full-toric-germ} a single shifted
+last pair with sum $2a+1$ at a label cannot have the same
+four-dimensional system of filtration numbers $a,a,a+1,a+1$
+there, provided the ordered family satisfies the
+flag hypothesis and the target has the stated semistable
+type. The unshifted last row conclusion holds at those
+points with the stated last number $a+1$. Both assertions
+allow a common crystalline rank-one twist, with the
+filtration numbers shifted accordingly.
+\end{corollary}
+\begin{proof}
+The closed Herr tests require no period condition on the
+determining flag set. For the specialized morphisms use
+\cite[Theorem~1.18(2)]{Nakamura09} over the extension of
+semistability. This applies to the two semistable $B$-pairs,
+including the primitive direct summand since the pairing and
+its splitting are compatible with comparison. The extension
+used to remove a finite target inertia character can be
+chosen totally ramified as in
+Proposition~\ref{prop:asmp-singleton-wedge}; the return does
+not change. A nonzero morphism is again a nonzero filtered
+Frobenius row, now required also to intertwine monodromy.
+This additional equation cannot supply a row where there
+was no filtered Frobenius row, or increase the bound of
+one on the last row space. The primitive test gives the
+contradiction at the shifted label because $2a+1<2a+2$.
+In the unshifted case existence comes from the first closed
+Herr test, and the same simple eigenrow and filtration
+calculation gives dimension one and surjectivity on every
+step. A common twist multiplies all four return values
+by the same nonzero scalar and adds the same integer to
+the four numbers at the given embedding. It therefore
+preserves the eigenline and minor tests and adds twice
+that integer to both sides of the exterior-square inequality.
+The transversality test in
+Proposition~\ref{prop:asmp-one-adjoint}(1) also applies:
+its proof with separated squares used only exactness for
+semistable direct summands and the high plane.
+\end{proof}

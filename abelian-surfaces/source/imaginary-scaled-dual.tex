@@ -1,0 +1,728 @@
+\section{A uniform dual bound when two planes separate}
+\label{sec:asmp-scaled-dual}
+
+The coefficients in this section have characteristic zero unless
+a congruence is specified. The lattice used for the tangent
+problem and the lattice used for its dual are different. In
+particular the trace form on the first lattice need not have a
+bounded inverse when the planes separate.
+
+\subsection{The limiting group and its dual}
+
+Let $U,W$ be symplectic planes, $V=U\perp W$,
+$D=\operatorname{SL}(U)\times\operatorname{SL}(W)$,
+$\mathfrak d=\operatorname{Lie}D$, and let $X$ be the
+off-diagonal symplectic Lie subspace, identified with
+$\operatorname{Hom}(W,U)$ by the upper block. Use the vector
+space of four blocks with the product
+\[
+ \begin{pmatrix}P&B\\C&Q\end{pmatrix}
+ \mathbin{\cdot_a}
+ \begin{pmatrix}P'&B'\\C'&Q'\end{pmatrix}
+ =
+ \begin{pmatrix}
+   PP'+a^2 BC'&PB'+BQ'\\
+   CP'+QC'&QQ'+a^2 CB'
+ \end{pmatrix}.
+\]
+Adjoint is the ordinary block adjoint for the orthogonal sum.
+Associativity and the adjoint identities follow by multiplying
+the off-diagonal blocks by $a$ for $a\ne0$ and then by polynomial
+identity. Write $G_a$ for the group $g^*g=1$ in this algebra,
+and $\mathfrak l_a$ for its skew-adjoint Lie algebra with
+commutator for this product. As a vector space the latter is
+$\mathfrak d\oplus X$. For $a\ne0$ these are the symplectic
+group and Lie algebra. At $a=0$ the group is $X\rtimes D$:
+the diagonal part is in $D$, and division on the right by
+that part gives $1+x$, $x\in X$, with products of two
+off-diagonal matrices zero. Its Lie algebra has abelian ideal
+$X$ and quotient $\mathfrak d$. For $g\in G_a$ define
+\[
+        T_i(g)=g^i-(g^*)^i,\qquad i=1,2 .
+\]
+Here and below powers are in the displayed algebra. The spin
+polynomial is the characteristic polynomial after multiplying
+the off-diagonal blocks by $a$; at zero this means the product
+of the two diagonal polynomials. Call $g$ regular if this
+polynomial has four distinct roots.
+
+\begin{lemma}\label{lem:asmp-contracted-rational-dual}
+Let $H$ be any abstract group mapping to $G_a$ with Zariski
+dense image over a characteristic-zero field $k$. Allow finitely
+many further homomorphisms to algebraic groups, each with
+connected Zariski closure and a specified nonempty open subset
+of that closure. Let $z$ be a one-cocycle of $H$ with values
+in the coadjoint module $\mathfrak l_a^\vee$. Suppose
+\[
+                     z(h)(T_i(h))=0\qquad (i=1,2)
+\]
+whenever the first matrix is regular and the other images
+belong to their specified open subsets. Then $z$ is a
+coboundary. Moreover $(\mathfrak l_a^\vee)^H=0$.
+\end{lemma}
+
+The Zariski closure of the graph of a dual cocycle has a vector
+subgroup as its kernel. The regular word tests eliminate this
+subgroup, leaving a Lie-algebra cocycle. On the contracted group
+its components can be removed successively by coboundaries, and
+linear descent gives an inner cocycle over the original field.
+
+\begin{proof}
+Work first over an algebraic closure. The Lie algebra is
+perfect, also at zero since $[\mathfrak d,X]=X$.
+A coadjoint invariant annihilates all brackets, proving the
+last assertion. Take the joint Zariski closure including
+the cocycle, with multiplication in
+$\mathfrak l_a^\vee\rtimes G_a$ on that coordinate. Its
+identity component projects onto the connected closure of
+each individual matrix coordinate: the image of an algebraic
+group homomorphism is closed by the constructible subgroup
+argument, and finitely many translates of a proper closed
+subgroup cannot cover a connected group. Hence the regularity
+and auxiliary opens meet every component in a dense open.
+The two displayed identities, polynomial in the coordinates,
+therefore hold on the entire closure. Project away the
+auxiliary coordinates and denote the resulting closed
+subgroup of $\mathfrak l_a^\vee\rtimes G_a$ by $J$.
+
+The kernel of $J\to G_a$ is an invariant vector subgroup
+$B\subset\mathfrak l_a^\vee$: multiples by integers are
+dense on each scalar line. Translating a lift by an arbitrary
+element of $B$ shows that $B$ annihilates $T_1(g)$ for every
+$g$. Those values span the Lie algebra. Indeed for any
+skew-adjoint $Y$ the rational curve
+$(1+tY)(1-tY)^{-1}$ lies in $G_a$ near zero, and the
+derivative of $T_1$ along it is $4Y$. Linear functionals
+vanishing on the span must vanish on these derivatives.
+Consequently $B=0$.
+
+Here are details showing that this graph gives an inner
+cocycle, including for the nonreductive limiting group.
+The projection $J\to G_a$ is bijective on geometric points
+with an isomorphism on tangent spaces at the identity.
+Indeed its fibres are singletons, and the dominant map on
+the identity component is generically separable in
+characteristic zero, hence has full differential rank on a
+nonempty open. This last assertion follows by taking a
+transcendence basis of the function field of the target:
+the basis differentials remain independent in the finite
+separable extension. The dimensions agree by the finite
+generic fibre, and translations transport the differential
+to the identity. Algebraic groups here are taken reduced;
+their smooth open loci are nonempty over a perfect field
+and translation makes them smooth everywhere. Connectedness
+of $J$ follows since $J^\circ$ already projects onto $G_a$
+and the lift of each point is unique.
+
+The tangent graph thus gives a Lie cocycle
+$c:\mathfrak l_a\to\mathfrak l_a^\vee$. On a symplectic
+simple factor $\mathfrak s$ of dimension three or ten,
+identify the coadjoint module with the adjoint by the Killing
+form. For completeness, under
+$\mathfrak{sp}(V')=\operatorname{Sym}^2 V'$ the trace of
+$\operatorname{ad}P\,\operatorname{ad}Q$ is
+$(\dim V'+2)\operatorname{tr}(PQ)$. This follows by applying
+$(1+\mathrm{swap})/2$ on $V'\otimes V'$ to the product
+of $P\otimes1+1\otimes P$ and $Q\otimes1+1\otimes Q$,
+using $\operatorname{tr}P=\operatorname{tr}Q=0$ and
+$\operatorname{tr}((A\otimes B)\mathrm{swap})=\operatorname{tr}(AB)$.
+The ordinary trace form is nondegenerate there, since
+self-adjoint and skew-adjoint matrices are orthogonal and
+complementary. On a direct sum use the direct sum of these
+forms. A Lie cocycle in the adjoint module is a derivation
+$T$. Choose $Z$ by
+$\operatorname{tr}(T\operatorname{ad}P)=
+\operatorname{tr}(\operatorname{ad}Z\operatorname{ad}P)$
+for every $P$. Evaluating at $[P,Q]$ and using cyclicity
+and $[T,\operatorname{ad}P]=\operatorname{ad}(TP)$ gives
+$TP=[Z,P]$ by nondegeneracy. This proves that the cocycle
+is inner for $a\ne0$, and kills its $\mathfrak d^\vee$
+part on $\mathfrak d$ at $a=0$ by subtraction of a
+coboundary.
+
+At zero one can first remove the $X^\vee$ part on $D$
+itself. The central element $(-I_U,I_W)$ of $D$ acts on
+$X^\vee$ as $-1$; commutation of its unique lift with the
+lifts of $D$ identifies this part with the coboundary of
+half its value at that element. Subtract it, and make the
+preceding adjustment on $\mathfrak d^\vee$. Now $c$ vanishes
+on $\mathfrak d$, so $c|_X$ is $\mathfrak d$-equivariant.
+There is no map from $X$ to $\mathfrak d^\vee$: either
+factor acts trivially on the other factor's dual and its
+Lie action spans $X$. A map to $X^\vee$ is a scalar
+multiple of the symmetric perfect pairing $B_X$ obtained
+by tensoring the two alternating pairings. Indeed the
+associative algebras generated by the separate special
+linear Lie actions are the two full matrix algebras,
+so the simultaneous commutant on their tensor is scalar.
+If the scalar is $b$, evaluate
+$0=x\cdot c(y)-y\cdot c(x)$ on $P\in\mathfrak d$.
+Invariance of $B_X$ gives
+$2b B_X(y,Px)=0$, and hence $b=0$.
+
+After subtraction of the resulting group coboundary the
+projection of the tangent graph to the vector coordinate is
+zero. The vector coordinate has zero differential everywhere
+by left translation and the semidirect product law. It is
+constant on the connected group in characteristic zero:
+a nonconstant coordinate would be transcendental in its
+function field and have nonzero differential by extension to
+a separating transcendence basis. Its value at one is zero.
+The original cocycle is therefore inner. Finally a solution
+of the linear coboundary equations over the algebraic closure
+gives one over $k$, by taking a finite basis of their augmented
+rows and ordinary elimination.
+\end{proof}
+
+\subsection{Finite coefficient tests with constants independent of the ground}
+
+The following formulation allows bounded changes of lattice.
+Fix an integer $b\ge1$. At a given stage let $\mathcal O$
+be the ring of integers in a finite extension of $\mathbf Q_2$,
+let $a\in\mathcal O$, and take a free rank-ten lattice
+$\Lambda$ in the skew-adjoint coordinates above. All valuation
+bounds use $v(2)=1$. Relative to fixed symplectic plane bases,
+assume the basis matrix for $\Lambda$ and its inverse have
+entries of valuation at least $-b$. At precision $m$ consider
+a group $\Gamma$, a normal subgroup $H$, and a genuine action
+of $\Gamma$ on $\Lambda/2^m$. On $H$ this is the adjoint action
+of a representation in the scaled algebra, to the stated
+precision. The following explicit accuracy convention suffices.
+\begin{enumerate}
+\item For each $h\in H$ there are representatives $g(h)$ in
+the scaled coordinates whose entries have valuation at least
+$-b$. The unit, multiplication and adjoint-inverse identities
+hold with errors of valuation at least $m-b$ in those coordinates.
+The matrices for the action agree with conjugation by $g(h)$
+using $g(h)^*$ to the same accuracy in the lattice basis.
+Fix also two genuine characteristic-zero auxiliary representations
+on $H$, one in $D$ and one in $\operatorname{Sp}_4$, bounded
+with their inverses by $2^b$ in absolute value.
+\item In each of the three representations separately there
+are elements of $H$ within $2^{-3}$ of one in the given
+coordinates whose logarithms have a full Lie determinant of
+valuation at most $b$ (respectively ten, six and ten columns).
+For the approximate representation take skew parts of the logs.
+The three lists need not be the same. A fixed finite number
+of additional endpoint projections satisfying the corresponding
+conditions is permitted.
+\item At the tested elements use integral vectors $t_i(h)$
+of $\Lambda/2^m$ agreeing with $2^bT_i(g(h))$ up to valuation
+$m-b$ in the lattice basis. A fixed bounded additional clearing
+power is allowed, after increasing the constants. On the
+dual use the contragredient action with any twist trivial
+on $H$.
+\end{enumerate}
+The three discriminants refer to the spin polynomials of
+these projections. Always use fixed lifts to compute them;
+a bounded valuation is independent of sufficiently precise
+lifts, by the polynomial formulas.
+
+\begin{proposition}\label{prop:asmp-scaled-uniform-dual}
+There are integers $d,c$ depending only on the stated bounds
+and number of projections, such that the following holds.
+At levels $j\le m$ test a dual cocycle $z$ by
+\[
+        z(h)(t_i(h))=0\pmod {2^j},\qquad i=1,2,
+\]
+on all $h\in H$ at which every indicated discriminant has
+valuation at most $d$. Then $2^c[z]=0$ in the cohomology of
+$\Gamma$ with the finite dual coefficients. The same power
+kills the dual invariants. It is enough to take $m$ larger
+than one fixed bound; smaller precisions can be absorbed
+in $c$.
+\end{proposition}
+
+Failure of a uniform bound would produce a sequence of dual
+cocycles with unbounded detection precision. Subtracting
+coboundaries before rescaling gives a nonzero limiting class with
+normalized entries. The rational dual calculation forces it to be
+inner, contradicting those normalizations.
+
+\begin{proof}
+Suppose no uniform bounds exist. Let the permitted
+discriminant valuation tend to infinity through the positive
+integers $n$. Choose counterexamples whose classes or
+invariants are not killed by $2^n$. Pass to one of the two
+types on an infinite subsequence. Necessarily $m\ge j>n$.
+Use a nonprincipal ultrafilter on this subsequence. Here are
+the details of the characteristic-zero passage. In the ring
+of sequences of coefficient-field elements of uniformly
+bounded absolute value, quotient by those whose absolute
+values tend to zero along the ultrafilter. The quotient $k$
+is a field: an element not tending to zero is bounded away
+from zero on a set in the ultrafilter, where the inverses
+are bounded, and one can set them to zero elsewhere. Its
+absolute value is the ultralimit, extending that of
+$\mathbf Q_2$. Bounded matrix sequences define matrices over
+$k$; sequences of congruences of increasing precision become
+equalities. The lattice bases give invertible changes over
+$k$ by the bounds on their inverses.
+
+Use the product groups of the $\Gamma$'s and $H$'s. The
+given matrices define homomorphisms over $k$ on the product
+of the $H$'s, the first into $G_{\bar a}$ for the limit
+$\bar a$ of the parameters. There is also an action of the
+whole product of the $\Gamma$'s on the ten-dimensional dual:
+the matrices and their inverses have integral representatives
+in the lattice coordinates, and the precision tends to infinity.
+On the normal subgroup this is the coadjoint action.
+
+Each of the three projections is Zariski dense in the asserted
+group. Indeed the selected lists, made into sequences column
+by column, give elements at distance at most $2^{-3}$ from
+one. The logarithm series passes to the field just defined,
+since terms after degree $r$ have norm at most
+$\sup_{i>r}2^{-3i+v_2(i)}$, tending uniformly to zero.
+The logarithms at the limit are skew-adjoint by the identity
+$g^*=g^{-1}$; hence their determinants are nonzero there.
+For any polynomial over $k$ vanishing on the image, evaluation
+at the powers $g^{2^l}$ shows that its derivative at one
+annihilates $\log g$: indeed
+\[
+                  2^{-l}(g^{2^l}-1)\longrightarrow\log g.
+\]
+This follows by exponentiating $2^l\log g$ in each small
+matrix ball, with higher terms after division bounded by
+$\sup_{i\ge2}2^{-l(i-1)-3i+v_2(i!)}$. Both series identities
+hold for the scaled multiplication because the algebra is
+associative and its integral unit ball is closed under products.
+For equations with coefficients in an algebraic closure take
+a basis of their finite coefficient span over $k$ and apply
+the same reasoning coordinatewise. The Lie algebra of the
+closure thus contains a basis of the indicated Lie algebra.
+Equal dimension in a connected group gives density.
+
+In particular the limiting action on the dual has no fixed
+vector even on the normal subgroup, by
+Lemma~\ref{lem:asmp-contracted-rational-dual}. This already
+rules out the invariant counterexamples. Indeed divide a
+nonzero invariant representative by the uniformizer power
+of the least valuation among its coordinates. Its remaining
+precision tends to infinity because $2^n$ did not kill it,
+and a unit coordinate survives along the ultrafilter.
+
+For cohomology it is necessary to remove coboundaries
+\emph{before} taking a limit. The maps $v\mapsto v-hv$
+for elements of the product normal subgroup have zero
+common kernel over $k$. Choose ten scalar rows among them
+making an invertible matrix. At the finite stages use these
+same ten rows, with integral lifts forming $B_n$; on a set
+in the ultrafilter the nonzero determinants have valuation
+bounded by one integer $e$. Write $z_n^0$ for the vector
+of the corresponding ten cocycle entries. Set
+\[
+       z'_n(h)=2^e z_n(h)-(1-h)B_n^{-1} 2^e z_n^0 .
+\]
+The correcting vector is integral by the adjugate formula.
+The ten chosen entries vanish modulo $2^j$, and the new
+class is $2^e[z_n]$. The coboundary may affect a test at
+the very last digits if only approximate commuting lifts
+are used. Its effect is zero modulo $2^{\min(j,m-e_0)}$
+for an integer $e_0$ depending only on $b$. Indeed the
+conjugation identity for the polynomials $g^i-(g^*)^i$
+with $i\le2$ follows by replacing $gg^*$ and $g^*g$ by one;
+each replacement costs at most the fixed losses from the
+other factors and the changes of basis. For example one
+can take $e_0=30(b+1)$: after substituting the two basis
+matrices and the conjugation action no error term involves
+more than twelve other bounded matrix factors. Inverse
+action uses the same bound since its integral matrix is
+invertible over the lattice.
+
+Divide the entire cocycle $z'_n$ by the largest common
+uniformizer power of its entries. This means all its values,
+not just those at the selected ten entries. There is a least
+valuation $v_n$ since valuations in each given coefficient
+ring are discrete. The new precision $j-v_n$ is greater
+than $n-e$; otherwise $2^{n-e}z'_n$ would be identically
+zero. The result is still a cocycle at this remaining
+precision. Its ten selected entries are zero and some entry
+at a possibly varying group element is a unit. Thus it
+gives a nonzero cocycle $z$ on the product group over $k$.
+For any element of the product normal subgroup regular in
+all the limiting projections, each of its discriminants
+is bounded away from zero on a set in the ultrafilter.
+It therefore passes all the finite-stage discriminant
+thresholds on such a set. The testing equalities survive
+since $j-v_n-e_0$ tends to infinity. The fixed clearing
+powers are nonzero over $k$.
+
+By Lemma~\ref{lem:asmp-contracted-rational-dual} the limiting
+restriction is inner. Its ten chosen entries are zero and
+the corresponding matrix is invertible, so it vanishes on
+the normal subgroup. For any $\gamma$ in the full group
+compare $z(\gamma h)$ with
+$z((\gamma h\gamma^{-1})\gamma)$. This forces $z(\gamma)$
+to be invariant under the normal subgroup, hence zero.
+The surviving unit entry contradicts this. The contradiction
+proves existence of fixed bounds, independently of the
+coefficient fields, groups and individual approximations.
+\end{proof}
+
+\subsection{The scaled lattices on the interpolation}
+
+Let $r_0$ be the actual original system, $r_1$ the auxiliary
+one and $R(s)$ a finite polynomial interpolation of
+Proposition~\ref{prop:asmp-thick-marked-path} to precision $N$.
+Let $H$ be the image of the absolute radical kernel in the old
+Galois group $\Gamma=G_{F,S}$. The radical field contains the
+imaginary endomorphism field and is unramified outside two and
+infinity. Thus $H$ is normal, its multiplier is one, and its
+original matrices preserve both planes. Other elements of
+$\Gamma$ may interchange them. In the one-scale case set
+$a=s$; in the two-scale case put
+\[
+           \lambda=2^T,\qquad a=s(s+\lambda),\qquad
+           |s|\le1,\quad |s+\lambda|\ge|\lambda|.
+\]
+Here $T\ge1$. In estimates regard the one-scale case as $T=0$
+and omit any second-jet condition. Two-scale precision will
+be taken with $M<T<N$, where $M$ is the coarse precision.
+
+Use bounded polynomial lifts of all values $R(s)(\gamma)$,
+not required to be homomorphisms in characteristic zero.
+One can and does prescribe exactly the values at zero and
+one and the first derivative at zero: for errors at the
+three data use the basis $1-s^2,s-s^2,s^2$. For the cross
+derivative prescribe $c(\gamma)r_0(\gamma)$ or
+$\lambda c(\gamma)r_0(\gamma)$ respectively, in the
+coordinates where the cross block is measured after right
+division by the original matrix. These data agree modulo
+$2^N$ with the given interpolation. The analytic size of
+the lifts in the original order is bounded independently of
+$T,N$: integral representatives of the polynomial entries
+suffice before imposing the three exact data. The coefficient
+of the diagonal derivative need only lift its given congruence
+unless an exact model is specified. An arbitrary fixed change
+to rational plane coordinates costs a constant, denoted by
+$2^{b_0}$, increased below for the finitely many changes of
+lattice and basis.
+
+Write $L$ for the integral Lie lattice in the polarized order,
+$L_D=L\cap\mathfrak d$, $L_X=L\cap X$ after scalar extension.
+The two summands are invariant under the original action on
+the whole of $\Gamma$, since interchange preserves the
+decomposition into diagonal and cross endomorphisms. Their
+sum has bounded index in $L$ by clearing the two projections.
+Use scaled coordinates, dividing the off-diagonal blocks by
+$a$ on $H$. For general $\gamma$ apply this operation to
+\[
+                 R(s)(\gamma)r_0(\gamma)^{-1}
+\]
+and retain the original action separately. At zero this means
+the continuous value. In the two-scale case a cross entry
+$s\lambda C+s^2B(s)$ divided by $a$ is
+\[
+               \frac{\lambda}{s+\lambda}C+
+               \frac{s}{s+\lambda}B(s).
+\]
+The two coefficients have absolute value at most one on the
+specified domain. For the one-scale division it is $C+sB(s)$.
+The original group acts by algebra automorphisms of the
+scaled algebra, including under interchange, because it
+preserves the two summands and commutes with multiplication
+of the cross part by a scalar. Consequently multiplication of
+these relative matrices uses the scaled product and the
+original action. No division of an interchanging original
+matrix by a vanishing parameter is involved.
+
+For a fixed sufficiently large integer $h$ the following
+integral structures work.
+\begin{enumerate}
+\item On $|s|\le2^{-h}$ use $\Lambda=L_D\oplus L_X$ in
+scaled coordinates. Choose the first cross class sufficiently
+small in the fixed lattices. In the two-scale case also
+require the cross part of the second jet, after right division
+by $r_0$, to be sufficiently small modulo $2^M$, uniformly
+on the group. These smallness requirements use only the
+fixed basis constants. Indeed the diagonal deviation is
+bounded by $2^{b_0}|s|$ and the scaled cross part is bounded
+by the larger of the norms of the small prescribed entries
+and $2^{b_0-h}$, using the two fractions just displayed.
+Conjugation by the relative matrices and their adjoints is
+therefore within the integral endomorphisms of $\Lambda$:
+expand $(1+Z)Y(1+Z)^*-Y$ and bound its three terms after
+the fixed basis change. Taking the deviations smaller than
+$2^{-4b_0-4}$ suffices after $b_0$ bounds the direct and
+inverse basis matrices and the adjoint. The inverse action
+uses the same estimate. The original action preserves
+$\Lambda$ without any smallness assumption.
+\item On $|s|>2^{-h}$ take $T>h$ in the two-scale case.
+Then $|a|\ge2^{-2h}$. Take the inverse image of $L$ under
+multiplication of the off-diagonal coordinates by $a$.
+Its basis and inverse are bounded by constants depending
+only on $h$ and the fixed lattices. This is the genuine
+integral adjoint action in the polarized order transported
+by the indicated change of basis. The ordinary case follows
+with $|s|\ge2^{-h}$.
+\end{enumerate}
+In both cases the finite group actions are genuine modulo
+$2^{N-T-b_1}$, where $b_1$ is independent of $T,M,N$ and
+the final ground. In fact all multiplication and adjoint
+defects of the lifted words belong to $2^N$ in the polynomial
+order, and their constant terms are exactly zero. Dividing
+by $s$ preserves this norm, and dividing further by $s+\lambda$
+costs at most $2^T$. This applies also to relative multiplication:
+right multiply the original defects by the inverse original
+word and transport a relative matrix by the original action.
+All remaining basis changes and all products of a bounded
+number of bounded matrices cost only fixed powers. Taking
+the skew part of an approximate conjugation costs at most
+one further bit. Thus a single $b_1$ works for the action
+identities and comparison to the scaled adjoint action.
+The reductions are continuous: the finite polynomial values
+are locally constant; for exact endpoint and jet corrections
+use the continuous prescribed data modulo any given precision.
+This also describes the action at $s=0$.
+
+Here is the determinant check on the two paths of Gauss
+norms. Use the left, coarse and right lists of near-identity
+words, taking powers only in these lists. Assume the following
+bounds on the physical skew logarithm determinants:
+\[
+ \begin{array}{ll}
+ |[s^4]P_{\rm L}|\ge2^{-b_2}|\lambda|^4,&
+ |[s^8]P_{\rm C}|\ge2^{-b_2},\\
+ |P_{\rm R}(1)|\ge2^{-b_2}.&
+ \end{array}
+\]
+For the one-scale case use $|[s^4]P_{\rm L}|\ge2^{-b_2}$
+and omit $P_{\rm C}$. The first bound is precisely the
+semidirect determinant of
+Lemma~\ref{lem:asmp-cross-log-span} with each cross row
+multiplied by $\lambda$ in the two-scale case. The right
+bound follows by taking an exponential basis in the pure
+auxiliary subgroup of
+Proposition~\ref{prop:asmp-cross-common-field}. The coarse
+bound concerns a separate second jet; it does not follow
+from the first derivative.
+
+To arrange a common small neighborhood for logarithms,
+start with the binary-trivial squares at the end of
+Proposition~\ref{prop:asmp-thick-marked-path}. They are
+one modulo two on the polynomial line. Each additional
+squaring gains at least one bit physically by
+$(1+2^kY)^2=1+2^{k+1}Y+2^{2k}Y^2$ for $k\ge1$.
+On the outer region the coordinate costs are fixed. On
+the inner region choose the original logarithm words
+sufficiently near one or take fixed further squares.
+Their normalized cross entries are small by the preceding
+estimates, and the other entries differ from their original
+values by $O(2^{-h})$. Equivalently, once small in scaled
+coordinates use the same squaring identity there.
+All costs here can be fixed before $T,N$; a fixed power
+$2^k$ adds $10k$ to the determinant valuation, by the
+logarithm identity. When replacing polynomial representatives
+by powers of lifts the errors after division are bounded
+as above. The logarithms change by at most a fixed multiple
+of the matrix error: telescope every difference of $i$th
+powers in the logarithm series on a ball of radius $2^{-3}$,
+where $\sup_i |1/i|2^{-3(i-1)}=1$.
+
+In a physical determinant the four cross rows are each
+divisible by $s$ and the scaled determinant is the quotient
+by $a^4$. For radius $\rho>0$ about zero its norm is therefore
+the physical Gauss norm divided by
+$\rho^4\max(\rho,|\lambda|)^4$ in the two-scale case.
+Multiplicativity follows first for polynomials by reduction
+after normalizing at a rational radius, then by convergence
+and continuity in the radius. Use $P_{\rm L}$ for
+$\rho\le|\lambda|$ and $P_{\rm C}$ for
+$\rho\ge|\lambda|$; a single coefficient gives the required
+lower bound in each case. For one scale divide by $\rho^4$.
+The value at zero follows by continuity of the scaled
+expressions. About one the denominator has Gauss norm one
+and the constant coefficient there of $P_{\rm R}$ suffices.
+If the exclusion is relaxed to $|s+\lambda|\ge|2\lambda|$
+for a strict enlargement, both displayed fractions above
+have norm at most two. Increase the precision loss and
+smallness margin by one bit for each such division before
+choosing the constants. All Gauss norms on the two paths
+are unchanged.
+The fixed endpoint projections themselves have full logarithm
+lists: the donor by the pure subgroup, and the two-plane
+original by projecting the six independent diagonal directions
+of the semidirect logarithms. Thus the constants required
+in Proposition~\ref{prop:asmp-scaled-uniform-dual} are fixed
+before $T,N$ and before the number of slots. At a positive
+rational radius $\rho=2^{-u/v}$ with integral $u\ge0$, $v>0$,
+first adjoin a root $\beta$ of $Z^v-2^u$ if necessary.
+This finite extension for a test point can be ramified.
+Write $s=a+\beta z$ at the chosen centre $a=0,1$. Divide each
+nonzero numerator and denominator in $z$ by a coefficient of
+maximal norm. Its reduction is a nonzero polynomial, also for
+convergent series since their coefficients tend to zero.
+Include $s+\lambda$ in this list. Over a finite residue
+extension one can avoid zero and the finitely many roots
+of all these reductions. Lift the chosen residue to a unit
+$z$ over the corresponding unramified extension. All required
+Gauss norms are attained simultaneously, and any finite list
+of further nonzero functions can be included. At radius zero
+one uses the centre itself. These tests impose no extension
+of the field of definition of the analytic matrices.
+
+\begin{corollary}\label{cor:asmp-scaled-relative-rank}
+Use the preceding interpolation with its stated small-jet and
+logarithm bounds. There are fixed integers $d,C$ such that
+the following holds once $N-T$ exceeds a fixed bound. A finite
+table of radical words, with both endpoint discriminants of
+valuation at most $d$, supplies the Taylor slots simultaneously
+on the two Gauss paths. At each rational radius, at points
+attaining the specified norms and the additional finite norms
+below, the genuine divided relative derivative in the scaled
+lattices, with $n$ columns and $q$ slots, has at least $n-2q$
+Smith valuations at most $C$. The derivative uses the old
+frames, zero variation of the old models, and the two
+skew-power columns at each slot. It is enough that the rows
+agree with these genuine equations to a fixed precision in
+these lattices. Extra slots satisfying the same endpoint bound
+are permitted.
+\end{corollary}
+
+A bounded family of word tests detects the dual classes on both
+paths of Gauss norms. Passing to a finite quotient preserves
+these evaluations and the two centralizer directions at every
+chosen prime. The resulting integral rank bounds give a uniform
+number of bounded Smith valuations for the relative equations.
+
+\begin{proof}
+First take $d,c$ from
+Proposition~\ref{prop:asmp-scaled-uniform-dual} with the
+uniform bounds just proved, increasing $c$ to at least one.
+Take sufficiently high finite precision in the two endpoints,
+the interpolation and the original first derivative, including
+the multiplier and the congruence orders of all old frames.
+All required orders are finite: to know a scaled entry modulo
+$2^u$ one needs at most $u+T+b_1$ digits of the physical
+polynomial together with its zero value, by the displayed
+division estimate. For exact lifts of the zero and one values
+use their reductions at that higher order. In the two-scale
+case retain the exact first derivative to the same order.
+The resulting finite quotient can thus be fixed for every
+integral specialization, including ones over extensions of
+unbounded degree. One can use canonical coefficientwise
+representatives of the finite polynomial values and impose
+the exact interpolation conditions by the three basis
+polynomials. The orders in the following argument require
+only finitely many $u$ depending on the already fixed bounds.
+
+Enlarge this quotient by the maximal abelian exponent-$2^u$
+quotient of its open kernel, with $u$ at least all the
+cohomological test precisions. This is finite by the old
+ramification argument in Lemma~\ref{lem:asmp-strict-dual}.
+The kernel acts trivially on the tested coefficient modules
+before the enlargement, so every cocycle restricts to an
+additive map of exponent dividing $2^u$ there. Consequently
+the enlarged quotient captures all cocycles at these
+precisions. For each coset meeting $H$ whose two endpoint
+discriminants have valuation at most $d$, take one actual
+representative in $H$. The property is constant on the coset
+by the choice of precision. Take the resulting finite list,
+allowing repetitions. At both endpoints the determinant tests
+are regular. The physical spin discriminant for each word
+is a polynomial of the parameter and has absolute value at
+least $2^{-d}$ in both Gauss paths by its corresponding
+endpoint value. In the point selections above include all
+these discriminants. At those points every slot satisfies
+the bound for all three projections, and every test required
+by Proposition~\ref{prop:asmp-scaled-uniform-dual} is detected
+by the table. The same conclusion holds at the endpoints.
+Proposition~\ref{prop:asmp-regular-paired-limits} realizes
+the list by actual based primes preserving the chosen quotient.
+In particular, the cyclotomic norm and the action can be
+taken to the higher precisions below, not just to the first
+reduction step.
+
+Here are details about saturation at a point, including the
+contracted point. Approximate norm-one lifts $\Phi$ in the
+scaled algebra can be made exactly norm one by
+\[
+                   \Phi\longmapsto
+             \Phi(\Phi^*\Phi)^{-1/2}.
+\]
+Use the binomial expansion about one. Its degree-$j$
+coefficient has absolute value at most $2^{2j}$ by the
+central binomial formula. Thus an error of valuation $l>2$
+costs at most two digits in the inverse square root. The
+adjoint fixes the square root and the identity for the
+product follows by multiplication of convergent scalar
+series in one matrix. Multiplying by $\Phi$ and changing
+lattices costs only fixed digits. This retains all required
+precisions by increasing $N-T$. Write $T_i$ for the
+skew-power columns at this corrected matrix. They commute
+with it in the scaled algebra even at $a=0$.
+
+Pair scaled matrices by the trace of the product after
+multiplying the off-diagonal entries by $a$. At zero this
+form can be degenerate on the full algebra; only the
+two-column determinant is needed. If the roots are
+$x,x^{-1},y,y^{-1}$, put $p=x-x^{-1}$, $p'=y-y^{-1}$,
+$u=x+x^{-1}$ and $v=y+y^{-1}$. The trace determinant on
+$T_1,T_2$ is
+\[
+                  4p^2(p')^2(u-v)^2 ,
+\]
+by diagonalizing the physical matrix, whose discriminant
+is $p^2(p')^2(u-v)^4$. This argument still applies at zero
+because projection to the two diagonal blocks is an algebra
+map. The roots and their inverses are integral: the matrix
+is an arbitrarily accurate approximation to the physical
+integral spin polynomial in the original lattice at the
+chosen precision, and the constant term is one. Thus the
+trace determinant has valuation at most $d+2$. In particular
+the two columns are independent.
+
+Multiply both columns by a common $2^B$ to make them integral
+in $\Lambda$, increasing the fixed clearing constant from the
+dual proposition if necessary. The saturation $\mathcal T$
+of these columns is a rank-two direct summand and commutes
+with the corrected matrix because the commutator is linear
+with torsion-free target. The trace pairing on $\Lambda$ has
+entries of valuation at least $-2b$ with the basis bounds
+used above. If $H_0$ is the inclusion matrix of the cleared
+columns into $\mathcal T$, taking determinants gives
+\[
+              2v_2(\det H_0)\le d+2+4B+4b .
+\]
+Hence $2^f\mathcal T$ lies in their span for a fixed integer
+$f$ at least half the right side. This argument does not
+invert the trace form on the contracted Lie algebra.
+
+Take the genuine finite modules through precision
+$2(c+f+4)$, increasing the input precision also for the
+fixed corrections just described. At every slot the
+coefficient action and the norm agree there with conjugation
+by the corrected matrix and norm one. Annihilation on
+$\mathcal T$ implies annihilation on the cleared columns.
+Therefore the dual groups $Y_j$ and the dual invariants
+in Proposition~\ref{prop:asmp-strict-relative-rank} are
+killed by $2^c$ for $j\le c+2$. Their Cartier pairing is
+with the actual dual of $\Lambda$, not with the possibly
+degenerate trace form. All old trivializations are retained,
+and the two columns of $\mathcal T$ have commuting lifts
+through $j+c$ at $j=c+1,c+2$. That proposition now bounds
+the first $n-2q$ Smith valuations by $c$ for the saturated
+derivative. The substitution of the cleared columns contains
+$2^f$ times this image: use the adjugate of $H_0$ independently
+at each slot, and multiply the other input coordinates by
+$2^f$. Thus the genuine bound is $C=c+f$, independently
+of $q$, by the lattice inclusion argument of
+Proposition~\ref{prop:asmp-rm-nonprimitive-rank}. If integral
+uncleared columns are used the image can only increase.
+
+For explicit commuting inertia coordinates use
+$Y=b_1T_1+b_2T_2$ with the same clearing powers and
+$T=(1+Y)(1-Y)^{-1}$ near zero. Then $T^*T=1$,
+$T\Phi=\Phi T$, and the differential of $(T-1)/2$
+at zero is exactly the two indicated columns, with zero
+Frobenius derivative. The finite precision congruence to
+these columns is all that the Smith calculation uses.
+A congruence through $C+2$ preserves the valuations at most
+$C$ by reduction in Smith bases. All choices of $u$ in
+the finite quotient may now be made larger than these
+fixed bounds, the clearing losses and the commuting
+precision. They depend neither on the number of eventual
+representatives nor on any subsequent extension of the
+coefficient field.
+\end{proof}

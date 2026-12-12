@@ -1,0 +1,333 @@
+\begin{proposition}[Ordinary control before specifying any three-primary
+character]\label{prop:native-full-torsion-control}
+Fix the original full smooth center $|\cdot|^2$, the effective Cartesian Betti level
+covers and the good residual block. Suppose the residual cohomology at the levels
+below, with the required finite local systems, is concentrated in degree
+$D=3[F:\mathbf Q]$. Write $H$ for the finite product of the actual old- and
+Taylor-level abelian three-power deck groups, acting freely on the effective tame
+cover, and
+\[
+ S=\prod_{v\mid3}T(\mathcal O_{F_v})/Z(\mathcal O_{F_v})
+     =\Delta_{3'}\times\Delta_3\times U,
+       \qquad U\simeq\mathbf Z_3^{2[F:\mathbf Q]} .
+\]
+On a fixed $\Delta_{3'}$-character component the Betti ordinary complex, with
+all deck actions, is a free module in degree $D$ over
+\[
+ R=\mathcal O[H\times\Delta_3][[U]].
+\]
+Its rank can be zero. Specializing the moment weight to an integral dominant weight
+gives the actual ordinary algebraic-coefficient cohomology, after taking the
+corresponding actual torus level for a smooth character. Specialization retains its
+positive translations, away-Hecke correspondences and old finite covers. If this
+complex has positive rank, specializing the characters of $H$ and of $\Delta_3$ by
+quotient gives the same positive rank on every one of their characteristic-zero
+sheets, with the same characteristic-three operator module and its local framed
+presentation wherever this presentation acts on the common integral model. The
+conclusion persists in a compatible Taylor patch formed at fixed integral
+precisions. It supplies the variation of the three-primary labels needed when
+permuting a diagonal ordinary flag.
+\end{proposition}
+
+Integral measures on the Iwahori quotient retain the compact
+character, the center and the tame deck action in one coefficient
+module. Positive translations contract the opposite root
+coordinates, which makes specialization by the highest-weight
+moment an isomorphism on the ordinary summand. Concentration on
+the residual fibre then identifies a free module on which these
+comparisons survive Taylor augmentation.
+
+\begin{proof}
+Use $I=\bar N_I T_I N_0$, with $N_0=N(\mathcal O_K)$ and $\bar N_I$ in the opposite
+maximal ideal at each $K=F_v$. Choose $\eta(t)=\operatorname{diag}(t^3,t^2,t,1)$ and
+$a=\eta(3)$ in the standard upper order. Its four positive-root exponents are
+$1,1,2,3$. Hence $I^{(s)}=a^{-s}Ia^s\cap I=(a^{-s}\bar N_Ia^s)T_I N_0$ and
+$\bigcap_s I^{(s)}=T_I N_0$. This holds over the actual local integers, even when
+$3$ is ramified, since conjugation on each root subgroup multiplies its parameter by
+an integral power of $3$. Both Gauss decompositions and their inverses are integral
+on this Iwahori open: successive diagonal principal pivots are units, so the
+elementary elimination formulas divide only by units. Finite root congruence
+partitions give the cosets in these formulas. The actual effective Cartesian covers
+give their indicated fibers independently of the tame deck. Equivalently, after
+removal of the full central twist the adjoint tower has faithful tame deck action;
+keep the original central line on its cochains.
+
+The universal coefficient is the space of integral measures on the quotient of $I$
+by the upper unipotent and fixed compact center. The Gauss coordinates identify it
+as a module with
+\[
+       \mathcal D=\mathcal O[[T_I/Z_I]]
+                 \widehat\otimes_{\mathcal O}\mathcal O[[\bar N_I]] .
+\]
+Ordered root coordinates identify the measure module in the second factor, as a
+module, with a power series module in $4[K:\mathbf Q_3]$ variables. For instance
+choose $\mathbf Z_3$ coordinates on $\mathcal O_K$ and use the product bases of
+binomial polynomials in continuous functions, whose integral duals are the
+coefficients of such power series. The indicated product of copies of a Noetherian
+coefficient ring is flat, by the finitely generated ideal criterion for flatness
+(tensoring a finite presentation with this product computes componentwise). It is
+complete and separated for the coefficient maximal ideal. The positive inverse
+cocharacter acts by contraction on the opposite-root coordinates and by the fixed
+highest-line normalization on the other factors. The product action with $I$
+preserves a cofinal system of finite coordinate/congruence quotients: reducing the
+integral pivot formulas modulo a root congruence respects their products and
+inverses, and contraction preserves these congruences. This gives continuous
+coefficient maps at every level. For comparison see
+\cite[\S2.1, Lemma~2.7.4 and Propositions~2.7.7--2.7.9]{TypeA-LRZOrd}.
+The unramified group model, the absence of three-torsion
+in the weight quotient and the central assumption (SV5)
+of that treatment are not imposed here. The argument below
+uses the actual Cartesian fibres of the indicated covers.
+It retains the entire three-primary ring.
+
+Take finite cellular cochains on the neat finite Borel--Serre model with this
+coefficient. Lift its cells to the tame $H$-torsor before extending the coefficient.
+Each cell term is a sum of copies of $\mathcal O[H]\widehat\otimes\mathcal D$, flat
+over $R$. Deck operators act by the original translations, also in their reductions.
+The finite-sum Hecke map for $a^{-1}$ is obtained by the two level maps and
+coefficient action. Choose the cellular lift of this correspondence before applying
+the coefficient and its finite quotients. For every such finite quotient
+sufficiently factorial powers of this endomorphism stabilize to its invertible-part
+projector; on the nilpotent summand they vanish. The finite module assertion follows
+by fitting decomposition, or simply eventual periodicity of its endomorphism powers.
+Taking the inverse limit gives the actual ordinary projector $e'$ on this cochain
+representative, a direct summand. The projector preserves every coefficient-ideal
+multiple: the multiple is a closed submodule in the compact measure topology, being
+the image of a finite product of compact modules by finite generation of the ideal.
+Thus its image is complete, separated and flat over $R$. The induced ordinary
+summand in the derived category is functorial for the original commuting level and
+Hecke maps: at finite precision take a common factorial exponent on source and
+target. If $fU-Uf$ is the specified geometric cochain homotopy boundary, summing its
+conjugates gives the same assertion for this common power, hence for both ordinary
+projectors. The compatible nullhomotopy after completion follows by compactness: on
+each cofinal finite congruence quotient the finite set of possible homotopies is
+nonempty, and for any finite collection of quotient-compatibility conditions a
+homotopy on a dominating quotient supplies them. Their inverse limit is nonempty, or
+one can choose a convergent subsequence of the explicit finite-power homotopies on
+the finitely many cellular lifts. Thus the established correspondence actions on
+cohomology and their ordinary summands are compatible at every precision. In
+particular the following control calculations retain the specified actions. They
+need no division by $|H|$ or $|\Delta_3|$.
+
+For a dominant labelled weight take the split Chevalley lattice at each embedding,
+their tensor product restricted along $G(\mathcal O_K)\to\prod_\tau G(\mathcal O)$,
+and the finite cohomology twist $\nu_0^{-1}$, with $\nu_0=\prod_\tau\nu_\tau$. The
+compact representation occurring in completed cohomology is its dual with fixed
+twist $\nu_0$. These are genuine integral lattices before restriction; no integral
+decomposition of the restriction-of-scalars group at a ramified place is used. The
+normalized inverse of $\eta(\varpi_K)$ acts on a weight $\zeta$ of the variable
+algebraic coefficient, after cancellation of the fixed similitude, by
+$\prod_\tau\tau(\varpi_K)^{\langle\lambda_\tau-\zeta_\tau,\eta\rangle}$. Its
+valuation is nonnegative, zero on the primitive highest line, positive on all other
+weights if $\eta$ is strictly dominant. At $3$ the factors have integral exponents
+as well. Filter the actual $T_I N_0$-lattice by its weight spaces, beginning with
+this highest line; the upper unipotent raises weights and acts trivially on each
+successive quotient. This filtration has free graded pieces.
+
+Specializing the universal measure coefficient at the inverse
+of the moment character gives the compact induction coefficient
+\[
+ \mathcal O[[I]]\widehat\otimes_{\mathcal O[[T_I N_0]]}
+                   \mathcal O(\lambda).
+\]
+Here and below the fixed twist is understood. A smooth factor
+$\theta$ of the character can be included on the right by
+multiplying $\lambda$ by $\theta$. Here $\lambda$ denotes the varying algebraic character,
+trivial on the compact center. Indeed in the Gauss
+coordinates the torus acts by right translation on its own
+measure factor, with the inverse character on moments. The
+quotient leaves precisely the measures on the opposite group,
+with $T_I N_0$ acting on the inducing line through the given
+character.
+
+Write $I_r=I^{(r)}$, $\bar N_r=a^{-r}\bar N_Ia^r$.
+In the untwisted case put $c=0$. For a smooth character of
+$T_I/Z_I$ choose $c$ large enough that $\bar N_c$ reduces
+to one modulo a conductor ideal of $\theta$ in each local
+integer ring. The diagonal of the upper triangular reduction
+is then a homomorphism on $I_c$ and defines the smooth twist
+there. Its finite character system uses the actual torus
+cover, retaining its integral action. This requires no
+extension of a deep character to the original Iwahori.
+
+For $r\ge c$ and $s\ge1$ let $t=a^{-s}$. Denote the level
+space by $Y(I_r)$, retaining the tame cover. There are maps
+\[
+ p,q:Y(I_{r+s})\longrightarrow Y(I_r),\qquad p(x)=x,\quad q(x)=xt,
+\]
+since $I_{r+s}=I_r\cap t I_r t^{-1}$ by the root coordinates.
+For $q^*$ use the normalized action $A_s$ of $t$ on $V_\lambda$,
+with the compact smooth twist transported identically.
+Indeed on the intersection the diagonal of the Gauss
+decomposition is unchanged by the conjugation, so the two
+smooth characters agree. The coefficient action is integral
+by the weight calculation. Write $U_r$ for the positive
+operator at this level. Then
+\[
+             p_*q^*=U_r^s,\qquad q^*p_*=U_{r+s}^s .
+\]
+For the first equality the representatives of $I_r/I_{r+s}$
+are those of $\bar N_r/\bar N_{r+s}$. In multiplying two
+translations the representatives are $x(tyt^{-1})$ with $x$
+in the first list and $y$ in the second. They occur once
+each, since conjugation carries the second list to a list
+for the next nested quotient in the opposite group. The
+normalized coefficient actions multiply as well. This proves
+the power formula at every level.
+
+For the reverse composite, the fibre product of $q$ with $p$
+is $Y(I_{r+2s})$ by $z\mapsto(z,zt)$. Indeed over a fixed
+first coordinate, $z$ varies by $I_{r+s}/I_{r+2s}$.
+Conjugation by $t^{-1}$ on the opposite representatives gives
+a bijection with $\bar N_r/\bar N_{r+s}$, hence with the
+entire second fibre. These are bijections of actual fibres
+by the Cartesian hypothesis. Central stabilizers common to
+the two levels do not change the lists, and the tame marking
+is unchanged. Pullback of a sum on the fibres is therefore
+the sum over this fibre product, with exactly the indicated
+coefficient maps. This proves the second equality. The two
+arrows intertwine the indicated powers. On their invertible
+parts each arrow is an isomorphism, with inverse the opposite
+arrow followed by the inverse power. The invertible parts are
+the ordinary summands, already at finite precision. This proves
+ordinary control by trace from every $I_j$ with $j\ge c$ to
+$I_c$.
+
+Here is the comparison with the measure coefficient, including
+the Hecke action. Write $M$ for $V_\lambda$ with the indicated
+smooth twist at $I_c$. At level $I_j$ with $j\ge c$ replace
+each cell of $Y(I)$ by its lifts, indexed by $I/I_j$. Its
+cochains with this coefficient are exactly the base cochains
+with coefficient
+\[
+       \mathcal O[I]\otimes_{\mathcal O[I_j]} M.
+\]
+In fact the cochain on a lifted cell at $gy$ contributes
+$[y,f(gy)]$, with $[yh,v]=[y,hv]$ for $h\in I_j$.
+The relation $f(gyh)=h^{-1}f(gy)$ makes this independent
+of the representative, and face maps use precisely the same
+transition rule. Trace to a shallower level imposes the
+coarser relations. In the inverse limit the coefficient is
+\[
+       \mathcal O[[I]]\widehat\otimes_{\mathcal O[[T_I N_0]]} M .
+\]
+Indeed the opposite coset partitions are cofinal among the
+finite congruence partitions and $\bigcap_j I_j=T_I N_0$.
+In the opposite representatives the rule for $t$ on coefficients
+is $[y,v]\mapsto[tyt^{-1},A_s v]$. Changing $y$ by right
+multiplication by $h\in\bar N_j$ respects this rule since
+$tht^{-1}\in\bar N_{j+s}$ and
+$A_s h=(tht^{-1})A_s$. The full compatibility with the
+intersection follows by the Gauss decomposition: the change
+of the $T_I N_0$ factor is by conjugation by $t$ on the
+intersection, which preserves the diagonal and gives the
+same intertwining identity.
+
+Explicitly, on the base, the $s$-step correspondence sums
+\[
+ [x(tyt^{-1}),\,A_s f(gxty)]
+ \quad\text{over }x\in\bar N_I/\bar N_s,\quad
+                     y\in\bar N_I/\bar N_j ,
+\]
+where $\bar N_I$ denotes the original opposite group.
+The first entries run through representatives modulo
+$\bar N_{s+j}$. Group them as $zh$, first modulo $\bar N_j$
+and then with $h\in\bar N_j/\bar N_{j+s}$. The coefficient
+at $z$ becomes $\sum_h h A_s f(gzht)$, exactly the operator
+at level $I_j$. The calculation uses left coset sets and
+requires no normality of the opposite subgroups. It also
+proves compatibility with trace. Taking all finite coefficient
+precisions and levels in a cofinal sequence is exact on these
+finite systems: for a compatible image, the possible lifts
+at any finite list of indices are obtained at a dominating
+index and the finite sets of choices are compact. Applied to
+cycles and boundaries this identifies cohomology with its
+inverse limit. The ordinary projectors commute with these
+transitions by the power calculation, giving the claimed
+comparison with $I_c$.
+
+The filtration of $M$ under $T_I N_0$ induces a filtration
+of the limiting coefficient, exact by the free opposite
+measure coordinates. On each graded piece below the highest
+line, $A_1$ is divisible by the coefficient uniformizer.
+The corresponding normalized operator is therefore divisible
+by it as well: the remaining operations are integral
+translations and sums. Its powers vanish at every fixed
+coefficient precision. The highest line has the specialized
+measure coefficient above. The ordinary part is exact on
+these filtered complexes by the compatible factorial
+projectors, so the inclusion of that line induces an ordinary
+quasi-isomorphism. Under the trace comparison the map sends
+the Dirac mass at the identity to the chosen highest vector.
+This is the asserted moment map with the specified finite
+level and all commuting actions.
+
+To recover the standard Iwahori without
+introducing a smooth twist, use the dominant grid whose compact torsion values
+already equal the prescribed inverse moment values. The normalized correspondence at
+$\eta(\varpi_K)$ exists by the same integral contraction; its $e$th power differs
+from that at $\eta(3)$ by the actual compact-unit translation. This extends the
+calculation to the full unramified torus, with its prescribed unit values.
+
+Consider the passage to one free cohomology module over the possibly singular
+group ring. At its maximal ideal the finite groups $H,\Delta_3$ specialize by
+augmentation. The lifted cells and the displayed measure model give the actual lower
+tame level with its residual ordinary moment character. The moment comparison at the
+trivial variable weight with this finite residual character, on its actual torus
+level, identifies the residual cohomology with the ordinary part of the finite
+residual cohomology with local system. It is finite and concentrated in degree $D$
+by hypothesis. A bounded complex of complete separated flat modules over a complete
+Noetherian local ring with finite-dimensional residual cohomology admits a bounded
+finite free representative. Indeed each such flat module is the adic completion of a free module
+on any lifted basis of its residue module: modulo each successive power the map is
+an isomorphism by flatness and the associated graded universal coefficients; take
+inverse limits. Over the residue field choose bases splitting the complex as its
+finite cohomology plus two-term identity pairs. Lift these bases to the preceding
+complete free modules. On each paired block the lifted differential is an
+isomorphism: its deviation from the lifted identity has image in the maximal ideal
+and its geometric-series inverse converges adically. Cancel these pairs by row and
+column operations, degree by degree through the bounded interval. This leaves the
+complete free module on the finite lifted cohomology generators, with no
+differential if the only residual cohomology was in one degree. All operations are
+continuous in the coefficient-adic topology. Thus one obtains $R^r[-D]$. The
+three-power finite group algebra was kept throughout. Specialization at a character
+of either of its finite factors now gives a free module of the same rank by ordinary
+tensor product, which equals derived tensor product. All characters of those factors
+reduce to the same character modulo the coefficient uniformizer. Therefore their
+reduced modules and all operators actually defined on the common integral model
+agree there. This asserts no correspondence between selected fine
+characteristic-zero characters on different sheets.
+
+At Taylor levels satisfying the usual strict augmentation and uniformly bounded
+finite-level control, form the patch at each fixed precision of all compact and
+Taylor variables. The derived identifications above are coefficient-natural, and the
+original ordinary direct summands at those precisions have the fixed finite rank
+detected on their common residual complex. Thus the patched module is again finite
+free; alternatively lift a residual basis at every precision and apply the same
+graded argument. Identities of actual correspondences pass with it. One nonzero
+ordinary algebraic source in this residual block forces $r>0$. For a trivial
+residual local Galois representation the prime-to-three portion of the diagonal
+Galois characters is trivial under every ordering, whereas their three-primary unit
+values can change. Here is the compact coordinate change, before any identification
+with a stable flag. Write a diagonal element as
+$\operatorname{diag}(t_1,t_2,\nu/t_2,\nu/t_1)$ and put
+$r=t_1/t_2$, $s=t_2^2/\nu$. Interchanging the first two and
+last two entries sends $(r,s)$ to $(r^{-1},r^2s)$.
+Thus on the first two spin cocharacters
+$\operatorname{diag}(1,1,x,x)$ and
+$\operatorname{diag}(x,1,x,1)$ the resulting coordinate pairs
+are $(1,x^{-1})$ and $(x^{-1},x)$.
+For inverse moment characters $\omega_r,\omega_s$ the two
+variable readings are consequently
+$\omega_s^{-1}$ and $\omega_r^{-1}\omega_s$, after stripping
+the fixed central and cyclotomic factors. Their exponent matrix
+$\left(\begin{smallmatrix}0&-1\\-1&1\end{smallmatrix}\right)$
+has determinant $-1$. Its integral inverse acts even on the
+three-primary torsion. In fact if the changes in the two readings are
+$\xi_1,\xi_2$, then the changes in $\omega_s,\omega_r$ must be
+$\xi_1^{-1},(\xi_1\xi_2)^{-1}$ respectively. Hence each required change of the two
+readings corresponds to a unique allowed character quotient of
+the common nonzero integral module. The old-component comparison must still be
+applied on each resulting sheet; positivity alone does not single out a geometric
+old component.
+\end{proof}

@@ -1,0 +1,549 @@
+\section{A symplectic trianguline local ring at repeated weights}
+\label{cs:section}
+
+Let $K/\mathbf Q_p$ have degree $d$, and let $E/\mathbf Q_p$ be a
+finite extension containing the images of all embeddings of $K$.
+Write $G=\operatorname{GSp}_{4,E}$ and fix a symplectic basis in
+which the diagonal torus has characters in the order
+$(t_1,t_2,\nu/t_2,\nu/t_1)$. Write $\nu$ for the similitude and use
+the Borel preserving the corresponding self-dual flag. Let $\bar r$
+be a framed residual representation with values in the split integral
+group. Write $X_{\rm tri}^{G}(\bar r)$ for the reduced space of
+Conti, Moakher and Quast \cite[\S7]{csCMQ}, with its map to the
+product of the framed representation space and the torus character
+space. The differential of a character specifies its Sen
+weights, as in \cite[\S3.5]{csWu}. An algebraic character of
+$K^\times$ has the form $\prod_{\tau}\tau^{n_\tau}$ with integral
+$n_\tau$.
+
+\begin{theorem}
+\label{cs:local}
+Let $x=(r,\delta)$ be an $E$-point of $X_{\rm tri}^{G}(\bar r)$.
+Suppose that $r$ is crystalline, and that at every embedding the
+standard representation has Sen weights $0,0,-1,-1$. Write
+$\delta_1,\ldots,\delta_4$ for the ordered characters of the
+standard representation. Suppose that they are locally algebraic
+and that, for $i\ne j$, both $\delta_i/\delta_j$ and
+$\epsilon\,\delta_i/\delta_j$ are nonalgebraic, where $\epsilon$
+is the cyclotomic character expressed by local reciprocity.
+
+Assume that the ordered flag of $D_{\rm rig}(r)[1/t]$ at $x$ is
+obtained from a saturated symplectic triangulation of $D_{\rm rig}(r)$
+whose ordered parameters differ from $\delta_i$ by algebraic
+characters. The completed local ring at $x$ is a domain of
+dimension $11+7d$. On the slice with the entire multiplier
+$\nu\circ r$ fixed it is a domain of dimension $10+6d$. Both
+statements hold at the induced point after every finite extension
+of $E$.
+\end{theorem}
+
+For a diagonal sum of four crystalline characters in paired order,
+the coordinate flag supplies the saturated triangulation in the
+hypothesis. At a point whose sorted character differs from its
+saturated parameter, membership of $(r,\delta)$ in
+$X_{\rm tri}^{G}(\bar r)$ is a separate hypothesis of the theorem.
+
+\begin{proof}
+First allow the multiplier to vary. All infinitesimal
+deformations are taken over local Artin $E$-algebras $A$ with
+residue field $E$. Write $D=D_{\rm rig}(r)$, $\mathcal M=D[1/t]$,
+and let $\mathcal F$ be the specified flag in $\mathcal M$.
+Consider the functor $H$ of deformations of the originally framed
+$G$-representation together with a lift of $\mathcal F$ to its
+$t$-inverted module. In particular, a point of $H$ retains the
+original Galois matrices. The nonalgebraicity conditions on the
+four standard characters are unchanged by algebraic shifts. They
+put the saturated parameter in $\mathcal T_{0,\mathrm{std}}$ of
+\cite[Definition~2.56]{csCMQ}. Indeed the four torus weights in
+the faithful standard representation are distinct, and the
+standard complete flag has Borel stabilizer in $G$.
+The $t$-inverted assertion of
+\cite[Proposition~5.1]{csCMQ} makes the forgetful morphism from
+flagged to unflagged deformations a closed immersion. By base
+change to framed representations, $H$ is represented by a quotient
+$R_H$ of the complete framed deformation ring.
+
+\smallskip
+\noindent\emph{The two period flags.}
+Let $\mathbf G=\prod_{\tau:K\hookrightarrow E}G$, with Borel
+$\mathbf B$ and product $\mathbf P$ of Siegel parabolics. Write
+$\mathfrak g=\operatorname{Lie}(\mathbf G)$. Consider the
+incidence scheme
+\[
+ X_P=\{(N,F_\bullet,L)\in
+ \mathfrak g\times\mathbf G/\mathbf B\times\mathbf G/\mathbf P:
+ NF_j\subset F_j,\quad NL\subset L\}.
+\]
+The incidences are imposed separately at each embedding. Here
+$F_\bullet$ is a full self-dual flag and $L$ is a Lagrangian
+plane. Choose a symplectic similitude frame on the almost de Rham
+period module at $x$. The resulting point $y\in X_P(E)$ has $N=0$,
+since $r$ is crystalline.
+
+The period morphism has the following target on Artin rings.
+For the underlying standard representation the filtered
+almost de Rham equivalence in the proof of
+\cite[Proposition~3.1]{csWu} gives a filtered $A\otimes K$-module
+with an operator $N$ preserving the filtration. Its graded pieces
+are projective and commute with Artin base change. Thus exactly
+two graded pieces at each embedding survive, both of rank two.
+For tensor compatibility, use the lattice construction in
+\cite[Proposition~3.2.1, (3.6)--(3.7)]{csBHS}. After splitting the
+projective graded pieces, the Rees lattice of a filtered tensor
+product is the tensor product of the Rees lattices, and taking
+the dual gives the dual lattice. The horizontal-section
+identification is tensor-compatible since the operator on a
+tensor product is $N\otimes1+1\otimes N$. Thus the perfect
+alternating pairing gives a perfect filtered pairing with the
+multiplier line $L_\mu$. The two nonzero filtration degrees are
+$0,1$ on the standard module and the degree is $1$ on $L_\mu$.
+The pairing of $\operatorname{Fil}^{1}$ with itself lands in
+$\operatorname{Fil}^{2}L_\mu=0$. The sole proper filtration step
+therefore has rank two and is a Lagrangian $L$.
+In a period frame the infinitesimal operator
+satisfies $N^{t}J+JN=cJ$, where $c$ is the operator on the
+multiplier line and $J$ is the pairing matrix. Conversely, a lift
+of $(N,L)$ gives the two-step filtration with the prescribed
+degrees, the multiplier line with its prescribed degree and
+operator $c$, and this perfect filtered pairing. The inverse
+tensor equivalence recovers the $G$-valued $B_{\rm dR}^+$-object.
+For clarity, a rank-four bundle with a line-valued perfect
+alternating form describes the relevant $G$-torsor through its
+symplectic similitude frames, so the standard representation and
+the multiplier line recover the group structure. The
+$B_{\rm dR}$-object from $\mathcal F$ records the second, full flag.
+Gluing along the same framed period module identifies the target
+with $\widehat X_{P,y}$.
+
+The map from deformations of the $t$-inverted flagged object to
+deformations of its $B_{\rm dR}$ flag is formally smooth by
+\cite[Theorem~4.13 and Lemma~5.5]{csCMQ}. Here the flagged object over the
+$t$-inverted Robba ring has trivial underlying Borel torsor by
+\cite[Lemma~2.23]{csCMQ}: the upper triangular stabilizer is
+a Borel of the split reductive similitude group, and the
+coefficient field is a local Artin algebra over itself.
+The saturated parameter is locally algebraic. Each positive
+root of the derived group is a quotient of two distinct
+standard weights: on the diagonal torus the four quotients
+can be taken to be
+\[
+       t_1/t_2,\qquad t_2^2/\nu,\qquad
+       t_1t_2/\nu,\qquad t_1^2/\nu .
+\]
+Taking inverses accounts for all negative roots. Algebraic
+shifts of the two weights change a quotient by an algebraic
+character, so the nonalgebraicity conditions, also after the
+cyclotomic twist, give the required Borel regularity.
+With a period frame, the source of this map is formally smooth of
+dimension $d(\dim G+\dim B)=18d$ by
+\cite[Proposition~5.6]{csCMQ}. Its target is the completed
+Grothendieck resolution at the period flag, smooth of dimension
+$11d$ by \cite[Corollary~3.24]{csCMQ}. The relative dimension is
+therefore $7d$. Restoring the $B_{\rm dR}^+$ lattice is base
+change along the forgetful morphism from the two-flag target:
+the tensor gluing equivalence is \cite[Lemma~5.2]{csCMQ}. Thus the
+relative dimension over $\widehat X_{P,y}$ remains $7d$.
+
+Now include both the original Galois frame and the period frame.
+Forgetting the former gives a relatively representable formally
+smooth morphism of relative dimension $\dim G=11$ by
+\cite[Definition~5.15 and the morphism following it]{csCMQ}.
+Forgetting the latter is a torsor under the formal completion of
+$\mathbf G$ at the identity, of relative dimension $11d$. These
+are comparisons over a specified residual frame. They give
+noncanonical power series identifications
+\begin{equation}
+ R_H[[a_1,\ldots,a_{11d}]]
+ \ \simeq\
+ \widehat{\mathcal O}_{X_P,y}[[b_1,\ldots,b_{11+7d}]] .
+ \label{cs:frames}
+\end{equation}
+Proposition~2.2, Theorem~2.12, Remark~2.13 and Corollary~2.14 of
+\cite{csWu} apply to the split reductive group $\mathbf G$.
+The right side is reduced and equidimensional. Its minimal
+components are obtained from $\widehat X_{P,w,y}$ for the cosets
+$w\in W/W_P$ whose components contain $y$. Each completed
+component is geometrically unibranch at this nilpotent point and
+is reduced by excellence, hence is a domain. These statements
+apply to the product reductive group itself. Since minimal primes
+of a Noetherian ring extend bijectively to its power series ring,
+\eqref{cs:frames} describes the components of $R_H$. They all
+have dimension $11+7d$.
+
+\smallskip
+\noindent\emph{The closed immersion for the standard representation.}
+The inclusion $G\hookrightarrow\operatorname{GL}_4$ gives a
+closed immersion of the ambient spaces of framed representations
+and ordered torus characters. For the representation coordinates
+the equations require $r_A(g)^tJr_A(g)$ to be a scalar multiple
+of $J$ for each $g$. The scalar is recovered from this matrix and
+is a unit. The torus characters satisfy
+$\delta_1\delta_4=\delta_2\delta_3$; either product recovers the
+multiplier parameter. A saturated symplectic flag with standard
+regular parameter gives a saturated linear triangulation.
+The standard-regular saturated locus is dense by
+\cite[Theorem~7.16(3)]{csCMQ}. The nonemptiness required there
+follows by rigidifying the given saturated triangulation at $r$,
+using its own parameter. On this dense locus every function
+in the defining ideal of the linear trianguline space pulls back to
+zero, and the paired graded lines give, as characters of $K^\times$,
+$\delta_1\delta_4=\delta_2\delta_3=\nu(r)\circ\operatorname{Art}_K$.
+Here $\operatorname{Art}_K$ is the reciprocity map used to identify
+rank-one parameters with Galois characters. Reducedness extends
+the vanishing of the ideal and these character identities to the
+whole symplectic trianguline space. The ambient closed immersion
+therefore factors as a closed immersion into the linear
+trianguline space.
+
+For the latter space \cite[Proposition~3.4]{csWu} gives a closed
+immersion of its completed germ into the deformation functor of
+the framed linear representation with its lifted $t$-inverted
+flag. This result allows repeated Hodge weights. At every Artin
+point of the symplectic germ this supplies a flag $F_{i,A}$.
+Its reversed orthogonal complement $F_{4-i,A}^{\perp}$ is another
+stable full flag in the same $t$-inverted object, and reduces to
+the same flag over $E$. The morphism forgetting a lift of this
+linear flag is a monomorphism by the closed immersion recalled
+immediately before \cite[Proposition~3.4]{csWu}. Hence the two
+lifted flags coincide. They give the required Borel reduction
+of the original symplectic object. The morphism of completed
+germs therefore factors through $H$, still as a closed immersion:
+the composite to the linear flagged functor was already a
+closed immersion. On completed local rings this gives a surjection
+\begin{equation}
+ R_H\twoheadrightarrow R_{\rm tri},\qquad
+ R_{\rm tri}=\widehat{\mathcal O}_{X_{\rm tri}^{G}(\bar r),x}.
+ \label{cs:surjection}
+\end{equation}
+
+\smallskip
+\noindent\emph{The weight map on the partial flag.}
+Fix an embedding $\tau$ and suppress it from the notation. Put
+$h_i=\operatorname{wt}_\tau(\delta_i)$ and
+$u_i=\operatorname{wt}_\tau(\delta_{A,i})-h_i$. The standard
+Sen polynomial at the closed point has roots $h_i$, so exactly
+two of them equal $-1$. In a deformation the ordered diagonal
+of $N$ on the full flag is $(u_i)_i$, by
+\cite[equation~(3.1)]{csWu}. The two symplectic pairings give
+\[
+ (u_1,u_2,u_3,u_4)=(a,b,c-b,c-a)
+\]
+with $c$ the infinitesimal weight of the multiplier. The invariant
+map of the Hodge parabolic takes $(N,L)$ to
+$(\operatorname{tr}(N|_L),\det(N|_L),c)$; the Levi is
+$\operatorname{GL}_2\times\mathbf G_m$.
+On the linear trianguline germ, the two factorizations of the
+Sen polynomial in \cite[Proposition~3.5, equations (3.1)--(3.5)]{csWu}
+hold over every $A$. One is $\prod_i(T-h_i-u_i)$. The other
+uses the characteristic polynomial on each filtration quotient
+translated by its residual Sen weight. The factor for $L$ reduces
+to $(T+1)^2$; the complementary factor reduces to $T^2$.
+These reductions are coprime, so the monic quadratic factors
+over $A$ with these reductions are unique. Thus, if
+$\{i,j\}=\{k:h_k=-1\}$, then
+\[
+ \big(\operatorname{tr}(N|_L),\det(N|_L),c\big)
+     =(u_i+u_j,u_i u_j,c).
+\]
+The two residual partner weights add to $-1$. Consequently the
+two selected positions are one of
+$\{1,2\},\{1,3\},\{2,4\},\{3,4\}$. Their trace functions are,
+respectively,
+\[
+ a+b,\qquad a+c-b,\qquad b+c-a,\qquad 2c-a-b .
+\]
+They specify four distinct graphs in
+$\mathfrak t\times_{\mathfrak t/W}\mathfrak t/W_P$ at this
+embedding, where $\mathfrak t$ denotes the torus Lie algebra.
+For the order $(0,0,-1,-1)$ the chosen graph is $\{3,4\}$.
+The choices for all $\tau$ give one coset $w$ for $\mathbf G$.
+By \cite[Lemma~2.16]{csWu}, a completed component of $X_P$ maps
+into the graph of $w$ precisely when it has label $w$.
+The smooth maps in \eqref{cs:frames} preserve this criterion:
+the invariant functions are unchanged by a change of period
+frame, and adjoining formal variables is faithfully flat.
+Thus only one full-dimensional component of $R_H$ can occur
+in \eqref{cs:surjection}.
+
+By \cite[Theorem~7.16(1)]{csCMQ} the reduced symplectic
+trianguline space is equidimensional of dimension $11+7d$.
+Affinoid local rings are excellent and equidimensionality
+persists on completion at a rigid point. Hence the nonzero
+quotient in \eqref{cs:surjection} is reduced and has this same
+pure dimension. Every prime minimal over its kernel is therefore
+minimal in $R_H$. The graph criterion leaves exactly one such
+prime and reducedness makes it the whole kernel. This proves the
+assertion for the variable multiplier.
+
+Finally let $\mu=\nu\circ r$. The ratio between the multiplier
+of any infinitesimal lift and $\mu$ takes values in
+$1+\mathfrak m_A$. Its unique square root there is a continuous
+character $\chi_A$. Twisting the lift and all four parameters
+by $\chi_A^{-1}$ identifies it with a fixed-multiplier lift
+together with $\chi_A$. This twisting and its inverse are analytic
+on a sufficiently small character neighborhood. They preserve
+saturated triangulations and their parameters. More explicitly,
+on the product of the ambient fixed-multiplier slice and that
+neighborhood, the saturated locus is the product of its slice
+with the neighborhood. The analytic automorphisms given by
+central twists preserve its reduced closure. Restricting the
+untwisting morphism to that closure and using its inverse
+identifies the germ with the product of its scheme-theoretic
+fixed-multiplier fiber and the character germ at one.
+Local class field theory gives this smooth character germ
+dimension $d+1$, one coordinate from a uniformizer and $d$
+from the free unit directions. Hence
+\[
+ R_{\rm tri}\simeq R_{\rm tri}^{\mu}[[z_1,\ldots,z_{d+1}]] .
+\]
+The fixed-multiplier ring is a domain of the asserted dimension.
+All constructions, the graph criterion and geometric
+unibranchness apply over each finite extension of $E$ with the
+induced frames. This proves the last assertion.
+\end{proof}
+
+\subsection{Ordered parameters in a crystalline family}
+
+Let $K_0$ be the maximal unramified subfield of $K$,
+$f=[K_0:\mathbf Q_p]$ and $q=p^f$. The convention is
+$\operatorname{HT}(\varepsilon)=-1$, so a crystalline
+representation of Hodge type $(0,0,1,1)$ has the Sen weights in
+Theorem~\ref{cs:local} for its trianguline parameter. With the
+local reciprocity convention of this section the character of
+$K^\times$ corresponding to $\varepsilon$ is
+$x\mapsto N_{K/\mathbf Q_p}(x)|x|_K$.
+Write $\operatorname{unr}(\beta)$ for the character trivial on
+$\mathcal O_K^\times$ and taking a uniformizer to $\beta$.
+
+\begin{proposition}
+\label{cs:membership}
+Let $r$ be a framed crystalline symplectic similitude
+representation with multiplier $\varepsilon^{-1}$ and labelled
+Hodge type $(0,0,1,1)$ at each embedding. On one factor of
+$K_0\otimes_{\mathbf Q_p}E$, let $F_\bullet$ be a complete
+self-dual flag stable under $\Phi=\varphi^f$. Enlarge $E$ finitely
+to define the flag. Write $\beta_i$ for the action of $\Phi$ on
+$F_i/F_{i-1}$, put $(h^0_1,h^0_2,h^0_3,h^0_4)=(0,0,1,1)$, and
+define
+\[
+ \delta_i^0(x)=N_{K/\mathbf Q_p}(x)^{-h_i^0}
+                      \operatorname{unr}(\beta_i)(x).
+\]
+Then $(r,\delta^0)$ belongs to $X_{\rm tri}^G(\bar r)$. This
+includes repeated eigenvalues and nonsemisimple $\Phi$.
+
+More precisely, in the framed crystalline space with this
+multiplier, equipped with a stable complete self-dual Frobenius
+flag, there is an analytic disc through $(r,F_\bullet)$ on whose
+punctured part all $\beta_i/\beta_j$, $i\ne j$, avoid
+$1,q,q^{-1}$, the product $\beta_1\beta_2$ avoids $q,-q$,
+and the Hodge plane at every embedding is transverse
+to the transported middle plane $F_2$.
+\end{proposition}
+
+The crystalline representation and the stable flag deform
+together. Choosing a lift of the return matrix in the stabilizer
+of the lifted flag allows the diagonal entries to vary, even
+at a repeated root. The Hodge filtration varies independently.
+Along a suitable analytic arc the resulting noncritical
+parameters specialize to the sorted parameter at the center.
+
+\begin{proof}
+Let $X$ be the framed crystalline deformation space of this type
+and fixed multiplier. The universal tensor-compatible filtered
+period module on $X$ is constructed in
+\cite[\S3.2]{csBG}. Let $Y\to X$ be the closed incidence space in
+the relative symplectic flag variety of the selected $K_0$-factor
+defined by $\Phi F_i=F_i$. Transport by the successive
+semilinear Frobenius maps supplies the flags on the other
+$f-1$ factors. The actions on the four line quotients are
+invertible functions $\beta_i$ on $Y$. Their paired products
+are the return Frobenius of the multiplier. Consequently the
+displayed formula for $\delta^0$ defines an analytic map to the
+original framed representation and ordered torus character space.
+
+Write $y=(r,F_\bullet)$. By \cite[Proposition~2.4 and
+Remark~2.6]{csBell}, potentially semistable deformations of $r$ over finite local
+Artin $E$-algebras are equivalent to deformations of its
+filtered period object. Apply the equivalence
+with extension field $K$ itself and $N=0$. The multiplier is fixed
+by keeping its rank-one filtered Frobenius object fixed, by tensor
+compatibility. The characteristic-zero completion of the framed
+deformation ring represents precisely these Galois-side lifts
+by \cite[\S3.3, before Proposition~3.3.2, and Theorem~3.3.8]{csBG}.
+The base $X$ is smooth, of dimension $10+3[K:\mathbf Q_p]$, by
+that theorem.
+
+The flagged space $Y$ is smooth at $y$ as well. Across a small
+Artin extension, lift period frames, the initial self-dual flag,
+and a frame adapted to it. Lift the first $f-1$ transition
+matrices in their smooth prescribed-similitude cosets, transporting
+the flag along them. The return matrix lifts in the Borel subgroup
+preserving the initial flag, in the smooth coset with its
+specified similitude. This determines the last transition.
+The labelled Hodge planes lift independently in their smooth
+Lagrangian Grassmannians. The Artin equivalence gives the
+Galois lift, and smoothness of the similitude frame torsor gives a
+frame lifting the original one. This proves formal smoothness of
+the completed local ring of $Y$ and hence smoothness at the
+rational rigid point $y$.
+
+To test density at $y$, consider a formal family. In the adapted
+frame keep the first $f-1$ transitions fixed and multiply the
+return matrix on the left by
+\[
+ \operatorname{diag}(1+a,1+b,(1+b)^{-1},(1+a)^{-1}).
+\]
+The resulting ordered eigenvalues are the original $\beta_i$
+times the four indicated units, including when the initial matrix
+has Jordan blocks. The four exponent vectors are distinct, so
+every equation $\beta_i/\beta_j\in\{1,q,q^{-1}\}$ cuts a proper
+Laurent divisor in these two variables. Add to this list both
+factors $\beta_1\beta_2(1+a)(1+b)\pm q$, using the initial
+roots here. Each is a nonzero series even if its constant term
+vanishes. Independently vary every
+Hodge plane in the completed local ring of its Lagrangian
+Grassmannian at its initial value. Transversality to a given
+$F_2$ is a nonempty open of that integral Grassmannian. Its
+local defining determinant is nonzero in the completion by
+faithful flatness. Over the joint power series ring the product
+of all discriminant factors and these determinants is nonzero.
+Using the Artin equivalence at each truncation and lifting
+frames compatibly gives a map from $\widehat{\mathcal O}_{Y,y}$
+to that power series ring where this product remains nonzero.
+
+Choose local analytic coordinates at the smooth point $y$ and
+shrink to a polydisc. Trivialize the determinant lines there and
+write $H$ for the resulting analytic product. Its germ is nonzero
+by the formal computation. Pick a vector $v$ where its first
+nonzero homogeneous term $H_m$ is nonzero. On the actual analytic
+line $t\mapsto tv$, after shrinking, $H(tv)=t^m(H_m(v)+O(t))$
+is nonzero for every $t\ne0$. This constructs the asserted disc
+in the original flagged Galois space.
+
+At each closed point of the punctured disc give the subobjects
+of the Frobenius flag their induced filtrations and their
+quotients the quotient filtrations. Berger's exact tensor
+equivalence \cite[Theorem~A and \S II.2.6]{csBer}, with the
+identification in \cite[Theorem~C(2)]{csBer}, sends the flag to
+a flag in the Robba module of that point. Its rank-one
+quotients are free, hence the flag is saturated. Its reversed
+orthogonal complements coincide with it by tensor compatibility.
+Transversality at rank two implies that at ranks one and three
+the Hodge plane intersects in dimensions zero and one,
+respectively. The ordered labelled degrees are therefore
+$h_i^0$. A filtered line of degree $h\in\{0,1\}$ and return
+eigenvalue $\beta$ has Robba parameter
+$\varepsilon^{-h}\operatorname{unr}(\beta/q^h)$, since
+$D_{\rm cris}(\varepsilon^{-h})$ has return eigenvalue $q^h$.
+This is exactly $N_{K/\mathbf Q_p}^{-h}\operatorname{unr}(\beta)$.
+Together with the eigenvalue exclusions this gives a genuine
+regular saturated symplectic triangulation at each such point.
+Take nonzero parameters $t_n=\varpi_E^n$ in the disc, for $n$
+sufficiently large. Their images lie in the trianguline space.
+Every local defining function of this closed space therefore
+pulls back to a continuous function vanishing at all $t_n$.
+It vanishes at $0$ as well, giving $(r,\delta^0)\in
+X_{\rm tri}^G(\bar r)$.
+\end{proof}
+
+In particular, for a paired sum of four crystalline characters
+with these labelled Hodge numbers and nonresonant Frobenius
+ratios, take any of the eight ordered symplectic coordinate flags.
+The sorted and saturated parameters on each coordinate have
+the same return eigenvalue $\beta_i$. Their different labelled
+filtrations change the rank-one parameter by an algebraic
+character. After inverting $t$ the filtration change disappears,
+and the distinct $\beta_i$ identify the same ordered Frobenius
+eigenlines. Thus the coordinate flag gives the flag required by
+Theorem~\ref{cs:local}, and Proposition~\ref{cs:membership}
+gives membership for its sorted parameter.
+
+
+\begin{corollary}
+\label{cs:opposite}
+Let $x=(r,\delta^0)$ be a point as in
+Proposition~\ref{cs:membership} at which the $\beta_i/\beta_j$
+for $i\ne j$ avoid $1,q,q^{-1}$ and the Hodge plane $L_\tau$
+is transverse to $F_{2,\tau}$ for every $\tau$.
+In $X_{\rm tri}^G(\bar r)$ fix the entire multiplier
+$\varepsilon^{-1}$ and all restrictions
+$\delta_i|_{\mathcal O_K^\times}$ at their values at $x$.
+The resulting completed local ring is regular of dimension
+$10+4d$. For each $\tau$ the almost de Rham period operator on
+$F_{2,\tau}$ induces a map of lines
+\[
+ b_\tau:F_{2,\tau}/F_{1,\tau}\longrightarrow F_{1,\tau}.
+\]
+After trivializing the lines, the $d$ entries $b_\tau$ form part
+of a regular system of parameters. In particular, the common
+zero locus of any $j$ of them is regular of codimension $j$ at
+$x$. The operator here is the infinitesimal operator on the
+almost de Rham periods.
+\end{corollary}
+
+At an opposite nonresonant flag the saturated triangulation has
+exactly the sorted parameter. Fixing the compact characters in
+the framed period model leaves one off-diagonal period entry at
+each embedding as an independent cotangent coordinate. Changing
+the adapted frame only rescales these entries, so their
+independence and the codimension calculation descend.
+
+\begin{proof}
+The saturated triangulation constructed in the proof of
+Proposition~\ref{cs:membership} has precisely the sorted parameters
+at this transverse point. The exclusions on the $\beta_i/\beta_j$
+give the two nonalgebraicity conditions of Theorem~\ref{cs:local}.
+At one embedding put $U=F_2\oplus L$ and choose a basis of
+$F_2$ adapted to $F_1$, with its paired dual basis on $L$.
+All transverse pairs are conjugate under $G$. Their stabilizer
+Lie algebra consists of the matrices
+\[
+ \begin{pmatrix}T&0\\0&cI-T^{\mathrm t}\end{pmatrix},
+ \qquad T=\begin{pmatrix}a&b\\0&a'\end{pmatrix}.
+\]
+Indeed preservation of the two planes makes the matrix block
+diagonal, preservation of $F_1$ makes $T$ upper triangular,
+and the similitude determines the second block. The last flag
+step is already $F_1^\perp$. Thus $X_P$ is a rank-four vector
+bundle per embedding over this open orbit. In local adapted
+frames the ordered diagonal increments are
+$(a,a',c-a',c-a)$ in the original flag order, and $b$ is an
+independent fiber coordinate. In particular $X_P$ is smooth
+there. Equations \eqref{cs:frames} and \eqref{cs:surjection}
+then identify $R_H$ with $R_{\rm tri}$, since the former
+is regular and the latter is a nonzero reduced quotient of the
+same dimension.
+
+Locally on compact characters the weight differentials give
+coordinates. The logarithm on an open subgroup of
+$\mathcal O_K^\times$ and the embeddings of $K$ identify their
+tangent space with $E^d$, and the finite quotient contributes
+no infinitesimal direction. The weight calculation in
+Theorem~\ref{cs:local} consequently fixes all compact characters
+by setting $a=a'=c=0$ at each embedding in the framed period
+comparison. These $3d$ coordinates are independent. The full
+multiplier also fixes its unramified value, one more independent
+coordinate by the central-twist product at the end of that
+theorem. Hence the full $11+7d$ dimensional germ loses $3d+1$
+dimensions. Equivalently, after fixing the entire multiplier
+there are exactly $2d$ further compact directions to fix.
+Central twists add a scalar to the period operator
+and preserve its off-diagonal entries. After these restrictions
+the block on $F_2$ is therefore
+$\left(\begin{smallmatrix}0&b\\0&0\end{smallmatrix}\right)$,
+and its action is the indicated map of lines.
+
+The two formally smooth framed morphisms in
+\eqref{cs:frames} are compatible with the compact increments.
+On the framed comparison the entries $b_\tau$ at different
+embeddings are independent coordinates. Changing an adapted
+basis rescales each fixed-weight entry by a unit, so the maps
+of lines also exist after forgetting the period frame.
+Adjoining formal frame variables embeds the original cotangent
+space into the enlarged one. A linear relation among the entries
+on the original germ would pull back to a relation on its
+framed comparison. Regularity
+descends from the power series extension, and these independent
+cotangent vectors extend to a regular system of parameters.
+\end{proof}

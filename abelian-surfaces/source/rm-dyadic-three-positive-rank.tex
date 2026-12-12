@@ -1,0 +1,155 @@
+\begin{lemma}\label{lem:rm-cm-action-positive-rank}
+Let $B$ be an abelian surface over an algebraically closed field
+of characteristic $q$, carrying a polarized rational action of
+a quartic Galois CM field $C$. Assume the Rosati involution on
+$C$ is complex conjugation $c$. If the $q$-rank of $B$ is
+positive, then $c$ does not belong to the decomposition group
+of any prime of $C$ above $q$. In particular:
+\begin{enumerate}
+\item for $C=\mathbf Q(\sqrt m,i)$ with $m>1$ squarefree, at
+least one of $\mathbf Q(i)$ and $\mathbf Q(\sqrt{-m})$ splits
+at $q$, in the sense that $q$ splits in that field;
+\item for $C=\mathbf Q(\zeta_5)$, the prime $q$ splits
+completely in $C$.
+\end{enumerate}
+\end{lemma}
+
+Comparing isogeny degrees with field norms gives the height of each
+local CM summand of the rational $q$-divisible group. Positive
+$q$-rank forces one of these summands to be entirely \'etale, while
+polarization pairs it with a distinct summand of slope one. Complex
+conjugation therefore lies outside the decomposition group, which
+gives the asserted splitting conditions in the two quartic fields.
+
+\begin{proof}
+Write $C\otimes\mathbf Q_q=\prod_{u\mid q}C_u$ and let $X_u$
+denote the summand of the rational $q$-divisible group cut out
+by the corresponding idempotent. Its height is
+$h_u=[C_u:\mathbf Q_q]$. Here is a degree argument using
+rational $q$-divisible groups. For integral $a\in C$ acting
+on $B$, the rational characteristic polynomial on a Tate module
+away from $q$ is the characteristic polynomial of multiplication
+by $a$ on $C$: a primitive element has minimal polynomial of
+degree four and is semisimple, and every element of $C$ is a
+polynomial in it. Hence $\deg(a)=|N_{C/\mathbf Q}a|$ for
+nonzero $a$. Both sides extend multiplicatively to rational
+quasi-isogenies.
+
+Choose $a\in C^\times$ of valuation one at $u$ and zero at
+the other primes over $q$, with additive valuations normalized
+by local uniformizers. Let $e_u,f_u$ be the ramification index
+and residue degree. On $X_u$, $a^{e_u}$ is $q$ times a local
+unit; on every other summand it is a unit. Local units have
+degree of $q$-adic valuation zero on their summand, since their
+group is compact and the degree valuation is a continuous
+character to $\mathbf Z$ (it is the valuation of the determinant
+on the rational Dieudonn\'e module). Thus
+$h_u=v_q(\deg(a^{e_u}))=e_u f_u$. This proves the formula.
+The same argument can be expressed on an
+$\mathcal O_{C_u}$-stable Dieudonn\'e lattice, where local units
+act by automorphisms.
+
+The rational \'etale Tate module of $X_u$ is a $C_u$-vector
+space. Its $\mathbf Q_q$-dimension is either zero or at least
+$h_u$. In the latter case all of $X_u$ has slope zero.
+Polarization identifies the Cartier dual of $X_u$ with the
+$c(u)$-summand, since the Rosati involution is $c$. That summand
+then has slope one and cannot equal $X_u$. Positive $q$-rank
+gives some such $u$, hence $c$ does not fix $u$. The Galois
+group of a quartic Galois CM field is abelian, so all primes
+over $q$ have the same decomposition group. In the biquadratic
+case a subgroup avoiding $c$ fixes one of the two imaginary
+quadratic subfields pointwise. In the cyclic quartic case every
+nontrivial subgroup contains the unique involution. These are
+the asserted splitting criteria.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-dyadic-three-positive-rank}
+Let $K=\mathbf Q(i)$ or $\mathbf Q(\sqrt{-2})$, and write the
+real multiplication field as $E=\mathbf Q(\sqrt m)$ with
+$m>1$ squarefree. At each bad place $w\nmid3$ of $A_K$ assume
+one of the following:
+\begin{enumerate}
+\item the reduction is potentially toric;
+\item the reduction is potentially good, its geometric good
+special fibre has positive $q$-rank for $q$ the residue
+characteristic of $w$, and $q$ splits in neither $\mathbf Q(i)$
+nor $\mathbf Q(\sqrt{-m})$. If $m=5$, require in addition that
+$q$ does not split completely in $\mathbf Q(\zeta_5)$.
+\end{enumerate}
+For any $\lambda\mid3$ whose plane $s$ is residually absolutely
+irreducible over $K$, the original $K$-plane is automorphic at
+all coefficient primes, with arbitrary reduction at three.
+If $A$ has good supersingular reduction at three the same
+conclusion holds without a residual hypothesis.
+\end{corollary}
+
+A positive-rank part of the special fibre restricts the possible
+action of the inertia automorphism. After testing this on the
+torus or the abelian quotient, the finite flat inertia digits
+eliminate the remaining character possibilities.
+
+\begin{proof}
+In Proposition~\ref{prop:rm-dyadic-three-inertia}, the inertia
+automorphism $J$ preserves the specialization of a polarization
+defined over $\mathbf Q$. Thus the Rosati involution sends
+$J$ to $J^{-1}$ and fixes the specialized $E$ pointwise. On
+each quartic field in that proposition it acts as complex
+conjugation. Lemma~\ref{lem:rm-cm-action-positive-rank} now
+excludes all three possibilities at the bad places in the
+statement. In the case $n=4$ one has
+$\mathbf Q(\zeta_8)=E(i)$. Thus absolute irreducibility of $s$
+implies cyclotomic absolute irreducibility, and the two
+residue-field theorems used in
+Corollary~\ref{cor:rm-dyadic-three-semistable} finish this case.
+
+It remains to exclude a geometrically reducible (over $\overline{\mathbf F}_3$)
+$s^{\rm ss}=\alpha\oplus\beta$ at good supersingular
+reduction. Its projective ratio $\delta=\alpha/\beta$ is
+unramified away from three. Indeed at a good place the whole
+representation is unramified, and at a potentially toric place
+the lattice argument of Proposition~\ref{prop:rm-dyadic-three-inertia}
+gives equal inertial eigenvalues. At a potentially good bad
+place the determinant on inertia is one and the characteristic
+polynomials have coefficients in the residue field of size
+$3$ or $9$. The eigenvalue-ratio calculation in that proposition
+shows that every nonidentity value of $\delta$ has order
+$2,4$ or $5$. If one such value occurs, take its square if
+necessary to obtain order $2$ or $5$. The inertia character
+thus has an element of order $2$ or $5$ in its image. Lift an
+element of that order from a pro-$2$ or pro-$5$ Sylow as in
+the proposition. Its actual eigenvalues give an action on the
+special fibre of $E(i)$, or of $\mathbf Q(\zeta_5)$ with
+$E=\mathbf Q(\sqrt5)$. These actions were just excluded.
+
+The ray class calculation in Lemma~\ref{lem:rm-dyadic-three-classes}
+gives $\delta=1$ or $\omega$. In the latter case
+$\alpha\beta=\omega$ implies $\beta^2=1$. At each place over
+three the local restrictions of $\beta$ and $\beta\omega$ to
+inertia are therefore $1,\omega$ in some order, since inertia
+has a unique nontrivial quadratic character and $\omega$ is
+ramified. The unramified constituent forces positive $3$-rank
+at good reduction by the finite flat argument of
+Corollary~\ref{cor:rm-dyadic-three-semistable}.
+
+If $\delta=1$, then $\alpha^2=\omega$. At a degree-one place
+over three the character $\alpha$ on tame inertia is fixed by
+the cube map, so its square cannot be ramified. At a
+degree-two place its order on inertia is exactly four. Relative
+to a fundamental character of niveau two, of order eight, its
+exponent is then $2$ or $6$. The base-three digits are $(2,0)$
+or $(0,2)$. But a constituent of the uniformizer kernel at good
+reduction is finite flat, as seen by closing a stable line and
+taking the finite flat quotient. Raynaud's tame inertia bound
+over the unramified base allows only digits zero and one
+\cite[Corollary~3.4.4]{Raynaud74}. This excludes the last case.
+\end{proof}
+
+For example, suppose $A_K$ is semistable outside the places
+above $2,3$ and $A$ has good supersingular reduction at three.
+The conclusion holds if $A$ is potentially toric at two. It
+also holds if $A$ has potentially good reduction there of
+positive $2$-rank and $m\not\equiv7\pmod8$. Indeed $2$ is
+ramified in $\mathbf Q(i)$, it splits in
+$\mathbf Q(\sqrt{-m})$ precisely when $m\equiv7\pmod8$, and
+it does not split completely in $\mathbf Q(\zeta_5)$.

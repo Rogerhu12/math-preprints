@@ -1,0 +1,263 @@
+\section{Recovering the paramodular cusp space from high weights}
+\label{sec:asmp-paramodular-lowering}
+
+At an arbitrary level $N$ there is a finite list of auxiliary
+forms with no common zero in the interior. Each rational cusp
+also has a member of the list with nonzero constant coefficient.
+The weights of the members can differ. This gives an exact
+linear computation of the weight-two space from finitely many
+higher spaces without knowing its dimension.
+
+Use the standard symplectic basis $e_1,e_2,f_1,f_2$, with
+$\langle e_i,f_j\rangle=\delta_{ij}$, and set
+\[
+ \Lambda=\mathbf Ze_1+\mathbf Ze_2+\mathbf Zf_1+N\mathbf Zf_2,
+ \qquad
+ K(N)=\{g\in\operatorname{Sp}_4(\mathbf Q):g\Lambda=\Lambda\}.
+\]
+This is the convention in which the bottom right entry of a
+Fourier index is a multiple of $N$. In fact the upper symmetric
+translation blocks have integral first diagonal and off-diagonal
+entries and second diagonal in $N^{-1}\mathbf Z$. For rational
+symplectic $g$ with blocks $A,B,C,D$, write
+\[
+ (F|_k g)(Z)=\det(CZ+D)^{-k}
+                  F\big((AZ+B)(CZ+D)^{-1}\big).
+\]
+The block multiplication rule gives a right action and adds the
+weights on products. Cusp forms have positive definite Fourier
+support after every rational symplectic change of cusp.
+
+\subsection{A finite family of theta functions}
+
+For columns $a,b$ with entries zero or one write
+\[
+ \theta_{a,b}(Z)=\sum_{n\in\mathbf Z^2}
+ \exp\!\left(\pi i(n+a/2)^t Z(n+a/2)+\pi i(n+a/2)^t b\right).
+\]
+Positive definiteness gives normal convergence on compact
+subsets, also after adding $2\pi i(n+a/2)^t z$ to the
+exponent, in which case write $\theta_{a,b}(Z,z)$.
+
+\begin{lemma}\label{lem:asmp-theta-list}
+The sixteen functions $\theta_{a,b}^8$, counting repetitions,
+are permuted by the weight-four slash action of
+$\operatorname{Sp}_4(\mathbf Z)$. They never vanish
+simultaneously on the Siegel upper half space.
+\end{lemma}
+
+Translation, change of integral basis and inversion permute the
+eighth powers of the theta constants. These transformations
+generate the integral symplectic group. Fourier inversion on
+parity classes and the theta addition identity exclude a common
+zero.
+
+\begin{proof}
+Representatives of $a,b$ modulo two can be changed by
+reindexing the sum and multiplying by a sign. For a translation
+$Z\mapsto Z+B$ with $B$ integral symmetric, the quadratic phase
+in $n$ is congruent modulo two to $n^t\operatorname{diag}(B)$.
+The second characteristic becomes
+$b+Ba+\operatorname{diag}(B)$, up to a constant phase which
+is an eighth root of unity, since the remaining constant in
+the exponent divided by $\pi i$ belongs to
+$\tfrac14\mathbf Z$. The basis change $Z\mapsto AZA^t$ for
+$A\in\operatorname{GL}_2(\mathbf Z)$ replaces $(a,b)$ by
+$(A^ta,A^{-1}b)$ by reindexing. The weight-four determinant
+factor is one. Finally Fourier transformation of the Gaussian
+gives
+\[
+ \theta_{a,b}(-Z^{-1})
+   =\det(-iZ)^{1/2}\exp(\pi i a^tb/2)\theta_{b,-a}(Z).
+\]
+Indeed the Fourier transform, with kernel $\exp(-2\pi i x^t m)$,
+of $\exp(-\pi i x^tZ^{-1}x+\pi i x^tb)$ is
+$\det(-iZ)^{1/2}\exp(\pi i(m-b/2)^t Z(m-b/2))$.
+For $Z=iY$ this follows by orthogonal diagonalization and the
+one-variable real Gaussian integral, and holomorphic continuation
+gives the formula on the connected Siegel domain with the branch
+positive on $iY$. Periodize over $\mathbf Z^2$ and evaluate at
+$a/2$. The Fourier coefficients are those transforms by
+integration over translated unit squares. Both series converge
+absolutely with Gaussian decay, so Fourier inversion and the
+change $m\mapsto-m$ give the displayed identity. Raising to
+the eighth power cancels the weight-four factor of inversion.
+
+These transformations generate the integral symplectic group.
+Indeed inversion conjugates upper symmetric translations to
+lower ones. Taking a diagonal block entry at a single index
+therefore gives the elementary operations of
+$\operatorname{SL}_2(\mathbf Z)$ on each pair $(e_i,f_i)$.
+By the Euclidean algorithm these send any primitive vector
+to $(d_1,d_2,0,0)^t$ with $\gcd(d_1,d_2)=1$. An integral
+basis change then sends it to $e_1$. Apply this to the
+first column of a symplectic matrix. Its second column lies
+in $e_1^\perp$, and its image modulo $e_1$ is primitive,
+since it pairs to one with the last column in this quotient.
+Operations on the second pair send this column to $e_2+c e_1$.
+A basis change fixing $e_1$ removes $c$. A symplectic matrix
+with first columns $e_1,e_2$ is an upper symmetric translation.
+This proves the permutation assertion.
+
+If all four $\theta_{0,b}(Z)$ vanished, Fourier inversion on
+$(\mathbf Z/2)^2$ would make each parity subsum zero, that is,
+$\theta_{a,0}(4Z)=0$ for every $a$. But
+\[
+ \theta_{0,0}(2Z,z)^2
+       =\sum_a\theta_{a,0}(4Z,2z)\theta_{a,0}(4Z).
+\]
+To obtain the identity use $(m+n)/2,(m-n)/2$ in the product
+sum: the two new variables have the same fractional part
+$a/2$ and otherwise vary independently. The left hand side
+cannot vanish identically in $z$, since the constant Fourier
+coefficient of $\theta_{0,0}(2Z,z)$ in $z$ equals one.
+\end{proof}
+
+\subsection{Passing to the specified lattice}
+
+Let $\Lambda^\#$ be the dual for the alternating form.
+Enumerate the finite set $\mathcal M$ of self-dual lattices
+between $\Lambda$ and $\Lambda^\#$ by enumerating intermediate
+subgroups of $\Lambda^\#/\Lambda$ and testing duality. The
+quotient has order $N^2$ and the standard lattice is one
+member. Every $M\in\mathcal M$ is $g_M\mathbf Z^4$ for a
+rational symplectic matrix: a primitive basis vector of $M$
+has a vector pairing to one by unimodularity. Subtracting
+the two pairing coordinates gives an integral orthogonal
+complement, again unimodular, and repeating constructs the
+basis. Form the polynomial
+\[
+ \prod_{M\in\mathcal M}\prod_{a,b}
+     \left(1+X\,(\theta_{a,b}^8|_4 g_M^{-1})\right)
+             =1+\sum_{i=1}^{16|\mathcal M|} H_i X^i .
+\]
+The coefficient $H_i$ has weight $4i$ for $K(N)$. Indeed,
+$K(N)$ permutes the intermediate self-dual lattices and
+$g_M^{-1}\gamma g_{\gamma^{-1}M}$ is integral symplectic.
+Applying the preceding lemma permutes the entire list in the
+product. The same argument proves independence of the
+chosen bases. At any interior point the evaluated polynomial
+is nonconstant: at least one factor has positive degree by
+the lemma and degrees add for nonzero complex polynomials.
+Thus the $H_i$ have no common interior zero.
+
+For the cusp assertion fix $s\in\operatorname{Sp}_4(\mathbf Q)$.
+Every $g_M^{-1}s$ has a factorization $\delta P$ with
+$\delta$ integral symplectic and $P$ upper block triangular.
+In fact the image of the standard rational Lagrangian meets
+$\mathbf Z^4$ in a primitive Lagrangian. Choose a basis
+$l_1,l_2$ of this summand. The pairing map onto its integral
+dual is surjective because every functional extends to the
+ambient unimodular lattice. Choose dual vectors $m_1,m_2$,
+and add a multiple of $l_1$ to $m_2$ to cancel
+$\langle m_1,m_2\rangle$. The resulting symplectic basis
+gives $\delta$. Writing $P$ with upper blocks $A,B$, its
+lower right block is $A^{-t}$, and its action is
+$Z\mapsto AZA^t+BA^t$. The weight factor is $\det(A)^4$.
+The transformed theta powers therefore have positive
+semidefinite rational Fourier support. Their coefficients
+are effectively algebraic: rational phases are roots of
+unity and each bounded trace involves only finitely many
+lattice vectors, bounded by the positive definite quadratic
+form of $A^t$. In particular one of the transformed functions
+for each $M$ has nonzero constant coefficient, since the list
+before applying $P$ includes $\theta_{0,0}^8$. For positive
+semidefinite support the constant coefficient is multiplicative,
+as a sum of positive semidefinite matrices can vanish only
+when each vanishes. Taking the polynomial of constant
+coefficients after $s$ again gives a nonconstant polynomial.
+Thus at least one $H_i|_{4i}s$ has nonzero constant term.
+This argument proves holomorphy at all cusps and gives the
+Fourier expansions by finite arithmetic at every prescribed
+precision.
+
+\subsection{The kernel in higher weights}
+
+\begin{theorem}\label{thm:asmp-lower-paramodular}
+Fix any integer $u\ge1$ and put $B_i=H_i^u$, $w_i=4iu$,
+including the possibly identically zero entries. Then the map
+\[
+ S_2(K(N))\longrightarrow\bigoplus_i S_{2+w_i}(K(N)),
+ \qquad F\longmapsto(B_i F)_i
+\]
+is an isomorphism onto the kernel of the map with components
+\[
+  (G_i)_i\longmapsto B_iG_j-B_jG_i
+                   \ \in S_{2+w_i+w_j}(K(N)),\qquad i<j .
+\]
+In particular, exact Fourier bases in all sufficiently high
+even weights give an algorithm for an exact Fourier basis and
+the dimension in weight two.
+\end{theorem}
+
+Products with finitely many auxiliary forms of high weight
+describe a weight-two form by compatible local quotients. Their
+lack of common zeros glues these quotients holomorphically, and
+the Fourier expansions at each cusp verify cuspidality. The
+compatibility equations are finite linear equations in the known
+higher-weight spaces.
+
+\begin{proof}
+Positive semidefinite plus positive definite support is positive
+definite at each cusp, giving the indicated maps. Injectivity
+follows from the absence of common zeros. For a tuple in the
+kernel the ratios $G_i/B_i$ agree on overlaps of the opens
+$B_i\ne0$. These opens cover the domain, giving a holomorphic
+function $F$ there. The transformation laws of the ratios give
+weight two for $K(N)$, and all the equations $G_i=B_i F$ hold
+on this cover, including for zero entries.
+
+To check cuspidality fix rational symplectic $s$ and use
+coordinates $Z=\left(\begin{smallmatrix}\tau&z\\ z&\omega
+\end{smallmatrix}\right)$. There is a common positive integral
+translation period $L$ in the three coordinates for all the
+transformed functions, since $K(N)$ contains the principal
+congruence subgroup of level $N$ and clearing denominators in
+$s$ and $s^{-1}$ gives such a period. Choose $i$ with nonzero
+constant coefficient for $B_i|_{w_i}s$. Its expansion in
+$\exp(2\pi i\omega/L)$ has nonzero constant function of $\tau$,
+independent of $z$, as a positive semidefinite matrix with zero
+second diagonal has zero off-diagonal. Its elliptic Fourier
+series has nonzero constant term. On a
+nonempty open set of $(\tau,z)$ this coefficient is nonzero.
+There the quotient by $B_i|_{w_i}s$ has strictly positive
+order in $\exp(2\pi i\omega/L)$ because $G_i$ is cuspidal.
+Every nonpositive Laurent coefficient of $F|_2s$ therefore
+vanishes on this open set. These coefficients are holomorphic
+on $\mathfrak H_1\times\mathbf C$: locally compute them on a
+horizontal integration segment at fixed sufficiently large
+$\operatorname{Im}\omega$, with independence of the height
+by periodicity and Cauchy's theorem. Connectedness gives
+their vanishing everywhere.
+
+This holds also after each integral basis change on the
+right of $s$. The Fourier series in the three variables is
+unique: on each compact box of imaginary parts in the
+positive cone, periodic holomorphy gives the Laurent series
+on the corresponding product of annuli, with coefficients
+agreeing on overlaps. Any rational symmetric matrix which
+is not positive definite has a primitive integral direction
+of nonpositive value. In the indefinite case approximate a
+negative direction by a rational one, and in the singular
+semidefinite case take a rational kernel vector. Extend the
+primitive vector to a basis with this vector last. In these
+coordinates the index would contribute to a nonpositive
+Laurent coefficient, which has just been excluded. This proves
+cuspidality at every rational cusp.
+
+For the algorithm take $u$ so large that $2+4u$ is within
+the available range. In each finite-dimensional target,
+successively collect coefficient rows of its given basis
+in order of increasing trace until their rank is the
+dimension. Termination follows from uniqueness of the
+Fourier expansion, since a proper span in the dual would
+annihilate a nonzero form. The resulting finite matrices
+compute every kernel equation exactly: bounded trace in a
+product requires only bounded traces in both semidefinite
+supports. Gaussian elimination gives the tuples. At infinity
+choose one $B_i$ with nonzero constant coefficient. Dividing
+$G_i$ by $B_i$ recursively in increasing trace gives every
+desired coefficient of $F$, since each nonconstant index
+of $B_i$ has positive trace and bounded trace contains only
+finitely many indices in the fixed Fourier lattice.
+\end{proof}

@@ -1,0 +1,183 @@
+\subsection{The primary specified by the total derivative}
+\label{sec:asm-total-primary}
+
+The parallel variation above uses one actual character
+even if the places above three are ramified. On the
+rational Levi the varying part is
+\[
+ \exp\left(u\,\log\prod_{v\mid3}
+          {\rm N}_{F_v/\Q_3}(\det H_v/\nu_v)\right)
+                                   \pmod {u^{d+1}} .
+\]
+Indeed each norm is the product over the embeddings
+above that place. Use one additive logarithm on the
+coefficient field $E$ containing all the embedded fields.
+Explicitly, if $v_E$ is the normalized integral valuation
+and $e_E=v_E(3)$, put
+\[
+ \log x=e_E^{-1}\log\bigl(x^{e_E}3^{-v_E(x)}\bigr),
+            \qquad x\in E^\times ,
+\]
+using the unit logarithm on the right. Its argument is a
+unit. Multiplicativity of this argument makes the extension
+additive, and on units it agrees with the given logarithm.
+Thus the logarithm of the norm is the sum over the
+embeddings even on nonunits. Only the restriction to units
+enters the compact variation. Multiplication of the
+truncated exponentials now gives the displayed character.
+On
+the common multiplier group put $\nu_v=\nu$.
+A central scalar contributes one in each norm.
+
+\begin{lemma}\label{lem:asm-total-primary}
+On the scalar highest-vector module at a
+punctured point of
+Proposition~\ref{prop:asm-punctured-kernel}, keep the
+whole germ and the parallel jet of
+Section~\ref{sec:asm-parallel-trace}. After taking the
+arithmetic Sen module, the generalized zero part of
+the total Sen operator shifted by $3d$ is the tensor
+of the low planes with a nonzero multiplicity projective
+over $R'$. On this part the shifted operator is
+$\sum_i U_i^{(i)}$. On the geometric localization of
+the product of the scalar inductions, the same
+generalized zero operation for the shifted total
+horizontal operator selects exactly the product of
+the $J_m$ with $m=d+1$.
+\end{lemma}
+
+The actual word operators decompose the arithmetic representation
+into its local tensor factors and a multiplicity space.
+The sum of the Sen derivatives of the tensor factors gives
+the arithmetic Sen action at augmentation. The generalized
+zero eigenvalue can occur only when every labelled factor has its
+low eigenvalue, which identifies the entire primary on the jet.
+
+\begin{proof}
+For the arithmetic assertion apply
+Lemma~\ref{lem:native-true-matrix-recovery} on the
+original preweight window. Here are the checks in this
+application. Proposition~\ref{prop:asm-full-compact}
+gives a free compact module with exactly the same
+finite Taylor comparisons, including hyperspecial
+captures and the chosen frame lifts. At each finite
+Taylor level Proposition~\ref{prop:native-regular-betti-sources}
+gives semisimplicity of the good algebra in the
+regular algebraic captures, the integral matrices
+and the original residual representation. The central
+character is $|\cdot|^2$ and the residual multiplier
+is $\bar\varepsilon^{-1}$ by the construction in
+Theorem~\ref{thm:asm-prepared-patch}. The comparison
+of deep weights uses the positive operators of
+Proposition~\ref{prop:native-deep-parameters} on
+the same hyperspecial captures. In particular the
+denominators in this comparison at each fixed weight
+are independent of the Taylor level.
+
+For Theorem~\ref{ct:isotypy}, $F$ is Galois and
+totally real and the residual image contains
+$\Sp_4(\mathbf F_3)$ by the field intersection in
+the preparation. The deep weights can be taken with
+both entries larger than two, of equal parity, on
+the determining subgrid in the proof of
+Lemma~\ref{lem:native-true-matrix-recovery}. The
+nonprogression and distinct-sum conditions hold
+there by deletion of the indicated affine hyperplanes.
+The central action is a power of the norm.
+Thus the actual finite-level cohomology has the
+tensor factors $\rho_\sigma\varepsilon^{-2}$, including
+all their multiplicities. Proposition~\ref{gf:integral}
+applies with completely split primes away from three,
+the Taylor set and the fixed bad places, at the
+unchanged hyperspecial level there. Its product is
+geometric Frobenius and its individual polynomials
+are in precisely this normalization. Compact level
+traces and pullbacks commute with that construction.
+These are the three inputs to the recovery lemma.
+In particular no independence of the conjugates of
+the given surface is required.
+
+For clarity the local Galois action can be retained
+continuously in this extraction. At a fixed finite
+compact quotient and coefficient precision the
+based modules have bounded finite cardinality by
+compact freeness over the truncated patch algebra.
+All homomorphisms giving these local actions factor
+through a common finite quotient: kernels cut out
+extensions of bounded degree of the fixed local
+field. To recall the finiteness argument, separate
+the maximal unramified extension of each possible
+residue degree, unique by lifting the finite residue
+field. A totally ramified extension is generated by
+a uniformizer since its value already forces the full
+ramification index. Its monic polynomial is Eisenstein
+by taking valuations of the conjugates and their
+product. For fixed degree the Eisenstein polynomials
+form a compact coefficient set. Around each such
+polynomial $f$ with root $\theta$, every sufficiently
+close polynomial has a root in the same field:
+Newton iteration from $\theta$ converges when the
+initial error has norm smaller than
+$|f'(\theta)|^2$ and the new derivative has that of
+$f'(\theta)$. Indeed the corrections shrink at least
+geometrically by the integral Taylor formula and the
+derivative norm remains unchanged. Irreducibility
+follows from the root valuation $1/\deg(f)$ in
+unramified-base units, forced by the constant and
+leading terms. Hence the new root generates the same
+field. A finite subcover, followed by the finitely
+many embeddings of each field, proves the assertion.
+Intersect the finitely many resulting open kernels.
+The finite readings therefore define a continuous
+action at every precision and in the inverse limit.
+
+The recovered matrix units commute with the group at
+three, hence with the first-root differentials and
+their simultaneous kernel. They commute also with
+the scalar idempotent of
+Lemma~\ref{lem:asm-scalar-idempotent}. Their action
+on this kernel after the jet substitution is still
+unital. The product of first diagonal units cuts out
+a projective multiplicity by
+Proposition~\ref{prop:native-bt-root-projective}.
+It is nonzero since the matrix units give an
+isomorphism from the sum of $4^d$ copies of that
+multiplicity onto the nonzero selected module.
+In the arithmetic period calculation the group is
+trivial on the multiplicity. The tensor rule follows
+by differentiating the product on the cyclotomic
+subgroup. The paired matrices on all finite Artin
+quotients are those of
+Lemma~\ref{lem:asm-scalar-idempotent} with the common
+parameter as in Section~\ref{sec:asm-parallel-trace}.
+Taking the compatible inverse limit gives the
+assertion on the completed base. If the period
+comparison is made after scalar extension to a
+complete field, the projective summands and their
+split identities extend with it.
+
+Finally, on either side first decompose by the two
+generalized factors at each label. On a term with
+$h$ high factors the shifted total minus $h$ is
+a sum of commuting nilpotents. On the arithmetic
+side these are the two triangular blocks with
+nilpotent diagonal increments. On the geometric
+side use the two polynomial projectors preceding
+Lemma~\ref{lem:asm-graph}. A sufficiently long
+monomial in the sum contains a vanishing power
+at some label. The polynomials $(T-h)^N$ for
+$0\le h\le d$ and sufficiently large common $N$
+are pairwise comaximal over the characteristic-zero
+base. Thus the projector for $h=0$ is a polynomial
+in the total operator alone. The unique such term
+is the product of the low factors. The arithmetic
+restriction is exactly the sum of the indicated
+matrices by the paired basis calculation.
+\end{proof}
+
+Accordingly, a comparison intertwining the two
+\emph{total} derivatives on the jet takes the
+all-low summand to the all-low summand. The
+arithmetic projector to a finer local primary
+need commute only with this total for the
+application in Proposition~\ref{prop:asm-cross-collision}.

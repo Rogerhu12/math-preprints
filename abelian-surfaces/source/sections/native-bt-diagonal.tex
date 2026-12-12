@@ -1,0 +1,295 @@
+\section{A diagonal point on a prescribed symplectic crystalline component}
+\label{sec:native-diagonal}
+
+Let $K/\Q_3$ have ramification index $e$ and residue degree $f$.
+Use the degrees of the decreasing de Rham filtration as labels, so
+$\mu=\varepsilon^{-1}$ has label one. Fix the alternating form
+pairing positions $1,4$ and $2,3$ in this order.
+
+\begin{theorem}\label{thm:native-symplectic-diagonal}
+Let $r:G_K\to\GSp_4(\mathcal O)$ be crystalline with multiplier
+$\mu$ and labels $(0,0,1,1)$ at every embedding. Here $\mathcal O$
+is the ring of integers of a finite extension of $\Q_3$. Suppose
+the residual representation is trivial in the given frame.
+The geometric component through $r$ of the generic fibre of the
+framed crystalline deformation ring of this type with multiplier
+$\mu$ contains a point
+\[
+ r_0=\operatorname{diag}(\chi_1,\chi_2,
+                         \mu\chi_2^{-1},\mu\chi_1^{-1})
+\]
+over a finite coefficient extension. All four characters are
+crystalline and trivial on reduction. Their labels at each
+embedding are zero or one and complementary in paired positions.
+This holds on every geometric component. For an arbitrary residual
+representation it applies after restriction to any finite
+extension killing its entire image.
+\end{theorem}
+
+Allowing the multiplier to vary gives a projective crystalline
+lattice space whose closed fibre admits a split torus action.
+Each connected component contains a torus-fixed lattice, and its
+Frobenius exponents prescribe paired crystalline characters
+lifting that lattice. An unramified twist retracts the resulting
+irreducible component to the required fixed multiplier.
+
+\begin{proof}
+First vary the multiplier, keeping its filtration degree one.
+Let $R$ be the resulting framed crystalline ring and $X$ its
+projective model with a Kisin lattice. The group $\GSp_4$ is
+split connected reductive and its derived group $\Sp_4$ is
+simply connected. The labelled cocharacter is minuscule since
+the adjoint weights belong to the differences of the standard
+weights, hence to $\{-1,0,1\}$. The residual \'etale bundle is
+trivial. Enlarge the coefficient field to contain the normal
+closure of $K$ and hence the reflex field. Apply
+\cite[Propositions~2.3.3, 2.3.5 and 2.3.9, Theorem~2.3.12,
+Definition~3.3.14, Theorem~4.4.1 and Corollary~4.4.2]{ASMLevin15}.
+The model is normal, its generic fibre is
+$\operatorname{Spec}R[1/3]$, and the connected components there
+correspond by specialization to those of the projective fibre
+over the closed point of $R$. The latter fibre can be replaced
+by its reduction for this assertion.
+
+For the sign, \cite[Remark~2.3.11]{ASMLevin15} counts the
+cyclotomic character with weight $+1$, so the corresponding
+interval of weights is $[-1,0]$. The filtration used here is
+that of \cite[Definition~2.4.8 and Proposition~2.4.9]{ASMLevin15}.
+It counts the powers of the Eisenstein polynomial dividing the
+image of linearized Frobenius. Over a coefficient DVR lifting a
+point of the model the image is integral and contains the
+Eisenstein polynomial times the target lattice. Indeed, after
+inverting three, the elementary divisors at each labelled root
+have orders zero or one by the filtration comparison. The
+Frobenius matrix and the Eisenstein polynomial times its inverse
+are integral away from this divisor by the Kisin condition.
+The indicated orders make them integral also along the divisor.
+On each factor $\mathcal O'[[u]]$ the only possible denominators
+are products of the distinct prime elements $u-\tau(\pi_K)$ for
+a uniformizer $\pi_K$ of $K$, and the orders clear each one.
+For the multiplier the order is exactly one at every root.
+
+Here is the check after a finite extension of coefficient DVRs
+$\mathcal O'/\mathcal O$, including ramified extensions.
+Formation of the ring and lattice model commutes with this
+extension by \cite[Proposition~2.3.5 and proof of
+Theorem~4.4.1, p.~1787]{ASMLevin15}. In taking the flat closure,
+tensoring with $\mathcal O'$ preserves the kernel of the map to
+the generic fibre since the extension is flat and inverting either
+uniformizer inverts both. Write $X'=X\otimes_{\mathcal O}\mathcal O'$.
+Its special fibre is reduced. Indeed the old special fibre is
+reduced by Theorem~4.4.1, and on affines its injection into the
+product of the fields of its finitely many generic points stays
+injective over the new residue field. Each field becomes a product
+of fields since the residue extension is finite separable.
+
+For $x'\mapsto x$ in $X'\to X$, the local rings are noetherian
+of the same dimension. Strict chains contract strictly since the
+fibres are finite, and they lift downwards from $x'$ by flatness
+\cite[Lemma~10.39.19]{OLStacks}. Apply Serre's criterion
+\cite[Lemma~10.157.4, Tag 031S]{OLStacks} to the normal model $X$.
+Regular sequences of length at most two in the local ring at $x$
+remain regular at $x'$ by local flatness, proving $(S_2)$ on $X'$.
+At points of height at most one on the generic fibre the local
+ring downstairs is regular, and its maximal ideal generates the
+one upstairs. Indeed, tensoring the residue field of $x$ with
+the new coefficient field gives a product of fields by separability,
+and localization at $x'$ selects a single factor.
+At a height-one point of $X'$ lying on its special
+fibre, the new uniformizer is a nonzero divisor by flatness over
+$\mathcal O'$. Its quotient is a reduced zero-dimensional local
+ring, hence a field. This also rules out points of height zero
+above the special point of the coefficient ring, by the nonzero
+divisor property. Thus $(R_1)$ holds. The same criterion proves
+normality of $X'$, so the argument of
+\cite[Corollary~4.4.2]{ASMLevin15} applies to the new model.
+
+The normal noetherian generic fibre has disjoint irreducible components.
+Over a finite Galois coefficient extension the components above
+a connected component are permuted transitively, since otherwise
+a nontrivial invariant idempotent would descend. The rational
+point $r$ singles out a component fixed by this transitive action.
+Its component therefore stays irreducible. The corresponding
+connected component of the closed fibre contains the reduction
+of the proper extension of $r$ and stays connected by the same
+argument with open and closed subsets.
+
+Write $Y$ for this connected component of the reduced geometric
+closed fibre. On the trivial residual representation use the
+split torus
+\[
+ T=\{\operatorname{diag}(x,y,y^{-1},x^{-1})\}.
+\]
+It acts algebraically on the ambient bounded Kisin lattices.
+The action is constant in $u$ and commutes with Frobenius on
+the coefficient factor. On a lattice window
+$u^{-N}\mathfrak M_0/u^N\mathfrak M_0$ for the standard lattice
+$\mathfrak M_0$ it is the diagonal action on the Grassmannian
+in \cite[Proposition~2.3.3]{ASMLevin15}. It preserves the
+alternating tensors and the multiplier line. Every geometric
+torus element has coordinates in a finite residue extension.
+Lift them to units in a coefficient DVR. The associated change
+of framing preserves the characteristic-zero crystalline locus
+and its flat closure. Reduction therefore preserves the set
+of geometric points of the closed fibre. The product of the torus
+and the reduced geometric fibre is reduced and of finite type
+over an algebraically closed field. Vanishing of the defining
+equations at geometric points gives factorization of the action
+on this reduced fibre. Every orbit is connected, so $T$ preserves
+$Y$. The latter is nonempty and projective. By
+\cite[Corollary~17.3]{ASMMilneGroups}, applied to this connected
+solvable group, it contains a fixed point $y$ defined over a
+finite residue extension.
+
+Index the residue embeddings cyclically so Frobenius carries
+$i-1$ to $i$. In the framed trivial \'etale module it fixes the
+standard vectors across that change of component and sends $u$
+to $u^3$. The four algebraic torus weights are distinct.
+The coaction of a split torus is a grading, so the fixed lattice
+splits into four weight lattices. Each is a fractional ideal of
+a DVR. Over a sufficiently large finite residue field $k'$ this
+gives
+\[
+ \mathfrak M_i=\bigoplus_{j=1}^4 u^{a_{ij}}k'[[u]]e_j,\qquad
+ r_{ij}=3a_{i-1,j}-a_{ij}.
+\]
+The proof of \cite[Theorem~4.4.1, p.~1787]{ASMLevin15} gives a
+coefficient DVR lift of a finite residue point of this flat model
+after finite extension. Apply the divisibility calculation above
+to its standard and multiplier representations and reduce. The
+Eisenstein polynomial reduces to $u^e$. Thus $0\le r_{ij}\le e$,
+and the exponent $b_i$ of the multiplier lattice satisfies
+$3b_{i-1}-b_i=e$. Its only cyclic solution is $e/2$, since the
+difference of two solutions is multiplied by $3^f$ around the
+cycle. Indeed $\bar\mu=1$ implies $\mu_3\subset K$ and $e$ is
+even. The lattice pairing is perfect into this line by
+\cite[Proposition~4.2.5 and Theorem~4.2.7]{ASMLevin15}. Hence
+\[
+ a_{i1}+a_{i4}=a_{i2}+a_{i3}=e/2,\qquad
+ r_{i1}+r_{i4}=r_{i2}+r_{i3}=e .
+\]
+
+For each $i$ number the $e$ embeddings above it by
+$\tau_{i1},\ldots,\tau_{ie}$. For $j=1,2$ let $h_{itj}$ be one
+for $1\le t\le r_{ij}$ and zero otherwise. Give positions $4,3$
+the respective complements. The row sums are $r_{ij}$ in all
+four positions. For $j=1,2$ take the rank-one module with
+linearized Frobenius factor in component $i$
+\[
+       \prod_{t=1}^e (u-\tau_{it}(\pi_K))^{h_{itj}}.
+\]
+It has the required labelled filtration by the divisibility
+definition above. Apply \cite[Corollary~4.3.8]{ASMLevin15}
+to $\mathbf G_m$. The Hodge type is defined over the chosen
+coefficient field and every torus cocharacter is minuscule.
+This gives a crystalline character $\chi_j$ with this integral
+module, as also described in
+\cite[Example~5.3.2]{ASMBartlett23}. Take the two partners to
+be $\mu\chi_2^{-1}$ and $\mu\chi_1^{-1}$. Their modules are the
+duals tensored by the module of $\mu$ by the tensor compatibility
+above. The standard pairings have multiplier exactly $\mu$.
+
+Reduction of the two displayed Frobenius factors gives $u^{r_{ij}}$.
+After inverting $u$, identify their generators with
+$u^{a_{ij}}e_j$. This is an isomorphism to the trivial \'etale
+module since $3a_{i-1,j}-a_{ij}=r_{ij}$. By the restriction
+equivalence of \cite[Propositions~2.2.4 and 4.2.5]{ASMLevin15}
+the residual character is trivial on $G_{K_\infty}$, where
+$K_\infty=\bigcup_n K(\pi_K^{1/3^n})$ for compatible roots.
+The finite extension it cuts out lies in one of these layers.
+The layer has degree $3^n$ by the Eisenstein criterion and the
+character has order dividing $|k'^\times|$, prime to three.
+Thus the character is trivial on $G_K$. Its partner also reduces
+to one. The diagonal representation has trivial reduction in
+the full frame. Choose bases lifting these residual identifications
+and take the paired bases by duality. In the original multiplier
+space the module of $\mu$ reduces to the same ideal of exponent
+$e/2$ by the cyclic calculation. Thus the partner ideals have
+exponents $e/2-a_{i2}$ and $e/2-a_{i1}$. This recovers $y$
+including its pairing. The diagonal lift and $r$ specialize
+in the same connected component of the closed fibre and hence
+lie on one geometric irreducible component of the variable
+multiplier space.
+
+It remains to fix the multiplier on the component. The universal
+framed deformation $\rho$ admits the functorial operation
+\[
+       \rho\longmapsto
+       \rho\otimes\bigl((\operatorname{sim}\rho)/\mu\bigr)^{-1/2}.
+\]
+The quotient character is one residually. Squaring is an
+automorphism of the units congruent to one over a complete
+local ring of residual characteristic three. Indeed each
+successive correction is uniquely solvable since the derivative
+of squaring is a unit. Uniqueness gives multiplicativity and
+compatibility with change of ring. At crystalline field-valued
+points the quotient is a crystalline character of degree zero
+at every embedding. By \cite[Lemma~6.2]{ASMGeeSavitt} with
+all labelled weights zero, it is unramified. Its indicated root
+is also trivial on inertia by uniqueness. Unramified characters
+are crystalline of weight zero by
+\cite[Proposition~B.4(i)]{Conrad11} with the trivial
+algebraic character on the units and the rank-one weight
+calculation of \cite[Lemma~6.2]{ASMGeeSavitt}.
+The twist therefore preserves the crystalline type.
+
+For the resulting morphism of crystalline rings it suffices to
+check the defining ideal on finite coefficient-field points of
+the reduced flat ring $R$. Here is the requisite density argument.
+In a domain quotient $B$ by a minimal prime, the coefficient
+uniformizer $\varpi$ is nonzero by flatness. Lift a system of
+parameters of $B/\varpi$ of length $n$ to $B$. The resulting
+map $\mathcal O[[X_1,\ldots,X_n]]\to B$ is finite. Indeed
+lift generators of the finite quotient by the parameters and
+$\varpi$, and express each successive remainder in the next
+power of that ideal. Completeness gives power series coefficients.
+The map is injective since a chain of length $n$ over $\varpi$
+can be extended by the zero prime below, and a nonzero kernel
+would force dimension at most $n$ by integrality. For $b\ne0$
+in $B$, a monic equation of minimal degree over the power series
+ring has nonzero constant coefficient in $(b)$. A nonzero power
+series is nonzero at some tuple of sufficiently small elements
+of $\mathcal O$. In one variable the lowest term dominates
+sufficiently near zero away from zero. In several variables first
+specialize the other variables so a nonzero coefficient stays
+nonzero, then apply the one-variable argument. By lying over,
+the specialization lifts to a point of $B$ over a finite field
+extension with $b$ nonzero. This proves the density on each
+component and hence the asserted ideal test.
+
+The operation is the identity on the fixed-multiplier subspace.
+The closure of the image of the common irreducible component
+is irreducible and contains both endpoints. In fact the fixed
+space has disjoint irreducible components. The same density
+argument makes the universal quotient multiplier unramified
+already over $R$, by evaluating each inertia element. A
+character unramified and congruent to one is determined by
+the value of arithmetic Frobenius, which can be any unit
+congruent to one by passage to the finite Artin quotients.
+Twisting a fixed-multiplier deformation by such a character
+defines the inverse to the preceding operation together with
+the recorded square root. It factors through the crystalline
+ring by the same field-point test on the power series ring over
+the reduced flat fixed-multiplier ring. Thus $R$ is a power
+series ring in one variable over that ring. Normality on the
+generic fibre descends here directly. Localize over a prime
+of the fixed ring away from three at the prime adding the
+variable. The resulting local power series extension admits
+evaluation at zero as a retraction and its source in the
+geometric space is normal. The smaller local ring therefore
+embeds in a domain and is integrally closed, since a fraction
+integral over it belongs to the larger normal ring and evaluating
+its numerator-denominator identity at zero puts it in the smaller
+ring. This holds after each finite coefficient extension.
+Consequently the two points belong to the same geometric
+component of the fixed space.
+
+Each component contains a point over a finite extension by
+the density argument. Geometric components can be treated
+over finite coefficients since a separating idempotent over
+the algebraic closure involves finitely many coefficients.
+Finally restriction to a finite extension killing the residual
+representation preserves the labelled degrees at embeddings
+above the original ones and the multiplier by crystalline base
+change. This proves the assertion for the restricted lattice.
+\end{proof}

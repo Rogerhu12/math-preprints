@@ -1,0 +1,469 @@
+\section{Ordinary flags on the full local Artin eigenspace}
+\label{af:section}
+
+Retain the full Hilbert--Siegel tower, the concentration and
+boundary hypotheses, and the residual hypotheses of
+Section~\ref{oc:section}. Fix an actual nonzero whole primary
+\(J_x\) as in Theorem~\ref{oc:matrix}, of exact compact character
+\((1,1;2)\) at each label, on the sum normalization. Take the
+original good-ordinary surface ordering of Lemma~\ref{ao:ordinary}:
+at each \(K=F_v\), \(v\mid2\), the first two surface characters
+\(\alpha_1,\alpha_2\) are unramified and distinct; the others are
+\(\varepsilon^{-1}\alpha_2^{-1},
+ \varepsilon^{-1}\alpha_1^{-1}\).
+Assume the closed specialization of \(r_T\) is the associated
+ordinary Hodge--Tate representation twisted by \(\varepsilon^{-2}\).
+Use the scalar character \(\Omega\) throughout. Set \(A_0=A_x\).
+After a finite coefficient extension and selection of the indicated
+factor its residue field is \(E\). No reduction of \(A_0\) is
+taken. The absolute value on each \(K\) sends its uniformizer to
+the reciprocal of its residue cardinality.
+
+\begin{lemma}\label{af:chart}
+There is a regular affinoid polydisc of derived compact weights
+through \(x\), with ring \(A\) of dimension \(2d\), and a finite
+projective \(A\)-module \(M\) from the original Jacquet dual.
+Its fiber at a compact weight, after duality, is the full
+generalized factor for a unit eigenvalue range of a strictly
+positive sum operator and a fixed finite compact branch.
+It contains \(J_x\) as a simultaneous primary at the original
+weight. There is a finite \(A\)-algebra
+\[
+ B=\operatorname{im}\big(A[T,T_{\rm loc}]\longrightarrow
+                                     \End_A(M)\big),
+ \qquad  T_{\rm loc}=\prod_{v\mid2}T(F_v),
+\]
+where \(T\) is the actual compact spherical algebra of
+Theorem~\ref{oc:matrix}. The original operators induce
+\(T\longrightarrow B\twoheadrightarrow A_0\).
+\end{lemma}
+
+Separate the coprime characteristic factors on a smaller weight
+disc. Lifting their projectors isolates the desired finite
+algebra together with its nonreduced fibre.
+
+\begin{proof}
+Work first on the closed representation \(V'\) of
+Lemma~\ref{oc:center} with the exact character of a deep compact
+center. Restricted to the derived group it is \(C(H,E)^r\) on
+an open subgroup. For the product of the groups
+\(\Res_{F_v/\Q_2}\Sp_4\), choose an Iwahori-decomposed compact
+open as in \cite[Proposition~4.1.6]{aoEmertonJacquet} inside
+\(H\), and take \(z_v=\operatorname{diag}(2^{-1},2^{-2},2^2,2)\),
+\(z=(z_v)_v\). A positive power of \(z\) is allowed in the
+radius-improvement step. The unipotent group and its compact
+open \(N_0\) are also those for the full group. The derived and
+full constructions have the same finite-slope module after
+restriction to the derived torus: both localize the same
+\(N_0\)-invariants for a strictly positive element, by
+\cite[Propositions~3.2.24, 3.2.28 and (4.2.37)]{aoEmertonJacquet}.
+In detail any positive full-torus element divides a sufficiently
+large power of \(z\) in the positive monoid, since the condition
+depends only on finitely many root valuations. Once \(z\) is
+invertible all such translations are invertible. The compact
+full torus normalizes a standard \(N_0\). The cofinal systems
+of analytic stages for the \(N_0\)-invariants agree for the
+deep-center character: a small full open group is the product
+of a derived open group and a central open acting by a fixed
+analytic character. This also identifies the averaged actions.
+
+The Jacquet construction in this argument is applied to the locally
+analytic vectors in the indicated Banach representation. The
+restriction of scalars of the split local group is quasi-split
+over \(\Q_2\), and becomes split over the chosen coefficient field
+containing the images of all embeddings.
+
+Here finite projectivity follows from the proof of
+\cite[Proposition~4.2.36]{aoEmertonJacquet}, not from a dimension
+count. In (4.2.39)--(4.2.43) the Fourier transform on the compact
+torus realizes the actual Jacquet dual over an exhaustion of
+compact weight space as the finite-slope part for \(z\) of
+\(W_n\widehat\otimes_E A_n\), with \(W_n\) an
+orthonormalizable Banach space, \(A_n\) a weight affinoid, and
+\(z\) an \(A_n\)-compact operator. The transition links factor
+\(z\) as in Proposition~4.2.28 and the proof of (4.2.42).
+Inverting \(z\) on any nonzero finite spectral summand makes
+the two links inverse up to \(z\); thus it gives the actual
+Jacquet dual on that spectral domain. The Riesz decomposition
+and admissible covering of \cite[Theorems~3.3, 4.6]{afBuzzard}
+supply a neighborhood of the given eigenvalue with finite
+projective spectral module over a weight affinoid. The reciprocal
+Fredholm polynomial defining this summand includes every
+multiplicity. Replace the weight affinoid by a small polydisc
+through the given weight. Multiplication by the nonzero constant
+\(\Delta_B(z)^{-1}\) replaces the averaged operator by the
+sum operator. At the indicated weight separate its unit roots
+from the nonunit roots in this finite factor, preserving
+multiplicities. The two monic factors are coprime. They lift
+on a smaller weight disc by the analytic inverse function
+theorem, since the derivative of polynomial multiplication has
+invertible resultant for coprime factors. Shrink until all
+the roots of the chosen factor have valuation zero, by the
+Newton polygon or the continuity of the finite polynomial.
+The B\'ezout projector is a polynomial in the actual operator
+and selects the entire generalized factor.
+
+The finite-center projector for \(V_\Omega\) commutes with
+this construction. The full compact torus modulo the derived
+compact subgroup in use and compact scalars is finite.
+Specifically each local multiplier in \(\mathcal O_K^\times\)
+modulo squares belongs to a finite group, and the derived
+compact subgroups used are open in the full derived compact
+torus. On a small affinoid the extensions of the analytic
+weight from the open subgroup form a finite \'etale cover:
+adjoining a value on a generator of order \(n\) in the
+quotient solves \(X^n-u=0\) with \(u\) a unit. Its derivative
+is invertible at a nonzero root in characteristic zero,
+including for even \(n\). Split these choices near the given
+weight after a finite extension, and retain the branch through
+the actual target. After dividing by the chosen continuation,
+the compact action factors through a finite abelian group;
+its character idempotent selects this branch in the module.
+All the projections are commuting direct-summand projections.
+The resulting module \(M\) stays finite projective over \(A\).
+
+At \(\kappa\), the dual of \(M/\mathfrak m_\kappa M\) is
+the entire exact compact-character subspace in this spectral
+factor. Indeed it annihilates the compact weight ideal and
+the full reciprocal Fredholm factor. Conversely these equations
+define a coherent quotient with finite support at the chosen
+\((\kappa,z)\). On the selected summand the reciprocal polynomial
+already annihilates the module, and on its complement it is
+invertible. The global sections surject onto this finite quotient
+(equivalently the dense map from global coadmissible sections
+to an exhaustion stage surjects after passing to a finite
+dimensional quotient). Dualizing recovers exactly the vectors
+satisfying the equations. This proves the fiber assertion
+before any localization at the other operators.
+
+Each \(t\in T\) is individually a bounded equivariant operator
+on \(V_\Omega\); by functoriality it operates on the actual
+Jacquet sheaf and on this spectral factor. All full local
+torus operators commute with the factor projections. Thus the
+algebra in the statement is an \(A\)-submodule of the finite
+module \(\End_A(M)\), hence is finite. On the original joint
+primary its faithful image is exactly \(A_0\): the discrete
+torus and the algebraic good Hecke operators already generate
+that image, the compact weight acts by evaluation, and the
+extra compact Hecke limits act through the same finite algebra
+by Theorem~\ref{oc:matrix}. This constructs the required
+surjection including its nilpotent directions.
+\end{proof}
+
+\begin{lemma}\label{af:deep}
+The algebra \(B\) is reduced. It has a Zariski-dense set of true
+points obtained by taking all characters on entire classical
+sum-unit fibers at deeply dominant weights with the fixed
+finite labels. At each such point the rank-four representation
+from \(r_T\) has a local ordinary flag whose successive
+characters, on \(W_K\), are
+\begin{equation}\label{af:chars}
+             \kappa_i=d_{5-i}^{-1}\varepsilon^{\,1-i},
+             \qquad d_i=\delta_{\rm sum}\circ\iota_i .
+\end{equation}
+\end{lemma}
+
+The valuations of the successive diagonal characters determine
+the order of the flag. Comparing on the weight disc gives
+equations for the flag and its successive characters which
+persist at specialization.
+
+\begin{proof}
+Use the \(A\)-polydisc of Lemma~\ref{af:chart}, in the full
+compact branch fixed there. Algebraic weights with fixed scalar
+exponent \(2\), fixed finite labels and derived coordinates
+\((k_\tau,l_\tau)\) with both \(k_\tau-l_\tau\) and \(-k_\tau\)
+arbitrarily large occur on a Zariski-dense congruence grid.
+In the coordinates dual to compact logarithms the algebraic
+differentials form an \(E\)-linear invertible image of the
+\(2d\) exponent coordinates: this is the splitting isomorphism
+\(K\otimes_{\Q_2}E=\prod_{\tau\mid v} E\), in each torus
+coordinate. Starting at the actual integral target weight,
+take the exponents congruent modulo the product of a sufficiently
+high power of two and the exponent of the finite unit torsion
+(including the odd-order residue-field units). This preserves the
+disc and all prescribed finite unit labels. Large positive
+integer gaps in each coordinate leave this congruence lattice
+\(2\)-adically dense in itself. A power series vanishing there
+vanishes by the one-variable identity theorem in each successive
+variable. The chosen grid can therefore also impose lower bounds
+at every embedding. At the full compact branch of a good ordinary
+surface these weights are algebraic on all the compact torus,
+since the two original \(\alpha_i\) are unramified. In particular
+the associated smooth compact character is trivial.
+
+Fix one grid weight and let \(L\) be its entire finite-dimensional
+dual fiber. Finite-slope evaluation injects \(L\) into
+\((V_\Omega^{\rm la})^{N_0}\), by the argument in
+Theorem~\ref{oc:matrix}. For an absolute positive simple root
+\(\alpha\) at one embedding, and an opposite root vector \(X\),
+put \(m=\langle\lambda,\alpha^\vee\rangle\). For \(u\in L\)
+the vector \(X^{m+1}u\) is fixed by \(N_0\). Indeed the
+\(\mathfrak{sl}_2\) highest-weight identity makes it a singular
+vector and conjugating by \(N_0\) fixes it, by exactly the
+unipotent-adjoint calculation in
+\cite[proof of Proposition~4.4.4]{aoEmertonJacquet}. This uses
+the exact Lie weight and original \(N_0\)-invariance, so applies
+to generalized discrete-torus vectors. Moving \(X^{m+1}\)
+through the finite sum of translates gives, on the evaluated
+fiber,
+\[
+ U_z^{\rm sum}X^{m+1}
+       =\alpha(z)^{-(m+1)}X^{m+1}U_z^{\rm sum}.
+\]
+All eigenvalues of \(U_z^{\rm sum}\) on \(L\) are units, and
+\(v_2(\alpha(z))>0\) at every embedding. On the Banach lattice
+\(U_z^{\rm sum}\) is a sum of isometries, so its norm is at
+most one on the invariant subspace. The displayed equation
+forces \(X^{m+1}L=0\): a nonzero finite image would have an
+eigenvalue of negative valuation. This works for the actual
+single rational element \(z\) simultaneously at all embeddings.
+The Verma-module highest-weight presentation
+\cite[Proposition~1.1.6(ii), proof of Theorem~4.4.5]
+{aoEmertonJacquet} now puts every vector of \(L\) in the locally
+algebraic subspace for the prescribed algebraic type. More
+precisely the evaluation image is a positive-torus submodule
+there; finite-slope adjunction lifts its inclusion through the
+Jacquet module of that locally algebraic subspace. The smooth
+multiplicity space is the actual finite-level-interior limit
+by Lemma~\ref{ao:edge}. The adjoint descent and regular cuspidal
+decomposition in the proof of Proposition~\ref{oc:calibration}
+use only regularity through this step. Thus every vector of
+\(L\) belongs to the sum of actual classical smooth Jacquet
+modules with these coefficients.
+
+At any joint character \(\delta_{\rm av}=\lambda\chi\) of
+such a classical fiber, write
+\(\chi_i=\chi\circ\iota_i\), and set
+\(e_i=\langle\lambda,\iota_i\rangle\), with one value at
+each embedding. The four \(e_i\) are those in the proof of
+Lemma~\ref{ao:ordinary}. Every \(d_i\) is unit valued.
+Indeed a joint character occurs on an eigenvector of the
+commuting finite algebra. The norm bound for sum translations
+gives nonnegative valuation on the positive monoid.
+Since its value on the interior element \(z\) has valuation
+zero, writing \(z^n=t t'\) with \(t'\) positive gives
+valuation zero on every positive \(t\). These elements and
+their inverses generate the torus. With geometric reciprocity,
+\eqref{af:chars} can thus be viewed pointwise as Galois
+characters: a unit of a finite local coefficient field generates
+a relatively compact subgroup, so the value on a uniformizer
+extends to the profinite completion. Direct calculation yields
+\[
+ \kappa_i=\operatorname{Alg}(-h_i)\,\omega_i,\qquad
+ \omega_i=\chi_{5-i}^{-1}|\,\cdot\,|_K^{\,i-4},\qquad
+ h_{i,\tau}=e_{5-i,\tau}+i-1 .
+\]
+For example the four \(h_i\), label by label, are
+\[
+ \tfrac{k+l+2}{2},\quad
+ \tfrac{-k+l+2}{2}+1,\quad
+ \tfrac{k-l+2}{2}+2,\quad
+ \tfrac{-k-l+2}{2}+3 .
+\]
+Their successive gaps are \(-k+1,k-l+1,-k+1\), all larger
+than one. If \(e=e(K/\Q_2)\) and \(q=2^f\), then
+\(e\,v_2(\omega_i(\varpi_K))=\sum_{\tau\mid v}h_{i,\tau}\).
+The successive valuations are therefore separated by more than
+\(f\).
+
+The normalized inducing characters for the smooth factor
+have spin values \(\chi_i|\,\cdot\,|^{i-5/2}\).
+Their pairwise ratios, up to order, have the same valuation
+differences as the \(\omega_i\), since duality and a common
+twist preserve the absolute differences. In particular all
+are distinct, and quotients differ from \(|\,\cdot\,|^{\pm1}\).
+The presence of the smooth Jacquet character makes the
+irreducible smooth representation a subquotient of its
+principal series by Frobenius reciprocity (or the subrepresentation
+theorem). The characters are unramified on the specified
+algebraic grid. The split principal-series reducibility test
+in \cite[Proposition~13.1(vi) and its proof, case~(vi)]{dsoTheta} leaves an irreducible
+principal series here: each of the four root tests is a ratio
+of two spin parameters, and no such ratio equals
+\(|\,\cdot\,|^{\pm1}\) or has finite order. Its Jacquet
+module is semisimple: the normalized geometric lemma
+\cite[\S2.12]{aoBZ} gives one copy of each Weyl conjugate,
+and regularity of the four spin values makes those torus
+characters distinct. This argument applies independently to
+each summand. The tame operators act by scalars on the cuspidal
+summands, including repeated copies. The limiting operators
+from \(T\) act by the same continuous scalar characters on
+each finite classical eigenspace, as in Theorem~\ref{oc:matrix}.
+Hence the entire joint image on \(L\) is semisimple.
+
+Take all joint characters on these fibers. If \(b\in B\)
+vanishes on all of them, then it kills every such whole fiber.
+Choose a finite projective complement \(M'\) with
+\(M\oplus M'\simeq A^n\). Extend \(b\) by zero on \(M'\).
+The entries of this matrix vanish on the original dense grid
+in \(A\), and hence are zero. The action defining \(B\) is
+faithful, so \(b=0\). This proves both reducedness and
+Zariski density on the same operator algebra. Faithfulness
+and Nakayama also imply that each maximal ideal over a grid
+weight is seen by its actual fiber.
+
+It remains to check the ordered Galois flag on these points.
+Deep regular \(\pi\) has the de Rham standard spin representation
+of \cite[Theorem~3.5, (3.16)]{Mok14arXiv}. The hypotheses at
+infinity are the regular discrete-series parameters described
+in Proposition~\ref{oc:calibration}. The identification with
+the specialization of \(r_T\) after dualizing and twisting
+by \(\varepsilon^{-3}\) follows from good characteristic
+polynomials and absolute residual irreducibility. The smooth
+unramified parameter of the irreducible principal series and
+the normalization of Lemma~\ref{ao:ordinary} give for the
+Betti representation the four Weil characters \(\omega_i\):
+the untwisted standard spin parameters are
+\(\chi_j|\,\cdot\,|^{j-4}\), then dualize, reverse the paired
+order and twist by \(|\,\cdot\,|^{-3}\).
+In (3.16) the first entry for the representation before taking
+the dual is \(\delta=(k+l-2)/2\), with
+\(m_1=2-l,\ m_2=1-k,\ w=-2\). After dualizing and twisting,
+the smallest entry is \(3-(\delta+m_1+m_2)=(k+l+2)/2\);
+the successive increments are \(m_2,\ m_1-m_2,\ m_2\). Equivalently the
+four entries, as a multiset before sorting, are
+\(3-\delta,\ 3-\delta-m_1,\ 3-\delta-m_2,\ 3-\delta-m_1-m_2\).
+In the ordinary increasing order these are the \(h_i\) above.
+Since \(\pi_v\) is spherical, the same theorem gives
+crystallinity. The rank-one characters \(\kappa_i\) have the
+labelled weights \(h_i\) and the crystalline periods
+\(\omega_i\) by \cite[Example~6.2.6(3)]{ASMKPX14}.
+
+In its crystalline module take the Frobenius-stable sum of
+the first \(i\) slope lines; the distinct return valuations
+define this subobject with coefficients, with its induced
+filtration. In any labelled component its Hodge number is at
+least the sum of the \(i\) smallest ambient weights. The
+Newton number equals the sum of exactly those weights, with
+the same normalizing factor in both \(t_N\) and \(t_H\), by the rank-one formula for the
+\(\kappa_j\). Ambient weak admissibility gives the opposite
+inequality. Equality holds at every label. Every underlying
+rational Frobenius subobject also satisfies the ambient
+inequality with the same induced filtration. The subobject
+is therefore weakly admissible after forgetting coefficients.
+The crystalline equivalence \cite[Th\'eor\`eme~A]{afCF} and
+full faithfulness give a Galois subrepresentation with the
+original coefficient action. The successive rank-one
+quotients have the indicated labelled weights and
+Frobenius return, which determine rank one (the filtration
+in each component of a line is prescribed, and all
+Frobenius transitions except the return can be trivialized
+by choosing bases). This is the flag in the order
+\eqref{af:chars}.
+\end{proof}
+
+\begin{theorem}\label{af:artin}
+The local rank-four family \(R_x\) of Theorem~\ref{oc:matrix}
+has, over the full original Artin algebra \(A_0\), a flag by
+\(G_K\)-stable direct summands with ordered rank-one quotients
+\eqref{af:chars}. At each label their Sen eigenvalues in
+\(A_0\otimes_E C\) are exactly \(-2,-2,-3,-3\).
+In the joint generalized \((-2)_\tau\) subspace \(\mathcal P\)
+of \(C\otimes_E J_x\), write \(N_\tau=\Theta_\tau+2\).
+Then
+\[
+ \bigcap_\tau\ker(N_\tau|\mathcal P)\ \not\subset\
+                           \sum_\tau N_\tau\mathcal P .
+\]
+\end{theorem}
+
+Transport the matrix representation to the coefficient algebra
+and use its triangular flag to calculate the torus characters.
+The comparison takes place inside the algebra, which retains the
+infinitesimal information lost by evaluation at field-valued
+points.
+
+\begin{proof}
+The matrices of \(r_T\) map to matrices \(r_B(g)\) in \(B\)
+for every \(g\in G_F\) by Lemma~\ref{af:chart}.
+The four \(d_i\) are characters on \(K^\times=W_K^{\rm ab}\)
+with values in \(B^\times\), since the full discrete torus and
+its inverse act on \(M\), and the averaged/sum relabeling uses
+a fixed modulus character. First form \eqref{af:chars} on
+the Weil group only. Choose a geometric Frobenius lift \(g_F\).
+The distinct unramified \(\alpha_i(g_F)\) distinguish both
+positions in each of the two same-weight pairs at \(x\).
+Multiplying \(g_F\) by inertia leaves these two distinctions
+unchanged; the finitely many cross-pair coincidences each
+exclude at most one value of \(\varepsilon\) on inertia.
+Its image there is infinite for a finite \(K/\Q_2\). One can
+thus choose \(g_0\in W_K\) distinguishing all four values.
+Put \(a_i=\kappa_i(g_0)\) and \(b=\prod_{i<j}(a_i-a_j)\).
+The image of \(b\) is a unit of \(A_0\).
+
+At every deep point of Lemma~\ref{af:deep} the characteristic
+polynomial of \(r_B(g_0)\) is \(\prod(X-a_i)\).
+That equality holds in \(B[X]\) by reducedness and density.
+In \(B[1/b]\) use the Lagrange projectors
+\[
+ e_i=\prod_{j\ne i}\frac{r_B(g_0)-a_j}{a_i-a_j},
+ \qquad P_i=\sum_{j\le i}e_j .
+\]
+Cayley--Hamilton makes these genuine orthogonal projectors.
+At each deep point with \(b\ne0\) the ordered Galois flag must
+be given by the \(P_i\), because a stable subspace for \(g_0\)
+with the given simple eigenvalues is their direct sum.
+For \(g\in W_K\) each entry of
+\[
+ (1-P_i)r_B(g)P_i,\qquad
+          e_i r_B(g)e_i-\kappa_i(g)e_i
+\]
+therefore vanishes at those points. For its numerator \(h\in B\),
+\(bh\) vanishes at all deep points, hence is zero in \(B\).
+The entries are zero after inverting \(b\), even if some
+components were removed by this localization.
+
+Now pass directly to \(A_0\). Each \(e_i\) has rank one by
+reduction and Nakayama; the partial sums split the free module.
+On \(A_0\) the original \(G_K\)-action is continuous by
+Theorem~\ref{oc:matrix}. The stabilizer of each summand is
+closed, so its \(W_K\)-stability extends to \(G_K\).
+Each quotient line has a continuous Galois character whose
+Weil values are the displayed \(\kappa_i\). Continuity of
+\(G_F\to\GL_4(B)\) in an auxiliary affinoid norm was nowhere
+required in this deduction.
+
+On the exact compact torus, the four \(d_i\) have exponents
+\(0,1,1,2\) at each embedding. Finite torsion characters, if
+retained in an exact scalar factor, have zero derivative. Thus
+the restrictions of the four quotient characters to an open
+inertia subgroup are the prescribed powers of the cyclotomic
+character with exponents \(-2,-2,-3,-3\), as equalities with
+coefficients in \(A_0\). An unramified Artin-valued character
+has zero Sen operator, since after restriction to inertia its
+representation on the underlying \(E\)-space is trivial.
+The same holds after a finite inertial twist. Each of the four
+operators is consequently the indicated scalar over
+\(A_C=A_0\otimes_E C\). Exactness of scalar extension and the
+functoriality of the usual finite-dimensional Sen operator
+transport the split underlying flag to \(A_C^4\); this can
+equivalently be checked after forgetting the \(A_0\) coefficient
+action. The characteristic polynomial is
+\((X+2)^2(X+3)^2\) in \(A_C[X]\). The coprime factors give
+rank-two projectors. The first flag line belongs to the
+\(-2\) projector and is a direct summand there; the first
+two steps together are the entire rank-two projector by
+reduction and equality of ranks in the split flag.
+On that summand \(N_\tau\) has, in an adapted basis, the form
+\[
+                   \begin{pmatrix}0&u_\tau\\0&0\end{pmatrix},
+                  \qquad u_\tau\in\mathfrak m_{A_C}.
+\]
+The inclusion in the maximal ideal follows from semisimplicity
+of the Sen operator at the Hodge--Tate closed point; the
+coefficients themselves need not vanish.
+
+By Proposition~\ref{oc:partial-sen} and \eqref{oc:morita},
+\(\mathcal P\) is the tensor of these free rank-two summands
+with the nonzero multiplicity module \(L_x\otimes_E C\).
+The algebra \(A_C\) is local Artin, with residue \(C\).
+Choose a generator of each first flag line and an element
+of \(L_x\otimes_E C\) with nonzero residue modulo
+\(\mathfrak m_{A_C}\), by Nakayama. Their tensor \(w\) is
+killed by every \(N_\tau\). The tensor of the lines splits
+in the free module before tensoring with the multiplicity
+module, so \(w\notin\mathfrak m_{A_C}\mathcal P\).
+Every \(N_\tau\mathcal P\) lies in that maximal-ideal
+multiple. This proves the assertion on the unreduced primary.
+\end{proof}

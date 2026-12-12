@@ -1,0 +1,401 @@
+\subsection{Analytic elimination with a scaled off-diagonal direction}
+\label{subsec:asmp-scaled-implicit}
+
+Let $k$ be a finite extension of $\mathbf Q_2$, with $|2|=1/2$.
+Consider an orthogonal decomposition into two symplectic planes.
+Write $D$ for the block-diagonal matrix space and $X$ for the
+off-diagonal space. Intersect these spaces with the symplectic Lie
+algebra when they are used as correction variables. Choose bounded
+integral lattices and account for their indices and the multiplier
+in the fixed normalization of the equations. Let $s$ be the
+interpolation coordinate, with the original and donor points at
+$s=0,1$. Put $\lambda=2^T$ with $T>0$ and $r=s(s+\lambda)$.
+
+\begin{lemma}\label{lem:asmp-scaled-gauss-minor}
+Fix $e=0$ or $1$. On the closed unit disk over $k$ remove the open
+disk $|s+\lambda|<2^{-e}|\lambda|$, and denote the resulting
+affinoid by $\Omega$. The two paths of Gauss points of disks centred at zero
+and one, of radii from zero to one, are in $\Omega$. On $\Omega$
+the two multipliers
+\[
+        \theta=\lambda/(s+\lambda),\qquad
+        \eta=s/(s+\lambda)
+\]
+have norm at most $2^e$ and sum to one. With $e=1$ the removed
+radius is strictly smaller than the distance of its centre from either
+endpoint. Let $J_j(s)$ be a finite
+list of bounded matrices of the same size with analytic entries
+on this affinoid. If at every point of those paths some $h$-rowed
+minor of each $J_j$ has absolute value at least $\delta>0$,
+then after finite unramified extension one pair of constant
+integral changes of row and column bases gives a specified $h$ by
+$h$ block with determinant of absolute value at least $\delta$
+there, for every matrix in the list.
+\end{lemma}
+
+The estimates on the two paths reduce to Gauss norms at their
+centres. After clearing a common denominator, only finitely many
+coefficients of polynomial minors need to be controlled. A
+simultaneous change of bases prevents cancellation in the selected
+block, and the strict approximation error preserves its lower bound.
+
+\begin{proof}
+At the Gauss point with centre zero and radius $\rho$ the norm of
+$s+\lambda$ is $\max(\rho,|\lambda|)$, and at centre one it is
+one. At every point of $\Omega$,
+$|s|\leq\max(|s+\lambda|,|\lambda|)\leq 2^e|s+\lambda|$.
+This proves the assertions about the paths and the multipliers.
+
+Here is the simultaneous choice of block. For each matrix and each
+of its minors $m_{IJ}$ approximate that minor uniformly to error
+strictly smaller than $\delta$ by an element
+$P_{IJ}(s)/(s+\lambda)^b$ with polynomial numerator. The same $b$
+can be used for the finite list, since polynomials in $s$ and
+$2^e\lambda/(s+\lambda)$ are dense in the rational affinoid algebra.
+At each centre $a=0,1$ expand the numerators in powers of $s-a$.
+For each degree $l$ let $c_{IJ,l}$ denote their coefficients.
+For every matrix, centre and degree with at least one nonzero
+coefficient, divide that coefficient vector by one of maximum
+absolute value and reduce it in the residue field. The resulting
+polynomial in generic matrices $A$ with $h$ rows and $B$ with
+$h$ columns is
+\[
+     \sum_{I,J}\overline c_{IJ,l}\det(A_{*,I})\det(B_{J,*}).
+\]
+It is nonzero. The monomial using the increasing ordered columns
+of $I$ in successive rows of $A$, and the increasing ordered rows
+of $J$ in successive columns of $B$, distinguishes each pair
+$(I,J)$. The product of the finitely many nonzero polynomials
+is nonzero over the algebraic closure of the residue field. Choose
+a point where it does not vanish and where $A,B$ each have full
+rank. Its coordinates belong to a finite residue extension.
+Lift to the corresponding unramified extension of $k$ and complete
+these rows and columns to integral invertible matrices.
+
+For these lifts the coefficient of each nonzero degree in the
+combined polynomial has exactly the maximum absolute value of
+the original coefficients of that degree. The Gauss formula in
+$s-a$ now gives the maximum norm of the approximate minors for
+the combined numerator at every radius, including both endpoints.
+The denominator is common. By Cauchy--Binet the combined rational
+function differs from $\det(AJ_jB)$ by less than $\delta$.
+The maximum of the original minor norms on the specified paths
+is at least $\delta$, so the approximation preserves it. This
+gives the same scalar lower bound for this one block everywhere.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-scaled-analytic-elimination}
+Use the relative presentation and the rank bound of
+Corollary~\ref{cor:asmp-scaled-relative-rank} with its hypotheses
+on the actual auxiliary slots, determinant tests and precision.
+Let $n$ be its number of relative variables and put $h=n-2q$.
+Use its $h$ bounded Smith valuations on the Gauss paths, in the
+integral scaled bases. The old data may come from a finite list
+of analytic marked local models; for each model the old maps are
+given on the interpolation domain and agree with the prescribed
+endpoint data for that model. The relative variables and the
+indexed rows have the same meanings in each presentation.
+Assume that the block-off-diagonal entries of the approximate
+based matrices, after right division by their permutation-type
+matrices at the original point, have the form
+\[
+                   s\lambda c+s^2 d(s)
+\]
+with bounded coefficients. Impose the actual original value,
+its specified crossed cocycle in the first jet, and the actual
+donor value, and set the two effective inertia parameters in
+each slot to zero at both endpoints. Use sufficiently accurate
+finite polynomial approximations of the true relations in these
+coordinates, with the following compatibility and precision.
+Use old parameters for which the physical equations are
+jointly analytic in $s$ and in the old and relative variables
+on the indicated domain and sufficiently small polydisks.
+For every crossed residual to be divided by $r$, require
+its constant coefficient in $s$ to vanish identically in
+these variables. At the central old and free parameters
+require the prescribed
+crossed first jets to satisfy every original relation to first
+order in its crossed part, including the actual local model
+and frame comparisons. Read the jets after right division by
+the corresponding original matrices. Require the central
+residuals of the genuine equations, in scaled coordinates,
+to have norm at most $2^{-2H-c-1}$ on the interpolation
+domain, with the fixed inverse and nonlinear bounds $2^H,2^c$
+specified below. In physical coordinates a sufficient precision
+for the crossed errors is a sum of terms in
+$2^N s\mathcal O\langle s\rangle$ and
+$2^M s^2\mathcal O\langle s\rangle$ with
+$N-T-e,M-e\ge 2H+c+1$ after fixed losses. Each old model
+is tested separately. Its diagonal derivative need not be
+the same as that of another model.
+
+After a finite unramified extension of the coefficient field,
+shrinking the old parameter disks and passing to a rational
+neighbourhood of both Gauss paths, the same constant row
+and column selections work in every model. The $h$ selected
+equations have a unique small analytic solution for the $h$
+selected variables over the remaining $2q$ relative variables,
+the old parameters and $s$. It contains the two prescribed
+solutions and preserves the specified physical off-diagonal
+first derivative at the original solution.
+\end{proposition}
+
+Dividing the crossed coordinates by their prescribed vanishing
+factors produces bounded Jacobian entries on the punctured
+parameter domain. Quantitative bounds for its minors give a right
+inverse on a common enlargement. Contraction in the remaining
+coordinates then solves the chosen equations while preserving the
+endpoint jets.
+
+\begin{proof}
+An original matrix $g_0$ may interchange the planes. For a lift
+write $g(s)=P_g(s)g_0$. For a product the second correction is
+transported by $\operatorname{Ad}(g_0)$, which preserves $D,X$
+since $g_0$ permutes the planes. After a fixed lattice
+commensurability adjustment this transport and its inverse are
+bounded. The multiplication on the scaled algebra is
+\[
+  (d,x)(d',x')=(dd'+r^2xx',\,dx'+xd'),\qquad
+               (d,x)\longmapsto d+rx .
+\]
+The adjoint preserves both summands. Thus products, word
+evaluations and bounded Cayley corrections use integral
+polynomials or convergent geometric series on a fixed small
+ball in these coordinates. At zero the pair $(d,x)$ retains
+the first crossed direction. The actual matrix there has
+diagonal correction $d$ only.
+
+On $\Omega$ the scaled off-diagonal coordinate of the displayed
+entry is exactly $\theta c+\eta d(s)$. An error in
+$2^M s^2\mathcal O\langle s\rangle$ therefore has norm at most
+$2^{e-M}$ after scaling. An error in
+$2^N s\mathcal O\langle s\rangle$ costs at most $T+e$ binary
+digits, since $|s+\lambda|^{-1}\leq 2^{T+e}$. These bounds also
+hold coefficientwise with bounded old parameters. A constant
+off-diagonal error must first be removed. For finite polynomial
+generator data with prescribed compatible jets this can be done
+over the coefficient ring by Hermite interpolation at $(s^2)$
+and $(s-1)$, which are comaximal. Correct the constant and
+linear errors with the prescribed jets and the discrepancy at one
+with a multiple of $s^2$. All coefficients of the corrections
+are bounded by those of the three errors. In particular an error
+of precision $N-T$ in $c$ has precision $N$ in the physical
+first jet. For group-valued matrices the original relative
+frame, pairing, and genuine group equations must also be
+retained. For example a sufficiently small symplectic-unit
+error $E=\nu^{-1}g^*g-1$ is removed by right multiplying by
+$(1+E)^{-1/2}$; its coefficients satisfy
+$|\binom{-1/2}{j}|\leq 2^{2j}$. This converges for
+$\|E\|<1/4$, preserves already exact endpoint data and costs at
+most two binary digits in the first-order bound. Apply this
+formula in the scaled algebra after conjugation by the fixed
+$g_0$. For a group word the crossed derivative of the
+normalized error is zero by the cocycle rule. To see the
+additional requirement for an old comparison, use bases in
+which the frame $F_v$ is one at zero. Write $\rho_s$ for
+the global matrices, $R_{v,s}$ for the old ones and
+$g=\rho_0(\sigma)=R_{v,0}(\sigma)$ at a based local element
+$\sigma$. Let $\lambda c(\sigma)$, $\lambda c_v(\sigma)$
+be the respective crossed derivatives after right division
+by $g$, and put $\lambda Y_v=F_v'(0)_X$. Then the crossed
+derivative of
+\[
+   (F_v\rho_s(\sigma)F_v^{-1}-R_{v,s}(\sigma))
+      R_{v,s}(\sigma)^{-1}
+\]
+is
+\[
+   \lambda\big(c(\sigma)+Y_v-\operatorname{Ad}(g)Y_v-c_v(\sigma)\big).
+\]
+The frame compatibility says exactly that this vanishes.
+Thus each physical crossed error vanishes to order at least
+two at zero, and division by $r$ leaves zero there.
+Endpoint values alone would allow $\lambda s(1-s)$, whose
+quotient by $r$ has value one at zero. At the donor $r(1)$
+is a unit.
+
+To check joint division, use a small closed disk about zero
+of radius less than $|\lambda|$. Expand a crossed residual
+there in $s$ with coefficients in the other variables. The
+constant coefficient is identically zero, so deleting that
+coefficient and shifting the remaining indices gives a
+convergent quotient by $s$. On this disk $s+\lambda$ is
+a unit. Away from zero on $\Omega$ the quotient by $r$
+is already analytic. The two expressions coincide on the
+overlap. If a parallel old parameter contributes $sD$, the
+scaled contribution is $D/(s+\lambda)$, with norm at most
+$2^{T+e}\|D\|$. One may shrink its disk for this fixed
+$T$. In contrast, a row $rx-z$ in an independent physical
+parameter $z$ would admit no solution at $s=0$ for $z\ne0$,
+however small its disk.
+
+The two scales agree with an ordinary fixed Lie lattice on any
+outer chart $|s|\ge 2^{-b}$ for fixed $b<T$. There
+$|r|=|s|^2\ge 2^{-2b}$, so conversion in either direction
+costs at most $2b$ digits independently of $T$. The scaled
+coordinates may in particular be kept across this overlap all
+the way to the donor. A change of old line model whose
+off-diagonal difference is $s^2d(s)$ has scaled difference
+$\eta d(s)$, bounded by $2^e\|d\|$ and equal to zero at the
+original point. An old free direction that is required to
+vanish physically to order two may be inserted as $sr y$,
+which has that property and is a unit change of its parameter
+at $s=1$. In this case the free old parameter is $y$ in
+the displacement, with no claim of independence of its
+physical value at zero. The old parameters are base variables, so the
+relative derivative is taken with them fixed. An assertion
+about the tangent at the central old parameter uses the
+prescribed jets there; other values of an old parameter need
+their own jets if the same assertion is required of them.
+
+For example a determinant table with four crossed columns and
+physical polynomial determinant $P$ is read at the zero-centred
+Gauss point as
+\[
+     \frac{\|P\|_\rho}
+          {\rho^4\max(\rho,|\lambda|)^4},\qquad \rho>0 .
+\]
+If one table has $[s^4]P=\lambda^4 d_1$ and a second one has
+$[s^8]P'=d_2$, the first gives the lower bound $|d_1|$ up
+to radius $|\lambda|$ and the second gives $|d_2|$ from that
+radius on. This uses the separate coefficients in the Gauss
+norm. At zero use the actual jet. The donor-centred path uses
+the donor constant term with $|r|=1$. The determinant tests
+and their conversion into the stated relative Smith bounds are
+the arithmetic input of Proposition~\ref{prop:asmp-scaled-uniform-dual}
+and Corollary~\ref{cor:asmp-scaled-relative-rank}.
+
+Here is the cost of passing from pointwise Smith bases to
+the fixed analytic lattices. The input and output changes
+and their inverses have norm at most $2^\ell$ for fixed
+$\ell$ by the scaled lattice bounds. Repeating the same
+bounds on a direct sum costs nothing in the maximum norm.
+For $h>0$ the first $h$ Smith input directions span a space
+on which the output norm is at least $2^{-C}$ times the
+input norm. Pulling this space back through the input change
+and applying the output change gives an $h$-dimensional
+space with lower bound $2^{-C-2\ell}$. In Smith coordinates
+for the new lattices this space contains a nonzero vector
+whose first $h-1$ input coordinates vanish, by dimension.
+Its output norm is at most the absolute value of the $h$th
+Smith factor times its norm. This proves the bound with a
+loss of $2\ell$ independent of $h$. Normalize the bounded
+Jacobian entries to have norm at most one, absorbing this
+and the fixed normalization in $C$. If $h=0$ take the empty block
+and skip the inversion. Otherwise write $M_i$ for the maximum
+norm of the $i$-rowed minors, with $M_0=1$. At each Gauss
+point the determinantal-ideal formula gives
+\[
+                M_h\ge2^{-hC},\qquad M_{h-1}\le 2^C M_h .
+\]
+Indeed at a rational radius include the nonzero minors of both
+sizes in the finite simultaneous norm selection of
+Corollary~\ref{cor:asmp-scaled-relative-rank}. At the selected
+point the quotient of the two determinantal divisors is the
+last of the first $h$ Smith factors. Continuity gives the same
+inequalities at all radii. Apply
+Lemma~\ref{lem:asmp-scaled-gauss-minor} to all models at their
+central old and free variables. Keep the finite unramified
+extension furnished there for the whole list. The extension
+can matter even for constant matrices. Over $\mathbf F_2$ the
+three nonzero rows of length two each have rank one, but every
+column is killed by at least one row. Over $\mathbf F_4$ the
+column $(1,\alpha)^t$ with $\alpha\notin\mathbf F_2$ works
+for all three. In the chosen common rows and
+columns the block $J$ has $|\det J|=M_h$ on both paths. The
+integral row and column operations make each cofactor a linear
+combination of the previous $(h-1)$-minors with integral
+coefficients. Thus its norm is at most $2^C|\det J|$ there.
+
+Set $H=C+2$, rounding upward. For each model impose the
+rational inequalities
+\[
+ |\det J|\ge 2^{-hC-1},\qquad
+ |\operatorname{cof}_{ij}J|\le 2^H|\det J|\quad(1\le i,j\le h).
+\]
+They have strict margins on the paths. Only the precision for
+describing this domain and its punctures may depend on $h$;
+the bound for the inverse used in the contraction is $2^H$,
+independent of the number of rows, the ground and the number
+of slots. All minors here are functions of the actual lifted
+analytic equations. Their approximation to a higher precision
+to describe a domain does not require a more accurate initial
+Galois interpolation. When punctures strictly separated from the endpoints are
+needed, start on the $e=1$ domain before making these estimates.
+The raw power series in $s$ used in an old map and its allowed
+divisions by $s+\lambda$ extend there by the same formulas, at the
+fixed one-digit cost above. Any further restriction needed for a
+particular old map is to be made where that map is analytic.
+The remaining excisions can be made using the rational polynomial
+approximants in the lemma with error strictly less than $2^{-hC-H-3}$ for
+the determinant and all cofactors; on the determinant domain
+the comparison thresholds are then unchanged by approximation.
+After splitting those polynomials the absolute-value inequalities on
+a disk are constant along its residue branches away from their finitely
+many roots and poles, as follows by factoring into linear terms.
+The excluded branches cannot attach immediately to the two paths:
+each path norm is strictly above cutoff and the norm is continuous
+on the segment approaching it. Thus one may retain a segment in each
+such branch, with the new puncture radius strictly smaller than its
+distance to the corresponding endpoint. Its connected component containing the common
+Gauss point contains the whole two paths and both endpoints.
+It is a smooth affinoid curve, being an affinoid domain of
+the disk followed by passage to an open-and-closed component.
+The local old polydisks here parametrize the free directions of the
+specified model. The fixed-point argument also works over a
+reduced affinoid old base with the same estimates in the
+supremum norm. For a nonreduced base the estimates must hold
+in a complete submultiplicative algebra norm, since point
+values do not detect nilpotents. In either case the graph
+retains the relations of the base. On the path domain the
+$h$ by $h$ central Jacobian $J$ has
+$\|J^{-1}\|\leq 2^H$ by cofactors. All estimates hold on the
+affinoid algebra with the supremum norm, also after shrinking
+the polydisks of old and free variables. The chosen free
+linear coordinates need not be the named inertia parameters;
+the latter are read in the actual matrices and their abstract
+Cayley parameters at both endpoints.
+
+Here are explicit margins for the analytic correction. On a fixed
+small normalized variable ball let $2^c$ bound the coefficients
+in the nonlinear Taylor estimate
+\[
+ \|Q(x)-Q(x')\|
+ \leq 2^c\max(\|x\|,\|x'\|)\|x-x'\|
+\]
+after subtracting constant and linear terms. Such a bound on a
+smaller ball follows by expanding the analytic word and old
+maps in their convergent series and subtracting each pair of
+monomials. Rescale the starting ball to radius one if necessary
+and include its fixed normalization in $H,c$. Shrink the old
+and free disks so that the change in the linear term relative
+to its central value has norm at most $2^{-H-1}$.
+Choose the precision to give a normalized constant error of
+norm at most $2^{-2H-c-1}$; the bounds above allow
+$N-T-e,M-e\geq 2H+c+1$ in addition to the indicated fixed
+word and frame losses. Shrink the base parameter disks so
+that their additional constant error satisfies this bound too.
+Use $J$ at the central parameter as a fixed inverse for the
+iteration
+\[
+                x\longmapsto x-J^{-1}\mathcal F(x),
+\]
+where $\mathcal F$ consists of the selected equations.
+It preserves the closed ball $\|x\|\leq 2^{-H-c-1}$ and
+has Lipschitz constant at most $1/2$ there. The contraction
+principle in the complete affinoid algebra gives its unique
+analytic fixed point, compatible with base change. At the
+two prescribed endpoints with all base parameters central the
+normalized residual is exactly zero, so uniqueness gives
+zero correction. At $s=0$ a physical crossed correction is
+$r$ times this analytic function. Consequently its first
+derivative at the original solution is zero, as asserted.
+
+For each supplied old model this constructs the graph for
+the selected equations. Passing from it to all arithmetic
+relations uses an actual support or other relation comparison.
+The common choice of minor lets one use the model selected
+by the donor with the same auxiliary slots. Equality of jets
+of two old maps alone gives no identity of their analytic
+germs.
+\end{proof}

@@ -1,0 +1,318 @@
+\section{Simultaneous finite readings on the geometric auxiliary field}
+\label{sec:asmp-prepared-pair}
+
+\input{sections/marked-donor-frames}
+
+\begin{lemma}\label{lem:asmp-real-path-extension}
+For $a=0$, in Propositions~\ref{prop:asmp-paired-path}
+and~\ref{prop:asmp-paired-radical}, the real endpoint frame need
+not reduce to the identity. It suffices to give at each real place
+a polynomial path in the binary symplectic centralizer of the
+common conjugation from the identity to the reduction of that
+frame. The global binary representation and the binary frames at
+the designated finite comparisons can still be taken constant.
+\end{lemma}
+
+Over $\mathbf F_2[u]$ the prescribed real frames already commute with
+complex conjugation. At each lifting step the alternating error
+admits a triangular correction, and a linear polynomial adjusts the
+two endpoints independently. The remaining obstruction vanishes at
+both endpoints, so its correction preserves the prescribed paths and
+the finite comparison conditions.
+
+\begin{proof}
+Start with the common binary representation, the prescribed
+polynomial real frames and identity frames at the other places.
+The image of the representation is still the same finite group
+$H$. The real conjugation equality holds over $\mathbf F_2[u]$
+itself, not merely at the endpoints. At a step from $n$ to $n+1$
+the equation for lifting a symplectic frame with current matrix
+$D$ can be written, after multiplying by $D^{-1}$ on the
+appropriate side, as
+\[
+       X^t\mathcal J+\mathcal J X=B
+\]
+for an alternating error $B$ over $\mathbf F_2[u]$; $\mathcal J$
+is the unimodular pairing matrix. Choosing the strict upper triangle
+of $\mathcal J X$ and setting its other entries to zero solves it.
+Correct the two endpoint values independently by a Lie element
+$(1-u)X_0+uX_1$ in the kernel layer. With the provisional global
+lift $A$ the local error is
+\[
+ 2^{-n}\bigl(A(\sigma)(D^{-1}r_0(\sigma)D)^{-1}-1\bigr)
+       \bmod 2 .
+\]
+It is in $u(u-1)\mathfrak l[u]$ exactly because both endpoint
+equalities have been imposed. The global two-cocycle and the
+local primitives take values in a finite $H$-module by taking
+the span of their $H$-orbits; even at the real places this uses
+only finitely many polynomials. Multiplying the equality for
+two local elements shows that the coboundary of this primitive
+is the restricted global two-cocycle. Transport to another
+embedding uses $r_0(g)D A(g)^{-1}$, so its binary path is the
+conjugate by the common residual $r_0(g)$. It centralizes the
+transported involution. In the transport computation of
+Lemma~\ref{lem:asmp-paired-obstruction} the two occurrences of
+$D$ in the local homomorphism cancel; the correction to the
+primitive is the same difference
+$g^{-1}(C(g\sigma g^{-1},g)-C(g,\sigma))$ as for a constant
+frame. Thus the hypotheses of that lemma hold for the actual
+finite obstruction module. Its correcting cochain and frame
+changes lie in the endpoint ideal and in the new binary kernel;
+they preserve all earlier binary paths. The subsequent ramification
+removal in Proposition~\ref{prop:asmp-paired-path} concerns
+only odd finite places, so is unchanged. In
+Proposition~\ref{prop:asmp-paired-radical} all comparison primes
+and the cancelling dyadic place are finite. Their frame equations
+were unchanged, proving its conclusion with the stated real
+frames. The first frame for global normalization can be taken
+at a finite place.
+\end{proof}
+
+\begin{lemma}\label{lem:asmp-uniform-open-before-donor}
+Suppose $\operatorname{End}_{\overline{\mathbf Q}}A=\mathbf Z$.
+There is a depth $b$ depending only on the original polarized
+two-adic lattice and its action, such that for each of the
+auxiliary surfaces of Theorems~\ref{thm:rm-even-geometric-donor}
+and~\ref{thm:odd-geometric-donor} the joint two-adic image over
+its construction field contains
+$\Gamma_b^1\times\Gamma_b^1$, with the notation of
+Corollary~\ref{cor:asmp-paired-depth}. In particular this depth
+can be fixed before the choice of local precision.
+\end{lemma}
+
+For a surface with only scalar geometric endomorphisms the dyadic
+image has full symplectic derived monodromy. Conjugates of a
+nonzero logarithm in a small congruence subgroup span its Lie
+algebra. Products of their exponentials give a compact open
+subgroup whose depth can be fixed before any auxiliary surface is
+chosen.
+
+\begin{proof}
+By Matthew Bisatt and Davide Lombardo, \emph{Explicit open image theorems for abelian
+varieties with trivial endomorphism ring},
+\href{https://arxiv.org/abs/1508.01293v3}{Theorem~1.4},
+the connected two-adic algebraic monodromy is the full
+symplectic similitude group. Indeed the field is a number field,
+the geometric endomorphisms are exactly the integers, and the
+two exceptional dimension lists there have minima four and ten.
+The Mumford--Tate assertion and its comparison for every
+coefficient prime give the claim at two; the eventual integral
+surjectivity for large primes alone would not suffice.
+The rational form is symplectic for the given polarization since
+that pairing is preserved up to multiplier and the two groups
+have equal dimension.
+
+Here is a direct passage to a compact open in the norm-one group.
+The commutators of the compact image generate a subgroup with
+Zariski closure $\operatorname{Sp}_4$, since the multiplier is
+abelian and commutators of a dense subgroup are dense in the set
+of commutators of the algebraic group. The latter generate its
+derived group. The topological closure $C$ of that subgroup
+contains a nonidentity element arbitrarily close to the identity,
+since it is infinite and compact. The logarithm of such an element
+is nonzero and symplectic, as $\log(g^*)=\log(g^{-1})=-\log g$.
+The rational span of the conjugates of this logarithm under $C$
+is stable under the algebraic symplectic group by density.
+It equals the symplectic Lie algebra: after extension to a splitting
+field a stable subspace is an ideal. For an explicit check, write
+the algebra in blocks $(A,B;C',-A^t)$ with $B,C'$ symmetric.
+The diagonal torus splits it into its diagonal space and eight
+one-dimensional root spaces. A nonzero diagonal element brackets
+nontrivially with some root space. The signed permutations of the
+two weight coordinates permute the roots of each length transitively.
+Bracketing the symmetric upper block $E_{11}$ with the $A$-block
+$E_{21}$ gives, up to sign, the symmetric off-diagonal upper block;
+bracketing that block with $E_{12}$ in the $A$-block gives
+$2E_{11}$ up to sign. Thus either root length yields both, and
+brackets with opposite root spaces give both diagonal directions.
+This proves the assertion in characteristic zero.
+
+Pick ten of the conjugate logarithms forming a basis. The product
+of their exponentials with independent $\mathbf Z_2$ coefficients
+lies in $C$ by continuous extension from integer powers. Its
+derivative at zero is invertible, giving a neighborhood of one by
+the local inverse function theorem. It contains a principal
+congruence subgroup in the given order since the order spans
+the rational matrix algebra. Enlarge its depth to fix the binary
+markings. Now use the two inclusions of the applicable geometric
+theorem. For each $x$ in this principal subgroup the pair $(x,x)$
+occurs. The pure second subgroup contains $(1,x^{-1})$ because
+$x$ fixes the required markings. Multiplication gives $(x,1)$;
+the two pure subgroups give the asserted product independently
+of the auxiliary surface.
+\end{proof}
+
+\begin{theorem}\label{thm:asmp-simultaneous-geometric-pair}
+Suppose $A/\mathbf Q$ is geometrically simple, with the polarization
+reduced to type $(1,2^am)$, $m$ odd and $a\in\{0,1\}$.
+Use the finite local fields of the applicable geometric auxiliary
+theorem; enlarge them at the outset to include any fixed local
+preparations. Write $\mathcal P$ for the radical extension in
+Proposition~\ref{prop:asmp-paired-radical}. Fix a finite list
+\[
+             X_i\in\rho(G_{\mathcal P})
+\]
+and an order precision $N\ge2$. There exist an actual auxiliary
+surface $B/T$ as in that geometric theorem and a totally real
+solvable Galois extension $F/\mathbf Q$ containing $T$, split
+relatively at all old places, with a representation
+\[
+ r_u:G_{F,S_F}\longrightarrow\mathcal G_a((\mathbf Z/2^N)[u])
+\]
+of the original multiplier. Its endpoints are the actual reductions
+of $A$ and $B$. Its ordered binary graded actions are constant, as
+is its full binary action if $a=0$. At all old places its framed
+local model is the one of $A$ at this precision. There are actual
+$h_i\in G_F\cap G_{\mathcal P}$ with
+\[
+             r_0(h_i)=r_1(h_i)=X_i\bmod 2^N\mathcal R_a .
+\]
+The following stronger choices are possible.
+\begin{enumerate}
+\item If the geometric endomorphism ring is $\mathbf Z$, fix any
+finite list of Lie digits $p_i$ in the binary fixed-multiplier
+Lie algebra. A depth $t\ge2$ can be chosen before $N$ and before
+choosing $B$ so that, for $N>t$, one may add to the list lifts
+$X_i$ satisfying
+\[
+          r_u(h_i)=1+2^t p_i\bmod 2^{t+1}\mathcal R_a[u]
+\]
+throughout the polynomial. The two full norm-one congruence
+subgroups of Lemma~\ref{lem:asmp-uniform-open-before-donor}
+are retained over $F$.
+\item If the geometric endomorphism algebra is real quadratic
+and its quadratic field of definition $D$ is ramified at an
+odd prime, the entire union of the two lists of
+Lemma~\ref{lem:asmp-rm-matrix-tables} may be prescribed
+before $N$, and $D\not\subset F$. The normal closure of the
+final ground is then also disjoint from $D$.
+\end{enumerate}
+In either case $B$ retains its full linear three-torsion image.
+All assertions concern a single field and a single interpolation
+at the chosen precision.
+\end{theorem}
+
+The Kummer extension leaves enough Galois words to prescribe the
+two endpoint matrices before the donor is chosen. The geometric
+specialization retains their finite readings and the full joint
+image through the prescribed old neighborhoods. Including the
+relevant torsion and radical fields in the avoidance condition
+preserves the distinction between the two endomorphism-field
+cases.
+
+\begin{proof}
+First fix the local fields independently of the finite quotient
+$\theta$ to be chosen. In the even case
+Theorem~\ref{thm:rm-even-geometric-donor} permits any prescribed
+normal local extensions carrying the chosen odd isotropic subgroups.
+In the odd case use the choices in the proof of
+Theorem~\ref{thm:odd-geometric-donor}. The enlargement of the old
+set there uses the integral basis for the twist by the two-torsion
+labels and the residue characteristics at most $30$ in the
+avoidance argument. Both depend only on the original data. The
+normal local fields can then contain the odd polarization kernel,
+the labels, fourth roots of unity and the specified preparations.
+The local line construction works to every precision over these
+fields. A later enlargement of $\theta$ changes the finite
+detection field from which the global field must be disjoint.
+The prescribed-completion assertion of Proposition~\ref{sp:exact}
+allows that avoidance field to be chosen after the completions.
+The additional witness primes in the specialization argument
+are outside the old set. Thus neither the detection quotient nor
+the precision forces new choices at the old places.
+
+Choose a dyadic embedding and write $\Gamma$ for the Galois
+group of $\mathcal P/\mathbf Q$. The group of the fixed dyadic
+completion intersected with the kernel of the original order
+representation modulo $2^N$ has open image in $\Gamma$ by
+Proposition~\ref{prop:asmp-paired-radical}. Choose an open normal
+subgroup $\Gamma'$ therein, taking the core after intersection
+if several embeddings have been specified. In the finite constant
+quotient $\theta$ in the geometric theorem include $\Gamma/\Gamma'$
+and, in the second case, the character of $D$. These choices depend
+on $A$ and the fixed local fields, not on $B$. In the first case
+the uniform depth of Lemma~\ref{lem:asmp-uniform-open-before-donor}
+depends only on $A$; the proof of
+Corollary~\ref{cor:asmp-paired-depth} applied to the principal
+subgroups supplies $t$ and exponentials of integral lifts of the
+$p_i$. In particular each such $X_i$ is in $\rho(G_{\mathcal P})$:
+the second closed derived subgroup of the original image already
+contains the relevant deep congruence subgroup and the radical
+extension is metabelian. In the real multiplication case the
+matrix-table lemma places both lists in this radical-kernel image
+without any open-image assertion about the original surface.
+
+Now prescribe the finite neighborhoods, including paired
+comparison at precision $N+a$ at every finite old place, and apply
+Theorem~\ref{thm:odd-geometric-donor} or
+Theorem~\ref{thm:rm-even-geometric-donor}. The order calculation
+at the beginning of this section gives exactly the required local
+frames at precision $N$. Their reductions agree with the chosen
+markings: in the odd case this means the entire two-torsion, in
+the even case the radical and the quotient in that order. At a
+real place in the even case choose the local polarized object in
+a contractible chart of the actual local model, retaining the
+markings; path lifting in the torsion covers gives paired integral
+frames. In the odd case use Lemma~\ref{lem:asmp-real-path-extension}
+with the paths of Theorem~\ref{thm:odd-geometric-donor}.
+
+For each $X_i$ choose an element $g_i\in G_{\mathcal P}$ realizing
+it on $A$. The full linear diagonal over $T$ contains
+$(\theta(g_i),X_i,X_i)$. Its finite radical coordinate is one.
+Thus the actual joint congruence condition of
+Proposition~\ref{prop:asmp-paired-radical} is satisfied over $T$.
+In particular the assertion does not follow merely from agreement
+on two graded residual planes. In the second case the same diagonal
+realizes an element moving $D$, by taking any absolute Galois
+element with that property. Hence $D\not\subset T$.
+
+In the interpolation use as auxiliary avoidance field the
+compositum over $T$ of the two two-power torsion towers, the
+three-torsion field of $B$, $\mathcal P$ and the field cut out by
+$\theta$. It is Galois over $T$ and unramified away from finitely
+many rational primes: the surfaces are good outside the fixed
+old set, which includes two and three, and the remaining fields
+are finite or ramify only at two and infinity. The binary joint
+quotient is included. Since $T/\mathbf Q$ is Galois, take the
+Galois choice in Proposition~\ref{prop:asmp-paired-path} and
+its construction with the additional based primes in
+Proposition~\ref{prop:asmp-paired-radical}. Keep every prime
+above the selected rational primes relatively split. This
+preserves the dyadic completion used to define $\Gamma'$.
+The latter proposition now supplies the elements $h_i$, and
+the first-digit conclusion for the exponential list. It does
+not assert that a general matrix from the second list is constant
+in the interior. Disjointness from the auxiliary field preserves
+the entire two-adic joint image and the three-torsion image.
+In the second case it also ensures $F\cap TD=T$, hence
+$D\not\subset F$. This last statement concerns a Galois field,
+so there is no additional passage to a possibly larger normal
+closure.
+
+If a further nonnormal preparation is needed in the second case,
+a useful independent safeguard is to choose a rational prime
+splitting completely in $F$ and inert in $D$, outside any finite
+excluded set. Such primes exist by
+\cite[Chapter~VII, Theorem~13.4]{Neukirch} applied to $FD$ with
+the element trivial on $F$ and nontrivial on $D$. Requiring
+\emph{every} prime above it to split completely at each later
+step keeps that rational prime split completely in the normal
+closure: every conjugate field has all its completions there
+equal to $\mathbf Q_p$, as does their compositum. In particular
+the normal closure cannot contain $D$. This safeguard by itself
+does not preserve the two-adic tests; those require the additional
+comparison-place and dyadic hypotheses of
+Proposition~\ref{prop:asmp-paired-radical}.
+\end{proof}
+
+At a finite place outside the old set, all characteristic
+polynomials of words in the binary representation are constant:
+for $a=1$ the ordinary matrix is lower block triangular with
+the two fixed diagonal blocks, including for products of any
+length. More generally for any sum of group words with fixed
+binary scalar coefficients the determinant is the product of the
+two diagonal determinants. This proves equality of the residual
+determinant laws after every binary scalar extension, even when
+the lower block changes. It does not identify the two ungraded
+residual representations.

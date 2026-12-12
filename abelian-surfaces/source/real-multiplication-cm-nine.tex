@@ -1,0 +1,1452 @@
+\section{A nine-element residual field over an imaginary quadratic field}
+\label{sec:rm-cm-nine}
+
+This section uses covariant Tate modules for the moduli construction
+and their duals for automorphy lifting. Put
+$M_0=\mathbf Q(\sqrt5)$ and $\mathcal O_0=\mathbf Z[(1+\sqrt5)/2]$.
+The prime $3$ is inert in $M_0$, so that
+$\mathcal O_0/3=\mathbf F_9$, whereas the unique prime above $5$
+has residue field $\mathbf F_5$. A Hilbert--Blumenthal abelian surface
+in this section is principally polarized and has an
+$\mathcal O_0$-action fixed by the Rosati involution. Its Lie algebra
+has rank one over $\mathcal O_0$ after scalar extension. These
+conditions concern the auxiliary surface; no principal polarization
+is imposed on the surface whose modularity is to be proved.
+
+\subsection{Integral modular forms and the three local types}
+
+Let $\sigma_j$ denote the elementary symmetric polynomial of degree
+$j$ in six variables. The surface and its ambient quadric are
+\[
+ S:\ \sigma_1=\sigma_2=\sigma_4=0\subset\mathbf P^5,\qquad
+ Q:\ \sigma_1=\sigma_2=0.
+\]
+Ellenberg, \emph{Serre's conjecture over $\mathbf F_9$},
+Annals of Mathematics 161 (2005), Proposition~2.2 and the descent calculation on pp.~1119--1120, identify the appropriate twists of $S$ birationally
+with the geometrically connected fine moduli space of such surfaces
+with a specified determinant-one isomorphism on $3$-torsion.
+Proposition~2.1 of that paper supplies the fine moduli space.
+Every point used below will belong to the common open set of this
+birational identification.
+
+The level-one forms of weights $2,6,10$ used here have the following
+normalization, which is equation~(2.1.1) of that paper:
+\begin{equation}\label{eq:rm-nine-forms}
+ \phi_2=-3\frac{\sigma_3^2-4\sigma_6}{\sigma_5},
+ \qquad \chi_6=\sigma_3,\qquad \chi_{10}=-\frac{\sigma_5}{3}.
+\end{equation}
+The six homogeneous coordinates have weight two. Consequently,
+if they are all multiplied by $u$, the three expressions on the
+right are multiplied by $u,u^3,u^5$, respectively. The forms
+$\chi_6,\chi_{10}$ are cusp forms.
+
+\begin{lemma}\label{lem:rm-nine-integral-forms}
+Let $E/\mathbf Q_3$ be finite. After a finite extension, a
+Hilbert--Blumenthal abelian surface $B/E$ has a semistable model
+and an integral generator of its Hodge line. In that generator
+the three forms in \eqref{eq:rm-nine-forms} are integral and do
+not vanish simultaneously in the residue field. The following
+tests hold.
+\begin{enumerate}
+\item If $\phi_2$ and $\chi_{10}$ are units, then $B$ has good
+ordinary reduction.
+\item If $\chi_{10}$ is a unit and $\phi_2$ has positive valuation,
+then $B$ has good nonordinary reduction. Its $3$-rank is zero.
+\item If $\phi_2$ is a unit and both $\chi_6$ and $\chi_{10}$ have
+positive valuation, then $B$ has totally toric reduction.
+\end{enumerate}
+Here the assertions are made over the finite extension where the
+model is semistable. They therefore give potential reduction types
+over the original field.
+\end{lemma}
+
+Extending the integral modular forms to a toroidal
+compactification makes their values sensitive to the reduction
+type. The vanishing behaviour on the boundary then distinguishes
+good reduction from the possible torus ranks.
+
+\begin{proof}
+Work with full auxiliary level seven, after extending $E$ to
+define the level and the Weil pairing. Use
+\href{https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision-dense.pdf}
+{Lan, \emph{Arithmetic compactifications of PEL-type Shimura
+varieties}, revision of 14 March 2021}, with residue characteristic
+three. The lattice $\mathcal O_0\oplus\mathfrak d_0^{-1}$,
+where $\mathfrak d_0$ is the different, has the perfect alternating
+pairing $\operatorname{Tr}_{M_0/\mathbf Q}(xy'-x'y)$ by the
+definition of the inverse different. The order is maximal, so
+Condition~1.4.3.10 holds. The discriminant is five, the polarization
+is principal, and the Lie condition gives one Hodge direction at
+each real embedding. The datum is therefore unramified and the lattice self-dual
+at three. The level is neat by Remark~1.4.1.9, since $7\ge3$
+and $3\nmid7$.
+
+Choose smooth cone data by Proposition~6.3.3.5 there.
+Theorem~6.4.1.1(1)--(3) gives a proper smooth toroidal
+compactification with the extending semiabelian family and a
+relative normal crossings boundary. Properness extends the
+point over the valuation ring, so pulling back the family
+gives a semistable model. Its Hodge determinant is free of
+rank one over that ring. By Theorem~7.2.4.1(1)--(5) the minimal
+compactification $X$ is projective and flat, with an ample
+line bundle $L$ pulling back to this Hodge determinant on the
+toroidal compactification. Here $N_0=1$ by neatness. The inverse
+image of the minimal boundary is precisely the toroidal boundary
+on underlying sets. For the ideal $\mathcal I$ of the reduced
+minimal boundary take a sufficiently large even $n$ for which
+both $L^n$ and $\mathcal I L^n$ are generated by global sections,
+by \href{https://stacks.math.columbia.edu/tag/01Q3}
+{Stacks, Tag 01Q3, (1) implies (7)}. Indeed the base is affine
+Noetherian, $X$ is quasi-compact and both sheaves to be twisted
+are coherent. Consequently there is an integral section nonzero
+at the given special point, and if the point is interior one can
+choose such a section vanishing at every cusp.
+
+Here the expansions at the cusps are ordinary Hilbert Fourier
+expansions. In fact the toric character space of a nontrivial
+degeneration is a nonzero $M_0$-space over $\mathbf Q$, hence
+has dimension two since the surface has dimension two. There
+is no residual abelian part. Lan, Proposition~7.1.2.13,
+identifies boundary values with constant terms. In particular
+an integral cusp form vanishes there. Proposition~7.1.2.14(1),(2)
+detects equality and integrality of forms regular at the cusps
+from the expansions. Apply it with the coefficient field and
+its integer ring and take all cusp labels. Every component meets
+a cusp: on the complex fibre each component is a quotient of the
+product of the two upper half-planes with its rational cusp at
+infinity, and flatness and smoothness of the toroidal model rule
+out extra vertical components. The boundary charts for a change
+of prime-to-three level replace the exponent lattice by an
+overlattice and allow roots of unity in the monomials. In
+particular a level-one series at a lifted cusp is the same
+series in the enlarged exponent lattice, up to units. Indeed the
+translation subgroup there is restricted to its level subgroup,
+so a character restricts with the same exponent, and changing
+the lift of the origin translates by a torsion point. The
+differential frame on the torus is unchanged by forgetting
+the level.
+
+For clarity, the symmetric even-weight ring calculation holds
+over the ring $R$ of integers of the enlarged local field.
+Use an abstract embedding of the field into $\mathbf C$ for this
+calculation. The field $M_0$ has narrow class number one: in the
+basis $1,(1+\sqrt5)/2$ rounding both coefficients leaves norm
+of absolute value at most $3/4$ by the formula $a^2+ab-b^2$,
+and the second basis vector has norm $-1$. Thus the inverse
+different has a totally positive generator, and a choice of such
+a generator identifies the integral determinant-one group with
+$\mathrm{SL}_2(\mathcal O_0)$. It is transitive on cusps by
+completing a primitive pair to a determinant-one matrix.
+Use Nagaoka, \emph{On the ring of Hilbert modular forms over
+$\mathbf Z$}, Theorems~5.1--5.2, Lemma~5.4 and (5.12).
+The normalized forms in \eqref{eq:rm-nine-forms} are
+$G_2,J_6,J_{10}$, respectively, by the Fourier calculation
+in Ellenberg, pp.~1139--1141. Their coefficients are integral,
+so the expansion criterion just checked gives integral
+sections at level seven.
+
+To see generation over $R$, restrict a symmetric form $f$ of
+even weight $k$ with coefficients in $R$ to the diagonal. This
+sums finitely many Fourier coefficients at each trace and gives
+an elliptic form of level one and weight $2k$. The restrictions
+of $G_2,J_6,J_{10}$ are $E_4,2\Delta,0$. For
+$j=0,\ldots,\lfloor k/6\rfloor$ subtract from $f$ its current
+diagonal coefficient at $q^j$ times
+\[
+                 G_2^{k/2-3j}(J_6/2)^j .
+\]
+This is integral since two is a unit, and its diagonal leading
+term before multiplication by the coefficient is $q^j$.
+The remaining restriction vanishes by the valence formula
+for a nonzero holomorphic form on $\mathrm{SL}_2(\mathbf Z)$,
+whose order at infinity is at most $2k/12$
+(\href{https://www.williamstein.org/msri06/stein/main.pdf}
+{Stein, \emph{Explicitly Computing Modular Forms}, Theorem~2.10}).
+Nagaoka's Lemma~5.4 applies to this subring of $\mathbf C$ and
+divides the remainder by $J_{10}$ in the same ring of forms,
+lowering the weight by ten. Induction proves generation, since
+the negative weight spaces are zero. Indeed, pull a negative
+weight form to the complex toroidal compactification. Its
+holomorphic expansions extend it over the boundary. If it were
+nonzero at some interior point, take a high power and multiply
+by a section of the opposite weight nonzero there and zero at
+a second interior point of the same component. Such a section
+exists since a sufficiently divisible positive power of the
+ample bundle on $X$ gives a projective embedding. The product
+would be a nonconstant holomorphic function on a compact
+connected complex manifold, contrary to the maximum principle.
+
+Now take the orbit polynomial of an integral section of $L^n$
+under all changes of level structure and the involution of $M_0$.
+Use the full union of pairing components. Over a fixed underlying
+object the bases compatible with the polarization up to a
+multiplier form one orbit: the change from one basis to another
+is the required linear similitude. Conjugating the order and
+the two entries of the trace lattice preserves the trace
+pairing and exchanges the embeddings. Thus each nonleading
+coefficient of the orbit polynomial is symmetric of level one
+and positive even weight. To check integrality one may first
+form the product on the generic fibre. All translates have
+integral expansions at all cusps, since the action permutes
+the cusps with their integral frames up to units. The
+level-one coefficients therefore have expansions over $R$
+by the preceding change of lattice. The polynomial identity
+persists on the integral model by flatness.
+
+If all three generators vanished at the special point, all
+nonleading coefficients would vanish there. The section
+itself would then vanish, contradicting generation of $L^n$.
+This proves the common-zero assertion, including the boundary.
+A unit value of $\chi_{10}$ excludes the boundary by the
+constant-term calculation, hence gives good reduction.
+The normalized $\phi_2$ reduces to the total Hasse
+invariant in characteristic three. Precisely, apply Goren,
+\emph{Hasse invariants for Hilbert modular varieties},
+Theorem~2.1(3), with $L=M_0$ and $p=3$. The prime is
+unramified, the degree is two, and
+$\zeta_{M_0}(-1)=1/30$ has the denominator required by
+the condition $C(L,p)$ in that theorem. Its normalized
+weight-two Eisenstein series is the $\phi_2$ in
+\eqref{eq:rm-nine-forms}. Equivalently its constant Fourier
+coefficient is one and all its other coefficients are
+divisible by three. The total Hasse invariant is nonzero
+exactly on the ordinary locus. This proves the first test and
+the nonordinariness in the second.
+
+For the additional assertion about $3$-rank, the \'etale
+$3$-torsion is a vector space over $\mathcal O_0/3=\mathbf F_9$.
+Its dimension over $\mathbf F_3$ is therefore even. The
+$3$-rank of an abelian surface is at most two; rank two is
+ordinary. The nonordinary case consequently has rank zero.
+
+For the third test, a nonboundary point has a level-seven cusp form
+not vanishing there by generation of $\mathcal I L^n$.
+Take its orbit polynomial as above. Every nonleading
+coefficient of the orbit polynomial is now a symmetric
+level-one cusp form. The cusp ideal in the symmetric
+even-weight ring is $(\chi_6,\chi_{10})$: this follows from
+the preceding ring description and the constant terms
+$1,0,0$ of the three generators. All those coefficients
+vanish at the point. The chosen cusp form would then vanish,
+a contradiction. The point is a boundary point.
+
+Finally the toric part of a semistable Hilbert--Blumenthal
+surface has an $M_0$-action on its rational character module.
+A nonzero such module has rational dimension at least two.
+The toric rank is at most two, and is positive at a boundary
+point. It is therefore two. The abelian quotient has
+dimension zero, which proves the last assertion.
+\end{proof}
+
+For a local field with a fixed valuation $v$, write $e=v(3)$.
+The following use of the homogeneous coordinates avoids any
+assumption about their integral Hodge normalization. Evaluate
+the three expressions in \eqref{eq:rm-nine-forms} on a
+nonzero coordinate vector $S$. If a generator of the integral
+Hodge line changes the weight-two frame by $u$, the valuations
+become
+\[
+ v(\phi_2(S))+v(u),\quad v(\chi_6(S))+3v(u),\quad
+ v(\chi_{10}(S))+5v(u).
+\]
+They are all nonnegative and at least one is zero, by the lemma.
+The rational functions
+$\chi_6/\phi_2^3$ and $\chi_{10}/\phi_2^5$ are independent
+of this choice.
+
+\begin{lemma}\label{lem:rm-nine-local-lines}
+Let $E/\mathbf Q_3$ be finite, and let a twist of the above
+moduli surface become trivial after a finite local extension.
+For each of the following choices there is, after a finite
+extension $E'/E$, a nonempty open subset of the $E'$-adic
+space of lines on its ambient quadric whose four intersections
+with the surface are distinct and correspond to surfaces of
+the chosen potential reduction type:
+\[
+ \text{good ordinary},\qquad
+ \text{good nonordinary},\qquad
+ \text{totally toric}.
+\]
+Every one of the four intersections has the chosen type.
+The line may also be required to avoid any prescribed proper
+closed subset of the surface. The four intersections and all
+required local markings can be made rational over a further
+finite extension.
+\end{lemma}
+
+Over a splitting field the local incidence conditions become
+polynomial conditions on a line. Their resultant separates the
+exceptional parameters, leaving open choices with the desired
+reduction types.
+
+\begin{proof}
+First extend $E$ to trivialize the twist and to contain a
+primitive cube root $\omega$. Fix any exceptional closed set
+$Z\subset S$ outside which the moduli interpretation is
+defined, and enlarge it by any prescribed proper closed
+subset and by $\sigma_5=0$. Only the intersection of the line
+with $S$ must avoid $Z$. Since $Z$ has dimension at most one,
+the set of lines on the smooth quadric meeting $Z$ has
+dimension at most two: through any point of the quadric the
+family of lines is one-dimensional. The full family of lines
+has dimension three. Avoiding $Z$ is therefore a nonempty
+Zariski open condition. Transversality is another nonempty
+Zariski open condition in characteristic zero. In the
+constructions below a line can be perturbed inside a local
+open set to satisfy both conditions. A proper algebraic
+subset has empty interior in a smooth local analytic chart,
+so this perturbation is possible over a finite extension.
+
+\paragraph{Good ordinary reduction.}
+Adjoin a root $\tau$ of $\tau^2-\tau-1=0$. Its reduction
+generates $\mathbf F_9$. The Fourier coordinates
+$(y_0,\ldots,y_5)$ give the following lines on $Q$:
+\begin{equation}\label{eq:rm-nine-fourier-line}
+ y_1=z,\quad y_2=1,\quad d=y_4=-bz-c,\quad y_5=-d,
+ \quad y_0=a+bd,\quad y_3=-az+cd.
+\end{equation}
+Indeed $y_4+y_5=0$ and
+$y_0y_1+y_2y_3=-d^2$, which are the two quadric
+relations in these coordinates. The six homogeneous
+coordinates $S_i=3s_i$ are
+\begin{equation}\label{eq:rm-nine-fourier-inverse}
+\begin{aligned}
+ S_0&=\omega^2y_0+\omega z+d,&
+ S_1&=\omega y_0+\omega^2z+d,& S_4&=y_0+z+d,\\
+ S_2&=\omega^2+\omega y_3-d,&
+ S_3&=\omega+\omega^2y_3-d,& S_5&=1+y_3-d.
+\end{aligned}
+\end{equation}
+Use $a=\tau$ and $b=c=3$. Put
+\[
+ P=y_0^3+z^3+d^3-3y_0zd,\qquad
+ R=1+y_3^3-d^3+3y_3d.
+\]
+The elementary symmetric polynomials of the first triple
+$(S_0,S_1,S_4)$ are $3d,3(d^2-y_0z),P$;
+those of the other triple are
+$-3d,3(d^2-y_3),R$. Multiplying their two cubic
+generating polynomials gives the exact identities
+\[
+\begin{split}
+ \sigma_3&=P+R+3(d^2-y_0z)(-3d)
+                         +(3d)3(d^2-y_3),\\
+ \sigma_4&=-3dP+9(d^2-y_0z)(d^2-y_3)+3dR,\\
+ \sigma_5&=3P(d^2-y_3)+3R(d^2-y_0z),\qquad
+ \sigma_6=PR.
+\end{split}
+\]
+Consequently $\sigma_4/9$ is integral. With bars denoting
+reduction modulo three, put
+\[
+ h=\tau+(\tau+1)z^3,\qquad
+ f=-(z+1)h-\tau^2z^2
+   =-(\tau+1)(z^4+z^3+z^2)-\tau(z+1).
+\]
+The identities just obtained, using $\tau^2=\tau+1$, give
+\begin{equation}\label{eq:rm-nine-ordinary-reductions}
+ \overline{\sigma_4/9}=f,\qquad
+ \overline{\sigma_5/3}=-\tau z h,\qquad
+ \overline{\sigma_3^2-4\sigma_6}=h^2 .
+\end{equation}
+The first and last coefficients of $f$ are nonzero.
+If $h=0$ at a root of $f$, then $z=0$, which contradicts
+$h(0)=\tau$. Thus $h$ is nonzero at every root.
+Moreover $f'=-h+\tau^2z$. A repeated root would give
+$h=\tau^2z$ and hence
+$z(2z+1)=0$. The choice $z=0$ is excluded, and the
+other choice is $z=1$. At $1$ the equality would read
+$2\tau+1=\tau+1$, which is false. Thus $f$ has four
+distinct nonzero geometric roots.
+
+After a finite unramified extension all four roots lift by
+Hensel's lemma. At every lift \eqref{eq:rm-nine-ordinary-reductions}
+gives
+\[
+ v(\sigma_5)=e,\qquad
+ v(\sigma_3^2-4\sigma_6)=0,\qquad v(\sigma_3)\geq0.
+\]
+In the coordinate frame $\phi_2$ and $\chi_{10}$ are units
+and $\chi_6$ is integral. The Hodge-frame scalar $u$ has
+$v(u)\geq0$ by integrality; if $v(u)>0$, all three forms
+would vanish. Hence $v(u)=0$. The first test in
+Lemma~\ref{lem:rm-nine-integral-forms} proves good ordinary
+reduction. The simple roots and the displayed unit conditions
+persist on a sufficiently small open neighborhood of this line.
+
+\paragraph{Good nonordinary reduction.}
+Adjoin $i$ with $i^2=-1$, and a lift $t$ of a root of
+$t^3-t-1=0$ in $\mathbf F_{27}$. Write
+\[
+\begin{split}
+ H&=1+t^2,\qquad x=(z,1,-z-1),\qquad X=Hx,\\
+ Y&=\bigl(Hz,\ t^2-1+2t(z+1),\
+                       2t-(t^2-1)(z+1)\bigr).
+\end{split}
+\]
+The six coordinates are $X_j+iY_j,X_j-iY_j$, for $1\leq j\leq3$.
+Their sum is zero. The identity
+$\sum_jY_j^2=\sum_jX_j^2$ implies that their second
+elementary symmetric polynomial is zero. They therefore
+parametrize a line on $Q$.
+
+Reduce modulo three and use $t^3=t+1$. Direct multiplication
+of the three quadratic factors
+$(T-X_j)^2+Y_j^2$ gives
+\begin{equation}\label{eq:rm-nine-nonordinary-polynomials}
+\begin{split}
+ U=\sigma_4={}&(t^2-t-1)z^4+(1-t)z^3+(t^2-1)z+t^2-t,\\
+ V=\sigma_5={}&(1-t^2)z^5+z^4-(t+1)z^3\\
+              &\hspace{22mm}+(t^2-1)z^2+(t^2+t+1)z .
+\end{split}
+\end{equation}
+The resultant, computed from these two polynomials, is
+\[
+ \operatorname{Res}_z(U,V)=-t^2-t,\qquad
+ N_{\mathbf F_{27}/\mathbf F_3}(-t^2-t)=2.
+\]
+Both equalities take place in
+$\mathbf F_3[t]/(t^3-t-1)$ and can also be verified by
+the determinant of the Sylvester matrix and the determinant
+of multiplication by $-t^2-t$ in the basis $1,t,t^2$.
+The leading coefficient $t^2-t-1$ of $U$ is nonzero.
+Thus the scheme cut out on the special line by $\sigma_4$
+has no point at infinity, and its entire support avoids
+$\sigma_5=0$. This assertion does not require its roots
+to be simple in characteristic three.
+
+Choose a general sufficiently close characteristic-zero
+line so that its four intersections are distinct and avoid
+$Z$. Finiteness of its intersection over the valuation ring,
+and the unit resultant above, ensure that all four points
+still have integral coordinates with $\sigma_5$ a unit.
+Adjoin their coordinates if necessary. In the coordinate
+frame of \eqref{eq:rm-nine-forms} the valuations satisfy
+\[
+ v(\chi_{10})=-e,\qquad v(\phi_2)\geq e,\qquad
+ v(\chi_6)\geq0.
+\]
+Integral Hodge normalization therefore has $v(u)\geq e/5$.
+If the inequality were strict, all three normalized forms
+would have positive valuation. Hence $v(u)=e/5$.
+The normalized $\chi_{10}$ is a unit, while the normalized
+$\phi_2$ has positive valuation. The second test of
+Lemma~\ref{lem:rm-nine-integral-forms} proves the assertion.
+The finite intersection and its unit resultant give an open
+condition on nearby lines, as required.
+
+\paragraph{Totally toric reduction.}
+Use \eqref{eq:rm-nine-fourier-line} and
+\eqref{eq:rm-nine-fourier-inverse} again. Let $\varpi$ be a
+uniformizer, choose positive integers $A,B$, and set
+$a=\varpi^A$, $b=c=\varpi^B$. Take $A$ arbitrarily large
+and then $B$ arbitrarily large compared with $A+e$,
+with $B-e$ even. From the exact formulas for the two
+triples one obtains
+\[
+ \frac{\sigma_4}{3}
+ =d(1+y_3^3-y_0^3-z^3)+d^4+3y_0zy_3
+ =\sum_{j=0}^4 P_jz^j.
+\]
+The leading terms of the five coefficients, in descending
+order, are
+\[
+ b,\quad b,\quad -3a^2,\quad -b,\quad -b.
+\]
+For completeness these leading terms follow by expanding
+$d=-b(z+1)$, $y_0=a-b^2(z+1)$ and
+$y_3=-az-b^2(z+1)$. The contribution of
+$-d z^3+d$ gives the four displayed coefficients of
+valuation $B$; the term $3y_0zy_3$ gives $-3a^2z^2$.
+The remaining terms either contain $a^3b$, or have at
+least two factors $b$ and a nonnegative power of $a$.
+Their valuations are strictly larger than the indicated
+ones once $B>e+2A$ is sufficiently large.
+It follows that
+\[
+ v(P_0)=v(P_1)=v(P_3)=v(P_4)=B,\qquad
+ v(P_2)=e+2A.
+\]
+The Newton polygon has two sides of length two and slopes
+$-h,h$, where $h=(B-e-2A)/2>0$. After rescaling by
+$z=\varpi^h w$, the first side has initial polynomial
+with only its constant and quadratic coefficients nonzero.
+They are units, and the characteristic is three; its two
+roots are nonzero and simple over a finite residue-field
+extension. For the other side put $u=1/z$ and divide
+$u^4\sum_{j=0}^4P_j u^{-j}$ at $u=\varpi^h w$ by
+$\varpi^B$. Its reduction is the sum of the unit
+$P_4/\varpi^B$ and the quadratic term with unit coefficient
+$P_2/\varpi^{e+2A}$, reduced modulo $\varpi$.
+This uses $2h=B-e-2A$ and $h\in\mathbf Z$.
+Its nonzero roots are simple since $2$ is a unit.
+Over the unramified extension containing the two residue
+splitting fields, Hensel lifting on the two charts gives
+four distinct roots.
+Two satisfy $v(z)=h$ and two satisfy $v(z)=-h$.
+
+As $A$ and then $h$ grow, the first two points approach
+the Fourier-coordinate point $y_2=1$, all other
+coordinates zero. After normalization by $y_1$, the
+other two approach $y_1=1$, all other coordinates zero.
+In the six coordinates their limits, up to permutation,
+are $(1,\omega,\omega^2,0,0,0)$. At either limit
+$\sigma_3=1$, $\sigma_5=\sigma_6=0$. Thus at all four
+nearby points $\sigma_3$ and
+$\sigma_3^2-4\sigma_6$ are units, and
+$v(\sigma_5)$ is arbitrarily large. The chosen
+perturbation avoiding $Z$ makes $\sigma_5\ne0$.
+Write $m=v(\sigma_5)-e>0$. In the coordinate frame
+the valuations of $\phi_2,\chi_6,\chi_{10}$ are
+$-m,0,m$. Integral Hodge normalization forces
+$v(u)\geq m$; a strict inequality would make all three
+forms vanish. Thus $v(u)=m$. The normalized
+$\phi_2$ is a unit and the other two forms have
+positive valuation. The third test of
+Lemma~\ref{lem:rm-nine-integral-forms} gives totally
+toric reduction. These strict inequalities and the
+four simple roots again persist in a local open set.
+
+The extensions used are finite: they split the original
+twist, adjoin the finitely many roots and markings,
+and supply the semistable models. Taking their normal
+closures preserves all three potential types and all
+the open conditions. This proves the last assertion.
+\end{proof}
+
+\subsection{A solvable global supply preserving both residual images}
+
+\begin{proposition}\label{prop:rm-nine-global-donor}
+Let $K$ be the imaginary quadratic endomorphism field of the original
+surface $A/\mathbb Q$, let $M$ be its real quadratic multiplication field,
+and suppose that $3$ is inert in $M$. Write $\bar\sigma$ for the reduction
+of the covariant $M_3$-linear Tate plane over $K$, and suppose that
+$\bar\sigma|_{G_{K(\zeta_3)}}$ is absolutely irreducible. Given any finite
+Galois $D/\mathbb Q$ containing $K(\bar\sigma,\zeta_3,\zeta_5)$, there
+exist a totally real solvable Galois extension $L/\mathbb Q$ disjoint
+from $D$ and a principally polarized Hilbert--Blumenthal surface $B/T$,
+where $T=KL$, with the following properties.
+\begin{enumerate}
+\item Its multiplication by $\mathcal O_{\mathbb Q(\sqrt5)}$ is defined
+      over $T$, and $B[3]\simeq\bar\sigma|_{G_T}$ as linear
+      $\mathbb F_9[G_T]$-modules. The image of $G_T$ on
+      $B[\sqrt5]$ contains $\mathrm{SL}_2(\mathbb F_5)$.
+\item At every $w\mid3$ of $T$, the covariant $3$-adic plane of $B$
+      has the same potential type as the plane of $A$, with the three
+      possibilities being good ordinary, good nonordinary, and totally toric. One may further
+      arrange that $B$ has good or split totally toric reduction there,
+      respectively.
+\item One has $T\cap D=K$, $T(\zeta_3)\cap D=K(\zeta_3)$ and
+      $\zeta_5\notin T$. In particular the images of $G_T$ and
+      $G_{T(\zeta_3)}$ under $\bar\sigma$ are the original images of
+      $G_K$ and $G_{K(\zeta_3)}$, respectively.
+\end{enumerate}
+\end{proposition}
+
+Semilinear descent controls the two conjugate residual
+representations. The local choices of lines are combined with a
+disjointness condition, so the global specialization has the
+required local models and preserves the indicated residual
+images.
+
+\begin{proof}
+The action of $G_{\mathbb Q}$ on $V_3(A)$ is semilinear over $M_3$,
+with its linear subgroup $G_K$. The sum of the translates of any full
+$\mathcal O_{M_3}$-lattice is stable, and it is a lattice because the open
+stabilizer of the initial lattice gives a finite orbit. Reduction gives a representation in
+$\mathrm{GL}_2(9)\rtimes\langle s\rangle$, where $s:x\mapsto x^3$.
+The restriction to $G_K$ realizes the specified linear residual
+representation since its semisimplification is already absolutely
+irreducible. Its determinant on $G_K$ is $\bar\epsilon_3$, with values
+$\pm1$, both squares in $\mathbb F_9$. Complex conjugation acts by
+$Cs$ with $CC^{(3)}=1$, so $\det C$ lies in the norm-one subgroup
+of order four and is a square. As $K$ is imaginary, $G_K$ and this
+conjugation generate $G_{\mathbb Q}$. Thus the projective representation
+lands in $\mathrm P\Sigma\mathrm L_2(9)=\mathrm{PSL}_2(9)\rtimes\langle s\rangle$.
+
+Its action on the particular six letters in Ellenberg is needed:
+\emph{Serre's conjecture over $\mathbb F_9$}, Propositions~2.1--2.2.
+The extension of Ellenberg's six-letter identification can be
+verified inside the automorphism group. The ten Sylow three-subgroups
+of $A_6$ identify its automorphisms with permutations normalizing
+$\mathrm{PSL}_2(9)$ on $\mathbf P^1(9)$. This action is faithful:
+an automorphism fixing all ten subgroups induces the same permutation
+on them for $g$ and its image, and the $A_6$ action is faithful.
+After multiplication by an element of $\mathrm{PGL}_2(9)$, a
+normalizing permutation fixes $\infty,0,1$. Normalization of the
+translation subgroup at infinity makes its restriction $b$ to
+$\mathbf F_9$ additive. Normalization of the pointwise stabilizer of
+$0,\infty$ gives $b(ax)=b(a)b(x)$ for every square $a$.
+Since an element $i$ with $i^2=-1$ is a square and generates
+$\mathbf F_9$ over $\mathbf F_3$, this implies $b(i)=\pm i$.
+Thus $b$ is the identity or cubing. Conversely the projective
+semilinear transformations normalize $\mathrm{PSL}_2(9)$; their
+centralizer is trivial, since it fixes the unique fixed point of each
+translation subgroup. Consequently
+$\operatorname{Aut}(A_6)=\mathrm P\Gamma\mathrm L_2(9)$ and
+$\operatorname{Out}(A_6)=C_2\times C_2$, with coordinates the
+determinant square class and the field automorphism.
+
+Conjugation by a transposition of the six letters has a fixed
+subgroup of order $24$ in $A_6$. An outer automorphism represented by
+a linear projective involution of nonsquare determinant instead has
+fixed subgroup of order $10$. Indeed its two eigenlines are defined
+over $\mathbf F_{81}$ and exchanged over $\mathbf F_9$. Its
+projective centralizer is the normalizer of the nonsplit torus
+$\mathbf F_{81}^{\times}/\mathbf F_9^{\times}$, of order $20$.
+The determinant square-class map on this torus is surjective,
+because the norm from $\mathbf F_{81}^{\times}$ onto
+$\mathbf F_9^{\times}$ is surjective and central scalars have
+square norm. Its intersection with $\mathrm{PSL}_2(9)$ has
+order $10$. A semilinear projective involution is represented by
+$Cs$ with $CC^{(3)}=aI$. The two equations obtained by cubing and
+conjugation give $a=a^3$, so $a\in\mathbf F_3^{\times}$.
+Taking determinants gives $\operatorname N(\det C)=a^2=1$;
+therefore $\det C$ is a square in $\mathbf F_9$.
+It follows that the automorphism of $A_6$ defined by a
+transposition lies in the field-automorphism coset of
+$\mathrm P\Sigma\mathrm L_2(9)$. Adjoining that automorphism to
+$A_6$ proves $\mathrm P\Sigma\mathrm L_2(9)\simeq S_6$ in
+Ellenberg's identification. The outer quotient is abelian,
+so this subgroup is normal in $\operatorname{Aut}(A_6)$;
+any change of the chosen $A_6$ identification extends to it.
+
+For the original complex conjugation the equality $CC^{(3)}=I$
+gives a basis in which it is $s$. Explicitly write $T=Cs$ and
+choose $i^3=-i$. For every vector $v$, both $v+T(v)$ and
+$(v-T(v))/i$ are fixed by $T$, and
+$v=((v+T(v))+i(v-T(v))/i)/2$. Thus its fixed space has dimension
+two over $\mathbf F_3$ and a basis of that space is a basis over
+$\mathbf F_9$. The centralizer of $s$ inside $\mathrm{PGL}_2(9)$ is
+$\mathrm{PGL}_2(3)$: if $D^{(3)}=uD$, then $u^4=1$ and a
+scalar $a$ with $a^2=u^{-1}$ makes $aD$ fixed by cubing.
+Every element of this centralizer has square determinant in
+$\mathbf F_9$. Hence conjugating $s$ by a nonsquare-determinant
+matrix gives another odd involution class in
+$\mathrm P\Sigma\mathrm L_2(9)$. The only odd involution types in
+$S_6$ are one transposition and three disjoint transpositions.
+One of these two basis choices therefore gives three disjoint
+transpositions in the prescribed six-letter action.
+
+Fix this basis and choose the determinant identification
+$\bigwedge^2\bar\sigma\simeq\mu_3\otimes_{\mathbf F_3}\mathbf F_9$
+accordingly. This choice is available for a marking of the donor
+with any original polarization on $A$.
+
+Twist $S:\ e_1=e_2=e_4=0$ in six projective coordinates by this
+permutation representation over $\mathbb Q$, where $e_j$ denotes the
+$j$th elementary symmetric function. Write $Q$ for the smooth quadric
+threefold $e_1=e_2=0$ in the same twist. Over $K$, Ellenberg's
+Propositions~2.1--2.2 and the descent calculation on pp.~1118--1120
+identify a dense open of $S_K$ with an open of the fine moduli space
+of principally polarized $\mathcal O_{\mathbb Q(\sqrt5)}$-surfaces
+with a determinant-one \emph{linear} isomorphism $B[3]\simeq\bar\sigma$.
+Indeed on $G_K$ the action on the six coordinate lines is the
+projectivization of $\bar\sigma$ in the chosen $A_6$, and their single
+linear relation makes any remaining common scalar a Hilbert 90
+coboundary. The fine moduli description follows by descent from full
+symplectic level three, which has trivial stabilizers. This
+moduli space has its universal family over $K$.
+
+At the real place write the three conjugate coordinate pairs as
+$x_j\pm i y_j$. Take $x=(a,b,-a-b)^t$ and
+\[
+ 3y=\begin{pmatrix}-1&2&-2\\2&-1&-2\\-2&-2&-1\end{pmatrix}x.
+\]
+The matrix times its transpose is $9I$, so $e_1=e_2=0$. The value of
+$e_4$ is $-4/27$ times
+\[
+ 13a^4-2a^3b-57a^2b^2-2ab^3+13b^4.
+\]
+At $b=1$ its values at the successive integers from $-2$ through $3$
+are $13$, $-27$, $13$, $-35$, $-27$, and $493$. Its four simple real roots persist on
+a nonempty real open set of lines.
+
+The geometric group of the general four-point section can be computed explicitly.
+Over $k=\mathbb Q(i)$ use the untwisted quadric, set $h=1+t^2$, and
+use the six coordinates $X_j\pm iY_j$ with
+\[
+ X=h(z,1,-z-1),\qquad
+ Y=(hz,t^2-1+2t(z+1),2t-(t^2-1)(z+1)).
+\]
+Their first two symmetric forms vanish. Newton's identities give
+$e_4=-4P$, where $8P=\sum_j(X_j^4-6X_j^2Y_j^2+Y_j^4)$. At $t=2$,
+\[
+ P=-361z^4+298z^3+801z^2+22z-481.
+\]
+Its monic reduction at $89$ is $g=z^4-24z^3-40z+25$.
+The remainder of $z^{89^2}-z$ modulo $g$ is
+$-23z^3-19z^2+11z-11$, with resultant $3$ against $g$, so $g$ has
+no factor of degree one or two. At $13$ the monic reduction is $zj$,
+$j=z^3+4z^2-6z+3$. The remainder of $z^{13}-z$ modulo $j$ is
+$-4z^2-z-3$, with resultant $-2$ against $j$. Both primes split in
+$k$, and Frobenius gives a four-cycle and a three-cycle. Their group
+has order divisible by twelve and is not contained in $A_4$, the only
+index-two subgroup of $S_4$. Hence the specialized splitting group,
+and therefore the arithmetic group over $k(t)$, is $S_4$.
+Direct expansion gives
+\begin{align*}
+ \operatorname{disc}_z(P)={}&432t^2(t-1)^2(t+1)^2(t^2+1)^{14}\\
+ &{}\cdot(4t^{12}+11t^{10}-132t^8-22t^6-132t^4+11t^2+4).
+\end{align*}
+At $t=5\bmod269$ this discriminant, its derivative, and the leading
+coefficient of $P$ have residues $0,262,40$. Hensel's lemma gives an
+algebraic simple zero of the discriminant in characteristic zero at
+which the leading coefficient is nonzero. Over the completed local
+ring of the geometric parameter line there, the quartic order has
+discriminant exponent one. The index of the order in its normalization
+contributes twice its valuation, so that index has valuation zero.
+The residue field is algebraically closed of characteristic zero, and
+the tame discriminant formula gives exactly one ramification index two
+and two unramified sheets. Inertia is a transposition. The geometric
+group is normal in the arithmetic $S_4$ and contains this transposition,
+so equals $S_4$. The group of this geometric subfamily is contained in
+the group on the full parameter space of lines, by pullback of the ordered
+four-root cover on the transverse open. That cover thus has geometric
+group $S_4$, for every twist of $Q,S$ as well.
+
+The scheme of lines on $Q$ is a form of $\mathbb P^3$. Over the algebraic
+closure identify the quadric with the Pl\"ucker model of the Lagrangian
+two-planes in a symplectic four-space $V$. A line consists of the planes
+between $u$ and $u^\perp$ for a unique line $u\subset V$, giving
+$\mathbb P(V)$ as parameter scheme. The Brauer class of the resulting
+Severi--Brauer threefold splits over $\mathbb R$ by the real line above.
+It has finitely many nonsplit finite places and local denominators
+dividing four. At those places an unramified extension of degree four
+kills the local invariant. At three choose a finite Galois local
+extension trivializing the entire semilinear level, containing the
+completions of $K$ and the fields needed for the local lines of
+Lemma~\ref{lem:rm-nine-local-lines}, taking a compositum if conditions
+overlap. The type to be imposed is the same over conjugate places of
+$K$ above three because conjugation on $A$ identifies their planes up to the
+automorphism of $M_3$, which preserves potential crystallinity and
+ordinarity. The local lines also impose the donor condition for every
+embedding of $K$ in the specified local field. Changing the embedding
+acts on the six twisted coordinates by permutation and a common
+projective scalar. The elementary symmetric forms are permutation
+invariant, and a common scaling of the coordinates scales every
+weight-$k$ form in the formulas of the local lemma by the same
+factor to the power $k/2$. The valuation tests after choosing an
+integral Hodge generator are therefore unchanged. Apply Barnet-Lamb,
+Gee, Geraghty and Taylor,
+\emph{Potential automorphy and change of weight}, Appendix~A,
+Lemma~A.2.1 (p.~600), with ground field $\mathbb Q$, avoidance field
+$D$, the indicated finite local Galois extensions, and $\mathbb R$
+at infinity. It gives a totally real solvable Galois extension
+$F_0/\mathbb Q$, linearly disjoint from $D$, with the specified
+completion at every place above each listed place. Brauer--Hasse--Noether
+now splits the line scheme $Y$ over $F_0$. At every real place of $F_0$
+impose the open of four real roots, and at every place above three impose
+the four-point open of Lemma~\ref{lem:rm-nine-local-lines} for the given
+type. The transverse open may be shrunk to require all four points to
+belong to the moduli open over $K$. Over the algebraic closure the
+complement in $S$ has dimension at most one, and lines on $Q$ through
+one point form a projective line. Thus the corresponding bad lines have
+dimension at most two in the three-dimensional $Y$.
+
+Put $C=F_0D$, $n=[F_0:\mathbb Q]$ and
+$X=\operatorname{Res}_{F_0/\mathbb Q}Y$. This variety contains a
+rational affine open of dimension $3n$. Over $C$ it is the product of
+the conjugate $Y^\gamma_C$, one for each embedding of $F_0$.
+Over each factor take its ordered four-root cover on the transverse
+open. These are geometrically integral $S_4$-torsors. Taking their
+product in independent factors gives a geometrically integral
+$S_4^n$-torsor $Z\to X_C$ of degree $24^n$ on the resulting open.
+
+There is a second finite cover on the identity factor. First mark one
+intersection point, then a determinant-one full $\sqrt5$-marking on its
+surface. Ellenberg, \S2.5, pp.~1129--1130, constructs the geometrically
+integral full-marking cover of the fine moduli open. Since $C$ contains
+$\zeta_5$, so over the marked point the group is
+$\mathrm{SL}_2(\mathbb F_5)$ of order $120$. The incidence space with
+the extra marking is geometrically integral. Its projection to that
+full-marking moduli space has as fibre the lines on the smooth quadric
+through a fixed point, a smooth conic, geometrically $\mathbb P^1$.
+It is a smooth conic fibration (the isotropic lines in the rank-three
+quadratic bundle $u^\perp/u$ at the tautological point $u$). Its generic
+fibre is geometrically integral and smoothness excludes components
+supported over a proper closed subset. Pull back to the independent
+product of all parameter factors. The result is a geometrically integral
+finite cover $W\to X_C$ of degree $4\cdot120$ on a dense open.
+
+Compose each of $Z\to X_C$ and $W\to X_C$ with $X_C\to X$ and shrink
+the open over $\mathbb Q$ to make both finite \'etale. Each composite is
+an integral finite cover. For a rational point $x$ its fibre over
+$\mathbb Q$ has the same underlying scheme as the corresponding fibre
+over $x_C$. Hilbert irreducibility with weak approximation gives
+$x\in X(\mathbb Q)$ in the prescribed local opens for which both
+fibres are connected. Indeed the points of disconnected fibre for each
+integral cover lie in a thin subset. Serre, \emph{Topics in Galois
+Theory}, Theorem~3.5.3, supplies additional finite places and opens
+excluding their union. Weak approximation applies on the rational affine
+open of $X$. The prescribed opens can be intersected with this affine
+open since proper algebraic subsets have empty local interior.
+
+For each $\gamma$ let $L_\gamma/F_0$ split the quartic of the conjugate
+line at $x$, and let $L$ be their compositum. The conjugates of the
+chosen line have four real roots at every real place, so $L$ is totally
+real. The set of these splitting fields is Galois stable since $F_0$
+is normal and $Q,S$ are defined over $\mathbb Q$. Hence $L/\mathbb Q$
+is Galois, and it is solvable since $\operatorname{Gal}(L/F_0)$ embeds
+in $S_4^n$. The connected fibre of $Z$ gives
+\[
+       24^n=[CL:C]\le [L:F_0]\le24^n.
+\]
+Indeed an ordering of all roots in all the factors generates $CL$ over
+$C$. Thus $L\cap C=F_0$, and $L\cap D=\mathbb Q$. The direct product
+description of $\operatorname{Gal}(LD/\mathbb Q)$ then gives
+\[
+ (LK)\cap D=K,\qquad (LK(\zeta_3))\cap D=K(\zeta_3).
+\]
+Since $\zeta_5$ has degree four over $\mathbb Q$ and belongs to $D$,
+it does not lie in $T=LK$. This CM field is Galois over $\mathbb Q$
+and solvable over $K$. The two intersections give the stated equalities
+of residual images by restriction to $K(\bar\sigma)\subset D$.
+
+Let $P$ be a quartic intersection point for the identity factor. It is
+defined over $T$, where the fine moduli interpretation supplies $B$ and
+its specified linear marking. Connectivity of $W$ gives $[C(P):C]=4$
+and a connected full-marking torsor of degree $120$ over $C(P)$,
+since these two degrees are bounded by $4$ and $120$ and their product is
+$480$. Therefore $\bar r_{B,\sqrt5}(G_{C(P)})=\mathrm{SL}_2(\mathbb F_5)$.
+The extension $CL/C(P)$ is Galois and solvable. Restricting the image
+to $G_{CL}$ gives a normal subgroup with solvable quotient, hence the
+same group because $\mathrm{SL}_2(\mathbb F_5)$ is perfect. Since
+$T\subset CL$, the image over $T$ contains this group. This proof
+uses the marked family without an assumption on extra endomorphisms
+of $B$. Each embedding at three selects one of the four local
+intersection points, so the local lemma gives the asserted types.
+
+If necessary take a further totally real solvable Galois $F_1/\mathbb Q$
+by the same Lemma~A.2.1. At three specify a finite Galois local extension
+containing all the conjugate local fields over which $B$ acquires the
+required good or split toric reduction. For avoidance take a finite
+normal closure containing $TD$ and $T(B[\sqrt5])$. Replacing $L$ by
+$LF_1$ and $T$ by $TF_1$ preserves their intersections with $D$ and
+the $\sqrt5$-image over $T$, by the same direct product computation.
+It gives the asserted reduction over the completions themselves.
+\end{proof}
+
+\subsection{The two lifting steps and descent to the original field}
+
+For either the original surface $A$ or the auxiliary surface $B$,
+write $N$ for the indicated real quadratic multiplication field,
+defined over its ground field. The field $N$ is self-adjoint
+for the polarization: for $A$ this was proved from Rosati
+positivity in Proposition~\ref{prop:rm-blocks}, and for
+$B$ it is part of its Hilbert--Blumenthal structure. Thus the covariant Tate
+module has rank two over $N\otimes\mathbf Q_p$. Each labelled
+plane has determinant $\epsilon_p$, by the restricted
+polarization pairing. Its dual has determinant
+$\epsilon_p^{-1}$. Its labelled Hodge--Tate weights are
+$0,1$: the four weights of $H^1$ are $0,0,1,1$, and the
+determinant of a plane has weight one. The planes are
+potentially semistable and crystalline at good reduction.
+These facts follow for the full cohomology from
+Boxer--Calegari--Gee--Pilloni,
+\emph{Abelian surfaces over totally real fields are potentially
+modular}, Proposition~2.8.1 and the definition of the strictly
+compatible system in its preceding paragraphs. They pass to
+the idempotent summands because the comparison isomorphisms
+commute with endomorphisms. The cited proposition allows any
+number field as the ground field.
+
+At a place of potential semistable reduction the toric rank
+is zero or two. Indeed functoriality of semiabelian reduction gives a unital
+homomorphism from $N$ to the endomorphisms of the rational
+character module of the torus. If this module is nonzero,
+the homomorphism is injective since its kernel is an ideal
+of the field $N$. Its dimension is therefore even and at most
+two. In the rank-two case, the
+monodromy has rank one on either two-dimensional plane.
+If $N\otimes\mathbf Q_p$ is a field, the rank of the etale
+part of the good $p$-divisible group is likewise even:
+its rational Tate module is a vector space over this field.
+Consequently the good reduction is ordinary or has $p$-rank
+zero. In the former case its rank-one etale quotient over
+$N\otimes\mathbf Q_p$ gives the ordinary filtration of the
+covariant plane. In the latter case no plane has an
+ordinary quotient, even after finite extension. Such a
+quotient would give a nonzero slope-zero summand in its
+crystalline module, and hence in the etale part of the
+$p$-divisible group. Conversely the etale part supplies that
+quotient in the ordinary case. Thus these are exactly the
+three alternatives used in the potentially Barsotti--Tate
+lifting theorem below.
+
+\begin{lemma}\label{lem:rm-nine-decomposed-generic}
+Use the original surface $A$, its imaginary quadratic
+endomorphism field $K$, and the residual covariant plane
+$\bar\sigma$ of Proposition~\ref{prop:rm-nine-global-donor}.
+Let $T/\mathbf Q$ be a finite Galois extension containing $K$.
+Suppose that
+\[
+ \bar\sigma(G_{T(\zeta_3)})
+       =\bar\sigma(G_{K(\zeta_3)})
+\]
+and that this representation is absolutely irreducible.
+Then $\bar\sigma|_{G_T}$ and its dual are decomposed generic
+in the sense of Caraiani--Newton, Definition~2.1.27.
+\end{lemma}
+
+\begin{proof}
+Put $H=\bar\sigma(G_{K(\zeta_3)})\subset\mathrm{SL}_2(\mathbf F_9)$.
+It contains an element with two distinct eigenvalues over
+$\overline{\mathbf F}_3$. Otherwise every element has scalar
+semisimple part. Its projective image consists of elements
+of three-power order, and is a three-group by Cauchy's
+theorem. The kernel of the projectivization has order at
+most two. A Sylow three-subgroup of $H$ is therefore
+normal: its number divides two and is one modulo three.
+If this subgroup is nontrivial, its fixed subspace in
+characteristic three is nonzero and is $H$-invariant.
+Absolute irreducibility makes that subspace the whole
+two-dimensional space, contrary to its faithful nontrivial
+action. If the subgroup is trivial, $H$ is scalar.
+This is also incompatible with absolute irreducibility.
+
+Choose an element $h\in H$ with distinct eigenvalues.
+By the assumed equality of images it is realized by an
+element of $G_{T(\zeta_3)}$. Apply Chebotarev to the finite
+Galois extension of $\mathbf Q$ cut out by the semilinear
+residual action, $T$, and $\zeta_3$, and choose a rational
+prime $q\ne3$ having the conjugacy class of that element.
+It can be chosen away from the finite ramified set.
+Then $q$ splits completely in $T$ and $q\equiv1\pmod3$.
+At any place of $T$ above $q$ the residual Frobenius
+matrix is conjugate to $h$ or to its coefficient
+Frobenius transform, because the full action of
+$G_{\mathbf Q}$ on the residual module is semilinear.
+Both have distinct eigenvalues. Their ratio is neither
+$1$ nor $q^{\pm1}$ in $\overline{\mathbf F}_3$, since
+the latter two values are one. This is the decomposed
+generic condition. Duality inverts this ratio and
+preserves the same condition.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-nine-five-lifting}
+Let $T/\mathbf Q$ be a finite Galois CM extension, with
+$[T(\zeta_5):T]=4$. Let $B/T$ be a
+Hilbert--Blumenthal surface with multiplication by
+$\mathcal O_0$ defined over $T$. Suppose that
+\[
+ \operatorname{im}(G_T\longrightarrow
+       \operatorname{Aut}_{\mathbf F_5}B[\sqrt5])
+                  \supset\mathrm{SL}_2(\mathbf F_5).
+\]
+Then the dual of its covariant plane at $\sqrt5$ is
+associated with a cuspidal regular algebraic representation
+$\pi_B$ of $\mathrm{PGL}_2(\mathbb A_T)$ of weight zero.
+For every coefficient prime, the corresponding
+realization of $\pi_B$ is the labelled dual plane of $B$,
+with the coefficient embedding fixed by the
+$\sqrt5$-adic identification.
+
+If $w\mid3$ and $B$ has good reduction at $w$, then
+$\pi_{B,w}$ is unramified. If $B$ has split totally
+toric reduction there, then $\pi_{B,w}$ is a twist
+of Steinberg and is ordinary of weight zero for the
+three-adic embedding.
+\end{lemma}
+
+The residual image at five is used to produce a modular lift with
+prescribed local types. The monodromy calculation at the toric
+places is needed to identify the component of the geometric lift.
+
+\begin{proof}
+Write $\bar b:G_T\to\mathrm{GL}_2(\mathbf F_5)$ for
+the covariant residual representation, and write
+$b_5^\vee$ for the dual of the characteristic-zero
+plane. Its determinant is $\epsilon_5^{-1}$.
+The determinant of $\bar b$ is $\bar\epsilon_5$,
+whose image has order four. Thus
+$\operatorname{im}\bar b=\mathrm{GL}_2(\mathbf F_5)$
+and
+$\bar b(G_{T(\zeta_5)})=\mathrm{SL}_2(\mathbf F_5)$.
+In particular the latter representation is absolutely
+irreducible.
+
+Allen--Newton, \emph{Monodromy for some rank two Galois
+representations over CM fields}, Documenta Mathematica 25
+(2020), Lemma~2.3, applies with the ground field $T$,
+which is Galois over $\mathbf Q$, and the prime $5>3$.
+It states that an image containing
+$\mathrm{SL}_2(\mathbf F_5)$ is decomposed generic.
+No assumption that the representation comes from an
+elliptic curve is present in that lemma. Hence
+$\bar b$, and also its dual, is decomposed generic.
+
+Partition the places of $T$ above five by the three
+potential types of $B$ described above: good ordinary,
+good nonordinary, and totally toric. The discussion
+applies because $M_0\otimes\mathbf Q_5$ is a
+quadratic field. Apply Caraiani--Newton,
+\emph{On the modularity of elliptic curves over
+imaginary quadratic fields}, Proposition~6.1.5,
+to $\bar b$ and this partition. Use
+$T(B[\sqrt5],\zeta_5)$ as the finite Galois
+avoidance field. The hypotheses are its cyclotomic
+determinant and decomposed genericity, already checked.
+The proposition gives a solvable CM extension
+$T'/T$, linearly disjoint from the avoidance field,
+and a modular non-CM elliptic curve $E/T'$.
+Its covariant residual representation is
+$\bar b|_{G_{T'}}$. At each place above five it has
+the prescribed good ordinary, good supersingular,
+or split multiplicative reduction. The proposition
+also retains decomposed genericity over $T'$.
+
+Let $\pi_E$ be its weight-zero cuspidal representation.
+Caraiani--Newton, Lemmas~6.1.3 and~6.1.7, give the
+identification of its Galois representation with
+$H^1(E)$, its trivial central character, and the
+following local information: at the two good
+types $\pi_E$ is unramified; at the multiplicative
+type it is ordinary and its Galois representation
+is not potentially crystalline.
+
+All the hypotheses of Caraiani--Newton,
+Theorem~5.2, now hold for $b_5^\vee|_{G_{T'}}$.
+Here are the remaining checks in its order.
+The representation is unramified outside finitely
+many places and has the required inverse-cyclotomic
+determinant. It is potentially semistable with
+labelled weights $0,1$ at every place above five.
+Its residual representation is decomposed generic
+and is absolutely irreducible over $T'(\zeta_5)$.
+The exceptional projective-image condition also
+holds. Indeed avoidance retains both the full
+$\mathrm{GL}_2(\mathbf F_5)$ image and cyclotomic
+degree four. The projective group is
+$\mathrm{PGL}_2(\mathbf F_5)\simeq S_5$, whose
+abelianization has order two. Its fixed-field
+extension cannot contain the cyclic quartic
+extension $T'(\zeta_5)/T'$. The other exceptional
+condition, concerning a determinant of order
+three, is inapplicable, since this determinant
+has order four.
+
+For condition~(6b), at a potentially crystalline
+place the two representations are potentially
+ordinary exactly in the good ordinary case.
+In the nonordinary case the elliptic curve is
+supersingular and $B$ has no slope-zero part.
+The source local parameter has zero monodromy
+in either case, since $\pi_E$ is unramified.
+For condition~(6c), the source is ordinary and
+not potentially crystalline at every totally
+toric place. Finally (6d) is exactly the
+residual matching supplied by Proposition~6.1.5,
+after taking duals. The theorem therefore
+makes $b_5^\vee|_{G_{T'}}$ cuspidal automorphic
+of weight zero.
+
+Descend this particular representation to $T$.
+If $T'/T$ is not Galois, first take its solvable
+Galois closure $T''/T$. The normal closure of a
+CM field is CM. Restriction through a solvable
+extension preserves the subgroup
+$\mathrm{SL}_2(\mathbf F_5)$ in the residual
+image: the image of a normal subgroup with
+solvable quotient contains the perfect derived
+subgroup, and this argument applies to each
+step or to the Galois closure. Thus the
+characteristic-zero plane remains irreducible
+over $T''$. Proposition~6.5.13(1) of
+Allen--Calegari--Caraiani--Gee--Helm--Le Hung--Newton--Scholze--Taylor--Thorne,
+\emph{Potential automorphy over CM fields},
+first supplies cuspidal base change to $T''$.
+Its part~(2), applied to the actual representation
+$b_5^\vee:G_T\to\mathrm{GL}_2(\overline{\mathbf Q}_5)$,
+then supplies $\pi_B/T$ with that exact
+representation. All the fields in this use
+are CM and the extension is solvable Galois.
+The determinant comparison makes the central
+character of $\pi_B$ trivial.
+
+The comparison at the other coefficient primes
+does not require $\operatorname{End}^0_{\overline T}B=M_0$.
+For a good place $w$ and an element
+$m\in\mathcal O_0\setminus\mathbf Z$, the rational
+traces of the two actual endomorphisms
+$F_w$ and $mF_w$ of the reduction of $B$ are
+independent of the prime-to-$w$ Tate module.
+This is Milne, \emph{Abelian varieties}, in
+\emph{Arithmetic Geometry}, Proposition~12.9.
+The two equations
+\[
+ t_{F_w}=a_w+a_w',\qquad
+ t_{mF_w}=m a_w+m'a_w'
+\]
+have a unique solution because $m\ne m'$.
+It lies in $M_0$, and $a_w'$ is its
+nonidentity conjugate. The Frobenius polynomials
+of the covariant planes are consequently
+$X^2-a_wX+q_w$ under the two embeddings of
+$M_0$, at every coefficient prime. The
+determinant follows from the polarization
+pairing. Both labelled planes are semisimple,
+because Tate modules of abelian varieties are
+semisimple and the idempotents commute with
+Galois.
+
+The construction of the Galois representations
+attached to regular algebraic cuspidal
+representations over CM fields, namely
+Harris--Lan--Taylor--Thorne,
+\emph{On the rigid cohomology of certain
+Shimura varieties}, Theorem~A, supplies the
+realizations of $\pi_B$ and their unramified
+Frobenius polynomials. At the fifth coefficient
+prime these are the dual polynomials just
+computed. Fix the embedding $M_0\hookrightarrow
+\mathbf C$ determined there. At any other
+coefficient prime choose the complex
+isomorphism respecting this embedding.
+The polynomials coincide at every place
+outside a finite set. Chebotarev and the
+semisimple trace comparison then identify
+the two representations, by Lemma~\ref{sys:characters}.
+This proves the assertion for every
+coefficient prime.
+
+It remains to check the stated local
+information at three. Use the fifth
+coefficient prime, which is different
+from the residue characteristic.
+Varma, \emph{Local-global compatibility
+for regular algebraic cuspidal automorphic
+representations when $\ell\ne p$},
+Theorem~1, identifies the underlying
+semisimple Weil representations of
+$b_5^\vee$ and the local parameter of
+$\pi_B$ at $w$. If $B$ has good reduction,
+the Weil representation is unramified
+and its two eigenvalues have the same
+complex absolute value, by the Weil
+theorem for its reduction. A nonzero
+monodromy in the local parameter
+would make their ratio $q_w$ or
+$q_w^{-1}$, which is impossible.
+Thus the parameter is unramified
+with zero monodromy, and $\pi_{B,w}$
+is unramified.
+
+If $B$ has split totally toric reduction,
+the rank-two Weil--Deligne parameter
+has nonzero monodromy and its two
+unramified Weil characters have ratio
+$|\cdot|^{\pm1}$. A zero-monodromy
+parameter with these two characters
+corresponds under the local
+$\mathrm{GL}_2$ correspondence to the
+one-dimensional quotient of the reducible
+principal series. It is nongeneric.
+The local components of a cuspidal
+$\mathrm{GL}_2$ representation are
+generic, so $\pi_{B,w}$ must instead
+be the Steinberg constituent, with
+its indicated unramified twist.
+This is the two-constituent
+$\mathrm{GL}_2$ principal-series
+classification, also used in the
+proof of Caraiani--Newton,
+Lemma~6.1.3(4).
+Its central character is trivial,
+so the twist has square one.
+With the local operator normalized
+as in the proof of Geraghty,
+\emph{Modularity lifting theorems
+for ordinary Galois representations},
+Lemma~5.6, its ordinary Iwahori
+eigenvalue is the value of the
+unramified twisting character at
+a uniformizer. This is a unit
+because the character has square
+one. The component is therefore
+ordinary of weight zero for the
+three-adic embedding. This is the
+local calculation used in the
+proof of Caraiani--Newton,
+Lemma~6.1.3(4). The
+three-adic Galois representation
+is the actual toric plane of $B$,
+and is not potentially crystalline.
+\end{proof}
+
+\begin{theorem}\label{thm:rm-cm-nine}
+Let $A/\mathbf Q$ be an abelian surface with
+$\operatorname{End}^0_{\overline{\mathbf Q}}A=M$
+a real quadratic field, and suppose all its
+endomorphisms are defined over an imaginary
+quadratic field $K$ and not over $\mathbf Q$.
+Assume that $3$ is inert in $M$ and that
+the reduction of its covariant $M_3$-linear
+Tate plane satisfies
+\[
+ \bar\sigma|_{G_{K(\zeta_3)}}\quad
+             \text{is absolutely irreducible}.
+\]
+Fix either embedding $M\hookrightarrow\mathbf C$.
+There is a cuspidal regular algebraic
+representation $\Pi$ of
+$\mathrm{PGL}_2(\mathbb A_K)$ of weight zero
+whose compatible system is the corresponding
+dual Tate plane, at every coefficient prime.
+The representation for the other embedding
+is $\Pi^c$, where $c$ is the nontrivial
+automorphism of $K/\mathbf Q$. These two
+representations are distinct. Their
+automorphic induction gives the required
+description over $\mathbf Q$ of the same
+$H^1_{\mathrm{et}}(A)$ at every prime.
+The assertion holds for every polarization
+type of $A$.
+\end{theorem}
+
+The auxiliary surface is chosen with simultaneous control of its
+three-adic and five-adic planes. Automorphy at five supplies the
+input for the change back to three, after which induction and
+local comparison identify the system of the given surface.
+
+\begin{proof}
+Apply Proposition~\ref{prop:rm-nine-global-donor}
+to a normal avoidance field containing the
+residual field, $K$, $\zeta_3$ and $\zeta_5$.
+It gives $T=KL$ and the auxiliary surface
+$B/T$. Since $K$ is imaginary quadratic
+and the only quadratic subfield of
+$\mathbf Q(\zeta_5)$ is real,
+$K\cap\mathbf Q(\zeta_5)=\mathbf Q$.
+The prescribed disjointness of $L$
+therefore gives
+$[T(\zeta_5):T]=4$.
+The previous lemma applies and gives
+$\pi_B/T$ together with its actual
+three-adic dual plane.
+
+Now apply Caraiani--Newton, Theorem~5.2,
+at the prime three to the dual plane
+$\rho=\sigma_3^\vee|_{G_T}$ of the
+original surface. Its determinant,
+ramification and labelled weights have
+already been checked. The global donor
+preserves the residual image over
+$K(\zeta_3)$, so it is absolutely
+irreducible over $T(\zeta_3)$.
+Lemma~\ref{lem:rm-nine-decomposed-generic}
+gives decomposed genericity over $T$.
+The exceptional five-adic condition is
+inapplicable; the residual determinant
+has order at most two, so the other
+exceptional condition is also
+inapplicable.
+
+Take $\pi_B$ as the residual source.
+The linear marking $B[3]\simeq
+\bar\sigma|_{G_T}$ identifies the
+reduction of the selected covariant
+$M_{0,3}$-plane with $\bar\sigma$.
+Fix the coefficient embedding of
+$\mathbf F_9$ in this marking.
+The reduction of its labelled dual
+plane is then $\bar\rho$. This
+checks the residual matching without
+a twist; the full four-dimensional
+$H^1(B)$ is not used in this
+two-dimensional comparison.
+At every potentially crystalline
+place of $\rho$ the donor has good
+reduction and the same ordinary or
+nonordinary type. Its local
+automorphic parameter is unramified
+by Lemma~\ref{lem:rm-nine-five-lifting},
+so its monodromy is zero. This checks
+condition~(6b). At every remaining
+place above three the donor is split
+totally toric, and that lemma gives
+ordinarity of $\pi_B$ and a
+non-potentially-crystalline
+three-adic representation, checking
+(6c). The source is cuspidal of
+weight zero with trivial central
+character. Thus the theorem gives
+cuspidal automorphy of $\rho$ over
+$T$.
+
+The extension $T/K$ is solvable
+Galois and both fields are CM.
+Proposition~\ref{prop:rm-blocks}
+shows that the characteristic-zero
+plane of the original $A$ stays
+irreducible over $T$ (indeed over
+every finite extension of $K$).
+Apply Allen et al.,
+Proposition~6.5.13(2), to the
+original representation
+$\sigma_3^\vee:G_K\to
+\mathrm{GL}_2(\overline{\mathbf Q}_3)$.
+It supplies $\Pi/K$ with that
+representation itself. Its
+inverse-cyclotomic determinant
+gives trivial central character.
+Its weight is zero, since the
+labelled weights descend from
+the same pair $0,1$.
+
+Proposition~\ref{prop:rm-frobenius}
+provides one common $M$-valued
+Frobenius polynomial for the planes
+of $A$. The semisimple
+Chebotarev comparison used above
+therefore identifies every
+coefficient-prime realization of
+this fixed $\Pi$ with the
+corresponding dual plane.
+Conjugating places by $c$ gives
+the other coefficient embedding
+by Proposition~\ref{prop:rm-blocks}.
+The two planes are nonisomorphic
+over $K$, by that proposition;
+thus $\Pi^c\not\simeq\Pi$.
+Automorphic induction for the
+quadratic cyclic extension
+$K/\mathbf Q$ is consequently
+cuspidal. Existence and cuspidality
+follow from Henniart,
+\emph{Induction automorphe globale
+pour les corps de nombres},
+Theorems~2 and~3, with a
+conjugacy orbit of length two.
+The hypotheses are cyclicity,
+unitary cuspidality and
+$\Pi^c\not\simeq\Pi$, all checked
+above. Put $\Pi_4=\operatorname{AI}_{K/\mathbf Q}\Pi$,
+in unitary normalization.
+
+Here is also the finite-place
+parameter check, including bad
+reduction. Fix $w$ of $K$ and
+choose a coefficient prime
+$\ell$ different from its residue
+characteristic. Varma's Theorem~1
+identifies the underlying
+semisimple Weil representation
+of the labelled plane with that
+of $\operatorname{rec}_w(\Pi_w|\det|^{-1/2})$.
+If $A$ is potentially good there,
+its monodromy is zero and its
+Weil eigenvalues have equal
+complex absolute values. The
+relation between Frobenius and
+any nonzero monodromy would force
+a ratio $q_w^{\pm1}$. Hence the
+automorphic monodromy is zero as
+well. If $A$ is potentially
+fully toric, its monodromy on
+the full four-dimensional
+representation has rank two.
+Each rank-two labelled plane
+has nilpotent rank at most one;
+therefore both ranks are one.
+Its semisimple Weil parameter
+has the form of a character
+tensored with the two characters
+of the special representation.
+After twisting by that character,
+a zero-monodromy local parameter
+would give the nongeneric
+one-dimensional constituent of
+the reducible principal series.
+Global cuspidality of $\Pi$
+excludes this. Thus its local
+parameter has the same nonzero
+rank-one monodromy. In dimension
+two this determines the
+Frobenius-semisimplified
+Weil--Deligne representation
+from its semisimple Weil part:
+the nonzero map between the two
+one-dimensional summands is
+unique up to conjugation.
+These two cases cover the
+semistable toric ranks zero and
+two and hence all potential
+reduction types at $w$.
+
+Henniart, \emph{Induction
+automorphe globale pour les
+corps de nombres}, Theorem~5
+and \S1.12, identifies the local
+parameters of $\Pi_4$ with the
+induced parameters at every
+finite place, for this cyclic
+extension and unitary cuspidal
+input. The norm character of a
+Weil group restricts to the norm
+character of its finite-index
+Weil subgroup, so the twist
+$|\det|^{-1/2}$ commutes with
+this induction. Consequently,
+for every finite place $v$ of
+$\mathbf Q$,
+\[
+ \operatorname{rec}_v
+       (\Pi_{4,v}|\det|^{-1/2})
+       =\operatorname{WD}_v(H^1(A))^{\mathrm{F\text{-}ss}}.
+\]
+The equality has just been
+proved for any $\ell$ different
+from the residue characteristic
+of $v$. Proposition~2.8.1 of
+Boxer--Calegari--Gee--Pilloni
+makes the entire four-dimensional
+system of $A/\mathbf Q$ strictly
+compatible, including that
+residue characteristic. It
+therefore gives the displayed
+equality for every coefficient
+prime. With the degree-four
+cohomological convention
+$\operatorname{rec}^{T}(\Lambda)
+=\operatorname{rec}(\Lambda|\det|^{-3/2})$,
+the same source is written
+$\operatorname{rec}^{T}(\Pi_4|\det|)$.
+At the complex place, weight zero,
+trivial central character and local
+genericity give the two characters
+$z/|z|$ and $\bar z/|z|$.
+The nongeneric endpoint with the
+same infinitesimal character is
+excluded by cuspidality.
+Induction from $W_{\mathbf C}$ to
+$W_{\mathbf R}$ therefore gives
+$D_2\oplus D_2$, where $D_2$
+is the weight-two discrete-series
+parameter. The infinitesimal
+character of $\Pi_4|\det|$ is
+$(3/2,3/2,1/2,1/2)$ up to permutation.
+Subtracting the half-sum of the
+positive roots for $\mathrm{GL}_4$
+gives $(0,1,1,2)$ in this order.
+Thus this degree-four source is
+$C$-algebraic, as required by
+the modularity definition.
+The induction identity in
+Proposition~\ref{prop:rm-blocks}
+provides its actual global
+Galois realization at each
+prime.
+
+Only a rational polarization was
+used to obtain the alternating
+pairing on the original rational
+Tate module. Its degree was
+inverted when passing to that
+module. Every fine-moduli
+principal polarization in the
+construction belongs to $B$.
+No step changes the rational
+isogeny class of $A$ to a
+principally polarized one.
+\end{proof}

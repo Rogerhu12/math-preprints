@@ -1,0 +1,162 @@
+\subsection{Irreducibility at an odd polarization obstruction}
+
+Let $p$ be an odd prime dividing the integer $D$ of
+Proposition~\ref{prop:rm-maximal-polarization}, and put
+$S=T_pB/\lambda T_pB$ as in
+Proposition~\ref{prop:rm-residual-parity}. Thus $S$ is defined
+on $G_{\mathbf Q}$ over $\mathbf F_p$ and $\det S=\bar\epsilon_p$.
+Assume in this subsection that $S$ is irreducible over
+$\mathbf F_p$. This holds at a prime at which $B[p]$ has no
+one-dimensional $\mathbf F_p$-constituent, since $S$ is a
+quotient of $B[p]$. It also implies absolute irreducibility:
+complex conjugation has distinct eigenvalues $1,-1$ in
+$\mathbf F_p$. A Galois-invariant line over $\overline{\mathbf F}_p$
+would be one of these eigenlines and hence rational over $\mathbf F_p$.
+Write $s=S|_{G_K}$.
+
+\begin{lemma}\label{lem:rm-obstruction-inertia}
+Either of the following hypotheses ensures that $s$ is absolutely
+irreducible.
+\begin{enumerate}
+\item Some prime $q\ne p$ ramifies in $K$, and for some
+$h\in I_q\setminus G_K$ the element $h^2$ acts unipotently on
+$T_pA\otimes\mathbf Q_p$. This holds if $A_K$ has semistable
+reduction at the place above $q$. It also holds if $A$ is
+potentially toric at $q$ and $-1$ is not a norm from
+$E$ to $\mathbf Q$.
+\item The prime $p$ is inert in $K$ and at its unique place the
+two inertial constituents of $s$ take values in $\mathbf F_p^\times$.
+This holds when the corresponding characteristic-zero summand is
+ordinary of weight zero. In particular it holds for potentially
+toric reduction or good ordinary reduction.
+\end{enumerate}
+\end{lemma}
+
+The index-two restriction places the exceptional residual
+characters on a pair of lines. The action of inertia on those
+lines can be compared with the norm of the operator interchanging
+the coefficient planes by using the polarized lattice.
+
+\begin{proof}
+If $s$ is reducible over $\overline{\mathbf F}_p$, Clifford theory
+for the index-two normal subgroup gives
+$S=\operatorname{Ind}_{G_K}^{G_{\mathbf Q}}\chi$ for a character
+$\chi$ with $\chi\ne\chi^\sigma$. Indeed a unique invariant
+line would be globally invariant, and a scalar restriction would
+admit an eigenline of every element of the cyclic quotient.
+In the first case the induced matrix for $h$ has determinant
+$-\chi(h^2)$. Unipotence passes from the characteristic-zero
+lattice to the subquotient $S$, so $\chi(h^2)=1$. On the other
+hand $\bar\epsilon_p(h)=1$ because $q\ne p$, a contradiction.
+If $A_K$ is semistable at $q$, then $h^2\in I_{K_w}$ acts
+unipotently by the semistable reduction criterion.
+
+In the potentially toric case the uniformization of
+Lemma~\ref{lem:rm-definite-local-type} gives a filtration on
+$T_pA\otimes\mathbf Q_p$ with graded pieces the rational
+cocharacter and period lattices, with a cyclotomic twist on
+the former. Both rational lattices have dimension one over $E$,
+and inertia has finite image on the lattices. The action of $h$
+on either lattice is $x\mapsto u\sigma(x)$ in an $E$-basis.
+Its square is multiplication by $N_{E/\mathbf Q}(u)$.
+This rational number of finite order must be $1$ under the norm
+assumption. Since the cyclotomic twist is trivial on $I_q$,
+$h^2$ acts unipotently on the full Tate space. In particular,
+the norm assumption holds whenever $p\equiv3\pmod4$: $p$ is
+ramified in $E$ by Proposition~\ref{prop:rm-maximal-polarization},
+and the reduction of the norm of any local unit there is a
+square. A local element of norm $-1$ must be a unit.
+
+In the inert case the outer coset has a representative lifting
+arithmetic Frobenius at $p$. On the prime-to-$p$ tame inertia
+characters it acts by the $p$-power map or its inverse, according
+to the conjugation convention. Both maps fix $\mathbf F_p^\times$,
+so $\chi$ and $\chi^\sigma$ agree on inertia. Their product
+would then be a square-valued character of $I_p$, whereas the
+determinant $\bar\epsilon_p$ maps $I_p$ onto $\mathbf F_p^\times$.
+For the stated ordinary sufficient condition, the distinguished
+line of the characteristic-zero covariant summand has labelled
+weight $-1$ at every embedding and its quotient has weight zero.
+Such a line is unique, since an equivariant map from it to the
+quotient must vanish by the difference of Hodge--Tate weights.
+After scalar extension the same uniqueness makes the line stable
+under coefficient Galois descent. The characters of the line and
+quotient thus take values in $E_\lambda^\times$ and reduce to
+$\mathbf F_p^\times$, since $p$ ramifies in $E$.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-obstruction-cyclotomic}
+Suppose $s$ is absolutely irreducible. It stays absolutely
+irreducible on $G_{K(\zeta_p)}$ if $K$ is the quadratic subfield
+of $\mathbf Q(\zeta_p)$. The same conclusion holds when
+$p\ge5$, $A$ is potentially toric at $p$, and the first
+hypothesis of Lemma~\ref{lem:rm-obstruction-inertia} holds.
+\end{lemma}
+
+\begin{proof}
+Put $H=G_{K(\zeta_p)}$. If $s|_H$ were reducible, normality of $H$ would make the orbit under $G_K$ of any
+$H$-stable line consist of $H$-stable lines. This orbit has at
+least two members by irreducibility. If there were a third
+stable line, every matrix of $H$ would be diagonal in a basis
+from the first two lines and would have equal entries by the
+third. A lift of a generator of the cyclic quotient $G_K/H$
+has an eigenline over the algebraic closure. Scalar action of
+$H$ would make it $G_K$-stable, contradicting irreducibility.
+Thus exactly two lines are stable. The full $G_{\mathbf Q}$
+permutes the pair because $H$ is normal even there. Let
+$\kappa$ be the permutation character. It factors through
+$\operatorname{Gal}(K(\zeta_p)/\mathbf Q)$ and is nontrivial
+on $G_K$. If $K$ is the cyclotomic quadratic subfield this is
+impossible, since the cyclic cyclotomic group has a unique
+nontrivial quadratic character and it is trivial on $G_K$.
+
+Otherwise the two possibilities are the quadratic cyclotomic
+character $\omega^{(p-1)/2}$ and its product with $\eta_K$,
+where $\omega=\bar\epsilon_p$. The finite image of $S$ in
+the normalizer of its two lines has order prime to $p$.
+Take $h$ as in the first hypothesis of
+Lemma~\ref{lem:rm-obstruction-inertia}. Then $S(h)^2$ is
+unipotent of order prime to $p$, hence is the identity.
+As $\det S(h)=1$ at $q\ne p$ and $p$ is odd, $S(h)$
+is scalar. Thus $\kappa(h)=1$. Since $\eta_K(h)=-1$,
+this forces $\kappa=\omega^{(p-1)/2}$.
+
+The wild inertia at $p$ acts trivially on $S$. A generator
+of its finite tame inertia image permutes the lines, so its
+square is scalar and the entire projective inertia has order two.
+If $K$ is unramified at $p$, the inertia at any $K_v$ above $p$
+is the same inertia and the ratio in
+Lemma~\ref{lem:rm-toric-inertia} has order $p-1>2$.
+If $K$ ramifies at $p$, its quadratic local character and
+$\omega^{(p-1)/2}$ agree on inertia, as tame inertia has only
+one quotient of order two. Thus $I_{K_v}$ lies in the even
+powers of tame inertia and acts projectively trivially.
+But $\omega(I_{K_v})$ has order at least $(p-1)/2>1$ and
+is the ratio provided by the same toric lemma.
+Both cases contradict the computed local inertia.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-obstruction-automatic}
+For the above $S$, each of the following conditions gives a
+single parallel-weight-two cuspidal realization over the original
+field $K$ at all coefficient primes.
+\begin{enumerate}
+\item $p\ge5$, $A$ is good or potentially toric at $p$, and
+the first hypothesis of Lemma~\ref{lem:rm-obstruction-inertia}
+holds at some $q\ne p$.
+\item $p\ge5$ is inert in $K$ and $A$ has good ordinary
+or potentially toric reduction at $p$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+In both cases Lemma~\ref{lem:rm-obstruction-inertia} gives
+absolute irreducibility over $K$. At a good prime,
+Lemma~\ref{lem:rm-good-cyclotomic} gives cyclotomic irreducibility.
+In the toric cases use Lemma~\ref{lem:rm-obstruction-cyclotomic}
+in the first case and Lemma~\ref{lem:rm-toric-inertia} in the
+second. For real $K$ apply
+Proposition~\ref{prop:rm-ramified-coefficients}.
+For imaginary $K$ apply
+Corollary~\ref{cor:rm-prescribed-polarization}, using $p\mid D$.
+\end{proof}

@@ -1,0 +1,53 @@
+\section{Classical realization and solvable descent}
+\label{sec:classical-realization}
+
+For a surface with geometric endomorphism ring $\mathbb Z$, the
+existence of an actual classical section over a suitably chosen totally
+real field gives a precise sufficient condition for modularity over
+$\mathbb Q$. The boundary calculation in this section keeps the whole
+spherical eigensystem. The descent calculation permits the nonregular
+scalar weight $(2,2)$.
+
+\input{type-a-classical-boundary}
+\input{type-a-solvable-descent}
+
+\begin{corollary}\label{cor:type-a-classical-criterion}
+Let $A/\mathbb Q$ have geometric endomorphism ring $\mathbb Z$.
+Suppose there is a totally real field $F$ with totally real solvable
+normal closure and a nonzero simultaneous spherical eigensection of
+the canonical extension of the parallel scalar-weight-two bundle on
+a smooth proper toroidal compactification of the full
+Hilbert--Siegel variety over $F$. Require central character
+$|\cdot|_F^2$ and equality, at almost all places of $F$, of its complete
+cohomologically normalized spin polynomials with those of $H^1(A_F)$.
+Then $A$ has a holomorphic cuspidal $\operatorname{GSp}_4$ source over
+$\mathbb Q$ of weight $(2,2)$ with cuspidal spin transfer. This one
+source realizes $V_\ell(A)$ for every coefficient prime $\ell$, and
+its local parameters agree at every finite place, including monodromy.
+\end{corollary}
+
+\begin{proof}
+The geometric endomorphism ring is unchanged on extending the base
+field from $\mathbb Q$ to $F$. Proposition~\ref{prop:classical-section-spin}
+therefore gives a holomorphic cuspidal representation $\sigma_F$
+with cuspidal spin transfer and the specified spherical polynomials.
+The normal closure of $F$ satisfies the hypothesis of
+Proposition~\ref{prop:scalar-two-solvable-descent}. It gives a single
+representation $\pi$ over $\mathbb Q$ of the required weight and
+central character, with cuspidal spin transfer and the good
+polynomials of $H^1(A)$.
+
+Put $\pi^u=\pi\otimes|\nu|^{-1}$. It has trivial central character.
+Theorem~3.3 of \cite{Weiss22} applies because the base field is
+$\mathbb Q$, the weight is $(k,2)$ with $k=2$, and cuspidality of
+the transfer excludes both CAP and endoscopic type. Fix a coefficient
+prime $p$. The resulting semisimple representation, dualized to the
+cohomological convention, has the same Frobenius traces as $V_p(A)$
+outside a finite set. Proposition~\ref{sys:frobenius} and
+Lemma~\ref{sys:characters} identify these representations, using
+Faltings's semisimplicity for $V_p(A)$. Lemma~\ref{lem:one-prime-all-primes}
+identifies every coefficient prime for this same $\pi^u$.
+Lemma~\ref{lem:general-type-local-monodromy} supplies the asserted
+local parameters at every finite place in the algebraic
+normalization $\pi$.
+\end{proof}

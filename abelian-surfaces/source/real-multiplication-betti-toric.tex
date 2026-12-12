@@ -1,0 +1,480 @@
+\section{The split toric-rank-two positive chart}
+\label{sec:odd-rm-toric-chart}
+
+Let \(K/\mathbf Q_2\) have residue cardinality \(Q\),
+degree \(g\), and absolute ramification index \(e\). In this
+section \(K\) is the local field of the chart. Take a sufficiently
+large finite coefficient field \(E\). Use cohomological
+\(H^1\), with multiplier \(\varepsilon^{-1}\) and nonnegative
+labelled filtration degrees. Normalize the crystalline return
+as \(\varphi^{[K_0:\mathbf Q_2]}\), with \(K_0\) the maximal
+unramified subfield. Measure its slopes by \(v_Q(Q)=1\).
+All lines and matrices below are in a fixed symplectic frame.
+
+\begin{proposition}\label{prop:odd-rm-toric-donor}
+Suppose the scalar-two donor is an actual polarized abelian
+surface with split semistable toric rank two over \(K\). Assume a
+general-type scalar-two cuspidal source, its cuspidal
+\(\mathrm{GL}_4\) spin transfer, and the semisimple local
+Weil comparison in this normalization. Each possible local
+packet member has a one-dimensional Siegel-parahoric fixed
+space with unpowered arithmetic Siegel reading \(1\).
+The representation in the chart has a trivial Lagrangian \(U\)
+and, in an adapted basis, the form
+\[
+ \rho_0(\sigma)=
+ \begin{pmatrix}I&Y(\sigma)\\0&I\end{pmatrix}
+ \begin{pmatrix}I&0\\0&\varepsilon(\sigma)^{-1}I\end{pmatrix},
+ \quad Y\in Z^1(K,\operatorname{Sym}^2 U(1)).
+\]
+The matrix \(N_0=(\operatorname{ord}_K[Y_{ij}])\) is
+nonsingular. A genuine positive weight family as in
+Propositions~\ref{prop:odd-rm-donor-galois}
+and~\ref{prop:odd-rm-dyadic-period-slice}, with this donor
+and bounded unit first reading, has a proper first-line
+incidence on which the conventional local representation has
+a Galois-stable line \(L\). At the donor \(L\subset U\) and the
+unpowered reading is \(1\). On its reduced dominating closure
+the middle \(L^\perp/L\), after the scalar weight twist, is a
+semistable family of fixed labelled type \(0,1\), including
+on its finite local coefficient specializations.
+\end{proposition}
+
+The valuations of the split toric periods determine the two
+monodromy blocks and hence the central Siegel reading. On deep
+scalar weights, weak admissibility forces a bounded unit return
+root to be simple. Its period line and the polarized opposite
+quotient isolate a rank-two middle representation whose
+identities extend to the completed family.
+
+\begin{proof}
+The split toric uniformization has a discrete rank-two period
+lattice in the split torus and has no abelian quotient. Duality
+of the uniformization and the polarization identify the two
+rational extremes, giving
+\(0\to U\to H^1\to U^\vee(-1)\to0\) with \(U\) trivial.
+In a Lagrangian splitting the symplectic identity gives the
+symmetric cocycle in the display. Taking division points of the
+periods gives its Kummer classes, up to the two invertible
+changes of bases induced by the polarization. The valuations of
+the periods have rank two: otherwise the valuation quotient
+of the torus modulo the periods is infinite discrete. The compact
+group of local points of the abelian variety maps onto this
+quotient, because \(H^1(K,\mathbf Z^2)=0\) for the trivial
+discrete period lattice. This proves nonsingularity without
+a hypothesis on the degree of the polarization. With the
+normalization of the Tate extension the monodromy block is
+\(N_0\) up to a common nonzero factor. Indeed the unit Kummer
+classes are precisely the crystalline Kummer classes and the
+uniformizer class of the Tate curve has nonzero monodromy.
+Linearity and functoriality give the assertion entry by entry.
+
+The four semisimple values in unitary normalization are two
+copies of \(Q^{-1/2}\) and two copies of \(Q^{1/2}\).
+Genericity of the local cuspidal \(\mathrm{GL}_4\) transfer forces
+two equal length-two segments. In the generic multisegment
+description no two segments are linked. Using fewer than two
+length-two segments here would leave linked opposite singletons;
+a longer segment would require another value. Thus the unitary
+parameter with trivial similitude is \(S_2\oplus S_2\), where
+\(S_2\) is the two-dimensional Deligne representation. The
+alternating form is the tensor of its alternating form with a
+nonsingular symmetric multiplicity form. The latter's orthogonal
+similitude group is disconnected. Gan--Takeda,
+\emph{Theta correspondences for \(\mathrm{GSp}(4)\)},
+Theorems~8.2(i) and 8.1(ii), with the parameter description in
+Section~13(a), give the two lifts of the equal Steinberg pair,
+one from the split orthogonal group and one from its division
+form via Jacquet--Langlands. These exhaust the packet. They
+are the tempered VIa and VIb constituents of Klingen induction
+\(1\rtimes\mathrm{St}_{\mathrm{GL}_2}\). Miyauchi--Yamauchi,
+\emph{An explicit computation of \(p\)-stabilized vectors},
+Sections~7.1.6 and 7.2.6, Table~4, give dimension one and
+normalized Jacquet eigenvalue \(\gamma=Q^{-1/2}\) for both.
+Their Proposition~2.3 gives the unnormalized positive move
+\(Q^{3/2}\gamma\). The arithmetic conversion at scalar weight
+\(k\) on the unitary sheet is \(Q^{k-3}\); at \(k=2\) this gives
+the claimed reading.
+
+In the conventional family at regular weight \(2+j\) the Hodge
+degrees are \(0,j,j+1,2j+1\) at each embedding. Restrict the
+donor neighborhood so the indicated first reading is a unit.
+If only the full rational move at the place was retained,
+first adjoin every candidate \(X\) with \(X^e=y\), where \(y\)
+is its arithmetic powered reading with its norm unit removed,
+and impose \(P(X)=0\) for the return polynomial. These finite
+root choices are part of the incidence. When the arithmetic
+readings exist at the regular terminals, their actual unpowered
+values supply witnesses for the projection. Near any central
+root of unity the quotient by that root is sufficiently close
+to one to define continuous binomial powers on the unramified
+pro-two quotient of \(G_K\). Restoring the finite unramified
+root-of-unity character gives the unramified character
+\(\xi_X\) with the prescribed return.
+
+Weak admissibility on a high semistable slice makes a unit
+return root simple. The sum of the first two slopes is at least
+\(j\) by the rank-two Hodge bound, and the lowest slope is
+nonnegative. To apply this bound in a tied slope space, refine
+the generalized Frobenius eigenspace by a return-stable flag
+over a splitting field and transport it around the residue
+cycle. Monodromy lowers slopes. Every initial space so obtained
+is monodromy-stable. The slope-zero line has all filtration
+degrees zero by weak admissibility and nonnegativity, so is an
+admissible subobject. Adjoin the convergent projective equations
+\[
+               (\rho(\sigma)-\xi_X(\sigma))l=0
+                          \quad(\sigma\in G_K).
+\]
+On an affinoid a finite number of rows generate the defining
+ideal. Properness and the unique lines on the determining high
+slices give the dominating closure. Its tautological line is
+primitive on each projective chart and so the middle is locally
+free. This construction agrees with the first Herr incidence
+on these unit families, also on finite Artin points: both
+objects in the Hom are étale, so full faithfulness applied to
+the underlying \(E\)-representations and then to their
+coefficient endomorphisms identifies the two spaces of maps.
+Reduction tests primitiveness and projectivization divides
+by the same coefficient units. At the toric center an unramified
+line lies in \(U\), since the action of inertia on the quotient
+is the nontrivial cyclotomic character. Its unramified reading
+is therefore exactly one.
+
+The opposite extreme is the polarized quotient of filtration
+degree \(2j+1\). On the high slices the middle has degrees
+\(j,j+1\). Twist by the analytic cyclotomic unit character of
+the scalar sheet giving degrees \(0,1\); this is the identity
+at scalar two. Applying the fixed-type semistable locus to the
+middle now preserves its type as \(j\) varies. More explicitly
+pull the local framed universal semistable quotient of
+Wang-Erickson, \emph{Algebraic families of Galois representations
+and potentially semi-stable pseudodeformation rings},
+Theorems~6.4 and 6.6, back along this actual continuous family,
+as in Proposition~\ref{prop:odd-rm-dyadic-period-slice}.
+After shrinking about a rational point one obtains a stable
+integral frame: among the continuous group matrices use compactness
+to select finitely many representatives modulo a bounded open
+model; adjoin the differences from their central values, divided
+by a uniformizer, as bounded coordinates. The matrices of all
+elements and inverses lie in the resulting open bounded model.
+Alternatively the fixed-type period-locus construction in
+Bellovin, \emph{\(p\)-adic Hodge theory in rigid analytic families},
+Theorems~1.1.3--1.1.4, applies on this affinoid. The determining
+slices remain determining near each point of the dominating
+projective closure: for a nonzero local function choose a curve
+through the point escaping its zero locus and the central weight
+slice. On its normalization the weight function is nonconstant,
+so arbitrarily close determining weights have preimages tending
+to the point. This is the local argument in
+Proposition~\ref{prop:odd-rm-first-period-jet}. The closed ideal
+thus vanishes on the reduced germ and hence on every Artin
+specialization of its completion.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-toric-tangent}
+At any central line as above, consider framed fixed-multiplier
+scalar-two deformations with the indicated unramified line,
+de Rham middle of type \(0,1\), and either of the following
+conditions: its lower return value is \(1\), or its
+monodromy vanishes. Each such branch has embedding dimension
+at most \(10+4g\). The unmarked old split family with fixed
+trivial action on the Lagrangian is a smooth embedded chart of
+dimension \(9+3g\).
+\end{proposition}
+
+An Artin deformation of the de Rham middle has semistable periods
+with the same graded type. Moving its Lagrangian and its marked
+line gives explicit coordinates in which the first-order
+equations bound the tangent space. On the unmarked locus an
+inertia element recovers the Lagrangian, giving an embedded
+smooth chart of symmetric cocycles.
+
+\begin{proof}
+For an Artin deformation the de Rham middle is semistable.
+Indeed its potentially semistable periods have a filtration by
+copies of the original semistable middle; the finite inertial
+action is therefore unipotent, hence trivial in characteristic
+zero. Exactness on these layers shows that the period modules
+and their filtration steps are free over the coefficient algebra
+at each embedding. On one residue factor the return on the
+middle splits by its separated central values \(1,Q\) into two
+free lines with roots \(\mu,Q/\mu\), \(\mu\equiv1\).
+In their bases \(N\Phi=Q\Phi N\) leaves just the block \(n\)
+from upper to lower, with \((\mu^2-1)n=0\).
+The lower line is transverse to the positive filtration at each
+embedding by reduction and has induced filtration zero. It and
+its quotient are admissible: on restriction to \(E\) they are
+strict successive extensions of their admissible reductions.
+Thus it gives the unique unramified Galois line of parameter
+\(\mu\) in the middle. Its inverse image is a stable Lagrangian
+in the full representation. These constructions commute with
+Artin base change. The two indicated branch conditions mean
+\(\mu=1\) and \(n=0\), respectively. On any reduced irreducible
+germ satisfying the displayed equation one holds identically,
+since \(\mu+1\) is a unit in its central characteristic-zero
+completion.
+
+The moving Lagrangian and its line take \(3+1\) parameters.
+Choose symplectic coordinates adapted to them, first basis
+vector along the line. To first order the lower-plane action
+has differential
+\[
+ R=\begin{pmatrix}a\ell&c\\0&b\ell\end{pmatrix},\qquad
+ c\in H^1(K,E), \quad \dim H^1(K,E)=g+1 ,
+\]
+where \(\ell\) is a nonzero unramified additive character.
+For fixed \(R\) the possible upper symmetric blocks differ by
+\(Z^1(K,\operatorname{Sym}^2 U(1))\) of dimension \(3(g+2)\);
+Kummer theory gives \(h^1(K,E(1))=g+1\) and its coboundaries
+have dimension one. These data determine the framed deformation,
+so the initial bound is \(13+4g\).
+Differentiating the symmetric cocycle identity gives
+\([R\cup Y+(R\cup Y)^{\mathrm t}]=0\) in symmetric
+\(H^2(K,E(1))\). On the subspace \(c=x\ell\), local Tate
+pairing identifies cup with \(\ell\) with valuation up to
+a common nonzero scalar. Writing \(N_0=(N_{ij})\), its three
+entries are
+\[
+ 2aN_{11}+2xN_{12},\qquad
+ (a+b)N_{12}+xN_{22},\qquad 2bN_{22}.
+\]
+If \(N_{22}\ne0\), the last entry detects \(b\) and the
+determinant on \(a,x\) is \(2\det N_0\). If \(N_{22}=0\),
+then \(N_{12}\ne0\), and the first two equations are independent
+even after imposing \(b=0\). This proves the bound for the
+branch \(\mu=1\). On the branch \(n=0\), the homogeneous
+lift with \(R=0\) varying only \(Y_{22}\) by a uniformizer
+Kummer cocycle changes \(n\) nontrivially. Hence it subtracts
+one dimension in the fibre independently of the two constraints
+on the projection to \(R\). This proves the bound even at an
+isotropic line. For a completed locus defined as the intersection
+of the Artin test ideals, the same tangent calculation applies:
+a finite intersection already gives its image modulo the square
+of the maximal ideal, by completeness and the descending
+finite-length quotient criterion. Its middle embeds in a sum
+of tested middles on underlying \(E\)-representations. Exactness
+of semistable comparison and functoriality of the two separated
+blocks pass the branch condition to the tangent quotient.
+
+For the unmarked chart take the three coordinates of the
+Lagrangian and all \(3(g+2)\) symmetric cocycle coordinates,
+with trivial plane action. An inertia element with
+\(\varepsilon(\sigma)\ne1\) recovers the Lagrangian as
+\(\ker(\rho(\sigma)-1)\), also over a local Artin algebra because
+the quotient scalar differs from one by a unit. A local section
+of the symplectic flag chart then recovers the symmetric block.
+Finitely many evaluations recover its coordinates: on a finite
+dimensional space of actual cocycles all evaluations together
+are faithful, so a finite set of their matrix coordinates spans
+the dual. This gives the asserted embedded smooth chart.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-toric-crystalline-middle}
+On the genuine positive unit graph of the first proposition the
+twisted middle is crystalline of type \(0,1\) on every local
+Artin specialization of the reduced dominating closure. It
+suffices that the actual regular finite terminals have their
+general-type cuspidal transfers, local semistable comparison,
+Siegel fixed vectors and the joint mixed period readings of
+Propositions~\ref{prop:odd-rm-ordered-readings}
+and~\ref{prop:odd-rm-dyadic-period-slice}.
+\end{proposition}
+
+At each regular finite terminal the unpowered Siegel reading
+satisfies a Frobenius equation and a closed alternative involving
+monodromy. Imposing the alternative before projecting the period
+space preserves it on the high-weight fibre. The Hodge bound
+makes the unit root unique there, so the remaining condition
+applies to the indicated middle representation.
+
+\begin{proof}
+Let \(P\) be the return polynomial on a true regular finite
+terminal, \(x\) its arithmetic unpowered Siegel reading.
+In addition to \(P(x)=0\) it satisfies
+\[
+      N=0 \quad\hbox{or}\quad P'(x)P(Qx)P(x/Q)=0 .
+\]
+Here is the parahoric restriction behind this assertion. Suppose
+that the product is nonzero. Unitarize the spin parameter and
+remove an unramified square root of its central character;
+this scales all four entries by one constant. Write the resulting
+list in paired order as \(\sigma_0,y,y^{-1},\sigma_0^{-1}\),
+with \(\sigma_0\) the scaled \(x\). Both exterior entries are
+simple and neither has a \(Q^{\pm1}\) neighbor. Unless the
+middle entries are linked, the monodromy relation already
+gives \(N=0\). In the linked case their values are
+\(\eta Q^{1/2},\eta Q^{-1/2}\) for \(\eta=\pm1\).
+Genericity of the transfer forces a single length-two middle
+segment and two singleton exterior terms, by the same
+unlinked-segment criterion. The exterior singletons form a
+dual pair and the multiplicity-one symplectic block has its own
+alternating form. Their similitude centralizer is a torus and
+is connected. In the Iwahori classification this is IIa:
+in the notation \(\sigma\oplus(\chi\sigma\otimes S_2)
+\oplus\chi^2\sigma\), the exclusions of exterior links give
+\(\chi^2\ne|\cdot|^{\pm1}\) and
+\(\chi\ne|\cdot|^{\pm3/2}\). The packet is the generic
+\(\chi\mathrm{St}_{\mathrm{GL}_2}\rtimes\sigma\);
+the parameters and the parahoric computations are given in
+Miyauchi--Yamauchi, Sections~7.1--7.2, Tables~3 and~4.
+Its sole Siegel fixed line has a middle Jacquet reading
+(Section~7.2.2), contrary to the simple unlinked exterior
+reading. This proves the alternative at every terminal,
+independently of its slope.
+
+At each fixed high weight impose this union on the actual
+projective period test of
+Proposition~\ref{prop:odd-rm-dyadic-period-slice} before
+projection. The crystalline condition is the full crystalline
+closed locus in the local framed semistable space; the second
+condition is one polynomial in its return coefficients and the
+marked root. If the available graph reading is only \(y=x^e\),
+adjoin the finite monic variable \(X\) with \(X^e=y\),
+\(P(X)=0\) and impose the alternative with \(X\). Its
+projection is proper and every actual terminal supplies its
+individual root as witness. For several places take these
+unions independently and intersect before projecting.
+The transfer of closed proper tests in the cited proposition
+therefore gives this alternative on the reduced high graph.
+In detail, clear the fixed-weight denominators of the finitely
+many defining equations for the projected image. At the nonzero
+Gram terminals these equations hold at the stage precision;
+the Gram cutoff kills the other terminal types. On the Gram
+neighborhood the centered matrix letters have norm \(r<1\).
+Terms of total degree at least \(L\) can be grouped by their
+initial monomials of degree \(L\); the remaining integral
+polynomials act boundedly before one finite-model compression.
+The resulting errors are at most \(C_j r^L\) at that fixed
+weight \(j\), so passage to all \(L\) gives the closed conditions.
+No assertion that an arbitrary \(e\)-th root is the finite
+terminal's own reading is used.
+
+On a high unit fibre the first two slopes sum to at least
+\(j>1\), all slopes are nonnegative, and any root of
+\(X^e=y\) is a unit. A qualifying root of \(P\) is therefore
+the unique simple unit root; neither \(QX\) nor \(X/Q\) is
+a root. This forces \(N=0\) there. The middle is crystalline
+on these high slices after its algebraic twist. Its Hodge
+type after that twist is fixed, so the crystalline ideal for
+this actual middle vanishes on the reduced germ by the same
+local density, integral model and Artin base-change argument
+as in Proposition~\ref{prop:odd-rm-toric-donor}. This last
+fixed-type step applies to the rank-two middle; the full
+varying family has unbounded high Hodge degrees.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-toric-hyperbolic}
+After finite coefficient extension the fixed-multiplier old
+framed split family lies in a smooth embedded chart of dimension
+\(10+3g\) with an unramified first line and crystalline middle.
+There are two ordered charts through the center, corresponding
+to the isotropic annihilator lines of \(N_0\) in \(U^\vee\).
+On either the genuine unpowered parameter is \(S=1+b\) and
+the four return values are \(S,S^{-1},QS,Q/S\). The divisor
+\(b=0\) is the old split family. In particular the first
+reading equals one at each old split endpoint, and varies on
+the enlarged chart.
+\end{proposition}
+
+The nonsingular valuation form of the toric periods has two
+distinct isotropic directions. Opposite unramified twists along
+them separate the two return eigenvalues, while lifting the
+diagonal Kummer entries keeps the symplectic extension in its
+original frame. Inertia recovers the marked Lagrangian throughout
+this deformation, yielding both orderings through the central
+point.
+
+\begin{proof}
+On the old smooth chart put \(M=\operatorname{ord}_K[Y]\).
+Its two projective isotropic rows are simple distinct roots
+of a binary quadratic since \(M\) is nonsingular. After a
+finite extension and shrinking they have analytic representatives
+as the rows of an invertible matrix \(P_0\), in either order.
+Set \(Z=P_0YP_0^{\mathrm t}\). Its two diagonal classes have
+valuation zero and its off-diagonal valuation \(m\) is nonzero.
+At \(b=0\) the monodromy of the middle for a line \(L\) is
+the restriction to its annihilator row; these are exactly the
+two possible directions with crystalline middle which occur
+in this chart. The choice of rows changes coordinates in the
+proof, and the resulting representations will be expressed back
+in their given frame.
+
+Let \(\delta=\operatorname{unr}(1+b)\) over a sufficiently
+small disk with \(|b|<|2|\). It is defined on the full Galois
+group by convergent binomial powers on the unramified pro-two
+quotient. For either sign the cocycles of \(E(1)\) with
+valuation-zero class have continuous linear lifts to cocycles
+of \(E\langle b/r\rangle(1)\delta^{\pm2}\) which specialize
+to the original cocycles. To verify this use local Tate duality
+and Kedlaya--Pottharst--Xiao, \emph{Cohomology of arithmetic
+families of \((\varphi,\Gamma)\)-modules}, Proposition~2.3.7
+and Theorems~4.4.3 and~4.4.5, with derived specialization.
+For the dual twist \(\delta^{\mp2}\) the central dimensions
+are \(1,g+1,0\); splitting the unit differentials of its perfect
+local complex gives a single column of size \(g+1\), in
+degrees zero and one, zero at the center. Its derivative on
+the invariant is the nonzero unramified additive class
+\(\mp2\ell\), by the connecting homomorphism. Hence one
+coefficient is \(b\) times a unit on a smaller characteristic-
+zero disk and column reduction gives \(b\) and \(g\) zero
+coordinates. Duality for the original twist gives the analogous
+row in degrees one and two. Thus the specialization of
+\(H^1\) has dimension \(g\); it annihilates the unramified
+line since the latter is the specialization of a torsion class
+in dual \(H^1\), whose cup into the torsion-free top group
+vanishes. By local reciprocity this is exactly the valuation-
+zero Kummer subspace. At \(b\ne0\), \(h^1=g=h_f^1\) by
+local Euler characteristic and the Bloch--Kato crystalline
+dimension formula for the unramified twist of \(E(1)\).
+Lift a finite basis of the central classes and correct the
+central representative of each by an actual coboundary.
+Lift also a basis of the central coboundaries. The resulting
+continuous cocycles give the asserted linear map; scalar
+extension handles the varying coordinates in \(Z\).
+
+Lift the diagonal entries \(Z_{11}\) and \(Z_{22}\) by these
+maps with signs \(+\) and \(-\) and keep \(Z_{12}=Z_{21}\)
+unchanged. Write the result as \(Z_b\),
+\(D_b=\operatorname{diag}(\delta,\delta^{-1})\), and take
+\[
+ \rho_b(\sigma)=
+ \begin{pmatrix}I&Z_b(\sigma)\\0&I\end{pmatrix}
+ \begin{pmatrix}D_b(\sigma)&0\\
+        0&\varepsilon(\sigma)^{-1}D_b(\sigma)^{-\mathrm t}
+ \end{pmatrix}.
+\]
+Conjugation on symmetric matrices is
+\(Z\mapsto\varepsilon D_b ZD_b^{\mathrm t}\), so the
+three cocycle laws are exactly the representation identity.
+Conjugate back by the original coordinate change.
+The first line has character \(\delta\), and the middle
+extension uses the second diagonal, crystalline at every
+geometric point. Its crystalline fixed-type Artin condition
+follows from reducedness and the same local framed ideal as
+above. The full representation is semistable: its extension
+is the sum of the two crystalline diagonals and the
+semistable off-diagonal Kummer datum, mapped into the
+extension group of the two graded Galois planes. Pullback and
+pushout give the displayed extension in the semistable category.
+The nonzero off-diagonal valuation gives both cross monodromy
+entries. Its graded characters give the four values asserted.
+
+Inertia still recovers the Lagrangian as the kernel of
+\(\rho_b(\sigma)-1\) for \(\varepsilon(\sigma)\ne1\) on
+inertia, also over Artin rings. At \(b=0\) the unramified
+return on that plane is identically scalar on the whole old
+chart. Its derivative in \(b\) is conjugate to
+\(\operatorname{diag}(1,-1)\) up to the Frobenius convention.
+Thus a tangent vector in the kernel of the representation map
+has zero \(b\)-coordinate, and its old coordinates vanish
+by the recoverability in Proposition~\ref{prop:odd-rm-toric-tangent}.
+Finitely many matrix entries span the cotangent space, so the
+map on complete local rings is surjective. The extra parameter
+belongs to the representation itself, giving dimension
+\(3+3(g+2)+1=10+3g\). On strict smaller closed disks all the
+matrix norms are uniform over the compact local Galois group
+by continuity of the finitely many chosen cocycles; decreasing
+the radius of \(b\) imposes any prescribed closeness to the
+original chart, simultaneously for the two orders.
+\end{proof}

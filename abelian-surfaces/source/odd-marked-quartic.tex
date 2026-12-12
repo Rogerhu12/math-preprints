@@ -1,0 +1,155 @@
+\subsection{A determinantal model for the six marked points}
+\label{subsec:paired-odd-quartic}
+
+The following explicit model allows simultaneous control of
+\emph{all four} intersections of a line, including at real places.
+Let $x_1,\ldots,x_6$ be distinct geometric points of a projective
+line. Brackets $[ij]$ denote determinants of representatives, with
+the convention $[ij]=x_i-x_j$ in a common affine chart.
+For each unordered partition into two triples take the product of
+the three brackets within each triple, in increasing index order.
+There are ten products. Their common projective class is independent
+of coordinates and of the representatives: each letter occurs twice,
+and each change of basis contributes its determinant six times.
+Relabelling acts by a genuine signed permutation representation on
+the ten-dimensional coordinate space.
+
+Index these coordinates by the two letters $i<j$ on the side of
+letter $6$, multiply the coordinate by $(-1)^{i+j-1}$, and write it
+as $d_{ij}=d_{ji}$, with $d_{ii}=0$. Let $D=(d_{ij})_{1\le i,j\le5}$
+and let $W$ be the vector space of such symmetric zero-diagonal
+matrices with all row sums zero. Its dimension is five: a relation
+among the five row sums has coefficients satisfying
+$\lambda_i+\lambda_j=0$ for all distinct $i,j$, so they all vanish.
+Write $F$ for the determinant on the first four rows and columns;
+this computes the determinant of the form on the quotient by the
+all-ones vector, in the first four coordinate classes.
+
+\begin{lemma}\label{lem:paired-odd-quartic}
+Over characteristic zero the marked configuration space is an
+open of the geometrically integral quartic $X=(F=0)$ in
+$\mathbf P(W)$. The singular locus consists of fifteen lines,
+one for each pair of letters. The line for a pair is the locus
+where every product putting that pair together vanishes.
+If five letters are fixed and the sixth moves, their configurations
+trace a smooth plane conic and the plane cuts $X$ in twice that conic.
+These assertions are equivariant for permutations of the letters.
+\end{lemma}
+
+Weighted brackets of the six branch points give a symmetric form
+on a four-dimensional quotient whose determinant vanishes.
+Varying one branch point identifies a plane conic on the quartic,
+and the lower-rank strata control its singular and reducible
+possibilities. Cross ratios recovered from the matrix entries
+give the inverse on the configuration open.
+
+\begin{proof}
+Take the first five letters finite, put
+$f(T)=\prod_{i=1}^5(T-x_i)$ and $h_i=1/f'(x_i)$.
+Write $L(T)$ for the linear polynomial giving the bracket with
+the sixth letter, with $L=1$ allowed. Cancelling common factors
+of the Vandermonde product gives, up to one nonzero scalar,
+\[
+ d_{ij}=h_i h_j(x_i-x_j)^2L(x_i)L(x_j).
+\]
+Indeed the two derivative products cancel every difference
+involving $i$ or $j$ in the Vandermonde, counting their common
+difference twice; the sign from reordering is the sign in the
+definition of $d_{ij}$ up to a common sign. The row sums vanish
+by $\sum_i h_i x_i^a=0$ for $0\le a\le3$, obtained by comparing
+the degree-four coefficients in interpolation of $T^a$.
+The displayed matrix has rank three: the diagonal factors are
+invertible and the coefficient form of $(x-y)^2$ on $1,x,x^2$
+is nonsingular. In particular $F=0$.
+
+More generally replace $L(x)L(y)$ by $Axy+B(x+y)+C$.
+This still gives zero row sums. On $1,x,x^2,x^3$ the coefficient
+matrix of $(x-y)^2(Axy+B(x+y)+C)$ is
+\[
+ \begin{pmatrix}
+ 0&0&C&B\\
+ 0&-2C&-B&A\\
+ C&-B&-2A&0\\
+ B&A&0&0
+ \end{pmatrix}.
+\]
+Its determinant, expanding along the first row, is $(AC-B^2)^2$.
+The four evaluation rows at the first four letters form an
+invertible Vandermonde matrix, even after multiplication by $h_i$.
+This proves injectivity of the plane parametrization, the
+double-conic assertion for the sixth letter and nonvanishing of
+the quartic polynomial.
+
+In the four-dimensional quotient let $v_i$ be the five coordinate
+classes; any four form a basis and their sum is zero. At a form
+of rank three with kernel $k v$, the derivative of determinant
+is a nonzero multiple of evaluation on $(v,v)$, by the cofactor
+formula. It vanishes on $W$ exactly when $vv^t$ belongs to the
+span of $v_i v_i^t$, the annihilator of $W$. In the first four
+coordinates this says that all off-diagonal products of
+coordinates of $v$ are equal. Either at most one coordinate is
+nonzero or they are all equal. Thus the rank-three singularities
+have a zero row, say row $i$; this condition defines a projective
+line (the four remaining row-sum equations on six entries are
+independent). It corresponds to the pair $i6$. A configuration
+of distinct points has no zero entry and is smooth.
+
+Rank one is impossible because each $v_i$ is isotropic and they
+span. In rank two, pass to the nondegenerate binary quotient over
+an algebraic closure. Every $v_i$ maps into one of the two null
+lines. On each line the nonzero images number at least two,
+since their sum is zero. Thus the letters can be divided into
+a pair and a triple on the two axes, assigning any zero vector
+to the triple. Only the two-by-three off-diagonal block and its
+transpose can be nonzero, its rows are opposite and each has sum
+zero. These are the other ten projective lines. A point on the
+line for $ij$ has $d_{ij}=0$ and $d_{kl}=0$ for $k,l$ outside
+that pair; conversely these four vanishings and the row sums give
+just that line. All these matrices are singular points of the
+determinant hypersurface. This lists the entire singular locus.
+A reducible or nonreduced hypersurface in $\mathbf P^4$ has a
+singular locus of dimension at least two, by intersecting components
+or taking a repeated component. Thus $X$ is geometrically integral.
+
+To see that the parametrization is an open immersion, take any
+four of the first five letters. The identity
+\[
+ \frac{d_{ij}d_{kl}}{d_{ik}d_{jl}}
+   =\left(\frac{[ij][kl]}{[ik][jl]}\right)^2
+\]
+recovers the square of a cross ratio; permuting indices also gives
+the square of its complement. Subtracting these squares recovers
+the cross ratio itself. Relabelling the original ten products
+allows every quartet. Fixing three letters at $0,1,\infty$ hence
+gives a regular inverse wherever the ten coordinates are nonzero
+and the recovered remaining three letters are finite and distinct
+from each other and from the fixed ones. This open contains every
+configuration in that normalized chart. The image has dimension
+three and is dense in $X$; the inverse identities consequently
+hold throughout that open. The linear span of $X$ is the whole
+$\mathbf P(W)$, so the signed permutations preserve $W$ and $X$.
+This gives the double-conic assertion for every letter and proves
+the asserted labelling of all lines.
+\end{proof}
+
+The space of even subsets of six letters modulo complementation
+has dimension four over $\mathbf F_2$, with the nondegenerate
+alternating pairing given by parity of intersection. A permutation
+acting trivially fixes each two-element subset, hence is trivial;
+the symplectic group has order $15\cdot8\cdot3\cdot2=720$ by
+counting symplectic bases. Thus this permutation model permits
+any prescribed symplectic Galois action. In the double cover
+branched at those letters, the difference of a branch pair is
+two-torsion by the divisor of a ratio of linear forms. Even
+subsets give the classes of their sums minus half their
+cardinality times a hyperelliptic fibre; complementation gives the
+same class by the divisor of the double-cover coordinate.
+No pair gives zero, since a sum of distinct branch points is not
+a hyperelliptic fibre, and every nonzero subset class has a pair
+representative. This gives exactly the full two-torsion. Disjoint
+pairs pair trivially by the divisor formula for the Weil pairing
+(the two cross ratios agree). For a fixed pair, zero, itself and
+the six disjoint pairs already exhaust its eight orthogonal
+vectors, so every pair meeting it once has pairing $-1$.
+Twisting by the resulting finite permutation action gives a
+quartic in an actual projective four-space by linear descent.

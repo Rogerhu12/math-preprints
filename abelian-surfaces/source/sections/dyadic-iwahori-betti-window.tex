@@ -1,0 +1,686 @@
+\section{Iwahori refinements on the Betti family with Taylor variables}
+\label{dib:section}
+
+Use the old tame level, central character, effective dyadic
+marking, all-positive Taylor summand and moving good operator
+$x$ of Theorem~\ref{dba:approach}. Write $D=3[F:\mathbf Q]$.
+The arithmetic approximation in Theorem~\ref{dbn:nearby}
+uses a Siegel parahoric at every dyadic place. Retain the
+unpowered Siegel readings and all commuting away readings
+specified in that approximation. Use raw coset sums on
+algebraic cochains and the averaged action on the full Borel
+character complex. In the latter complex the full torus
+character includes its values on compact units.
+
+For use on the graph, fix the following convention for every
+character operation, including those on the right group-ring
+dual. Write $\nu$ for the similitude and put
+\[
+  \nu_0(g)=N_{F\otimes\mathbf Q_2/\mathbf Q_2}(\nu(g_2)),
+  \qquad
+  \xi_2(g)=\nu_0(g)|\nu(g)|_{\mathbf A_{F,f}}.
+\]
+Here $g$ is a finite adelic transporter. In the scalar
+comparison the algebraic test of
+Theorem~\ref{dba:approach} has character
+$\operatorname{Nm}(ab/\nu)^{k-3}$. Its right-flag version
+$W_0$ has exponents $(3-k,3-k)$ and central exponent zero.
+Use $W_0\otimes\nu_0$ on the central-$2$ sheet and its dual
+on cohomological coefficients. Change the smooth unitary
+normalization by $|\nu|$. The resulting right character
+operator has the extra factor $\xi_2(g)$.
+
+Indeed, for a positive rational transporter the ratio of the
+two archimedean determinant trivializations is the finite norm
+by the product formula. For the other components use the real
+signs in Corollary~\ref{cor:full-similitude-proper-spin}.
+This is the full character computation of
+Proposition~\ref{prop:native-regular-betti-sources} applied to
+the similitude line. The right fibre action supplies $\nu_0$;
+the dual fibre action is inverse, and reversal of the span
+inverts the transporter. Thus each lifted branch is tensored
+with the same line operation, with changes of representative
+accounted for by the compact character. The correction is
+multiplicative, so pullbacks to intersections and sums over
+lifts transport the original operator $[g]$ to
+$\xi_2(g)^{-1}[g]_+$, where the subscript denotes the new
+normalization. Apply this substitution to every word in the
+graph equations. At odd compact marks the factor is one,
+and for every finite transporter it is a dyadic unit: the
+valuation of each dyadic norm cancels that of the corresponding
+local absolute value and all odd factors have valuation zero.
+Consequently both graph resolutions, the Weyl projector and
+the weight and Taylor reductions retain the same equations
+after the change of coefficient. The formula also specifies
+the compact phase on the moment below. At a dyadic place $v$
+the multiplier for $\nu(g_v)=\pi_v^e$ is $u_v^e$, where
+$u_v=N_{F_v/\mathbf Q_2}(\pi_v)/Q_v$. For similitude one it
+is one. These factors are independent of the scalar weight.
+
+\begin{lemma}\label{dib:two}
+At a finite-extension Taylor point and a high parallel weight
+$k=2+j$, suppose the all-positive algebraic Siegel graph in
+degree $D$ has the common character in question with $x\ne0$
+and unpowered arithmetic Siegel readings $S_v\ne0$. Set
+$a_v=v_{Q_v}(S_v)$, with $v_{Q_v}(Q_v)=1$. It has an
+Iwahori refinement on the algebraic graph, retaining the
+given data, for which the two derived raw-sum readings in
+the algebraic plus normalization satisfy
+\[
+ v_{Q_v}(\lambda_{\rm BP}(t_{\alpha,v}))\le a_v+1,\qquad
+ v_{Q_v}(\lambda_{\rm BP}(t_{\beta,v}))=2a_v .
+\]
+The corresponding averaged readings subtract $4$ and $6$,
+respectively, from these valuations. The assertion holds on
+the graph at the stated Taylor point.
+\end{lemma}
+
+Pullback to Iwahori level is injective on the given parahoric
+character and preserves its first translation. The quadratic
+relation for a Levi reflection and the square of a second affine
+element bound the determinant of the other translation on this
+eigenspace. At least one refinement therefore satisfies the
+stated bound at each place.
+
+\begin{proof}
+Work first in the upper triangular chamber of the full similitude
+group at one place, with uniformizer $\pi$ and cardinality $Q$.
+In the antidiagonal symplectic basis put
+\[
+   t_1=\operatorname{diag}(1,1,\pi^{-1},\pi^{-1}),\qquad
+   t_2=\operatorname{diag}(1,\pi^{-1},\pi^{-1},\pi^{-2}),
+   \qquad c=\pi^{-1}I_4 .
+\]
+Write $[g]$ for the raw Iwahori sum in the unitary smooth
+conversion of the algebraic coefficient. On the level of
+singular cochains each sum pulls to the intersection level,
+translates the actual algebraic fibre and sums over lifts.
+In the marking of that fibre two such translations multiply
+as matrices in the algebraic representation. Changing a coset
+representative acts through the marking relation. The finite
+Taylor markings are away from two and commute with these
+operations. Thus the double coset identities hold on the
+unprojected algebraic graph, and on its all-positive summand
+and its cohomology after evaluation. The smooth unitary
+conversion is multiplicative on the similitude. For changing
+local multipliers one first uses the full tower including all
+permuted components. The derived translations used below have
+multiplier one and retain the based common-similitude marking;
+compare the finite-level and fixed-marking transport in
+Section~\ref{mct:section}. The central correction $[c]$ is
+invertible of valuation zero on this unitary central cut. In
+fact a power of the corresponding central idele belongs to a
+positive global scalar times the fixed compact centre by
+finiteness of the central narrow ray group. The rational
+algebraic scalar and its unitary correction cancel in valuation
+by the product formula, the compact factor has its prescribed
+unit phase, and the positive Taylor markings quotient by
+scalar residue units.
+
+To compare the two flag conventions, let $P$ stabilize the
+upper Lagrangian modulo $\pi$ and put
+\[
+ t_+=\operatorname{diag}(\pi,\pi,1,1)=(\pi I_4)t_1,\qquad
+ t_D=\operatorname{diag}(1,1,\pi,\pi).
+\]
+In the Tate frame with targets $\eta g$, the positive
+parahoric move of \eqref{dts:betti} is $t_+$. In paired
+coordinates let $U_+(X)$ and $U_-(X)$ denote the upper
+and lower shears by a symmetric matrix $X$. The targets
+represented by $g_X=U_+(X)t_+$, with $X$ modulo $\pi$,
+have lattices generated by the columns of
+$\left(\begin{smallmatrix}\pi I&X\\0&I\end{smallmatrix}\right)$.
+After division by $\pi$ these adjoin to the source lattice
+precisely the graphs complementary to the upper flag.
+Conversely projection to the lower half identifies every
+complement with one such graph, isotropy imposing symmetry.
+The quotient-leg matrices $\pi g_X^{-1}$ have diagonal
+blocks $I,\pi I$ and upper block $-X$. Thus the upper
+triangular slash representatives in
+Proposition~\ref{prop:odd-rm-old-refinements} and the Tate
+targets describe the same branches. In particular one must
+reverse the leg when passing from a slash representative
+to a target.
+
+Normalize the antidiagonal form by
+$\langle e_1,e_4\rangle=\langle e_2,e_3\rangle=1$.
+Let $j$ send the ordered basis to $(e_3,e_4,-e_1,-e_2)$.
+It preserves the two nonzero and four zero pairings.
+On $(a,b;\mu)$ its conjugation is
+$(a,b;\mu)\mapsto(\mu/b,\mu/a;\mu)$, preserving $a/b$.
+Put $r=t_1^{-1}j$. Then
+\[
+ r^2=-\pi I_4,\qquad r t_+ r^{-1}=t_D,\qquad
+ r I r^{-1}=I,\quad r P r^{-1}=P
+\]
+for the upper Iwahori $I$. Indeed both levels factor into
+a lower shear of depth one, the integral Levi (upper
+Iwahori in the Levi for $I$), and an upper shear of depth
+zero. For a matrix in either level the upper left block is
+invertible over the integers. Eliminate the lower left block
+by its product with the inverse pivot, then the upper right
+block by the inverse pivot times that block. Symplecticity
+gives symmetric shears in paired coordinates and the
+contragredient lower pivot times the similitude. Conjugation
+by $j$ interchanges the shear groups, preserving the indicated
+Levi level. Conjugation by $t_1^{-1}$ then subtracts one
+from the upper depth and adds one to the lower depth.
+This proves the level identities. More explicitly, in the
+antidiagonal basis its block matrix is
+$\left(\begin{smallmatrix}0&-I\\\pi I&0\end{smallmatrix}\right)$.
+Writing $Z$ for an upper block in that basis (symmetric
+after reversal of the paired coordinates), conjugation
+by $r$ takes the upper shear by $Z$ to the lower shear by
+$-\pi Z$. This identifies the individual representatives
+as well as their sums.
+
+Accordingly on the full algebraic graph one can use $t_+$
+in the upper chamber, or carry the entire graph to the
+right-flag chamber by $r$ and use $t_D$ there. The latter
+right cosets have representatives $U_-(\pi X)t_D$, with
+$\pi X$ taken modulo $\pi^2$. These are transported flags,
+not the original graph kernels in the original frame.
+In either chamber the coset representatives work for
+both $I$ and $P$: intersect the displayed shear factors
+with their translates. For $t_+$ only the upper ideal shrinks by a factor of
+$\pi$, and for $t_D$ only the lower ideal does, while the Levi
+is unchanged. For $t_1$ the same computation as for $t_+$
+applies since they differ by a central scalar. Consequently
+on pullback from $P$ the sum agrees with the $I$-sum.
+Trace back after pullback is the positive finite index,
+so the given character survives over the coefficient field.
+
+This change of chamber is made at each fixed algebraic
+weight, including the finite Taylor markings. Right
+translation by the normalizer transports both legs and
+the coefficient; its inverse gives the inverse operation.
+All components are retained and the Taylor operations away
+from two commute with the transport. Its two coefficient-line
+factors $\xi_2(r)$ and $\xi_2(r)^{-1}$ cancel. No uniform
+bound on the action of $r$ on varying algebraic lattices is
+used. The extra scalar $\pi I_4$ in $t_+$ acts as one on the
+trivial unitary sheet, also on its jets by the finite central
+projector. On the central-$2$ sheet this scalar contributes
+$u_v^2$ and $t_1$ contributes $u_v^{-1}$, in agreement
+with the factor $u_v$ for $t_D$.
+Write $l$ for its raw eigenvalue. The star action contributes
+$N_{F_v/\mathbf Q_2}(\pi)^{k-3}$. The arithmetic normalization
+removes the power $u_v^{k-3}$, so $S_v=Q^{k-3}l$ by
+\eqref{dts:betti} and $v_Q(l)=a_v-(k-3)$. This uses the
+individual unpowered correspondence on the fixed marking.
+
+Let $s$ exchange the two Levi coordinates and their paired
+coordinates, with $s^2=1$, and put $w=s t_2$. In the Iwahori
+algebra one has
+\[
+ \begin{gathered}
+ ([s]+1)([s]-Q)=0,\qquad [t_2]=[s][w],\\
+ [w]^2=[c][t_1]^2,\qquad
+ [t_1][s]=[s][t_1],\qquad [t_1][w]=[w][t_1].
+ \end{gathered}
+\]
+For the quadratic identity use the action on the $Q+1$
+Levi flags: $[s]$ sums over the flags different from the
+chosen one. For the other products count right cosets. For
+$s,t_1,t_2,w$ the counts are respectively $Q,Q^3,Q^4,Q^3$.
+Indeed the four positive root valuations of $t_2$, in the
+order $a/b,b^2/\nu,ab/\nu,a^2/\nu$, are $1,0,1,2$.
+In $w$ the Levi root interchanges the two opposite Iwahori
+root filtrations after its valuation-one contraction, with no
+index, and the other three give $0+1+2$. These indices follow
+by intersecting the upper root ideals $\mathcal O_K$ and lower
+root ideals $\pi\mathcal O_K$ with their translates, in Iwahori
+root coordinates. For $w^2=c t_1^2$, $s t_1=t_1s$ and
+$w t_1=t_1 w$ the counts are $Q^6,Q^4,Q^6$: $t_1$ adds one
+on each of the three Siegel radical roots. Each indicated
+product has multiplicative coset index and the group product
+belongs to the indicated double coset, giving multiplicity
+one there and no other coset. This proves the identities.
+
+The algebraic graph at the specialized point has
+finite-dimensional cohomology. Here only the finite regular
+model and its specialization in Lemma~\ref{dib:capture} below
+are needed. Their construction, through the comparison with
+the algebraic coefficient, uses the old middle-degree
+factorization and graph division independently of any
+refinement. Indeed a finite projective over the completed
+group ring gives a summand of finitely many copies of the
+finite-dimensional coefficient after specialization.
+On the common eigenspace of $[t_1]$ and the away operators
+keep its actual nonzero $l$, central character and previously
+chosen local readings. Both $[s]$
+and $[w]$ preserve this space. If it has dimension $m$ then
+\[
+    v_Q(\det[s])\le m,\qquad v_Q(\det[w])=m v_Q(l).
+\]
+Consequently $[t_2]$ has a nonzero eigenvalue with valuation
+at most $1+v_Q(l)$. After finite coefficient extension keep
+that eigenspace. Repeating at all $v$ retains the earlier
+choices since the different-place actions commute. This
+finite-dimensional calculation takes place on one specialized
+algebraic graph and is valid when its Taylor parameters are
+nonzero.
+
+Remove the central factors of $t_2,t_1^2$ and transport by the
+action of $r$, namely $(a,b)\mapsto(-b,-a)$ on derived
+cocharacters.
+The resulting translations are
+\[
+ t_\alpha=\operatorname{diag}(1,\pi^{-1},\pi,1),\qquad
+ t_\beta=\operatorname{diag}(\pi^{-1},\pi^{-1},\pi,\pi).
+\]
+In fact these are $\pi I_4$ times the conjugates of
+$t_2,t_1^2$, respectively. In this chamber $B'=rBr^{-1}$
+the positive roots in order are
+\[
+ a/b,\quad \nu/a^2,\quad \nu/(ab),\quad \nu/b^2 .
+\]
+Their depths in $I$ are $(0,1,1,1)$, and their valuations
+on the two displayed translations are $(1,0,1,2)$ and
+$(0,2,2,2)$. Thus their indices are $Q^4,Q^6$. In both
+cases representatives $nt$ can be chosen with $n$ in
+$N_0=I\cap\operatorname{rad}_u(B')$: conjugate the upper
+Iwahori decomposition by $r$, ordering its positive
+unipotent factor first by elimination with the opposite
+pivot. The torus and negative factors are contained in
+$tIt^{-1}$, leaving precisely
+$N_0/(tN_0t^{-1})$ as a coset space.
+The algebraic character on this
+chamber has derived exponents $(3-k,3-k)$ at each embedding.
+It adds $(k-3),2(k-3)$ to their raw valuations, respectively,
+by evaluation on these diagonal entries. The norm
+$N_{K/\mathbf Q_2}(\pi)/Q$ is a unit and its actual power is
+retained in character equalities. The bounds follow, and finite
+averaging divides the two sums by their indices. The positive
+monoid in the full upper torus modulo its centre is generated
+by $t_1,t_2$, as seen on the two simple root valuations. For
+the common-multiplier torus the indicated derived directions have
+finite index in those positive directions together with the
+actual centre and compact units. The commuting operators
+therefore have a common character with these same values.
+For rational moves replace $\pi^{e_v}$ by two and keep
+$2/\pi^{e_v}$ in the compact character; valuations in
+$v_2$ are multiplied by $e_v f_v$.
+\end{proof}
+
+\begin{lemma}\label{dib:capture}
+On a sufficiently small joint Taylor disc the all-positive Betti
+graph with regular effective Iwahori marking admits a bounded
+finite group-ring model before the coefficient operation.
+A uniform power of $x$ on this model factors up to homotopy
+through a finite projective in degree $D$. On its transposed
+dual the degree is $-D$. At a high scalar algebraic weight and
+a finite-extension point of this disc, an algebraic Iwahori
+character in degree $D$ with $x\ne0$ occurs on the full Borel
+distribution complex with the same averaged readings. A finite
+slope cutoff containing its strict interior translation
+preserves this occurrence.
+\end{lemma}
+
+With a regular Iwahori marking, a power of the middle operator
+factors through a projective term before choosing coefficients.
+On the dual complex this kills the obstruction to lifting an
+algebraic class through the distribution moment map. The compact
+interior translation then places that lift in the required
+finite-slope summand.
+
+\begin{proof}
+Take a small uniform normal subgroup $U$ of the effective
+Iwahori $I$; keep all cosets of $I/U$. Put
+$\Lambda=\mathcal O_E[[U]]$. At finite level use the regular
+marking $(\mathcal O_E/\varpi_E^m)[I/I_m]$ with $I_m$ normal
+and cofinal in $U$. This is the original ordinary Betti
+complex with regular local system; its dual has the inverse
+on group elements and transposes both legs of each span.
+The Taylor quotient of that dual is the transposed quotient.
+At the origin it is the finite cellular dual of the actual
+old complex. On the $x\ne0$ part ordinary and compactly
+supported cohomology agree by the boundary annihilation of
+Propositions~\ref{prop:odd-rm-finite-middle}
+and~\ref{prop:odd-rm-full-finite-middle}. A nonzero
+Taylor parameter need not be an old deck character.
+
+Applying the middle-degree argument before taking moments requires
+the following coefficient and convergence details.
+The regular dyadic marking and the positive Taylor marking
+give independent free orbits on the cells of the effective
+covers, as in the pre-spectral construction in the proof of
+Proposition~\ref{prop:marked-uniform-sen-action}. Include
+these dyadic levels in the finite pool used to choose $x_n$.
+At each finite positive stage the bounded cochains over the
+product of the finite group rings are free. The group-ring
+dual agrees on underlying scalar modules with the scalar dual:
+extract the coefficient of the identity from the group-ring
+pairing and recover the other coefficients by deck translation.
+This holds for the noncommuting group using the opposite ring
+on the dual. The finite-level upper annihilation and its dual
+hold for the same $x_n$, uniformly in the depth and rank, by
+the two cited finite-middle propositions. The elimination in
+Proposition~\ref{prop:odd-rm-graph-middle} therefore gives a
+bounded power $x_n^{m_0}$ factoring up to homotopy through the
+middle term over these very rings. On the upper side compose
+with $x_n$ to land the last surviving component in boundaries,
+lift by projectivity and subtract the homotopy. Do this down
+to degree $D$ and on the opposite dual up to degree $D$.
+Composing the two representatives removes both sides and
+factors through the middle term. Choose the maps before
+reducing the finite stages. Their fixed-jet ultraproducts
+and inverse limits give the factorization over the positive
+marked integral model with the regular $\Lambda$ action.
+
+In passing to the graph the individual factor maps need not
+preserve its equations. Apply the two Koszul resolutions in
+the proof of Proposition~\ref{prop:odd-rm-graph-middle} with
+base $\Lambda$ and central Taylor variables. For explicitness
+write $t=2q$ and $B_0=\Lambda[[z]]$ and use the auxiliary
+variables $Y_1,\ldots,Y_t$ of the positive deck group. Each
+column of the graph resolution in degrees $[-t,0]$ inherits
+the unprojected factorization. The column filtration then
+kills cohomology above $D$ by $x^{(t+1)m_0}$, and kills
+continuous dual Hom above $-D+t$ with any pro-free coefficients
+extended by $[[Y]]$. The other resolution has variables
+$Y_i-\bar Y_i$ acting on the graph, with $\bar Y_i^2$ in
+the maximal-ideal filtration. Replacing $Y$ by $Y-\bar Y$
+is an invertible substitution: any product of length $h$
+in the commuting $\bar Y_i$ costs at least
+$\max(0,\lfloor(h-t)/2\rfloor)$ filtration steps. The dual
+Koszul cohomology is concentrated in its last index $t$ in
+this calculation, giving the dual annihilation above $-D$
+over $B_0$ with any pro-free target. These arguments use only
+central variables and projectivity over the appropriate side
+of $\Lambda$. The bounded pro-free replacement is obtained as
+in that proposition by splitting the residue complex and lifting
+bases and contractible pairs over the joint maximal ideal.
+On this model the upper and dual lower eliminations give two
+maps representing powers of $x$, respectively zero above
+and below $D$. The composite, with the latter map applied
+first, factors through its degree-$D$ term.
+
+For the convergent finite model use the regular marking and
+the integral comparison in the proof of
+Proposition~\ref{prop:marked-uniform-sen-action}, before its
+conditional assertion about a chosen window. The finite
+Weyl average has denominator $8^q$ and the positive sign
+projectors use $(1+(a_v^2-1))^{-1/2}$ with
+$a_v^2-1\in(z)$. The coefficient of total order $h$ in their
+product loses at most $2h+4q$ binary digits. The idempotent
+$e$ so obtained is conjugated to $e_0=e(0)$ by
+$ee_0+(1-e)(1-e_0)$ after shrinking. Transport the differential
+to the old finite cellular model by the contraction and its
+convergent perturbation in the cited proof. At $z=0$ the
+$e_0$ summand is the old hyperspecial-at-Taylor model, with
+the full original dyadic marking. Its terms are finite free
+over $\Lambda$ after restricting to $U$. The projection,
+transfer and homotopies have coefficient losses bounded by
+$c_0+c_1h$: integral maps on pro-free terms preserve the actual
+adic lattice and products do too, as checked on the finite
+quotients. Coefficient extraction in $z$ is integral; inverse
+series with constant term one use at most $h$ positive-degree
+factors in degree $h$. The finite averaging cost for restoring
+$I/U$ can be absorbed in $c_0,c_1$. On $z=2^s Z$ with $s>c_1$
+the resulting finite matrices converge in the Banach norm of
+bounded measures. Transport the two elimination maps separately
+through this comparison and then compose; transfer maps preserve
+degrees, so the factorization is now through the finite
+degree-$D$ term. The transported homotopies converge on the same
+smaller disc. A fixed finite list of raw levels, intersections,
+good tests and translations uses these actual pullbacks and
+traces, which are integral before compression; their products
+and double coset identities are respected after compression up
+to homotopy. No equivariance of the middle factor maps for the
+affine Weyl generators is needed. Specialization to an algebraic
+coefficient agrees with its original graph: at a finite regular
+marking tensor the regular representation with the finite
+coefficient lattice modulo $\varpi_E^m$ and use the simplex
+formula. The comparison and graph quotient then commute with
+change of coefficients by their pro-free Koszul presentations.
+Passing to all $m$ and using the finite model gives the
+assertion with its actual coefficient action.
+
+Let $P^\circ$ be the group-ring dual of this finite ordinary
+model. Use its right module convention for the character
+operation. At an algebraic weight let $W_\nu$ be the
+irreducible algebraic coefficient dual to that on the original
+cochains, and $v_\nu$ a highest vector in the Borel convention
+of the character functor, namely $B'$ with the $N_0$ just
+computed at each dyadic place. Its compact weight has derived
+exponents $(3-k,3-k)$ with central exponent $+2$, with the
+similitude line $\nu_0$ included as above. For an
+analytic distribution radius on the effective Iwahori the
+moment map is
+\[
+       \mathcal D^s_\nu\longrightarrow W_\nu,\qquad
+       [i]\longmapsto i v_\nu .
+\]
+The matrix coefficients $i\mapsto \phi(i v_\nu)$ have the
+required right Borel law and are polynomial on opposite
+unipotent coordinates. The orbit spans by irreducibility
+and the Zariski density of an open compact; on the big cell,
+this density follows from successive one-variable identity
+theorems. Thus the moment map is a continuous surjection.
+It splits as a map of vector spaces by lifting a basis of
+the finite target. The compact centre and its phases act by
+the same character on both sides, and its kernel is stable
+under integration against bounded measures.
+
+Tensor this short exact sequence with $P^\circ$ at the
+chosen Taylor point. It remains termwise exact by finite
+projectivity. The dual factorization of $x^M$ through degree
+$-D$ kills $H^{-D+1}$ with the kernel coefficient. Thus
+the moment image on $H^{-D}$ contains $x^M$ times the
+algebraic cohomology, which contains its entire $x\ne0$
+primary. The other retained correspondences act compatibly:
+for a lift in a coset $nt$ the transposed smooth operation on
+$p\otimes w$ is $pnt\otimes(nt)^{-1}w$ on the intersection
+level. On the highest line $(nt)^{-1}v_\nu=\nu(t)^{-1}v_\nu$.
+To check the same scalar on every moment, represent a moment
+by $i v_\nu$ for $i\in I$. For a system of right cosets
+$n' t I$ of $I t I$, left translation by $i$ permutes the
+cosets. For the corresponding representatives write
+\[
+        i n' t=n t i',\qquad i'\in I .
+\]
+Then
+\[
+ \begin{aligned}
+       (nt)^{-1}i v_\nu
+          &=i'(n't)^{-1}v_\nu=\nu(t)^{-1}i'v_\nu,\\
+       pnt\otimes i'v_\nu&=pi n't\otimes v_\nu .
+ \end{aligned}
+\]
+The second equality is the balancing relation after summing
+back to the marked level. This is precisely the change from
+$p\otimes i v_\nu$ to $pi\otimes v_\nu$ in the original
+tensor. It retains the compact character of $i'$.
+Equivalently the two moment maps evaluated against any
+$\phi\in W_\nu^\vee$ are the same functions of $i$ after this
+reindexing and the scalar correction. Integrating that identity
+against a distribution proves compatibility on all analytic
+moments, without a density assumption on point masses.
+Thus in passing from the raw smooth action to the character
+operation the unipotent-averaged reading is
+$[N_0:tN_0t^{-1}]^{-1}\nu(t)$ times the raw reading, with
+the already fixed central conversion. This is exactly the
+normalization of Lemma~\ref{dib:two}. On the finite algebraic
+dual the characters of a commuting algebra and its transposed
+action agree, by dualizing its composition series.
+
+Finally split the compact strict interior translation into
+the chosen bounded-slope complex and its complement. On
+the complement $T-c$ is invertible for a retained eigenvalue
+$c$. Its image in a finite generalized $c$-space is zero,
+because every image vector is divisible by every power of
+$T-c$ and some power vanishes on that space. Moment capture
+therefore holds on the bounded-slope complex. Correspondences
+commuting up to homotopy preserve this decomposition on
+cohomology, by the same nilpotence and invertibility argument.
+A joint character of the image occurs in the socle of its
+local finite-dimensional summand after scalar extension.
+\end{proof}
+
+\begin{theorem}\label{dib:window}
+Shrink the target polydisc $Y$ of Theorem~\ref{dbn:nearby}
+and keep the same finite Taylor tests. There is a bounded
+strict-interior-slope window of the full Iwahori distribution
+complex on one joint weight and Taylor neighbourhood through
+the original point. For every finite-extension point $y\in Y$
+there are a lift to its indicated first-reading cover and a
+single full torus character on this window at scalar two
+and $z=z(y)$ realizing the stipulated good and unpowered
+Siegel tuple, including the nonzero moving tests. The two
+further derived translation bounds of Lemma~\ref{dib:two}
+hold in the limit with the corresponding limiting first
+slopes. One may retain the finite sum of the compatible
+original generalized primaries. Each nonzero such primary
+with $x\ne0$ is concentrated in middle degree; near the
+origin its finite projective middle module gives its derived
+base changes on finite local coefficient thickenings of the
+weight and Taylor parameters.
+\end{theorem}
+
+At each high weight the parahoric character has an Iwahori
+refinement with a common upper bound for the slope of a strictly
+positive translation. One Fredholm summand therefore contains
+these refinements over a neighbourhood of the original weight.
+Finiteness of its Hecke algebra and derived Nakayama give an
+actual character on each specified scalar-two fibre.
+
+\begin{proof}
+Keep $x,G$, the first readings and any prescribed finite
+list of extra commuting probes in the simultaneous assertion
+of Theorem~\ref{dbn:nearby}. The chosen geometric first
+readings are bounded away from zero near the original fibre:
+there are finitely many first-root sheets, their values are
+nonzero at that fibre, and the cover is finite. The other
+specified nonzero factors stay nonzero after the shrinking
+in that theorem. For each $y$ use its high-weight algebraic
+characters approaching the indicated tuple at this very
+$z(y)$. In the tail their first slopes are bounded by one
+constant $C$ independent of $y$ and of the probe list.
+Apply Lemma~\ref{dib:two} to these characters.
+
+Take as interior translation the product of the two derived
+directions at each dyadic place at the rational argument two.
+Its two simple-root valuations are positive at every place.
+In the averaged convention its slope in $v_2$ is at most
+\[
+       \sum_{v\mid2} e_v f_v\big((C+1-4)+(2C-6)\big).
+\]
+One can use any larger cutoff avoiding all term slopes at
+the original weight and Taylor point. The proof uses only
+an upper bound for this cutoff. At the Banach distribution
+radius the strict move maps the opposite unipotent coordinates
+into a smaller ball on each chart. Restriction between these
+two analytic radii is a norm limit of finite monomial
+truncations, since the degree-$j$ tail acquires the ratio
+of the radii to power $j$. The dual transition in the
+distribution action has the same finite-rank approximations.
+The finite cochain terms and their bounded coefficient-matrix
+actions preserve complete continuity. The character operation
+and fixed averaging factors are analytic on the compact
+weight chart: the diagonal uniformizer is removed in the
+chosen chart extension of a compact character, and the
+unit corrections are its actual evaluations on compact
+units. The algebraic values computed above are obtained by
+the moment formula. No interpolation of a varying integer
+power of a nonunit as an analytic unit on weight space
+is involved.
+
+Shrink the joint affinoid to keep, in all degrees, the coprime
+Fredholm factors for this cutoff. This gives the bounded
+complex of finite projective terms and its finite-slope
+summand, by the compact-operator splitting used in
+Proposition~\ref{prop:odd-rm-positive-weight-window}.
+Functoriality for the present finite diagram also follows
+directly: on homomorphisms between disjoint factors the
+difference of the two strict operators is invertible, by
+B\'ezout on the finite factor and invertibility of its
+characteristic polynomial on the complement. Thus a cross
+map commuting with the strict operator up to homotopy is
+null-homotopic. On a smaller $Y$ the points $z(y)$ all
+belong to this one Taylor ball. For every fixed $y$, a
+tail of its high weights belongs to the same weight ball.
+Lemma~\ref{dib:capture} puts the tuples in this finite
+complex with their complete torus refinement on the same
+Taylor fibre.
+
+Here are details of specialization of characters. For a
+finite list of commuting operators include the strict
+translation and both derived directions. Their image $H$ in
+the homotopy endomorphisms of the finite perfect complex is
+finite over the weight and Taylor affinoid, since the
+endomorphisms are the cohomology of a bounded complex of
+finite modules. Its spectrum is finite over that affinoid.
+The finite-dimensional cohomology points at high weights
+give points of this spectrum. For each finite list, extend
+the coefficient field first to a finite extension containing
+the coordinates of $y$, the retained lift in the finite
+first-root fibre, and the prescribed limiting values on the
+list. This fixes their embeddings throughout the comparison.
+In a common compact Berkovich
+affinoid there is a cluster point above scalar two and the
+same $z(y)$. The prescribed values on the list converge there,
+and inequalities bounding the valuations above are closed
+conditions, since they bound the absolute values below.
+Compactness here is that of the finite analytic spectrum;
+no compactness of the algebraic closure of the coefficient
+field is required. The first-root lifts belong to the actual
+finite fibre, so one can retain a common lift for the finite
+list.
+
+Every character of this finite image at the central fibre
+occurring in this way acts on its actual derived fibre.
+Indeed complete the base at that fibre after splitting its
+residual eigenvalues. The finite algebra becomes a product
+of its local factors, and their idempotents split the
+completed perfect complex. Completion is flat and commutes
+with its finite endomorphism cohomology, so a nonzero factor
+acts faithfully there as an image algebra. If its fibre were
+acyclic, the finite perfect summand would vanish by derived
+Nakayama, contradicting the nonzero idempotent. Its fibre
+cohomology therefore realizes the corresponding generalized
+character. The full commuting action on the finite fibre
+has only finitely many maximal ideals. For any finite probe
+list there is at least one pair of such an ideal and a point
+of the finite first-root fibre giving the required tuple:
+one can extend a finite-list character within the finite
+commuting algebra on that primary. These form nonempty
+subsets of a fixed finite set, nested under enlargement of
+the lists. Their intersection is nonempty. This gives the
+simultaneous assertion with the full compact phases and
+the bounds in the limit.
+
+At the original point separate the finitely many relevant
+joint primaries by a linear combination of finitely many
+commuting Hecke tests after coefficient extension. Coprime
+factorization, or the corresponding idempotent in the finite
+image algebra after shrinking, gives the continuation of
+their sum. Other summands can be excluded on a smaller $Y$
+whenever their old values differ on the prescribed tests,
+since the finite Hecke spectrum is proper over the base.
+On each retained primary $x$ is invertible. The universal
+middle factorization of Lemma~\ref{dib:capture}, after
+tensoring with the distribution coefficient, annihilates
+cohomology outside the middle degree; on the dual model
+this is degree $-D$. On its bounded perfect model successively
+cancel differential entries that are units on the residue
+complex. All degrees except the middle disappear by
+Nakayama, giving a finite free term on a smaller
+neighbourhood of the original point. Hence its derived
+specializations to the finite local coefficient quotients
+are precisely the ordinary tensors of that term, with the
+induced commuting actions and the old generalized primary
+on the successive coefficient layers. At $z=0$ the model
+is the original marked effective Iwahori completion. The
+compact support to ordinary comparison on the $x\ne0$
+fibre is the actual old boundary annihilation recalled in
+Lemma~\ref{dib:capture}.
+
+The object described here is the arithmetic middle module
+entering the geometric comparison of
+Proposition~\ref{prop:formal-canonical-closed-image}. To obtain
+a nonzero class on its minimal supported face one still needs
+a nonzero image under the particular closed-support map, with
+the required partial operators on that same primary as in
+Proposition~\ref{prop:scalar-two-taylor-return}.
+\end{proof}

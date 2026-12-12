@@ -1,0 +1,108 @@
+\begin{proposition}\label{prop:rm-ordinary-inertia-orders}
+Keep the hypotheses on $p,D,S,s$ at the beginning of
+Lemma~\ref{lem:rm-obstruction-inertia}. Suppose that $p\ge5$ is unramified in $K$, that $s$ is absolutely
+irreducible, and that the covariant summand is ordinary at one
+place $v\mid p$. Then $s|_{G_{K(\zeta_p)}}$ is absolutely
+irreducible unless $p=7$, $B$ has potentially good ordinary
+reduction at $v$, and the geometric endomorphism algebra of its
+good special fibre contains the compositum $E(\sqrt{-3})$ with
+its given copy of $E$. Outside this exception the complete
+compatible system is cuspidal of parallel weight two over $K$.
+If $p$ is inert in $K$, the absolute irreducibility of $s$ in
+the hypotheses follows already from the given assumptions on
+$S$ and ordinariness at $v$.
+\end{proposition}
+
+In the remaining congruence class of primes the possible orders
+of the inertia eigenvalues impose an additional restriction.
+Passing from the torus or the ordinary quotient to the
+corresponding characters then reduces the calculation to the
+inert-place obstruction.
+
+\begin{proof}
+The assertion for $p\equiv1\pmod4$ is
+Corollary~\ref{cor:rm-inert-ordinary-obstruction}. Suppose
+$p\equiv3\pmod4$ and that the cyclotomic restriction is
+reducible. The same normalizer argument gives an element
+$h\in I_{K_v}$ such that $\bar\epsilon_p(h)$ generates
+$\mathbf F_p^\times$ and $S(h)$ has projective order two.
+Write $\beta$ for the ordinary quotient character of the
+covariant summand. Its reduction takes values in $\mathbf F_p$
+by Lemma~\ref{lem:rm-obstruction-inertia}.
+Since the determinant is $\bar\epsilon_p$, the ratio of the
+two eigenvalues at $h$ is $-1$, so
+\[
+             \overline\beta(h)^2=-\bar\epsilon_p(h).
+\]
+For $p-1=2m$ with $m$ odd, the right side has order $m$:
+if $g$ is a generator it is $g^{m+1}$ and
+$\gcd(m+1,2m)=2$. In the potentially toric case
+Lemma~\ref{lem:rm-toric-inertia} makes the inertial eigenvalue
+ratio $\bar\epsilon_p(h)$, of order $p-1>2$. The local
+dichotomy of Lemma~\ref{lem:rm-definite-local-type} therefore
+gives potentially good reduction.
+
+Pass to a finite Galois extension of $K_v$ where $B$ has good
+reduction, and write $B_0$ for its geometric special fibre.
+After enlarging this field, $\beta$ is unramified, hence
+crystalline of slope zero. The unramified character has unit
+Frobenius eigenvalue since its image is compact. Crystalline
+comparison for an abelian scheme, or the connected--\'etale
+sequence of its $p$-divisible group and the Newton slopes, now
+gives a nonzero slope-zero part and $B_0$ has positive $p$-rank.
+The \'etale Tate space of $B_0$ is an $E_\lambda$-module.
+Since $E_\lambda/\mathbf Q_p$ has degree two and the $p$-rank
+is at most two, its $E_\lambda$-dimension is one and $B_0$
+is ordinary. Specialization of geometric $p$-power torsion
+gives a surjective $E_\lambda$-linear map onto this space,
+equivariant for the descent action of $G_{K_v}$. The resulting
+quotient agrees with $\beta$: over the good field it is the
+unramified quotient, whereas the ordinary line has nonzero
+Hodge--Tate weight at all embeddings. The same uniqueness
+identifies the quotient before restriction.
+
+The element $h$ acts on $B_0$ through an actual automorphism $J$
+of finite order: the generic descent isomorphisms extend to the
+good model and inertia fixes the residue field. Moreover $J$
+centralizes the specialized $E$, as $h\in G_{K_v}$. The action
+on the \'etale Tate space has eigenvalue $\beta(h)$, whose order
+$n$ is divisible by the prime-to-$p$ order $m$ just found.
+The action of $J^{n/m}$ on that space has a primitive $m$-th root
+as an eigenvalue. At any auxiliary prime $\ell\ne p$ the
+characteristic polynomial of this endomorphism has integer
+coefficients and degree four. Its action on $V_\ell B_0$ is
+faithful, so the polynomial annihilates the endomorphism itself
+and consequently annihilates the primitive $m$-th root.
+Thus $\varphi(m)\le4$. The odd possibilities are $1,3,5$:
+every prime dividing $m$ is at most five, and the powers $9$,
+$25$ and the product $15$ already have totient greater than four.
+With $p\ge5$ this leaves $p=7,11$.
+
+For $p=11$ one has $m=5$ and the characteristic polynomial just
+obtained must equal $\Phi_5$. The endomorphism therefore generates
+$\mathbf Q(\zeta_5)$, commuting with $E$. If $E$ were distinct
+from its unique quadratic subfield $\mathbf Q(\sqrt5)$, their
+tensor product would be a field of degree eight, mapping unitally
+and hence injectively into $\operatorname{End}^0(B_0)$. A
+commutative separable algebra in $\operatorname{End}^0(B_0)$ has
+degree at most four: take a primitive element of this algebra,
+multiply it by an integer to obtain an endomorphism of $B_0$,
+and apply its degree-four characteristic polynomial to it. Thus
+$E=\mathbf Q(\sqrt5)$, contradicting ramification of $11$ in $E$.
+
+For $p=7$ one has $m=3$. The automorphism $J^{n/3}$ has a primitive
+cube root as an eigenvalue on the one-dimensional $E_\lambda$-space.
+The map from the commutative algebra $E[J^{n/3}]$ to its action
+on that space has an image containing $E(\sqrt{-3})$. To identify
+this field inside the endomorphism algebra, observe that the
+algebra is a product of fields, since $J$ has finite order.
+The factor detected by the action contains $E(\sqrt{-3})$ and
+hence has degree at least four. As in the preceding paragraph
+the total degree of this separable algebra is at most four. Thus there is just one factor and it equals
+$E(\sqrt{-3})$. The stated exception follows.
+
+The automorphic conclusions and the assertion for inert $p$ now
+follow from the same real and imaginary lifting results and the
+same inert-place argument as in
+Corollary~\ref{cor:rm-inert-ordinary-obstruction}.
+\end{proof}

@@ -1,0 +1,150 @@
+\section{The occupied section and the strict old endpoint}
+\label{sec:odd-rm-occupied-terminal}
+
+Fix the full-similitude positive tower, scalar weight disk and graph
+of Proposition~\ref{prop:odd-rm-positive-weight-window}. Write
+\(w=8^q\), \(C_+=\prod_v(1+a_v)\) at the auxiliary slots, and
+\(V=wUx^MC_+G\) with the integral factors of that proposition.
+At each weight first take the filter limit over the same finite
+Taylor datum. Both the datum and the sequence \(k_j\) tending
+to infinity and \(2\)-adically to two are fixed before choosing
+the Hecke tests.
+
+\begin{proposition}\label{prop:odd-rm-occupied-terminal}
+Suppose an original point \(o\), donor ball \(U_0\) and enlarged
+affinoid \(D^+\) satisfy the propagation estimate of
+Proposition~\ref{prop:odd-rm-endpoint-test}. Let
+\(z:D^+\to\{|z_i|<1\}\) be the actual Taylor coordinates, with
+\(z(o)=0\). Assume the image of \(U_0\) is in the common
+small ball of Propositions~\ref{prop:odd-rm-graph-coefficients}
+and~\ref{prop:odd-rm-positive-weight-window}. Suppose
+\(Y\to D^+\) is the finite locally free cover, with a section
+on \(U_0\), carrying bounded integral analytic readings \(a,B_i\).
+Use \(a\) for the complete \(V\)-reading, and \(B_i\) for the
+specified fixed good operators and normalized individual dyadic
+Siegel translations. Require that \(v_2(a)\) is finite and constant
+on the section and finite with one common value \(s\) at all lifts
+of \(o\). At each point of the section assume there is one character
+of the scalar-two cohomology of the positive weight window at
+that point's \(z\) which realizes \(a\) and all of the indicated
+\(B_i\) simultaneously. All dyadic translations here are those
+of the full-similitude patches at the chosen parahorics.
+
+For each finite set of indices there are a lift of \(o\) and
+common characters on genuine regular old hyperspecial-at-the-
+auxiliary-slots cohomology whose readings converge to those of
+that lift on the specified indices and whose \(V\)-readings tend
+to its nonzero \(a\)-value. At a single lift of \(o\) the entire
+tuple of fixed good and individual dyadic readings occurs in the
+bounded-slope scalar-two distribution cohomology of the same
+fixed tame level.
+\end{proposition}
+
+Integral linear combinations of the moving readings let the
+reciprocal characteristic polynomials test a whole Hecke
+character at once. Uniform tail estimates give convergent limits
+on a common ball. On the prescribed section the factor belonging
+to that joint character vanishes, while the complementary factors
+stay bounded, forcing occupation at the endpoint.
+
+\begin{proof}
+For a finite list of the operators use integral combinations
+\(T=1+\sum_i b_i B_i\) with \(v_2(b_i)>0\), over one fixed
+finite coefficient field. The genuine good and dyadic operators
+commute with the first translation, the moving tests, and the odd
+markings. On the fraction-field eigenspaces the tests may therefore
+be simultaneously triangularized. Proposition~\ref{prop:odd-rm-graph-middle}
+gives a reciprocal polynomial \(P_{j,T}(z,X)\) with coefficients
+in the integral formal Taylor ring, taking \(H=UC_+GT\).
+At \(z=0\) its nonzero part is exactly the actual determinant
+on old untwisted cohomology. The zero-eigenvalue factors equal
+one. In particular this determinant includes \(w2^q x^M G\)
+in addition to \(U\); the scalar is independent of the weight.
+
+The tail bound of Proposition~\ref{prop:odd-rm-graph-coefficients}
+applies to this full operator. For the extra individual translation
+at \(v\), its diagonal coefficient on a multi-grade is a unit
+times a nonnegative power of \(\varpi_v\), so it preserves every
+intermediate lattice \(V_s\) used in that proof. Its source and
+target parahoric changes preserve the same lattices. Its cosets are
+fixed before varying the weight. This proves the same bound for
+the tests just specified. For \(T=1\) the constants hold on the
+entire initially fixed sequence, before any finite set of tests or
+subsequence. Thus the uniform bound on the number of candidate
+characters in Proposition~\ref{prop:odd-rm-endpoint-test} has its
+required quantifier.
+
+For a finite set of tests pass to a common subsequence on which
+every coefficient of every \(z\)-monomial in every reciprocal
+coefficient converges. This uses compactness of the integers of
+the fixed finite coefficient field and a countable diagonal
+selection. At a fixed reciprocal degree the integral power series
+then converge uniformly on every strictly smaller closed Taylor
+polydisk: bound its tails using the common coefficient norm one.
+The pullbacks to \(D^+\) are bounded analytic functions. Indeed
+quasi-compactness of \(D^+\) gives one strictly smaller radius
+containing its image. On \(U_0\) and at \(o\) all high
+polynomials have the required superlinear reciprocal tail by the
+same common small-ball estimate.
+
+It remains to check the zero on the actual section; this step uses
+its full joint character. Fix a geometric point of the section
+and put \(b=aT\) there, so \(|b|=|a|>0\).
+The finite projective window \(W\) on the joint weight and
+Taylor ball has its genuine finite characteristic determinant.
+At scalar two its determinant for \(VT\) vanishes at \(X=b^{-1}\).
+As \(k_j\) tends to scalar two this determinant at \(b^{-1}\)
+therefore tends to zero. At each sufficiently high weight,
+Proposition~\ref{prop:odd-rm-positive-weight-window} identifies this
+window with the bounded-slope summand in the graph complex of the
+same finite Artin tower with algebraic coefficients, at the
+section's \(z\). Its determinant for \(VT\) divides \(P_{j,T}\)
+on the derived fibre in degree \(D\). Indeed \(W\) is a
+\(V\)-spectral direct summand preserved by all the tests, and
+Proposition~\ref{prop:odd-rm-graph-middle} computes this particular
+middle cohomology determinant.
+
+The complementary factor remains bounded at \(b^{-1}\).
+Every nonzero \(V\)-eigenslot has integral individual readings.
+To see this, use the global integral characteristic polynomial
+of \(VB_i^h\), for each fixed positive integer \(h\), on the
+same high graph. It yields \(v_2(V)+h v_2(B_i)\ge0\) for
+nonzero \(B_i\). Increasing \(h\) gives \(v_2(B_i)\ge0\).
+Thus the value of \(T\) is a unit on those slots. For any
+\(L>v_2(b)\), the common bound
+\(v_2([X^i]P_{j,1})\ge L(i-C_L)_+\) bounds uniformly the
+number of slots with \(v_2(V)\le v_2(b)\), by the Gauss
+norm root count in Proposition~\ref{prop:odd-rm-endpoint-test}.
+Each of these factors has absolute value at most
+\(2^{v_2(b)}\) at \(b^{-1}\), since \(V\) itself is integral.
+Every other factor has absolute value one. The full determinant
+therefore tends to zero at \(b^{-1}\). Uniform tails permit
+evaluation of the coefficientwise limiting series there. This
+checks the required vanishing separately at every point of the
+section, for every fixed finite family of tests. The endpoint
+proposition now gives the first conclusion.
+
+For the second conclusion use the strict compact old \(U\) on the
+finite cellular complex with scalar-weight distribution
+coefficients. The fixed cells, integral coefficient action, and
+contracting local charts of Lemma~\ref{lem:odd-rm-parahoric-moment}
+give a completely continuous operator in each degree. On the
+old level all other factors of \(V\), including the moving
+good factors, have integral operator norm with their indicated
+scales. Consequently a common upper bound for \(v_2(U)\) contains
+the approached slots with \(V\) tending to a value of valuation
+\(s\), independently of the tests. Choose a larger cutoff missing
+the central slopes in every degree. Restrict the weight disk so
+that the corresponding coprime Fredholm factors split on the
+bounded cellular complex. Its selected terms are finite projective.
+At high weights the moment kernel has slopes tending to infinity
+by Lemma~\ref{lem:odd-rm-parahoric-moment}, so the same characters
+occur in this finite complex. At its derived scalar-two fibre the
+splitting gives exactly the fixed old bounded-slope distribution
+cohomology. Take the image of the commuting \emph{fixed} good
+and dyadic operators in the homotopy endomorphism algebra of
+this complex. It is finite over the weight affinoid. The second
+conclusion of Proposition~\ref{prop:odd-rm-endpoint-test}
+now gives one character and lift for all the specified readings.
+The moving factors in \(V\) enter the uniform slope bound.
+\end{proof}

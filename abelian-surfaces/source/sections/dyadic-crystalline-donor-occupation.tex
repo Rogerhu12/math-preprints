@@ -1,0 +1,873 @@
+\section{Crystalline occupation by the coherent dyadic donor}
+\label{dcp:section}
+
+For a donor with good dyadic reduction, the geometric pair
+of Theorem~\ref{thm:asmp-simultaneous-geometric-pair} and the
+relative equations of Theorem~\ref{thm:asmp-genuine-common-chart}
+supply the input to the coherent comparison. Propagation to the
+original surface requires an open set of simultaneous readings.
+The issue here is how to obtain it even when the chosen
+crystalline roots coincide at the donor.
+
+Let \(A/\mathbf Q\) have geometric endomorphism ring \(\mathbf Z\).
+Reduce its polarization to type \((1,2^{a_0}m)\), with \(m\) odd
+and \(0\leq a_0\leq1\). Fix a marked pair \(A_F,B/F\) as in
+Theorem~\ref{thm:asmp-simultaneous-geometric-pair}. Suppose that
+\(B/F\) has a holomorphic scalar-weight-two cuspidal transfer with
+its actual spin system, trivial unitary central character and simple
+global parameter. In this section \(B\) has good reduction at all
+\(v\mid2\). Write \(g_v=[F_v:\mathbf Q_2]\), \(f_v\) for the
+residue degree, \(Q_v=2^{f_v}\), and \(d=\sum_{v\mid2}g_v\).
+At each \(v\) choose a root \(S_v\) of its crystalline return
+polynomial with \(v_2(S_v)/f_v\leq1/2\). The reciprocal pairing
+with product \(Q_v\) supplies such a root. The multiplicities of
+these roots can vary with \(v\).
+
+The tower used below is the marked full similitude tower of
+Sections~\ref{dts:section} and~\ref{dso:section}, including all the
+components permuted by each correspondence. Write \(q\) for the
+number of Taylor places and \(s\) for the number of old framed
+places, including the \(d\) real places. The arithmetic input is
+the selected system of relative equations over the unrestricted old
+framed matrix space in Theorem~\ref{thm:asmp-genuine-common-chart}.
+In particular its selected minor at \(B\) is invertible over the
+coefficient field, with \(2q\) unsolved parameters before adjoining
+the interpolation parameter \(u\). Only this relative presentation
+is used at \(B\). Comparisons of the two endpoints on a single
+integral old polydisc use the separate precision and common-chart
+hypotheses of that theorem.
+
+\begin{theorem}\label{dcp:occupation}
+In this situation take the genuine regular auxiliary Frobenii,
+the simultaneous selectors and the sixteen matrix words of
+Lemma~\ref{dso:selection}, subject to the finite Taylor conditions
+of the selected relative system. The reduced weight-two coherent
+Hecke germ at \(B\), with its \(s\) frames, \(u\), the crystalline
+old conditions and the individual unpowered readings in the clusters
+of the \(S_v\), maps finitely onto the selected unrefined crystalline
+arithmetic germ at \(B\). Its image includes a rigid polydisc. On a
+polydisc arbitrarily close to \(B\) with distinct roots, one joint
+analytic sheet of the indicated clusters occurs. The dimension
+of the unrefined germ is \(10s-d+2q+1\).
+\end{theorem}
+
+The proof of Theorem~\ref{dcp:occupation} first uses the slope
+bound to isolate a simple first root at sufficiently large
+regular weights. Moving Frobenius tests recover the matrices
+and their period lines. The projective incidence retains these
+lines at scalar weight two, where several roots may coincide.
+After forgetting the lines, a finite injection on completions
+gives a polydisc in the image. A single joint choice of roots
+then suffices over a smaller disc off the discriminants.
+
+\subsection{The characteristic-zero systems on the coherent window}
+
+All normalizations in this proof use geometric Frobenius on \(H^1\)
+and the dual covariant matrices on the arithmetic chart. At a regular
+parallel weight \(k\), normalize a unitary representation \(\pi^u\)
+as \(\pi_0=\pi^u\otimes|\nu|\), where \(\nu\) is the similitude.
+On twists of the fixed-multiplier system the conventional period
+module at this weight has labelled Hodge degrees
+\[
+                 0,\quad j,\quad j+1,\quad 2j+1,\qquad j=k-2.
+\]
+It comes from the Galois system of \(\pi_0\) by the twist
+\(\varepsilon^{-j}\). The scalar line on the marked tower uses the
+unitary slash convention of Section~\ref{dts:section}. Thus the
+algebraic coefficient at a regular terminal has derived highest
+weight \((k-3,k-3)\) and can be linearized as
+\(\operatorname{Nm}(ab/\nu)^{k-3}\). This is trivial on the
+centre. Equivalently the norm factor in the slash operator
+compensates the action of a scalar on its two Hodge directions at
+each embedding. For an odd ideal this compensating norm is a
+two-adic unit. Its integral powers on the scalar sheet interpolate
+after raising the sheet step by a fixed power of two, by the
+binomial expansion for units congruent to \(1\) modulo \(4\).
+
+Retain the trivial \emph{finite} central character as well. The
+Taylor quotient divides by scalar residue units, so the compact
+central group \(K_Z\) is independent of the Taylor level. Put
+\(C=\mathbb A_{F,f}^{\times}/(F^{\times,+}K_Z)\). This finite
+narrow ray group acts by central translations on the unitary
+scalar coefficients. Representatives may be chosen trivial at the
+dyadic part modulo \(K_Z\), by weak approximation with signs.
+They act on the marked integral charts, commute with both legs of
+the comparison and with the scalar interpolation just specified.
+The sum of their actions is \(|C|\) on the required character and
+zero on the others. It has nonzero value at \(B\). Its
+characteristic-zero projector therefore makes the same cut on the
+open and proper modules.
+
+By Proposition~\ref{dso:occurrence} the open strict Hasse complex
+has a finite free summand \(M\) of positive rank, concentrated in
+degree zero over a polydisc in the scalar and \(2q\) diamond
+coordinates. At its centre \(b\) it has the actual eigenvector with
+readings \(S_v\). By Corollary~\ref{dts:family}, after the coprime
+primary cuts at the centre and a shrinking, each \(U_{\pi,v}\)
+and its inverse acts boundedly on \(M\). In particular on every
+geometric character \(x\) of this module,
+\(v_2(U_{\pi,v}(x))/f_v\leq C_0\) for a single \(C_0>0\).
+Here the uniformizer \(\pi\) is fixed at each \(v\). If the product
+used to construct the compact summand uses rational two, its
+precise relation to these readings is \eqref{dts:power}.
+This includes its unit action.
+
+The following comparison calculates the reduced image of this module
+at high weight. Choose weights \(k_h>3\) tending to
+two on the given scalar sheet and tending to infinity as integers.
+For each sufficiently large \(k_h\), the slope bound just proved
+implies \(3e_v f_v+e_v v_2(U_{\pi,v}(x))<k_h\) at every \(v\).
+Lemma~\ref{lem:old-cusp-comparison-cokernel} embeds the old
+subcanonical comparison cokernel into the old classical boundary
+quotient and gives concentration of the cone in degree zero.
+Proposition~\ref{prop:rm-small-slope-cusp-continuation}
+then kills the cokernel: every section of this simultaneous
+primary and all its Hecke translates are cuspidal on the
+marked tube, and the displayed inequalities are strict.
+Its extension to generalized eigenvectors applies since on a
+finite primary \(U^{-r}=\alpha^{-r}\sum_i\binom{-r}{i}N^i\)
+has norm at most a fixed constant times \(|\alpha|^{-r}\).
+The proper/open map is restriction and evaluation at the canonical
+parahoric flag. The full parahoric correspondence at a classical
+weight restricts there to its supplementary-kernel cosets. The
+target canonical flag is the image flag in that correspondence,
+by Proposition~\ref{dts:target}. Hence its normalized trace on
+the old restriction is the \(U_{\pi,v}\) of
+Proposition~\ref{dts:bounded}. On the proper model one can use
+the joint source with the parahoric lattices and their translates
+all retained. At a fixed coset its level is the intersection of their
+stabilizers. Both projections forget indices as in the two lattice
+description in the proof of that proposition. Pullback on the
+Hodge line along the universal isogeny, followed by trace on the
+finite Stein algebra of the projection, induces the classical
+correspondence. On the subcanonical ideals this trace preserves
+vanishing on the reduced boundary. Higher direct images for the
+two projections are those used for the proper columns in
+Proposition~\ref{dts:bounded}. For fixed \(k_h\) the scalar
+denominator of the dyadic normalization is fixed independently
+of the Taylor level.
+
+For use on the cone, the restriction arrow itself has a common
+integral bound. Write \(k_h=2+an\), using the Hasse power \(a\)
+of Section~\ref{dts:section}. Let \(p:Y\to X\) forget the
+parahoric planes on a marked proper chart. In the description of
+Proposition~\ref{dts:bounded} retain the initial lattice and the
+overlattice obtained by adjoining the chosen planes at all \(v\mid2\).
+Pair the latter by twice the initial pairing. Integrality holds
+place by place since the planes are isotropic and \(\pi_v\)
+divides two. The intersection of stabilizers is exactly the
+simultaneous parahoric level, and the projection forgets the
+second index. Apply \cite[Propositions~7.1 and 7.5, (7.2),
+(7.6)--(7.9)]{Lan17RamTor} to these indices and the common
+projective refinement. Thus the source of restriction can be
+computed with \(p_*I_Y\otimes L^{k_h}\), where \(I_Y\) is the
+reduced boundary ideal and \(L\) on \(X\) refers to the first
+lattice. On the tube the same computation holds in the two
+columns with coordinate \(T\) from \(X\), by
+Section~\ref{sec:actual-hasse-complex}.
+
+On the abelian part of the tube the canonical tuple gives one
+sheet of the finite \'etale flag cover. Its characteristic
+function \(e_{\rm can}\) has absolute value at most one, and
+extends to the normal generic tube of \(Y\) by
+\cite[Proposition~2.13(a),(b)]{Lutkebohmert22Extension}, since the
+omitted boundary is a nowhere dense analytic subset. Use
+\eqref{dts:conductor} on this fixed cover, with \(H\) pulled
+back from the first lattice. The bounded idempotent belongs to
+the finite normalization by the bounded-powers argument there.
+At each marked odd level tensor the same conductor map with
+the actual raw source ring. The canonical tuple depends only on
+the initial dyadic object, so the pulled-back idempotent on the
+generic fibre is exactly the required one. In particular no new
+conductor is taken at the higher level.
+
+Put \(r=\lceil n/s\rceil\) for the tube equation \(H^sT=2\).
+In a Hodge frame the formula
+\[
+       H^{sr-n}T^r\,\operatorname{Tr}_p(e_{\rm can} f)
+            =2^r H^{-n}\operatorname{Tr}_p(e_{\rm can} f)
+\]
+on the generic tube computes \(2^r\) times restriction of a
+proper section \(f\) in the weight-two trivialization. The
+selected sheet has degree one. The left multiplier has
+nonnegative exponents and transforms as a section of \(L^{-an}\).
+For the integral formula multiply by the conductor lift of the
+idempotent on the raw cusp module, then take the finite Stein
+trace in the two columns. This trace preserves the reduced ideal
+by the boundary valuation calculation of
+Proposition~\ref{dts:bounded}. Thus the cost is \(r\) plus the
+fixed conductor exponent, independently of the odd level.
+On the joint refinement the two orders of every comparison
+evaluate on the same flags, since odd isogenies carry the
+canonical group isomorphically and the dyadic target flag was
+verified above. After the fixed scalings their difference in
+the raw cusp quotient is two-power torsion, killed by two by
+the vertical valuation calculation in
+Section~\ref{sec:actual-hasse-complex}. The integral lifts to
+the two columns and the alternating homotopy on common affine
+refinements of Proposition~\ref{prop:rm-compensated-partial-siegel}
+therefore give bounded homotopies on the restriction arrow.
+
+On each side the augmented selector times the compact product
+factors through \(8^q\) copies of its old compact operator.
+Indeed the Bernstein translation lifts and its two Cartesian
+diamond squares in Section~\ref{sec:positive-translation-lift}
+commute with restriction. This supplies the two commuting
+squares on cohomology used in
+Proposition~\ref{prop:positive-cusp-comparison-gram}. The
+two factorizations here are applied to the proper and open
+complexes separately. At fixed high weight the proper complexes
+are perfect over the integral effective diamond group algebras by
+Proposition~\ref{prop:effective-diamond-augmentation}. They have
+a common degree range: take the uniformly bounded covers
+constructed in Section~\ref{sec:actual-hasse-complex} on
+the Iwahori models and their inverse images under the finite
+torsors. The homogeneous sections there lift over the
+valuation ring. Their common zero set is proper with empty
+special fibre and is therefore empty, so the same affine
+covers work on the proper models. On the fixed old proper complex one can use a bounded
+finite free integral model. Thus the genuine factorization gives
+the hypotheses of Proposition~\ref{prop:fourier-patched-window}
+at this weight, with the old compact operator absorbed in one
+of the finite old maps. The common integral homotopy bound follows
+from the integral coset factorization in
+Section~\ref{sec:positive-translation-lift} since the proper perfect
+models lift maps and homotopies over the original integral group
+rings. The open side has its compact central representative by
+Proposition~\ref{prop:jets-compact-centre}. On the restriction
+arrow the source and target projectors commute up to homotopy,
+as follows from the polynomial projector argument in
+Proposition~\ref{prop:window-deformation}. At fixed \(k_h\)
+choose the separating radius avoiding the spectra of both central
+chain models and restrict subsequently to the desired nonzero
+primaries. The cone of the resulting arrow of finite perfect
+summands is finite perfect. The coset maps
+commute with restriction before derived global sections, the
+fixed old proper complex has finite rank and the strictly
+improving move on the open old complex is compact. No uniform
+bound in the choice of \(k_h\) is used in this fixed-weight
+proper comparison. Odd good insertions
+commute with all these arrows. They act integrally before the
+single compact compression by
+Proposition~\ref{prop:integral-tame-mackey}. More explicitly,
+multiplication in the integral spherical algebra expands a
+product as a sum of double cosets with nonnegative integral
+multiplicities by successively partitioning the coset sets.
+The normalized good readings add only odd-norm unit factors
+and integral sums in the fixed-multiplier convention. The
+substitution on the Hasse columns for a tame composite is the
+substitution for that composite isogeny by
+Section~\ref{sec:actual-hasse-complex}. Its norm bound is
+independent of the number of its cosets. The same bound therefore
+holds for any integral polynomial taken before the one bounded
+compression. This is the uniform bound on polynomial tests below.
+
+Proposition~\ref{prop:positive-cusp-comparison-gram} now applies
+to \(M\) and to this very comparison cone. The pullbacks and
+sheet traces at the Taylor places preserve the individual
+dyadic moves by the coprime-kernel calculation there. Thus
+the old vanishing applies on the same slope range. The
+sixteen-word determinant is nonzero at \(b\) and zero on
+the reducible attachments in the specified finite comparisons.
+Restrict to the summand on which it is a unit. This selection
+uses no Galois attachment for a noncuspidal character. On each of the indicated
+high slices, comparison with proper cusp systems holds near all
+retained points over diamond augmentation. Every component of the
+reduced Hecke image of that slice is finite dominant over the
+diamond polydisc, since a nonzero base element cannot kill a nonzero
+matrix in a finite free module, and the same statement holds
+modulo nilpotents by taking powers. Thus every component meets
+augmentation. A function zero on a comparison neighborhood is
+zero on its component by injection of a local domain into its
+completion. This proves continuation throughout the reduced
+high slice, even when the radii of comparison depend on \(h\).
+
+\subsection{Moving matrices and regular-weight Frobenius}
+
+Let \(H\) be a fixed finite quotient recording the common finite
+data and the full residual matrix marking of the donor in the
+chosen order. At level \(n\) let \(G_n\) be the quotient unramified
+outside the old and Taylor places with quotient \(H\) and maximal
+pro-two kernel over \(H\). Its kernel has uniformly bounded
+generator number. Indeed over the fixed field of \(H\) the number of
+allowed places is bounded by \([F(H):F]q\) plus a constant, and
+the square-class bound follows from the unit group, the fixed
+two-part of the ideal class group and the valuations at these
+places. This bounds \(H^1(-,\mathbf F_2)\) and hence the number
+of generators. In this argument a retained regular system has
+the exact central character just selected, an absolutely
+irreducible attachment and the donor's residual semisimple
+law. Only such systems will need to factor through \(G_n\). Put
+\(G^*=\prod_{\mathcal U}G_n\), with the ultrafilter used to form
+the diamond and scalar window.
+
+Here are the finite tests producing its bounded representation.
+At stage \(n\) fix the first \(n\) high weights and the actual
+proper positive levels at these weights, including all diamond
+characters. In characteristic zero the subcanonical groups in
+these weights are concentrated in degree zero and consist of
+cusp forms. This is the vanishing and adelization used in
+Lemma~\ref{lem:old-cusp-comparison-cokernel} and
+Proposition~\ref{dso:occurrence}, applied at each of the finite
+levels. Use the genuine regular Galois attachments
+\cite[Theorem~2.7.1, Lemma~2.9.1 and Remark~2.9.2]{BCGP21}.
+Every proper global parameter on this finite list has reducible
+semisimple spin system. For the general-type cuspidal systems
+Theorem~2.7.1 applies at two as well. The real indices are
+\(k_h=k_{\tau}=l_{\tau}>2\) at every \(\tau\), the parity is
+constant, and the central character after the stipulated twist is
+exactly \(|\cdot|^2\). Include the actual donor and
+the classical cuspidal systems at the corresponding old
+levels in the finite list for comparison at the true centre.
+The boundary has already been treated geometrically.
+
+For the retained regular systems,
+\cite[Lemma~2.9.1]{BCGP21} excludes every parameter other
+than general type. Irreducibility of the attachment also
+allows the Frobenius-semisimplified comparison, including
+the monodromy operator, in \cite[Theorem~2.7.1(2)]{BCGP21}.
+At a finite place outside the old and Taylor sets the
+spherical parameter is unramified with zero monodromy.
+The place has odd residue characteristic, so the inertia
+action is trivial. On the kernel over \(H\) a composition
+basis makes the residual image upper unitriangular, a
+two-group. The congruence kernel of the integral matrix
+group is pro-two by its filtration with additive successive
+quotients. The representation therefore factors through
+\(G_n\). The residual law alone would not supply this
+ramification assertion.
+
+For \(g=(g_n)\in G^*\), choose lifts at level \(n\) to \(G_F\).
+For a list of words lift its letters and then multiply them, so
+that these are words in the same matrices on the entire list,
+even on an excluded terminal. The reductions to any prescribed
+precision \(m_n\) in the finitely many integral lattices of this
+list factor through a single finite Galois quotient. Chebotarev
+supplies a good prime realizing the class of each word there,
+away from all prescribed finite exclusions and the
+union of the exceptional sets of
+\cite[Lemma~2.9.1]{BCGP21} for this finite list of proper
+parameters. This is a quotient of \(G_F\) using the absolute
+lifts, before passage to the retained block. Use the four genuine
+spherical characteristic coefficients at that prime. The
+precision can be taken after specifying the levels, coefficient
+fields and finite weights. Take \(m_n-v_2|\Delta_n|\to\infty\)
+and absorb any fixed dyadic normalizations for the tests at the
+specified weights.
+
+One integral polynomial selector at stage \(n\) retains the
+prescribed residual law to that precision. Indeed finitely many
+characteristic coefficients distinguish its semisimplification
+from the other laws on this finite list. For each required
+coefficient with residual lift \(a_0\), the factor
+\(1-(a-a_0)^M\) is one modulo the maximal ideal when the
+residues agree and zero there otherwise, for \(M\) a multiple of
+all the residue multiplicative orders. Raise the product of
+these factors to a sufficiently divisible power. It then gives
+one or zero to the prescribed precision in all the finitely many
+coefficient rings. Include \(B\) in these tests. Its restriction
+to the fixed centre has value tending to one. Such integral
+polynomials act before compression, so the preceding uniform
+bound constructs their limit in the window. More explicitly the
+bounded matrices on each smaller closed polydisc have precompact
+restrictions there because, after a strict shrinking, coefficients of
+degree \(l\) are bounded by a constant times \(\eta^l\) with
+\(\eta<1\), and each bounded coefficient set is compact over the
+finite coefficient field. The ultralimit commutes with any fixed
+finite expression. Equivalently the construction uses the
+compatible finite jets of the completed positive window. Applying
+the Fourier trace test to the square minus the first power of
+the selector makes it an idempotent on the reduced image. Retain
+its factor through \(b\).
+
+For the characteristic-zero cut use the actual trace determinant
+of the chosen sixteen words, with the same coherent operators as
+in the comparison above. Write \(G\) for that determinant.
+Given a polynomial identity on actual retained tuples of group
+matrices, multiply its finite readings by the two selectors and
+by \(G\) whenever the identity uses factorization through
+\(G_n\), compatibility with monodromy or any other assertion
+on the irreducible locus. Use the integral central sum before
+dividing by its fixed order. At each finite stage form \(G\)
+from the true products of the sixteen absolute lifts, using
+one lift per letter throughout. Common
+denominators in a rational matrix identity are first
+cleared. At a reducible terminal the semisimplified matrices
+preserve a common proper summand and its complement, so their
+span has dimension less than sixteen and \(G\) vanishes there
+to the chosen precision. This also discards a reducible
+attachment of general type, regardless of its residual law.
+Every resulting simultaneous packet reading is therefore zero
+to the prescribed precision. For an integral test \(b_n\) with
+that property, any further commuting word \(z_n\) and any fixed
+polynomial in the compact operator, the supertrace of their
+product in every diamond character has the same accuracy up to
+the fixed polynomial denominator. Fourier inversion costs at most
+\(v_2|\Delta_n|\). Lemma~\ref{lem:fourier-positive-level} and
+Corollary~\ref{cor:fourier-positive-reduced} consequently give
+zero on the reduced proper high-weight image at the finite
+Riesz window, with the same insertions. The interpolation by
+polynomials in the compact operator in that result extracts
+this window. On a degree-zero module an occurring character has
+positive multiplicity, so testing also by all \(z_n\) separates
+each character, including those on nonsimple primaries.
+Apply the proper/open comparison above to reach the reduced
+coherent high slice. The high slices determine the whole reduced
+joint image. For an endomorphism of a free module of rank \(r\),
+vanishing on the reduced fibres gives vanishing of its \(r\)-th
+power as a matrix on each tested slice. Expand its entries in
+the diamond variables and apply the one-variable identity theorem
+in scalar weight. This argument also shows independence of the
+choices of spherical approximants in the retained reduced image.
+
+In particular the true good traces \(T(g)\) for all \(g\in G^*\)
+are uniformly bounded there and satisfy the finite symplectic
+matrix tests. Each trace is obtained using one integral good
+operator and one compression, independently of \(g\). At \(b\)
+it is the trace of the ultralimit of the donor's integral
+matrices, which exists by compactness (the donor factors through
+each \(G_n\)). The product rule for these matrices is preserved
+by taking limits, and the sixteen chosen constant words span
+their full matrix algebra. Apply
+Proposition~\ref{prop:bounded-marked-matrices} with this based
+donor realization. It gives actual matrices on one smaller
+affinoid, bounded uniformly in all the words. For \(a_0=1\)
+first use the self-dual coefficient lattice of
+Lemma~\ref{lem:even-polarization-marked-lattice} with
+\(\varpi^2=2\). Conjugation back costs at most one \(\varpi\).
+The uniform power-series bound just used allows a single strict
+shrinking to make every difference from the donor divisible by
+any prescribed fixed power of \(\varpi\) in the integral model by
+subtracting the constant term and scaling every centred parameter.
+Equivalently use the uniform shrinking in the last integral-model
+step of Proposition~\ref{prop:bounded-marked-matrices}. In the
+original order also divide the upper right block by \(2^{a_0}\)
+when testing a congruence. Taking account of this fixed extra
+loss gives the whole residual order marking, including both
+off-diagonal blocks. Apply Corollary~\ref{cor:moving-arithmetic-arrow} with
+the fixed quotient \(H\) above and the free order
+\(\mathcal R_{a_0}\) after extension of scalars to the
+coefficient integers. Its four blocks are the coordinates
+\((A,B,C,D)\) of the matrix
+\(\left(\begin{smallmatrix}A&2^{a_0}B\\C&D\end{smallmatrix}\right)\).
+Reduction is performed on these four coordinates. In particular
+the upper right coordinate \(B\) is retained when \(a_0=1\).
+The congruence just established identifies this reduction with
+the projection of \(H\) to the marked residual group. The other
+finite coordinates of \(H\) are allowed to have trivial image
+under that projection. The multiplier is the fixed cyclotomic
+one in the covariant frame, so it is the limit of the same
+finite-stage multipliers. At each precision take the relative
+frames from the based finite comparisons. The unrestricted
+based presentations therefore give the stabilized equations
+on all moving words and continuity at the fixed old places
+by that corollary. Conditions on the local periods are treated
+separately below.
+
+Fix now one determining regular weight \(k=k_h\).
+At a genuine irreducible terminal its conventional representation
+is semistable at every \(v\mid2\). Indeed the Iwahori fixed vector
+makes the semisimplified inertial parameter trivial, and full
+local--global compatibility in the irreducible case of the cited
+Theorem~2.7.1 gives trivial inertial type for the de Rham system.
+Its Frobenius on one unramified factor has a root equal to the
+actual eigenvalue of the unpowered \(U_{\pi,v}\). In detail
+the raw Siegel double coset on the parabolic Jacquet quotient
+has factor \(Q_v^{3/2}\) times a unitary spin reading.
+The coherent normalization in \eqref{dts:betti} multiplies this
+by \(Q_v^{k-3}\). On the Galois side the twist to \(\pi_0\)
+contributes \(Q_v^{-1}\), the local Langlands normalization
+contributes \(Q_v^{3/2}\), and the conventional Tate twist
+contributes \(Q_v^{k-2}\). Both give \(Q_v^{k-3/2}\) times
+the unitary spin reading. If the star normalization of the
+algebraic lattice uses \(\operatorname{Nm}(\pi)\), remove its
+unit power as in \eqref{dts:betti}. The geometric
+\(U_{\pi,v}\) used here already has this correction. The
+calculation uses only the individual classical Jacquet quotient and
+works for its subquotients by the same parahoric-to-Jacquet
+calculation used in Proposition~\ref{dts:spherical}.
+
+To test the period condition on the actual local extensions,
+put \(\Pi=(\widehat{*}_{v\mid2}G_{F_v})\,\widehat *\,\widehat F_{16}\).
+The extra letters represent the same sixteen matrices on the
+coherent family and on each terminal. Twist them too by the
+stated convention. Their Gram is still nonzero on the retained
+germ since each word matrix has simply been multiplied by a
+nonzero scalar. Apply Proposition~\ref{prop:projective-local-periods}
+and Corollary~\ref{cor:proper-period-formal-coefficients} to
+the projective cyclic-quotient chart of the enlarged residual
+determinant. Explicitly its base \(R\) is the continuous
+pseudodeformation ring of \(\Pi\). Its Cayley--Hamilton algebra
+is finite over \(R\) by
+\cite[Propositions~3.2, 3.6 and Theorem~3.7]{ASMWangErickson18}. The requisite finite cohomology follows from local square-class
+finiteness and the finite number of free generators. In the
+Grassmannian of rank-four quotients impose that the kernel is a
+left ideal and the determinant on the quotient equals the
+universal determinant. These conditions are closed by testing
+multiplication on finitely many module generators and comparing
+coefficients on their generic linear combination. The resulting
+projective chart has the required continuous actions and residual
+determinants even over its nonreduced special fibre. On the open
+Gram locus its representations over fields are precisely the
+unique simple realizations, up to isomorphism, since the sixteen
+matrices span \(M_4\). A nonzero vector is cyclic and presents
+this simple module as a quotient on the chart.
+
+Impose simultaneous semistability, the fixed labelled Hodge type
+and the finitely many Frobenius polynomials evaluated at the
+individual \(U_{\pi,v}\). The cited projective period proposition
+gives closed equations after clearing a fixed power of two at
+this weight. Proper projection gives finitely many equations
+on the determinant and operator readings. Nonzero Gram makes
+their simultaneous vanishing equivalent to the period test for
+the original local representations after finite coefficient
+extension, since every point in a nonempty proper fibre has the
+same simple representation of \(\Pi\). A closed point in that
+fibre suffices, and descent of the period conditions follows by
+scalar extension of \(D_{\rm st}\). For clarity, to transfer
+these equations by the preceding trace test, present \(R\) by
+finitely many centred characteristic coefficients \(x_i\) of
+ordinary words, as in Corollary~\ref{cor:proper-period-formal-coefficients}.
+At each stage truncate each lifted integral series far enough
+on the retained part of the finite list, where all the
+\(x_i\) have positive valuation. The truncations are integral
+polynomials also on the discarded systems. There the integral
+central sum, the residual selector or \(G\) already vanishes
+to the prescribed precision. Thus the product of the truncated
+test with these three factors vanishes to that precision on
+the entire list, without evaluating an infinite series outside
+its domain of convergence. On a strict
+neighborhood around the donor the \(x_i\) have common bound
+\(r_0<1\), using the integral matrix marking. Uniformity in
+\(h\) here follows for the residual centring from the analytic
+cyclotomic unit twist on the chosen weight sheet. For fixed
+truncation order \(L\), write the remaining tail as
+\(\sum_{|I|=L}x^I B_{I,n}(x)\) by assigning each remaining
+monomial to one divisor of degree \(L\). Each integral polynomial
+\(B_{I,n}\) has the common precompression bound proved above.
+The finitely many powers of the dyadic moves in these equations
+add only a fixed factor at this weight. The tails have norm at
+most \(C_h r_0^L\). Letting \(L\) increase identifies the
+transferred equation with the convergent period equation on
+the reduced coherent high slice. Consequently the actual local
+extensions on every determining high slice are semistable with
+the stated Hodge type and individual period readings.
+
+\subsection{The projective scalar-two graph and its image}
+
+Choose an irreducible component \(Y\) through \(b\) in the
+reduced joint Hecke image on \(M\), after the cuts already made.
+It is finite dominant over the scalar and diamond base and has
+dimension \(2q+1\). Each sufficiently high slice has a
+distinguished Herr line at each dyadic place. To see uniqueness,
+take the bottom two Frobenius slopes with multiplicity at \(v\).
+Over a splitting field they span an initial subobject. To construct one, refine
+a tie by a Frobenius-invariant flag at one unramified factor
+and transport it to the other factors. Monodromy lowers slopes,
+so this subobject is monodromy-stable. Write \(s_1\le s_2\)
+for these two slopes, normalized by division by \(f_v\).
+At each label the step \(\mathrm{Fil}^j\) has dimension three.
+Its intersection with the transported plane has dimension at
+least one. Since \(\mathrm{Fil}^0\) is the whole space, the
+induced Hodge degrees of the plane sum to at least \(j\) at
+every label. Weak admissibility, with Hodge heights averaged
+over the \(g_v\) labels, gives \(s_1+s_2\ge j\).
+The first line of the flag is killed by monodromy because
+there is no lower slope. Its induced Hodge degrees are all
+nonnegative, so weak admissibility on this line gives \(s_1\ge0\).
+The selected \(U_{\pi,v}\) is a root of slope at most \(C_0\),
+whence \(s_1\le C_0\). For \(j>2C_0\) it follows that
+\(s_2\ge j-s_1>C_0\). Thus the selected root is simple and
+its line is the first line just constructed. If a positive Hodge jump occurred on that line
+at one embedding, the averaged Hodge height would be at least
+\(j/g_v\), contradicting weak admissibility for \(j>g_v C_0\).
+Thus its induced filtration has degree zero at every embedding.
+The filtered-line comparison and the rank-one parameter with
+uniformizer reading \(U_{\pi,v}\) give a nonzero Herr period,
+primitive at each embedding. The quotient of its symplectic
+annihilator by the line has the two middle Hodge degrees
+\(j,j+1\) and is de Rham as a semistable \(B\)-pair.
+These observations verify the local input of the two-layer
+argument in Proposition~\ref{prop:odd-rm-first-period-jet} on
+the present coherent module.
+
+Here is the incidence to which that argument is applied. For
+the relative Robba module of the given genuine local matrices tensored
+by the inverse unramified parameter just specified, choose
+locally the perfect Herr complex in degrees \(0,1,2\) with its
+derived base change
+\cite[Theorems~4.4.3 and 4.4.5]{ASMKPX14}. In the projective
+bundle of its degree-zero term impose \(d^0\mathcal L=0\)
+for the tautological line. Use the product of these incidences
+at all \(v\). Their images are closed by properness and contain
+the high slices just proved. Hence the joint incidence dominates
+\(Y\), and the kernel has dimension one on a dense open, by
+upper semicontinuity and existence of the simple high fibres.
+Take the closure of this common graph and a closed point
+\(\tilde b\) above \(b\), enlarging coefficients. Its dimension
+is \(2q+1\), also locally at \(\tilde b\), by dimension theory
+for an irreducible rigid space over a field. The pullback of
+\(j\) is nonzero on the graph. By the principal ideal theorem
+a component of its scalar-two germ at \(\tilde b\) has
+dimension at least \(2q\). This procedure chooses a line
+actually reached by the family, including when the return
+at \(b\) is scalar on all four directions.
+
+The proof of Proposition~\ref{prop:odd-rm-first-period-jet}
+from its construction of the Herr complex onward uses only
+the local symplectic family, its weight character, the unique
+primitive high line and its de Rham middle quotient. All four
+objects have just been obtained on the present graph. In
+particular at each labelled embedding the near-one summand
+\(P_\tau\) of the two-layer differential module has rank four,
+with Lagrangian layer \(H_\tau\). The tautological map has
+nonzero evaluation \(l_\tau\bmod t^2\) at \(\tilde b\) since
+the central filtration has \(\operatorname{Fil}^2=0\).
+On the high locus the normalized logarithm after the middle
+twist is \(l_\tau\odot v_\tau\) with \(v_\tau\in H_\tau\):
+the two outer eigenlines have opposite weights and the middle
+quotient has zero logarithm on its zero-weight cluster by de
+Rham comparison. Symplecticity identifies the resulting
+endomorphism with this symmetric tensor, with the opposite
+outer line in the \(t\)-layer. The image of
+\(l_\tau\odot H_\tau\) has constant rank two once \(l_\tau\)
+is primitive on the two-layer module, since multiplication by
+a nonzero vector in the symmetric algebra over the residue field
+is injective. Thus these are closed equations there. They hold
+on the graph by density. On \(j=0\) the equation that the period is
+annihilated by the logarithm further gives
+\(\langle l_\tau,v_\tau\rangle=0\).
+These are precisely the local incidence equations of
+Proposition~\ref{prop:odd-rm-critical-completion}. They concern
+the two-layer period even if \(l_\tau\) belongs to \(H_\tau\).
+
+At good reduction the crystalline return on \(H^1\) is
+semisimple of common complex weight one. Indeed the return is
+induced by Frobenius on the good special fibre. The Frobenius
+endomorphism is central in its endomorphism algebra over the
+residue field. By Poincar\'e reducibility this algebra is a
+product of matrix algebras over division algebras. An element
+of its centre has separable minimal polynomial in characteristic
+zero. This same polynomial annihilates its action on rational
+crystalline cohomology. The eigenvalues have weight one by
+the Weil theorem for abelian varieties. Consequently at every
+\(v\) Proposition~\ref{prop:odd-rm-critical-completion} supplies
+a map of complete local rings
+\[
+   P_v\twoheadrightarrow T_v\twoheadrightarrow C_v .
+\]
+Here \(T_v\) is the true framed local Artin incidence, \(C_v\)
+its crystalline marked-line quotient smooth of dimension
+\(10+3g_v\), and \(P_v\) has dimension \(10+4g_v\). Recall its
+presentation. For each critical label take the hypersurface
+\(z_1v_1+z_2v_2=0\) on four independent smooth coordinates,
+with the \(z_i\) among the crystalline coordinates. Each other
+label contributes one free coordinate. All critical labels
+use disjoint coordinates. This is the feature that allows a
+critical donor line and independent collision multiplicities
+at different places.
+
+At every finite old odd place, purity holds for the donor by
+\cite[Proposition~2.8.1]{BCGP21}, applied to the abelian
+surface \(B\) over the number field \(F\). Passing to the
+dual reverses the centre of the weights and preserves purity.
+The fixed cyclotomic multiplier is unramified there, since
+roots of unity of two-power order lift from the residue
+closure. Lemma~\ref{dao:odd-smooth} gives smoothness of the
+unrestricted framed germ with this multiplier and dimension ten.
+At a good odd prime one may equally use its unramified old
+chart. With the
+multiplier prescribed, the Frobenius matrix has ten parameters.
+The closed unramified quotient has the same dimension as the
+smooth unrestricted germ and is therefore identical at this
+point. Only purity at the actual donor is used in this
+identification. Each real conjugation orbit is smooth of
+dimension six by its two complementary Lagrangian eigenspaces.
+
+Add \(s\) independent symplectic frames and \(u\) to the
+scalar graph. Let \(D\) be a domain of its completion at
+\(\tilde b\) on a component of dimension at least
+\(b_0=10s+2q+1\). Such a component exists by the dimension
+bound above, since frame coordinates and \(u\) are smooth.
+The unsolved independent Taylor coordinates and \(u\) are
+free over the enlarged old base since the chosen relative minor
+was solved over the unrestricted old space, so it remains a
+unit after all these base changes. Let \(T\) denote that
+relative formal space on the old \(T_v\)'s and the odd and
+real factors. Replacing each \(T_v\) by \(P_v\) gives a
+surjection \(P\twoheadrightarrow T\) with \(\dim P=b_0\).
+Indeed
+\[
+ \sum_{v\mid2}(10+4g_v)
+  +10\bigl(s-d-\#\{v\mid2\}\bigr)+6d+2q+1
+       =10s+2q+1 .
+\]
+The completed product \(P\) is a domain. Give all its formal
+coordinates order one. Its graded ring is the polynomial
+algebra in the smooth coordinates and the tensor product of
+the graded quadrics for the critical labels. This follows
+degree by degree since the defining equations are homogeneous
+in disjoint sets of variables. Each quadratic has rank four,
+so its affine hypersurface is geometrically integral in
+characteristic zero (a product of two linear forms has rank
+at most two). Products of these geometrically integral
+varieties over the coefficient field are integral. Separatedness
+of the degree filtration now gives the assertion for \(P\).
+
+For completeness consider the map \(T\to D\). On the original
+scalar family it reads the genuine stabilised matrices, the
+\(s-1\) relative frames, the simultaneous conjugating frame
+and \(u\). At a moving slot let \(d_1,d_2\) denote the two effective
+diamond characters and put \(e_1=d_2^{-1},\ e_2=d_1d_2^{-1}\).
+These are the first two spin characters of the marked torus.
+The two pairs define the same integral torus coordinates:
+\(d_2=e_1^{-1}\) and \(d_1=e_2e_1^{-1}\).
+For the actual inertia matrix \(I_i\) one has the unordered equation
+\[
+ \det(Z-I_i)=(Z-e_1)(Z-e_2)(Z-e_2^{-1})(Z-e_1^{-1}).
+\]
+At each positive Iwahori-level principal-series terminal the
+four characters are the semisimplified inertia of its Borel
+parameter, with the same characters on the four spin lines for
+any constituent of that Bernstein component. Indeed the
+pro-unipotent Iwahori fixes the vector, the compact torus acts
+through the marked diamond character, and projection to the
+corresponding principal-series inertial support is the
+finite-level Jacquet calculation of
+Proposition~\ref{prop:odd-rm-marked-taylor}. Only this symmetric
+polynomial in the four characters is required. On a reducible
+global parameter the Gram factor is zero. Thus the equality of
+coefficients transfers by the same finite Fourier test and persists
+on the reduced scalar slice.
+
+The arithmetic chart uses the based Frobenius and inertia
+matrices. In passing from geometric Frobenius on cohomology to
+arithmetic Frobenius on the covariant representation, choose the
+inverse tame inertia generator as well. In dual bases the two
+matrices are then \(\Phi_i^{\mathsf t}, I_i^{\mathsf t}\):
+the contragredient on a group element is its inverse transpose,
+and the chosen generators are the inverses of the former ones.
+This choice leaves the unordered inertia polynomial unchanged.
+The true finite-level tame relation gives commutation on every
+stabilized integral jet as the residue norms tend to one and
+the inertia values have two-power order. At the regular
+Frobenius donor the relative arithmetic chart uses the entire
+commuting inertia germ in these based matrices, as in
+Corollary~\ref{cor:asmp-strict-image}(2).
+After splitting the Frobenius polynomial in the completed
+local ring, its four idempotents cut the corresponding
+one-dimensional summands and a commuting inertia matrix
+preserves them. The based matrices therefore give the map
+to this germ directly. No ordered identification with the
+individual labelled diamond characters is used.
+
+The homomorphism \(T\to D\) is finite. In its reduced closed
+fibre the displayed monic equation fixes each effective
+diamond at its residual value. The unmodified scalar Hecke
+algebra is finite over these diamonds. Thus its reduced closed
+fibre is a point. Once the relative frames and \(u\) are
+fixed, the common frame centralizes the sixteen-word matrix
+basis and is scalar. Its symplectic scalar satisfies \(z^2=1\)
+and hence is one near the identity. Finally the projective
+coordinates on the graph record lines in the same degree-zero
+Herr kernel as the coordinates of \(T\) in the same frames.
+On the constant representation and parameter this kernel is
+the constant vector space tensored with the coefficients,
+by base change of its first differential over a field. Fixing
+the target line fixes its affine projective coordinates on
+the source. The resulting full closed fibre is Artinian.
+Finiteness follows by completeness. Some power of the source maximal ideal lies in the extended
+target maximal ideal, and successive expansions of a finite
+residue-module spanning set converge in the two maximal-ideal
+topologies. It follows that \(P\to D\) is finite. Every
+strict chain of primes of \(D\) contracts to a strict chain
+in \(P\). Indeed two comparable primes over the same prime
+of \(P\) give comparable primes in the fibre over its residue
+field, which is a finite-dimensional algebra. Its primes are
+maximal, and localization and passage to the fibre preserve
+the distinction between the two primes. If the kernel of
+\(P\to D\) were nonzero, all primes in the contracted chain
+would contain this nonzero ideal. Prepending the zero prime
+of the domain \(P\) would give
+\(\dim P\ge 1+\dim D\), contradicting \(\dim P=b_0\le\dim D\).
+Thus the composite \(P\twoheadrightarrow T\to D\) is
+injective and the first arrow is an isomorphism.
+
+Set the transverse variables \(v_\tau\) to zero at every
+dyadic place and keep the relative parameters, odd and real
+coordinates. The result is the completed smooth crystalline
+line incidence \(C\) and \(T\twoheadrightarrow C\).
+Write \(C_0\) for the selected \emph{unrefined} crystalline
+arithmetic germ with these same relative parameters. The
+crystalline dominance assertion of
+Proposition~\ref{prop:odd-rm-critical-completion} gives
+\(C_0\hookrightarrow C\). For the completed product assertion,
+each local injection is a strict embedding of filtered
+coefficient vector spaces in the maximal-ideal topologies.
+Indeed the preimages of powers of the target maximal ideal have
+intersection zero and in the complete Noetherian source they are
+cofinal with its maximal-ideal powers by the descending-ideal
+form of Chevalley's lemma. Equivalently a compatible nonzero
+class in their images modulo a fixed power would lift, by
+stabilization of the finite-dimensional images at each higher
+power, to a nonzero element of their intersection. Extend
+linear functionals on each finite-dimensional image to the
+ambient finite quotient. Such functionals separate all finite
+tensor-product jets, so the completed product remains injective,
+also after adjoining the free variables. If \(I=\ker(T\to C)\), lying over
+in \(T\hookrightarrow D\) gives \(C\hookrightarrow
+D/\sqrt{ID}\). The composite from \(C_0\) factors through
+the unmodified scalar-two coherent germ on its crystalline
+cut because its matrices and its monic first-root readings are the
+same after forgetting the projective lines. That germ is
+finite over \(C_0\) by the preceding closed-fibre argument
+with the last projective step omitted. Its dimension on the
+target is now \(b_0-\sum g_v=10s-d+2q+1\).
+This proves the finite injection on completions.
+
+All unmarked matrix entries and readings are analytic on the
+strict neighborhood constructed above. The relative minor and
+the old crystalline rings give the corresponding analytic
+map of germs. The finite-germ argument in the last part of
+Theorem~\ref{thm:actual-donor-occupation} applies. The analytic
+equations of the zero-dimensional closed fibre give monic
+power reductions after shrinking the base. Iterating those
+reductions bounds all source functions by a finite list of
+monomials as a module over a base polydisc. An element of its
+annihilator maps to zero in the completed local source and hence
+in the target by the injection. The finite image therefore
+contains that polydisc. The discriminants of the central
+root clusters are generically nonzero. In the crystalline
+filtered-module model perturb the semisimple Frobenius in a
+symplectic eigenbasis by a norm-one diagonal torus, retaining
+the pairing and determinant. Distinct roots form a nonempty
+open in this torus. A self-reciprocal cluster allows reciprocal
+pairs of independent diagonal parameters. The formal
+crystalline chart identifies those infinitesimal deformations
+with actual local parameters, as in the proof of
+Proposition~\ref{prop:odd-rm-critical-completion}. Off the
+finitely many discriminants and after a finite coefficient
+extension, the root clusters split into analytic sheets.
+The images of the finitely many joint sheets are closed and
+cover an irreducible small polydisc. One of them contains
+the whole polydisc. This proves Theorem~\ref{dcp:occupation}.
+
+The quantifiers in this statement allow a new local field at an
+odd prime for each prescribed comparison precision. In particular
+one can first choose the uniform open-image depth of
+Lemma~\ref{lem:asmp-uniform-open-before-donor}, then the precision
+\(N\) of the relative Taylor test and then a finite extension at
+three for the two marked geometric local objects at that precision.
+The simultaneous geometric-pair theorem includes the resulting
+local field among its input data. Its proof uses the chosen
+\emph{dyadic} completion to choose the open subgroup of the
+radical quotient and subsequently keeps the old completions
+relatively split in the interpolation. It imposes disjointness
+on the resulting \emph{global} interpolation field over the
+first geometric ground. There is no requirement that the
+assigned local completion at three be linearly disjoint from
+the local torsion field. This observation concerns the donor
+chart once the indicated local objects and global marked pair
+have been obtained. Passage from its occupied polydisc to an
+eigensystem for \(A\) uses propagation to the other endpoint
+and classical return there.

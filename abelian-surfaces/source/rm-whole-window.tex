@@ -1,0 +1,395 @@
+\subsection{The moving quotient on the entire original window}
+\label{rwt:section}
+
+There are two different comparisons on the original side. A
+character above a specified arithmetic point is enough to locate
+the occupied slice. In contrast, the dimension of the locus
+preserving a pair of planes concerns \emph{every} component of
+the original Hecke algebra through the centre. Unused Taylor
+directions in that algebra would invalidate the dimension bound.
+The following calculation is made before taking the slice.
+
+\begin{proposition}\label{rwt:words}
+Take the unshifted window of Theorem~\ref{irm:nearby} on the
+prepared field of Theorem~\ref{irb:betti}, with the word lists of
+Lemma~\ref{irb:probes}. Use the original old factors through
+the prescribed centre in Proposition~\ref{rwr:window}, and the
+spin normalization of Lemma~\ref{don:terminal}. The moving spin
+action on each such factor descends to the group $\Gamma^*$ of
+Lemma~\ref{lem:asmp-block-relative-tangent}. Its word matrices
+are bounded on every finite coefficient jet. On each old
+decomposition group they are continuous functions of the ordinary
+local ultralimit, including on the entire moving subgroup.
+
+At a positive Taylor slot let $\Phi,T$ be its actual based
+Frobenius and tame generator in the convention of
+Proposition~\ref{prop:odd-rm-marked-taylor}. With $U=\Phi+\Phi^{-1}$
+there are scalars $a,b$ in the original finite algebra such that
+\[
+              T=a+b\Phi+z_1 U+z_2\Phi U .
+\]
+Here $z_1,z_2$ are the two coordinates of the original positive
+graph at this slot. This identity persists on every completed
+scalar-weight branch, whether or not the parameter map to that
+branch is injective.
+\end{proposition}
+
+First fix the exact central character and select the residual
+characteristic polynomials on the finite interior cohomology. The corresponding projectors
+act as the identity at every Taylor order in the retained
+factor. The selected representations factor through the moving
+Galois quotients, and trace pairing transfers that assertion
+to the original family. Finally, mixed traces of Frobenius
+and inertia recover both coordinates at a positive place.
+
+\begin{proof}
+Keep the full unshifted algebra $B$ of
+Proposition~\ref{rwr:window}. Only $D_4$ is inverted. In particular
+$B$ is reduced, acts faithfully on the parameter module and
+is detected by the Taylor orders at the separating regular
+weights. The last assertion follows entrywise by taking Taylor
+coefficients first and applying analytic uniqueness in weight.
+A smaller weight ball about the centre still has such a grid,
+by the congruences on the regular weights. The proof below
+uses one of these weights at a time and arbitrary Taylor order
+at that weight. The group of moving words before descent is
+$G_*=(G_F)^{\mathcal U}$.
+
+\paragraph{The finite residual condition.}
+Let $L/F$ be the fixed finite normal extension in the definition
+of $\Gamma_i$. In particular it records the residual action of
+the original representation on a stable lattice, and the
+permutation of the two planes. Include its ramification in
+the old set $S$. At stage $i$ the only additional ramification
+allowed is at its Taylor set $Q_i$.
+
+Use the exact central factor throughout. In the unitary
+normalization the finite narrow central quotient $C$ is fixed
+since the positive levels do not change the central compact.
+The integral sum $Z_C=\sum_{c\in C}[c]$ of
+Proposition~\ref{prop:odd-rm-donor-galois} kills the other
+central characters. This is the factor used in
+Theorem~\ref{dba:approach}. It acts on the retained window
+as $|C|$, a nonzero constant, after transport by the common
+central twist of Section~\ref{don:section}. Explicitly, if
+$c$ also denotes the chosen central representative, the
+transported operator is
+\[
+                \sum_{c\in C}\xi_2(c)^{-1}[c]_+ .
+\]
+The factor cancels the change in each translation, and
+each $\xi_2(c)$ is a two-adic unit. In applying
+Proposition~\ref{dot:linear} below, multiply each test by
+$Z_C$ on the full finite interior, then divide by $|C|$
+on the retained window in characteristic zero. Thus only
+on the correct central summand are spin attachments required.
+A residual central character alone would not suffice.
+
+First shrink the weight ball once so that the actual old
+regular systems at augmentation on every retained factor have
+the same residual characteristic coefficients as the original
+system at every good prime. Indeed for each of the four
+coefficients the uniform estimate in Lemma~\ref{dft:old}
+bounds the $m$th power of the difference from the prescribed
+old eigenvalue by a quantity tending uniformly to zero, with
+$m$ the rank of that column. Take the bound strictly below one.
+All the coefficients used in this test are integral on a stable
+lattice. The norm powers in the good normalization are units at
+two. In particular the shrink is independent of the good
+primes in the following finite selections.
+
+Fix a separating weight. On the finite classical interior
+before the graph, work first on the trivial unitary central
+summand. Its discrete constituents have four-dimensional good
+attachments, including the reducible ones for proper parameters,
+by the interior comparison and the regular-weight argument of
+Proposition~\ref{prop:odd-rm-donor-galois}. The fixed central
+twist and the full group level are the ones just specified.
+Retain the systems on this summand whose four residual
+characteristic coefficients agree with the original ones
+on the absolute Galois group $G_F$. At this weight and
+level the list of systems is finite. Outside $S\cup Q_i$
+also omit the union of the exceptional sets in
+\cite[Lemma~2.9.1]{BCGP21} for the proper parameters on
+this list. Agreement at the remaining good primes is
+equivalent to the stated condition. Indeed take the finite
+joint quotient through which all the residual representations
+on the list and the original one factor. Each coefficient
+is constant on each conjugacy class of this quotient, and
+Chebotarev supplies good primes in every class even after
+any further finite exclusions. For each excluded system
+choose such a prime and a coefficient distinguishing it.
+All subsequent good probes at this stage avoid the same
+exceptional sets. Form products of absolute lifts of the
+words before evaluating on any of the attachments.
+
+For each distinguishing test write $C$ for the integral good correspondence minus
+the prescribed integral scalar. On the interior rational
+cohomology the good correspondences act semisimply. On a simultaneous
+summand, $1-C^{h!}$ tends as $h$ increases to one
+if its residual value for $C$ is zero, and to zero otherwise.
+This follows on reducing units in a finite extension modulo
+successive uniformizer powers. Take the product over the
+chosen tests. At stage $i$ choose $h$ large enough that this
+integral operator $e_i$ agrees with the indicated projector to
+the precision in Proposition~\ref{dot:linear}, enlarged for
+the changes of lattice there. Require also agreement with
+the identity to accuracy tending to infinity on the fixed
+retained old regular space at augmentation. This is possible
+by the first shrink and the same unit calculation on the finite
+old list. Neither the length of the list nor $h$ has to be
+bounded as $i$ varies.
+
+These products define operations at each fixed Taylor order.
+They use genuine integral good pullbacks and traces away from
+the level, hence commute with the deck and graph operations
+and have norm at most one before the fixed comparison maps.
+Products and powers preserve that bound. One can take their
+maps and homotopies at the largest coefficient precision and
+reduce to every smaller order as in
+Proposition~\ref{dot:linear}. Applying that proposition to
+$Z_C(e_i^2-e_i)$ gives an idempotent on the graph. At augmentation
+its action is the identity on the retained factor, by the
+old restriction and trace calculation of Lemma~\ref{dft:old}
+applied to these same products. In detail, restriction
+intertwines each good operation, and the trace back multiplies
+by the same index for the whole product, cancelled by the
+all-positive projection. Thus the induced idempotent at every
+Taylor order is the identity. Indeed, for the complementary idempotent $f$ on the
+order-$m$ module $M$ and the Taylor ideal $I$, the equality
+at augmentation says $fM\subseteq IM$. Consequently
+$fM=f^mM\subseteq I^mM=0$ when $I^m=0$. This argument takes place on the fixed
+regular weight and does not interpolate the $e_i$ as functions
+of weight.
+
+\paragraph{Descent of words.}
+On a retained terminal, all elements of $G_L$ have
+characteristic polynomial $(X-1)^4$ in the residual
+representation. Indeed the four coefficients agree on the
+good Frobenius classes and hence on the finite common residual
+quotient. The image of $G_L$ on the residual lattice is a
+finite two-group. Every element is unipotent in characteristic
+two, so its fourth power is one, and Cauchy's theorem excludes
+all odd prime divisors of the order. The kernel of reduction
+on the stable lattice is pro-two by the filtration by powers
+of the uniformizer. Therefore the full image of $G_L$ is
+pro-two. For a terminal with $D_{4,i}\ne0$ the sixteen matrices
+span the full matrix ring, so the attached system is
+absolutely irreducible. The regular interior and central
+cut give a cuspidal member on the totally real ground
+with $k_v\ge l_v>2$, $k_v\equiv l_v\bmod 2$ and central
+character $|\cdot|^2$ in the convention of
+Lemma~\ref{don:terminal}. Thus the irreducible clause of
+\cite[Theorem~2.7.1(2)]{BCGP21} identifies the full
+Frobenius-semisimplified parameter at every finite place.
+At places outside $S\cup Q_i$ the member is spherical,
+so that inertia is trivial and monodromy is zero. The
+common cyclotomic twist is also unramified there. It consequently factors through $\Gamma_i$, by the
+maximal pro-two quotient on the open kernel defining that
+group. For this assertion it suffices to consider the terminals
+with nonvanishing four-dimensional determinant.
+
+Suppose $u,u'$ are two moving words with the same image in
+$\Gamma^*$. At almost every stage in the filter their images
+in $\Gamma_i$ agree. For each of the sixteen fixed basis
+words $a_j$, transfer the scalar expression
+\[
+       Z_C e_i D_{4,i}
+        \bigl(\operatorname{tr}(u_i a_{j,i})-
+              \operatorname{tr}(u'_i a_{j,i})\bigr)
+\]
+using the actual spin trace readings. On the selected terminals
+the difference is zero whenever the determinant is nonzero.
+On the other terminals the projector tends to zero to the
+specified precision. The products inside each trace are
+formed before choosing the good probes. Use the common
+finite quotient for these finitely many probes, allowing
+the two lattice costs of Corollary~\ref{dot:tests}. The
+integral product bound for $e_i$ gives the same error estimate
+as there. Proposition~\ref{dot:linear} kills the expression
+at every Taylor order. Cancel the idempotent and the unit
+$D_4$. This works at every separating weight in the smaller
+ball, so the trace differences vanish in $B$. The trace
+pairing on the sixteen words is perfect and gives
+$s(u)=s(u')$. Stagewise surjectivity gives surjectivity
+of $G_*\to\Gamma^*$, proving descent.
+
+The compactness argument of Theorem~\ref{dft:action} for the
+sixteen-word frame applies before descent, so the word matrices
+and their inverses have a common bound on a smaller ball.
+Continuous projection to any fixed finite coefficient jet
+preserves boundedness. Its local continuity argument works
+also at every old odd place. Explicitly, for each finite
+quotient of the compact matrix closure of exponent $m$, the
+subgroup of $m$th powers in the local absolute group is open
+and has bounded word width, as in Theorem~\ref{dia:action}.
+Thus a moving tuple with local limit one is a bounded product
+of moving $m$th powers on a set in the filter and acts
+trivially on the quotient. The induced map on the constant
+group kills the same open subgroup. At real places the local
+group is finite and the assertion is immediate. This proves
+the required equalities on full moving local subgroups by
+lifting their elements before taking the quotient.
+
+\paragraph{The two effective coordinates.}
+The calculation giving the Taylor readings can be performed
+without a density assertion on the image of the donor component.
+Write $X_j,\delta_j$ for the four normalized Frobenius and
+inertia readings on the positive graph at the chosen slot, in
+the simultaneous order of
+Proposition~\ref{prop:odd-rm-marked-taylor}. The two identities
+to transfer are
+\begin{align}
+ \det(Z-\Phi)&=\prod_{j=1}^4(Z-X_j),\label{rwt:char}\\
+ \operatorname{tr}(\Phi^kT)&=\sum_{j=1}^4 X_j^k\delta_j
+                \qquad(0\le k<4).\label{rwt:mixed}
+\end{align}
+When the individual ordered roots are written on the splitting
+cover these are identities of symmetric expressions in the
+simultaneously ordered pairs. Splitting is harmless at the old
+point, since all four Frobenius roots are distinct there.
+
+Here are the finite-stage tests giving these equations.
+Keep the old tame level, the auxiliary Taylor levels, their
+unit diamonds, their ordered translations and the positive
+graph, and use the actual dyadic compact cut out at the fixed
+regular weight. These are the inputs in the finite-level
+calculation of Proposition~\ref{prop:odd-rm-ordered-readings}.
+That calculation works for any fixed dyadic compact.
+For the spin normalization before the common twist the four
+corrections to the raw unitary Bernstein readings at residue cardinality
+$Q$ in Proposition~\ref{prop:odd-rm-marked-taylor} are
+$Q^2,1,Q,Q^{-1}$, paired respectively with
+\[
+      d_2^{-1},\qquad d_1d_2^{-1},\qquad
+           (d_1d_2^{-1})^{-1},\qquad d_2
+\]
+on the two unit diamonds $d_1,d_2$. The same Weyl element
+acts on both tuples. Thus a common eigencharacter gives the
+characteristic polynomial and the mixed traces in
+\eqref{rwt:char}--\eqref{rwt:mixed}. More explicitly, the
+finite calculation uses the four characters of the
+semisimplified torus parameter on a geometric Frobenius and
+on the corresponding unit. On a filtration for monodromy
+the unipotent part acts trivially on each grade and
+Frobenius preserves the filtration. Taking traces of
+Frobenius powers times inertia therefore uses the same four
+pairs even in the presence of monodromy. Independent reorderings
+of the two tuples would not give these equations.
+
+For the central coefficient used here the change on the odd
+diamonds and Weyl representatives is trivial, and on
+uniformizers is a norm power by Section~\ref{don:section}.
+On the simple terminal the symplectic pairing identifies
+$\rho_{\pi_0,2}^{\vee}\varepsilon^{-3}$ with
+$\rho_{\pi_0,2}\varepsilon^{-2}$, since the multiplier of
+$\rho_{\pi_0,2}$ is $\varepsilon^{-1}$. Thus in this convention
+include the common factor $Q^2$ for a geometric Frobenius
+and the factor one for inertia in the stage readings. Use
+the actual norm powers at the stage, before taking limits.
+All these extra factors tend to one, since $Q$ tends to one
+two-adically at each slot. In the covariant convention of
+Lemma~\ref{dbc:conventions} the switch to arithmetic
+Frobenius and the inverse inertia generator transposes
+both matrices. This preserves the characteristic polynomial
+and the mixed traces by cyclicity. It also transposes the
+polynomial equation for $T$ in $\Phi$ with its coefficients
+unchanged.
+
+For precision in passing to the graph, take each difference
+in \eqref{rwt:char}--\eqref{rwt:mixed}, using characteristic
+coefficients for the first and based product words for the
+second. Clear translation denominators as in
+Proposition~\ref{prop:odd-rm-ordered-readings} and multiply
+by $Z_C D_4$ to discard the other central characters and proper
+spin systems. On the rational
+interior at the fixed weight these expressions are zero on
+the simultaneous characters. The power bound of that
+proposition kills their generalized parts: the bound is
+independent of the moving Taylor primes for this fixed
+coefficient and compact. In particular, the dimension of
+the space of marked vectors at each positive place is at most
+eight, and the number of these places is fixed. Apply
+Proposition~\ref{dot:linear} to the powered expressions. Indeed the good approximations
+for the finitely many needed words are made after the levels
+and lattices, at the precision of that proposition plus the
+basis-change costs of Corollary~\ref{dot:tests}. The ordered
+operators and diamonds are actual integral operations on
+the marked levels after the indicated clearing, and commute
+with the graph maps. Hence at every Taylor order the same
+powers vanish on the positive graph. The cleared factors are
+units on the retained factors, by the positive localizations
+and the choice of the sixteen words.
+
+For clarity, it is enough to have a bound uniform in Taylor
+order at each fixed weight. Taking the inverse limit kills
+that power on the Taylor ball at this weight. On the
+semisimple detecting neighbourhood at this very weight in the
+proof of Proposition~\ref{rwr:window}, a commuting operator
+whose power vanishes is zero. Indeed its action there belongs
+to the centralizer of the same simple-spectrum endomorphism,
+so is diagonal in a geometric eigenbasis. The simultaneous
+symmetric readings above commute with the separating
+operator: they use only the good action and the commutative
+auxiliary torus and deck actions, which commute with the
+old bad-place algebra, the dyadic actions and arithmetic
+Sen. Thus the differences vanish on this neighbourhood and
+all their Taylor coefficients vanish at the given weight.
+Analytic uniqueness on the weight grid proves the identities
+on the whole window. No bound for the power independent of
+weight is needed.
+
+The raw unitary spin pairs have product one, since their
+product is the central translation on the trivial unitary
+sheet. After the two norm corrections the respective products
+are $Q$ and $Q^5$. All three conventions therefore have
+$\nu=1$ at the stabilized slot. In the unaveraged Koszul
+complex of Proposition~\ref{prop:odd-rm-positive-betti-ball}
+the two relations are $\delta_1=P(x)$ and $\delta_2=P(y)$,
+where $P(X)=a+z_1(X+\nu/X)+X(b+z_2(X+\nu/X))$.
+The norm equation $P(X)P(\nu/X)=1$ supplies both reciprocal
+relations. Since the mixed sums are invariant under the
+simultaneous Weyl action, these identities hold for their
+sums after averaging and projection to the positive signs.
+In particular after ordering the distinct roots the graph gives
+\[
+       \delta_j=a+bX_j+z_1(X_j+X_j^{-1})
+                       +z_2X_j(X_j+X_j^{-1}).
+\]
+Indeed this is the expansion in its free characteristic
+algebra in Proposition~\ref{prop:odd-rm-positive-betti-ball};
+the change of basis is invertible by the computation in
+Theorem~\ref{irm:nearby}. The limiting tame relation gives
+$[\Phi,T]=0$. To see this on coefficient jets, the residual
+kernel at the auxiliary primes contains inertia, which acts
+through its tame two-part in $\Gamma_i$. For each fixed
+finite two-power quotient the residue cardinality is
+eventually one modulo its exponent. Equivalently, in the
+moving tame group the commutator is a $2^h$th power for
+every fixed $h$, and hence acts trivially. In fact the moving
+product of the tame two-parts is abelian and multiplication
+by every odd integer on it is surjective, since this holds
+at each stage. Every image of it in a finite quotient of the
+compact matrix closure is therefore an abelian two-group.
+Take $2^h$ divisible by its exponent and then use that the
+finite quotients separate points.
+
+On the splitting neighbourhood the distinct eigenvalues
+of $\Phi$ have unit differences after inverting two and
+shrinking at the old point. The corresponding four projectors
+have rank one, so $T$ acts on them by scalars. The Vandermonde
+matrix $(X_j^k)_{0\le k<4,\,1\le j\le4}$ is invertible there.
+Equations~\eqref{rwt:mixed} identify these scalars with
+the $\delta_j$. Substituting the graph equations gives the
+asserted matrix identity. The coefficients descend because
+the basis $1,\Phi,U,\Phi U$ is defined before splitting and
+the expansion is unique. Indeed the same four-by-four
+minor of the four flattened matrices that is nonzero at
+the centre solves for all four coefficients from entries
+of $T$ in $B$ on a smaller neighbourhood. This also shows
+that no extension of $B$ by auxiliary ordered readings is
+needed for the identity. At the centre the auxiliary inertia
+is trivial by Lemma~\ref{dft:old} and the original unramified
+representation on its sixteen-word frame. All conclusions
+now pass by quotient and completion, as required.
+\end{proof}

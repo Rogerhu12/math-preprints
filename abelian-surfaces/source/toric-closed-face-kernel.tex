@@ -1,0 +1,136 @@
+\subsection{The closed-face kernel for positive toric rank at two}
+\label{torc:section}
+
+Let \(A/\mathbf Q\) have geometric endomorphism ring \(\mathbf Z\).
+Suppose its potential semistable toric rank at two is one or two.
+Take the field, old tame level and central sheet of
+Theorem~\ref{dbr:return}. Put \(J=\operatorname{Hom}(F,\mathbf C_2)\),
+and fix an order on \(J\). Use the old Taylor augmentation \(z=0\).
+For the coefficient objects \(A_i,D_i,S_i\) and the nonzero scalar
+\(\zeta_i\) use the definitions in Lemma~\ref{bcr:comparison}.
+In this notation \(A_i\) is the closed restriction of the automorphic
+line in the \(i\)-th factor. Write
+\(e'_i=\zeta_i c_i[1]e_i:A_i\to D_i[1]\).
+
+\begin{corollary}\label{torc:closed-kernel}
+There is a full dyadic torus character \(\delta\) on the original
+Iwahori distribution cohomology at scalar weight two with the
+good spin readings of \(A_F\) and the following property.
+Write \(\mathcal R\) for realization on the simultaneous generalized
+\((\psi_A,\delta)\)-factor, in the common-similitude marking with
+all initial components and the specified compact and central character.
+For \(U\subseteq J\) put
+\[
+ C_U=\mathcal R\left(
+   \boxtimes_{i\in U} D_i\ \boxtimes_{i\notin U} A_i\right)[|U|].
+\]
+On this factor the proper scalar-two coherent complex has a bounded
+spectral sequence
+\[
+ E_1^{p,q}=\bigoplus_{|U|=p} H^q(C_U)
+   \quad\Longrightarrow\quad
+ H^{p+q}\mathcal R\left(\boxtimes_{i\in J}S_i\right),
+ \qquad p,q\geq0 .
+\]
+The component of its first differential from \(U\) to
+\(U\cup\{i\}\) is induced by \(e'_i\), with the tensor sign for
+the fixed ordering. In particular restriction to the all-closed
+face induces an isomorphism
+\[
+ H^0\mathcal R\left(\boxtimes_i S_i\right)
+ \ \simeq\
+ \ker\left(
+ H^0(C_\varnothing)\ \xrightarrow{\,\bigoplus_i e'_i\,}\
+ \bigoplus_{i\in J} H^0(C_{\{i\}})
+ \right).
+\]
+All these groups are finite dimensional on the chosen factor.
+If the joint arrow has rank strictly smaller than
+\(\dim H^0(C_\varnothing)\), the surface \(A/\mathbf Q\) is modular.
+\end{corollary}
+
+At each dyadic place the first reading gives slope zero for
+the translation associated with \(\beta\). At this slope the
+spectral sequence identifies the space of proper sections with
+the joint kernel of the first face maps. A strict rank defect
+of their direct sum supplies a nonzero section, to which the
+solvable descent criterion applies.
+
+\begin{proof}
+At the original point every unpowered geometric Siegel reading \(S_v\)
+is one by Theorem~\ref{dbr:return}. Apply Theorem~\ref{dib:window}
+at this point to obtain one actual full Iwahori character with all
+these readings, the prescribed good character and its compact phases.
+In the sum normalization Lemma~\ref{dib:two} gives
+\(v_{Q_v}(\delta(t_{\beta,\varpi_v}))=2v_{Q_v}(S_v)=0\).
+Here the translation has entries \(\varpi_v^{-1},\varpi_v^{-1},
+\varpi_v,\varpi_v\). Passing to the translation at the rational
+argument two multiplies this valuation by \(e_v f_v\) in \(v_2\),
+since the correction from \(2/\varpi_v^{e_v}\) is a compact unit.
+Thus \(v_2(\delta(t_{\beta,v}))=0<2\) simultaneously at every
+dyadic place, independently of the second reading chosen by
+Theorem~\ref{dib:window}. The good character satisfies
+Theorem~\ref{dzb:boundary}, since \(F/\mathbf Q\) is totally real
+Galois and its derived Satake parameters are those of \(A_F\).
+
+Lemma~\ref{bcr:comparison} therefore identifies the proper coherent
+complex on this character with the single global realization of
+\(\boxtimes_i\operatorname{fib}(e'_i)\). Use the two-column cone
+for each fibre, with \(A_i\) in column zero and \(D_i[1]\) in column
+one. Filter the resulting external product by its column degree
+before applying \(\mathcal R\). The term in column \(p\) is the sum
+over \(|U|=p\) indicated in the statement, and the associated
+arrows are the original morphisms of supported coefficients with
+all spectator factors retained. The bounded filtration gives the
+displayed convergent spectral sequence.
+
+The unshifted product with \(D_i\) in \(|U|\) positions and \(A_i\)
+elsewhere has realized cohomology in degrees at least \(|U|\) by
+Lemma~\ref{lem:asm-lower-cells}. At two its proof uses
+Theorem~\ref{dzb:boundary} on the same finite resolutions, as
+in Proposition~\ref{bcr:box}. Thus \(H^q(C_U)=0\) for \(q<0\).
+There is no differential into \((0,0)\). After the first page,
+a differential out of \((0,0)\) has negative second index. This
+leaves precisely the displayed kernel as the only term of total
+degree zero at infinity, and the edge map is restriction to the
+all-closed face. Finiteness follows from the common finite spectral
+factor on each of the finitely many resolving supported terms.
+
+A strict rank defect gives a nonzero section of the proper bundle
+of weight \((2,2;-2)\) on the selected generalized character. On a
+nonzero finite module for a local Artin Hecke algebra, the last
+nonzero power of its maximal ideal times the module contains a
+simultaneous eigenvector. The supported boundary comparison retains
+the cuspidal realization. Lemma~\ref{cc:finite-level}, in the
+finite-line application of Theorem~\ref{bcr:jordan}, keeps one neat
+level with the marked good operators. Restoring the original full
+similitude center by the norm twist gives smooth central character
+\(|\cdot|_F^2\), and undoing this twist gives the unitary good
+polynomials with roots \(q_v^{-1/2}\alpha\), where \(\alpha\)
+ranges with multiplicity over the Frobenius roots on \(H^1(A_F)\).
+Indeed the monic polynomial with these roots is
+\(q_v^{-2} P_v(A_F,q_v^{1/2}T)\). In the Euler convention
+\(P_{A_F,v}(T)=\det(1-T\operatorname{Frob}_v\mid H^1(A_F))\)
+the same polynomial is \(P_{A_F,v}(q_v^{-1/2}T)\). In fact the
+normalized roots occur in reciprocal pairs by the polarization,
+and their product is one, so the latter polynomial is monic
+with this same multiset of roots. This is the normalization of
+Corollary~\ref{cor:any-coherent-modularity}. The field \(F\) has
+solvable normal closure and \(A\) has type \(\mathbf A\), so that
+corollary gives the asserted modularity.
+\end{proof}
+
+In toric rank one the physical unramified line is singled out on the
+original semistable representation. Its return polynomial has roots
+\(1,\alpha,Q/\alpha,Q\), where both middle roots have complex
+absolute value \(\sqrt Q\), by Proposition~\ref{prop:asmp-toric-one-reading}.
+In split toric rank two the invariant unit plane has dimension two.
+The returned full torus character above is obtained on the actual
+Iwahori cohomology in both cases. The rank required in
+Corollary~\ref{torc:closed-kernel} concerns the restrictions on that
+same coherent diagram. On the strict Hasse domain the positive-rank
+construction in Section~\ref{sec:actual-hasse-complex} starts from a
+classical refined cusp section on its old tube. The proper period
+conditions of Proposition~\ref{prop:projective-local-periods} constrain
+the local systems on a projective parameter space. Neither calculation
+gives a value of the rank of this closed-face arrow for a general \(A\).

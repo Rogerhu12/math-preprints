@@ -1,0 +1,102 @@
+\subsection{Extraction from one parallel trace variation}
+\label{sec:asm-parallel-trace}
+
+There is a version of the closed restriction test which
+uses only the sum of the horizontal operators in the
+comparison with the arithmetic module. It requires one
+finite variation of order $d+1$.
+
+Keep $A$ and $\mathcal I$ of Section~\ref{sec:asm-scalar-jets}.
+Put $R'=A[u]/(u^{d+1})$. At every label use
+$(1+u,1+u;2)$, multiplying the original compact character by
+\[
+ \sum_{j=0}^d\frac{u^j}{j!}
+             \log^j\bigl(\tau(t_1t_2/\nu)\bigr).
+\]
+Specialize the initial character germ before taking
+square-zero quotients. The idempotent and paired bases of
+Lemma~\ref{lem:asm-scalar-idempotent} exist over $R'$:
+in the proof the lifting polynomial uses completeness,
+the period construction uses nilpotence of the diagonal
+increments, and the differences across the two blocks
+are still units. Substitution in the four character
+exponents gives the low operators
+\[
+      U_i=\begin{pmatrix}u&0\\-b_i&0\end{pmatrix}
+                 \quad (i\in\mathcal I)
+\]
+after the shift by three. Denote the new faithful image
+by $B'$. Reduction $B'/uB'\to B_A$ is onto with nilpotent
+kernel, because the matrices in its kernel raise the
+$u$-adic filtration. For any finite $B'$-module $P$
+projective over $R'$, each $b_i$ acts injectively on
+$P/uP$. Indeed the dimension argument of
+Lemma~\ref{lem:asm-scalar-cancellation} makes it a unit
+over the fraction field on the faithful central image,
+then also on $B'/uB'$ after that scalar extension.
+The module $P/uP$ is projective over $A$.
+
+\begin{theorem}\label{thm:asm-parallel-closed}
+Write $M=(\bigotimes_{i\in\mathcal I}(B')^2)\otimes_{B'}P$,
+with all tensor products over $B'$, and let $\pi:M\to P$
+take the first quotient coordinate at every label.
+Let $X_i$ be commuting $R'$-linear endomorphisms of $M$,
+with $X_i^2=uX_i$. Suppose
+\[
+ Z=\sum_i X_i=\sum_i U_i^{(i)},
+\]
+where the superscript specifies the tensor factor.
+Suppose $R'$-linear maps $q:M\to C$ and $s:C\to M$
+satisfy $sq=\prod_i X_i$ and $(Z-du)s=0$.
+There is an $A$-linear map $t:C/uC\to P/uP$ with
+$t\bar q=\bar\pi$. Bars denote reduction modulo $u$.
+\end{theorem}
+\begin{proof}
+First work over the polynomial ring $E[u]$ in
+characteristic zero and adjoin $x_i$ subject to
+$x_i^2=ux_i$. Successive division by the monic
+quadratics gives the square-free monomials as a
+free basis. After inverting $u$ the algebra is a
+product over the choices $x_i=0,u$. On the factor
+with $k$ entries equal to $u$ the product
+$\prod_{j=0}^{d-1}(\sum_i x_i-ju)$ vanishes for
+$k<d$ and equals $d!u^d$ for $k=d$. Freeness gives
+the identity before localization, hence also on $M$:
+\begin{equation}\label{eq:asm-falling}
+             d!\prod_i X_i=\prod_{j=0}^{d-1}(Z-ju).
+\end{equation}
+
+For $w=s(c)$ let $w_S\in P$ denote the coordinate with
+second positions exactly in $S$. Its row in $(Z-du)w=0$
+is
+\[
+          |S|u w_S=-\sum_{i\in S} b_i w_{S\setminus\{i\}}.
+\]
+Induction gives
+$u^{|S|}w_S=(-1)^{|S|}(\prod_{i\in S} b_i)w_\varnothing$.
+Indeed multiplying the row by $u^{|S|-1}$ gives $|S|$
+identical terms on the right by induction. The integer
+$|S|$ for nonempty $S$ is invertible. No power of $u$
+is canceled. With $S=\mathcal I$ this shows that
+$(\prod_i b_i)\pi s(c)\in u^dP$. Projectivity identifies
+each $u^jP/u^{j+1}P$ for $0\le j\le d$ with $P/uP$ by
+multiplication by $u^j$. The product acts injectively
+on each grade, hence on $P/u^dP$ by considering the
+first nonzero grade of a putative kernel element.
+Thus $\pi s(c)\in u^dP$. Its class under
+$u^dP\simeq P/uP$ defines $t$, since $u^{d+1}=0$.
+Finally $\pi Z=du\,\pi$. Equation~\eqref{eq:asm-falling}
+implies $\pi s q=u^d\pi$, proving the identity.
+\end{proof}
+
+At a punctured crystalline point with nonzero specialized
+multiplicity take the vector with all positions first and
+coefficient in the nonzero socle of that multiplicity
+as in Corollary~\ref{cor:asm-socle-closed}. Every $b_i$
+kills this coefficient. Consequently the vector is killed
+by $Z$ at $u=0$, and its image under $\bar q$ after
+specialization is nonzero by the theorem. This uses the
+whole specialized multiplicity, including the action of
+the local Artin algebra. Passage from this image to the
+actual cohomology of a closed support requires comparison
+of $C$ with its geometric specialization.

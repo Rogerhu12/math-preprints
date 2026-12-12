@@ -1,0 +1,92 @@
+\subsection{Semistability away from the obstruction prime}
+
+\begin{proposition}\label{prop:rm-obstruction-class-group}
+Let $p,D,S$ be as at the beginning of
+Lemma~\ref{lem:rm-obstruction-inertia}, so $p$ is odd, $p\mid D$,
+and $S$ is irreducible over $\mathbf F_p$. Suppose $A_K$ is
+semistable at every finite place away from $p$. Each of the
+following conditions gives a single parallel-weight-two cuspidal
+realization of the summand over $K$ at every coefficient prime.
+\begin{enumerate}
+\item $p\equiv1\pmod4$.
+\item $p\equiv3\pmod4$ and the ideal class number of
+$\mathbf Q(\sqrt{-p})$ is relatively prime to $p^2-1$.
+\end{enumerate}
+In particular this applies at $p=3,5,7$, with arbitrary
+reduction at $p$ and arbitrary splitting of $p$ in $K$.
+\end{proposition}
+
+After restriction to the cyclotomic field, a failure of absolute
+irreducibility produces invariant lines. Their permutation action
+constrains the quadratic fields involved, and a class group bound
+controls the residual characters on these fields.
+
+\begin{proof}
+Set $H=G_{K(\zeta_p)}$. It is normal of index dividing
+$2(p-1)$ in $G_{\mathbf Q}$. Suppose $S|_H$ is reducible
+over $\overline{\mathbf F}_p$. A unique $H$-invariant line
+would be globally invariant, which contradicts the absolute
+irreducibility of $S$ proved above. If there are at least
+three such lines then $H$ acts by scalars. Otherwise there
+are exactly two lines, and the entire image of $S$ preserves
+their unordered pair. In either case the image of $S$ has
+order prime to $p$. This follows in the scalar case from the
+index of $H$, and in the second case from the fact that its
+diagonal subgroup has order prime to $p$ and index at most two.
+
+Let $P$ be the fixed field of the kernel of the projective
+representation associated to $S$. At a prime $q\ne p$, inertia
+on $T_pB$ restricted to $G_K$ is unipotent by semistability.
+Therefore $I_q\cap G_K$ acts trivially on $S$. Every remaining
+inertial element has square one on $S$, and determinant one
+because $\det S=\bar\epsilon_p$. In odd characteristic it
+is scalar. Thus $P/\mathbf Q$ is unramified at every finite
+prime other than $p$.
+
+If $S(H)$ is scalar, $P\subset K(\zeta_p)$. If
+$K\subset\mathbf Q(\zeta_p)$, then $P/\mathbf Q$ is cyclic.
+Otherwise at least one prime $q\ne p$ ramifies in $K$: the
+quadratic discriminant formula shows that the only nontrivial
+quadratic field unramified at all finite places outside an odd
+prime $p$ is $M=\mathbf Q(\sqrt{(-1)^{(p-1)/2}p})$, which is
+already cyclotomic. At such $q$ inertia in the compositum
+generates $\operatorname{Gal}(K(\zeta_p)/\mathbf Q(\zeta_p))$.
+It must fix $P$, so again $P\subset\mathbf Q(\zeta_p)$ is
+cyclic. Cyclic projective image gives a geometric invariant
+line for $S$, by taking an eigenline of a lift of a generator.
+
+In the remaining case the two lines give a nontrivial
+permutation character and hence a quadratic subfield of $P$.
+The discriminant calculation makes this subfield $M$. The
+projective subgroup fixing both lines is cyclic, say of order
+$n$, by the ratio of diagonal entries. A generator has
+eigenvalues in $\mathbf F_{p^2}$ after choosing a representative
+in the image of $S$, so $n\mid p^2-1$. Interchanging the
+lines acts by inversion and has order two projectively. Hence
+$\operatorname{Gal}(P/\mathbf Q)$ is dihedral and
+$\operatorname{Gal}(P/M)$ is its cyclic rotation subgroup.
+The case $n=1$ has already been excluded by absolute
+irreducibility. At $p$ the projective inertia is tame cyclic
+and surjects onto the ramified group of $M/\mathbf Q$. Its
+generator therefore interchanges the lines, so its order is
+exactly two. Consequently $P/M$ is unramified at every
+finite place.
+
+For $p\equiv3\pmod4$ the field $M$ is imaginary. Class field
+theory gives $n\mid h(M)$, which contradicts the relative
+primality hypothesis. For $p\equiv1\pmod4$ the field $M$ is
+real. Complex conjugation belongs to the rotation subgroup and
+is nontrivial projectively because $S(c)$ has eigenvalues
+$1,-1$. Thus $2\mid n$. Quotienting the dihedral group by
+the squares of its rotations gives a Klein four extension of
+$\mathbf Q$, still unramified outside $p$. Its three distinct
+quadratic subfields contradict the same discriminant calculation.
+
+This proves absolute irreducibility on $H$. Apply
+Proposition~\ref{prop:rm-ramified-coefficients} if $K$ is
+real and Corollary~\ref{cor:rm-prescribed-polarization} if
+$K$ is imaginary. Finally $\mathbf Q(\sqrt{-3})$ and
+$\mathbf Q(\sqrt{-7})$ have class number one: the quadratic
+Minkowski bound $2\sqrt{|\operatorname{disc}M|}/\pi$ is
+less than two in both cases.
+\end{proof}

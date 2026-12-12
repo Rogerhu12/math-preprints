@@ -1,0 +1,250 @@
+\section{Tensor descent through nonreduced coefficient fibres}
+\label{dtj:section}
+
+This section gives a variant of
+Proposition~\ref{prop:asmp-mixed-recovery} in which the entire
+coefficient image at a determining weight can have nilpotents.
+In particular the auxiliary coordinates can remain present
+to arbitrarily high order when computing the mixed tests.
+
+Keep $A,V,B,o,E$ of Section~\ref{dsf:section}, using coordinates
+$w,z$ as in Section~\ref{dfd:section}. Let $\Gamma$ be a
+finite-index normal subgroup of $\Gamma_0$, and let $s_i$
+be $d$ conjugate restrictions of a rank-four symplectic
+similitude representation $s$ over $B$. Use
+\[
+              W=\bigotimes_{i\in\Sigma} B^4,\qquad
+              n=4^d,\qquad R(g)=\bigotimes_i s_i(g).
+\]
+The $B$-linear action on $V$ is denoted by $\widehat R(g)$.
+One can take the groups to be ultrapowers: a finite-index
+subgroup remains of the same index because a finite coset
+partition selects exactly one coset in the ultrafilter.
+For local infinitesimal actions fix a homomorphism from the
+absolute Galois group of a finite extension of $\mathbf Q_2$
+to $\Gamma$, and use the same embedding for all the slots.
+
+Here are the assumptions on the operators.
+\begin{enumerate}
+\item The group tests in Lemma~\ref{lem:asmp-group-tests},
+multiplied by $D_4D_{10}D$, hold on $V$ for every choice of
+tensor group words. Use fixed $D_4,D_{10}$ nonzero in the
+residue at $o$. The projective image of $s_o$ is infinite.
+For these tests it suffices to apply Corollary~\ref{dot:tests}
+at the determining weights at every order, with the specified
+spin readings of Lemma~\ref{dsf:matrix}: coefficientwise
+determination gives the identities on the polydisc.
+\item Over $C$ take an arithmetic Sen operator $S$ on $V$ and
+single-slot Sen operators $S_i$ on $W$, arising from matrices
+of size four in the scalar extension of the acting algebra.
+The single-slot matrices are infinitesimal similitudes,
+nonscalar in the residue at $o$. Assume the hypotheses of
+Proposition~\ref{dfd:recover} for $S$ and its formal
+labelled operators. Write $\Theta_i$ for their analytic
+extensions. The arithmetic operator commutes with $B$.
+\item Use a determining set of $E$-valued weights $t$ with
+distinct $H_u(t)$, available on arbitrarily small discs.
+At each $t$ and every $b\ge1$ put
+\[
+ R_b=E[z]/(z)^b,\qquad V_b=V(t)\otimes R_b,\qquad
+ B_b=\operatorname{im}\big(B\longrightarrow
+                         \operatorname{End}_{R_b}(V_b)\big).
+\]
+Here tensoring with $R_b$ means reduction in the remaining
+$z$ coordinates. Require local continuity of the group
+actions at these finite orders, and that $S,S_i$ specialize
+to the actual arithmetic operators on the underlying finite
+coefficient spaces, using $B_b^4$ for the individual slots.
+At every geometric character of $B_b$ the individual roots
+are $h_{i,j}(t)$, and on $B_b\otimes_E C$ itself the trace
+of the size-four operator in slot $i$ is
+$\sum_j h_{i,j}(t)$. For the trace condition it is enough
+that the determinant character at each such jet be the
+prescribed cyclotomic power times a finite character. The
+logarithmic derivative of a determinant near the identity
+is the trace of the logarithmic derivative, by the expansion
+of the determinant to first order, and the finite character
+is trivial on an open subgroup.
+\end{enumerate}
+
+\begin{theorem}\label{dtj:tensor}
+Under these assumptions, on a smaller polydisc there is a
+unital $B$-algebra action of $M_n(B)$ on $V$ carrying $R(g)$
+to $\widehat R(g)$ for all $g\in\Gamma$, and after coefficient
+extension carrying each $S_i$ to $\Theta_i$. In particular
+\[
+                   V\simeq W\otimes_B L
+\]
+with $L$ finite projective over $A$. The group acts on the
+first factor alone. All the assertions on matrix identities
+remain valid after specialization, including on whole primary
+components and their submodules killed by the maximal ideal
+of the acting algebra.
+\end{theorem}
+
+Products of mixed Galois words span a full matrix algebra at the
+selected regular weights. Matrix units separate the multiplicity
+module there, including over the finite Taylor quotients.
+Interpolation of the labelled Sen projectors and of the
+matrix-unit identities extends this decomposition to the
+specified neighbourhood.
+
+\begin{proof}
+Shrink to make $D_4D_{10}$ a unit as in
+Lemma~\ref{dsf:matrix}. First work at a fixed $t,b$.
+The algebra $B_b$ is finite-dimensional over $E$. It is
+the image at this order, whether or not the abstract base
+change of $B$ acts faithfully. After a finite coefficient
+extension one can treat its local factors separately:
+the finitely many residue fields split there, and the
+Chinese remainder theorem applied to powers of the distinct
+maximal ideals gives the product since the radical of a
+finite-dimensional commutative algebra is nilpotent.
+For the latter assertion its stabilized power is killed
+by a determinant congruent to one modulo the radical, by
+the generator argument of Lemma~\ref{dsf:matrix}.
+
+On each residue field the adjoint determinant is nonzero.
+The distinct Sen roots force infinite projective image,
+since on a subgroup with scalar action all Sen roots coincide.
+Lemmas~\ref{lem:asmp-abstract-adjoint}
+and~\ref{lem:asmp-local-operator} give $n^2$ group matrices
+forming a basis. The local representations in the second
+lemma are defined over finite coefficients here because
+the residue fields are finite extensions of $E$. The Gram
+determinant $D$ of these words is a unit on the entire
+local factor. Cancel all three factors in the tests.
+The unit, product and generator identities before
+Lemma~\ref{lem:asmp-group-tests} give a unital algebra
+action
+\[
+          \rho_b:M_n(B_b)\longrightarrow
+                        \operatorname{End}_{R_b}(V_b)
+\]
+after splitting, with the scalar extension understood.
+The choice of group words can vary with the factor and
+the weight. On a factor the action is uniquely determined
+by the group matrices since they span. The actions assemble
+and descend to $E$: over a finite Galois splitting extension
+every conjugate gives the same action by uniqueness, so in
+the original bases its entries lie in $E$.
+
+Put $L_b=\rho_b(E_{11})V_b$. The maps $E_{j1}$ from this
+summand and the inverse component maps $E_{1j}$ identify
+$V_b$ with $(B_b)^n\otimes_{B_b} L_b$. In particular $L_b$
+is faithful over $B_b$, because an element killing $L_b$
+kills every component and $B_b$ is the image. This also
+makes $\rho_b$ faithful, by taking individual entries
+between the matrix units. Faithfulness persists after
+field extension by injectivity of scalar extension on
+vector spaces.
+
+The actual Sen operator on $V_b$ now equals the image of
+$\sum_i S_i$. To see the functoriality in this use of
+coefficient modules, choose finitely many generators of
+$L_b$ and present $V_b$ as a quotient of a sum of copies
+of the model with group acting on the model alone. A tensor
+over $B_b$ is itself a quotient of a tensor over $E$ by the
+balancing relations, invariant because the group matrices
+are $B_b$-linear. The logarithm on the tensor over $E$ gives
+the sum of the slot operators by the commuting-product
+calculation of Lemma~\ref{lem:asmp-local-operator}.
+For any intertwining map the induced map on cyclotomic
+invariants carries finite orbit spans to finite orbit spans
+and intertwines the logarithms on a common sufficiently
+small cyclotomic subgroup. Extension of these Sen modules
+recovers the original scalar-extended spaces. In particular
+the equality for the map on vectors holds for a quotient
+without needing to lift each invariant vector through the
+quotient. The individual operators are $B_b$-linear by
+applying this argument to scalar multiplication. This
+proves the claimed equality.
+
+By faithfulness, $P(\sum_i S_i)=0$ on the model over
+$B_b\otimes_E C$. Work at one of its local Artin factors.
+The four distinct roots at the residue of each size-four
+characteristic polynomial lift uniquely to roots
+$h_{i,j}(t)+e_{i,j}$, with $e_{i,j}$ nilpotent: at each
+successive radical power subtract the value divided by
+the derivative, which is a unit. The four lifted roots
+have pairwise unit differences, so their monic linear
+factors multiply to the characteristic polynomial by
+successive division. Their spectral idempotents split the
+module into lines. Indeed the four projected lifts of
+residue eigenvectors give a basis by the determinant test.
+On the tensor of the lines for $u$, the total operator is
+$H_u(t)+\sum_i e_{i,u_i}$. All factors of $P$ except the
+one indexed by $u$ have nonzero residue on this line.
+Cancellation gives
+\[
+                         \sum_i e_{i,u_i}=0
+                         \quad(u\in{\cal I}).
+\]
+Changing just one index shows that the error for that
+slot is independent of $j$. The trace condition makes
+four times this common error zero, so it vanishes. This
+argument controls all the nilpotent parts without assuming
+a Hodge type for an arbitrary Artin deformation of $s_o$.
+
+On the model the slot operators therefore equal the
+interpolation polynomials \eqref{dfd:interpolate} in
+their sum. On the actual space the same polynomials in
+$S$ give $\Theta_i$, by Proposition~\ref{dfd:recover}
+and separation at $t$. Hence $\rho_b(S_i)=\Theta_i$.
+Also every $\Theta_i$ commutes with the coefficient
+image by that proposition.
+
+Return to $o$. The mixed assertion in
+Lemma~\ref{lem:asmp-abstract-adjoint} gives a fixed list
+of $n^2$ words in the group matrices and the individual
+$S_i$ forming a basis at the residue. Work temporarily
+over $C$, using the closed coefficient algebra generated
+by $B$ and analytic scalars. Its image at $o$ still has
+one residue character since the original residue field
+was $E$ and the kernel there was nilpotent. The Gram
+determinant of the list becomes a unit on one smaller
+disc. Define a linear map on the basis by evaluating
+the same words in $\widehat R(g),\Theta_i$. All the
+multiplication, unit and generator identities hold
+at every $t,b$ by the preceding paragraphs. In fact
+restriction of the inverse Gram matrix is the inverse
+of the restricted matrix, so the map there is precisely
+$\rho_b$ after coefficient extension. Each defect is
+an analytic matrix on $V_C$. Each $z$ coefficient is
+zero at every determining $t$, by taking $b$ larger
+than its degree. This proves the identities everywhere.
+The same disc works for every group symbol because
+only the determinant of the fixed mixed list was inverted.
+
+It remains to descend the images of the ordinary matrix
+units. At every $t,b$ these have entries over $E$ by the
+uniqueness of $\rho_b$. For clarity, bounded $E$-linear
+functionals $C\to E$ vanishing on $E$ separate $C/E$.
+For $x\notin E$ prescribe the values zero on $1$ and one
+on $x$. This is bounded on their span since $E$ is closed
+and $\inf_{a\in E}|x-a|>0$. To extend a functional $f$
+of bound $M$ on a subspace to one new vector $y$, its
+value at $y$ must lie in all the closed balls about
+$f(v)$ of radii $M|y-v|$ for vectors $v$ in the old
+subspace. These balls are nested by the ultrametric
+inequality and the bound on $f$, and have nonempty
+intersection by compactness of closed bounded balls
+in $E$. Taking a maximal extension by unions of chains
+gives the assertion. Apply each such functional to the
+coefficients of the matrices of the unit images. The
+series remain convergent and evaluation at $E$-valued
+weights commutes with this operation. All resulting
+entries vanish at every $t,b$, hence identically by
+determination. Thus each original coefficient belongs
+to $E$. The descended units commute with $B$ and the
+identities for all the original group symbols descend
+by injectivity. This gives the asserted action.
+
+Finally take $L$ to be the image of the first diagonal
+unit. It is projective over $A$ as a summand of $V$.
+The column and row maps used at finite order give the
+displayed isomorphism over $B$. The units commute with
+the primary projectors and preserve the simultaneous
+annihilator of the maximal ideal by $B$-linearity. The
+same matrix identities thus hold on these spaces.
+\end{proof}

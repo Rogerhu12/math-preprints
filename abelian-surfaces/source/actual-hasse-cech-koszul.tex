@@ -1,0 +1,924 @@
+\section{The integral complex on the strict Hasse domain}
+\label{sec:actual-hasse-complex}
+
+The goal is to identify an integral model for simultaneous scalar weight
+and tame level, and to determine the compact restriction and the
+topology of coboundaries on the fixed old complex. Let $\mathcal O$ be
+the integers of a finite extension $E/\mathbb Q_2$, with uniformizer
+$\varpi$. Valuations throughout this section give $2$ value one.
+Use the normal, projective toroidal compactifications $X_n$ of
+\cite[Theorem~6.1]{Lan17RamTor}, including the fixed old one $X$.
+Write $I$ for the reduced boundary ideal and $L$ for the determinant
+of the full Hodge bundle, including all embeddings. Pull a single
+section $H\in H^0(X^{\min},L^a)$ lifting
+$\mathrm{Ha}^a$ to these models. The line, lift and strict minimal
+domain are as in Proposition~\ref{prop:window-old-vanishing}.
+All tensor products and completed sums on formal models below are
+taken before inverting $2$.
+
+\subsection{The lattice and its scalar variation}
+
+For $s\ge2$ let $V_s$ in this section denote the toroidal inverse
+image of $|H|^s\ge|2|$ on the minimal space, denoted by $U_s$ in
+Proposition~\ref{prop:window-old-vanishing}. A local frame of $L$
+gives the raw integral chart
+\[
+       B_s=A\langle T\rangle/(H^sT-2).
+\]
+Intrinsically $T$ is a point of $L^{-as}$. For $M=L^2I$ take the
+two-term complex of disk modules with differential multiplication by
+$f_s=H^sT-2$, in degrees $-1,0$. Its kernel vanishes. Indeed if
+$f_s\sum m_jT^j=0$, then $2m_0=0$, and successively
+$2m_{j+1}=H^sm_j$. The module of sections of $M$ is torsion-free
+over $\mathcal O$, also after completion. The assertion follows by
+induction. No saturation of the image is part of this definition.
+
+Take a finite affine cover with affine intersections on the separated
+scheme $X_n$ and complete along $\varpi$. The total two-column
+\v Cech complex $D_{n,s}$ has, in each column, the completed sum
+of the proper \v Cech complexes
+\[
+          C_{n,j}=\check C^\bullet(X_n,L^{2+asj}I),\qquad j\ge0.
+\]
+Here each $C_{n,j}$ is itself $\varpi$-adically completed. Modulo
+$\varpi^l$ the sum over $j$ is an ordinary direct sum. This follows
+on each affine intersection from the description of functions on
+the disk, and is preserved by the finite products in \v Cech
+degree. Restriction maps and both parts of $f_s$ preserve the
+integral lattices. Covers of uniformly bounded length may be
+obtained independently at the Iwahori levels as follows. For a
+projective $\mathcal O$-scheme with special fibre of dimension $d$,
+successively choose $d+1$ homogeneous sections of positive degrees
+of a very ample line, each cutting properly every remaining
+positive-dimensional component and avoiding the selected closed
+point of each remaining zero-dimensional component. Specifically,
+at each step choose one closed point on each remaining component,
+choosing it outside the other components. Surjectivity onto
+the direct sum of their residue fibres in sufficiently high
+degree follows from projective Serre vanishing applied to their
+ideal. A section nonzero at all the selected points lowers the
+dimension of the common zero set or makes it empty. Lift these
+homogeneous sections to the projective ambient space, increasing
+their degrees at each step if necessary, by the same argument
+for the defining ideal. Their affine nonvanishing loci cover the
+special fibre and hence its formal completion. Flat level change
+to the positive torsor preserves this cover and the affine
+intersection property.
+
+At a tame isogeny $\phi$ identify source and target Hodge lines
+by pullback. In characteristic two the full Hasse determinant is
+functorial for this identification. Write
+$\phi^*H_y-H_x=2g$, with $g$ integral, in this identification.
+In $B_{s,x}$ put
+\[
+ r=1+T_x H_x^{s-1}g,\qquad
+ (r-1)^s=2^{s-1}T_xg^s,\qquad H_xr=\phi^*H_y.
+\]
+Choose $2^l\ge s$. In characteristic two the $2^l$-th power of
+$r$ is $1$. Thus $r^{2^l}=1+2b$, and $r^{2^{l+1}}=1+4(b+b^2)$.
+In particular $r$ is a unit and $T_y$ pulls back to $r^{-s}T_x$.
+The maps compose on the raw charts. Indeed for a second isogeny
+with difference $2g'$ the combined difference is $2(g+\phi^*g')$,
+and the second correction term, in the first chart, is
+$r^{-1}T_xH_x^{s-1}\phi^*g'$. Multiplication of the two ratios
+gives the ratio of the composite even in the presence of torsion.
+
+Put $K=2^{l+1}$, increasing it by further powers of two when
+necessary. For $r^K=1+4b$ and one fixed variable $w$ put
+\[
+     (r^K)^w=\sum_{j\ge0}\frac{4^j}{j!}b^j
+                        \prod_{i=0}^{j-1}(w-i).
+\]
+The coefficients $4^j/j!$ have valuation at least $j$, and at
+least two for $j>0$. The series belongs to the integral restricted
+power-series ring. A choice of $b$ modulo $4$-torsion gives the
+same series since every positive-degree summand is divisible by
+$4$ in its scalar coefficient. Multiplicativity follows first over
+the torsion-free ring $\mathbb Z_2\langle b_1,b_2,w\rangle$ from
+the binomial identity at all nonnegative integer values of $w$
+and the one-variable identity theorem over its fraction field
+(or by the formal binomial identity over $\mathbb Q_2$);
+evaluation gives it in every complete integral chart. At
+nonnegative integral $w$ division by $H^{Kw}$ identifies the
+actual coefficient $L^{2+aKw}I$ on the rigid tube with $L^2I$,
+including its isogeny transport by $(r^K)^w$. Thus before the
+operators are applied, the entire family of two-column complexes
+is the completed scalar extension of $D_{n,s}$ in $w$.
+
+For a positive-to-Iwahori quotient $\Delta_n$, the torsor of
+Proposition~\ref{prop:effective-diamond-augmentation} pulls back
+to both disk modules and respects their differential. Here $H$
+comes from below. On a completed affine intersection the two
+columns downstairs are completed direct sums of flat
+$\mathcal O$-modules: each is torsion-free, and its completion
+is torsion-free by the compatible coefficient description.
+A complete separated torsion-free $\mathcal O$-module is
+topologically free: lift a residue vector-space basis and
+successively expand a vector in powers of $\varpi$; only finitely
+many basis elements occur at each precision, and reduction
+of a relation and cancellation of $\varpi$ prove independence.
+Consequently adjoining $w$ is flat at every integral joint jet,
+by the same free basis. For the torsor algebra $C/B$ one has
+$C\otimes_B C=\prod_{\Delta_n}C$. Faithfully flat descent
+makes $C$ finite projective over $B[\Delta_n]$. Tensor this
+splitting with the descended coefficient and reduce to a joint
+Artin jet. Each term upstairs is then flat over the joint
+coefficient group ring and remains flat after passage to its
+jet quotient. Trace on coinvariants identifies it with the
+term downstairs by the sum map on the regular permutation
+module. Applied to the two columns this computes derived
+augmentation, including $w=0$, over the original integral
+coefficients. No inverse to $|\Delta_n|$ is involved.
+
+\subsection{Closed boundaries and compact restriction on the old tube}
+
+On a fixed old chart, after inverting $2$, the disk module is
+finite over an affinoid algebra. Its quotient by $f_s$ is the
+coherent Banach module on the rational tube. The quotient map is
+bounded, and the kernel is closed by the closed-submodule theorem
+for finite affinoid modules. The map from the Koszul complex onto
+its degree-zero quotient is a resolution by the coefficient
+recursion above. Filtering the total complex by the finite
+\v Cech degree, and using the affine-intersection calculation
+and Tate acyclicity on the rigid intersections, identifies its
+cohomology with $H^i(V_s,L^2I)$.
+Proposition~\ref{prop:window-old-vanishing} gives zero for every
+$i\ne0$ on this whole old tube. Hence all coboundaries in degrees
+$i\ne0$ are kernels of bounded differentials and are closed.
+In degree zero let $v$ be the bounded map to the finite product
+of the local coefficient quotients on the covering affinoids,
+obtained by projecting to the degree-zero \v Cech term in the
+degree-zero Koszul column. Then
+\[
+                 dD_{s,E}^{-1}=\ker(d^0)\cap\ker(v).
+\]
+Indeed a degree-zero cocycle maps to the actual \v Cech section
+represented by these values, and the quotient \v Cech complex
+has no negative term. The resolution gives the displayed
+equality. In particular the images of all differentials in this
+specific old Banach model are closed. The open mapping theorem
+gives a fixed bound for primitive norms in terms of boundary
+norms for each differential.
+
+On restriction to $V_{2s}$ let $T'=2/H^{2s}$. In the degree-zero
+column define $R^0$ and in the degree-minus-one column $R^{-1}$
+by
+\[
+\begin{array}{c|cc}
+ & T^{2j} & T^{2j+1} \\ \hline
+ R^0 & 2^j(T')^j & 2^jH^s(T')^{j+1} \\
+ R^{-1} & 2^j(T')^j & 0 .
+\end{array}
+\]
+For $T^{2j}$ the value of $R^0 f_s$ is
+$2^j(T')^j(H^{2s}T'-2)$, and for $T^{2j+1}$ it is zero.
+The corresponding Hodge powers transform by the transition
+functions of $L$, so this defines a chain map of the actual
+lattices. Its reduction to the rigid quotient is restriction,
+since $T=H^sT'$ there. Its norm on input monomial $i$ is bounded
+by $2^{-\lfloor i/2\rfloor}$.
+
+Here is the passage from this estimate to a compact chain
+representative. At old level each completed proper complex $C_j$
+has finite $\mathcal O$-cohomology by proper coherent finiteness
+and formal functions. It is quasi-isomorphic to a bounded complex
+$P_j$ of finite free $\mathcal O$-modules, uniformly in degrees:
+over a DVR every finite module has a free resolution of length
+one, and $C_j$ has the same finite degree bounds for every $j$.
+Projectivity of $P_j$ realizes the quasi-isomorphism by an integral
+chain map $i_j:P_j\to C_j$. Its integral cone has torsion-free
+terms, is acyclic, and remains acyclic after reduction modulo
+$\varpi$ by the exact sequence for multiplication by $\varpi$.
+Split the residual complex as vector spaces and lift its
+contracting homotopy using the lifted topological bases of the
+terms. If $h$ is this lift then $dh+hd=1+\varpi a$ with $a$
+bounded integral. This endomorphism commutes with $d$. Its
+inverse is the convergent integral geometric series, so
+$h(dh+hd)^{-1}$ contracts the cone. The diagonal and off-diagonal
+entries in the cone homotopy give an integral retraction map
+$r_j:C_j\to P_j$ and homotopies $1-i_jr_j=dh_j+h_jd$ on $C_j$.
+All maps preserve the unit balls. They may be summed over $j$,
+since each is block diagonal in the completed sums.
+
+For clarity set $C=\widehat\bigoplus C_j$, $P=\widehat\bigoplus P_j$,
+and abbreviate these maps to $i,r,h$. In the cone convention
+$d(y,x)=(dy+f_sx,-dx)$ replace $f_s$ by $f'_s=rf_si$ on $P$.
+Maps into and out of the original cone are respectively
+\[
+  I_s=\begin{pmatrix}i&-hf_si\\0&i\end{pmatrix},
+  \qquad
+  Q_s=\begin{pmatrix}r&rf_sh\\0&r\end{pmatrix}.
+\]
+Indeed substitution gives the chain-map equations from
+$1-ir=dh+hd$. The homotopy
+\[
+  1-I_sQ_s=d\mathcal H+\mathcal H d,
+  \qquad
+  \mathcal H=\begin{pmatrix}h&hf_sh\\0&-h\end{pmatrix}
+\]
+follows by multiplication: the upper-right entry of $d\mathcal H+
+\mathcal H d$ is $hf_sir-irf_sh$. Thus the restriction is
+integrally homotopic to
+$I_{2s}(Q_{2s} R I_s)Q_s$. Each entry of $I_s,Q_s$ preserves
+the integral norm and changes the monomial index by at most one.
+After projection onto input indices $i\le J$, the middle
+operator has finite rank in each degree because only finitely
+many $P_j$ occur. On the complementary input it has norm at most
+$2^{-\lfloor(J-1)/2\rfloor}$. This proves that the displayed
+representative on the actual old model is an integral norm limit
+of finite-rank operators. It is an estimate on the restriction
+morphism itself in the integral homotopy category.
+
+\subsection{The complementary dyadic correspondence}
+
+\begin{lemma}\label{lem:hasse-dyadic-formal-group}
+On each marked toroidal piece of $V_s$, for $1/(as)<1/4$,
+there is a finite \'etale subgroup of order $2^g$ of the
+analytic two-torsion, where $g$ is the relative dimension of
+the semiabelian scheme. In integral formal coordinates at the
+identity its points are exactly the solutions of
+\[
+              [2](X)=0,\qquad \min_i v_2(X_i)\ge 1/2 .
+\]
+It is preserved by change of marking and by isogenies of odd
+degree. At abelian points it gives the level-one canonical group,
+using the semiabelian part of the Mumford presentation if the
+point specializes to the boundary.
+\end{lemma}
+
+\begin{proof}
+Use the tautological degenerating family of
+\cite[Theorem~6.1, opening assertion and (1)]{Lan17RamTor}.
+Here the prime-to-two image of the level is neat on the marked
+pieces, the lattice is the unflagged PEL lattice and the fans are
+projective and compatible. In particular there is a smooth
+semiabelian group along the identity over the integral charts.
+There is no need for its whole kernel of multiplication by two
+to be finite flat across strata.
+
+Work on an affine chart with parameters $X_1,\ldots,X_g$ at the
+identity, obtained from a smooth coordinate chart by subtracting
+the values on the identity section. The completed group law is
+integral. In the frame of the invariant differentials given by
+these parameters, write
+\[
+ [2](X)=2X+M X^{[2]}+2Q(X)+\sum_{j\ge3}P_j(X),
+ \qquad X^{[2]}=(X_1^2,\ldots,X_g^2)^t ,
+\]
+where $Q$ is quadratic and $P_j$ homogeneous of degree $j$.
+Indeed modulo two multiplication by two is relative Frobenius
+followed by Verschiebung. Equivalently the differential of
+multiplication by two is zero in characteristic two, by translation
+from the identity. Thus each exponent in its reduction is even,
+and the linear part in the squared variables is the differential
+of Verschiebung. Take $M$ to be the matrix of the pure square
+coefficients. With $m=\det M$ one has $H=m^a+2b$ in the
+induced frame. This calculation uses the full determinant and
+does not require the factors of $2$ in $F$ to be unramified.
+
+Extend coefficients for the calculation by $c^2=2$. Let $R_0$
+be the image of the completed integral chart $H^s T=2$ in its
+generic algebra $R=R_0[1/2]$. The element $2/H=H^{s-1}T$ is
+topologically nilpotent since its $s$-th power is $2^{s-1}T$.
+Hence $m^a/H=1-2b/H$ is a unit of $R_0$ and
+$2/m^{as}\in R_0$. In particular $\tau=c/m$ satisfies
+$\tau^{as}\in 2R_0$. The finite ring extension
+$R_1=R_0[\tau]\subset R$ is complete and separated for the
+$\tau$-adic topology: powers of $\tau$ and of $2$ are cofinal
+since $2=cm\tau$. Here $\tau$ is a nonzerodivisor.
+
+Put $X=cY$. Multiplying the equations by $c^{-2}M^{-1}$
+gives on the closed unit polydisc
+\[
+ F_i=Y_i^2+\tau f_i(Y)=0,\qquad
+ f_i\in R_1\langle Y_1,\ldots,Y_g\rangle .
+\]
+In fact the linear term gains $2/c=c$, the mixed quadratic
+terms gain $2$, and all terms of degree $j\ge3$ gain $c^{j-2}$
+before the factor $1/m$ from the inverse matrix.
+The square-free monomials form a basis of the quotient over
+$R_1$. For generation reduce modulo $\tau$, divide each
+monomial divisible by a square by the first such square, and
+lift. Repeat on the error divided by $\tau$. The successive
+coefficients of both the remainder and the multiples of $F_i$
+converge by completeness. For independence let a square-free
+combination equal $\sum h_iF_i$. Its coefficients vanish
+modulo $\tau$ and the reductions of the $h_i$ form a relation
+among the $Y_i^2$. All such relations are sums of multiples of
+$Y_j^2 e_i-Y_i^2 e_j$: for each resulting monomial the
+contributions of its square divisors sum to zero and are
+generated by pairwise differences. Subtract lifts using
+$F_j e_i-F_i e_j$ and divide the relation by $\tau$.
+Iteration proves that all the original coefficients vanish.
+This also proves finite freeness over $R$ after inverting two.
+
+The differential of $[2]$ between the translated tangent spaces
+is multiplication by two. It is invertible over $R$, so the
+finite free algebra just constructed is \'etale: its relative
+differentials vanish by the invertible Jacobian. More explicitly,
+for a square-zero extension the error in any lifts of the
+coordinates is corrected uniquely by applying the inverse
+Jacobian with a minus sign. The group law and inverse preserve
+the radius $|c|$ by integrality and zero constant terms.
+Two integral parameter systems with integral inverse therefore
+cut out the same subgroup. The construction descends from
+the coefficient extension: changing $c$ to $-c$ gives the
+same equations in $X$, and the radius condition itself is
+$|X_i^2|\le |2|$. In fact if the extension is quadratic,
+the square-free monomials in $X$ are an invariant basis over
+the extended affinoid algebra, so the multiplication table
+and group maps in this basis have coefficients in the original
+algebra. An odd isogeny and its reverse up to odd
+multiplication identify the subgroups, since both preserve
+the ball and odd multiplication is the identity on two-torsion.
+Integral endomorphisms likewise preserve the subgroup.
+
+At a classical point the valuation $u$ of $m$ is at most
+$1/(as)$. For good reduction apply
+\cite[Theorem~3.5(3)]{Hattori12Dyadic} to the level-one
+group of height $2g$ and dimension $g$. In a Mumford
+presentation $[Y\to G]$ with toric rank $t$, completion at
+the identity is that of $G$. Indeed, after extension of the
+point to its complete valuation ring, the special fibre is an
+extension of an abelian variety by a torus, split after finite
+extension. The base is a normal noetherian complete DVR, so
+the ample cubical bundle hypothesis holds by
+\cite[Remark~3.3.3.9]{dtsLanRev}. By
+\cite[Proposition~3.3.3.6 and Definition~3.3.3.8]{dtsLanRev}
+the constant-rank Raynaud extension $G$ has the same formal
+completion along the special fibre. Completing also at the
+identity identifies the parameter systems used above. Thus one
+uses $G[2]$, of height $2g-t$ and dimension $g$: the torus
+contributes height $t$ and the abelian part $2(g-t)$.
+If $t<g$, both applications have $0<g<2g-t$ (with $t=0$
+in the good case), Hodge height $u<1/2$, and
+$u<1/2\le 1-u$. The lower ramification subgroup with index
+$1/2$ is precisely the kernel of reduction to the identity
+modulo elements of valuation at least $1/2$, which is our
+coordinate condition. For $t=g$ the group is a split torus
+after finite extension and its entire two-torsion satisfies
+the bound, since $v_2(-1-1)=1$. This proves the assertion.
+\end{proof}
+
+Let $x,y$ denote source and target of a full $[2]$ Siegel isogeny,
+and let $\Phi:L_y\to L_x$ be its determinant map. Retain the
+component where its kernel $D$ is complementary to the level-one
+canonical subgroup. These conditions concern geometric generic
+fibres. Use Lemma~\ref{lem:hasse-dyadic-formal-group}
+on the source with $1/(as)<1/4$. The full kernel,
+including each ramified factor, is killed by $2$. Testing
+transversality to the canonical flag killed by the local
+uniformizer gives the same condition there: a nonzero finite
+module over the local Artinian ring $\mathcal O_{F_v}/2$ has
+nonzero uniformizer torsion. On the analytic interior, the transverse
+subgroups form an open and closed part of the finite isogeny choices,
+as can be checked after an étale trivialization of the
+characteristic-zero torsion.
+
+Write $u$ for the valuation of the full Hasse determinant, truncated
+at $1$. On $V_s$ the valuation of $H_x$ is $au$,
+since $H$ lifts the $a$-th power
+and this valuation is at most $1/s<1$. At a point with good
+reduction use the BT group of level two $A[4]$ and the flat
+closure of $D$ in $A[2]$. Its closure is finite flat over a
+DVR since it is finite and torsion-free there.
+\cite[Proposition~3.7(1)--(3)]{Hattori12Dyadic} applies to a
+BT group of height $h$, dimension $d$ with $0<d<h$, height
+$u<1/2$, and a closed finite flat subgroup complementary on
+geometric generic points. Its conclusions are
+\[
+       u_y=u/2,\qquad (A[2]/D)_\eta=C_{y,\eta},\qquad
+       \deg D=u/2.
+\]
+For a product over $v\mid2$ the determinant factors and the
+valuations add, since their sum is below one. The same calculation
+on a single idempotent factor leaves the other factors unchanged.
+
+The calculation extends to an interior abelian point specializing
+to the toroidal boundary. After a finite extension use its Mumford
+presentation $[Y\to G]$, with $G$ an extension of an abelian scheme
+by a torus of constant rank $t$. The exact geometric sequence
+\[
+       0\longrightarrow G[2]\longrightarrow A[2]
+                 \longrightarrow Y/2Y\longrightarrow0
+\]
+is obtained by writing $2x=y$ in $G$ and reducing $y$ modulo $2Y$.
+By Lemma~\ref{lem:hasse-dyadic-formal-group} the canonical
+subgroup $C$ lies in $G[2]$. Its flat model can also be
+described using the abelian quotient. Write
+$B_0$ for the good abelian quotient. Its Hasse determinant has
+the same valuation $u$, since Verschiebung is an isomorphism
+on the torus and its differential is block triangular. The
+inverse image of $C_{B_0}$ in $G[2]$ is finite flat of order
+$2^{g}$, using the torsor under the finite flat torus kernel
+$T[2]$. Over the quotient of the valuation ring by the elements
+of valuation at least $1-u$, the Frobenius kernel on $G[2]$
+is contained in that inverse image by functoriality. Both are
+locally free of rank $2^{g}$ there, since the Frobenius kernel
+on a smooth semiabelian group in characteristic two has that
+rank. The closed immersion is therefore an isomorphism.
+Uniqueness in \cite[Theorem~3.5(1)]{Hattori12Dyadic} proves
+this is indeed $C$. For the purely toric case it gives $T[2]$
+directly. This description commutes with odd isogenies and
+change of markings. The isogeny of Mumford presentations from $A$ to $A/D$
+has semiabelian part the quotient of $G$ by the flat closure $D'$
+of $D\cap G[2]$; its new lattice is obtained by adjoining lifts
+of the remaining elements of $D$ to $Y$. Indeed the composite
+$G_\eta\to A_\eta\to(A/D)_\eta$ has kernel generated by
+$D'_\eta$ and those lattice lifts, with quotient by the former
+a free lattice. The finite flat subgroup $D'$ lies in the finite
+flat group $G[2]$, and $G/D'$ is a semiabelian scheme with
+the indicated generic uniformization. The map $D\to Y/2Y$
+is surjective because $A[2]=C\oplus D$ and $C\subset G[2]$.
+It follows that $C\oplus D'_\eta=G[2]_\eta$.
+The $2$-divisible group of $G$ has dimension $g$ and height
+$2g-t$. Its determinant of Verschiebung is the one computed on
+the Mumford formal group. Its quotient by $D'$ has the same
+formal group as the target. Thus the very same Proposition~3.7
+on $G[4]$ gives $u_y=u/2$ and $v_2(\Phi)=\deg D'=u/2$.
+Here the equality with $v_2(\Phi)$ follows from the exact sequence
+of invariant differentials of the isogeny, whose cokernel is
+$\omega_{D'}$. If $t=g$ the group is a torus, $C=G[2]$,
+$D'=0$, and both quantities vanish. A zero-dimensional factor
+contributes nothing. This argument concerns the actual points
+specializing to the boundary and allows the full determinant
+when $F$ is ramified above two.
+
+Naturality of Verschiebung now gives an integral precision
+estimate for the weight multiplier. In frames write $V_x,V_y$
+for the two determinants of Verschiebung in characteristic two.
+The commutative isogeny square gives
+$\Phi(V_x-\Phi V_y)=0$ modulo $2$.
+Factoring a difference of $a$-th powers and using that $H$
+lifts $\mathrm{Ha}^a$ gives
+\[
+ v_2\left(r_2-1\right)\ge 1-u/2-au,
+         \qquad r_2=\Phi^aH_y/H_x.
+\]
+The right side is strictly greater than $1/2$ uniformly after
+increasing $s$. If $v(b)>1/2$, then $v((1+b)^2-1)>1$ and
+$v((1+b)^4-1)>2$. The previously fixed power $K$ may therefore
+be taken simultaneously for the tame and dyadic ratios. On the
+full complementary component the ratio $H_x/H_y^2$ is bounded,
+by $u_y=u/2$, and the smaller target coordinate pulls back as
+\[
+                 T'_y=(H_x/H_y^2)^s T_x.
+\]
+For one partial move the same-radius formula uses $H_x/H_y$.
+These expressions represent homomorphisms of the corresponding
+line bundles in the chosen frames. The bounded idempotent of the
+complementary component, the bounded ratios and the required
+multipliers, extended by zero on the other components, extend
+over the horizontal boundary on the normal affinoids. Indeed
+their bounds now hold at all rigid points of the analytic abelian
+locus, and the rigid removable-singularities theorem for bounded
+functions across a nowhere dense analytic closed subset applies
+in local frames. Apply \cite[Proposition~2.13(a),(b)]{Lutkebohmert22Extension} on
+each normal component, according to the codimension. The multiplicative identities extend
+on the normal rigid space by uniqueness. In particular the
+estimates hold on the compactified correspondence.
+
+\subsection{A denominator uniform in tame level}
+
+A local property of the actual raw model is helpful in comparing
+integral sheaf diagrams. Work before a flat extension of the
+coefficient DVR and in an affine trivialization. Let $A$ be a
+normal admissible formal affine ring, and suppose $I$ is the
+ideal of a reduced union of prime divisors. On
+$B_s=A\langle T\rangle/(H^sT-2)$ the $2$-power torsion of
+$I\langle T\rangle/f_s I\langle T\rangle$ is killed by $2$.
+To prove this, $S=A\langle T\rangle$ is normal, by regularity
+of the polynomial extension and excellence under completion.
+The extended ideal $J=IS$ is divisorial: on the regular polynomial
+extension and its regular completion flat base change identifies
+the double dual of the corresponding finite module with its
+extended double dual. Since a reduced union of prime divisors has
+ideal the intersection of their height-one primes, $I$ is
+reflexive on each normal component. A vertical height-one prime
+of $S$ is the inverse image of a minimal prime of
+$(A/\varpi)[T]$; its residue field contains a transcendental
+residue $T$ over the corresponding vertical residue field for $A$.
+The valuation of $f_s$ there is
+$\min(v(2),sv(H))$. At equality the initial coefficient
+of $H^s/2$ is nonzero and comes from this base residue field,
+so that its product with $T$ cannot equal one. If $z\in J$
+and $2^bz\in f_sJ$, then at horizontal height-one primes
+$2z/f_s\in J$ and at vertical height-one primes the same holds
+since $v(2)\ge v(f_s)$ and $z\in J$. Intersecting these
+localizations gives $2z/f_s\in J$. This proves the claim,
+which is unchanged by a flat coefficient extension by tensoring
+the exact sequence of torsion and torsion-free quotient. On a normal common refinement take $A$ to be a
+normal affine chart of the refinement and $I$ the ideal of
+the reduced boundary there. The calculation uses only
+normality, the divisorial description of $I$, and the
+new indeterminate $T$ over this chart. It therefore gives
+the bound $2$ separately on every chart. Adjoining a trivial $w$-disk preserves the bound as
+well. The new base $A\langle w\rangle$ is normal and the
+extended boundary ideal is divisorial by the polynomial
+extension and completion argument above. In its special
+fibre the variable $T$ remains transcendental over each
+vertical component of the enlarged base, so the same
+valuation minimum still holds. Toroidal boundary ideals
+here are divisorial: their support is pure of codimension one
+by \cite[Corollary~6.7]{Lan17RamTor} (and its description of
+the complement).
+
+For the fixed two legs of the dyadic correspondence take the
+normal projective models of \cite[Proposition~7.3, (7.4)]{Lan17RamTor}.
+On a finite trivializing affine cover write $B$ for the raw
+source algebra formed with $H_x$. Let $B^\flat=B/B[2^\infty]$.
+The normalization $N$ of $B^\flat$ in its generic affinoid
+is finite. Indeed this algebra is excellent, and its generic
+affinoid is normal, being a rational subdomain of the normal
+rigid correspondence. A function of supremum norm at most one has bounded
+powers by \cite[\S3.1, Theorem~17]{Bosch14Rigid}. All its powers
+belong to $2^{-d}B^\flat$ for some $d$, since $B^\flat$ is an
+open ring of definition. The $B^\flat$-span of these powers is
+therefore finitely generated by noetherianity; it contains one and
+is stable under the function. The determinant trick now proves
+integrality, hence membership in $N$.
+In particular $N$ contains the idempotent $e$, the bounded
+coordinate multiplier and $e(r_2^K-1)/4$. There exists $c$
+such that $2^cN\subseteq B^\flat$, since the finite quotient
+$N/B^\flat$ becomes zero on inverting $2$. The preceding claim
+with $I=\mathcal O$ gives a canonical map $B^\flat\to B$,
+$\bar b\mapsto2b$. Their composite $N\to B$ is $B$-linear
+and agrees with multiplication by $2^{c+1}$ on the generic
+fibre. A single $c$ works on the finite cover; the maps glue
+because the prescription in the torsion-free quotient and the
+lift after multiplication by $2$ are canonical. For any odd
+level change $B\to B_n$ use its tensor with $B_n$, extending
+also in $w$. The target of this conductor map is the raw $B_n$,
+regardless of normality after tensoring.
+
+On $e$ the displayed formula for $T'_y$ and the convergent
+series for $(r_2^K)^w$ give the pullback of the target disk module
+tensored with its cusp ideal. Pullback of the reduced target
+boundary ideal is contained in the source reduced boundary ideal:
+each of its sections vanishes on every source boundary divisor.
+The determinant on the weight-two factor is integral. Tensor the
+conductor with this source ideal and compose with multiplication
+to obtain a map to its original raw quotient at cost $2^{c+1}$.
+This cost also works for every nonnegative power of the coordinate,
+since substitution is in the finite algebra and only then is the
+single conductor applied. On the first leg use trace on the finite
+Stein algebra. Its field trace is integral on the normal target
+and sends the reduced source boundary ideal to the reduced target
+ideal: in a normal closure every conjugate of a section vanishes
+at every prime above a target boundary divisor, hence so does its
+sum. Normality and intersection of the defining height-one primes
+give the assertion on every open. Tensor with the two disk columns
+using the source coordinate $T_x$.
+
+For either projective leg $p_i$, ordinary pushforward of this
+source disk coefficient computes its derived pushforward, by
+\cite[Proposition~7.5, (7.6)--(7.9) and the last assertion for (7.4)]{Lan17RamTor}.
+Here is the verification under change to a tube. On the two
+columns the coefficients are $I_{Y}\otimes p_i^*L^j$; projection
+formula and that proposition give zero higher direct images.
+Both $I_Y$ and $(p_i)_*I_Y$ are torsion-free over $\mathcal O$,
+so the assertion persists under derived scalar reduction
+modulo $\varpi^b$ by the exact sequence for $\varpi^b$.
+At fixed precision a disk column is a direct sum; quasi-coherent
+cohomology of a quasi-compact separated scheme commutes with
+such sums, by finite affine \v Cech descent. The term reductions
+are surjective as $b$ varies. Passing to the inverse limit
+therefore gives the completed column statement, and passing to
+the cone gives the desired statement on the raw chart. On its
+source module and the pushforward column $f_s$ is injective
+by the coefficient recursion. This argument uses the pulled-back
+line belonging to the leg being pushed forward. The isogeny
+between different lines enters in the morphism of coefficients.
+
+Consequently the full scaled dyadic operator on the old complex
+is the composite of $D_s\to D_{2s}$ and a bounded integral
+map back from the smaller tube. The latter is pullback on the
+complementary component followed by the just constructed trace.
+An integral derived map between these bounded complexes has
+an integral chain representative. More explicitly take finite
+affine covers on both correspondences and a common affine
+refinement. For a proper pushforward the augmented \v Cech
+map from the pushforward model to this refinement is a
+quasi-isomorphism even modulo $\varpi$, by the two-column
+calculation above. Its cone consists of topologically free
+$\mathcal O$-modules and is contracted by the residual lifting
+and geometric series already proved. For a coefficient map between the raw quotients use the natural
+surjective map from the total two-column resolution on an affine
+cover to its ordinary quotient \v Cech complex. Its kernel is
+acyclic, degree by degree in the \v Cech filtration, by injectivity
+of $f_s$. A map from a bounded complex of topologically free
+terms lifts through this surjective quasi-isomorphism. In the
+highest source degree first lift each basis value. Its differential
+error is a cycle in the kernel and hence has an integral
+primitive there; subtract this primitive. Descend through the
+source degrees using the previously lifted differential in the
+error term. All chosen integral basis values extend to continuous
+maps on completed direct sums. The identical argument applied to a
+mapping cylinder gives a homotopy between any two lifts of the
+same derived map. This proof requires integral acyclicity of the
+kernel, not flatness of its quotient. Composing
+with the old compact representative just constructed gives a
+compact integral representative of the scaled $U$ in every
+degree, and at the integer weight zero it represents the actual
+geometric correspondence, with the stated fixed scaling.
+
+\subsection{Comparison maps and the occurrence of a classical section}
+
+Here the source is the same old spherical complex at every auxiliary
+place, with the specified scalar-two refined section. For composition
+of correspondences it is important to identify the level at which
+identities are checked. At tame places use the restriction, coset
+trace and transported line maps of
+Proposition~\ref{prop:integral-tame-mackey}. In its proof use the
+raw quotient with the lifted ratio above. For level inclusions
+without change of marking the coordinate is pulled back from below.
+For translations the displayed tame composition identity transports
+it to the required chart. Cosets are summed with that transport.
+Partitioning a fixed set of cosets still gives the identical sums.
+This proves the tame identities at the sheaf level before derived
+global sections; it does not require invariants to commute with
+a nonflat coefficient quotient. Indeed restrict and trace on the
+two proper disk columns for level maps by the integral coset sums
+of that proposition, and then pass to their cones. On the raw
+quotient these maps are the induced restriction and trace; in
+particular they satisfy both transitivity and the normal-cover
+coset formula. Thus the calculation after adjoining $w$ also
+uses the same coefficient for all positive-level translations.
+
+For compatibility with a dyadic move first work on the common
+refinement parameterizing the two isogenies, with the two sets of
+auxiliary markings kept. Over the analytic abelian locus a kernel of
+$2$-power order and a kernel of odd order have direct sum,
+and taking the quotients in either order gives literally the same
+isogeny up to the specified marking isomorphism. Complementarity
+to the canonical subgroup is invariant under the odd isogeny.
+The two products of the analytic line ratios telescope, and the
+weight characters multiply. Trace over choices of the two
+subgroups is the same finite sum in both orders. This equality
+can be checked before trace: match the two choices by the
+canonical direct-sum identification and compare the coefficient
+pullbacks on each resulting correspondence. Normality extends
+the generic equality to the rigid common model. Integrally use
+the same projective joint-level correspondence with both kernels
+and a fan refining the two orders of the maps. These projective
+maps exist by the common refinement in
+\cite[Propositions~2.8, 7.1, 7.3]{Lan17RamTor}, applied to
+the finite family of lattices indexed by the intermediate
+isogenies. Restriction to a refinement pushes back to the
+identity on the ordinary coefficient sheaf by its Proposition~7.5
+and the preceding disk-column computation. Pull both coefficient
+maps to this common source and compare their values on each
+local section before ordinary trace. Values lie in the raw cusp
+quotient on that normal source. Their difference vanishes on
+inverting $2$; it is therefore killed by $2$ by the vertical
+valuation calculation. Incorporate this single extra $2$ in
+the scaling of every dyadic operator. Now the coefficient maps
+are equal integrally before summing the geometric cosets.
+When the order of two independent dyadic factors is changed
+the argument uses the two corresponding idempotents and the
+direct sum of their mutually disjoint idempotent factors in
+$\mathcal O_F\otimes\mathbb Z_2$. The same extra scaling
+suffices. Replacing a common refinement by a further one leaves
+these comparisons unchanged. The number of tame cosets can
+grow: finite sums of integral maps still have operator norm at
+most one. Any fixed classical normalizing power of $2$ in the
+dyadic operator is included once in the scale.
+
+More explicitly, in these comparisons restriction to a subgroup
+and trace from a subgroup may be evaluated at one common normal
+tame level: after pullback to that level trace is the sum of its
+conjugates by the finite coset formula. If descent of an equality
+of integral sections along this restriction is needed, generic
+restriction is injective; hence its kernel on any raw cusp
+quotient is killed by $2$ by the same valuation calculation.
+The elementary trace square can be
+described without a nonflat proper base-change assertion. Write
+$b:X'\to X$ for a change of tame marking, $a:Z'\to Z$ for
+the same change with the dyadic kernel marked, and $p:Z\to X$,
+$p':Z'\to X'$ for a dyadic projection. The level square
+commutes. To compare restriction followed by dyadic trace with
+dyadic trace followed by restriction, push both sides along $b$.
+The two comparison maps on the base are
+\[
+ p_*M_Z\longrightarrow b_*M_{X'},\qquad
+ b^*\operatorname{Tr}_p,\quad
+ b_*\operatorname{Tr}_{p'}\circ(p_*a^*),
+\]
+where $b^*$ in the first expression denotes the restriction map
+$M_X\to b_*M_{X'}$, and direct images in the second expression
+use $p a=b p'$. Here $M$ is the raw cusp coefficient on this leg,
+with its coordinate pulled back from $X$.
+All direct images compute their derived versions by the two-column
+calculation. On the generic abelian locus this is the usual
+base-change identity for a finite independently marked set.
+The difference has values in $b_*M_{X'}$, where the torsion
+bound holds on sections of every inverse image. This proves the
+scaled equality before derived global sections. Traces along two
+successive forgetful maps are transitive, since the ordinary
+field traces on the proper columns are transitive. Restrictions
+along two successive maps are functorial. For the square comparing
+a tame trace and the pullback on the complementary dyadic part,
+use the analogous target $p_*M_Z$: the two composites are the
+coset sum after dyadic pullback and the dyadic pullback after
+coset sum. At generic marked points equality follows from the
+same bijection; the torsion bound on $p_*M_Z$ gives the same
+integral conclusion. The scalar-variable coordinate transports
+are included as coefficient morphisms on $Z,Z'$ before summing.
+This gives a uniform further factor of
+$2$ whenever descent is used. It can be fixed once on the dyadic
+operator, independently of the tame double coset. All these
+arguments compare sheaf maps, where torsion has a single
+annihilator, before applying derived global sections; no bound
+on $2$-torsion in their global cohomology is needed.
+
+At positive level the constructions are equivariant for
+$\Delta_n$. To realize the ensuing bounded derived diagrams
+use the two pro-free columns over the joint augmentation completion
+and its quotients, as above. Details of the lifting argument remain
+valid over this complete local coefficient algebra: a basis of
+each term lifts successively at its joint Artin quotients by
+flatness, and compatible expansions give completed direct sums.
+On a common affine refinement the torsor and its action are retained.
+For the \v Cech hypercohomology comparison use the integral
+complexes of sections and their common refinements. Quasi-isomorphisms
+between flat completed models are homotopy equivalences when
+their cones are acyclic modulo the joint maximal ideal. This
+follows by the same lifting of a residue contraction, now using
+powers of that ideal in the geometric series. For resolutions
+of raw quotient diagrams use the basis lifting through an acyclic
+kernel before coefficient reduction; subsequent reductions are
+taken on the flat models. All chosen lifts and homotopies have
+integral bound, which is independent of $n$. In particular one
+does not obtain a homotopy by dividing a zero cohomological
+operator by a varying power of two.
+
+\subsection{Lifting the separating operator before augmentation}
+\label{sec:positive-translation-lift}
+
+The separating polynomial at Iwahori level has a lift to the
+actual level with diamond group. This can be seen without a
+division by the order of that group or a presentation of its
+full Hecke algebra. Keep the notation $I^+\subset I$ of
+Proposition~\ref{prop:effective-diamond-augmentation}, locally
+at one auxiliary place, and put $S=\mathcal O[\Delta]$.
+For a diagonal translation $t$ put
+\[
+ J=I\cap tIt^{-1},\qquad J^+=I^+\cap tI^+t^{-1}.
+\]
+For $g\in J$, the diagonal entries of $g$ and $t^{-1}gt$
+are identical. Both matrices reduce to the standard upper
+triangular group. Their two diagonal reductions, and hence
+their images in $\Delta$, agree. The diagonal units of $I$
+belong to $J$ and map onto $\Delta$. Consequently
+\[
+ J^+=J\cap I^+=J\cap tI^+t^{-1},\qquad
+ J/J^+=I/I^+=\Delta,
+ \qquad I^+/J^+\simeq I/J
+\]
+as sets of left cosets in the last identity. In particular each
+leg of the translation span at positive level is equivariant
+for the same deck action. The finite covering on the middle
+term is also the pullback of the diamond torsor from either
+leg. Indeed the maps to those pullbacks are isomorphisms on
+the interior by these identities. For a compatible common
+fan the positive cover over the middle compact is the
+normalization in that interior cover: the unipotent lattice
+intersections are unchanged since its extra quotient is a
+diagonal reduction. The finiteness argument in
+Proposition~\ref{prop:effective-diamond-augmentation} therefore
+applies there. The pullbacks of the finite \'etale
+torsors are normal, so uniqueness of normalization gives both
+isomorphisms on the compactifications.
+
+It follows that the double-coset map at positive level is
+$S$-linear and descends under derived augmentation to the
+original Iwahori map. In detail, restriction commutes with
+trace along the Cartesian deck squares by finite flat base
+change, and trace along successive projections is transitive.
+These identities hold on the two proper disk columns, using
+the finite coset sums and the pulled-back Hodge line, before
+taking the cone. The ratio transport in the tame formula is
+invariant under the deck group, so the identities persist
+after adjoining the scalar weight. For two dominant translations
+the unnormalized maps multiply to the map for their product.
+Indeed their Iwahori indices multiply by length additivity;
+the displayed bijection gives the same three indices at
+positive level. The composite double coset contains the
+product double coset, and all multiplicities are nonnegative
+integers whose sum, counted on right cosets, is the product of
+the two indices. Equality of the indices leaves exactly that
+coset with multiplicity one. Multiplication by the normalizing
+units $q^{-\ell(t)/2}$ preserves this identity.
+
+The normalized dominant translations are invertible on the
+actual completed positive complex. To prove it, reduce first
+to the Iwahori complex by derived augmentation and then modulo
+the coefficient uniformizer and the weight variable. The
+Iwahori translation is invertible there: in a reduced affine
+word each simple factor satisfies
+$(T_s+1)(T_s-q)=0$ with $q$ odd, and a length-zero element
+acts by an invertible translation. Thus the reduced cone is
+acyclic. On a bounded model with topologically free terms over
+the complete local ring $S[[w]]$, lift a vector-space
+contraction of this residue cone on a topological basis. The
+anticommutator with the differential differs from the identity
+by a map into the maximal ideal times the cone. Its inverse
+is the convergent geometric series, degree by degree, since
+its $j$th error power has image in the $j$th ideal power.
+Composing the lift with this inverse contracts the original
+cone. This supplies an integral inverse up to homotopy, also
+on all joint jets; no finite generation of the terms is needed.
+For the proper complexes use the bounded projective model
+from the diamond proposition, extended by the weight parameter
+when present. Its cone is again termwise projective. The
+contraction of the residue cone lifts degree by degree through
+the surjections onto the reduced terms by projectivity.
+The error in its anticommutator has image in the maximal
+ideal times the cone and commutes with the differential.
+The inverse series above thus gives a contraction on this
+model too.
+
+Any cocharacter is a difference of two dominant ones: add a
+sufficiently large multiple of a strictly dominant integral
+cocharacter to it and to zero. The commuting dominant translations
+and their inverses therefore lift the Laurent translation algebra.
+The lift is independent of the chosen difference by the product
+identity. In particular the fixed Laurent expression for $f_q$
+has an integral, diamond-linear lift commuting with disjoint
+Hecke correspondences and with the scaled dyadic operators.
+Its augmentation is precisely the central operator in
+Proposition~\ref{prop:integral-iwahori-central-factor}. Centrality
+against arbitrary operators at positive level is not needed for
+this assertion.
+
+\subsection{The augmented compact operator and positive rank}
+
+Let $q$ be the fixed number of auxiliary places. Write $f_n$
+for the integral central expression of
+Proposition~\ref{prop:integral-iwahori-central-factor} and its
+positive-level lift at level $n$. At the joint augmentation the
+positive complex is the actual Iwahori complex $D_{I,n,s}$.
+That proposition and the preceding compatibility give the
+factorization in the integral homotopy category
+\[
+              F_{n,0}= f_n U
+                \simeq \beta_n U_{\rm old}^{\oplus 8^q}\alpha_n .
+\]
+Indeed expand $f_n$ in the $8^q$ terms of that proposition,
+each one a tame translation, trace to old level, restriction back
+and tame translation. Move $U$ past the tame parts using the
+common-source calculation. The fixed old operator on the right
+has the compact integral representative constructed above. All
+factors, including homotopies realizing the equation, have one
+integral bound in the joint completions.
+
+For the positive-rank assertion assume an actual classical
+scalar-two refined cusp section $b$ on the fixed old tube, with
+$U b=u b$, $u\ne0$, and assume the auxiliary primes are selected
+so that the central scalars $\lambda_n=f_n(b)$ have nonzero
+ultrafilter limit $\lambda$. The scalar $u$ uses throughout the
+same fixed normalization as the operator. Let $P_n$ denote
+spherical restriction from the old tube and $Q_n$ its trace.
+The integral identities give
+\[
+ Q_nP_n=c_n,\qquad c_nf_nP_n=P_n(Q_nf_nP_n),\qquad
+ c_n=\prod_{v\in Q_n^{\rm aux}}\sum_{w'\in W}q_v^{\ell(w')}.
+\]
+The second follows by commuting $f_n$ with $P_nQ_n$, the
+unnormalized spherical sum. The residue cardinalities approach
+one $2$-adically, so $c_n\to8^q\ne0$. Scale a fixed old
+degree-zero cocycle for $b$ into the integral lattice. The
+cocycle $(Q_nf_nP_n-c_n\lambda_n)b$ is a boundary over $E$,
+because on the actual spherical summand the central character
+is $\lambda_n$. These cocycles are bounded in the one fixed old
+Banach complex. The closed-boundary result above gives uniformly
+bounded primitives. Therefore the displayed identities pass
+on this vector to the augmented Banach ultraproduct, including
+the eigenvector identity. The class of the sequence $P_n b$ is
+nonzero there: applying $Q_n$ lands in the ultrapower of the fixed
+old complex, with result $(c_nb)$, and this cannot be a boundary.
+Indeed the bounded evaluation of old cocycles on the local
+degree-zero coefficient quotients vanishes on boundaries and
+takes $b$ to a fixed nonzero vector. In a finite-precision
+reduction where this vector times $8^q$ is nonzero its constant
+sequence remains nonzero. Since $U$ also commutes with $P_n$,
+the resulting class has $F_o$-eigenvalue $u\lambda\ne0$.
+
+Lemma~\ref{lem:jets-profree} builds the joint disk using exactly
+these Artin reductions and the common weight coordinate $w$.
+By Proposition~\ref{prop:jets-compact-centre} the center has a
+compact representative through the fixed old copies. A nonzero
+spectral window containing $u\lambda$ retains the class just
+proved to exist. Its higher and lower cohomology vanish by
+the old tube vanishing and the factorization. The deformation
+and cancellation of unit minors of
+Proposition~\ref{prop:window-deformation} give a free module
+of positive rank in degree zero on a single polydisc
+$Y_i=\varpi^c y_i$, $w=\varpi^c z$, for one $c$ after increasing
+it. Substituting $z=0$ gives the positive ball on the original
+scalar-two Taylor coordinates. At any sufficiently close integral
+weight the spectral idempotent specializes by the same bounded
+functional calculus on this complex. This construction uses
+the supplied classical section and the stated auxiliary
+selection, and does not identify any other Galois representation
+with a point of this ball.

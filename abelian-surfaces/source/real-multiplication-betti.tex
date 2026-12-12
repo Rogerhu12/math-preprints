@@ -1,0 +1,1089 @@
+\subsection{A finite Betti model on the patched graph near augmentation}
+
+\begin{proposition}\label{prop:odd-rm-positive-betti-ball}
+Use the full-similitude positive Betti tower above, with $q$
+auxiliary slots, the two order-$2^n$ effective diamonds per
+slot and residue cardinalities congruent to $1$ modulo $2^{n+4}$.
+Write $C^+$ for the inverse limit of the patched Artin jets,
+with its integral weight lattice. At each slot take the
+translation tuple $(x,y,\nu/y,\nu/x)$ and the spin diamonds
+$\delta_1=d_2^{-1}$ and $\delta_2=d_1d_2^{-1}$ in the two
+effective coordinates $d_1,d_2$. Use two variables $z_1,z_2$ per
+slot. The reciprocal polynomial in the construction below has
+the form
+\[
+    P(X)=a+z_1(X+\nu/X)+X\bigl(b+z_2(X+\nu/X)\bigr),
+    \qquad P(X)P(\nu/X)=1\quad (X=x,y).
+\]
+More precisely put $u_x=x+\nu/x$, $u_y=y+\nu/y$. The defining
+norm relation is imposed in the free quadratic algebra with
+$(u-u_x)(u-u_y)=0$: for $A=a+z_1u$ and $B=b+z_2u$ require
+$A^2+uAB+\nu B^2=1$ there, including when $u_x=u_y$.
+Keep both signs at $z=0$, with $a^2=1$, $b=0$. Let $Q$ be the
+graph quotient of the resulting quadratic extension of $C^+[[z]]$
+by $\delta_1=P(x)$ and $\delta_2=P(y)$ at all slots.
+Its terms are completed free modules over $\mathcal O[[z]]$.
+After inverting two, the summand of $Q$ fixed by the product
+of the finite Weyl groups admits a bounded finite free model
+on one closed ball about $z=0$. The radius can be chosen
+independently of the scalar cohomological weight. A commuting integral system of
+away-Hecke correspondences acts on this complex up to homotopy.
+If an isolated joint good character in the sum of all the
+augmented sign sectors occurs in exactly one degree in this sum, its part extends, on a possibly
+smaller neighbourhood, to a nonzero projective cohomology module
+in that degree. This last neighbourhood can depend on the character
+and weight.
+\end{proposition}
+
+The integral Iwahori relations simplify on fixed jets as the sums
+over growing coroot subgroups disappear. Imposing the reciprocal
+diamond equations in a free quadratic algebra gives a finite Weyl
+action whose invariant summand at the origin recovers all
+hyperspecial sign sectors. A bounded perturbation of the cellular
+contraction carries the chosen Hecke character to a positive-rank
+complex on a small ball.
+
+\begin{proof}
+On the integral positive singular cochains used above, each
+Hecke element acts by summing simplex lifts over the actual
+intersection level. The two composite sums count lifts in the
+fibre product and give the double coset convolution on cochains.
+At a Taylor slot of residue order $Q$, write $T_s$ for the
+unnormalized operator of a simple affine reflection. At the
+positive level,
+\[
+ T_s^2=Q+\Big(\sum_{u\in\mathbf F_Q^\times}
+                            [\alpha^\vee(u)]\Big)T_s .
+\]
+Indeed its right coset representatives are the root subgroup
+elements $x_\alpha(a)s$ indexed by $a\in\mathbf F_Q$.
+In the product the zero second root coordinate gives the
+identity coset with multiplicity $Q$. For a nonzero second
+coordinate, the upper triangular decomposition in the root
+$\mathrm{SL}_2$ puts the diagonal $\alpha^\vee(u)$ before the
+reflection and permutes the first residue coordinate.
+The possible signs of the lifts are killed in the effective
+order-$2^n$ quotient since $Q\equiv1\pmod {2^{n+4}}$.
+The same root subgroup lists give the length-additive
+multiplication and braid relations, since the removed torus
+kernel is normalized by each monomial representative.
+
+The extra sum tends to zero on every fixed jet. If the coroot
+image of a residue generator is $D$ of order $2^j$, the sum
+is $(Q-1)2^{-j}\sum_{i<2^j}D^i$. For bounded $j$ its scalar
+tends to zero. As $j$ tends to infinity its coefficient of
+$(D-1)^a$ before the scalar is $\binom{2^j}{a+1}$, tending
+to zero for each fixed $a$. Thus on the patched cochains the
+operators give the extended affine Weyl action itself, with
+commuting invertible translations. Write their spin tuple as
+$(x,y,\nu/y,\nu/x)$, with central unit $\nu$. The simultaneous
+finite Weyl action permutes these and the corresponding diamond
+tuple $(\delta_1,\delta_2,\delta_2^{-1},\delta_1^{-1})$.
+Indeed the first spin cocharacters $(0,0;1),(1,0;1)$ evaluate on
+the effective coordinates to $\delta_1=d_2^{-1}$ and
+$\delta_2=d_1d_2^{-1}$, which is a unimodular change of generators.
+
+Let $u_x=x+\nu/x$, $u_y=y+\nu/y$, and put
+$u^2-(u_x+u_y)u+u_xu_y=0$ in a free quadratic algebra over
+the commutative translation ring. With two formal parameters
+$z_1,z_2$ at this slot set $A=a+z_1u$, $B=b+z_2u$ and impose
+$A^2+uAB+\nu B^2=1$. The coefficient of $u$ is linear in
+$b$, with coefficient $a$ modulo $(z_1,z_2)$. Take $a$
+invertible. This determines $b$ recursively, with $b=0$ at
+the origin. The remaining relation has reduction $a^2-1$.
+Division by this monic polynomial in the Laurent polynomial
+ring in $a$, performed successively in the $z$-adic filtration,
+gives a free algebra of rank two on $1,a$. All operations
+have integral coefficients and are Weyl invariant. Write
+$P(X)=a+z_1(X+\nu/X)+X(b+z_2(X+\nu/X))$.
+The norm equation says exactly that $P(X)P(\nu/X)=1$.
+
+Take this free quadratic extension independently at all slots on
+$C^+[[z]]$, and quotient by $\delta_1=P(x),\delta_2=P(y)$
+in each of them. The quotient $Q$ is finite-Weyl equivariant,
+since reciprocal relations follow from the norm equation.
+Its terms are pro-free over $\mathcal O[[z]]$. To see this,
+use the Koszul complex on these $2q$ commuting operator
+relations. Modulo $(\pi,z)$ the operators are
+$Y_i-(a_v-1)$ in their new unimodular coordinates, with
+$(a_v-1)^2=0$. Translation of the formal variables by these
+commuting nilpotents is continuous and invertible. The ordinary
+variable sequence has no positive Koszul homology, by successive
+division after the constant term, also on maximal-ideal-adically
+completed direct sums. The original terms are complete and
+separated for $(\pi,z)$: writing the prior completed sums as
+series in $Y$ with coefficients in $\pi$-adically completed
+direct sums shows this coefficientwise. Their $(\pi,z)$ graded
+pieces are the same closed fibre tensored with the homogeneous
+parameter monomials. Lifting the closed-fibre Koszul division
+successively kills positive homology. It also shows that the
+image of the first differential is closed: a cancellation of
+leading terms can be subtracted using the next Koszul differential,
+so successive lifts converge. Hence the quotient has those same
+graded pieces tensored with its degree-zero closed fibre and
+lifts of a basis exhibit it as a completed free module.
+
+Let $w=8^q$, $p=w^{-1}\sum_{\sigma}\sigma$ for the product
+of the finite Weyl groups. At the origin $a_v^2=1$,
+$\delta_1=\delta_2=a_v$, so $pQ_0$ is the direct sum of the
+hyperspecial sign sectors. Indeed, at each finite level the map
+$\delta\mapsto-\delta$ is an involution of the cyclic group ring
+since $(-\delta)^{2^n}=1$. It carries $Y=\delta-1$ to $-Y-2$,
+preserves $(\pi,Y)$ and is compatible with passage between its
+jets. Apply it at both spin diamonds for each negative sign.
+The resulting negative fibre is the augmentation of the
+correspondingly twisted cochain system on every jet. The
+positive augmentation comparison and its flag restriction and
+trace now apply to this twist before passing to the inverse limit.
+For the negative signs $d_1=1,d_2=-1$ is precisely the quadratic
+character of the residue-field similitude. All sectors have
+old integral cellular models in one fixed finite list, independent
+of the weight. In detail, take fixed primes generating the
+ideal class group of $F$ modulo squares. Multiply the product
+of the negative-slot ideals by a product of these fixed primes
+so that the result is principal times a squared fractional
+ideal, and write the principal generator as $c_n$. The
+quadratic extension $F(\sqrt{c_n})/F$ gives the required
+quadratic character on units at the negative places and an
+unramified character at all other moving places. Twisting
+adelic cochains by this character of the similitude is an
+isometry. At the old places only finitely many restrictions of
+quadratic characters are possible, as follows from finiteness
+of local square classes. Fix them along the ultrafilter,
+retaining the archimedean components. In the all-positive
+sector one takes the trivial global twist. The sign splitting
+costs at most $2^q$, and the normalized flag trace costs at
+most $2^{3q}$ in norm. For the cellular comparison choose an ordered finite
+triangulation of each old compact Borel--Serre core and lift it
+equivariantly to its universal cover. Its ordered simplices form
+part of the equivariant basis of the singular chain complex.
+The quotient is a bounded-below exact complex of free integral
+group-ring modules. Splitting the surjections onto its cycles
+inductively from its bottom degree gives an integral equivariant
+contraction. Applying equivariant Hom to the weight lattice
+preserves the bound one in all degrees, since the arithmetic
+group preserves that lattice.
+Thus $p_0Q_0$ has a contraction onto its old finite complexes
+with inclusion $i_0$, retraction $r_0$ and homotopy $H_0$ of
+norm bounded independently of the weight. It can be taken with
+$r_0i_0=1$, $H_0i_0=r_0H_0=H_0^2=0$, by splitting the
+contractible complement in the old singular-to-cellular model.
+
+On a ball $z_i=2^r Z_i$ compare coefficient matrices in the
+pro-free graded bases. Every integral matrix differs from its
+constant by norm at most $2^{-r}$. The two graded idempotents
+are intertwined by $J=pp_0+(1-p)(1-p_0)$. Since
+$J-1=(p-p_0)(2p_0-1)$, its norm is at most $2^{-r+6q}$.
+Conjugating the differential by $J$ changes the constant
+differential on $p_0$ by an operator $\partial$ of norm at
+most $2^{-r+6q}$ for $r>6q$. Take $r$ so large that
+$\|H_0\partial\|<1$. The perturbed inclusion and retraction
+are $(1+H_0\partial)^{-1}i_0$ and
+$r_0(1+\partial H_0)^{-1}$, and the new finite differential is
+$d_{\rm cell}+r_0\partial(1+H_0\partial)^{-1}i_0$.
+The identities for a contraction follow on multiplying by
+$1+H_0\partial$ and $1+\partial H_0$, using
+$d\partial+\partial d=-\partial^2$. This gives the claimed
+finite complex, with the derived Hecke actions compressed by
+the contraction.
+
+Finally isolate the given character in the sum over all central
+signs by a
+linear combination of finitely many commuting good operators
+whose value separates it from the other characters there.
+A chain representative on the finite complex has a finite
+characteristic polynomial on the sum of its terms. On a
+smaller ball the coprime factors at the centre extend by
+Hensel factorization. Their Bezout projectors give a summand
+of the complex carrying the chosen primary on cohomology.
+The remaining commuting operators preserve it up to homotopy:
+the disjoint spectral ranges give an inverse to the commutator
+across the two summands, also on the Hom complex. If its
+central cohomology is concentrated in a single degree, split
+off the contractible pairs by lifting their invertible minors.
+The remaining term is projective and its rank equals that
+central cohomology dimension, which is positive.
+\end{proof}
+
+The finite model at a nonzero parameter belongs to the patched
+complex. The scope of its occurrence can already be seen for
+cyclic groups: a generator at finite level has $2$-power order,
+whereas its patched coordinate $1+Y$ takes the value $5$ at
+$Y=4$. No finite-level characteristic-zero character has this
+value. The uniform radius controls the finite model at each
+weight. A uniform bound on numbers of low-slope eigenvalues
+as the weight varies needs additional input: the matrices
+$\operatorname{diag}(1,z,\ldots,z)$ with increasing numbers
+of diagonal entries have one unit at the origin and arbitrarily
+many entries of any prescribed finite valuation $v_2(z)>0$
+at a fixed nonzero parameter.
+
+\subsection{Middle cohomology at finite levels}
+
+Let $F$ be totally real of degree $d$, $D=3d$, and let $X$ be
+the genus-two Hilbert--Siegel Shimura variety for the common
+rational similitude group. At a fixed rational prime $p>2$ split
+completely in $F$ keep hyperspecial level $K_p$. Use the ring
+$\mathcal O$ and the operator $f$ of
+Proposition~\ref{prop:odd-rm-newton-test}. At every other level
+consider geometric cohomology, or equivalently the Betti
+cohomology of the complex fibre. Write $C_\partial$ for the
+cone of the map from compactly supported to usual cohomology.
+
+\begin{proposition}\label{prop:odd-rm-finite-middle}
+Fix a finite list of continuous integral four-dimensional spin
+systems on $G_F$, each unramified outside finitely many places. Fix a finite Galois extension $L/\mathbf Q$
+containing $F$ and its conjugates. Suppose an element
+$h\in[G_L,G_L]$ has four distinct eigenvalues in every listed
+system. One may enlarge $L$ before choosing $h$. For each
+$m\ge1$ prescribe a finite list of neat prime-to-$p$ levels
+and local systems from finite free lattices with continuous action
+of the compact dyadic level through their dyadic markings.
+At every good place away from two the Hecke correspondences
+transport this marking; in particular these systems include the
+lattices of algebraic representations stable under the dyadic level.
+There are integers $c,e,l$ independent of $m$, these levels, and
+the ranks of these lattices, with the following property.
+One can choose a completely split good rational prime $s_m$ and
+$w_m\mid s_m$ such that, writing $\mu$ for the spin similitude,
+the spherical operator $D_m$ at $w_m$ with transform
+\[
+              d=\mu^{-6}\prod_{i<j}(\alpha_i-\alpha_j)^2
+\]
+has evaluations converging to the nonzero value $d(h)$ in each
+system. On each specified level with the chosen coefficients
+modulo $2^m$, $x_m=2^c f^{e}D_m^l$ annihilates the cohomology of
+$C_\partial$ and both compactly supported and usual cohomology
+in every degree other than $D$. The prime can avoid a prescribed
+finite set at each stage. The associated conclusion on an
+original continuous system requires occurrence in the cohomology
+under consideration. If $f$ is nonzero on it and $d(h)\ne0$,
+the valuations of the evaluations of $x_m$ on it are bounded
+for all sufficiently large $m$. Thus tests annihilating a class
+can exclude occurrences whose coefficient orders tend to
+infinity on the prescribed whole eigensystem.
+\end{proposition}
+
+The ordinary Newton stratum gives the upper cohomological bound
+through the affine Igusa variety and the shift in parabolic
+induction. At the other strata and on the geometric boundary,
+suitable spherical operators act nilpotently modulo the
+prescribed power of two and have nonzero limiting readings on the
+selected systems. The compact-to-usual sequence and Poincar\'e
+duality turn the upper bound into concentration in middle degree.
+
+\begin{proof}
+First take neat principal levels and constant coefficients. An upper
+bound on compactly supported cohomology follows from the open
+stratum in Caraiani--Hamann--Zhang, \emph{Intersection cohomology
+of Igusa stacks}, arXiv:2607.25889, Theorem~7.10(1),(4).
+Use $\Lambda=\mathcal O/2^m$ in their Setup~1.17(1). This
+finite ring is self-injective. Indeed write it as
+$\mathcal O/\pi^r$ for a uniformizer $\pi$. A map from the
+ideal $(\pi^i)$ to the ring sends $\pi^i$ to an element killed
+by $\pi^{r-i}$, thus to $\pi^i a$ for some $a$, and extends
+by multiplication by $a$. To extend across a single new
+module generator $y$, apply this to the ideal of scalars $s$
+with $sy$ in the old submodule, using the map $s\mapsto f(sy)$
+for the given homomorphism $f$. Assigning $y$ the value $a$
+respects every relation. A maximal extension therefore has
+full domain. The torsion is dyadic and $p>2$.
+Their Assumption~1.1 holds: $G$ is PEL of type C and unramified
+at $p$, and its proper minimal boundary strata have dimension
+at most $d$ in dimension $3d$. Section~3.3 of that paper
+identifies the open stratum with $[P]=[G]$. For this stratum
+part~(4) identifies the output of the minuscule Hecke functor
+with $R\Gamma_c(X_\infty,\Lambda)[D](D/2)$, where the level at
+$p$ is infinite. Part~(1) identifies its input at the ordinary
+Newton point with the smooth colimit of
+$R\Gamma(I_j^*,j_!\Lambda)$ for the finite ordinary Igusa
+varieties $j:I_j\hookrightarrow I_j^*$. Proposition~4.12
+and Remarks~4.13--4.14 give affine finite type $I_j^*$ of
+dimension $D$. At this step the tame level is principal. Apply
+\href{https://stacks.math.columbia.edu/tag/0F0V}{Stacks Project,
+Proposition~59.95.6} to $I_j^*$ over the algebraically closed
+residue field, of cohomological dimension zero. This bounds the
+cohomology of the torsion sheaf $j_!\Lambda$ above by $D$.
+Filtered colimits of modules are exact, so this bound survives
+passage to the tower.
+
+The shift and induction can be computed directly over
+$\Lambda=\mathcal O/2^m$. Put $M=Z_G(\nu_b)$ at the
+ordinary point. The group $G$ is split, $b$ is represented in
+$M$ by the value of the ordinary cocharacter at $p$, and
+$J_b=M$. The representative of $\mu^{-1}$ for $M$ is central
+there. With $b'=1$ the local modification is Hodge--Newton
+reducible to $M$: the two basic Levi classes are represented by
+this central cocharacter at $p$ and by $1$, their Kottwitz
+difference is the Levi cocharacter, and on the complementary
+unipotent roots its pairings and the Newton pairings have the
+same sign (choose the opposite parabolic for the source
+convention). In the Levi the modification of the trivial bundle
+is unique at a fixed geometric divisor, since the relative
+Schubert variety of a central cocharacter is a point. The
+trivializations of the resulting bundle form the $M(\mathbf Q_p)$
+torsor. Its compactly supported cohomology is the regular smooth
+bimodule $\mathcal H(M,\Lambda)$ in degree zero.
+
+Apply Hamann--Imai, \emph{Dualizing complexes on the moduli of
+parabolic bundles}, \S4.2, Proposition~4.12. Their coefficient
+ring may be any $\mathbf Z_2$-algebra with the chosen square
+root of $p$; the projectivity assumption on $r'_{\mu,G}$ is
+automatic for a minuscule cocharacter. The relative position
+stratum is the entire Schubert variety in this case. In their
+Satake normalization the $G$-kernel includes $[D](D/2)$,
+whereas the central $M$-kernel has no shift. Their induction
+formula contributes $[d_{P,\theta}]$, with
+$d_{P,\theta}=d_{\mu,M}-d_{\mu,G}=-D$. Consequently the
+\emph{unshifted} compactly supported local-shtuka kernel, as a
+bimodule and after forgetting Weil, is the parabolic induction
+of the regular $M$-bimodule with the character
+$\delta_{P,\theta}$ on the source, shifted by $[-2D]$.
+This deduction uses the raw/normalized conversion in the proof
+of their Proposition~4.12.
+
+On convolving with the Igusa input, integration over the
+ordinary Newton stack contributes $\delta_b[2D]$ by
+Daniels--van Hoften--Kim--Zhang, \emph{Igusa stacks and the
+cohomology of Shimura varieties}, Corollary~8.25 and the
+projection formula in the proof of Theorem~8.26. This local
+calculation applies to the $j_!$ input: its proof pulls the
+input back from the Newton residual gerbe and tensors it with
+the same compact-support kernel before integration. The
+$[D](D/2)$ from the minuscule Hecke correspondence cancels
+the output normalization in Caraiani--Hamann--Zhang,
+Theorem~7.10(4). The remaining shifts $[-2D]$ and $[2D]$
+cancel. The two characters are inverse: the positive-slope
+automorphism group entering Hamann--Imai, Proposition~4.4,
+is precisely the unipotent group entering their
+Proposition~4.5 for this ordinary parabolic. Their two
+dualizing-character formulas give
+$\delta_b^{-1}=\delta_{P,\theta}$. In particular the unshifted
+ordinary graded is the unnormalized parabolic induction of
+the Igusa input itself. Only the cohomological shift is needed
+for the upper bound.
+
+Parabolic induction is exact over these rings: lift a locally
+constant induced function after taking a sufficiently small
+pro-$p$ invariance subgroup, lifting its values on the finitely
+many double cosets by pro-$p$ averaging. Taking invariants by
+a fixed normal pro-$p$ subgroup $K_0\subset K_p$ is likewise
+exact. Thus the ordinary graded at $K_0$ has no cohomology
+above $D$ for every $m$.
+
+One can also check the coefficient step directly from the
+ordinary calculation with residue coefficients. In the notation
+of Daniels--van Hoften--Kim--Zhang, Proposition~10.6, the
+ordinary functor $i_1^*T_\mu i_{b,!}$ is unnormalized induction
+with shift and twist $[D](D/2)$. Here the datum is unramified
+at $p$, $\mu$ is minuscule and $b$ is the ordinary class. This
+is their formula before spectral localization. With the output
+normalization removed it gives the same upper bound over
+$\overline{\mathbf F}_2$, hence over the finite residue field
+by faithful scalar extension. In the ordinary graded term,
+restriction to the stratum, extension by zero, the Hecke
+correspondence and the exact pro-$p$ invariants preserve
+coefficient triangles. In particular one may filter the
+constant coefficient sheaf by its $\pi$-powers before applying
+these operations. The factors are the residue sheaf, regarded
+as a $\Lambda$-sheaf. The operations on these factors have the
+same underlying complexes as with residue coefficients, by
+restriction of scalars along the quotient. The long exact
+sequence at every step preserves vanishing above $D$ with no
+growth of an exponent. This last inference concerns vanishing.
+Annihilation of the individual factors by an operator would in
+general only give annihilation by a power growing with $r$.
+
+For the other Newton strata use the integral local morphism in
+the proof of Proposition~\ref{prop:odd-rm-newton-test}. If $r,t$
+are restriction and trace between $K_p$ and $K_0$, a fixed
+$2^u rft$ is zero on each of these graded terms. Indeed the
+compact-support filtration in the present application uses the
+same local-shtuka complex, convolved with the Igusa object with
+the $j_!$ condition just described, by Theorem~7.10. An integral
+zero morphism of the local factor remains zero after this
+convolution. Both the filtration and the operators are defined
+before taking cohomology. On the ordinary graded all groups above
+$D$ vanish. The exact sequences of the finitely many Newton
+steps show that $(2^u rft)^b$ kills every compactly supported
+group above $D$ at $K_0$, where $b=|B(G,\mu^{-1})|$.
+Since $tr=[K_p:K_0]$, composing with $r$ and $t$ gives a fixed
+$2^{c_0}f^b$ killing all these groups at $K_p$. Only the fixed
+index enters. All uses of exact local invariants took place at
+$K_0$.
+
+For the characteristic-zero geometric boundary with finite
+coefficients, the finite Borel--Serre compactification
+identifies $C_\partial$ with the cochains of its boundary.
+The spectral sequence of its faces, obtained by covering the
+boundary by its closed maximal faces and taking their
+intersections, has a number of columns bounded by the rational
+semisimple rank. It is equivariant for Hecke correspondences on
+the sum of the faces of each fixed flag type. Each closed face
+retracts onto the open parabolic face. Its arithmetic group
+$\Gamma_P$ has normal unipotent lattice $\Gamma_N$, with quotient
+an arithmetic subgroup $\Gamma_M$ of the Levi. The contractible
+universal face computes this group cohomology. The
+Hochschild--Serre sequence has terms
+$H^a(\Gamma_M,H^b(\Gamma_N,\mathcal O/2^m))$.
+For the unipotent cohomology filter the integral lattices by
+intersection with the rational root-height filtration. Each
+successive quotient is free abelian of bounded rank, since it
+is a lattice in a vector group, and its cohomology with constant
+coefficients is the exterior algebra of its dual. The associated
+group-cohomology sequences are natural for finite-index
+restriction, conjugation and transfer.
+
+Here are the local Hecke action and its normalization on these
+graded terms. At a split good residue prime $w$ over $s\ne2$,
+the right $K_s$-cosets of a spherical double coset may be taken
+in $P(\mathbf Q_s)$ by Iwasawa decomposition. Project each such
+coset to $M(\mathbf Q_s)$. The sum over a fibre is the sum over
+the compact unipotent cosets, with $N(\mathbf Z_s)$ of measure
+one. On the unipotent graded lattices refinement at $s$ induces
+an isomorphism on their dyadic completions, since all the
+indices are powers of $s$. Restriction on exterior cohomology
+is that identification and transfer is its inverse times the
+index. Elements of $N$ act trivially on the successive central
+quotients. Thus the push--pull counted on all the faces is the
+unnormalized parabolic constant term acting on the graded
+Levi cohomology. This also follows from the integral
+restriction and fibre summation of Newton--Thorne,
+\emph{Torsion Galois representations over CM fields and
+Hecke algebras in the derived category}, \S2.2.
+After the modulus-character normalization the Satake transform
+is inclusion of the $G$-invariant Laurent polynomials into
+the Levi invariants. Every modulus factor is a power of
+$s^{1/2}$.
+
+In spin coordinates the roots are $x_0,x_0x_1,x_0x_2,x_0x_1x_2$
+and $\mu=x_0^2x_1x_2$. The polynomial $d$ belongs to the
+derived Laurent lattice. On the Siegel Levi it is divisible by
+$x_1x_2-1$, and on the Klingen Levi by $x_1-1$, using the
+corresponding two root differences. These monomials represent
+the cocharacters $(1,1;0)$ and $(1,0;0)$ in diagonal coordinates
+$(a,b;\nu)$; each is central in its respective Levi and has
+similitude one. Hence the quotient still lies in the integral
+Levi-invariant Laurent ring. On a minimal face use the restriction
+of either factor. At a good $w$ the corresponding operator on
+each graded is consequently a product of a central translate
+minus the identity and a commuting integral Levi operator, with
+a possible power of $s^{1/2}$ multiplying the translate.
+
+Choose a narrow ray modulus for all current levels and all
+cusp representatives, and impose a sufficiently deep congruence
+at $2$ on every fractional root lattice just used. Enlarge the
+ray for the dual coefficient data too. If $w=(\gamma)$ with
+$\gamma$ totally positive and congruent to $1$ in this ray,
+the single-place central cocharacter is represented by the
+rational element $\lambda(\gamma)$ times level units in every
+Levi face. To see this also for conjugated levels, take
+representatives for the finitely many current cusp classes.
+Outside their finitely many denominators all central local
+units belong to their Levi levels. At the remaining places
+membership is open, giving the required finite congruences.
+The rational transport fixes each face label and acts on its
+Levi lattice by the identity, since it is central. On its
+symmetric space the positive central translation is homotopic
+to the identity through central translations. On each root
+quotient conjugation acts by the appropriate integral power
+of $\gamma$ (blockwise if several roots occur). It acts as
+the identity on the dyadic lattice modulo $2^m$ for the
+chosen congruences. These are identities of the
+$\Gamma_M$-coefficient modules on the exterior-power graded
+pieces. Thus the central translate acts as the identity there.
+For $s\equiv1\pmod{2^{2m+3}}$ take the square root close to
+one, so every modulus factor above also acts as one.
+
+Pass to the finite normal compositum of the conjugate narrow
+ray fields, the $2^{2m+3}$-cyclotomic field, $L$, and the
+extensions cutting out the listed spin systems modulo $2^m$
+and their conjugates. The image of $h$ fixes every conjugate
+ray field, since $G_L$ fixes its base and the quotient above
+that base is abelian. It fixes the cyclotomic extension.
+Chebotarev gives infinitely many good primes with this
+Frobenius conjugacy class. Choose a prime of the compositum
+with Frobenius equal to the specified representative and let
+$w_m$ be its restriction to $F$. This gives the required
+principal ray condition, with residue degree one, and gives
+$d(w_m)\longrightarrow d(h)\ne0$ in the listed systems.
+
+In a first-quadrant equivariant cohomology spectral sequence,
+an operator that kills every input in total degree $t$ kills
+its abutment in that degree to exponent $t+1$, by the induced
+filtration. Apply this successively to the root-height,
+Levi and face sequences above, in degrees through $2D+1$.
+Each page involves only a bounded number of successive
+sequences determined by the root system and the rational
+rank. Labels in one face type occur in a direct sum; they do
+not add successive steps. This gives a power $l_0$, independent
+of level and modulus, such that $D_m^{l_0}$ kills all boundary
+cohomology. The two displayed spherical polynomials are invariant
+under inversion of the torus parameter: the roots are paired by
+$\alpha\mapsto\mu/\alpha$, and taking ordered ratios or the
+normalized discriminant gives the same polynomial. Thus their
+Poincar\'e adjoints have the same bounds; alternatively use the
+products with their adjoints throughout.
+
+The compact-to-usual exact sequence now gives a fixed upper
+annihilator for both compactness conventions. Poincar\'e
+duality on the smooth $D$-dimensional Shimura variety, together
+with self-injectivity of $\mathcal O/2^m$, gives the analogous
+lower annihilator.
+
+Here is the passage to a prescribed neat level $K$ away
+from $p$. Use the two covers in the proof of
+Lemma~\ref{ofc:levels}. Fix the integral compact open used for the
+principal levels away from $p$. Its principal congruence
+subgroups are normal in it and form a basis at one. Choose
+one of them, $U\subset K$, acting trivially on the given
+lattice and its dual modulo $2^m$. This is possible by
+continuity and finiteness of the coefficient modules.
+Take
+\[
+          K_1=\bigcap_{g\in K}gUg^{-1}
+              \quad\text{and}\quad K_2\subset K_1
+\]
+with $K_2$ a further principal congruence subgroup. The
+intersection is finite since $U$ has finite index in $K$.
+Then $K_1$ is open normal in $K$, and $K_2$ is normal in
+$K_1$ since $K_1\subset U$ is in the fixed integral compact.
+This requires no normality of $K_2$ in $K$. Keep the full
+level at $p$ in both steps and include the resulting finite
+lists when choosing the rays and the places to avoid. The
+preceding bounds at $K_2$ apply with the constant free
+coefficient multiplicity, including its dual.
+
+For either successive normal inclusion the finite deck
+quotient acts freely after dividing out ineffective rational
+scalars. Indeed an element fixing a point comes from an
+arithmetic stabilizer in the larger level. Its adjoint is
+in a compact group at infinity, since the domain stabilizer
+is compact modulo the centre. Its powers also lie in a fixed
+compact at the finite places. Their rational adjoint
+characteristic polynomials thus have bounded real coefficients
+and bounded denominators, so only finitely many occur.
+Every adjoint eigenvalue is a root of unity. Neatness makes
+them all one and compactness at infinity gives semisimplicity.
+Thus the stabilizing rational element is central. Such a
+scalar acts trivially on the entire base of the covering
+since it commutes with every component representative.
+For the rational similitude group its multiplier is an
+everywhere integral positive rational unit, hence one,
+and the only possible scalars are $1,-1$, with $-1$
+excluded by neatness. The effective covering also describes
+the full similitude case below when the ineffective scalars
+act trivially on the coefficients.
+
+Descend first from $K_2$ to $K_1$, then from $K_1$ to $K$.
+The spherical correspondences commute with the deck action
+in either descent: their coset representatives can be taken
+at the unchanged places, and the two levels have identical
+factors there. In the Cartan--Leray spectral sequence for
+each effective deck group, each entry in total degree
+$t<D$ uses a cover degree at most $t$. The same fixed
+annihilator kills the corresponding group cohomology, so its
+$(D+1)$st power kills all lower groups downstairs. This holds
+for both compactness conventions by finite \'etale descent;
+for compact supports one uses the finite, hence proper, maps
+in the descent nerve. Applying duality downstairs supplies the
+upper bounds as well. For the boundary apply the same descent
+to the cone of the two compatible complexes. Its cohomology
+upstairs is in $[0,2D]$, so one further power bounded by
+$2D+1$ suffices at each step. The boundary cone has no
+negative cohomology since compact sections inject into usual
+sections in degree zero. Thus even if the two indices grow,
+the loss from the two descents is bounded by the fixed
+factor $(2D+1)^2$ on the exponents. This proves the claim
+simultaneously in the entire finite list.
+\end{proof}
+
+For any fixed finite list of the original genuine-RM surfaces,
+the simultaneous regularity assumption on $h$ follows from their
+geometric monodromy. Enlarge the finite normal field $L$ to
+include their endomorphism definition fields and the fields
+cut out by the components of the joint algebraic monodromy.
+The connected joint group projects onto each connected factor
+of the monodromy of a surface; its derived group therefore
+projects onto each copy of $\mathrm{SL}_2\times\mathrm{SL}_2$
+in its four-dimensional representation. Each such product
+contains a diagonal element with four distinct eigenvalues.
+The inverse images of these finitely many regular opens are
+dense opens of the connected joint derived group, hence their
+intersection is nonempty. The commutators from $G_L$ generate
+a Zariski-dense subgroup of this derived group: the closure
+of that subgroup is normal, and the dense image of $G_L$ in
+the quotient is abelian. This supplies one actual $h$ for all
+the surfaces and makes the limiting discriminants nonzero.
+
+\begin{proposition}\label{prop:odd-rm-full-finite-middle}
+These finite-level annihilators, with a possible fixed increase
+of $c,e,l$, apply also to the effective genus-two
+$\operatorname{Res}_{F/\mathbf Q}\mathrm{GSp}_4$ Betti spaces
+at the moving positive levels with a fixed neat tame factor.
+Take all the finite components
+and lattices on which their ineffective scalar stabilizers act
+trivially.
+\end{proposition}
+
+At neat principal level the arithmetic groups for the full and
+common similitude conditions differ by a quotient of totally
+positive units modulo squares. Its two-primary order has a bound
+depending only on the degree of the field. Restriction and
+corestriction therefore transfer the middle-degree annihilators
+while preserving the multiplier-one Hecke operations.
+
+\begin{proof}
+First pass to neat principal levels away from $p$ trivializing
+the given finite coefficient modules. At this principal level,
+represent each connected component of
+the full Betti space by $g$ in the finite adeles and the positive
+symmetric domain, adjusting the real component if necessary.
+One may take $g_p=1$: weak approximation on the rational
+variety $\mathrm{GSp}_{4,F}$ puts the $p$-components of a
+rational representative in any specified cosets of the local
+hyperspecial groups, after which right multiplication removes
+them. Write $\Gamma_g$ for the arithmetic stabilizer and
+$\Gamma_g^1$ for its subgroup of multiplier one. The latter
+is the arithmetic stabilizer on the positive identity component
+of the common-similitude Shimura variety with level
+$G^*(\mathbf A_f)\cap gK g^{-1}$, where $G^*$ is the common
+rational similitude group. Indeed a stabilizing rational
+similitude of $G^*$ is an everywhere integral positive rational
+unit, hence one. The symmetric domain at this component is
+the same product of Siegel spaces.
+
+Write $E_g=\nu(\Gamma_g)$. It is contained in the totally
+positive units of $F$. Every $u\in E_g$ belongs to
+$1+\mathfrak n$ at the principal places, hence $uI_4$ belongs
+to the principal levels there and to the maximal levels
+elsewhere. As a central element it also belongs to the conjugated
+level. Thus the scalar stabilizers of the full component have
+multipliers containing $E_g^2$. After dividing out the
+ineffective scalar action, the degree $i_g$ of the resulting
+cover from the $G^*$ component divides $|E_g/E_g^2|$, a
+power of two at most $2^{d-1}$ by Dirichlet's unit theorem.
+
+Both $f$ and $D_m$ are in the multiplier-one part of the
+spherical algebra. Indeed their Satake monomials lie in
+the multiplier-one cocharacter lattice, and the triangular
+Satake expansion only changes a cocharacter by coroots.
+At a relevant split hyperspecial place the right cosets of a
+diagonal multiplier-one $t$ are identical at the two levels:
+write an integral similitude $k$ as a symplectic unit times
+$\operatorname{diag}(I_2,\nu(k)I_2)$. The second factor
+commutes with $t$ and can be absorbed into the right level.
+Thus all representatives of $KtK/K$ may be taken symplectic,
+and two of them give the same right coset precisely when their
+quotient is in the integral symplectic subgroup. This works
+factor by factor. The same lists also act on each individual
+arithmetic component. Strong approximation for the simply
+connected $\mathrm{Sp}_{4,F}$ outside infinity realizes each
+such finite adelic coset on the given component by a rational
+symplectic element, using the conjugated levels at the other
+places. Choose $w_m$ outside the finite set of denominators of
+the component representatives. Restriction therefore intertwines
+the two spherical actions: the pullback of each simplex and
+the sum of its translates lift by the same lists at the same
+intersection levels. The corresponding assertion for the
+compact-to-usual morphism follows from the proper finite
+coverings of the Borel--Serre pairs.
+
+Apply Proposition~\ref{prop:odd-rm-finite-middle} to all the
+common-similitude levels obtained this way in the given finite
+stage. Corestriction after restriction on the component
+multiplies by $i_g$. Since $i_g$ divides $2^{d-1}$, one fixed
+scalar clears this transfer on all components and stages.
+For each moving positive level $K$ use the two successive
+normal inclusions $K_2\subset K_1\subset K$ constructed
+in that proposition, now in the full similitude group.
+Apply the component comparison at $K_2$. The hypothesis on
+ineffective scalars lets the marking descend through both
+effective deck groups. The two lower-degree Cartan--Leray
+arguments, duality and the same comparison on the boundary
+cone give the assertion at $K$. This comparison uses only the two common
+spherical operators. Spin translations used in the full
+positive tower are taken on that tower itself.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-graph-middle}
+On the full-similitude patch of the preceding finite-level
+towers, use the graph quotient $Q$ of
+Proposition~\ref{prop:odd-rm-positive-betti-ball}. Set
+$S=\mathcal O[[Y_1,\ldots,Y_t]]$, $B=\mathcal O[[z_1,\ldots,z_t]]$
+and $T=B[[Y_1,\ldots,Y_t]]$, where $t=2q$ for $q$ auxiliary
+slots. Choose the finite-stage correspondences $x_n$ as in
+Proposition~\ref{prop:odd-rm-full-finite-middle}, at moduli
+tending to infinity before passing to the jets. They induce a
+chain endomorphism $x$. A fixed power $x^M$ on $Q$ factors up
+to integral continuous $B$-linear chain homotopy as
+\[
+            Q\xrightarrow{\alpha} V[-D]
+                    \xrightarrow{\beta}Q
+\]
+for a completed free $B$-module $V$. The exponent depends on
+the real dimension and number of slots, and may be taken
+uniformly in the cohomological weight.
+
+Write $E$ for the sum of the finite Weyl group and $w=8^q$.
+For every integral cochain endomorphism $H$ commuting with the
+graph, $x$, and this Weyl action, there is a polynomial
+$P_H(X)\in B[X]$, with constant term one. On the small ball
+of Proposition~\ref{prop:odd-rm-positive-betti-ball}, its value at
+each characteristic-zero point $z_*$ is the reciprocal
+characteristic polynomial of $wHx^M$ on
+$H^D(C_{\rm ball}\otimes_{B_{\rm ball}}^{\mathbf L}\kappa(z_*))$.
+Here $B_{\rm ball}$ is its affinoid algebra and $C_{\rm ball}$
+is the finite model there for the Weyl summand $(E/w)Q$. This construction controls
+the coefficients on the full formal base and identifies their
+spectral interpretation in the specified ball.
+\end{proposition}
+
+A power of the selected Hecke operator factors through a free
+cellular term in middle degree before the graph equations are
+imposed. Two Koszul resolutions carry this factorization through
+the equations, with duality supplying the bound on the opposite
+side of middle degree. Reversing the two factors reduces the
+characteristic-polynomial calculation to a finite module on the
+graph.
+
+\begin{proof}
+On the positive cover at stage $n$ take a bounded cellular
+cochain model $P_n$ with coefficient ring
+$A_n=(\mathcal O/2^{m_n})[\Delta_n]$, using free deck orbits of
+the finite cells with their marked coefficient lattices. The
+interval $[a,b]$ of degrees is fixed, with $a\le D\le b$:
+one may take $[0,2D]$ for the triangulated Borel--Serre cores.
+Restriction of coefficients and the coefficient-of-identity
+trace identify the $A_n$-linear dual of each term with its
+$\mathcal O/2^{m_n}$-dual. For example a functional into $A_n$
+is recovered from this scalar functional by evaluating on
+all deck translates. As the coefficient ring $\mathcal O/2^{m_n}$
+is self-injective, the upper and lower annihilation proved above
+give
+\[
+ x_n H^{>D}(P_n)=0,\qquad x_n^*H^{>-D}(P_n^*)=0 .
+\]
+If a representative of a power of $x_n$ already vanishes above
+degree $i$, its degree-$i$ part lands in cycles. On composing
+with $x_n$ for $i>D$ it lands in boundaries, and can be lifted
+through the preceding differential by projectivity of the source.
+Subtract the corresponding homotopy and descend to $D+1$.
+Perform the same operation on the dual and dualize back.
+Composing the representative zero below $D$ first and that
+zero above $D$ second factors $x_n^{b-a}$ through
+$P_n^D[-D]$: the first component kills incoming boundaries and
+the second lands in cycles.
+
+Choose these maps and homotopies over $A_n$ before any further
+reduction. Their fixed-jet ultraproducts and inverse limits
+give integral continuous maps and the same homotopy on $C^+$
+through a completed free $S$-module in degree $D$. Indeed the
+covers' cellular comparison can be chosen on their universal
+covers over the integral arithmetic group rings, using the
+split, exact singular-to-simplicial quotient of the compact cores
+as above. Thus it and its homotopies are deck equivariant and
+pass to every jet. The bounds on the degree interval do not
+depend on the number of cells. Write $m_0=\max(1,b-a)$, adding
+an extra factor to a map if necessary. This factorization
+extends coefficientwise to the $2^q$ copies
+$\widetilde C$ of $C^+[[z]]$ defining the signed graph algebra.
+It does not require its two factor maps to preserve the graph
+equations.
+
+To pass this factorization through the equations, write
+$K_F$ for their length-$t$ Koszul resolution of $Q$ from the
+small-ball construction, now over $T$, in Koszul degrees
+$[-t,0]$. The equations commute with $x$. In each Koszul column
+$x^{m_0}$ factors through degree $D$ before the column shift.
+Thus the column filtration gives
+\[
+ x^{m_1}H^{>D}(Q)=0,\qquad
+ x^{m_1}H^{>-D+t}\operatorname{Hom}_T(K_F,V'_T)=0,
+ \qquad m_1=(t+1)m_0 ,
+\]
+where Hom denotes continuous Hom,
+$V'$ is any completed free $B$-module and
+$V'_T=T\widehat\otimes_B V'$. On the second complex $x$ acts
+by precomposition and the dual Koszul columns have degrees
+$0,\ldots,t$.
+
+The second vanishing has the required shift over $B$. Use the
+alternative resolution of $Q$ over $T$ given by the sequence
+$Y_i\otimes1-1\otimes\bar Y_i$ on
+$T\widehat\otimes_B Q$, where $\bar Y_i$ acts on $Q$. From
+the signed origin, $\bar Y_i^2Q\subseteq(\pi,z)Q$. Translation
+of the series variables by the commuting $\bar Y_i$ is therefore
+invertible and continuous: in a product of length $j$ at least
+$(j-t)/2$ squared factors can be removed, each costing a
+factor of $(\pi,z)$. This reduces termwise exactness to exactness
+of the ordinary variable Koszul resolution. Call the new
+resolution $K_Y$. Applying continuous Hom to $V'_T$ identifies
+its columns with $\operatorname{Hom}_B(Q,V')[[Y]]$.
+Translation by precomposition with $\bar Y_i$ converges by the
+same estimate. The resulting dual Koszul resolves the constant
+coefficient Hom in Koszul degree $t$. Thus
+\[
+ H^j\operatorname{Hom}_T(K_Y,V'_T)
+       =H^{j-t}\operatorname{Hom}_B(Q,V').
+\]
+
+For completeness both resolutions calculate the same Hom,
+including the action of $x$. Modulo $(\pi,z)$ the graph equations
+specialize the $Y_i$ to the nilpotent sign elements, so the
+positive cellular contraction specializes with them. The resulting
+cohomology is bounded in $[a,b]$. Over this residue field choose
+bases of outgoing complements to cycles and of the cohomology
+and lift them in each degree. The lifted outgoing spaces and
+their images form a contractible direct summand: together with
+the cohomology lifts they are a basis modulo the maximal ideal
+and hence a topological basis by successive approximation.
+The graded splitting becomes a chain splitting using the
+contraction of this summand. Consequently $Q$ is homotopy
+equivalent over $B$ to a bounded completed free complex $Q_f$
+in $[a,b]$. Each of the two finite-column resolutions is likewise
+homotopy equivalent to a bounded completed free complex over
+$T$, using the cellular comparison for $K_F$ and this last
+comparison for $K_Y$.
+
+Here is the justification for passing from columns to the total
+complex without any equivariance assumption on a contraction.
+Filter by the finitely many Koszul columns. At an induction
+step the differential in the graded splitting $U\oplus V$ is
+$\left(\begin{smallmatrix}d_U&a\\0&d_V\end{smallmatrix}\right)$,
+where $d_Ua+ad_V=0$. Take the bounded replacements
+$u:U'\to U$ and $v:V'\to V$ already obtained for the subcomplex
+and the next column. Choose a homotopy inverse $\bar u$ and
+$d_U H+H d_U=1-u\bar u$. Put $a'=\bar u a v$. Then
+\[
+ \begin{pmatrix}u&-Hav\\0&v\end{pmatrix}:
+ (U'\oplus V',d'+a')\longrightarrow (U\oplus V,d+a)
+\]
+is a chain map, since $-d_UHav+av=u a'-Havd_{V'}$.
+Its cone has a two-step graded splitting with the two
+contractible diagonal cones. Explicitly, for contractions
+$h_1,h_2$ on these cones and differential with upper block
+$c$, the diagonal contractions together with upper block
+$-h_1ch_2$ contract the total cone, by $d_1c+cd_2=0$.
+A contraction of the cone of a map $f$ gives a homotopy
+inverse in the lower left block: the diagonal identities in
+$d h+h d=1$ give the two homotopies, and the lower left
+identity gives the chain-map equation. Conversely, a homotopy
+equivalence has contractible cone. To see this, apply
+$\operatorname{Hom}(Z,-)$ to the cone for any complex $Z$,
+with continuous maps. The result is the cone of a homotopy
+equivalence of Hom complexes and is acyclic by its long exact
+sequence. Taking $Z$ equal to the cone itself makes its
+identity null-homotopic. This proves the induction by finite
+sums and continuous compositions over $T$.
+
+A map from a completed free term into
+cycles in an acyclic complex of complete modules lifts across
+the differential by choosing preimages of its basis values and
+extending by convergent restricted summation. The same
+acyclicity of continuous Hom holds for a bounded complex of
+such terms by its term filtration. Apply this to the cones of
+the two augmentations to $Q$. Their resolutions are therefore
+homotopy equivalent over the common augmentation, and uniqueness
+up to homotopy intertwines $x$. Here the $(\pi,z)$ and
+$(\pi,Y,z)$ topologies on $Q$ agree by the squared-variable
+estimate. It follows that
+$x^{m_1}H^{>-D}\operatorname{Hom}_B(Q,V')=0$ for every
+such $V'$.
+
+Use these two vanishings on $Q_f$. The descending construction
+already used gives a representative of $x^{m_1(b-D)}$ zero
+above $D$. For the ascending construction, if a representative
+is zero below $i<D$, its component in degree $i$ is a cycle
+in degree $-i$ of $\operatorname{Hom}_B(Q_f,Q_f^i)$. On
+precomposing with $x^{m_1}$ it becomes a boundary. Subtraction
+of this homotopy kills that component while retaining the
+zeros below. Apply this from $a$ through $D-1$, compose the
+resulting representative first, and transfer the factorization
+back to $Q$. This proves the first assertion with
+$M=\max(1,m_1(b-a))$.
+
+Form the actual integral operator $A=\alpha HE\beta$ on $V$
+over $B$. On the small ball there is a retraction from
+$(E/w)Q$ to a finite complex $C_0$ with inclusion $i$ and
+retraction $r$, extended by $E/w$ at its source. Then
+$A=(w\alpha H i)(r\beta)$ on the ball: the intervening
+homotopy vanishes between source and target in just one
+degree. Hence $A$ factors there through $C_0^D$. Every minor
+larger than this finite rank vanishes identically over $B$,
+since a formal series is uniquely determined by its values
+on any such closed ball about the origin. A maximal
+nonzero minor now exhibits finitely many coordinate projections
+injective on the fraction-field span of $A(V)$: every output
+belongs to that span by vanishing of the larger minors,
+first for finite sums and then by continuity for completed sums.
+Thus $N=A(V)$ embeds in $B^s$ for finite $s$. It is a finite
+torsion-free module since $B$ is noetherian. Define
+$P_H=\det(1-XA\mid N\otimes_B\operatorname{Frac}(B))$.
+All its coefficients are integral over $B$ by the determinant
+trick on generators of the stable module $N$, and belong to $B$
+by normality.
+
+On the ball reverse the two factors of $A$. This gives the
+endomorphism $(r\beta)(w\alpha H i)$ of the finite term
+$C_0^D$, with the same nonzero spectrum. This follows first over the fraction field
+of the ball by the finite-dimensional determinant identity,
+restricting the infinite module to the finite-dimensional
+image of the first factor. The rank of $A$ over this field
+is its original rank since the maximal nonzero minor remains
+nonzero and all larger minors vanish. The resulting polynomial
+identity specializes throughout the ball. The reverse product
+is a chain map supported in degree $D$: its image consists of
+cycles and its kernel contains all boundaries. Its reciprocal
+determinant equals that of its induced cohomology map in every
+fibre by the filtration by boundaries and cycles. The factorization
+of $x^M$ identifies that cohomology map with $wHx^M$.
+\end{proof}
+
+\begin{proposition}\label{prop:odd-rm-graph-coefficients}
+Use the contraction $U$ at the full-similitude dyadic Siegel
+parahorics of Proposition~\ref{prop:odd-rm-strict-coefficients}.
+The same assertion holds for the product of the normalized moves
+of the rational element $2$ in all dyadic completions. Keep the
+extremal-line convention fixed at every step. Suppose $H=UG$
+where $G$ is an integral combination of products of the good
+operators and of the sign-algebra generators $a_v$, acting on the
+patch at the fixed neat tame level. Then on one closed ball
+$|z_i|\le2^{-r}$, independent of weight, for every $L>0$ there
+exists $C_L$ such that
+\[
+ v_{\rm Gauss}([X^i]P_{UG})\ \ge\ L\max(0,i-C_L).
+\]
+The constants are independent of both weight and the indicated
+integral good words. Taking $G$ divisible by $\prod_v(1+a_v)$
+makes the nonzero part of the determinant at the origin the
+actual all-positive hyperspecial determinant, with the scale
+$2^q w$ and the operator $x^M$ included.
+\end{proposition}
+
+The grading of the tensor Weyl lattice measures how strongly a
+positive translation contracts each coefficient. Transport
+between rescaled lattices gives estimates uniform in the weight
+after compression to the finite cochain model. Truncating the
+grading therefore bounds both the ranks of the approximants and
+the tails of the characteristic coefficients.
+
+\begin{proof}
+Write $V[j]$ for the total grade-$j$ summand of the tensor
+Weyl lattice of Proposition~\ref{prop:odd-rm-strict-coefficients}.
+Take $e=\max_{v\mid2}e_v$ and $c_*=1/e$. After a finite
+extension realize all following valuations in the coefficient
+field. For an integer $l>0$ and $s=0,1/l,\ldots,1$, set
+\[
+       V_s=\bigoplus_{j\ge0}\{a:v_2(a)\ge s c_*j\}\,V[j].
+\]
+The integral Levi preserves the grades. In the Siegel parahoric
+Gaussian elimination gives the product of an opposite radical
+with parameters in the local maximal ideal, an integral Levi
+and an integral radical. The integral radical preserves the
+extremal line and can only decrease the grade. In the opposite
+radical each grade increase $a$ carries a product of parameters
+of total degree $a$ in the divided-power expansion and hence
+valuation at least $a/e_v$. This proves stability of every
+$V_s$, including any central unit multipliers. Each inclusion
+$V_{s+1/l}\hookrightarrow V_s$ has grade-$j$ singular values
+of valuation $c_*j/l$. The coefficient part of the normalized
+translation maps $V_0$ to $V_1$: its valuation in a multi-grade
+$(j_v)$ is $\sum_v j_v/e_v\ge c_*j$; for the move of $2$ in
+every completion the valuation is $j$. This last statement uses
+the actual diagonal coefficient action, including its unit when
+a power of a local uniformizer differs from $2$. Consequently the genuine
+Hecke correspondence factors as an integral return from $V_0$
+to $V_1$, followed by all $l$ inclusions. The change of frame
+on the source preserves $V_0$ and the one on the target preserves
+$V_1$. All good correspondences preserve every $V_s$ by their
+dyadic markings; the graph operations and their convergent
+integral series do also. If the integral radical raises the
+grade at a place, offset the interval for that place by $-1$:
+scale its grade $j_v$ by $(s-1)c_*j_v$ instead. Integrality
+then follows by the same two root-group inequalities, the
+decreasing inclusions have the same positive costs, and the
+diagonal return still bridges the two extreme lattices. If the
+orientations differ among places, the unscaled lattice is not
+necessarily an endpoint; over the fraction field every inclusion
+is the coefficient identity, hence this loop acts by the same
+endomorphism on the original rational coefficients.
+
+For each lattice use the finite cochain contraction on the small
+ball and transport the inclusions between them. Its radius and
+operator norm bounds are uniform for these lattices. In detail,
+in the integral completed bases of each graph quotient an
+integral matrix differs from its constant by at most $2^{-r}$.
+The change of Weyl projector, its inverse, the perturbed
+inclusion and retraction in the small-ball proof have bounded
+norm and differ from their constant maps by $2^{-r+C}$ with
+a fixed $C$: this follows by subtracting the constant term
+in their convergent geometric series and using
+$\|(1+H_0\partial)^{-1}\|\le1$. The old sign and restriction
+and trace denominators bound $C$ uniformly. These estimates apply
+to each lattice in its own completed basis; no simultaneous
+integral diagonalization of the cochain maps is needed. At the
+origin all fixed-level cellular contractions use the same
+integral arithmetic group-ring maps on the underlying cells
+for every $V_s$. Thus a compressed coefficient inclusion on each
+sign at the origin is the actual inclusion repeated once per
+cell, and a compressed integral good correspondence has norm
+at most one. The same holds for the integral dyadic return.
+Twisting by the sign character changes only unit scalars at a
+dyadic marking. Applying the telescoping estimate for the
+fixed number of comparison factors gives differences from
+these constant matrices at most $2^{-r+C'}$, with $C'$
+independent of $l$, weight and the chosen integral word.
+Finite coefficient extension preserves the norms: the compact
+old models and all the jet constructions extend by tensoring
+with a finite free coefficient basis, using cofinal powers in
+the two maximal-ideal topologies.
+
+Fix $r$ larger than $C'+1$. For each compressed inclusion retain
+the constant matrix on grades $j<l/c_*$, setting the other
+entries to zero. The resulting map has rank at most
+a fixed number of sign cells times
+$\binom{3d+\lceil l/c_*\rceil}{3d}$ by the divided-power count.
+Its difference from the whole matrix has norm at most $1/2$,
+and the entire compressed matrix has norm at most one. The
+compressed return, $G$ and $w x^M$ have norm at most one
+by the same comparison. In particular $x^M$, although built from
+moving good words, is integral on the old cellular lattices
+at the origin. Compose these matrices on the finite
+degree-$D$ term. Intermediate contractions induce the identity
+on the Weyl summand in cohomology, hence this particular
+representative induces the required action there. Expand the
+product by grouping terms according to the first retained map.
+All terms except the product of the errors together have rank
+at most $l$ times the rank bound just obtained, say $R_l$.
+The error product has norm at most $2^{-l}$, also in Gauss
+norm. Thus each $i$-minor has valuation at least
+$l\max(0,i-R_l)$ by expansion in columns. This bounds the
+Newton polygon of the term endomorphism from below. The
+eigenvalues on its cohomology form a submultiset of the term
+eigenvalues, all integral; the same lower bound applies to the
+sums of their smallest valuations and hence to their reciprocal
+coefficients. Over the fraction field of the ball the reverse
+product argument of the previous proposition identifies those
+coefficients with $P_{UG}$. Choose $l\ge L$ to obtain the
+claim. Finally $a_v^2=1$ at the origin, so its negative sign is
+annihilated by $1+a_v$, while the all-positive sector receives
+exactly $2^q$ from the product. The actual augmentation
+comparison identifies this sector with the untwisted old level.
+\end{proof}
+
+For a fixed sequence of weights, integrality in $B$ permits
+simultaneous coefficient convergence after passing to a
+subsequence for any fixed finite list of tests: apply sequential
+compactness of $\mathcal O$ diagonally to the countable set of
+Taylor coefficients of all the reciprocal coefficients. These
+limits converge uniformly on every closed strictly smaller
+polydisc, and the limiting formal series are bounded by one on
+the open polydisc. A map from an affinoid with image in the
+open polydisc has image in such a smaller closed polydisc by
+compactness. If the donor ball maps into $|z_i|\le2^{-r}$,
+Proposition~\ref{prop:odd-rm-graph-coefficients} supplies the
+superlinear tail bounds both there and at the strict augmentation.
+A root identity on the chosen section requires its genuine
+ordered Hecke character to occur on the corresponding graph
+fibres.

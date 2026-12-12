@@ -1,0 +1,699 @@
+\section{Integral Hecke readings and varying weights}
+\label{sec:rm-betti-readings}
+
+The constructions in this section use the actual finite covers and
+coefficient lattices of Proposition~\ref{prop:odd-rm-graph-middle}.
+Their statements specify the old Hecke characters required as input.
+
+\subsection{Finite-stage operator congruences}
+
+\begin{proposition}\label{prop:odd-rm-terminal-readings}
+Fix the positive finite covers used in
+Proposition~\ref{prop:odd-rm-graph-middle}, the first $n$ coefficient
+lattices at stage $n$, and the positive integer $m_n$ for its patch.
+The accuracy to which the moving good place and the good reading of
+each additional Galois word are selected can be increased after all
+these finite data have been fixed. At each such stage let $J_n$ be an
+integral commuting Hecke expression on the positive covers. Suppose
+that its action on the characteristic-zero interior middle cohomology,
+in the lattice of a fixed simultaneous decomposition, is divisible by
+$2^{b_n}$. The decomposition and its lattice may depend on the stage
+and the weight and are fixed before the word is chosen. Select $b_n$
+as described below and select $x_n$ for that accuracy. Then
+\[
+       x_n^3J_n H^D(C_n/2^{m_n})=0,\qquad
+       x_n^{2(b-a)+3}J_n=0
+       \quad\hbox{in }K^b\big((\mathcal O/2^{m_n})[\Delta_n]\big).
+\]
+Here $C_n$ is the full integral positive cellular cochain complex and
+$[a,b]$ is its degree interval. All quantities on the right specifying
+$b_n$ are obtained from the true finite stage before choosing the
+spherical operators. In particular the exponent of $x_n$ is
+independent of their sizes.
+\end{proposition}
+
+Multiplication by the chosen spherical factor kills the Bockstein
+obstruction to lifting a finite middle class to integral
+cohomology. Its next power moves the lift into the interior
+lattice to the prescribed accuracy, where the tested Hecke
+expression is divisible. Factoring a further fixed power through
+a one-term free module upgrades this cohomological vanishing to a
+null homotopy.
+
+\begin{proof}
+It suffices to handle one coefficient lattice. All the following
+lattices are finite over $\mathcal O$. Write $L$ for the torsion-free
+quotient of $H^D(C_n)$, $L_!$ for the intersection of $L$ with its
+interior subspace in characteristic zero, and $L_\partial$ for the
+torsion-free quotient of the integral boundary cohomology in degree
+$D$. The map $L/L_!\longrightarrow L_\partial$ is injective.
+This follows by tensoring the compact-to-usual exact triangle with
+the fraction field and taking the saturated kernel. Choose a
+nonnegative integer $c_n$ clearing its elementary divisors. Increase
+$c_n$ to clear both changes of lattice between $L_!$ and the chosen
+simultaneous integral model of its characteristic-zero interior,
+after a finite coefficient extension if needed. Choose $b_n$ larger
+than $m_n+3c_n$ and than the exponents of the torsion in
+$H^D(C_n)$ and $H^{D+1}(C_n)$. Take the maximum over the finite list
+of weights. Congruences over the finite split coefficient extension
+descend by faithful flatness.
+
+In the proof of Proposition~\ref{prop:odd-rm-full-finite-middle} the
+place may be taken to satisfy the ray and cyclotomic congruences and
+the boundary homotopies at $2^{b_n}$. The same choice, reduced modulo
+$2^{m_n}$, gives the required annihilations at that modulus too.
+In the universal coefficient sequence at $2^{b_n}$,
+$H^{D-1}(C_n/2^{b_n})$ surjects onto $H^D(C_n)[2^{b_n}]$ and
+$H^{D+1}(C_n)/2^{b_n}$ injects into $H^{D+1}(C_n/2^{b_n})$.
+The first group and the last group are killed by $x_n$. Since
+the two torsion exponents were chosen beforehand, $x_n$ kills
+the full torsion in degrees $D$ and $D+1$.
+
+For any $v\in H^D(C_n/2^{m_n})$, the Bockstein of $x_nv$ vanishes,
+so choose an integral lift $v'$ of $x_nv$. The boundary of $x_nv'$
+is divisible by $2^{b_n}$ since its reduction in boundary
+cohomology at this modulus vanishes. In $L$ it follows from the
+elementary-divisor bound that $x_nv'$ lies in
+$L_!+2^{b_n-c_n}L$. Applying $J_n$ gives an element divisible by
+$2^{m_n}$ in $L$. The remaining integral torsion in degree $D$ is
+killed by $x_n$. This proves the first equality. At level $2^{m_n}$
+factor $x_n^{b-a}=\beta\alpha$ through a free deck module
+concentrated in degree $D$ using the finite-stage proof of
+Proposition~\ref{prop:odd-rm-graph-middle}. Its sandwich
+$\alpha x_n^3J_n\beta$ is zero since it is a degree-zero map
+between such one-term complexes and is zero on cohomology.
+Composing with the two outside maps gives the asserted homotopy.
+\end{proof}
+
+For spherical good words this uses the actual characteristic-zero
+eigenspace lattices whenever the good algebra acts semisimply.
+Simultaneous eigenvalue congruence then gives the required divisibility
+after the two fixed integral changes of lattice. An ordered local
+translation on a generalized primary needs either its operator
+congruence or a separate semisimplicity argument. A trace
+congruence alone would not supply that operator congruence. At a
+regular torus point of the stabilized Weyl action the finite
+ordering cover has an explicit description. If $s=u+v$, $p=uv$
+and the multiplier is $\nu$, first select a root of
+$T^2-sT+p$, followed by one root of each of
+$T^2-uT+\nu$ and $T^2-vT+\nu$. Away from coincidence of the
+four final spin roots these three quadratic extensions are
+\'etale, and the signed permutation group $W$ acts simply transitively
+on the eight geometric orderings. Indeed one can exchange the two
+pairs and independently exchange each root with its reciprocal
+partner. Distinctness leaves no nonidentity stabilizer. Write $R$
+for the base on this open and $S$ for its ordering algebra.
+The map
+\[
+ S\otimes_R S\longrightarrow\prod_{\gamma\in W}S,\qquad
+    a\otimes b\longmapsto(a\,\gamma(b))_\gamma
+\]
+is an isomorphism: it is so on every geometric fibre by this
+permutation calculation, and both sides are finite free of the
+same rank over $S$. For an $S$-module $M$ with semilinear
+$W$-action, flatness gives
+$S\otimes_R M^W=(S\otimes_R M)^W$ for the action on the second
+factor, by taking the kernel of the finite list of differences.
+The analogous map $a\otimes m\mapsto(a\,\gamma(m))_\gamma$
+identifies $S\otimes_R M$ with $\prod_\gamma M$: tensor the
+displayed isomorphism over the second $S$ with $M$, and use
+$\gamma$ to untwist the corresponding factor. The action now
+permutes the factors transitively, so evaluation at the identity
+identifies these invariants with $M$ by the multiplication map.
+This gives descent of the ordered readings on the graph patch.
+The finite-level local Langlands calculation must still compare those readings with the joint
+Frobenius and tame inertia of the actual constituents.
+
+\subsection{One slope window for a fixed sequence}
+
+\begin{proposition}\label{prop:odd-rm-uniform-donor}
+On the towers of Proposition~\ref{prop:odd-rm-graph-coefficients}
+fix one sequence of regular weights, the same moving tests at every
+weight, the all-positive cutoff, and any fixed integral good central
+factor in its compact operator $V$. Suppose that the true untwisted
+old complex at the origin has simultaneous characters $b_j$ at these
+weights, with $v_2(V(b_j))\le s$. Let $\mathcal H$ be a commutative
+integral algebra of graph-preserving correspondences, each realized
+before finite-model compression and commuting with the Weyl group,
+$V$, and the moving tests. Suppose its old readings at $b_j$ tend
+pointwise to $b$. The growth, convergence and integrality hypotheses
+here all concern just this one sequence.
+
+A single closed polydisc of positive radius about the origin admits
+a finite normal cover, with a point above the origin and a simultaneous
+system of analytic $\mathcal H$-readings taking the values $b$ at
+that point. Its generic readings occur in the characteristic
+determinants obtained as limits of the genuine bounded-slope
+graph cohomology. The finite cover dominates the polydisc, in
+particular it has dimension $2q$. It parameterizes a characteristic
+in the limit of the indicated weights and positive graph patches.
+\end{proposition}
+
+The integral characteristic polynomials give a common radius on
+which the chosen slope factor has fixed positive degree for all
+retained weights. Bounded Hecke traces on this disk have
+coefficientwise ultralimits, and their trace pairing defines a
+finite reduced character algebra. Its dominant finite cover
+recovers a point with the prescribed donor readings.
+
+\begin{proof}
+Write $P_j(S)=\det(1-SV)$ for the polynomial of
+Proposition~\ref{prop:odd-rm-graph-middle} with all its fixed
+factors included. Use its one radius for the superlinear tails.
+For $L>s+2$ the estimate
+$v_2([S^i]P_j)\ge L(i-C_L)_+$ at zero bounds the number of
+slopes at most $s+2$ by $R=\lceil LC_L/(L-s-2)\rceil$.
+Indeed at the last such slope a Newton polygon vertex has height
+at most $(s+2)i$. The coefficients belong to one finite extension
+of $\mathbf Q_2$ of ramification index $e$. Each polygon segment
+in this range has horizontal length at most $R$. Its slope
+therefore has denominator at most $eR$. Choose a rational
+$\sigma\in(s,s+1)$ avoiding this finite set in the indicated
+range, and enlarge coefficients so that $2^{\sigma}$ belongs to
+their value group. After a subsequence the number of slopes below
+$\sigma$ is a fixed $r$ with $1\le r\le R$.
+
+All $P_j$ have formal coefficients integral on the original
+polydisc. On the closed ball $|z_i|\le2^{-A}$ their differences
+from their constant terms have norm at most $2^{-A}$. At the
+origin the polynomial on $|S|\le 2^\sigma$ has a unique dominant
+coefficient at index $r$ after radial scaling. This property
+persists on one smaller $z$-ball for every $j$. In fact take $N$
+so large that $L(i-C_L)_+-\sigma i>1$ for $i>N$, and then
+take $A>1+\sigma N$ within the common tail radius. The constant
+coefficient equals one, the higher terms are strictly smaller
+than one by the uniform tail estimate, and the errors of the
+first $N$ coefficients are strictly smaller than one after
+scaling. The unique dominant coefficient retains its valuation
+and is a unit times a scalar on this ball. Relative Weierstrass
+preparation now isolates the roots of $P_j$ in $|S|\le2^\sigma$
+in a degree-$r$ polynomial, normalized to have constant term one.
+
+Each integral $h\in\mathcal H$ acts with a common bounded norm
+on the finite complexes of the small ball. Indeed the integral
+cochain operation is compressed just once by the bounded maps of
+Proposition~\ref{prop:odd-rm-positive-betti-ball}, with one bound
+for all weights and all integral words. Thus for sufficiently
+small $c\in\mathcal O$ the operator $1+ch$ has unit eigenvalues
+on every cohomology fibre. The polynomials for $V(1+ch)$ have the
+same rank-$r$ separation on a common ball: at the origin their
+slopes are exactly those of $V$, while the superlinear estimate
+on the fixed radius and integrality on the original one are
+uniform in these integral insertions. More precisely, compose the
+rank-$R_l$ approximation to the matrix of $V$ in the proof of
+Proposition~\ref{prop:odd-rm-graph-coefficients} with the single
+bounded compression of $1+ch$. For $c$ chosen above this has
+norm at most one, preserving the rank and $2^{-l}$ error. Thus
+$h$ need not act on the full chain of intermediate scaled
+coefficient lattices. Take $r+1$ distinct such
+scalars, including zero. The ratio of the leading reciprocal
+coefficient of the isolated factor for $V(1+ch)$ to that for $V$
+equals $\det(1+ch\mid M_{j,z})$ at every $z$, where $M_{j,z}$
+denotes the $V$-slope-$<\sigma$ space in the derived fibre.
+This follows by simultaneous triangularization and preservation
+of the valuation of each eigenvalue. The denominator is nowhere
+zero and has constant valuation, so the ratio is analytic.
+Polynomial interpolation in $c$ recovers the analytic function
+$\tau_j(h)={\rm tr}(h\mid M_{j,z})$. Its norm is uniformly
+bounded, independently of $j$ and $h$, by the integral cochain
+bound on eigenvalues at all rigid points. Products and sums use
+the actual commuting operations on cohomology.
+
+Fix a nonprincipal ultrafilter on this subsequence of weights.
+The Taylor coefficients of the bounded functions in polydisc
+coordinates lie in a fixed compact coefficient ball. Their
+ultrafilter limits for every $h$ converge to analytic functions
+$\tau(h)$ on any fixed strictly smaller closed ball. Finite sums,
+products, determinants, and evaluation on this smaller ball
+commute with this convergence. Write $A$ for its affinoid algebra
+and $K$ for its fraction field. Extend $\tau$ linearly to
+$\mathcal H\otimes K$. Every $(r+1)$-minor of
+$(\tau(h_i h_k'))$ is zero, since on the finite fibres a
+simultaneously triangular representation of dimension $r$ gives
+this matrix as the product of two matrices with inner dimension
+$r$. Consequently the quotient $H$ over $K$ by the radical of this
+trace pairing is a commutative algebra of dimension at most $r$.
+Newton identities give, for each $a$, the identity
+\[
+ \exp\!\left(-\sum_{k\ge1}\tau(a^k)X^k/k\right)
+          \in K[X],\qquad \deg\le r.
+\]
+Indeed each coefficient assertion is a polynomial identity in
+finitely many traces. Apply the finite-fibre identities to all
+integral scalar combinations of any finite list and polarize over
+the infinite coefficient field to obtain the identities after
+scalar extension to $K$. They descend to $H$ by definition of
+the radical.
+
+If $a\in H$ is nilpotent, the displayed exponent is a polynomial.
+The exponential of a nonconstant polynomial in characteristic
+zero cannot itself be a polynomial, as follows by logarithmic
+differentiation. Thus $\tau(a)=0$. Applying this to $ah$ for
+every $h\in H$ gives $a=0$. It follows that $H$ is finite
+\'etale over $K$. Over a splitting field each primitive
+idempotent has trace a positive integer: its polynomial in the
+display is $(1-X)^{\tau(e)}$, and trace zero would put the
+idempotent in the radical. The sum of these multiplicities is
+$r$. Each $h\in\mathcal H$ is integral over $A$ because the
+corresponding monic characteristic polynomial has coefficients
+in $A$ and vanishes at all these generic characters. Thus all
+readings extend to the normalization of $A$ in a common finite
+splitting field. This normalization is finite by excellence of
+the Tate algebra. Its dominant finite map is surjective.
+
+Choose a point of this cover over zero. The $r$ readings, counted
+with the indicated multiplicities, give the characteristic
+determinant there for every element of $\mathcal H$ by
+specialization. If none had the simultaneous readings $b$, select
+one distinguishing element for each of these finitely many
+characters. One integral scalar combination $h$ of this list
+makes $b(h)$ differ from every value on the list of characters,
+by avoidance of finitely many hyperplanes. But the old $b_j(h)$
+occur on the slope spaces, so passage to the limit makes $b(h)$
+a root of the limiting characteristic polynomial. This
+contradiction proves the assertion.
+\end{proof}
+
+\subsection{Analytic weight coefficients}
+
+\begin{lemma}\label{lem:odd-rm-parahoric-moment}
+Let $N=\prod_{v\mid2}\operatorname{Sym}_2(\mathcal O_{F_v})$,
+viewed in integral $\mathbf Z_2$-coordinates. Over a finite
+coefficient field containing all the embeddings, let $A_s$ be the
+Banach space of analytic functions on each coset of $2^sN$, with
+the maximum of the rescaled Gauss norms. Equip it with parahoric
+scalar weight $(h,h)$ at every embedding, $h\ge0$, and the
+normalized star action of the full Siegel translation
+$t=\operatorname{diag}(1,1,2,2)$. Let $D_s$ denote its continuous
+dual and $K_{h,s}$ the kernel of restriction to the algebraic
+representation. For any branch $g$ of a composition of $l\ge s$
+full Siegel correspondences, with arbitrary integral parahoric
+changes of marking inserted,
+\[
+                \|g|K_{h,s}\|\le 2^{-(l-s)(h+1)} .
+\]
+The bound holds for each term in the resulting true
+adelic-equivariant cellular or singular cochain correspondence,
+independently of its odd level.
+\end{lemma}
+
+In symmetric-matrix coordinates each normalized Siegel branch
+contracts the big cell and changes the Levi factor by a unit. The
+scalar algebraic representation contains every polynomial up to
+its weight degree on this cell. Taylor truncation on the
+contracted image therefore bounds the error of the parahoric
+moment approximation.
+
+\begin{proof}
+A Siegel parahoric change of marking acts on symmetric matrices
+by the fractional linear map
+$Z\mapsto(a+Zc)^{-1}(b+Zd)$, obtained from the top row of
+$\left(\begin{smallmatrix}I&Z\\0&I\end{smallmatrix}\right)g$
+in the right-action convention, with $c\equiv0\bmod\varpi_v$
+and $a$ invertible. The operator norms
+of $a,b,c,d$ on the integral $\mathbf Z_2$-lattice are at most
+one. The inverse denominator is integral in Gauss norm: factor
+out $a$ and expand the geometric series; every $e_v$ successive
+factors from $c$ gain a factor $2$, where $e_v$ is the ramification
+index. Subtracting two such fractional linear expressions shows
+that divisibility of their arguments' difference by $2^i$ is
+preserved over every integral Gauss algebra. In particular the
+maps preserve congruences both on points and on formal coordinate
+functions. The star translation scales the symmetric coordinates
+by $2$ and may include a compact torus unit from a uniformizer
+splitting. Hence every length-$l$ branch takes the full chart
+into the $2^l$-ball about the image of zero, in Gauss norm. Its
+weight multiplier has integral norm: for each parahoric factor
+it is a product of powers of determinant units in $a+Zc$, and
+the normalized translation acts by a unit on the Levi character.
+
+Over the splitting field, the exponent-$h$ scalar algebraic
+representation on the big cell contains every polynomial of total
+degree at most $h$ in its $3[F:\mathbf Q]$ coordinates. Indeed
+the Pl\"ucker sections of the Lagrangian Grassmannian include
+$1,Z_{11},Z_{12},Z_{22}$ on each chart, up to signs. Products of
+$h$ such sections with repeated constant sections give every
+monomial of degree at most $h$ at an embedding; use the tensor
+product over the embeddings and a linear change of coordinates
+for restriction of scalars. This assertion needs no integral
+change of basis. These polynomial sections, with their full weight
+multiplier, stay in the algebraic representation under each
+normalized branch.
+
+For $f$ in the unit ball of $A_s$, expand on the coset of the
+image of zero and retain terms up to total degree $h$, obtaining
+a global polynomial $P$. On the image of the branch the restricted
+Gauss norm of $f-P$ is at most $2^{-(l-s)(h+1)}$. Translation of
+the Taylor centre within its original closed coset preserves its
+integral Gauss lattice. Pull back and multiply by the weight
+factor. Every distribution in $K_{h,s}$ kills the resulting
+algebraic pullback of $P$, which proves the operator estimate.
+The summands of an adelic cochain Hecke action are such branches,
+transported by integral changes of marking; their number does
+not enter the ultrametric bound. On finite cell chains the
+equivariant comparison maps have integral group-ring entries and
+the same bound for the complete compressed return.
+\end{proof}
+
+For fixed $h$, restriction $D_s\to V_h^\vee$ has a bounded
+linear right inverse over the coefficient field. In the finite
+space of algebraic functions, point evaluations span the dual,
+as the rational chart points are Zariski dense. Selecting a
+basis of them supplies such a right inverse. The image of the
+integral distribution lattice is a full free lattice commensurate
+with the chosen algebraic lattice, with a cost depending only on
+$h$. The kernel bound on the powers of the correspondence can
+be used before any increase in odd level or passage to a fixed
+Taylor jet.
+
+\begin{lemma}\label{lem:odd-rm-compact-ultrapower}
+Let $M$ be an orthonormalizable Banach space over a finite
+extension of $\mathbf Q_2$, with unit ball $M^0$.
+For any ultrafilter, put
+$M^{\natural,0}=\varprojlim_m\prod_{\mathcal U}M^0/2^m$ and
+$M^\natural=M^{\natural,0}[1/2]$. If $T$ is a compact integral
+operator on $M$, then its induced operator $T^\natural$ is compact
+and takes values in the diagonal copy of $M$. In particular any
+nonzero bounded-slope generalized eigenspace of $T^\natural$ is
+the diagonal eigenspace. The assertion also holds for finitely
+many terms of a fixed complex.
+\end{lemma}
+\begin{proof}
+For each $m$ approximate $T$ within $|2^m|$ by a finite-rank
+operator. Its integral image modulo $2^m$ is finite: it lies in a
+bounded lattice in a finite-dimensional space over a local field.
+Hence for any varying sequence of inputs its output modulo $2^m$
+has a unique prevailing value. These values are compatible at all
+depths, defining a diagonal output. The same finite-rank
+approximants act on $M^\natural$ with diagonal finite-dimensional
+image and the same errors, proving compactness. On a generalized
+eigenspace with a nonzero eigenvalue, $T^\natural$ is invertible
+and its image lies in the diagonal space. Conversely $T^\natural$
+restricts to $T$ on that space.
+\end{proof}
+
+The coefficient spaces used for weights in an affinoid $\Omega$
+are the orthonormalizable tensor products
+$\widetilde D_{\Omega,s}=D_s\widehat\otimes\mathcal O(\Omega)$ of
+Barrera Salazar and Williams, \emph{Parabolic eigenvarieties via
+overconvergent cohomology}, Section~3.2.7. Here the parabolic is
+Siegel, the varying character factors through the Levi and
+the dyadic level lies in its parahoric. Their Lemma~3.21 gives
+stability of this tensor subspace under the semigroup, and
+Remark~3.23(i)--(ii) gives the integral star action at fixed
+weight and the conversion on the algebraic subspace.
+For the full translation each of the three Siegel coordinates
+at every dyadic place contracts by $2$, up to a unit.
+It thus belongs to $T_Q^{++}$ for this parabolic $Q$.
+Their Lemma~3.24 applies to the distribution operators.
+Proposition~3.25 concerns compactly supported cohomology
+at fixed level after weight shrinkage. Compactness on the
+actual old cochain terms used below can be seen directly. At the scalar-two weight the Levi exponent can equal
+$-1$; their Remark~3.17 defines this coefficient by twisting
+the one-dimensional Levi representation by the indicated analytic
+character. The central unit character must be trivial on the
+effective arithmetic centre as for the algebraic coefficients.
+The integral universal character on a sufficiently small
+parallel-weight ball has unit values in integral Gauss norm.
+For clarity, the continuous dual here has the sup norm on
+the bounded families of values on the rescaled monomials
+on the finitely many cosets. Indeed bounded families give
+convergent pairings with all restricted series, and single
+monomials detect the norm. Its unit ball $L$ is complete
+and separated for the uniformizer $\varpi$ of the coefficient
+field. Lift an algebraic basis of $L/\varpi L$ to $L$.
+For any element of $L$, successively subtract a finite
+linear combination of these lifts modulo $\varpi$ and
+divide the remainder by $\varpi$. This gives a restricted
+sum of the lifts. Reduction and successive division prove
+uniqueness, and the norm of the sum is the maximum of the
+absolute values of its coefficients. This proves orthonormalizability
+without requiring the coordinate vectors of a product to be
+a topological basis.
+
+At one fixed finite weight-and-coefficient jet, perturbing a
+parahoric element by a sufficiently deep principal marking
+changes the induced operator on functions by a multiple of
+$2^m$, uniformly on the whole integral analytic lattice. On each
+of the finitely many $2^s$-cosets this follows by substitution
+in restricted power series: the two substitutions have integral
+norm and their difference in the rescaled coordinates tends to
+zero. Their weight multipliers converge uniformly there by
+analyticity of the unit character on the compact unit group.
+Dualizing gives the same congruence on the full distribution
+lattice. In particular the congruence level to trivialize this
+coefficient jet is a finite datum, even though its rank over the
+finite weight jet can be infinite. At the strict old augmentation
+its ultraproduct need not itself be the original coefficient
+module. Lemma~\ref{lem:odd-rm-compact-ultrapower} explains the
+return to the original coefficient module after a fixed compact
+Siegel correspondence on the old finite cellular terms.
+
+\begin{proposition}\label{prop:odd-rm-positive-weight-window}
+Use a small parallel scalar-weight formal disk through the old
+scalar-two character, with parameter $u$. Use the full translation
+$t$ of Lemma~\ref{lem:odd-rm-parahoric-moment} for $U$ and the
+realized finite datum and graph of
+Proposition~\ref{prop:odd-rm-graph-middle}. Carry out the finite
+jets with the parahoric distribution lattice on a fixed analytic
+radius $s$. In selecting $x_n$ include the deep dyadic level
+trivializing the $n$-th weight-and-coefficient jet. Suppose a
+sequence of true old regular Betti characters $b_j$ tends to a
+character $b$, at ordinary weights tending to infinity and
+$2$-adically to scalar two. Take these algebraic Levi weights on the chosen
+parallel disk, with its same central twist, effective-centre
+character and star normalization. Require that the $U$-readings are
+bounded away from zero in the star normalization, and that the
+moving tests converge to nonzero readings at $b$. Require
+$G(b)\ne0$ for the chosen central factor. At each fixed
+weight first take the finite-stage filter limit of the good
+readings; the resulting joint old readings converge along the
+weight sequence to the specified readings of $b$. In particular
+the full $V(b_j)$ converge to a nonzero value $V(b)$.
+
+Near the strict all-positive origin of this distribution graph
+there is a finite-slope complex for the product
+$V=w U x^M C_+ G$, where $w=8^q$, $M$ is fixed, and $G$ is that
+integral central factor. On a single small polydisc in $(u,z)$
+its cohomology is a positive-rank finite projective module in
+degree $D$. Its central fibre contains $b$. For each sufficiently
+large classical scalar weight in this disk its bounded-slope
+cohomology maps isomorphically to the graph window obtained from the same finite Artin tower
+with algebraic coefficients. A nonzero graph parameter need not
+be a character at any finite level in characteristic zero.
+Its rank-$r$ Hecke trace
+therefore supplies joint readings on a finite dominant cover of
+a $(2q+1)$-dimensional polydisc through $b$, with determining
+regular algebraic slices.
+
+\end{proposition}
+
+Finite distribution jets retain the tame sign sectors and permit
+middle-degree annihilators uniform in the jet order. Perturbation
+of the old compact operator gives a bounded-slope complex of
+finite projectives, on which the selected Hecke factor forces
+concentration in middle degree. The moment map on a sufficiently
+high algebraic weight then detects this complex on actual
+cohomological constituents.
+
+\begin{proof}
+Take a parallel scalar disk with integral coefficients small
+enough to define the parahoric action on $s$-analytic functions.
+Replace each coefficient module in the finite patches by the
+unit ball of $\widetilde D_{\Omega,s}$ over
+$R_n=(\mathcal O/2^{m_n})[u]/u^{m_n}$. It is a free $R_n$-module
+with a possibly infinite basis, since before truncation the
+orthonormalizable module is a completed direct sum. Reduction
+on such a jet commutes with specialization at every smaller
+weight-and-coefficient jet. The deck-cell coefficients are free
+over $R_n[\Delta_n]$. In choosing the boundary place, include the
+deep marking of this universal coefficient jet as well as the
+finite list of algebraic lattices. There is no need to list
+infinitely many Hecke eigensystems in that choice. It uses only
+the congruence marking, the old face lattices, and the finite
+list of Galois readings required at stage $n$.
+
+Here are the two extensions of the integral middle argument
+required by the infinite coefficient rank. On the deep normal
+dyadic marking the coefficient module is constant and free
+over $\mathcal O/2^{m_n}$. Tensoring the finite cellular complex
+with it preserves the annihilations, regardless of its rank.
+Cartan--Leray in degrees below $D$ descends the same powers
+for all modules free over this scalar ring and trivialized by
+the marking. To dualize, the scalar linear dual of a free
+module is again flat, hence free over this Artinian local
+principal ideal ring: it is a product of copies of the ring,
+and flatness follows from the criterion with the principal
+ideals, on each coordinate. The scalar ring is a self-injective
+cogenerator, so duality of the finite cell complexes, or cap
+product followed by this exact scalar dual, detects the upper
+annihilation for the original coefficient module. This
+argument uses no assertion of reflexivity of an infinite
+free module.
+
+For all free target modules $L$ over $R_n[\Delta_n]$, the
+continuous dual calculation on this discrete jet works with
+$L$ in place of the scalar module. In fact $R_n[\Delta_n]$ is
+a finite symmetric Frobenius algebra over $\mathcal O/2^{m_n}$
+with functional the coefficient of $u^{m_n-1}$ at the identity.
+Thus $\operatorname{Hom}_{R_n[\Delta_n]}(P_n,L)$ identifies
+with the scalar dual into a free scalar target of the same
+basis cardinality. Such a target is injective: its module is
+a direct sum of injectives over a noetherian ring. Therefore
+upper and lower annihilations are available for the maps
+against all free targets. Use the top-down component killing
+and the lower component killing by maps to an arbitrary free
+target, as in Proposition~\ref{prop:odd-rm-graph-middle}, to
+factor a fixed power of $x_n$ through the free term in degree
+$D$. This construction takes place before reducing the jets.
+Module bases on the common smaller jets lift compatibly after
+the ultraproduct: they are free over local Artinian rings,
+degrees of cells and Koszul resolutions are bounded, and
+reduction is the prescribed quotient. Lifting a basis from
+the residual field and reducing successively gives the
+completed free model over $\mathcal O[[u,Y]]$. Thereafter
+the two Koszul proofs and the factor through degree $D$ work
+over $B'=\mathcal O[[u,z]]$. The relations
+$\bar Y_i^2Q\subset(\varpi,u,z)Q$ give the same convergence
+for translation on continuous Hom. Both Koszul lengths and
+all annihilating exponents remain fixed.
+
+At $u=z=0$ the finite sign decomposition and the finite flag
+restriction and trace are unchanged, since they act on the
+same odd-level marks. The old cochain terms now contain the
+ultrapower of the scalar-two distribution lattice. The finite
+old equivariant cellular contraction still has integral
+group-ring matrices independently of coefficients. Its
+compression of $U$ is a finite sum of genuine parahoric
+translations with the fixed cellular group elements. Each
+such full translation is compact on the scalar distribution
+space. Indeed on each source coset of radius $2^{-s}$
+the normalized substitution lands in a coset of radius
+$2^{-s-1}$ by the integral congruence calculation of
+Lemma~\ref{lem:odd-rm-parahoric-moment}. Expand at the
+image of the source centre in the target coordinates
+rescaled by $2^s$. Terms of total degree greater than $m$
+pull back with norm at most $2^{-m-1}$ on the unit ball,
+also after the bounded integral weight multiplier. Truncating
+separately on the finitely many source cosets gives finite-rank
+maps with this error. Their transposes have the same error
+bound on the full continuous dual. Thus the old compact
+matrix acts on the enlarged old terms with compact image in
+the diagonal module by Lemma~\ref{lem:odd-rm-compact-ultrapower}.
+For the representative of $V$ put this compressed $U$ last,
+after the compressed good factors. Its old action on the
+enlarged terms is compact. For its nonzero characters in
+cohomology coming from a true sequence $b_j$ one can first
+isolate the ordinary old finite $U$-slope complex. The good
+operators commute with $U$ in cohomology, and their moving
+ultralimits on this fixed finite projective window are actual
+limits of the finite matrices. On a strictly smaller old
+weight disk this holds for the varying weight as well: use
+power-series coefficients in the finite matrices, whose
+uniform bound is furnished by one compression of the integral
+good operator. Coefficientwise limits in the finite
+coefficient field preserve each finite set of old readings.
+The additional sign sectors are removed by $C_+$.
+
+The perturbation argument of
+Proposition~\ref{prop:odd-rm-positive-betti-ball} contracts to
+the fixed old finite number of sign cells, carrying these
+possibly infinite coefficient spaces, on a small disk in
+$(u,z)$. Both integral changes in the differential and in the
+compressed operations are small relative to the old ones.
+More explicitly, lift a basis at the simultaneous origin;
+each integral cochain map on this completed free module
+differs from its constant term in operator norm by at most
+$\max(|u|,|z_i|)$. The integral contractions on a cell model
+and the fixed flag and sign denominators preserve smallness
+on a sufficiently small disk. All the resulting cochain maps
+are bounded there. The moving factor itself can be compressed
+once in this statement; composition with the separately
+compressed $U$ induces their actual composition on
+cohomology.
+
+Choose a slope cutoff $\sigma$ larger than the valuation of the
+nonzero $V$-reading at $b$ and outside the spectrum on every old
+cochain term. Such a cutoff exists by compactness, since there
+are finitely many terms. There are two close radii about
+$2^\sigma$ avoiding the zeros of the old Fredholm determinant
+on every term. On the closed annulus between them the resolvent
+$(1-SV_0)^{-1}$ is bounded. Shrink the weight and graph disk so
+that the geometric series giving $(1-SV)^{-1}$ about this
+resolvent converges there. The operator one minus its constant
+Laurent coefficient is the slope projector; the resolvent
+identity at two concentric circles proves idempotence, and the
+differential commutes with the projector. If a Hecke map $J$
+commutes with $V$ up to a bounded cochain homotopy, the resolvent
+identity $[J,R]=S R[J,V]R$ for $R=(1-SV)^{-1}$ gives a bounded
+Laurent homotopy for its commutator with the projector. Its action
+on the selected cohomology is therefore the genuine Hecke action.
+Equivalently one can
+use the two complementary Laurent parts of the same identity.
+The projector is close to the old projector, so the map
+$P P_0+(1-P)(1-P_0)$ is invertible. This identifies the new
+range with the scalar extension of the finite-dimensional old
+range and gives a bounded complex of finite projectives. Only
+the old operator had to be compact in this argument.
+
+On each geometric fibre of this complex $V$ is invertible.
+Since the fixed power of $x$ factors through a free module in
+degree $D$, the derived fibre has cohomology only in $D$.
+This fibre criterion for a bounded finite projective complex
+makes its cohomology a finite projective module in that degree:
+split off unit entries over each local ring, then reduce its
+minimal complex to the residue field. To see that the rank is positive and that $b$ occurs at the
+centre, use the algebraic comparison proved below. That argument uses only the slope bound, even if
+the selected complex is zero. Write $y_j$ for the points
+on the old weight axis corresponding to $b_j$.
+For large $j$ the Levi exponent exceeds $\sigma$, and
+$v_2(V(b_j))<\sigma$ by convergence to $V(b)\ne0$.
+Hence $b_j$ occurs in the projective module at $y_j$.
+Since $y_j$ tends to the centre, local constancy of rank
+gives positive rank there.
+
+If no simultaneous character there equals $b$, choose a test
+distinguishing $b$ from each of the finitely many geometric
+characters there, allowing the central moving tests as well.
+One integral linear combination $J$ separates $b$ from all
+of them: the excluded coefficient tuples lie on finitely
+many proper hyperplanes, and the coefficient integers are
+Zariski dense. On a trivialization near the centre put
+$F(y,X)=\det(X-J_y)$. Then $F(y_j,b_j(J))=0$ for all
+large $j$. Continuity in both variables gives
+$F(0,b(J))=0$. Commuting matrices over an algebraic closure
+are simultaneously triangularizable: a common eigenline
+exists by successively restricting to invariant eigenspaces
+until every operator is scalar there, and induction applies
+to the quotient. Thus every root of $F(0,X)$ is a value on
+the finite list, contradicting separation.
+
+At a fixed algebraic weight of Levi exponent $h$, specialization
+on the finite weight jets has coefficient
+$D_s\twoheadrightarrow V_h^\vee$ with a rational bounded
+section as above. Using its integral image gives a surjective
+map split as a map of coefficient modules, hence a termwise
+split map of the free cellular complexes on the deck bases.
+Jet ultraproduct, completion and the graph Koszul resolutions
+preserve this exact triangle. On the kernel, $U^l$ has the
+cochain bound in Lemma~\ref{lem:odd-rm-parahoric-moment}
+before the Koszul operations. This bound on cohomology persists
+in its slope-exclusion form after these finite cones: for
+$v_2(\lambda)<h+1$, $1-U/\lambda$ on the kernel has a
+convergent geometric inverse, and its cone remains acyclic
+after taking the cones of commuting translations.
+The same is true replacing $U$ by $V$: take the powers of
+its integral auxiliary factors before compression, with
+one bounded comparison, and use the same kernel estimate.
+Consequently for $h+1>\sigma$ the selected projective window
+coincides with its actual algebraic-coefficient window.
+This also proves the preceding comparison on the old axis.
+Finally the finite trace-pairing argument of
+Proposition~\ref{prop:odd-rm-uniform-donor} applied directly
+to this cohomology gives a finite dominant normal cover
+through the prescribed joint centre character. The high
+algebraic slices determine analytic identities on every
+dominant component: their weights accumulate at an interior
+point, and finite dominance takes a proper closed subset
+of such a component to a proper closed subset of the base.
+\end{proof}

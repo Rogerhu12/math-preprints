@@ -1,0 +1,360 @@
+\subsection{A three-adic ordinary lifting argument with controlled dihedral dimension}
+
+For a quadratic extension $M/F$, define
+\[
+ b_3(M/F)=\sum_{v\mid3,\ v\text{ splits in }M}[F_v:\mathbf Q_3].
+\]
+
+\begin{lemma}\label{lem:rm-dihedral-locus}
+Let $F$ be a number field and $s$ an absolutely irreducible residual
+representation in characteristic $3$, locally upper triangular
+with distinct diagonal characters at each place above $3$. Let
+$R$ be the unframed deformation ring with finite allowed
+ramification set $S$ and prescribed residual character of the
+stable line at each such place, as in
+\cite[\S2]{SWOrd01}. If a prime $\mathfrak q$ contains $3$,
+the generic representation of $R/\mathfrak q$ is induced from
+a character of a quadratic extension $M/F$, and its determinant
+has finite order, then
+\[
+               \dim R/\mathfrak q\le b_3(M/F).
+\]
+\end{lemma}
+
+A dihedral family is controlled by its inducing character.
+Bounding the dimension of the character algebra subject to the
+local relations bounds the dimension of the induced locus because
+adjoining the character costs only a finite extension.
+
+\begin{proof}
+Write $D=R/\mathfrak q$. After extending its coefficient field
+finitely, let $\theta$ be the inducing character, let $\sigma$
+induce the nonidentity element of $\operatorname{Gal}(M/F)$,
+and let $\bar\theta$ be its reduction. The two residual characters
+of $G_M$ are distinct, since $s$ is absolutely irreducible.
+Choose a finite constant extension $k'/k$ containing both residual
+characters and replace $D$ by a local domain factor $D'$ of
+$D\otimes_k k'$ lying over $(0)$. This finite integral extension
+has $\dim D'=\dim D$. Their lifts are defined integrally over $D'$. Indeed the eigenvalues of an element distinguishing
+them have distinct reductions, so Hensel's lemma and the resulting
+idempotents supply the two eigenlines over the complete local
+domain. This is also the parameterization of the induced
+deformations in \cite[\S1.7, before Lemma~1.7.8]{AllenRM14}.
+Divide $\theta$ by the constant lift of $\bar\theta$ in
+characteristic three and write $\varphi$ for the resulting
+pro-$3$ character. Since a field of characteristic three contains
+no nontrivial $3$-power root of unity, finite determinant gives
+$\varphi^\sigma=\varphi^{-1}$ on $G_M$.
+
+For a nonsplit place $v\mid3$ with $w\mid v$ in $M$, Mackey
+restriction identifies the local representation with the induction
+from $G_{M_w}$ of $\theta|_{G_{M_w}}$. A stable line in this
+induction restricts to an eigencharacter invariant under the
+nonidentity local coset, so
+$\theta|_{G_{M_w}}=\theta^\sigma|_{G_{M_w}}$.
+This is the calculation of
+\cite[Lemma~1.7.9]{AllenRM14}. The same holds for their constant
+lifts, hence $\varphi|_{G_{M_w}}$ is trivial.
+At a split pair $w,w'$ the two local characters are inverse after
+the identification by $\sigma$. The possible pro-$3$ characters
+on units at such a pair thus have rank at most $[F_v:\mathbf Q_3]$.
+Away from $3$, the pro-$3$ completion of each local unit group
+at the finitely many allowed places is finite. Global class field
+theory, using finiteness of the ideal class group after the
+local units are removed, bounds by $b_3(M/F)$ the
+$\mathbf Z_3$-rank of the abelian pro-$3$ quotient through which
+$\varphi$ factors. Equivalently one can take the maximal such
+quotient with inversion action and with trivial decomposition
+groups at the nonsplit places above $3$.
+Its completed group algebra over a finite field has Krull
+dimension at most $b_3(M/F)$. The universal induced
+deformation is given by the constant lift of $\bar\theta$
+times the tautological character of this quotient. Universality
+gives a homomorphism from the group algebra over $k'$ to $D'$
+by evaluation at $\varphi$. Its image contains $k'$ and all traces
+of the induced representation. These traces generate $D$ over $k$
+topologically by absolute residual irreducibility, and $D'$ is a
+quotient of $D\otimes_k k'$. Thus the homomorphism surjects and
+$\dim D=\dim D'$ is bounded by the dimension of the group algebra. This proves the bound.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-three-dihedral}
+Let $K$ be real quadratic and unramified at $3$. Suppose that the
+cohomological summand $r$ is ordinary of weight zero at all places
+above $3$. Let $s=\overline{r^\vee}^{\,\mathrm{ss}}$ be absolutely
+irreducible, with reducible restriction to $G_{K(\zeta_3)}$.
+Assume that every CM quadratic extension $M/K$ from which $s$ is
+induced has a nonsplit place above $3$. Then a single cuspidal Hilbert
+eigenform of parallel weight two over $K$ realizes the summand
+at every coefficient prime. The condition on CM inducing fields holds whenever
+the projective residual image is not the Klein four group. It
+also holds for Klein four image when $3$ splits in $K$ and the
+two projective local decomposition images are distinct.
+\end{proposition}
+
+The obstruction comes from induction after restriction to a
+cyclotomic field. The auxiliary tower enlarges the supply of
+ordinary deformations, while the bound on the induced locus
+controls how many of them can remain dihedral.
+
+\begin{proof}
+Write $U=r^\vee$. Its determinant is $\epsilon_3$, it is odd
+at every real embedding, and its ordinary quotient at each
+$v\mid3$ has finite order on inertia. Clifford theory as in
+Lemma~\ref{lem:rm-good-cyclotomic} shows that $s$ is induced
+from a character of $K(\zeta_3)$. Its image has order prime to
+three. This quadratic extension is ramified at every $v\mid3$,
+since $K_v/\mathbf Q_3$ is unramified. Local ordinarity makes
+$s|_{G_{K_v}}$ reducible. Thus the inducing character at the
+unique place above $v$ extends to $G_{K_v}$, and local induction
+is the sum of that extension and its twist by $\omega$.
+The two characters are distinct. Use the reduction of the actual
+ordinary quotient of $U$ to choose their ordering at each place.
+By \cite[Lemma~5.1.2]{AllenRM14} there exists a nearly ordinary
+regular algebraic cuspidal lift with precisely those quotients.
+The ordinary weight change described immediately after the
+level-lowering theorem in \cite[p.~17]{SWBase01} gives a
+parallel-weight-two seed with the same ordered residual
+quotients and the same prime-to-three level.
+
+Here is the dimension bound needed in the ordinary lifting proof of
+\cite[\S\S4--5]{SWOrd01}. The level reduction used in the proof
+of Theorem~5.1 there passes to a soluble totally real extension
+$F_0/K$ split at $3$, retaining the chosen ordinary quotients.
+The theorem of \cite[p.~17]{SWBase01} and its following paragraph
+allow completely split conditions at any prescribed finite set
+outside the seed level. Choose such places, by Chebotarev, for
+every conjugacy class of the finite residual image. This keeps
+the residual image unchanged, since a proper subgroup of a finite
+group misses a conjugacy class. Indeed its action on its coset
+space has average number of fixed points one, whereas the identity
+fixes at least two points. The preliminary changes of level and
+the hypotheses (2.1), $(H_{\rm even})$ and $(H_{\rm def})$ in
+\cite[proof of Theorem~5.1]{SWOrd01} can consequently be
+imposed while preserving these local conditions. Replace $F_0$
+by its totally real soluble Galois closure. All specified places
+still split completely, since this closure is the compositum
+of the conjugates of $F_0$. In particular the same chosen
+Frobenius classes show that the residual image stays unchanged.
+Soluble base change of the level-reduced seed to this closure is
+cuspidal by its absolutely irreducible residual restriction.
+The preliminary changes make residual inertia away from three
+unipotent by \cite[p.~18]{SWBase01}. Its image has order prime
+to three, so it is trivial there. The level-reduced seed is
+therefore spherical away from three and stays spherical after
+base change. The ordered local characters and the parity of the
+even degree in $(H_{\rm even})$ persist. These facts preserve
+$(H_{\rm def})$, which prescribes precisely this tame level and
+ordinary residual ordering.
+The residual inducing fields over $F_0$ are the base changes
+of those over $K$. To see this, the permutation character of
+each induced model factors through the residual projective
+image and, conversely, the pair of lines witnessing the model
+is a pair of lines for the same finite representation over $K$.
+
+Adjoin successively the layers of the real cyclotomic
+$\mathbf Z_3$-extension of $\mathbf Q$ to $F_0$ and write $F$
+for a sufficiently high layer. The residual image has order
+prime to three, so this further change preserves it. Each
+place above $3$ is totally ramified along the tower and
+$[F_w:\mathbf Q_3]$ tends to infinity there. Every finite place
+away from $3$ has open decomposition group in this tower:
+the residue cardinality, an integer greater than one, has
+infinite order modulo the torsion of $\mathbf Z_3^\times$.
+The number of places above any fixed finite set is consequently
+bounded. Thus the inequalities (4.1) of \cite{SWOrd01} hold in
+a sufficiently high layer as in the proof there of Theorem~5.1.
+The tame minimal-level seed and its ordered quotients persist
+by base change. Above $3$ the local degrees over the corresponding
+$K_v$ are equal in this last extension, because $F_0/K$ was
+split there and each $K_v/\mathbf Q_3$ is unramified.
+An odd-degree local extension preserves both splitting and
+nonsplitting of a quadratic algebra. Consequently
+$b_3(MF/F)=[F:K]b_3(M/K)$. In a real quadratic field a
+nonsplit place above $3$ contributes at least one of the two
+local degrees. For each CM inducing $M$ the assumed nonsplitting
+therefore gives $b_3(MF/F)\le [F:\mathbf Q]/2$.
+
+For a non-CM inducing field $M$, at least one of the two real
+places of $K$ splits in $M$. Put $d=[F:\mathbf Q]$ and $N=MF$.
+The number $r_2(N)$ of complex places is at most $d/2$, since
+the real embeddings of $F$ over a given embedding of $K$ occur
+in equal numbers. As $F$ varies in the tower just chosen, the
+fields $N$ are the layers of the cyclotomic
+$\mathbf Z_3$-extension of $MF_0$. Weak Leopoldt for the
+cyclotomic tower bounds the Leopoldt defects $\delta(N)$ by
+a constant independent of the layer
+\cite[Theorems~10.3.22 and~10.3.25]{NSWRM08}.
+Global class field theory gives rank
+$r_2(N)+1+\delta(N)$ for the maximal abelian pro-$3$ extension
+unramified outside $3$; allowing the fixed finite set away from
+$3$ adds only finite local inertia and leaves this rank unchanged.
+The class group is finite, and the rank formula follows by
+subtracting the rank of the closure of the global units from
+that of the product of the local units at $3$.
+The inducing-character parameterization in the proof of
+Lemma~\ref{lem:rm-dihedral-locus} consequently bounds each
+characteristic-three finite-determinant locus induced from a
+non-CM $M$ by $d/2+C$, with $C$ uniform in the layer. There
+are only finitely many inducing fields, so one constant suffices.
+
+The proof of \cite[Proposition~4.1]{SWOrd01} uses an estimate
+on dihedral quotients three times. The following argument
+makes the characteristic and the local characters in each
+application explicit. Take $\Sigma$ to contain the places above
+three and all finite ramification of $U|_{G_F}$. Write $t$ for the
+number of places above three, $d_i$ for their respective local
+degrees, and $M_0$ for the set of places of residual ramification
+away from three. In the present application $M_0$ is empty. The
+deformation datum has no imposed tame inertia condition. The
+minimal datum has no allowed ramification away from three. Denote
+their rings by $R$ and $R_0$, and the minimal Hecke algebra by
+$\mathbb T_0$. Use the ordering on residual ordinary quotients
+chosen above. The hypotheses (2.1) hold, including (iv) vacuously.
+The degree is even and the parallel-weight-two form at minimal
+tame level supplies $(H_{\rm def})$ with this ordering.
+
+Denote by $e$ the rank of the maximal abelian pro-three quotient
+of $G_{F,\Sigma}$, called $\delta_F$ in \cite{SWOrd01}. Removing
+the allowed primes away from three does not change its free
+quotient, since their abelian pro-three inertia is finite. In each
+ring kill the coefficient uniformizer and the $e$ free determinant
+parameters. More explicitly, divide the determinant by the
+Teichm\"uller lift of its residue, and set the resulting character
+equal to one on lifts of generators of the free quotient. On
+any domain in this fibre the determinant has finite order.
+The residual projective dihedral group may have several inducing
+fields. For each candidate $N/F$, impose the vanishing of the
+traces on the complement of $G_N$. At a geometric generic point
+the representation is absolutely irreducible, since four matrices
+forming a basis after reduction still form a basis. The trace
+condition identifies it with its quadratic twist, since traces and
+determinants agree and the characteristic is odd. A nonzero
+intertwiner squares to a nonzero scalar, so after rescaling it
+has square one. It anticommutes with a matrix outside $G_N$.
+Its two eigenlines are therefore distinct, are preserved by $G_N$
+and are exchanged by the other coset. This proves induction.
+Conversely induction gives the trace condition. The condition
+specializes to the residual point, where the same argument
+applies. Thus only the finitely many residual inducing fields
+can occur, and their loci are closed.
+
+The three domain dimensions needed in the proof on
+pp.~200--202 of \cite{SWOrd01} have lower bounds
+\[
+           d,\qquad d-2t-3\#M_0-1,\qquad d-7\#\Sigma-1.
+\]
+For the first, use the minimal Hecke algebra. By Lemma~3.1 and
+Proposition~3.4 there it is a quotient of $R_0$, finite and
+torsion free over the power series ring in $e$ determinant
+variables and $d=\sum_i d_i$ ordinary variables over the
+coefficient DVR. A component over the generic point of this
+power series ring maps onto its spectrum by integrality. Take a
+prime over the ideal of the uniformizer and determinant variables.
+Its quotient is finite over the remaining power series ring and
+has dimension $d$.
+
+For the second, the component intersection bound in
+\cite[proof of Proposition~4.1, p.~201]{SWOrd01} gives dimension
+at least $d-2t+e-3\#M_0$ at a crossing from a pro-modular
+component of $R_0$ to a component not yet known to be pro-modular.
+Impose the above $1+e$ equations there and take a component.
+It still lies on the pro-modular side, so its coordinate ring is
+a quotient of $\mathbb T_0$. For the third, take any minimal
+prime of $R$. Proposition~2.1 of the same article gives a
+presentation over the coefficient DVR with $g$ generators and $r$
+relations. With no tame inertia prescribed, the set $M$ in that
+proposition is empty. Since $t\leq \#\Sigma$, its bound on
+$g-r$ gives the weaker inequality
+\[
+                  g-r\geq d+e-3\#\Sigma.
+\]
+On this component impose the same $1+e$ equations,
+\emph{including the coefficient uniformizer}, as well as the
+tame equations of $I_2$ on p.~202. At $v\in\Sigma$ away from
+three the residual inertia is trivial. Wild inertia has trivial
+image, since the congruence kernel is pro-three. The remaining
+image factors through the pro-three quotient of tame inertia.
+Setting its generator equal to the identity costs at most four
+matrix entries. The resulting quotient thus factors through
+$R_0$ and has a component of dimension at least
+\[
+    1+d+e-3\#\Sigma-(1+e)-4(\#\Sigma-t)
+             =d-7\#\Sigma+4t.
+\]
+Here the dimension estimates use the height theorem in the
+complete local rings, which are catenary. In particular no
+inference that the tame equations alone force characteristic
+three is needed.
+
+The three losses from $d$ are bounded independently of the
+layer. Choose it so high that all three bounds exceed $d/2+C$
+and also exceed $d-d_i$ for every $i$. The preceding estimates
+on inducing characters then exclude every dihedral locus at the
+three generic points. In the third application one has already
+established pro-modularity for $R_0$, so again one works with a
+quotient of $\mathbb T_0$. In each of the three domains at least
+one ordinary variable at each $i$ survives. Otherwise finiteness
+over the weight ring would bound the dimension by $d-d_i$.
+Take their product times one nonzero element of the ideal of
+each induced locus in the domain. The product $f$ is nonzero and
+belongs to the maximal ideal. In a domain of dimension $m$,
+complete $f$ to a system of parameters $f,x_2,\ldots,x_m$.
+A minimal prime over $(x_2,\ldots,x_m)$ has quotient dimension
+at least one by the height theorem and at most one since $f$
+then generates a primary ideal for the maximal ideal. It cannot
+contain $f$. At this prime the surviving variables give values
+$1+Y$ of infinite order on local units by
+\cite[(3.2)(vi)]{SWOrd01}. Indeed a nontrivial principal unit of a
+characteristic-three local domain has no finite order.
+Finite determinant makes the ratio of the two local characters
+of infinite order too. This gives all four conditions (4.2) of
+that article, including the map from the minimal Hecke algebra.
+
+Property (P) for each such prime is
+\cite[Proposition~8.2]{SWOrd01}. First it gives a pro-modular
+minimal-level component. At a crossing the prime just constructed
+lies on both components, so (P) makes the second one pro-modular.
+The intersection argument of Proposition~4.1 thus exhausts the
+minimal level. The third construction places a nice prime on
+each component at level $\Sigma$, making every prime there
+pro-modular. Finally $U|_{G_F}$ is a point of this deformation
+problem. Its determinant is cyclotomic and its chosen quotients
+on the local unit groups have finite order, giving the algebraic
+weight-two specialization of
+\cite[Proposition~3.2]{SWOrd01}. This gives the desired cuspidal
+realization over $F$. The extension
+$F/K$ is soluble and Galois by the choice of the preliminary
+closure and the cyclotomic tower. Choose a series of subgroups
+with cyclic successive quotients. At each cyclic step the
+current automorphic representation is invariant under the
+quotient by comparison of Frobenius traces of the specified
+Galois representation and strong multiplicity one. Cyclic
+descent is cuspidal, since the base change is cuspidal. Its
+Galois representation, with the normalization fixed in
+Proposition~\ref{prop:rm-frobenius}, and the given extension
+agree upon restriction to the smaller Galois subgroup. That
+restriction is absolutely irreducible by
+Proposition~\ref{prop:rm-blocks}. Schur's lemma makes the
+two extensions differ by a character of the cyclic quotient.
+Twisting the descent by the corresponding class field character
+therefore gives the required match before the next step.
+Iteration gives the realization over $K$.
+Passing to the cohomological normalization and comparing Frobenius
+polynomials as in Proposition~\ref{prop:rm-frobenius} proves the
+assertion at every coefficient prime.
+
+The residual projective image is dihedral, and the rotation
+subgroup is the image of $G_{K(\zeta_3)}$. If it has order
+greater than two it is the only cyclic subgroup of index two:
+any generator of a cyclic subgroup of that order must be a
+rotation. The projective restriction to any inducing field is
+cyclic since it is diagonal and has finite order prime to three.
+Thus only $K(\zeta_3)$ occurs and $b_3=0$. Rotation order one
+would make the image cyclic, contrary to absolute irreducibility.
+If the rotation order is two, every local decomposition image
+is a group of order two by the local induction calculation.
+When the two images above a split $3$ differ, each index-two
+subgroup of the Klein four group contains at most one of them.
+This proves the remaining sufficient condition.
+\end{proof}

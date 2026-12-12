@@ -1,0 +1,231 @@
+\subsection{Maximal multiplication and the primes in a polarization}
+
+In this subsection $E$ is a real quadratic geometric endomorphism
+algebra and its endomorphism field $K$ is quadratic. The distinction
+between these two fields affects both polarizations and the parity
+of residual representations.
+
+\begin{proposition}\label{prop:rm-maximal-polarization}
+There is an isogeny over $\mathbf Q$ from $A$ to a surface $B$ such
+that
+\[
+ \operatorname{End}(B_{\overline{\mathbf Q}})=\mathcal O_E
+ \quad\text{and}\quad
+ B\text{ has a rational polarization of type }(1,D),
+ \qquad D\mid\operatorname{rad}(|\operatorname{disc}(E)|).
+\]
+Here $D$ is squarefree and $\operatorname{rad}(n)$ is the product
+of the distinct prime divisors of the positive integer $n$.
+The field of definition of the endomorphisms remains $K$.
+\end{proposition}
+
+Enlarge the Tate lattices until the maximal order acts, and
+realize the resulting finite lattice changes by an isogeny. The
+elementary divisors of the trace pairing on these lattices locate
+the primes which can survive polarization reduction.
+
+\begin{proof}
+For every prime $p$ put $M_p=T_pA$ and regard it as a lattice in
+$W_p$. Replace this lattice by
+\[
+                L_p=(\mathcal O_E\otimes\mathbf Z_p)M_p.
+\]
+The order $\operatorname{End}(A_{\overline{\mathbf Q}})$ has finite
+index in $\mathcal O_E$, so $L_p=M_p$ except at finitely many primes,
+and every quotient $L_p/M_p$ is finite. The action of $G_{\mathbf Q}$
+is semilinear for its action on $E$, and each automorphism of $E$
+preserves $\mathcal O_E$. Thus $L_p$ is $G_{\mathbf Q}$-stable.
+The identification $W_p/M_p=A[p^\infty](\overline{\mathbf Q})$
+identifies $L_p/M_p$ with a stable finite subgroup. The sum of these
+subgroups over the finitely many relevant primes is a finite group
+scheme $H$ over $\mathbf Q$, since finite group schemes in
+characteristic zero are determined by their geometric points with
+continuous Galois action. The quotient isogeny $A\to A/H$ is defined
+over $\mathbf Q$.
+
+Under the rational Tate-module identification induced by this
+isogeny, the integral Tate module of $A/H$ is $L_p$.
+For example, if the $p$-part of $H$ is killed by $p^n$, its inverse
+image under $p^{-n}M_p\to p^{-n}M_p/M_p=A[p^n]$ is precisely $L_p$.
+The same description at every higher torsion level, followed by the
+inverse limit, gives the assertion about the Tate module. Prime-to-$p$
+subgroups do not change that lattice.
+
+Write $B_0=A/H$. Every element $a\in\mathcal O_E$ preserves all
+$T_pB_0$. To see that it is an actual endomorphism, choose an integer
+$N>0$ for which $Na$ is an endomorphism. At every $p\mid N$,
+preservation of the Tate lattice implies that $Na$ kills
+$B_0[p^{v_p(N)}]$. Hence it kills $B_0[N]$. It factors through
+the quotient by this kernel, which is the multiplication isogeny
+$[N]:B_0\to B_0$. The resulting morphism is the rational
+endomorphism $a$. This proves
+$\mathcal O_E\subset\operatorname{End}(B_{0,\overline{\mathbf Q}})$;
+the reverse inclusion holds because every endomorphism is integral
+over $\mathbf Z$ in the field $E$. Conjugation through the rational
+isogeny identifies the Galois actions on the rational endomorphism
+algebras, so the endomorphism field has not changed.
+
+Apply Proposition~\ref{pol:squarefree} to $B_0$.
+Every step preserves the full $\mathcal O_E$-action. Indeed a
+polarization $\mu$ has Rosati involution equal to the identity on
+$E$ by Proposition~\ref{prop:rm-blocks}, so
+$\mu a=a^\vee\mu$ for $a\in\mathcal O_E$.
+Its kernel and the subgroups $\ker(\mu)[p]$ used in that proposition
+are therefore $\mathcal O_E$-stable. The endomorphisms descend to
+each quotient. Dividing a polarization by a common integer changes
+no endomorphisms. The final surface $B$ consequently has full
+$\mathcal O_E$ and a polarization $\mu$ of squarefree type $(1,D)$.
+
+It remains to exclude every prime unramified in $E$ from $D$.
+Fix such a prime $p$ and choose a basis of $\mathbf Z_p(1)$.
+The polarization gives an integral alternating form
+$\psi:T_pB\times T_pB\to\mathbf Z_p$, nondegenerate over
+$\mathbf Q_p$, such that
+\[
+ \psi(ax,y)=\psi(x,ay),\qquad
+ \psi(gx,gy)=\epsilon_p(g)\psi(x,y).
+\]
+The valuations of its two elementary divisors are $0$ and $v_p(D)$.
+
+If $p$ splits in $E$, the two integral idempotents give
+$T_pB=M_1\oplus M_2$, where each $M_i$ is a free rank-two
+$\mathbf Z_p$-module. Balance of $\psi$ makes these two summands
+orthogonal. Its restriction to each is a scalar times the standard
+alternating form on a rank-two module. An element of
+$G_{\mathbf Q}\setminus G_K$ exchanges the two lattices and
+multiplies the pairing by the unit $\epsilon_p(g)$. The valuations
+of the two scalars are equal. Since the lesser elementary-divisor
+valuation of the full pairing is zero, both valuations are zero.
+
+If $p$ is inert, let $L=E\otimes\mathbf Q_p$ and let $R$ be its
+ring of integers. The module $T_pB$ is free of rank two over $R$:
+it is finite and torsion-free over the discrete valuation ring $R$,
+and the rational rank is two. There is a unique $L$-bilinear
+alternating form $\beta$ on $W_p$ such that
+$\psi=\operatorname{Tr}_{L/\mathbf Q_p}\beta$.
+To construct it, define $\beta(x,y)$ by
+\[
+ \operatorname{Tr}_{L/\mathbf Q_p}(a\beta(x,y))=\psi(ax,y)
+                         \qquad(a\in L).
+\]
+Nondegeneracy of the trace pairing gives existence and uniqueness.
+Balance gives linearity in the second variable, and linearity in
+the first follows from the definition. Also
+$\psi(ax,x)=\psi(x,ax)=-\psi(ax,x)$, so it vanishes in
+$\mathbf Q_p$. This proves alternation of $\beta$, including at $p=2$.
+In an $R$-basis write $\beta(x,y)=c\det_R(x,y)$.
+Integrality of $\psi$ says $\operatorname{Tr}(cR)\subset\mathbf Z_p$.
+The extension is unramified, so its trace-dual lattice is $R$:
+reduction of the trace pairing is the nondegenerate trace pairing
+of finite fields. Thus $c=p^a u$ for an integer $a\geq0$ and a
+unit $u\in R^\times$. The alternating form
+$\operatorname{Tr}(u\det_R)$ is perfect on $R^2$, because the trace
+pairing is perfect and multiplication by $u$ is an automorphism.
+Both elementary-divisor valuations of $\psi$ are therefore $a$.
+Their minimum is zero, giving $a=0$. This proves $p\nmid D$ in
+both unramified cases and finishes the proposition.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-residual-parity}
+Choose $B$ and its polarization as in
+Proposition~\ref{prop:rm-maximal-polarization}. Let $p$ be an odd
+prime ramified in $E$, and let $\lambda$ be its unique prime in
+$\mathcal O_E$. The rank-two residual representation
+\[
+       \bar r_p=T_pB/\lambda T_pB
+\]
+is linear over $\mathbf F_p$ on $G_{\mathbf Q}$, is a quotient of
+$B[p]$, and has determinant
+\[
+ \det\bar r_p=
+ \begin{cases}
+       \bar\epsilon_p,&p\mid D,\\
+       \bar\epsilon_p\eta_K,&p\nmid D,
+ \end{cases}
+\]
+where $\eta_K$ is the quadratic character of $K/\mathbf Q$.
+In particular it is odd if $p\mid D$. If $K$ is imaginary and
+$p\nmid D$, it is even. In the latter case, if its restriction
+to $G_K$ is absolutely irreducible, every linear extension of
+that restriction to $G_{\mathbf Q}$ is even.
+\end{proposition}
+
+A uniformizer on which coefficient conjugation acts by a sign
+records the effect of complex conjugation on the residual
+pairing. The determinant calculation is unchanged by either
+choice of extension across the quadratic quotient.
+
+\begin{proof}
+Write $L=E_\lambda$ and $R=\mathcal O_{E_\lambda}$.
+Since $p$ is odd and ramified, one can choose a uniformizer
+$\varpi$ with $\varpi^2=pu$ for $u\in\mathbf Z_p^\times$.
+Then $R=\mathbf Z_p[\varpi]$, and the nontrivial automorphism
+$\sigma$ sends $\varpi$ to $-\varpi$. The Tate lattice $M=T_pB$
+is free of rank two over $R$. Its trace presentation, constructed
+in the preceding proof, has the form
+\[
+              \psi(x,y)=\operatorname{Tr}_{L/\mathbf Q_p}
+                                      (c\det_R(x,y)),
+              \qquad c\in L^\times.
+\]
+The trace-dual of $R$ is $(2\varpi)^{-1}R=\varpi^{-1}R$.
+This follows directly from the trace matrix
+$\operatorname{diag}(2,2pu)$ in the basis $1,\varpi$.
+Thus $n=v_\varpi(c)\geq-1$.
+
+The determinant of the trace form $(x,y)\mapsto\operatorname{Tr}(cxy)$
+on $R$ has valuation $1+n$. Indeed its determinant equals that
+of the trace form for $c=1$ times
+$\operatorname{Norm}_{L/\mathbf Q_p}(c)$; these two valuations
+are $1$ and $n$, respectively. The matrix of $\psi$ on $R^2$
+has off-diagonal blocks this trace matrix and its negative transpose,
+so its determinant has valuation $2(1+n)$. The polarization has
+type $(1,D)$ and hence this valuation also equals $2v_p(D)$.
+Consequently
+\begin{equation}\label{eq:rm-polarization-trace-exponent}
+                     n=v_p(D)-1\in\{-1,0\}.
+\end{equation}
+
+Write the semilinear action of $g\in G_{\mathbf Q}$ on this
+$R$-basis as $x\mapsto C_g\sigma_g(x)$, where $C_g\in\mathrm{GL}_2(R)$
+and $\sigma_g$ is either $1$ or $\sigma$. Compatibility with
+the Weil pairing gives, for all $z\in L$,
+\[
+ \operatorname{Tr}(c\det(C_g)\sigma_g(z))
+                    =\epsilon_p(g)\operatorname{Tr}(cz).
+\]
+Trace invariance and its nondegeneracy imply
+\[
+                    \det C_g=\epsilon_p(g)\frac{\sigma_g(c)}c.
+\]
+Modulo $\varpi$, the action of $\sigma_g$ on $R/\varpi R$
+is trivial. The quotient $M/\varpi M$ is therefore a linear
+$G_{\mathbf Q}$-representation of dimension two over $\mathbf F_p$.
+It is a quotient of $M/pM=B[p]$, because $pM=\varpi^2M$.
+Writing $c=\varpi^n v$ with $v\in R^\times$ gives
+$\sigma(v)/v\equiv1\pmod\varpi$ and
+$\sigma(\varpi)^n/\varpi^n=(-1)^n$. Reduction of the determinant
+identity is thus
+\[
+                      \det\bar r_p=\bar\epsilon_p\eta_K^n.
+\]
+Equation~\eqref{eq:rm-polarization-trace-exponent} gives the two
+cases. At complex conjugation $c_\infty$, the cyclotomic character
+is $-1$. If $K$ is imaginary, $\eta_K(c_\infty)=-1$, which
+proves the parity assertions.
+
+Finally suppose the restriction to $G_K$ is absolutely irreducible.
+Identify two of its extensions on $G_K$ over
+$\overline{\mathbf F}_p$. For any $g\in G_{\mathbf Q}$, the ratio
+of their matrices commutes with the restricted representation,
+so it is scalar by Schur's lemma. These scalars form a character
+trivial on $G_K$, hence either $1$ or $\eta_K$. Twisting a
+two-dimensional representation by either character does not change
+its determinant. Every extension has the parity already computed.
+\end{proof}
+
+For the contravariant cohomology convention, dualizing replaces
+$\bar\epsilon_p$ by $\bar\epsilon_p^{-1}$ and leaves
+$\eta_K$ unchanged. The parity is unchanged. These calculations
+identify the primes relevant to a nonprincipal polarization, but
+do not assert a modularity lifting theorem at a prime of bad reduction.

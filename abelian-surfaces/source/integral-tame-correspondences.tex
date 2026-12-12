@@ -1,0 +1,555 @@
+\subsection{Integral tame correspondences and effective diamond covers}
+\label{sec:integral-tame-correspondences}
+
+Fix a totally real field $F$, dyadic PEL lattice data for the
+restriction of scalars of a genus-two symplectic similitude group,
+and a sufficiently small prime-to-two level. The dyadic data remain
+fixed in every correspondence below. On the normal integral
+toroidal model write $D$ for the reduced boundary and
+$\mathcal L=(\det\omega)^2$, with the fixed central character
+factor if it is part of the chosen similitude convention. Here
+$\omega$ is the entire Hodge bundle; no integral decomposition
+according to the embeddings of $F$ is used. For a tame level $U$ put
+\[
+ C_U=R\Gamma(X_U^{\rm tor},\mathcal L_U\mathcal I_{D_U}).
+\]
+All scalar extensions in this subsection are derived. The coefficient
+ring $\mathcal O$ is a finite extension of $\mathbf Z_2$ large enough
+for the finitely many normalizations in use. The same construction
+applies to a fixed integral determinant weight in place of two.
+The central character is taken with the linearization for which
+the level-preserving scalar squares act trivially on the coefficient.
+
+At an auxiliary place $v\nmid2$ the group is split
+$\mathrm{GSp}_4(F_v)$. Let $q$ be its residue cardinality, $K$
+the hyperspecial subgroup, $I$ the standard Iwahori, and $W$ the
+finite Weyl group. Thus $|W|=8$, the positive root set has four
+elements, and the largest finite Weyl length is four.
+All level changes in these diagrams preserve the scalar subgroup
+at each place. At an auxiliary place the subgroups contain all
+scalar units, including at positive level where the diamond quotient
+is taken modulo the scalar torus. Conjugation preserves the scalar
+subgroup. Intersections and normal cores of the subgroups in a
+diagram therefore retain the same scalar subgroup.
+
+\begin{proposition}\label{prop:integral-tame-mackey}
+Restriction, trace and tame translation act on the complexes $C_U$
+and satisfy the integral double-coset identities. At Iwahori level
+the unnormalized element $e=\sum_{w\in W}T_w$ acts as the composite
+\[
+ C_I\xrightarrow{\operatorname{tr}}C_K
+       \xrightarrow{\operatorname{res}}C_I.
+\]
+These assertions hold on the normal models also when $F$ or the
+fixed lattice data are ramified at two.
+\end{proposition}
+
+Passing to a common normal level makes restriction and trace
+literal inclusions and sums over cosets. These identities survive
+changes of cone decomposition and reduction of the coefficient
+ring. Keeping every component above a fixed polarization class
+permits descent through the positive-unit action with the same
+integral correspondences.
+
+\begin{proof}
+The integral models and their projective cone decompositions are
+those of \cite[Theorem~6.1]{Lan17RamTor}. The level maps and the
+two legs of a prime-to-two Hecke correspondence are given by
+Propositions~7.1 and~7.3 of that work. Its Proposition~7.5,
+equations (7.6)--(7.9) and the final assertion for the two maps
+in (7.4), gives the following sheaf statements. For each leg,
+the structural sheaf and the reduced boundary ideal have zero
+higher direct images. For a normal inclusion of levels \(V\subset U\)
+the ordinary direct image from \(V\), followed by
+\(U/V\)-invariants, gives the corresponding sheaf at \(U\).
+Here is a direct verification of the direction of descent.
+Choose the common refinement equivariantly. Over an affine
+normal integral open downstairs, a group-invariant regular
+function above is integral over the base ring by coherence
+of proper direct image. Generically it is a rational function
+downstairs since the finite marking choices form one orbit
+on each geometric generic fibre, with separable residue
+fields in characteristic zero. Normality gives regularity
+below. The two functions then agree upstairs by generic
+density. Boundary vanishing on all points is equivalent on
+the two sides: every boundary point has a lift by proper
+surjectivity, and the boundary above is exactly its reduced
+inverse image by the cusp stratification. This proves the
+claim for the reduced ideal too. It includes unchanged
+levels and fan refinement by taking the quotient group
+trivial. The hypotheses are a projective admissible decomposition
+and the fixed lattice datum; smoothness of a dyadic local model
+and unramifiedness at two are not hypotheses. Common projective
+refinements compatible with the finitely many level maps are
+provided by Proposition~2.8 of the same work.
+
+The prime-to-two isogenies on the compatible semiabelian families
+induce isomorphisms on invariant differentials. Indeed, composing
+an isogeny with its quasi-inverse gives multiplication by an odd
+integer, which acts invertibly on invariant differentials. Taking
+the full determinant and the fixed central factor therefore
+identifies the pullbacks of $\mathcal L$. Projection formula
+now applies the preceding assertions to $\mathcal L\mathcal I_D$.
+This does not identify reduced boundary ideals by pullback under
+an arbitrary ramified toroidal morphism.
+
+Choose an ambient compact $J$ and a normal subgroup $V$ contained
+in the finitely many sublevels used in one coset identity. On
+$X_J^{\rm tor}$ set
+\[
+ \mathcal S_U=(\pi_{U/J})_*
+                  (\mathcal L_U\mathcal I_{D_U}),\qquad V\subset U\subset J.
+\]
+The vanishing just quoted identifies this ordinary pushforward
+with the derived pushforward. Moreover
+$\mathcal S_U=(\mathcal S_V)^{U/V}$ as ordinary sheaves: first
+apply the normal-level identity to $V/U$, then use the fact that
+ordinary direct image commutes with equalizers. On these sheaves
+restriction is inclusion and trace is the finite sum over coset
+representatives. Decomposing a coset set into its disjoint double
+cosets proves the Mackey identity as an equality of integral
+sheaf maps. The equality involves no averaging by a group order.
+
+For a chain of nested compacts, pushing to the largest one gives
+the same inclusions and coset sums as first working over the middle
+compact. Ordinary pushforward commutes with equalizers and the
+coset representatives for two successive indices multiply to
+representatives for their composite. Translation is the actual
+change of marking in the two Hecke legs and intertwines inclusion
+and coset sum by conjugating the indexing subgroups.
+Refinements of the fans give the same maps by the unchanged-level
+sheaf identity. To compose two Hecke spans, move their translations
+through the restrictions and transfers by this conjugation rule.
+At the common middle compact the remaining restriction of a transfer
+is exactly the double-coset sum proved above; its terms are the
+transfers, translations and restrictions of the composite spans.
+Only the subgroups of the middle compact need a common normal core
+in this calculation. Applying $R\Gamma$ gives the stated identities
+on the $C_U$. The decomposition $K=\coprod_{w\in W}IwI$ proves
+the asserted formula for $e$. Derived scalar change preserves
+these identities, in particular over $\mathcal O/2^m$.
+
+For the full similitude model one assembles the PEL components
+by the effective positive-unit action of
+\cite[\S\S3.3.9--3.3.15 and 3.5.2--3.5.4]{BCGP21}.
+Choose an old projectively neat principal odd level. The action
+after removal of level-preserving central squares is free.
+Here is the stabilizer calculation needed for the integral model.
+In the interior a stabilizing similitude is an actual
+automorphism of the marked object: its prime-to-two marking
+and its integral dyadic lattice datum, and those of its inverse,
+are preserved. If its multiplier is $\epsilon\in F_{>0}^\times$,
+then $f^\dagger f=\epsilon$. Positivity of the Rosati involution
+makes $f$ semisimple, with all eigenvalues over a fixed real
+embedding of absolute value $\sqrt\epsilon$. Ratios of eigenvalues
+over that embedding are algebraic units, as $f$ and $f^{-1}$
+are integral endomorphisms. All conjugates of each ratio have
+absolute value one. Such a unit is a root of unity: its powers
+have bounded integral characteristic-polynomial coefficients and
+bounded degree, so only finitely many powers occur. Projective
+neatness forces each ratio to be one. Faithfulness of a Tate
+realization then makes $f$ an $F$-scalar, and
+$\epsilon$ a level-preserving central square.
+
+Here are the extension to the boundary and the computation
+of its stabilizers. Use the rational cusp and component labels
+of \cite[\S3.5, proofs of Lemmas~3.5.2 and~3.5.3]{BCGP21}.
+On a component and its translates take a common invariant
+projective subdivision. To construct it take compatible
+polarization functions as in
+\cite[Definitions~2.5 and~2.7, Proposition~2.8]{Lan17RamTor}
+and add their translates over the finite effective action on
+the chosen pieces, clearing denominators simultaneously.
+The functions agree under the cusp face identifications, so
+their sum does too. The domains of linearity are the common
+refinement: the defects in the superadditivity
+inequality have the same sign, so their sum vanishes exactly
+when each vanishes. This also works after first refining for a
+finite diagram of level maps. Central changes of representative
+by level-preserving scalars do not change a cone, as the formula
+below shows.
+
+For a unit stabilizing a piece the tautological degenerating
+tuples on it give the translated tuples by scaling the
+polarizations and transporting the markings. Scaling by a
+totally positive unit preserves positivity, all the integral
+lattice identifications and the types of the polarization kernels. The
+identifications at the generic point agree for all lattice
+indices because the scaling commutes with the prescribed
+isogenies. Apply \cite[Theorem~6.1(6)]{Lan17RamTor} to each
+irreducible normal component of the integral model. It is
+Noetherian and has generic point in the interior. At a
+geometric point all the valuation forms in that criterion
+lie in the cone of its stratum: in the completed torus chart
+of part~(4), valuations are nonnegative on the entire dual
+monoid. Under the change of polarization and marking the
+bilinear form of the degeneration is transported by the same
+linear change as its rational cusp label. Thus every such
+valuation is in the one translated cone. This supplies the
+extension criterion, also for the inverse unit. Uniqueness
+on the dense generic interior gives the group law and
+compatibility with the level maps.
+
+Fix an adelic representative \(c\). Write \(\Gamma_1\) for
+the positive rational full similitudes in \(cUc^{-1}\),
+and \(\Gamma\) for the PEL subgroup there. Let a class
+stabilize a nonzero cone label modulo \(\Gamma\). Multiplying
+a representative by a PEL element we obtain
+\(\gamma\in\Gamma_1\) preserving the cone itself. It preserves
+its smallest supporting isotropic subspace \(W\) of the
+symplectic \(F\)-space \(V_F\) and
+acts by \(g\) on \(H=V_F/W^\perp\). Put \(\nu=\nu(\gamma)\).
+Represent the centre of the unipotent radical by maps
+\(z:H\to W\), with the symmetric pairing
+\(b_z(x,y)=\langle zx,y\rangle\). Conjugation gives
+\[
+ b_{\gamma z\gamma^{-1}}(x,y)
+             =\nu\,b_z(g^{-1}x,g^{-1}y).
+\]
+Indeed the output vector is \(\gamma z g^{-1}x\) and the
+other argument of the pairing can be written as
+\(\gamma(\gamma^{-1}y)\). This fixes the action convention
+on the cocharacter cone. A central scalar acts trivially on
+this cone.
+
+The intersection of the rational unipotent centre with
+\(cUc^{-1}\) is a full lattice: in additive coordinates it
+is bounded above and below by integer dilates of a fixed
+fractional lattice. Conjugation by \(\gamma\) preserves it.
+Thus \(\gamma\) permutes the primitive lattice generators of
+the extremal rays of the closed cone. Their sum \(B\) lies
+in its relative interior and is positive definite at every
+real embedding on \(H\). Indeed the radical of the sum is the
+intersection of the radicals of the positive semidefinite
+generators, and a common radical would lower the supporting
+cusp. In particular
+\[
+                        g^t B g=\nu B .
+\]
+At each embedding \(\nu^{-1/2}g\) is orthogonal for a
+positive definite form. So \(g\) is semisimple and the
+eigenvalues in each embedding all have the same absolute
+value. At every finite place \(\gamma\) preserves a lattice
+and its saturated intersection with \(W^\perp\), so \(g\)
+preserves the quotient lattice. Its eigenvalues are algebraic
+units. The ratio argument used in the interior now gives
+roots of unity, and these ratios occur amongst the projective
+eigenvalues of \(\gamma\) since \(H\) is a subquotient.
+Projective neatness implies \(g=aI\) for an
+\(a\in\mathcal O_F^\times\), and \(\nu=a^2\).
+
+At the old principal level the congruence to the identity
+passes to the nonzero saturated quotient lattice, so \(a\)
+is one modulo that level. At every other place the original
+compact contains the scalar units. This remains true of the
+auxiliary levels off the principal modulus and of the dyadic
+parahorics, with the same scalar subgroup after taking the
+intersections and cores in the diagram. Hence \(aI\) belongs
+to the level and \(a^{-1}\gamma\in\Gamma\). The stabilizer
+in the effective unit quotient is trivial. The argument
+depends on the rational datum, level and cone and so applies to
+the same labels in \cite[Theorem~6.1(3),(4)]{Lan17RamTor} in
+ramified characteristic. A stabilizer of a geometric point also
+stabilizes its stratum label. Level-preserving central squares act
+trivially on the normal models, since their action is trivial
+on the dense interior and the models are reduced and separated.
+
+For descent, take one representative of each orbit of components
+of the lower PEL level, as in \cite[(3.3.15), Proposition~3.3.17
+and Proposition~3.5.4]{BCGP21}. Over such a component take its
+entire inverse image at every level of the diagram. The positive
+unit group stabilizing that lower component acts on this entire
+inverse image; use its quotient by the level-preserving central
+squares of the lower level. This is a finite group by the
+finite-index unit computation in \cite[\S3.3.10]{BCGP21}.
+The scalar subgroup is unchanged at all the levels in the diagram,
+so the same central squares have already been removed upstairs.
+An element fixing an upstairs point fixes its downstairs image.
+The finite effective group thus acts freely at both levels.
+The projective quotient by this finite constant group is a
+torsor by the Stacks Project, \href{https://stacks.math.columbia.edu/tag/07S7}
+{Lemma~66.14.2}, and is finite \'etale by descent, including at
+residue characteristic two. For an equivariant map between these
+two torsors, the square over the induced map of quotients is
+Cartesian: after trivializing the target torsor, each orbit of the
+source has exactly one lift over its identity section.
+Consequently the PEL-level maps of sheaves and their identities
+descend, by flat base change and faithful flatness, to the
+assembled model. The remaining positive units reindex the chosen
+components. Changes of marking at a disjoint finite place commute
+with polarization scaling, as in \cite[\S3.6.1--\S3.6.2]{BCGP21}.
+\end{proof}
+
+\begin{proposition}\label{prop:integral-iwahori-central-factor}
+There is an integral element $f_q$ of the central Bernstein
+algebra at $I$, acting through at most eight copies of $C_K$.
+It can be chosen so that its specialization at $q=1$ is nonzero
+on any prescribed finite list of strongly regular torus orbits
+in characteristic zero. For $r$ auxiliary places the product
+factors through at most $8^r$ copies of the single old complex.
+All maps commute with the good operators away from those places.
+\end{proposition}
+
+In the Bernstein presentation, the Weyl translates of a Laurent
+polynomial separate the identity term after multiplication by
+their differences. Expanding this product writes the resulting
+central factor as a sum of translations through hyperspecial
+trace and restriction. This gives an integral operator identity
+without dividing by the specialized discriminant.
+
+\begin{proof}
+Work first over $\mathcal O[v,v^{-1}]$ and put $q=v^2$.
+Let $A=\mathcal O[v,v^{-1}][X_*(T)]$ be the Laurent algebra
+of Bernstein translations. The integral Bernstein presentation
+uses $(T_s+1)(T_s-q)=0$ and the cross relation of
+\cite[equation (1.15.2)]{HKP09}; its basis is that of Lemma~1.7.1,
+and the integral parameter version is constructed in
+\S\S7.2--7.5 of that reference. The group is split and all root
+subgroups have the same cardinality $q$, exactly the equal-parameter
+case of this presentation. Normalizing translations involves
+only powers of the unit $v$.
+
+In the skew product of the fraction field of $A$ with $W$, one
+translation convention gives
+\[
+ T_s=q[s]+\frac{q-1}{1-X^{-\alpha^\vee}}(1-[s]).
+\]
+Indeed let $H_W$ be the finite Weyl Hecke algebra and let its
+rank-one module send every simple $T_s$ to $q$. The induced module
+$H\otimes_{H_W}\mathbf1_q$ is $A$ as a left $A$-module by the
+Bernstein basis. Its cyclic vector is the constant $1$, on which
+$T_s$ acts by $q$. Applying (1.15.2) to $a\cdot1$ for $a\in A$
+gives exactly the displayed difference-reflection operator.
+Thus it comes from an action of the Hecke algebra, including all
+braid relations. The formulas extend to the fraction field.
+For a reduced expression, its highest Weyl coefficient is a
+product of nonzero rational factors. Induction on Weyl length
+therefore proves injectivity using the Bernstein basis. In this
+skew product write $e=\sum_{w\in W}E_w[w]$ and put
+\[
+ L=\prod_{\alpha\in\Phi}(1-X^{\alpha^\vee})^4.
+\]
+Each term in a reduced word contains at most four root denominators;
+conjugating one by a Weyl element still gives a root denominator.
+Consequently $LE_w\in A$ for every $w$. At $v=1$ one has
+$T_w=[w]$, so $E_1=1$ there.
+
+Choose a Laurent polynomial $b$ and expand
+\[
+ \prod_{w\ne1}(1\otimes b-w(b)\otimes1)
+                    =\sum_{j=0}^7 a_j\otimes b^j.
+\]
+Set $D_b=\prod_{w\ne1}(b-w(b))$. The coefficient of $[u]$ in
+$\sum_j a_j e b^j$ is
+$E_u\prod_{w\ne1}(u(b)-w(b))$. It is zero for $u\ne1$ and
+is $E_1D_b$ for $u=1$. Thus in the original integral Hecke algebra
+\[
+ \sum_{j=0}^7 La_j e b^j=P,\qquad P=LE_1D_b\in A.
+\]
+Membership in the original algebra and equality there follow from
+the free Bernstein basis and the injective rational representation.
+Multiply all left coefficients by $\prod_{w\ne1}w(P)$. This gives
+an eight-term factorization of
+\[
+                     f_q=\prod_{w\in W}w(P)\in A^W.
+\]
+The cross relation shows that $A^W$ commutes with every $T_s$;
+it is the center by \cite[Lemma~2.3.1 and \S7.5]{HKP09}.
+Its specialization at $v=1$ is the Weyl norm of $LD_b$.
+For a strongly regular parameter none of the root factors in
+$L$ vanishes. Laurent monomials separate the finitely many points
+of the specified free Weyl orbits. A linear combination separates
+all their pairs after avoiding finitely many proper hyperplanes
+over the infinite characteristic-zero coefficient field. Multiply
+it by a nonzero scalar to choose $b$ integral. This proves the
+nonvanishing assertion; it requires no distinctness modulo two.
+
+By Proposition~\ref{prop:integral-tame-mackey}, each of the eight
+terms applies $b^j$, takes trace to $K$, takes restriction to $I$,
+and applies its left coefficient. These are actual integral maps
+of the coherent complexes. At distinct places they commute, so
+composition gives the stated $8^r$-copy factorization. Its maps
+also commute with every correspondence at disjoint places.
+\end{proof}
+
+For a Taylor sequence $q_n\to1$ one may choose $v_n\to1$:
+once $q_n\equiv1\pmod8$, the square root congruent to one
+modulo four belongs to $\mathbf Z_2$. If the ordered parameters
+$t_n$ converge to one of the fixed regular parameters $t$, then
+$f_{q_n}(t_n)\to f_1(t)\ne0$. For all large $n$ its valuation
+therefore equals the fixed valuation of $f_1(t)$. This supplies
+a bounded cost of inverting this operator on that specified
+branch. Selecting an actual Taylor sequence with this limit is
+a separate arithmetic input. Also, if $2^a H^i(C_K)=0$, the
+image of $f_q$ on $H^i(C_I)$ is killed by $2^a$. For the
+derived reduction modulo $2^m$ the exact sequence
+\[
+0\longrightarrow H^i(C_K)/2^m\longrightarrow
+ H^i(C_K\otimes^L\mathcal O/2^m)\longrightarrow
+ H^{i+1}(C_K)[2^m]\longrightarrow0
+\]
+shows that bounds $2^a$ in both adjacent old degrees give the
+bound $2^{2a}$, independently of $m$ and of the auxiliary level.
+
+\begin{proposition}\label{prop:effective-diamond-augmentation}
+At each auxiliary place take a finite two-power quotient of the
+diagonal Iwahori reduction modulo its scalar torus, and let
+$\Delta$ be the product of these quotients. Let $I^+$ be its
+kernel. On the full similitude model with the projectively neat
+old level above, the map $X_{I^+}^{\rm tor}\to X_I^{\rm tor}$
+for the same rational fans is a finite \'etale $\Delta$-torsor.
+The complex $C_{I^+}$ is perfect over $\mathcal O[\Delta]$ and
+trace induces
+\[
+       \mathcal O\otimes^L_{\mathcal O[\Delta]}C_{I^+}
+                          \simeq C_I.
+\]
+The identification is compatible with derived coefficient change
+and with passage to intermediate quotients of the indicated
+effective diamond group.
+\end{proposition}
+
+The effective torus characters describe the diamond cover on the
+interior. Extending the graded markings of the degenerating
+semiabelian object over each normal boundary chart identifies
+this cover there as a finite \'etale torsor. Its regular
+representation gives the integral augmentation on cusp cohomology
+with the original boundary ideal.
+
+\begin{proof}
+In diagonal coordinates $t=(x,y;\nu)$ the effective torus map is
+\[
+                         t\longmapsto(x/y,y^2/\nu).
+\]
+It is surjective: for an assigned pair take $y=1$ and solve for
+$x$ and $\nu$. Its kernel consists exactly of scalar similitudes.
+Thus both displayed directions occur on the full similitude
+model. A separately fixed component or the symplectic subgroup
+would require its own image computation.
+
+First work on the marked PEL pieces. Use the same rational cones
+and their induced fans upstairs. The projective map at these levels
+is finite. On the interior there are finitely many prime-to-two
+level markings. On a boundary stratum, the lifted rational cusp
+labels form a finite set, since the level index is finite.
+On the lower-dimensional abelian base the added markings are
+choices on its finite \'etale $v$-torsion, for $v\nmid2$.
+The torus and extension lattices in a fixed cusp chart come from
+intersection of the conjugated level with the rational parabolic
+unipotent radical and its center. Those intersections agree for
+$I^+$ and $I$: any such unipotent element in $I$ reduces to an
+upper triangular unipotent matrix, so its diagonal reduction is
+trivial. In particular no positive-dimensional fibres arise on
+the extension torsors. More generally, on a torus embedding for
+the identical rational cone and commensurable lattices the map
+is finite: a positive multiple of each exponent in the larger
+dual-cone monoid belongs to the smaller one, and the monoids are
+finitely generated. These are the stratum maps and torus-embedding
+maps in \cite[Theorem~6.1(3),(4), equations~(7.10)--(7.14)]{Lan17RamTor},
+with the dyadic lattice index set fixed throughout. Thus the map
+is quasi-finite on every stratum and is finite by properness.
+
+The boundary test for \'etaleness is the graded-marking argument of
+\cite[Proposition~7.8.10(1),(2)]{BCGP21}. Its local argument can
+be checked on the ramified model as follows. In a normal Mumford
+chart from \cite[Theorem~6.1(4),(6)]{Lan17RamTor} let $S$ be the
+spectrum of the completed base ring and $U$ its open interior.
+One may work on connected pieces and pass to completed strict local
+rings at geometric boundary points. The rings are excellent and
+normal, and the finite covers in question commute with this flat
+base change. The Mumford description on $U$ is a quotient of a
+semiabelian scheme $B$ of constant toric rank by an
+$\mathcal O_F$-lattice $\Lambda$. At an auxiliary place choose
+a uniformizer to identify $v^{-1}\mathcal O_{F_v}/\mathcal O_{F_v}$
+with its residue field $k(v)$. The torsion in the Mumford family gives
+an exact sequence of finite \'etale sheaves of $k(v)$-spaces
+\[
+             0\longrightarrow B[v]|_U\longrightarrow A[v]
+               \longrightarrow(\Lambda\otimes_{\mathcal O_F} k(v))|_U
+               \longrightarrow0 .
+\]
+Indeed a $v$-torsion class lifts to a division point of a lattice
+element, and changing its lift changes that element modulo
+$v\Lambda$ in the local lattice. The kernel is $B[v]$.
+Since the residue characteristic of $v$ is
+invertible on $S$, the prime-to-two torsion of the fixed-rank
+semiabelian scheme is finite \'etale, and the lattice is \'etale
+locally constant on $S$. Thus the representations on both ends
+extend to $\pi_1(S)$.
+
+The map $\pi_1(U)\to\pi_1(S)$ is surjective: every connected
+finite \'etale cover of normal connected $S$ is integral and
+remains connected over the dense open $U$. Its kernel acts
+unipotently on $A[v]$ by the exact sequence. Every one-dimensional
+graded piece of the Iwahori flag is stable and its eigenvalue
+under every such element is therefore one. Each graded piece
+descends uniquely to a finite \'etale $k(v)$-line on $S$.
+The perfect pairings of the opposite grades with values in the
+similitude line extend as well, since all these finite local
+systems factor through the same quotient. The torsor of compatible
+graded trivializations, including a trivialization of the similitude
+line in the full torus, is consequently finite \'etale. Taking its
+quotient by the kernel of the prescribed torus map gives the
+finite \'etale $\Delta$-torsor for this level. This description
+also works for the product over the auxiliary places. On $U$ it
+is exactly the original positive-level marking cover, whose fibres
+are the possible diagonal markings modulo that kernel.
+
+Both this cover of $S$ and the finite pullback of the positive
+normal model are normal: completion and strict henselization
+preserve normality here by excellence. They agree over the dense
+interior, and both are finite with no component supported on the
+boundary. They therefore equal its normalization in that common
+finite generic algebra. The finite morphism is thus a
+$\Delta$-torsor after faithfully flat completion at every point,
+and hence on the marked PEL pieces. The finite positive-unit
+action transports markings by the same polarization scaling at
+both levels, commuting with the effective diamond translations;
+the central scalar units belong to $I^+$. The Cartesian
+componentwise descent in Proposition~\ref{prop:integral-tame-mackey}
+therefore gives the asserted torsor on the full similitude model.
+Its \'etaleness identifies the pulled-back reduced boundary ideal
+with the reduced boundary ideal upstairs.
+
+For the perfectness and augmentation, the integral calculation
+underlying \cite[proof of Proposition~7.8.11]{BCGP21} applies
+to the cusp sheaf as follows. Choose a finite affine cover of
+$X_I^{\rm tor}$. Its finite
+intersections are affine because the model is separated, and
+their inverse images are affine because the torsor is finite.
+The corresponding bounded C\v{e}ch complex computes $C_{I^+}$.
+Each term is flat over $\mathcal O[\Delta]$. To check this,
+trivialize the torsor by a faithfully flat affine \'etale map
+over that intersection. Its sections then become a regular
+$\mathcal O[\Delta]$-module tensored with the downstairs
+cusp sections. These latter sections are $\mathcal O$-flat:
+the normal model is flat over the dyadic discrete valuation
+ring and its boundary ideal is a subsheaf of its structure
+sheaf. Tensoring with the invertible Hodge factor preserves
+flatness. Vanishing of Tor against arbitrary
+$\mathcal O[\Delta]$-modules can be checked after the indicated
+faithfully flat base change, which proves the assertion before
+trivialization. The bounded flat complex has finite cohomology
+over $\mathcal O$ by properness, hence finite cohomology over
+the Noetherian ring $\mathcal O[\Delta]$. A bounded complex
+with finite cohomology and finite Tor-amplitude over a
+Noetherian ring is perfect; this follows by choosing successive
+finite free covers of its finitely generated cohomology and
+truncating once the Tor-amplitude is exhausted.
+
+On the trivial torsor, coinvariants of its regular module
+are identified by trace with the downstairs cusp sections:
+each basis element maps to the same section. This is an
+isomorphism, without division by $|\Delta|$. Descent identifies
+the same maps on every intersection of the cover. Termwise
+coinvariants therefore identify the C\v{e}ch complexes, and
+flatness makes them derived coinvariants. This proves the
+displayed augmentation. The trace maps and the torsor
+descriptions commute with coefficient change and intermediate
+finite quotients, proving the stated compatibilities.
+\end{proof}
+
+These propositions give integral old-level factorizations and the
+actual diamond augmentation before patching. They do not furnish
+a Galois law on torsion coherent cohomology or an automorphic
+eigenclass for a prescribed characteristic-zero surface.

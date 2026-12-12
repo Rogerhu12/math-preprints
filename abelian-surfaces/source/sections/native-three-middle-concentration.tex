@@ -1,0 +1,143 @@
+\begin{theorem}[Integral middle-degree concentration for the given residual image]
+\label{thm:native-three-middle-concentration}
+Let $F$ be totally real of degree greater than one. Let $L$ be its
+normal closure over $\mathbb Q$, and suppose $L/F$ has soluble
+Galois group. Let
+$\bar r:G_F\to\operatorname{GSp}_4(\mathbb F_3)$ be continuous
+and unramified outside a finite set, with image containing
+$\operatorname{Sp}_4(\mathbb F_3)$. Suppose its normalized good
+spin polynomials and its multiplier specify the residual
+Hecke character. Outside any prescribed finite set there is a
+rational auxiliary prime $r$ splitting completely in $L$ such
+that on all sufficiently small finite levels hyperspecial at $r$
+the map from compactly supported to ordinary cohomology induces
+an isomorphism on this primary, concentrated in degree
+$3[F:\mathbb Q]$. The assertion holds over the residual field.
+Over a finite coefficient DVR at three the resulting integral
+middle-degree group is free and commutes with every coefficient
+reduction.
+\end{theorem}
+
+The simple projective symplectic residual group yields an element
+of order five in every conjugate factor after solvable
+restriction. A rational prime realizing this joint class is split
+in the ground field and has generic Satake parameter at all the
+relevant places. Middle-degree concentration and the separate
+boundary vanishing then compare compact and usual cohomology.
+
+\begin{proof}
+Write $S=\operatorname{Sp}_4(\mathbb F_3)$ and $S_0=S/\{\pm1\}$.
+The group $S$ is perfect by the root subgroup argument in
+Proposition~\ref{prop:finite-borel-serre-three}. Recall the
+simplicity of $S_0$ in this case. Its action on the forty lines
+of $\mathbb F_3^4$ is faithful, since a matrix fixing every
+line is scalar. For a fixed line, its stabilizer is transitive
+on the twelve other orthogonal lines and on the twenty-seven
+nonorthogonal lines: extend the corresponding isotropic pairs
+or symplectic pairs to symplectic bases. A block containing the
+line is a union of stabilizer orbits. Its size divides forty, so
+the only possible sizes are one and forty. The action is primitive.
+The subgroup of symplectic transvections with the fixed line as
+direction is abelian and normal in its stabilizer. Its conjugates
+generate $S_0$: the long-root elements are transvections, and
+for perpendicular directions $u,v$ the product of transvections
+with vectors $u+v,u,v$ and parameters $t,-t,-t$ gives the
+off-diagonal short-root transformation in a symplectic basis.
+All root groups so obtained generate by symplectic row reduction.
+A nontrivial normal subgroup of $S_0$ is transitive by primitivity
+and faithfulness. Modulo it, the line stabilizer therefore maps
+onto the quotient and the normal abelian subgroup just described
+has all its conjugates equal. The quotient is abelian, and is
+trivial by perfectness. This proves simplicity.
+
+Restriction to $G_L$ still has image containing $S$. Indeed a
+soluble quotient of a subgroup of $\operatorname{GSp}_4(\mathbb F_3)$
+containing $S$ kills the perfect normal subgroup $S$. Take the
+representations of $G_L$ obtained from $\bar r$ by every embedding
+of $F$ in $L$, choosing extensions of the embeddings in
+$G_{\mathbb Q}$. On $[G_L,G_L]$ every one has full image $S$:
+the commutator contains $S$ and the multiplier kills it.
+Their joint projective image is a subdirect product of copies
+of $S_0$. Such an image is a product of diagonal copies on
+disjoint blocks, with automorphisms allowed in the projections.
+For induction on the number of factors, the kernel of projection
+to all but the last factor is normal in the last simple group.
+If the kernel is the whole factor it is independent. If the kernel
+is trivial, the last factor is a quotient of the product of the
+preceding blocks. The images of the block factors are commuting
+normal subgroups, so just one maps onto the nonabelian simple
+target, by an isomorphism. Choose an element of order five on
+each block. Its lifts in $S$ have order five or ten. Squaring
+an element of $[G_L,G_L]$ yielding this tuple gives an element
+whose image in every linear factor has order five.
+
+Apply Chebotarev over $\mathbb Q$ to the normal compositum of
+$L$, the residual fields of all conjugates and $\mathbb Q(\mu_3)$.
+One obtains $r$ outside the excluded places, split completely in
+$L$, with $r\equiv1\pmod3$ and all residual Frobenius
+polynomials at $w\mid r$ equal to $\Phi_5$. For each split local
+factor all the coroot values of its dual toral parameter are
+nontrivial fifth roots. Indeed the spin eigenvalues are the four
+different nonidentity fifth roots, giving the projective torus
+coordinates of a regular element; equivalently, in dual type
+$B_2$ the standard two coordinates may be taken to be
+$\zeta,\zeta^2$. The short and long root values have exponents
+$\pm1,\pm2,\pm1\pm2$, all nonzero modulo five. At $r$ the
+residual cyclotomic character is unramified with Frobenius one.
+An unramified root character with nonidentity Frobenius has
+zero Weil cohomology here: the only possible contributions
+come from the invariants or coinvariants on degrees zero and
+one of tame three-inertia, on which the Frobenius twist by
+$r^{\pm1}$ is trivial. This checks genericity in
+\cite[Definition~1.1]{HamannLeeV6} simultaneously for every
+coroot orbit. The similitude directions add no roots.
+
+Apply \cite[Corollary~5.12(1)]{HamannLeeV6} to the full
+Hilbert--Siegel datum. The local degrees $[F_w:\mathbb Q_r]$
+all equal one, the coefficient prime is three, and $r$ may be
+chosen odd. The numerical condition on twice the product of
+the local degrees is therefore satisfied. With
+$n=3[F:\mathbb Q]$ this gives vanishing of ordinary cohomology
+below $n$ and compactly supported cohomology above $n$ on the
+local generic primary. It remains true on the specified global
+primary. Proposition~\ref{prop:finite-borel-serre-three}, whose
+separating prime may depend on the rest of the finite level, kills
+the boundary on the global primary. Its exact triangle identifies
+the two cohomologies and gives concentration in degree $n$.
+For the finite cellular complex over the DVR, lift the residual
+primary projector by the finite-power procedure of
+Proposition~\ref{prop:effective-integral-compact-tower}. On its
+summand the universal coefficient exact sequences and Nakayama give vanishing in
+every other degree; the degree $n-1$ residual calculation gives
+zero uniformizer torsion in degree $n$. Finite torsion-free
+modules over a DVR are free. The same exact sequences now prove
+the assertion for every coefficient reduction.
+\end{proof}
+
+\begin{corollary}[The compact module at three]
+\label{cor:native-three-compact-projectivity}
+In the situation of
+Theorem~\ref{thm:native-three-middle-concentration}, keep
+the level at $r$ hyperspecial. For every other fixed Taylor
+level satisfying the effective deck assumptions of
+Proposition~\ref{prop:effective-integral-compact-tower}, its
+integral completed compact dual at the residual primary is
+finite projective over the actual derived three-adic compact
+group algebra, after the specified central character base
+change. Its deep regular algebraic captures separate the
+operators on this module.
+\end{corollary}
+\begin{proof}
+Apply the proposition to the residual concentration just proved,
+and apply Lemma~\ref{lem:deep-regular-capture-separates} to
+the resulting finite projective module. In the cellular model
+the capture with target lattice $V$ is computed by the complex
+of equivariant homomorphisms from the cellular chains to $V$.
+Indeed modulo any power of the uniformizer the action on $V$
+factors through a finite compact group quotient. The usual
+lifted-cell description then gives exactly the cochains with
+that finite local system. Passing to the inverse limit is exact
+on these finite free cellular terms. In particular the claimed
+separation uses the original integral module at this auxiliary
+level. It also allows this module to have rank zero.
+\end{proof}

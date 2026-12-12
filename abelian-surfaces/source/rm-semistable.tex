@@ -1,0 +1,97 @@
+\subsection{Real multiplication at a potentially toric prime}
+
+\begin{lemma}\label{lem:rm-toric-inertia}
+Suppose $A$ has potentially toric reduction at the odd prime $p$.
+At every place $v\mid p$ of $K$, the covariant summand $U=r^\vee$
+has a one-dimensional quotient of finite order $\beta_v$.
+On $I_v$ its two constituents have ratio $\epsilon_p$ up to
+inversion. The cohomological summand $r$ is ordinary of weight
+zero in the sense of \cite[\S1.6, (1.1)]{DT26}. If $p$ is
+unramified in $K$, $p\ge5$, and $s=\bar U$ is absolutely
+irreducible over $K$, it remains absolutely irreducible over
+$K(\zeta_p)$.
+\end{lemma}
+
+\begin{proof}
+Over a finite Galois local extension $H/K_v$ the uniformization in
+Lemma~\ref{lem:rm-definite-local-type} exhibits $U$ as an extension
+of $1$ by $\epsilon_p$, with nonzero monodromy. The cyclotomic
+line is unique, since the quotient has trivial character and
+$\epsilon_p|_{G_H}$ has infinite image. It is therefore stable
+under $G_{K_v}$. The character $\beta_v$ of the quotient is
+trivial over $H$, so it has finite order, and the character of
+the subspace is $\epsilon_p\beta_v^{-1}$ by the determinant.
+Dualizing gives the ordinary filtration: on an open subgroup
+of inertia the two successive characters are $1,\epsilon_p^{-1}$,
+in this order.
+
+The Weil--Deligne functor on potentially semistable
+representations is exact. Both graded characters have zero
+monodromy, so the nonzero monodromy of $U$ maps the quotient
+isomorphically onto the subspace as representations of inertia
+in its Weil--Deligne module. The Weil--Deligne representation
+of $\epsilon_p$ is unramified and those of finite characters
+are the original Weil characters. Hence
+$\beta_v|_{I_v}=\beta_v^{-1}|_{I_v}$.
+This proves the asserted inertial ratio, also after reduction
+modulo the coefficient uniformizer.
+
+Assume $p$ is unramified in $K$. If an irreducible $s$ became
+reducible over $K(\zeta_p)$, the two-line argument in
+Lemma~\ref{lem:rm-good-cyclotomic} would put its image in the
+normalizer of a diagonal torus with order prime to $p$.
+The associated quadratic permutation character is ramified at $v$,
+since the unramified $K_v/\mathbf Q_p$ is disjoint from the
+totally ramified cyclotomic extension. Thus wild inertia is
+trivial and a generator of the tame inertia image is antidiagonal,
+of projective order two. On the other hand its eigenvalue ratio
+has order $p-1$: the ratio just computed is $\bar\epsilon_p$
+up to inversion, which is surjective on $I_v$. For $p\ge5$
+this is a contradiction.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-real-toric}
+Let $K$ be real quadratic, $p\ge5$ unramified in $K$, and suppose
+$A$ has potentially toric reduction at $p$. Any one of the following
+conditions gives a single parallel-weight-two eigenform over $K$
+realizing the specified summand at every coefficient prime:
+\begin{enumerate}
+\item the residual summand is reducible over $\overline{\mathbf F}_p$;
+\item $p\in\{5,7\}$ and the residual summand admits an
+$\mathbf F_p$-model;
+\item the residual summand extends linearly to $G_{\mathbf Q}$,
+in particular if $p$ ramifies in $E$.
+\end{enumerate}
+All assertions of Corollary~\ref{cor:rm-real-good} therefore hold
+with semistable reduction at $p$ in place of good reduction.
+For imaginary $K$, an odd $p\ge5$ dividing the second elementary
+divisor $D$ of Proposition~\ref{prop:rm-maximal-polarization}
+also gives modularity for semistable $A$ as soon as its
+residual summand is absolutely irreducible over $K$.
+\end{corollary}
+
+\begin{proof}
+In the reducible case Lemma~\ref{lem:rm-toric-inertia} gives the
+ordinary filtration on the characteristic-zero representation,
+so \cite[Corollary~1.2.2]{DT26} applies over the abelian totally
+real field $K$ in which $p$ is unramified. If $s$ is absolutely
+irreducible, the same lemma gives cyclotomic irreducibility. In the
+second case apply \cite[Theorems~2.5 and 2.3]{AKT21}, as in
+Corollary~\ref{cor:rm-real-good}. In the third case apply
+Proposition~\ref{prop:rm-ramified-coefficients}.
+
+For the semistable assertion, inertia at $p$ acts unipotently on
+$T_\ell A\otimes\mathbf Q_\ell$ for $\ell\ne p$. Its conjugation
+action on the endomorphism space of this vector space is also
+unipotent. The induced action on the faithful subalgebra
+$E\otimes\mathbf Q_\ell$ has finite image and hence is trivial
+in characteristic zero. It follows that $p$ is unramified in $K$.
+Semistability gives either good or toric reduction by the
+dimension calculation in Lemma~\ref{lem:rm-definite-local-type}.
+The good case is Corollary~\ref{cor:rm-real-good}, and all three
+of its alternatives in the toric case follow from those proved
+above. For imaginary $K$ the cyclotomic irreducibility follows
+from Lemma~\ref{lem:rm-good-cyclotomic} or
+Lemma~\ref{lem:rm-toric-inertia} according to the reduction.
+Corollary~\ref{cor:rm-prescribed-polarization} now applies.
+\end{proof}

@@ -1,0 +1,1175 @@
+\section{The image of the scalar-two arithmetic map}
+\label{sec:donor-arithmetic-occupation}
+Let $E/\mathbb Q_2$ be finite, $F$ the prepared totally real field,
+$d=[F:\mathbb Q]$, $s$ the number of old framed places including the
+$d$ real places, $r$ the number above two and $q$ the number of moving
+slots. All completed local rings at the donor have residue field $E$,
+after a finite extension. Fix the cyclotomic multiplier. Use based
+covariant matrices for arithmetic comparisons and their duals for the
+cohomological Hodge convention. The image considered here is that of
+the actual scalar-two positive Hecke space, including the case of a
+double first Frobenius root.
+
+Use the prepared donor with absolutely irreducible characteristic-zero
+representation, its genuine nonzero parahoric readings, and the
+$2q$-diamond and one-weight Hasse module of
+Section~\ref{sec:actual-hasse-complex}. The high-weight comparison is
+at the same levels and retains the unpowered minuscule reading at
+every dyadic place, the four spin coefficients at every good prime,
+and the principal-series inertia readings at the positive slots.
+Use the whole moving matrices of
+Propositions~\ref{prop:moving-finite-jets} and
+\ref{prop:bounded-marked-matrices}. The following hypotheses
+specify the comparison.
+Write $V$ for the dual of the fixed-multiplier arithmetic
+system on the positive branch through the donor. Its pairing
+has multiplier $\epsilon^{-1}$, with $\epsilon$ cyclotomic.
+The conventional spin family for the period calculation is
+$W=V\otimes\epsilon^{-j}$ at scalar weight $k=2+j$,
+with the weight character interpolated on the chosen disc
+as below. The twist acts twice in the pairing, giving
+multiplier $\epsilon^{-2j-1}$. Require continuity on the
+old local groups and, on the determining regular slices,
+semistability of $W$ with filtration numbers
+$0,j,j+1,2j+1$ at every label simultaneously at all dyadic
+places. The normalized unpowered first readings $S_v$ are
+nonzero analytic functions through the donor and are roots
+of the Frobenius returns on $W$ on these slices.
+For $Q_v$ the residue cardinality the corresponding root
+on $V$ is $Q_v^{-j}S_v$, since the return on the cyclotomic
+twist is $Q_v^{-1}$. Only $S_v$ is required to interpolate.
+At the donor $j=0$ the two conventions agree.
+In the relative equations, with all
+old matrices fixed, require a nonzero minor of size $n-2q$
+in the $n$ relative variables at the donor. The marked
+inertias are in the commuting norm-one charts specified below.
+The arithmetic chart uses just the rows selected by the minor.
+The arithmetic mark can have arbitrary residual centralizer.
+The arguments concern the marked rational symplectic representation and do not require a
+principal polarization.
+
+\begin{theorem}\label{thm:actual-donor-occupation}
+Assume the preceding data on the same levels, with the old
+conditions specified here.
+At the old odd places take the unrestricted fixed-multiplier
+framed germs at the pure donor and at the real places
+its conjugation orbits. At the dyadic places take one of the
+following prepared bands with specified first reading and
+primitive periods: a simple crystalline or semistable
+extreme, a transverse semisimple crystalline double eigenplane,
+or the smaller split toric extension chart with trivial lower
+plane. In the doubled case use the same type of band at the
+dyadic places. A transverse double eigenplane means that
+it meets each positive Hodge plane trivially. In the split
+toric case the torus is split with rational periods over the
+prepared local field. At a simple extreme require a simple
+return root with saturated period of label zero everywhere.
+The unmodified scalar-two Hecke source with its
+$s$ symplectic frames, independent $u$, final old conditions
+and indicated first readings has a finite dominant map of germs
+to the selected arithmetic chart at the donor. The chart has
+dimension $10s-d+2q+1$, or $10s-d-r+2q+1$ in the split toric
+case. Its analytic image contains a polydisc; above a doubled
+crystalline value an analytic sheet of the monic cluster cover
+is occupied on a ball arbitrarily close to the donor. The
+projection from the enlarged projective-line incidence need
+not be finite over the unmodified source at the donor.
+In these double cases the proof uses a simultaneous tuple of
+lines attained in the closure of the regular graph. No claim
+is made for a prescribed tuple of lines in the donor fibre.
+\end{theorem}
+
+The following subsections prove
+Theorem~\ref{thm:actual-donor-occupation}.
+After computing the odd local factors, the finite map
+is constructed on the original module before
+adjoining the lines. The projective incidence then measures
+the dimensions lost when two possible lines meet. The final
+step replaces the injection of completed local rings by a
+finite map onto an analytic neighbourhood.
+
+\subsection{The unrestricted factors away from two}
+
+\begin{lemma}\label{dao:odd-smooth}
+Let $K$ be a finite extension of $\mathbf Q_p$ for $p$ odd,
+with residue cardinality $Q$. Let $\rho_0$ be a continuous
+four-dimensional symplectic similitude representation of $G_K$
+over the two-adic field $E$, with unramified multiplier.
+Suppose its Weil--Deligne representation is pure of some
+weight $w$. At this point the unrestricted framed germ with
+the given multiplier is smooth of dimension ten.
+\end{lemma}
+
+The finite part of inertia can be fixed by a change of basis.
+The two remaining variables are a Frobenius lift and a
+monodromy matrix in the centralizer of that finite part.
+Purity gives the surjectivity needed to solve their relation.
+
+\begin{proof}
+Write $I$ for inertia and fix an arithmetic Frobenius lift $b$.
+Use compatible $2$-power roots of a uniformizer and compatible
+primitive $2$-power roots of unity to write the tame character
+as $t:I\to\mathbf Z_2$. Thus $t(bib^{-1})=Qt(i)$.
+Indeed inertia fixes the roots of unity by simple-root lifting,
+and $b$ raises them to the power $Q$. The ratios describing the
+character are unchanged on replacing any root of the uniformizer
+by a root of unity times that root. The character is onto,
+since each polynomial $X^{2^n}-\pi_K$ is Eisenstein over
+every finite unramified extension of $K$.
+
+Choose a stable lattice, obtained by spanning the compact orbit
+of a basis over the integers of $E$. Take a finite Galois
+extension $L/K$ such that $\rho_0(G_L)$ is trivial modulo four
+on this lattice. For any framed lift $\rho$ to a local Artin
+$E$-algebra $R$ with residue $E$, the image of $I_L$ is pro-two.
+This is true on the lattice by successive congruences, and the
+kernel on reduction to $E$ is filtered by compact subgroups of
+additive $E$-vector spaces using powers of the maximal ideal.
+Each such subgroup lies in a finite $\mathbf Z_2$-lattice.
+In particular the argument applies to the original representation.
+
+Here every pro-two image of $I_L$ factors through $t|_{I_L}$.
+To see this first use the character $t_L$ for a uniformizer of
+$L$. Each finite two-group quotient of $I_L$ is cyclic.
+Indeed it factors through the inertia of a finite Galois
+extension of $L$, by taking an open normal subgroup of $G_L$
+whose intersection with $I_L$ lies in the given kernel.
+For a uniformizer $\pi$ upstairs, the character
+$\sigma\mapsto\overline{\sigma(\pi)/\pi}$ of that finite inertia
+has cyclic image in the residue field. To see that the kernel is a $p$-group,
+use the successive coefficients of $\pi^a$ in $\sigma(\pi)/\pi-1$
+for $a\ge1$ as additive maps on the groups where all preceding
+coefficients vanish. The maps have the next groups as kernels,
+by multiplying the two ratios in a composition. The filtration
+ends at the identity since inertia fixes the multiplicative
+lifts of the residue field and an element fixing $\pi$ then
+fixes every convergent digit expansion. Thus any two-group
+quotient factors through the cyclic image. Taking the joint
+image with $t_L$ modulo a power of two at least the order of
+the given quotient now proves the factorization. Indeed a
+cyclic two-group in this product surjecting onto the larger
+cyclic factor has precisely its order. Finally
+$t|_{I_L}=e(L/K)t_L$ using the same roots of unity, since the
+unit relating the two uniformizers after taking the indicated
+power has all its $2$-power roots over unramified extensions.
+
+Let $T$ be the image of a generator of $t(I_L)$, with
+$t$-coordinate $a$. Write $F=\rho(b)$. Normality of $I_L$
+gives $FTF^{-1}=T^Q$. The eigenvalues after reduction to $E$
+are permuted by raising to $Q$ and hence are roots of unity.
+They are one modulo four in the ring of algebraic integers at
+two, so are one by the inverse logarithm and exponential on
+that disc. The fourth power of $T-1$ is therefore zero modulo
+the maximal ideal, so $T-1$ is nilpotent over $R$. Put $N=a^{-1}\log T$.
+Then $\rho(i)=\exp(t(i)N)$ on $I_L$ by continuity,
+$\operatorname{Ad}(F)N=QN$, and $N$ commutes with $\rho(I)$
+since $t$ is invariant under conjugation by inertia. The
+multiplier is trivial on inertia, so $N$ is infinitesimally
+symplectic by differentiation of the polynomial identity for
+the pairing on $\exp(zN)$, valid for every $z\in a\mathbf Z_2$.
+Consequently
+\[
+ U(i)=\rho(i)\exp(-t(i)N)
+\]
+is a symplectic representation of the finite group $J=I/I_L$.
+The matrix $F$ carries $U(i)$ to $U(bib^{-1})$ by conjugation.
+
+Conversely these relations recover a continuous lift. A lift
+of the original nilpotent matrix is nilpotent because the
+coefficient ideal is nilpotent. Thus the exponential for inertia
+is polynomial. Powers of $F$ extend continuously to
+$\widehat{\mathbf Z}$. Indeed in the stable lattice basis the
+entries of $F,F^{-1}$ are integral modulo the nilpotent ideal.
+Adjoin to $\mathcal O_E$ their finitely many nilpotent parts
+inside $R$. The resulting ring is a finite $\mathcal O_E$-module,
+since products of sufficiently many such parts are zero.
+Its invertible matrices form a profinite group, by reduction
+modulo all powers of two. The same extension of powers of $b$
+in $G_K$ splits the unramified quotient, and the conjugation
+relations extend by continuity. This proves the converse.
+It also identifies the characteristic-zero completion of the
+integral framed problem with these Artin lifts. For an entire
+compact image the nilpotent entries lie in a single finite
+lattice, and adjoining its basis gives the same finite-ring
+argument. One can use any fixed lattice order by taking
+coordinates in that order before adjoining the nilpotent
+parts. After inverting two the order spans the full matrix
+algebra.
+
+Write $U_0,F_0,N_0$ for the original data and
+$\mathfrak z=\mathfrak{sp}_4(E)^J$ for the fixed Lie algebra
+under $U_0$, of dimension $c$. Every lift of $U_0$ is conjugate
+to it by a symplectic matrix reducing to one. Indeed
+\[
+ H=|J|^{-1}\sum_{i\in J} U(i)U_0(i)^{-1}
+\]
+intertwines the actions and reduces to one. With star denoting
+the symplectic adjoint, $H^*H$ centralizes $U_0$ and
+$H(H^*H)^{-1/2}$ is a symplectic intertwiner by the finite
+binomial expansion. The centralizer near one has coordinates
+$\mathfrak z$ by logarithm and exponential on nilpotent ideals.
+Choosing a complement of $\mathfrak z$ in $\mathfrak{sp}_4(E)$
+gives $10-c$ coordinates for the conjugation orbit. Multiplication
+of the exponentials of the complement and of $\mathfrak z$
+has differential their direct sum, hence is uniquely invertible
+by successive linear correction in each ideal power.
+Keep these orbit coordinates for the frame.
+
+With $U=U_0$ the matrix $FF_0^{-1}$ lies in the symplectic
+centralizer of $U_0$ and $N$ varies in $\mathfrak z$.
+Every such choice satisfies the finite inertia relations.
+The equation $\operatorname{Ad}(F)N-QN=0$ in $\mathfrak z$
+has differential
+\[
+ (X,Y)\longmapsto Q[X,N_0]+(\operatorname{Ad}(F_0)-Q)Y .
+\]
+The trace pairing is nondegenerate on $\mathfrak z$. Indeed the
+two eigenspaces of star are orthogonal for the perfect matrix
+trace form, and averaging over $J$ on the negative eigenspace
+is a self-adjoint projection. An annihilator $Z$ of the displayed
+differential therefore commutes with $N_0$ and satisfies
+$F_0^{-1}ZF_0=QZ$. It preserves the monodromy filtration centered
+at zero. In fact the step $j$ is the sum of
+$\ker N_0^{a+1}\cap\operatorname{im}N_0^b$ for $a,b\ge0$ with
+$a-b\le j$, as is seen on each Jordan string.
+In the Weil--Deligne construction take $t$ zero on $b$, so
+the geometric Frobenius matrix is $F_0^{-1}$. The generalized eigenvectors
+of weight $w+j$ lie in that step by purity. Their images under
+$Z$ would have weight $w+j+2$, absent from the step, so vanish.
+These generalized eigenspaces span the representation.
+Thus the differential is surjective. Solving for $c$ variables
+by the invertible minor leaves a smooth germ of dimension
+$(10-c)+2c-c=10$.
+\end{proof}
+
+\subsection{The finite map before adjoining period lines}
+
+The algebra of commuting operators on the free positive module is
+finite over the small positive polydisc: it is a submodule of its
+finite matrix algebra over a Noetherian ring. It is torsion-free;
+its reduction is also torsion-free because a nonzero base element
+times an operator can be nilpotent only when the operator is
+nilpotent. Thus every minimal prime of the reduction contracts to
+zero. Choose an irreducible component through the actual donor.
+It dominates the base and has dimension $2q+1$. The unmodified
+scalar-two slice is finite over the $2q$ effective diamonds.
+Every point on this slice occurs on the specialised module by
+faithful finite support over the acting algebra and Nakayama.
+This does not require commutation of an operator-image construction
+with a nonflat specialization.
+
+At slot $i$ write $D_{i,1},D_{i,2}$ for the actual spin-pair
+diamonds, and $T_i$ for the matrix of the changing inertia generator.
+On the reduced family one has
+\begin{equation}\label{eq:occupation-monic}
+ \det(Z-T_i)=\prod_{j=1}^2 (Z-D_{i,j})(Z-D_{i,j}^{-1}).
+\end{equation}
+At a regular finite principal-series terminal its four spin inertia
+characters evaluate on that generator as the two effective
+characters and their inverses. The fixed multiplier is trivial
+on this inertia. Take the elementary symmetric coefficients,
+which make sense also at collisions. On a finite terminal pool
+choose by Chebotarev one good Frobenius matching every coefficient
+on the moving word to the stipulated precision. In the comparison
+insert each difference times arbitrary commuting words in the
+supertrace. General-type terminals have the stated valuations.
+Multiply by the characteristic-zero trace-Gram determinant to
+kill the remaining terminals, whose span is a proper block
+subalgebra. Corollary~\ref{cor:fourier-positive-reduced} kills
+these discrepancies on every determining high slice, since
+$m_n-v_2|\Delta_n|\to\infty$. The Gram determinant is nonzero
+at the donor. The high slices are determining on the reduced
+horizontal branch: under a finite dominant representative the
+image of any proper closed subset has smaller dimension; such
+an image cannot contain all parallel slices tending to zero,
+by the one-variable identity theorem. Thus the identities hold
+on the full germ and, by reduction, on the scalar slice. The
+coefficient tests identify their characteristic polynomials with
+those of the actual reconstructed matrices. Each effective
+diamond is integral over the image of the whole matrix entries.
+
+Adjoin $s$ symplectic frames, using $P_1$ and
+$P_jP_1^{-1}$ for $j>1$ as coordinates, and one independent
+parameter $u$ on both sides. The based arithmetic data are
+$P_1\rho(g)P_1^{-1}$ on every changing word, the literal
+relative frames and $u$. They define a homomorphism from the
+unrestricted arithmetic presentation: each finite integral
+jet comes from prevailing genuine based representations of the
+finite-level quotients, so kills each prevailing limiting
+relator. Compatibility on all such jets and completeness give
+the formal arrow; specialize to the characteristic-zero donor
+completion only afterwards. No dyadic component need hold on
+the individual moving level representations.
+
+The completed map $R\to B$ to this scalar-two Hecke germ with
+frames and $u$ is finite. In its reduced closed fibre each
+diamond is algebraic over the residue field; in a local reduced
+$E$-algebra with residue $E$ an algebraic element equals its
+residue, by factoring its polynomial there and inverting the
+complementary factor. Thus the diamonds are fixed and finiteness
+over them fixes the underlying Hasse coordinates. All relative
+frames and $u$ are also fixed. The remaining frame centralizes
+the sixteen donor words; the nonzero trace-Gram determinant
+says they span $M_4(E)$. A matrix commuting with its matrix
+units over a commutative algebra is scalar. Its symplectic
+scalar satisfies $z^2=1$ and $z+1$ is a unit at the identity.
+Thus the reduced closed fibre is a point. The full Noetherian
+closed fibre is Artinian. Lifting a finite spanning set modulo
+$\mathfrak m_R B$ and expanding successively produces coefficients
+converging in $R$ and remainders tending to zero in $B$, since
+$\mathfrak m_B^N\subseteq\mathfrak m_RB$. This proves finiteness,
+which also applies to compatible unmodified closed old cuts.
+
+\subsection{The relative arithmetic coordinates}
+
+Take the actual selected relative equations of the enlarged
+arithmetic graph: relators, comparisons with unrestricted old
+matrices, and the stabilized norm-one graphs. At a slot put
+$\Phi=1+2^tP$, $\nu(\Phi)=1+2^{2t}c_0$ and
+$R_0=c_0-PP^*$, so $P+P^*=2^tR_0$.
+Here and below the relative rank condition concerns the actual
+matrix of the chosen equations. There are two useful choices
+of coordinates for a marked inertia matrix. In the first choice
+assume that $1,P,R_0,R_0P$ are independent on a cyclic vector
+after reduction. For example, if $t>0$ and the reduction of
+$P$ is cyclic, then $R_0\equiv c_0+P^2$ modulo two, so this
+follows by a triangular change of basis. Lifting the cyclic vector
+gives a basis over the complete ring, by the unit determinant.
+An endomorphism commuting with $P$ is determined by its value
+on the vector, and the four indicated polynomials realize all
+values. Here $R_0$ is self-adjoint and obeys the reciprocal-pair
+quadratic equation, since
+$\Phi+\Phi^*=2+2^{2t}R_0$.
+For $T=1+2(A+BP)$ with $A,B$ in that quadratic algebra,
+$TT^*=1$ reads
+\[
+ A+2^{t-1}R_0B+A^2+2^tR_0AB+(c_0-R_0)B^2=0 .
+\]
+This is multiplication using the two identities above. Its
+$A$ derivative at the unramified center is one, leaving the
+two coefficients of $B$.
+
+Here is a second choice which does not require residual
+cyclicity. Work in the characteristic-zero completion with
+residue field $E$ at a regular semisimple spin matrix with four
+distinct eigenvalues. Write $m=\nu(\Phi)$, $V=\Phi+\Phi^*$.
+The reciprocal characteristic polynomial is
+\[
+ X^4-aX^3+cX^2-maX+m^2 .
+\]
+Indeed the adjoint is conjugate to the transpose and equals
+$m\Phi^{-1}$, and the determinant is $m^2$ by the action on
+the square of the symplectic form. Dividing the polynomial
+identity by $\Phi^2$ gives $V^2-aV+c-2m=0$, and
+$\Phi^2=V\Phi-m$. Over a splitting field the four eigenvalues
+are $x,m/x,y,m/y$. The two values of $V$ are distinct since
+a value determines its reciprocal pair by a monic quadratic.
+No pair is a singleton, as a simple eigenspace cannot pair
+nondegenerately with itself. The four polynomials
+$1,\Phi,V,\Phi V$ therefore interpolate arbitrarily on the
+four lines, first separating the pairs and then the two lines
+in each pair. A sum of four nonzero eigenvectors is cyclic.
+The determinant testing cyclicity is a nonzero polynomial,
+so it is nonzero at some vector over the infinite field $E$.
+Lifting this vector proves that the four polynomials are a
+basis of the centralizer over the entire completion, including
+nilpotents.
+
+The skew part has basis
+$D_1=\Phi-\Phi^*$ and $D_2=\Phi^2-(\Phi^*)^2=D_1V$.
+In fact, writing a centralizer element as $U+W\Phi$ with
+$U,W$ linear in $V$, the skew equation is $2U+WV=0$.
+For $Y=b_1D_1+b_2D_2$ set
+\[
+ T=(1+Y)(1-Y)^{-1},\qquad Y=(T-1)(T+1)^{-1}.
+\]
+The denominators are invertible at the respective centers, the
+formulas are inverse, and taking adjoints identifies $Y^*=-Y$
+with $TT^*=1$. Thus these are formal coordinates on exactly
+the commuting norm-one graph. The differential of $(T-1)/2$
+has columns $D_1,D_2$. In particular this calculation supplies
+no assertion that the columns are primitive over an integral
+lattice. Their trace Gram determinant at the center is
+\[
+ 4(x-m/x)^2(y-m/y)^2
+          \big((x+m/x)-(y+m/y)\big)^2 ,
+\]
+by summing the four diagonal products. It is nonzero. In forming
+the graph one can clear fixed denominators in the two columns,
+keeping the same factors in the derivative test. The series
+$T=1+2\sum_{i\ge1}Y^i$ reduces by the two monic identities
+to the four basis terms, so the parametrization uses the
+original matrix in all word and trace equations.
+
+Actual tame inertia commutes with $\Phi$ on every stabilized
+jet: before stabilization $\Phi T\Phi^{-1}=T^{Q_n}$, $Q_n$
+tends to one to arbitrarily high precision, and the jet image
+of this residually trivial marked inertia has finite two-power
+exponent.
+
+A sufficient finite relative-minor input, stated on the actual
+chosen Taylor set, is as follows. Let $X_j$ be the kernel modulo
+$2^j$ of the once-divided matrix of these relative derivatives
+including the two marked columns per slot. If it has $n$ columns,
+the finite arithmetic test, for an integer $c\ge0$, is
+\[
+ |\operatorname{im}(X_j\to X_1)|=|O'/2|^{2q}
+                 \qquad(j=c+1,c+2)
+\]
+over the tested coefficient DVR $O'$. Write $v(2)=1$ and
+let $s_i$ be the valuations of the elementary divisors,
+counting a zero diagonal entry or an unused column with
+valuation infinity. A single entry imposes
+$v(x_i)\ge\max(0,j-s_i)$ on a lift of a kernel coordinate.
+Its image modulo two has length
+$e'\max(0,1-\max(0,j-s_i))$ over $O'$, since the values
+of nonzero elements below one are spaced by $1/e'$ for
+the absolute ramification index $e'$. Dividing by the
+length $e'$ of $O'/2$ and adding gives the logarithm
+of the left side to base $|O'/2|$ as
+$\sum_i\min(1,\max(0,s_i-j+1))$. The two equalities
+force no $s_i$ strictly between $c$ and $c+2$, with exactly
+$2q$ at least $c+2$. In fact each summand is nonincreasing
+between the two tests and its decrease is strictly positive
+precisely for $c<s_i<c+2$. All the remaining $n-2q$ entries
+have $s_i\le c$, so they supply a nonzero minor of size $n-2q$
+over the fraction field. Invertible row and column operations
+preserve the ideal generated by minors of this size, by
+expanding the minors of a product in both directions.
+
+Alternatively establish the rank bound directly over $E$.
+Replacing a basis of the source lattice by a basis of a
+finite-index sublattice multiplies the derivative matrix on
+the right by a square matrix with nonzero determinant. Its
+inverse over $E$ recovers the original columns. Likewise
+passing to a finite-index lattice of relations does not
+change the row span over $E$. This proves invariance of the
+rank test even for nonprimitive columns. It gives no such
+invariance for the two integral cardinalities: replacing
+the one-entry matrix $(1)$ by $(2^{c+2})$ changes both
+images from zero to all of $O'/2$.
+
+Use the selected $n-2q$ actual linear
+combinations attaining the resulting nonzero minor at the donor.
+It is relative to the unrestricted old matrices. After base
+change to any complete old quotient with period lines it is
+still a unit in characteristic zero. Successive lifting through
+powers of the maximal ideal then solves those variables uniquely,
+leaving precisely $2q$ relative coordinates and $u$ over that
+old ring. Further global relations have not yet been imposed.
+
+\subsection{The projective Herr maps and the scalar-two middle}
+
+At a dyadic place put $K=F_v$, $g=[K:\mathbb Q_2]$,
+$Q=|k_K|$, and $\lambda=\epsilon^{-1}$ in the cohomological
+convention. At a simple extreme the donor unramified period of
+unpowered reading $S$ has one-dimensional map space and is
+primitive at every labelled embedding. At a crystalline double
+root the semisimple $S$-eigenplane is transverse to every
+positive Hodge filtration. Each of its lines therefore gives
+a saturated unramified rank-one sub-$B$-pair: the filtered
+line is strict with induced label zero. In the split toric
+case its period plane is a trivial Galois plane. The dimension
+of the map space is at most the dimension of the eigenspace on
+one residue factor by full faithfulness of the filtered-module
+equivalence, \cite[published Theorem~1.18]{Nakamura09}. Thus
+the central dimensions in the double cases are exactly two.
+
+On the horizontal positive branch form the relative Herr
+complex twisted by the inverse of this genuine unramified
+reading, retaining the conventional weight twist. By
+\cite[Theorems~4.4.3 and~4.4.5(1)]{ASMKPX14} it has
+a perfect model in $[0,2]$ with derived base change. Cancel
+a unit minor of its first differential at the center, leaving
+one or two initial columns, and adjoin its projective kernel
+$d^0v=0$. Over each finite Artin ring this parametrizes the
+true map lines up to a unit. Here is the bound giving a unique first line on the high
+slices. Write $K_0$ for the maximal unramified subfield of $K$.
+Put $f_v=[K_0:\mathbf Q_2]$ for the residue degree
+of $K$ and $g_v=[K:\mathbf Q_2]$. Shrink the positive
+neighbourhood so that the finitely many prescribed roots
+stay invertible and $v_2(S_v)/f_v\le C$ for a common $C\ge0$.
+At a regular point order the slopes of $\varphi^{f_v}$,
+dividing their valuations by $f_v$, as $s_1\le\cdots\le s_4$,
+with algebraic multiplicities. Then
+\[
+                       s_1\ge0,\qquad s_1+s_2\ge j .
+\]
+Indeed the bottom one and two dimensions can be chosen
+Frobenius-stable after extending coefficients. Take complete
+lower slope spaces and, in a tie, an invariant subspace
+in the last generalized slope space on one residue factor,
+transporting it to the other factors. Monodromy lowers the
+slope by one, so it preserves these subobjects. Their induced
+filtration numbers are drawn from those of the whole space
+at each label. The smallest possible sums are $0$ and $j$.
+Apply weak admissibility of the filtered semistable module
+of the given representation by
+\cite[Proposition~4.2 and the corollary to Theorem~4.3(i)]{afCF}
+over the finite extension $K/\mathbf Q_2$. With coefficient action the
+Hodge sum is averaged over the $g_v$ labels: after forgetting
+coefficients, the dimensions at each label contribute the
+same factor $[E:\mathbf Q_2]/g_v$, and the Newton sum is
+multiplied by $[E:\mathbf Q_2]$.
+
+Choose
+\[
+                    j>\max_{v\mid2}\{2C,g_v C\}.
+\]
+The indicated root must be the unique lowest root and simple,
+since two slopes at most $C$ contradict the second inequality.
+Its line is killed by monodromy. A positive induced jump
+at even one label would contribute at least $j/g_v>C$,
+again impossible. Consequently the filtered line is strict
+with all induced labels zero. It gives a saturated map of the
+specified unramified $B$-pair, unique up to a scalar by
+\cite[Theorems~1.18(2) and~1.36, Remark~1.19]{Nakamura09}:
+both objects are semistable and the line must map into
+this one-dimensional return eigenspace. On the de Rham
+lattice strictness gives a direct summand in an adapted
+filtered basis. The bound holds simultaneously at all places
+on the same determining slices.
+Take the closure
+of the graph of the unique simultaneous first lines on the
+rank-one locus in the product of these projective spaces
+over the irreducible branch. It dominates the branch, has
+dimension $2q+1$, and meets the fibre above the donor by
+properness. Take such a point after a finite field extension.
+
+Every line at this point is saturated and primitive by the
+description at the center. On each Artin thickening the
+inclusion splits on the underlying period components: lift a
+module retraction and invert its composite, which is one modulo
+the nilpotent ideal. The orthogonal middle $M=L^\perp/L$
+commutes with coefficients. On a neighborhood its differential
+lattice is a subquotient bundle because the first-line
+reduction modulo $t$ has a unit minor at each label. The
+high slices remain determining on the graph, including near
+this point: complete the nonconstant weight difference to
+a system of parameters on the dominating germ and use the
+finite analytic mapping argument below. A proper subgerm
+cannot contain all preimages of the approaching parallel
+slices in the polydisc of parameters.
+
+For the next calculation return from $W$ to $V$ by twisting
+by $\epsilon^j$ at weight $2+j$. This is a single analytic
+family on the weight disc. Indeed on a small weight disc through zero
+write $j=h z$ with $h$ divisible by four. For
+$b=\epsilon(\sigma)\in\mathbf Z_2^\times$ the expression
+$\exp(z\log(b^h))$ converges uniformly for $|z|\le1$,
+since $b^h\in1+8\mathbf Z_2$. The scalar-two value is one.
+On the regular slices the four exponents become
+$j,0,-1,-j-1$. The extreme pair has been removed in the
+symplectic middle, so its two exponents are $0,-1$,
+independently of $j$.
+
+For the differential lattice use
+\cite[Corollary~2.2.11 and Definition~2.2.13]{ASMBellovin15}
+on a small affinoid of the graph with the continuous, free
+rank-four local family. Restrict the period map and the
+pairing to a common annulus and evaluate at a cyclotomic
+level $K_n$ with $n$ sufficiently large. The two-jet modules
+are obtained by reduction modulo $t^2$, which commutes with
+the split subquotient just described. The uniform level
+assertion for invariant differential periods in a free
+affinoid family is \cite[Lemma~6.2 and Remark~6.3]{Liu15FiniteSlope}.
+Only the two jets require a common level here. A de Rham
+basis at an individual regular point may be taken after a
+further cyclotomic extension.
+On the two jets modulo $t^2$
+choose a generator $\gamma$ of a small open cyclotomic
+subgroup fixing $K_n$. Write $G$ for its matrix and require
+$\|G-1\|<1/2$ and
+$v_2(\epsilon(\gamma)-1)>1$; continuity on the finite
+affinoid module gives one choice. Write $a=\epsilon(\gamma)$.
+On a high de Rham fibre a sufficiently high $2$-power of
+$\gamma$, after further cyclotomic extension, acts
+semisimply on these jets with eigenvalues the corresponding
+powers of $a^{-1},1,a$; use the filtered de Rham basis and
+$\gamma(t)=a t$. Hence the original invertible matrix is
+semisimple there. Any additional eigenvalue factor is a
+$2$-power root of unity; the norm bound excludes every
+nontrivial one since $v_2(\zeta-1)\le1$. Consequently
+\[
+                (G-a^{-1})(G-1)(G-a)=0
+\]
+on the reduced graph by density. The identity and the
+projectors onto its distinct roots persist on every Artin
+quotient.
+Modulo $t$ the characteristic polynomial is
+$(X-1)(X-a^{-1})$ by the same density argument, so both
+eigenspaces have rank one on the Artin quotients. Projectors
+on the two jets lift their generators. To extend a lift of
+exponent $i'$ through degree $b\ge2$, subtract the error in
+the eigenvector equation on $t^b/t^{b+1}$ after dividing its
+two components by $a^{b+i}-a^{i'}$, $i\in\{-1,0\}$. These
+are nonzero constants since $b+i\ge1>i'$. Successive corrections
+give a $t$-adic eigenbasis, since each correction preserves
+the basis modulo $t$. Multiply the vector of exponent $-1$
+by $t$ and invert $t$. Both vectors are now fixed by the
+closed group generated by $\gamma$. For the remaining finite cyclotomic
+extension, semilinear descent applies even with Artin
+coefficients: if $b_i,b_i^*$ are trace-dual field bases,
+the sums $\sum_\sigma \sigma(b_i^* w)$ are invariant and
+recover $w$ on multiplying by $b_i$ and summing over $i$,
+since $\sum_i b_i\sigma(b_i^*)$ is one for the identity and
+zero otherwise. The same identity gives the inverse to
+scalar extension. This supplies two de Rham periods over
+the original field at the scalar-two weight, with filtered
+degrees zero and one, on every finite Artin jet. A
+component of the scalar-two graph at this point has dimension
+at least $2q$ by the principal ideal theorem.
+
+\subsection{Simple first reading}
+
+For a simple first reading the graph is the unmodified germ.
+In the scalar-two middle take its de Rham weight-zero line and
+its inverse image in $L^\perp$. On its reduction modulo $t$
+the two graded weight-zero actions are trivial in de Rham
+bases on a fixed open subgroup. The logarithm of a generator
+is a single map from the middle weight-zero line to $L$.
+Its equivariance under the remaining semilinear action
+follows from the abelian cyclotomic group; it descends to
+one Hom line over $K$ with base coefficients. Locally it
+supplies at most $g$ scalar equations, vanishing at the
+de Rham donor. On their common zero lift the two invariant
+vectors recursively; the corrections in degree $j>0$ have
+denominator $a^j-1$. Their span is isotropic, since it
+contains $L$ and its image in the symplectic middle is
+a line. Its quotient is its Tate-twisted dual. On its two
+lifts the errors in the plane can be removed in every degree
+$j\ge0$ by division by $a^j-a^{-1}$. Thus the full
+representation on the cut is de Rham on all coefficient
+jets, with labels $0,0,1,1$ in the original convention.
+Summing $g$ over the dyadic places gives a component through
+the donor of dimension at least $2q-d$.
+
+Work on an affinoid of this cut in the scalar-two family.
+The original local representation is free of rank four.
+The preceding period construction applies to every finite
+Artin point on this neighbourhood, with the same interval
+$[0,1]$ of filtration numbers. Thus
+\cite[Theorems~5.3.3 and~5.3.6]{ASMBellovin15} give a common
+finite Galois extension for semistability, formation of the
+periods under coefficient change and the inertia-type test.
+Finite inertia acts trivially near the donor since its
+finite-order projectors have locally constant ranks and
+have the trivial ranks there. Thus the family is semistable.
+At a crystalline donor no two return values have quotient
+$Q$, by purity, so the invertible Sylvester operator
+$B\mapsto B\Phi-Q\Phi B$ forces $N=0$ nearby. For the
+nonsplit toric simple cases the prepared return blocks are
+lower toric, upper toric and a possible good middle block.
+Only upper-to-lower block eigenvalues can have quotient
+$Q$. The same invertibility forces all other monodromy
+blocks to vanish while the central nondegenerate surviving
+block remains invertible. This is exactly the prepared old
+semistable type, with no further equations. The simple
+unpowered reading is the unique analytic continuation of
+its root.
+
+The fixed-multiplier framed old crystalline dimension is
+$10+3g$: Frobenius on each of $f$ residue factors has ten
+parameters, each labelled Hodge Lagrangian has three,
+$10f$ symplectic basis changes are removed and the actual
+Galois frame restored, cancelling the filtered
+stabilizer. These filtered data lift smoothly. Strict
+Artin lifts are weakly admissible by induction on the coefficient
+filtration. Indeed the graded pieces are copies of the given
+object, the two total degrees add, and for any stable
+subspace its intersection with the first term and its
+projection to the last term give additive Newton degrees.
+The projected filtration can only have smaller Hodge degree
+than the induced filtration of the image. This gives the
+required inequality on the subspace. By
+\cite[Proposition~4.2 and Theorem~4.3]{afCF} the underlying
+object therefore comes from a semistable representation,
+with its coefficient action and pairing by full faithfulness.
+Exactness on the coefficient filtration gives a free module
+by lifting a basis and comparing each successive quotient. On the stated semistable types the
+square-zero monodromy has isotropic image and a nondegenerate
+symmetric map from the dual isotropic quotient to its image.
+Its symplectic orbit is smooth by lifting adapted bases and
+using the surjective differential $X\mapsto XM+MX^{\rm t}$
+at an invertible symmetric form. With centralizer dimension
+$c_N$, specifying the operator costs $10-c_N$ per residue
+factor and its successive Frobenius identifications cost
+$c_N$ each, also around the closed cycle. This gives the
+same smooth framed dimension. The old odd and real terms
+contribute ten and six respectively, as explained below.
+The old ball therefore has dimension $10s-d$. The finite
+map from its relative chart of dimension $10s-d+2q+1$ to
+the completed source ring is injective: after adding the
+frames and $u$ the source has at least this dimension, and
+a nonzero ideal in the regular target domain lowers its
+dimension. This proves formal occupation in the simple case.
+
+\subsection{The crystalline double incidence}
+
+At each chosen donor line complete the unrestricted old framed
+local ring with unramified parameter and projective Herr map.
+Call the ring $R_v$ and let $J_v$ be the intersection of the
+kernels of its Artin tests with de Rham middle as underlying
+$E$-object. A complete family satisfying the condition on all
+jets kills $J_v$. Every tangent of $R_v/J_v$ also has de Rham
+middle. Indeed in each $R_v/\mathfrak m^j$ the images of the
+finite intersections of test kernels attain a minimum by
+finite-dimensionality and directedness. These minima project
+onto each other by merging two lists attaining the minima at
+successive stages. Their limit is $J_v$ since all kernels are
+closed. Thus some finite intersection $I$ is contained in
+$J_v+\mathfrak m^2$. The algebra $R_v/I$ embeds in the
+product of the finite test algebras. Its free middle embeds
+as a saturated $E$-subobject in the sum of their middles:
+on each period component this is the coefficient-vector-space
+inclusion in bases, with free cokernel. A saturated subobject
+and quotient of a de Rham object are de Rham: the dimension
+inequality for invariants on both pieces must be equality.
+This proves the assertion also on each tangent quotient.
+At the crystalline center these Artin middles are crystalline.
+By \cite[published Theorem~1.18]{Nakamura09} they are potentially
+semistable. On their coefficient filtration inertia is trivial
+on the graded pieces, hence the finite inertia action is trivial.
+No two central return eigenvalues have quotient $Q$, by purity,
+so the monodromy equation forces $N=0$. Exactness on the
+coefficient layers gives local freeness of the period and
+filtered modules over the test algebra: lift a central basis
+and compare the induced bases on every layer.
+
+Let $\mathfrak p$ be the sub-$B$-pair of $\mathfrak{sp}(V)$
+preserving the first line, $\mathfrak u$ its radical and
+$\mathfrak l=\mathbf1\oplus\mathfrak{sl}(M)$ its Levi quotient.
+In a symplectic frame the two grades of the radical are
+$\operatorname{Hom}(M,L)$ and $L^2\lambda^{-1}$ of ranks
+two and one, since consecutive off-diagonal blocks are paired
+transposes. Their crystalline return roots have complex
+absolute value one. The duals twisted by $\epsilon$ have
+absolute value $Q^{-1}$ and no invariant. By local duality
+and the Euler formula \cite[Theorem~4.4.5(2),(3)]{ASMKPX14},
+or \cite[published Theorem~2.8]{Nakamura09},
+\[
+ h^2(\mathfrak u)=0,\qquad h^1(\mathfrak u)-h^0(\mathfrak u)=3g.
+\]
+The unframed tangent with specified line injects into
+$H^1(\mathfrak p)$: trivialize its two period components in
+symplectic bases adapted to the line. First-order variations
+of the actions give the two Galois cocycles, and the variation
+of their comparison gives their degree-zero comparison cochain
+over $B_{\rm dR}$. Compatibility gives precisely the total
+cocycle equation. Coboundaries identify the deformations
+preserving the line and by full faithfulness also identify the
+Galois representations; the parameter is fixed by the line
+character and its generators differ only by units. Returning
+the Galois frame costs $10-h^0(\mathfrak p)$ parameters.
+On the Levi the unramified character contributes one parameter
+and one scalar stabilizer. For the middle with fixed determinant
+there are $3f$ Frobenius coordinates, $g$ Hodge filtrations
+and $3f$ basis changes with stabilizer
+$h^0(\mathfrak{sl}(M))$. The allowed Levi tangent
+$T_{\mathfrak l}$ thus satisfies
+$\dim T_{\mathfrak l}-h^0(\mathfrak l)\le g$.
+The exact sequence for the three Lie objects bounds the inverse
+image of this tangent space in first cohomology by
+\[
+ h^0(\mathfrak p)+h^1(\mathfrak u)-h^0(\mathfrak u)
+                  +\dim T_{\mathfrak l}-h^0(\mathfrak l).
+\]
+Hence the framed incidence satisfies
+\begin{equation}\label{eq:occupation-tangent}
+                     \operatorname{edim} R_v/J_v\le 10+4g .
+\end{equation}
+
+Above the full crystalline old germ, adjoining the return-stable
+line specializing to the donor line gives a quotient of this
+incidence. On Artin rings a genuine filtered period line disjoint
+from the positive filtration gives precisely the unramified
+map with its return parameter; a map in a crystalline full
+object gives this filtered line, and the middle is crystalline.
+The strict filtration condition is open at the chosen line.
+This crystalline incidence is smooth of the same dimension as
+the unmodified old chart. Retaining residue bases, the last
+Frobenius varies freely with fixed multiplier. A line adds
+three coordinates and its stability imposes three independent
+equations since $X\mapsto Xv\bmod Ev$ on $\mathfrak{sp}_4$
+is surjective: the corresponding symmetric form takes arbitrary
+values with one nonzero first argument fixed. Auxiliary basis
+changes and restoring the frame modify both counts equally.
+The forgetting Jacobian is generically nonzero in the actual
+completed incidence. In a symplectic eigenbasis through the
+given vector (choose its dual in the reciprocal eigenspace or
+in the same plane for a self-reciprocal root), multiply the
+return on the two symplectic pairs by $1+t,(1+t)^{-1}$ and
+$(1+t)^2,(1+t)^{-2}$. This retains the line and transversality
+and makes all four eigenvalues distinct at the generic point
+of this formal path. The line-variable derivative is then
+invertible on the quotient by the line. It follows that the
+map from the unrefined complete power-series ring to the
+incidence is injective. Otherwise the chain rule and the
+nonzero Jacobian determinant force all partial derivatives
+of any kernel series into the kernel, contradicting the
+derivative picking its lowest nonzero term.
+
+\subsection{The split toric double incidence}
+
+The split toric hypothesis gives a uniformization by
+a split two-dimensional torus modulo a full period lattice.
+For the uniformization and period computation use
+\cite[Proposition~3.6(ii) and Theorem~3.12]{GregoryLiedtke19},
+with the numbering of the cited preprint. The field $K$ has
+characteristic zero, its integers are Henselian and its
+residue field is finite. The identity component of the
+special fibre is a split torus. Any extension needed to
+realize the uniformization and the periods is included in
+the preparation, before choosing the donor germ.
+On $2^m$-torsion the lifts of period generators are tuples
+of $2^m$-th roots of their coordinates. The ratios of their
+Galois conjugates to these roots are the Kummer cocycles.
+Passing to the Tate module and dualizing gives
+\[
+                 0\to U\to V\to U^\vee(-1)\to0
+\]
+with $U=E^2$ trivial and Lagrangian. Indeed its pairing would
+take invariant values in $E(-1)$, hence vanishes. Use the
+polarization to identify the quotient with the paired dual.
+In a symplectic frame the upper unipotent block before
+the diagonal action $1,\epsilon^{-1}$ is then
+$Y\in Z^1(K,\operatorname{Sym}^2 U(1))$. Its valuation
+matrix $N_0$ is invertible: the valuation vectors of the
+periods span a lattice of rank two, and duality and the
+chosen bases act by negative transpose and invertible
+basis changes. The cited theorem computes monodromy on
+the Tate module by precisely the period valuation matrix
+with $v_2(2)=1$. Duality gives the same negative transpose
+as for the cocycles.
+
+Here are the two linear tests on the extension entries
+needed below. The Kummer map identifies $H^1(K,E(1))$
+with the pro-two completion of $K^\times$ tensored with
+$E$ over $\mathbf Z_2$. Indeed the sequence for
+$2^m$-th powers gives the finite assertion by
+\cite[Theorem~II.1.22]{MilneCFTRM20} on finite Galois
+extensions, since each continuous cocycle in the discrete
+algebraic closure uses a finite extension. The groups $H^1(K,\mu_{2^m})$ are
+finite: a uniformizer gives a cyclic
+quotient, the residue units are finite, and on $1+4\mathcal O_K$
+the logarithm identifies this open subgroup with
+$4\mathcal O_K$ by the convergent inverse exponential.
+Thus the space of cocycle representatives at finite level
+is finite too, since coboundaries come from a finite
+module. Compatible classes admit compatible representatives
+by taking the inverse limit of these finite nonempty sets,
+and compatible coboundaries admit compatible primitives
+by the same argument. Continuous cochains with coefficients
+in $\mathbf Q_2(1)$ have bounded image by compactness, so
+inverting two and extending scalars gives the identification.
+Its dimension is $g+1$.
+
+For a period $x\in K^\times$ of positive valuation the
+one-dimensional case of the same monodromy formula applies
+to $\mathbf G_m/x^{\mathbf Z}$. Its extension entry is the
+Kummer class of $x$ and its monodromy entry is $v_2(x)$.
+Every unit is a quotient of two such periods, by using
+$\pi u$ and $\pi$ for a uniformizer $\pi$. Addition of
+extensions is pullback along the diagonal of the quotient
+and pushout by addition in the subspace. By \cite[Proposition~4.2]{afCF} these subquotients of sums
+of semistable representations remain semistable and the
+period functor is exact. On the
+two graded periods they induce the same maps, and the
+monodromy entry between them adds. In particular the
+monodromy test on all the extension classes is valuation,
+up to the single nonzero scalar determined by bases and
+the choice of uniformizer. Here the classes of elements
+of $K^\times$ span after tensoring, by the valuation and
+the open logarithm lattice just described.
+
+For the cup-product test take the unramified additive
+character $\ell$ taking arithmetic Frobenius to one.
+Its cup product with a Kummer class kills the units and
+does not kill the class of a uniformizer. The following
+cochain verification also works at two. Put $m=2^h$,
+let $r(g)\in\{0,\ldots,m-1\}$ represent $\ell(g)$ modulo
+$m$, and write $\beta^m=x$, $\kappa(g)=g\beta/\beta$.
+In multiplicative notation the coboundary of
+$g\mapsto\beta^{r(g)}$ is
+\[
+       \kappa(g)^{r(h')}\,
+       x^{\lfloor(r(g)+r(h'))/m\rfloor}
+            \qquad\text{at }(g,h').
+\]
+The coboundary of $g\mapsto\kappa(g)^{r(g)}$ is the
+inverse product of the two cup cocycles in opposite orders.
+Thus in $H^2(K,\overline K^\times)$ the image of
+$(\ell\bmod m)$ cupped with $\kappa$ equals the class of
+the displayed carry power of $x$. The map from
+$H^2(K,\mu_m)$ is injective by the same power sequence
+and Theorem~II.1.22 cited above.
+
+The carry cocycle is a coboundary exactly for norms from
+the unramified extension $K^{(m)}/K$ of degree $m$. In fact
+a trivializing cochain restricts to a cocycle on $G_{K^{(m)}}$,
+so after a coboundary change it is one there by the same
+theorem. Substitution of a kernel element in either
+argument now shows it is constant on the cosets, with
+values in $K^{(m)\times}$. If its value on Frobenius is $y$,
+the cochain equation on consecutive powers forces its
+value on the $i$th power for $0\le i<m$ to be
+$\prod_{a=0}^{i-1}\mathrm{Frob}^a(y)$. The last equation
+is $N_{K^{(m)}/K}y=x$, and these products conversely give
+a trivialization for any such $y$. Units are norms by
+\cite[Proposition~III.1.2]{MilneCFTRM20} for this unramified
+extension, and the valuations of norms are exactly
+$m\mathbf Z$ in uniformizer units. Thus the uniformizer
+cup has order $m$ at every level. For units the vanishing
+passes to $\mathbf Z_2(1)$ by compatible primitives:
+each nonempty set of trivializing one-cochains is finite
+because the group of one-cocycles is finite. The cup for
+a uniformizer cannot be killed by any fixed power of two,
+and remains nonzero after inverting two by boundedness
+of cochains. This proves the asserted proportionality
+to valuation over $E$, also for any other nonzero choice
+of unramified generator.
+
+The donor period lines are all inside $U$, hence primitive,
+and maps of the étale deformations of the nearby unramified
+line are actual representation maps on Artin coefficients.
+Impose a de Rham middle as above. Its Artin tests are semistable
+because finite inertia is trivial on the central semistable
+grades. The two distinct middle return spaces have values
+$\mu,Q/\mu$ with $\mu\equiv1$. Only the upper-to-lower
+entry $n$ of $N$ can survive, with $(\mu^2-1)n=0$.
+The lower return line is $N$-stable and transverse to each
+positive filtration at the center; the same is true on every
+Artin thickening. Both it and its strict quotient are admissible
+as iterated strict extensions, giving a unique actual unramified
+Galois line. Its inverse image lifts the first line to a
+uniquely marked stable Lagrangian $U'$ in $V$.
+Passing to a scalar-two complete source domain, compatible
+Artin bases give the product identity in that domain. Since
+$\mu+1$ is a unit, select the branch $\mu=1$ or $n=0$ holding
+on the entire component. Use the corresponding Artin tests
+in defining $J_v$. Exactness of semistable comparison and
+functoriality of the separated blocks preserve the branch
+condition under the saturated inclusions and quotients in
+the preceding finite-intersection proof.
+
+A moving flag $L\subset U'$ costs four parameters. At
+$L=Ee_1$ the action on $U'$ at first order is $1+\eta B$,
+where $B=\left(\begin{smallmatrix}a\ell&z\\0&b\ell\end{smallmatrix}\right)$,
+$\ell$ is an additive unramified generator, and $z\in H^1(K,E)$
+has $g+1$ coordinates. On $\mu=1$ one has $b=0$. For fixed
+$B$ the possible lifts of the symmetric data differ by
+$Z^1(K,\operatorname{Sym}^2U(1))$, of dimension $3(g+2)$
+by Kummer theory and one-dimensional coboundaries. Thus
+the absolute tangent bound initially is $13+4g$. Varying
+the action on a symmetric matrix in the cocycle equation
+imposes $[B\cup Y+(B\cup Y)^{\rm t}]=0$. On $z=x\ell$ its three
+entries, by the local Tate pairing of an unramified character
+with a Kummer class, give the three linear forms
+\[
+ 2aN_{11}+2xN_{12},\qquad (a+b)N_{12}+xN_{22},\qquad 2bN_{22}.
+\]
+When $N_{22}\ne0$, the last detects $b$ and the remaining
+determinant in $a,x$ is $2\det N_0\ne0$. When $N_{22}=0$,
+one has $N_{12}\ne0$ and the first two forms are independent
+even when $b=0$. On the first branch $b=0$ supplies the
+third saving. On the second branch varying the homogeneous
+$(2,2)$ Kummer entry alone by a uniformizer with $B=0$
+changes $n$ nontrivially. This supplies the remaining
+codimension in the homogeneous fibre. Thus the same bound
+$\operatorname{edim}R_v/J_v\le10+4g$ holds at every selected
+split-toric line.
+
+The smaller old ball keeps the action on $U$ trivial and
+varies its Lagrangian and its three symmetric cocycles. It
+has dimension $3+3(g+2)=9+3g$. The framed matrix of an element
+with $\epsilon(\sigma)\ne1$ recovers $U$ as its fixed kernel
+using an invertible minor; finitely many group evaluations
+recover the coordinates of the finite-dimensional cocycle
+space. This exhibits a closed formal subgerm at that point;
+retain the open condition $\det N\ne0$. On the $\mu=1$
+branch take the constant line in adapted moving bases.
+On $n=0$ write it as $E(e_1+w e_2)$; the upper annihilator
+is $(-w,1)$, so the middle monodromy equation is exactly
+\[
+                      N_{22}-2wN_{12}+w^2N_{11}=0.
+\]
+Its derivative at the donor is $-2N_{12}\ne0$, hence it
+solves uniquely in the completed old germ. Its first reading
+is one. The resulting Artin map from the enlarged incidence
+onto the smaller old chart is surjective by the kernel-minor
+and cocycle-coordinate recovery. It does not require this
+formal line choice along the entire comparison graph.
+
+\subsection{Finite domination with the line retained and after forgetting it}
+
+In the double cases let $D_1$ be a complete local domain of a
+component of the scalar-two graph through the chosen point,
+adjoining frames and $u$. Then $\dim D_1\ge10s+2q+1$.
+Let $T_1$ be the completed arithmetic ambient with the old
+dyadic factors $R_v/J_v$ and only the chosen independent
+relative equations. At the old odd places the given
+donor is pure, and the fixed cyclotomic multiplier is
+unramified since roots of unity of two-power order lift
+from the residue closure. Lemma~\ref{dao:odd-smooth} gives
+smooth unrestricted framed germs of dimension ten.
+At a real place the two distinct
+eigenspaces of complex conjugation are complementary
+Lagrangians; their orbit has stabilizer $\mathrm{GL}_2$ and
+dimension six, also on Artin deformations by the two
+idempotents. By $\sum g_v=d$, relative elimination and the
+dyadic bounds give
+\[
+             \operatorname{edim}T_1\le10s-4d+4d+2q+1.
+\]
+The map $T_1\to D_1$ is finite. Its reduced closed fibre
+fixes the unmodified Hasse data, the frames and $u$ by the
+whole-inertia calculation. It fixes the additional coordinates
+too, since on both sides the line is a projective line in the
+same actual space of maps for the same framed representation
+and unramified parameter. On a constant family the first
+kernel in the Herr complex is the constant kernel tensored
+with the coefficients. Once the line is fixed on the target
+its coordinates in a unit projective chart are fixed on the
+source. Equivalently both unit-minor cancellations identify
+the same kernel on every finite Artin quotient through the
+specified frame isomorphism. There are no other exceptional
+parameters on the closed graph inside the product with the
+projective spaces. Complete local Nakayama proves finiteness.
+Consequently
+\[
+  10s+2q+1\le\dim D_1\le\dim T_1\le\operatorname{edim}T_1
+                 \le10s+2q+1.
+\]
+Equality proves $T_1$ regular; its finite map to $D_1$ is
+injective because a proper closed subset of this regular
+local domain has smaller dimension.
+
+Let $C_0$ be the completion of the selected arithmetic chart
+on the original unprojectivized old ball. Above it take the
+crystalline old incidence at the crystalline double places
+and the section just constructed at the split toric places.
+The local arguments with the free relative coordinates give
+$T_1\twoheadrightarrow C$ and $C_0\hookrightarrow C$ with $C$
+regular; a split toric factor uses the identity on that old
+factor. For $I=\ker(T_1\to C)$, lying over for the finite
+injection gives $C\hookrightarrow D_1/\sqrt{ID_1}$: each
+prime containing $I$ has a prime over it containing $ID_1$,
+so the radical contracts to $I$. The resulting injection
+from $C_0$ factors through the unmodified scalar-two Hecke
+germ $X_0$, with the prescribed old equations, frames, $u$
+and the required unpowered readings. Indeed the cohomological
+representations on the right satisfy the full crystalline
+equations or the smaller split toric equations by the map
+from $C$. The projectively marked first reading obeys its
+old monic cluster equation, or is the constant one there.
+Forgetting the line retains the original unrestricted matrix
+entries and the same Taylor and frame coordinates. Thus
+$C_0\to X_0$ is injective; the unmodified closed-fibre
+argument proves finiteness. Its target arithmetic dimension
+is $10s-d+2q+1$ in the doubled crystalline case, or
+$10s-d-r+2q+1$ on the smaller split toric family. The
+possibly positive-dimensional fibre of the projective-line
+projection at a repeated root was not used as a finite map.
+The independent coordinate $u$ appears on both sides; the
+matrix differences from an interpolating center can depend
+on $u$ even when the donor matrices themselves are constant.
+
+\subsection{From the completed injection to an occupied analytic ball}
+
+The unmodified arithmetic map is analytic near the donor:
+the finitely many group-generator entries are those of the
+bounded moving-matrix family on a single strict neighborhood;
+the relative frames, $u$ and unpowered readings are analytic.
+The relative graph near that point uses an invertible minor,
+analytic coordinate changes and fixed scalar divisions. The
+old type equations have rigid analytic germs in the framed
+space, and the smaller toric coordinates are recovered by
+the kernel minor and finitely many evaluations. The monic
+cluster relations are analytic as well. Thus the finite
+injection is the completion of this actual map of germs.
+
+For completeness, write $x$ for coordinates of the smooth
+target and $y$ for coordinates of an affinoid presentation
+of the source, all centered at the donor; the map is
+$x=f(y)$ on $G(y)=0$. Its analytic closed fibre is
+Artinian because its completion is Artinian and local
+completion is faithfully flat. Thus for one $N$ and every
+$i$ there are convergent identities of germs
+\[
+ y_i^N=\sum_j b_{ij}(y) f_j(y)+\sum_k c_{ik}(y)G_k(y).
+\]
+Choose a closed $y$-polydisc of radius $r_0$ on which the
+coefficients are bounded. Choose the target radius $r_1$
+with $\eta=\max\|b_{ij}\|r_1/r_0^N<1$. After scaling the
+source coordinates to $Y_i=y_i/r_0$, each $Y_i^N$ on the
+affinoid graph then equals a Tate series of norm at most
+$\eta$. For any series, group all monomials divisible by
+some $Y_i^N$ by their first such index. Substituting the
+identities leaves a linear combination of the bounded
+monomials with each exponent $<N$ and a residual series of
+norm at most $\eta$ times the starting norm. Iteration
+converges and expresses every function in the module
+generated over the target by those finitely many monomials.
+The resulting graph is finite. Its annihilator on the
+target is zero: an annihilating function maps to zero on
+the completed local source and therefore vanishes in the
+target completion by the injection. The identity theorem
+makes it zero on the polydisc. The support of this finite
+algebra is the full polydisc. Thus its image contains the
+entire ball on geometric points, and such balls can be
+obtained arbitrarily close to the actual donor.
+
+At the doubled crystalline places the selected eigenvalues
+satisfy the monic quadratic factors separated from the other
+roots at the donor by relatively prime factor lifting. The
+symplectic eigenbasis perturbation proves that none of these
+discriminants is identically zero in the donor germ. Move to
+a point of the occupied image off them all. After a finite
+field extension and shrinking, all factor roots determine
+disjoint analytic sheets. The images on these sheets are
+closed analytic because the map is finite. They cover the
+base polydisc, hence one has full image by irreducibility.
+This supplies an occupied sheet with the true first readings.
+In the simple cases they already vary analytically and in
+the smaller split toric family the reading is identically one.
+
+Here is the precise continuation statement for that sheet.
+A relation in the original arithmetic matrices is pulled back
+from the parameter base before adjoining the roots. Vanishing
+on the occupied sheet implies vanishing on the underlying
+open ball because this sheet projects onto it. On any integral
+affinoid enlargement of this base the relation then vanishes
+identically. Indeed, work after the finite coefficient extension
+used to separate the roots and take a rational point in the
+ball. The relation has zero Taylor expansion in the completed
+local ring there. In the original base coordinates this
+completion is a power series ring, since the base is an open
+subdomain of affine space. The map of the original affinoid
+algebra to the completion at the corresponding closed point
+is injective. Localization is injective for a domain, and
+the kernel of completion on a Noetherian local domain $R$
+is zero. For the latter assertion, if $x$ belongs to every
+power of its maximal ideal $\mathfrak m$, then
+\[
+       \bigoplus_{j\geq0} ((x)\cap\mathfrak m^j)t^j
+\]
+is an ideal of the Noetherian ring $R[\mathfrak m t]$,
+a finitely generated $R$-algebra. Its homogeneous generators
+have bounded degree. In any larger degree its coefficient
+ideal $(x)$ is therefore contained in $\mathfrak m(x)$,
+forcing $x=0$ since $1-a$ is a unit for $a\in\mathfrak m$.
+Extending the residue field to split the closed point does
+not change this test. Indeed the completed local ring at
+that point, after the finite separable scalar extension,
+splits into the completions for the conjugate points. A
+relation over the original field has zero expansion at
+every conjugate if it does at one.
+
+For a relation involving a chosen root, the same argument
+only gives vanishing on the reduced irreducible component
+containing an open part of the occupied sheet. Over the
+separated ball the sheets are disjoint copies of the ball,
+so at its interior points the component has precisely that
+completed local ring. No continuation from one such sheet
+to other components follows from connectedness alone.
+This proves Theorem~\ref{thm:actual-donor-occupation}.

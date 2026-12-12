@@ -1,0 +1,340 @@
+\section{Scalar-weight-two cohomology on a strict Hasse domain}
+\label{sec:positive-window}
+
+For a Hilbert--Siegel variety of genus two, relative vanishing for
+the subcanonical bundle can be combined with affinoid acyclicity to
+compute the cohomology of a whole strict neighborhood of the ordinary
+locus. The resulting degree concentration applies to a nonzero
+spectral summand of another complex when its operator factors through
+this fixed geometric complex. The two assertions have different
+hypotheses.
+
+\subsection{The geometric complex at fixed level}
+
+Let $F$ be totally real and fix a neat level for the unflagged
+Hilbert--Siegel PEL moduli problem, maximal at the primes above $2$.
+Fix a projective smooth toroidal compactification in characteristic
+zero. After fixing a place of the field of definition above $2$, let
+$E$ be a finite extension of that completion, and write
+\[
+  \pi:X^{\mathrm{tor}}\longrightarrow X^{\min}
+\]
+for the canonical proper morphism over $E$. Let $D$ be the reduced
+toroidal boundary divisor and $\omega$ the determinant of the full
+Hodge bundle, with its canonical extension on $X^{\mathrm{tor}}$.
+The scalar-weight-two cuspidal sheaf is
+\[
+   \mathcal S=\omega^{\otimes2}\otimes
+                    \mathcal O_{X^{\mathrm{tor}}}(-D).
+\]
+Thus the boundary ideal is taken before passing to the minimal
+compactification. The full determinant gives this line even at places
+where the integral Hodge bundle need not split into factors indexed
+by the embeddings of $F$.
+
+Take the projective minimal integral model $\mathcal X^{\min}$ at the
+fixed unflagged level and its ample determinant power. Choose an
+integral lift $H$ of a positive power of the ordinary Hasse invariant.
+More precisely, $H$ is a section of the ample line bundle
+$\mathcal L$ belonging to that determinant power on $\mathcal X^{\min}$.
+Here is a construction for this precise integral model, also
+when \(F\) is ramified at two. On a marked piece take the
+single unflagged lattice at two, the neat level away from two
+and a projective compatible fan. By
+\cite[Theorem~6.1(1)--(2)]{Lan17RamTor} the normal integral
+toroidal model \(\mathcal X^{\rm tor}\) carries the degenerating
+semiabelian scheme and the proper contraction \(\pi\) to the
+normal minimal model. For some \(c>0\) the full Hodge line
+satisfies \(\omega^c=\pi^*L_0\) with \(L_0\) ample. Moreover
+\(\pi_*\mathcal O=\mathcal O\): over an affine normal part,
+functions above are rational functions below by birationality
+and are integral by finiteness of the proper direct image.
+All assertions may be checked component by component.
+
+Modulo two the determinant of pullback by Verschiebung on
+invariant differentials is a section \({\rm Ha}\) of
+\(\omega\): the target determinant of this pullback is the
+Frobenius pullback \(\omega^2\). Verschiebung is defined on
+the semiabelian family since multiplication by two factors
+through relative Frobenius. Indeed relative Frobenius is
+locally finite free and surjective by smooth coordinates,
+and the differential of multiplication by two vanishes by
+translation from the identity. Thus on
+smooth coordinates the pullbacks of functions belong to the
+image of relative Frobenius: in a basis of monomials with individual
+exponents zero or one over the relative Frobenius image,
+differentiation eliminates every term with a nonzero exponent.
+These local factorizations agree by faithful flatness.
+On a torus Verschiebung is invertible, and on an extension
+the determinant is the product of the toric and abelian
+determinants by the exact sequence of differentials.
+
+It suffices to descend one power of this section. The
+two-primary torsion of \(R^1\pi_*\mathcal O\) is killed by
+\(2^b\) for some \(b\ge0\) by coherence and Noetherianity.
+Locally on the toroidal space lift \({\rm Ha}^c\) as a
+section of \(\pi^*L_0\). Raising the lifts to \(2^b\) gives
+a global section modulo \(2^{b+1}\) of \(\pi^*L_0^{2^b}\):
+two lifts agreeing modulo \(2^i\) have squares agreeing modulo
+\(2^{i+1}\) for \(i\ge1\). Consider the two exact sequences
+obtained by multiplying this line by \(2^{b+1}\) and by \(2\),
+respectively. They are exact on the left by flatness.
+The comparison between them multiplies the left term by
+\(2^b\) and is the identity on the middle term. Thus under
+reduction modulo two the connecting obstruction to lying in
+the image of the ordinary direct image is multiplied by
+\(2^b\). It is zero there, since the original obstruction in
+\(L_0^{2^b}\otimes R^1\pi_*\mathcal O\) was killed by
+\(2^{b+1}\). The injection
+\[
+ L_0^{2^b}/2\ \longrightarrow\
+              \pi_*(\pi^*L_0^{2^b}/2)
+\]
+therefore gives a unique descended section with pullback
+\({\rm Ha}^{c2^b}\). On the projective minimal model over the
+Noetherian discrete valuation ring, the Stacks Project,
+\href{https://stacks.math.columbia.edu/tag/0B5U}{Lemma~30.17.1},
+applied to the structure sheaf and \(L_0\), gives vanishing
+of \(H^1(L_0^{2^b m})\) for \(m\) sufficiently large.
+The \(m\)-th power of the descended section hence lifts by
+the exact sequence for multiplication by two. This is \(H\),
+with \(\mathcal L=L_0^{2^b m}\). For a finite action on the
+marked pieces take a common power and the product of all
+translates if needed. Functoriality of the determinant identifies
+the reductions, and this product is invariant even when the
+order of the group is even.
+
+Use the metric defined by $\mathcal L$ on the integral model.
+In an integral local frame it is the absolute value of the
+coefficient of the section. Two such frames differ at an integral
+point by a unit, so they determine the same metric. Normalize
+$|2|=1/2$. For every positive integer $s$ set
+\[
+ V_s=\{y\in (X^{\min})^{\mathrm{an}}:\ |H(y)|^s\geq |2|\},
+ \qquad
+ U_s=(\pi^{\mathrm{an}})^{-1}(V_s).
+\]
+
+\begin{proposition}\label{prop:window-old-vanishing}
+The domain $V_s$ is affinoid. With the restricted subcanonical
+sheaf on $U_s$, there are canonical identifications
+\[
+ H^i(U_s,\mathcal S^{\mathrm{an}})=
+ \begin{cases}
+  \Gamma\bigl(V_s,(\pi_*\mathcal S)^{\mathrm{an}}|_{V_s}\bigr),
+         & i=0,\\
+  0,     & i>0.
+ \end{cases}
+\]
+\end{proposition}
+
+A power of the Hodge line embeds the minimal compactification
+projectively and expresses the strict ordinary neighborhood as an
+affinoid domain. Higher direct images of the subcanonical sheaf
+vanish under the toroidal contraction. Relative rigid GAGA and
+affinoid acyclicity then compute cusp cohomology in degree zero.
+
+\begin{proof}
+Choose $N\geq1$ such that $\mathcal L^{sN}$ gives a projective
+embedding over $\mathcal O_E$. Choose integral sections $f_1,\ldots,f_t$
+giving such an embedding and generating the line bundle. Use also
+$f_0=H^{sN}$ as an additional coordinate. The augmented map is
+still a closed immersion: on the chart $f_i\ne0$ for an original
+coordinate it is the graph of the regular function $f_0/f_i$
+over the original closed immersion, and the projective source makes
+its image closed. At every geometric analytic point $y$, properness
+of the model gives a specialization to the model over the valuation
+ring of its field of values. In an integral frame for $\mathcal L^{sN}$
+each $f_i$ has absolute value at most one and at least one of
+$f_1,\ldots,f_t$ has absolute value one, since they generate at the
+specialization. Consequently
+\[
+ y\in V_s\ \Longleftrightarrow\
+ f_0(y)\ne0\quad\text{and}\quad
+ \left|2^N\frac{f_i}{f_0}(y)\right|\leq1
+                  \quad(1\leq i\leq t).
+\]
+Indeed the maximum of the absolute values of the fractions is
+$|H(y)|^{-sN}$. In the affine chart $f_0\ne0$ these inequalities
+cut out the intersection of the closed embedded image with the
+closed polydisk in the coordinates $2^N f_i/f_0$. Its affinoid
+algebra is a quotient of $E\langle Z_1,\ldots,Z_t\rangle$ by the
+ideal of the dehomogenized image with these scaled coordinates.
+This proves affinoidness on the minimal compactification.
+
+On the algebraic characteristic-zero fiber one has
+\begin{equation}\label{eq:window-relative-cuspidal}
+                  R^j\pi_*\mathcal S=0\qquad(j>0).
+\end{equation}
+To check the characteristic in this application of
+\cite[Theorem~1.1]{LanStroh14}, choose a rational prime
+$q\ne2$ good for the integral PEL datum at which the fixed level is
+hyperspecial. Such a prime can be chosen outside the finite set of
+ramified primes, the primes dividing the discriminant of the lattice
+pairing, and those occurring in the level, excluding also $2$.
+The auxiliary $q$-integral model has the same characteristic-zero
+Shimura variety, level, and toroidal cone decomposition. Apply the
+theorem to the neat level away from $q$, the projective smooth
+toroidal compactification and the coefficient \emph{field} of
+characteristic zero. After splitting $F$ on coefficients the
+automorphic line is the product, over the embeddings of $F$, of
+the squares of the determinant characters of the genus-two Hodge
+Levi factors. Each is dominant, with equal entries. Its
+subcanonical extension is precisely $\mathcal S$. The
+characteristic-zero clause of the theorem gives
+\eqref{eq:window-relative-cuspidal} over the field of definition.
+Extension to $E$, or descent from a finite splitting field, preserves
+this assertion. On each affine open of the minimal space this follows
+by computing the cohomology of its inverse image on a finite affine
+cover with affine intersections and tensoring its complex with the
+flat field extension. Faithful flatness detects zero.
+The characteristic-zero vanishing for every Levi-dominant weight is
+also \cite[\S4.2, Theorem~4.5]{Lan16Van}. This argument applies even
+when a dyadic place of $F$ is ramified. A union of open and closed
+components has the same vanishing by restriction. If a finite group
+of level symmetries preserving the domain and sheaf is imposed by
+taking invariants, the projector given by averaging over the group
+is defined over $E$, so its cohomology is a direct summand.
+
+Since $\pi$ is proper and $\mathcal S$ is coherent, the relative
+rigid GAGA isomorphism
+\cite[Appendix~A.1, formula~(A.1.1)]{Conrad06Amp} identifies
+$(R^j\pi_*\mathcal S)^{\mathrm{an}}$ with
+$R^j\pi^{\mathrm{an}}_*(\mathcal S^{\mathrm{an}})$.
+For the restriction to the admissible open $V_s$ the same direct
+image sheaves restrict to $V_s$: the inverse images of its
+admissible subopens are the same for the original and restricted
+maps. Thus in the Leray spectral sequence
+\[
+ H^i\bigl(V_s,(R^j\pi_*\mathcal S)^{\mathrm{an}}|_{V_s}\bigr)
+       \ \Longrightarrow\ H^{i+j}(U_s,\mathcal S^{\mathrm{an}}),
+\]
+only the row $j=0$ survives. The sheaf in this row is coherent
+because $\pi$ is proper. Tate--Kiehl acyclicity for coherent
+sheaves on affinoids \cite[Theorem~3.2.2(1)]{Conrad08Approaches}
+annuls its cohomology for $i>0$. The edge map in degree zero is
+the asserted identification.
+\end{proof}
+
+\subsection{A finite spectral summand and its deformation}
+
+Fix $s$ and write
+$C_{\mathrm{old}}=R\Gamma(U_s,\mathcal S^{\mathrm{an}})$.
+This complex can have infinite-dimensional $H^0$. A Riesz window
+for an operator means a spectral direct summand, cut out by a
+commuting idempotent separating the prescribed isolated part of
+its spectrum. On a window excluding zero the operator is invertible.
+The next lemma spells out the properties of the spectral
+decomposition that it uses.
+
+\begin{lemma}\label{lem:window-factorization}
+Let $C$ be a complex over $E$ with an endomorphism $F_0$.
+Suppose that there are morphisms in the derived category of
+$E$-vector spaces
+\[
+ C \xrightarrow{\alpha} B
+   \xrightarrow{U_{\mathrm{old}}} B
+   \xrightarrow{\beta} C,\qquad
+ B=C_{\mathrm{old}}^{\oplus d},\quad
+ F_0=\beta U_{\mathrm{old}}\alpha ,
+\]
+where $d$ is finite. Suppose that a chosen nonzero Riesz window has
+a finite perfect range $W$, giving $C=W\oplus W'$ with both
+terms preserved by $F_0$, and $F_0$ invertible on $W$.
+Then $H^i(W)=0$ for every $i\ne0$.
+
+Suppose, in addition, that the window contains the eigenvalue of an
+actual nonzero donor class. One explicit sufficient condition, over
+a finite coefficient extension if necessary, is that there exist
+$\lambda\ne0$, $h\in H^0(B)\setminus\{0\}$, and $k\geq1$ such that
+\[
+ \bigl(H^0(U_{\mathrm{old}}\alpha\beta)-\lambda\bigr)^k h=0,
+ \qquad F_0-\lambda\ \text{is invertible on }W'.
+\]
+Then $W$ is quasi-isomorphic to $E^r[0]$ with $r>0$.
+\end{lemma}
+
+\begin{proof}
+Proposition~\ref{prop:window-old-vanishing} and the definition of
+derived global sections give $H^i(B)=0$ for $i\ne0$. Hence $F_0$
+acts as zero on $H^i(C)$ in each such degree by the given
+factorization. Its action on $H^i(W)$ is invertible and, by the
+direct summand inclusion, zero. Thus $H^i(W)=0$.
+
+In degree zero write $T=H^0(U_{\mathrm{old}}\alpha\beta)$ and
+$\beta_* = H^0(\beta)$. If $\beta_*h=0$, then $Th=0$, so that
+$(T-\lambda)^kh=(-\lambda)^kh\ne0$, a contradiction. Moreover
+$H^0(F_0)\beta_*=\beta_*T$. Consequently $\beta_*h$ is a nonzero
+generalized $\lambda$-eigenvector in $H^0(C)$. Its projection to
+$H^0(W')$ vanishes by invertibility of $F_0-\lambda$ there.
+This gives a nonzero class in $H^0(W)$. Perfectness makes this
+space finite-dimensional. A finite extension of fields is faithfully
+flat, so a nonzero class after extending coefficients also proves
+positive dimension over $E$ for a window defined over $E$.
+A complex with cohomology in degree zero alone is isomorphic in the
+derived category to that cohomology in degree zero: its truncation
+at degree zero maps both to the complex and to its zeroth cohomology
+by quasi-isomorphisms. Choosing an $E$-basis gives the conclusion.
+\end{proof}
+
+\begin{proposition}\label{prop:window-local-freeness}
+Let $S$ be a rigid space over $E$, $o\in S(E)$, and $\mathcal W$
+a perfect complex in a neighborhood of $o$. Suppose its derived
+fiber at $o$ is isomorphic to the window $W$ of
+Lemma~\ref{lem:window-factorization} with a nonzero donor class.
+On an affinoid neighborhood $S'$ of $o$ there is an isomorphism
+\[
+                  \mathcal W|_{S'}\simeq\mathcal O_{S'}^r[0],
+               \qquad r=\dim_E H^0(W)>0 .
+\]
+This holds for a nonreduced base as well. Degree-zero cohomology
+there commutes with arbitrary analytic base change.
+\end{proposition}
+
+\begin{proof}
+Choose a neighborhood on which $\mathcal W$ is represented by a
+bounded complex of finite free modules; this is the local defining
+property of a perfect complex. Its ordinary fiber computes the
+derived fiber. If a differential has nonzero reduction at $o$,
+choose a matrix entry $g$ nonzero at $o$. Shrink to a rational
+neighborhood where $g$ is a unit, for example one where
+$|g|\geq |g(o)|$. After swapping basis vectors and dividing by $g$,
+this entry becomes one. Row and column subtractions clear the rest
+of its row and column. The relation that consecutive differentials
+compose to zero forces the preceding differential to have zero
+component into this source vector and the next differential to
+vanish on its target vector. A copy of
+$\mathcal O\xrightarrow{1}\mathcal O$ in consecutive degrees
+therefore splits off as a contractible direct summand.
+
+Repeat on the complement. Each cancellation lowers the sum of the
+ranks by two, so only finitely many shrinkings are required. At
+the end every remaining differential is zero on the fiber at $o$.
+Each remaining fiber term is then its cohomology in its own degree.
+By the lemma these terms are zero except in degree zero, where the
+dimension is $r$. The modules still have the chosen free bases, so
+their ranks on the final neighborhood are exactly these fiber
+dimensions. Only $\mathcal O^r$ in degree zero remains. Pullback
+preserves each split contractible summand and the surviving free
+module, proving the base-change assertion.
+\end{proof}
+
+For example, at a level with $q$ auxiliary Taylor places write
+$F_n=f_nU_n$ for the selected tame separating operator composed with
+the dyadic operator. The center is the joint augmentation of the
+diamond parameters and the scalar weight parameter. The factorization
+required at that center, for the complex on which the spectral
+projector is taken, has the form
+\[
+ F_0=\beta\,\operatorname{diag}
+       (U_{\mathrm{old}},\ldots,U_{\mathrm{old}})\,\alpha,
+ \qquad
+ C\xrightarrow{\alpha} C_{\mathrm{old}}^{\oplus d}
+        \xrightarrow{\beta} C,\qquad d\leq 8^q .
+\]
+If $C$ is obtained by patching, this identity is required in its
+derived category after augmentation, together with the nonzero
+donor class for the resulting operator. A continuation of this
+spectral range as a finite perfect complex with the prescribed derived
+fiber then has positive rank in degree zero on a neighborhood
+in all the parameters by Proposition~\ref{prop:window-local-freeness}.

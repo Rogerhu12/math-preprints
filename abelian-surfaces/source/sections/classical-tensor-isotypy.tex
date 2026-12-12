@@ -1,0 +1,413 @@
+\section{Galois actions on classical Hilbert--Siegel eigenspaces}
+\label{ct:section}
+
+Let $F/\mathbf Q$ be totally real and Galois of degree $d$, and put
+$D=\operatorname{Gal}(F/\mathbf Q)$ and $G_F=\operatorname{Gal}(\overline{\mathbf Q}/F)$.
+Fix embeddings into $\mathbf C$ and $\overline{\mathbf Q}_3$ and an
+identification of coefficient fields $\mathbf C\simeq\overline{\mathbf Q}_3$.
+Let $\pi$ be a cuspidal representation of $\operatorname{GSp}_4(\mathbf A_F)$
+with central character $|\cdot|^2$ and weights $k_v\geq l_v>2$ of the
+same parity at each real place. Use the weight convention of
+\cite[\S2.6, Theorem~2.7.1]{BCGP21}. That theorem gives a de Rham spin
+representation $\rho_\pi$ with multiplier $\varepsilon^{-1}$, where
+$\varepsilon$ is the $3$-adic cyclotomic character. The field $F$ can
+have arbitrary completions above $3$. Define
+\[
+ r=\rho_\pi^\vee\otimes\varepsilon^{-3}
+     \simeq \rho_\pi\otimes\varepsilon^{-2},\qquad
+ r_\sigma(g)=r(\widetilde\sigma g\widetilde\sigma^{-1}),\qquad
+ W=\bigotimes_{\sigma\in D}r_\sigma .
+\]
+Here $\widetilde\sigma$ is a chosen lift to $G_{\mathbf Q}$.
+A different lift conjugates the corresponding factor.
+
+Let $X_K$ be the Hilbert--Siegel variety for
+$\operatorname{Res}_{F/\mathbf Q}\operatorname{GSp}_4$ at sufficiently
+small level $K$. Its reflex field is $\mathbf Q$. Let $\mathcal L_\xi$
+be the standard $3$-adic sheaf attached to an algebraic coefficient
+representation whose restriction to the center is an integral power of
+the norm, as in \cite[A5.5]{ctNek}. Fix a finite set $S$ of places
+containing the bad places, the places dividing the level, the places
+above $3$ and the places of ramification of $\pi$. On
+$H^j_{\mathrm{\acute et}}(X_{K,\overline{\mathbf Q}},
+\mathcal L_\xi)\otimes\overline{\mathbf Q}_3$ let $V_\pi$ be the
+simultaneous eigenspace for the spherical Hecke operators outside $S$,
+with the eigenvalues of $\pi$. The Hecke action is the left action on
+cohomology from the right action on the tower \cite[A2.2, A5.5]{ctNek}.
+The definition retains every vector with these exact eigenvalues,
+including multiplicities at the other places. Assume $V_\pi\ne0$.
+All representations below have models over finite coefficient
+extensions.
+
+\begin{theorem}
+\label{ct:isotypy}
+Fix one embedding $F\hookrightarrow\overline{\mathbf Q}_3$. For each
+$\sigma$ let $\mathcal H_\sigma$ be the four Hodge--Tate weights of
+$r_\sigma$ at this embedding. Assume the following conditions.
+\begin{enumerate}
+\item For some stable symplectic lattice the image of
+$\overline\rho_\pi(G_F)$ contains the standard
+$\operatorname{Sp}_4(\mathbf F_3)$.
+\item Each $\mathcal H_\sigma$ has four distinct elements and is not an
+arithmetic progression. The $4^d$ sums $\sum_\sigma h_\sigma$, with one
+$h_\sigma\in\mathcal H_\sigma$ for each $\sigma$, are pairwise distinct.
+\end{enumerate}
+Then evaluation is an isomorphism of actual $G_F$-representations
+\[
+ W\otimes_{\overline{\mathbf Q}_3}\operatorname{Hom}_{G_F}(W,V_\pi)
+             \ \xrightarrow{\ \sim\ }\ V_\pi .
+\]
+The group acts trivially on the second factor. Every endomorphism of
+$V_\pi$ commuting with $G_F$ acts on that factor.
+\end{theorem}
+
+\begin{lemma}
+\label{ct:monodromy}
+Suppose the residual image contains
+$\operatorname{Sp}_4(\mathbf F_3)$ in its standard action,
+the four weights at each label are distinct and do not form
+an arithmetic progression, and the $4^d$ labelled sums are
+pairwise distinct. Then the
+$\overline{\mathbf Q}_3$-linear span of the analytic image Lie
+algebra of $(r_\sigma)_\sigma$ has derived algebra
+$\bigoplus_{\sigma\in D}\mathfrak{sp}_4$.
+The tensor $W$ is irreducible and minuscule for the scalar extension
+of its own analytic image Lie algebra.
+\end{lemma}
+
+The weights restrict the possible connected monodromy group on
+each four-dimensional factor. After the smaller possibilities are
+tested, the product action determines the irreducibility and the
+weights of the tensor.
+
+\begin{proof}
+For one label, let $H\subset\operatorname{GSp}_4$ be the Zariski closure of the
+image.
+All algebraic groups in this proof are over $\overline{\mathbf Q}_3$.
+The twist by $\varepsilon^{-2}$ is trivial modulo $3$ and conjugation
+of $G_F$ by $\widetilde\sigma$ permutes its elements. The same
+residual hypothesis holds for every label. The standard representation
+of $\operatorname{Sp}_4(\mathbf F_3)$ is absolutely irreducible by
+Lemma~\ref{ft:finite-group}. A characteristic-zero invariant subspace is
+defined over a finite extension. Its intersection with a stable
+lattice is saturated and reduces to a subspace of the same dimension.
+Thus $H$ acts irreducibly.
+
+The unipotent radical of $H^\circ$ has a nonzero fixed subspace,
+which is $H$-stable by normality. The faithful inclusion of $H$
+then implies that the radical is trivial. Restrict the representation
+to the connected reductive group $H^\circ$. Its isotypic components
+are permuted by $G_F$, giving a quotient inside $S_t$, $t\le4$.
+The kernel still has residual image containing
+$\operatorname{Sp}_4(\mathbf F_3)$. In fact $S_t$ is solvable and
+$\operatorname{Sp}_4(\mathbf F_3)$ is perfect by the same lemma.
+Absolute irreducibility for the kernel therefore gives
+$t=1$. In this one isotypic component any multiplicity greater
+than one would repeat every eigenvalue of every element of
+$\operatorname{Lie}(H^\circ)$. By Sen's theorem
+\cite[Theorem~1]{ctSen}, in the form of
+\cite[Remark~1.4(ii)]{ctBC}, the local Sen operator belongs to the
+scalar extension to $\mathbf C_3$ of the image Lie algebra. Its
+four eigenvalues are distinct. It follows that $H^\circ$ acts
+irreducibly.
+
+The connected center acts by scalars. The derived Lie algebra is
+semisimple, acts irreducibly and lies in $\mathfrak{sp}_4$.
+It has rank at most two. The rank-two classification and Weyl's
+dimension formula are those of
+\cite[\S\S11.4, 24.3]{ctHumphreys}. The irreducible four-dimensional module
+for two simple factors would be the tensor of the two standard
+$\mathfrak{sl}_2$-modules. Its unique invariant bilinear form is
+symmetric. Among simple Lie algebras of rank at most two,
+$\mathfrak g_2$ has dimension greater than ten, and
+$\mathfrak{sl}_3$ has no irreducible module of dimension four
+by the dimension formula $(a+1)(b+1)(a+b+2)/2$.
+For $\mathfrak{sl}_2$ the only possibility is the third symmetric
+power. Any semisimple Lie algebra element there has spectrum
+$\{3u,u,-u,-3u\}$ up to a scalar translation from the center.
+The local Sen operator is semisimple because its eigenvalues are
+distinct, and the nonprogression assumption excludes this case.
+The remaining algebra has type $C_2$ and dimension ten, so the
+inclusion is an equality.
+
+Let $J$ be the Zariski closure of the joint image and let
+$\mathfrak j=\operatorname{Lie}(J^\circ)$. Its unipotent radical
+projects trivially to every factor since each projection is normal
+in the corresponding connected reductive factor. Its derived algebra
+is a semisimple subalgebra surjecting onto each $\mathfrak{sp}_4$.
+Each target is the image of exactly one simple ideal, since the images
+of the ideals are commuting ideals in a simple algebra. This ideal
+maps isomorphically. If two labels shared an ideal, their derived
+coordinates would be related by an automorphism of $\mathfrak{sp}_4$.
+It is inner since the type $C_2$ Dynkin diagram has no outer
+automorphism. Apply Sen's theorem to the direct sum of the conjugate
+representations at the chosen embedding. On the two labels the
+eigenvalue multisets of its two coordinates would differ only by
+translation from the centers. Exchanging two distinct corresponding
+weights between the labels then gives two equal sums, contrary to
+the hypothesis. This proves
+$[\mathfrak j,\mathfrak j]=\bigoplus_\sigma\mathfrak{sp}_4$.
+
+The scalar extension $\mathfrak l$ of the analytic image Lie algebra
+is normalized by the Galois image, hence by its Zariski closure,
+since the stabilizer of a linear subspace is closed.
+Thus $\mathfrak l$ is an ideal of $\mathfrak j$. Each projection of
+$\mathfrak l$ is noncentral by its local Sen spectrum. Bracketing
+with the corresponding simple ideal of $\mathfrak j$ shows that
+the entire simple ideal lies in $\mathfrak l$. The remaining center
+of $\mathfrak j$ acts by scalars in each factor. The tensor differential
+carries each simple ideal faithfully into $\operatorname{End}(W)$,
+and the analytic Lie algebra of the compact tensor image is the
+differential image. The four weights $\{\pm e_1,\pm e_2\}$ in a
+standard factor form one Weyl orbit, each with multiplicity one.
+Their ordered tuples form one orbit for the product Weyl group.
+The external tensor of irreducible modules for these independent
+simple factors is irreducible. These facts give the stated
+minuscule property on $W$.
+\end{proof}
+
+At a completely split prime the partial Frobenius operators
+commute. Their quartic annihilators give an annihilator for
+the product by applying Cayley--Hamilton in the tensor product
+of the four-dimensional polynomial algebras. This calculation
+retains repeated roots. Density extends the product identity
+to $G_F$, where the minuscule property just proved converts it
+into the asserted isotypy.
+
+\begin{proof}[Proof of Theorem~\ref{ct:isotypy}]
+Write $\operatorname{Fr}$ for \emph{geometric} Frobenius, so that
+$\varepsilon(\operatorname{Fr}_q)=q^{-1}$. First take $K$ with
+$\Delta_0(K)=1$ in \cite[A3.9--A3.10]{ctNek}. This condition concerns
+the totally positive units in $\nu(K)$ modulo the squares of the
+units in $K$. It is a condition on the fixed level and holds
+simultaneously for the hyperspecial primes used below. Let $q\ne3$ split
+completely in $F$, with every place above $q$ outside $S$.
+The type $C$ input of \cite[A3.1--A3.4]{ctNek} here is $B=F$ with
+identity involution, $F^4$ with its standard alternating pairing,
+and the Siegel complex structure in each real factor. The
+self-dual lattice at each $w\mid q$ is $\mathbf Z_q^4$.
+Its stabilizer is hyperspecial, the order $\mathcal O_F$ is maximal
+at $q$, and the center field $F_c=F$ is completely split at $q$.
+Thus the split-prime assumption (A4.3.1) in that reference holds.
+Its A5.11 treats this isotropic group by specialization for standard
+sheaves on the open Shimura variety and proper Hecke
+correspondences. In particular A3.12, A5.3, (A5.5.1) and A5.11 give
+commuting partial geometric Frobenius pullbacks $\varphi_w$ on
+the actual cohomology, with product $\operatorname{Fr}_q$.
+They commute with the spherical actions, including those at $q$
+by A5.5, and hence preserve $V_\pi$. The construction works at
+every such $q$ after omitting a fixed finite set.
+
+On the torus with entries $(a,b,c/b,c/a)$ write the unramified
+character for normalized induction at $w$ as
+$\chi_1(a)\chi_2(b)\eta(c)$. Set
+\[
+ \mathcal S_w
+    =\bigl\{\eta(q)\chi_1(q)^{i_1}\chi_2(q)^{i_2}
+                          : i_1,i_2\in\{0,1\}\bigr\}
+\]
+as a multiset. The dominant Siegel cocharacter $\mu(z)$ has
+$(a,b,c)=(z,z,z)$. Its Weyl translates replace either of
+$a,b$ by $c/a,c/b$ independently, and give precisely the four
+weights $(i_1,i_2,1)$. This is a minuscule cocharacter, so
+each weight occurs once. For $\mu^{-1}$ the multiset is
+$\mathcal S_w^{-1}$. The positive root characters are
+$a/b$, $b^2/c$, $ab/c$ and $a^2/c$, whence
+$\langle\rho_{\rm roots},\mu\rangle=3/2$.
+Under the normalized Satake isomorphism of \cite[A1.5]{ctNek},
+relation (A5.5.1) evaluates the polynomial of $\mu^{-1}$ at
+$q^{-3/2}\varphi_w$. On $V_\pi$ it gives
+\[
+ \prod_{s\in\mathcal S_w}(X-q^{3/2}s^{-1})\bigg|_{X=\varphi_w}=0 .
+\]
+On the other hand \cite[Proposition~2.4.6(2), Theorem~2.7.1(2)]{BCGP21}
+gives the multiset $q^{3/2}\mathcal S_w$ for
+$\rho_\pi(\operatorname{Fr}_w)$. Dualization inverts those roots,
+and $\varepsilon^{-3}(\operatorname{Fr}_w)=q^3$. Thus the
+annihilator on $V_\pi$ is exactly the monic polynomial
+\[
+ p_w(X)=\det(X-r(\operatorname{Fr}_w))
+       =q^8 Q_w(q^{-2}X),\qquad
+ Q_w(X)=\det(X-\rho_\pi(\operatorname{Fr}_w)).
+\]
+The last equality uses $r\simeq\rho_\pi\otimes\varepsilon^{-2}$
+and also specifies the polynomial without half powers.
+
+Choose a prime of $\overline{\mathbf Q}$ over $q$, a geometric
+Frobenius $g_q\in G_F$ there and the associated labeling of
+$w\mid q$ by $\sigma\in D$. Then
+$p_{\sigma,q}(X)=\det(X-r_\sigma(g_q))=p_w(X)$ in the
+corresponding label. Form the finite free algebra
+\[
+ C=\bigotimes_{\sigma\in D}
+          \overline{\mathbf Q}_3[X_\sigma]/(p_{\sigma,q}(X_\sigma)).
+\]
+In the monomial basis multiplication by $\prod_\sigma X_\sigma$
+is a tensor product of the companion matrices. Over an algebraic
+closure each companion matrix and each $r_\sigma(g_q)$ has a
+triangular form with the same eigenvalues counted with multiplicity.
+Thus multiplication by this product has characteristic polynomial
+$P_{W(g_q)}$, where $P_u(X)=\det(X-u)$. Cayley--Hamilton followed by
+evaluation at $1\in C$ gives
+$P_{W(g_q)}(\prod_\sigma X_\sigma)=0$ in $C$. The commuting
+$\varphi_w$ define an algebra homomorphism from $C$ to
+$\operatorname{End}(V_\pi)$. The equality in $C$ gives
+\[
+               P_{W(g_q)}(g_q\mid V_\pi)=0
+                \quad\text{in }\operatorname{End}(V_\pi).
+\]
+This argument includes repeated quartic roots and coincidences
+between product eigenvalues.
+
+Such Frobenius representatives are dense in $G_F$. For a finite
+quotient of $G_F$, take the Galois closure of its defining extension
+over $\mathbf Q$. Lift any element of the quotient to an element of
+this finite Galois group acting trivially on $F$. Chebotarev gives
+a rational prime outside the excluded set with that conjugacy
+class, and a choice of prime above it gives the specified element.
+The rational prime splits completely in $F$. Thus the matrix identity
+holds on a dense set in $G_F$, and continuity extends it to $G_F$.
+
+Apply \cite[Proposition~3.10(3)]{ctNek} with $\Gamma=\Gamma'=G_F$,
+$a=1$, and a single comparison representation, namely $W$.
+Lemma~\ref{ct:monodromy} gives its minuscule hypothesis and the
+matrix identity gives its condition (C$'$). The proposition proves
+that $V_\pi$ is semisimple and that every irreducible constituent is
+$W$. For an arbitrary initial level choose one smaller level with
+$\Delta_0=1$ by \cite[A3.10]{ctNek}, and enlarge $S$ by the finitely
+many primes where the two levels differ. Pullback to the smaller
+level is injective in characteristic zero by the trace identity,
+commutes with $G_F$, and maps $V_\pi$ into its spherical eigenspace
+outside the enlarged set. A subrepresentation of a semisimple
+$W$-isotypic representation is again a sum of copies of $W$.
+Schur's lemma gives the claimed evaluation isomorphism.
+\end{proof}
+
+\begin{corollary}
+At a level with the geometric pullbacks of the proof, impose the
+hypotheses of Theorem~\ref{ct:isotypy} and take a split prime
+$q$ as there. Suppose that the $4^d$ products of one root of
+each $p_w$, indexed with multiplicity, are distinct. Each
+$\varphi_w$ is semisimple. Under the evaluation isomorphism it
+acts by $r_\sigma(g_q)$ on the factor corresponding to $w$ and
+by the identity on the remaining factors and the multiplicity
+space.
+\end{corollary}
+
+\begin{proof}
+Index the nonzero roots at $w$ by $a_{w,i}$ for $1\le i\le4$.
+For a tuple $I=(i_w)_{w\mid q}$ write
+$b_I=\prod_{w\mid q}a_{w,i_w}$. Equality of two roots at one
+place would give equality of two products by holding all the
+other indices fixed. Thus the annihilating polynomials $p_w$
+are squarefree. The partial operators commute and are
+simultaneously diagonalizable. On their joint eigenspace with
+indices $I$ their product acts by $b_I$. The polynomial
+\[
+        f_w(X)=\sum_I a_{w,i_w}
+                   \prod_{J\ne I}\frac{X-b_J}{b_I-b_J}
+\]
+therefore gives $\varphi_w=f_w(\operatorname{Fr}_q)$, including
+on joint eigenspaces of arbitrary multiplicity. On the tensor
+side, each $r_\sigma(g_q)$ has the four distinct roots of its
+own $p_w$. Evaluating $f_w$ on the tensor product of the
+matrices gives the stated operator on every pure tensor of
+eigenvectors. These tensors span the tensor product. The
+evaluation isomorphism intertwines the total Frobenius, and
+$G_F$ acts trivially on the multiplicity space, proving the
+assertion.
+\end{proof}
+
+\begin{lemma}
+At a label with $k\ge l>2$ and $k\equiv l\bmod 2$, the
+four weights in the theorem fail to form an arithmetic
+progression if and only if $k+3\ne 2l$. In every coset of
+a full-rank sublattice of the lattice of weight pairs of
+matching parity at each label, with the coset taken inside
+that lattice, the two weight conditions of the theorem
+hold for arbitrarily deep dominant weights.
+\end{lemma}
+
+\begin{proof}
+By \cite[Theorem~2.7.1(3)]{BCGP21}, before the uniform Tate
+translation the four weights at one label in increasing order
+are
+\[
+ 2-(k+l)/2,\qquad -(k-l)/2,\qquad 1+(k-l)/2,\qquad (k+l)/2-1 .
+\]
+Their consecutive gaps are $l-2,k-l+1,l-2$, giving the first
+claim. For two different tuples of indices choose a label
+where they differ. The four linear parts at that label have
+distinct pairs of coefficients $(\pm1/2,\pm1/2)$. Hence
+equality of the sums defines a proper affine hyperplane.
+Include also the finitely many progression hyperplanes.
+In the open cone where every $k_v>l_v>0$, the product of
+their nonzero homogeneous linear parts cannot vanish
+identically. Choose a rational direction there on which
+it does not vanish. A positive integral multiple $u$ lies
+in the prescribed sublattice by full rank. For any
+representative $x$ of the coset, the points $x+nu$ meet each
+hyperplane for at most one integer $n$. Both $l_v$ and
+$k_v-l_v$ grow without bound at all labels as $n$ tends to
+infinity.
+\end{proof}
+
+The weight calculation gives numerical conditions on a
+classical eigensystem. Existence of such a system and the
+comparison of other fibers with its finite-level cohomology
+are separate hypotheses.
+
+\begin{corollary}
+\label{ct:other-monodromy}
+Let $\ell$ be any coefficient prime and fix an identification
+$\mathbf C\simeq\overline{\mathbf Q}_\ell$. Keep $F$, the variety,
+the level and the left Hecke action as above. Use a standard
+$\ell$-adic sheaf whose coefficient representation restricts on
+the center to an integral power of the norm. Let $\pi$ be cuspidal
+with a nonzero simultaneous spherical eigenspace $V_\pi$ in this
+cohomology outside a finite set containing the bad places, the
+level, the places above $\ell$ and all ramification of $\pi$.
+Here the central character of $\pi$ may be arbitrary subject to this
+occurrence, in particular trivial. Use the normalized spin Satake
+multiset $\mathcal S_w$ of this very $\pi$.
+Suppose given continuous rank-four $\overline{\mathbf Q}_\ell$-
+representations $s_\sigma$ of $G_F$, defined over a finite extension,
+whose polynomials at all sufficiently good split geometric Frobenii
+are the corresponding
+$\prod_{u\in\mathcal S_w}(X-q^{3/2}u^{-1})$.
+Suppose $\bigotimes_\sigma s_\sigma$ is irreducible and minuscule
+for the scalar extension of its analytic image Lie algebra.
+Then $V_\pi$ restricted to $G_F$ is a sum of copies of this tensor.
+\end{corollary}
+
+\begin{proof}
+Choose a smaller level with trivial component stabilizer as in
+\cite[A3.10]{ctNek}, enlarging the exceptional set at the finitely
+many places changed. For a split good $q\ne\ell$ the type C datum,
+self-dual lattice and split center field are the ones checked in
+the proof of Theorem~\ref{ct:isotypy}. The norm condition is on
+the algebraic coefficient. Thus \cite[A5.5, A5.11]{ctNek} gives
+the geometric relation (A5.5.1) on the full cohomology with this
+coefficient. On its spherical eigenspace the Hecke coefficients
+act through the specified character. The four weights of the
+inverse cocharacter and the shift $3/2$ computed there give the
+annihilator $\prod_{u\in\mathcal S_w}(X-q^{3/2}u^{-1})$.
+This step uses the Satake multiset without identifying it with
+the spin representation of a form with a prescribed center.
+
+Put $W'=\bigotimes_\sigma s_\sigma$. In the tensor of the
+quartic quotient algebras in the proof of Theorem~\ref{ct:isotypy},
+replace each $p_{\sigma,q}$ by the characteristic polynomial
+of $s_\sigma(g_q)$. The hypothesis identifies it with precisely
+the last annihilator for the corresponding place. Evaluation on
+the commuting partial pullbacks therefore gives
+$P_{W'(g_q)}(g_q\mid V_\pi)=0$: pullback to the smaller level
+is injective since the composite with trace is multiplication by
+its nonzero degree in characteristic zero. The density argument
+for split primes applies after omitting $\ell$ and the enlarged
+finite set. It gives condition (C$^\prime$) on all of $G_F$. Now
+\cite[Proposition~3.10(3)]{ctNek} applies with the same group on
+both sides, $a=1$, and the single irreducible minuscule comparison
+representation $W'$. It gives semisimplicity and the asserted
+isotypy.
+\end{proof}

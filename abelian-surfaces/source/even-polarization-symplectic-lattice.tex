@@ -1,0 +1,49 @@
+\begin{lemma}\label{lem:even-polarization-marked-lattice}
+Let $T$ be a free $\mathbf Z_2$-module of rank four with an alternating
+pairing of elementary divisors $(1,2u)$, $u\in\mathbf Z_2^\times$.
+Let $G$ act on $T$ through integral similitudes with unit multiplier.
+There is a fixed totally ramified quadratic coefficient extension
+$\mathcal O'=\mathbf Z_2[\varpi]$, $\varpi^2=2$, and a $G$-stable
+self-dual $\mathcal O'$-lattice in the original rational symplectic
+representation after scalar extension. Its entire reduction modulo
+$\varpi$ is the direct sum of the induced representations on the
+quotient by the radical and on the radical of $T/2T$, in that order.
+The same change of basis applies to integral matrix families preserving
+this pairing, and costs at most one $\varpi$ of precision in either
+direction.
+\end{lemma}
+
+\begin{proof}
+Choose a basis with alternating matrix $J\oplus 2uJ$, where
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$.
+The second plane is the radical modulo two. Write a group element
+in blocks as $\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$.
+Its preservation of the radical shows $b\in2M_2(\mathbf Z_2)$.
+Over the quadratic coefficient field use the basis change
+$P=\operatorname{diag}(1,1,\varpi^{-1},\varpi^{-1})$. Then
+\[
+ P^t(J\oplus 2uJ)P=J\oplus uJ,\qquad
+ P^{-1}\begin{pmatrix}a&b\\c&d\end{pmatrix}P
+       =\begin{pmatrix}a&\varpi^{-1}b\\\varpi c&d\end{pmatrix}.
+\]
+The pairing is perfect and the new matrix is integral. The same
+calculation for the inverse proves stability of the lattice spanned
+by the new basis. Multiplying its last basis vector by $u^{-1}$
+makes the pairing standard, and this unit reduces to one in
+$\mathbf F_2$. Both off-diagonal blocks vanish modulo $\varpi$,
+while $a$ and $d$ reduce to the actual two graded actions. Thus
+common ordered identifications of the two graded actions yield the
+same entire residual matrices after this one change of lattice.
+
+The calculation works over any flat $\mathbf Z_2$ coefficient
+algebra and its scalar extension, since the radical of the displayed
+pairing modulo two is still the same direct summand. Both coordinate
+changes on the matrix entries multiply them only by units,
+$\varpi$ or $\varpi^{-1}$. For instance original congruence
+modulo $2^n$ gives congruence modulo $\varpi^{2n-1}$ on the new
+lattice, including for the value of any integral group word to
+which the original congruence applies. This construction changes
+the coefficient lattice of the same rational Galois representation.
+It consequently applies even when the rational isogeny class
+contains no principally polarized surface.
+\end{proof}

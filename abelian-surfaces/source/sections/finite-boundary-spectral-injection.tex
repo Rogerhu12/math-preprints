@@ -1,0 +1,561 @@
+\section{The finite spectral summand in integral boundary cohomology}
+\label{fi:section}
+
+Use the common-similitude Hodge type tower of
+Section~\ref{cv:section}, over $C=\mathbf C_2$, with the original
+tame level, a neat level where a toroidal presentation is taken,
+and a smooth compatible cone decomposition. Retain all components
+above a chosen component at smaller level. The references to
+\cite{BCGP25} and \cite{mctHigherColeman} in this section use their $241$-page
+and $181$-page author versions, respectively. The coefficient field
+$E/\Q_2$ is finite, contains the values of the specified finite
+character, and is embedded in $C$. A finite spectral summand defined
+over $E$ will be mapped by scalar extension to $C$.
+
+Fix a Bruhat cell $w$, one of the standard cofinal supported neighborhoods $(U,Z)$ of
+the cell in the positive theory of \cite[Definition~6.4.7, Theorems
+5.4.3, 6.4.8, 6.4.10]{mctHigherColeman}, and the original finite dyadic level
+$K_0$ of that calculation. Use the full inverse images of the period
+open and of its support (with the original finite marking orbit),
+choosing the quasi-compact open and complement tests in the
+standard finite-stage constructions of
+\cite[Definition~4.6.30, Lemma~4.6.31 and proof of Theorem~4.6.60]{BCGP25}.
+Sections with support mean the fiber of
+restriction to the complement. For a quasi-Stein presentation use
+a common finite affinoid stage in the compact factorization below.
+The coefficient $\mathcal V$ is one of the following two:
+the algebraic bundle in \cite[Theorem~4.6.60]{BCGP25}, or the analytic
+induction at a fixed Banach radius $n$ and weight $\nu$ in
+\cite[Theorem~4.6.61]{BCGP25}. In the second case the corresponding
+higher Coleman sheaf on the flag chart is
+$\mathcal F=\operatorname{HCS}_{w,\lambda}(M(\mathfrak m_w)_\mu)$,
+with the notation of \eqref{cv:twists}. In the first case take the
+corresponding finite algebraic Levi module and the external twist of
+\cite[Proposition~3.4.18]{BCGP25}. Work on the exact prescribed
+compact-character part of the source. In both cases the integrated
+coefficient on a cell chart is killed by $\mathfrak u_P^0$.
+Indeed the bundle is induced from the Levi of the moving parabolic,
+and its radical acts trivially on the fiber; translation of the frame
+transports this identity to the stabilizer at every flag.
+
+If $D=\bigcup D_a$ is the reduced boundary, set
+\[
+ B_\partial=
+ \operatorname{Cone}\bigl(R\Gamma_Z(U,\mathcal V(-D))\longrightarrow
+                          R\Gamma_Z(U,\mathcal V)\bigr).
+\]
+For a diagram of sheaves $N_J$ on the nonempty intersections
+$D_J=\bigcap_{a\in J}D_a$, put
+\[
+ \Phi(N_\bullet)=
+ \operatorname{Tot}_{J\ne\varnothing}
+ R\Gamma_{Z\cap D_J}(U\cap D_J,N_J),\qquad
+ \deg(J)=|J|-1.
+\]
+The face maps are restrictions with the alternating signs. The
+space underlying $D_J$ is reduced at each level, and its log structure
+is the pullback of the ambient log structure. When the labels split
+all the corresponding faces and their permutation maps are retained.
+The construction also makes sense for a finite cover with these
+labels and its descent diagram.
+
+\subsection{A compact operator on the boundary arrow}
+
+\begin{lemma}\label{fi:cone}
+For $t\in T^{++}$ the positive correspondence on the two terms
+defining $B_\partial$ gives a potent compact endomorphism of a
+bounded projective Banach model of the boundary cone. For a
+slope-adapted local factor $Q$ of a compact power, the model has
+a chain direct summand $B_\partial(Q)$. In particular its cohomology
+embeds in that of the model, in every degree.
+\end{lemma}
+
+Common acyclic covers put the supported restriction maps and the
+compact operator on one complex. A polynomial factorization then
+separates the finite-slope summand from its complement on the
+cone.
+
+\begin{proof}
+Use common finite acyclic affinoid covers in the supported restriction
+pair, including common refinements on the correspondence; see
+\cite[Lemmas~2.5.18, 2.5.19, 5.2.6]{mctHigherColeman}. The two coefficient
+sheaves are locally projective Banach sheaves. For the cusp term
+tensor by its invertible ideal before taking the cover complex.
+On a correspondence $X_2\xleftarrow{p_2}Y\xrightarrow{p_1}X_1$,
+write $I_1,I_2,I_Y$ for the three reduced ideals. Use the natural
+map $p_2^*I_2\to I_Y$ and the subcanonical trace
+$Rp_{1*}I_Y\to I_1$ of \cite[\S4.2.1]{mctHigherColeman}. These commute with
+the inclusions in the structure sheaves and the ordinary trace.
+The map on the analytic induction is linear over $\mathcal O_Y$.
+Thus its tensor product with $p_2^*I_2\to I_Y$ defines the map
+of the two-term coefficient diagram. At a ramified divisor the
+ideals at the two levels can have different multiplicities.
+
+In local generators the map of the invertible ideals is
+multiplication by a bounded analytic function of the base. The
+improvement of radius in the modified torsor map
+\cite[Lemma~6.3.10(2)--(3)]{mctHigherColeman} is in the Levi variable.
+Multiplication by the base function commutes with this intermediate
+restriction. The strictly positive action shrinks the base domains
+as in \cite[Theorems~5.3.7, 6.4.3]{mctHigherColeman}. The finite-cover
+factorization in \cite[Lemma~2.5.27]{mctHigherColeman} consequently has both
+the base compact restriction and the coefficient compact
+restriction on this same diagram. For a finite-rank algebraic
+bundle the finite fiber needs only the base compact restriction.
+Conjugating by a bounded change of trivialization and subsequently
+applying bounded trace preserve compact operators. In the
+quasi-Stein calculation use the compact factorization through a
+Banach stage of \cite[Lemmas~2.4.10, 6.1.18]{mctHigherColeman}; the two covers,
+their refinements and the one map of coefficients have a common
+index in that finite-stage construction.
+
+For precision about the induced endomorphism, take the bounded
+pullback, restriction, coefficient and trace chain maps of
+\cite[Lemma~5.2.6]{mctHigherColeman}, first as a zigzag on the arrow.
+A refinement between bounded projective Banach models is inverted
+by a bounded homotopy inverse there. This may also be done on the
+arrow: replace it by the mapping cylinder inclusion, which is
+degreewise split with projective source and quotient. Such a
+bounded diagram lifts against strict acyclic diagrams by successively
+lifting the generators of the source and of the quotient, starting
+in the last degree. Equivalently its mapping complex into an
+acyclic diagram is the fiber of the map between the two endpoint
+mapping complexes and the cross mapping complex, all acyclic.
+Thus the given zigzag specifies a bounded homotopy
+$h$ with $d h+h d=T_B f-fT_A$, where $f:A\to B$ denotes the
+cusp-to-full chain map. Compact representatives for powers of the
+endpoint actions can be substituted in this square: add to $h$
+the endpoint homotopies composed with $f$ on the appropriate side.
+For a common such power the prescribed endomorphism of the cone is
+\[
+ \begin{pmatrix}T_B&h\\0&T_A[1]\end{pmatrix}.
+\]
+Its square has compact diagonal and upper right entry
+$T_Bh+hT_A[1]$, which is also compact. This proves potent
+compactness for the specified endomorphism of the arrow.
+Multiplication by the scalar in \eqref{cv:operators} respects the
+construction. Apply \cite[Proposition~6.1.11, Remarks~6.1.12--6.1.16]
+{cvBP} to a compact lift of this power on a $Q$-adapted piece.
+The entire-function projector of the lift commutes with the
+differential and gives the asserted direct sum. The complementary
+summand has invertible reciprocal factor $Q^*(T)$.
+\end{proof}
+
+\subsection{Evaluation into one integral stage}
+
+The marked dyadic tower carries the Hodge--Tate map $\pi$ and the
+Hodge--Tate identification with the marked de Rham Levi torsor.
+A Banach stage $F_r$ of $\mathcal F$ on a flag affinoid is given
+in a Gauss frame by functions on an affinoid neighborhood in the
+opposite unipotent, or by a finite algebraic fiber. Use its
+orthonormalizable lattice $F_r^+$. Put $K\trianglelefteq K_0$
+sufficiently small to integrate the Lie action and preserve this
+lattice. On $D_J$ take the actual pulled-back coefficient
+\[
+ \mathcal L_{r,J}^+=
+ \widehat{\mathcal O}_{J}^{+}\widehat\otimes
+              \pi^{-1}F_r^+
+\]
+in a trivialization, with its original frame action. Here the tensor
+is over the integral flag chart, and the resulting lattice is given
+by the completed free sum in the unipotent coordinates. The
+notation for the coefficient includes descent on the joint frame
+and logarithmic root cover. Write
+\[
+ A^+_{r,K,J}=R\nu_{K,J,*}\mathcal L_{r,J}^+,\quad
+ A_{r,K,J}=R\nu_{K,J,*}(\mathcal L_{r,J}^+[1/2]),\quad
+ M_{r,K,J}=\mathcal H^0 A_{r,K,J}.
+\]
+Here $\nu_{K,J}$ goes to the analytic site at the indicated finite
+level. Both the integral frame-group nerve and the root nerve are
+retained. In a finite affinoid cover the notation $r$ can stand for
+a compatible finite collection of radii on opens and intersections.
+
+\begin{lemma}\label{fi:entrance}
+After a finite dyadic pullback there is a natural map on the
+chosen supported diagram
+\begin{equation}\label{fi:factor}
+ B_\partial\longrightarrow
+ \Phi(M_{r,K,\bullet}[0])\xrightarrow{\Phi(j^+)}
+ \Phi(A^+_{r,K,\bullet}[1/2]).
+\end{equation}
+The group, radii and finite frame markings can all be fixed before
+choosing an auxiliary tame correspondence.
+\end{lemma}
+
+The dyadic marking identifies the factors of the reduced
+coefficient action. Tracking this decomposition through the maps
+gives the required factorization while keeping the target
+integral.
+
+\begin{proof}
+The full dyadic marking identifies the pullback of the reduced de
+Rham torsor on a pregood affinoid with the marked homogeneous
+Levi torsor by \cite[Propositions~4.4.27, 4.6.15]{mctHigherColeman}. Use Gauss
+sections on its cell charts; their changes are the stabilizer maps
+in \cite[Proposition~3.3.11]{BCGP25}. Let $x(\widetilde y)$ be the
+resulting de Rham frame, retaining the Tate marking of the period
+comparison. For a section $\varphi$ on the BP torsor put
+\begin{equation}\label{fi:ev}
+ f_{\widetilde y}(m)=\varphi\bigl(x(\widetilde y)wmw^{-1}\bigr),
+ \qquad m\in M_{w,r}.
+\end{equation}
+Take $wM_{w,r}w^{-1}$ inside the analytic domain of the initial
+induction and shrink so that its Borel ball kills the finite
+character. The defining BP right character on $b$ is
+$(w_M\kappa)(b^{-1})$, where $w_M\kappa=-w\mu$.
+Hence $f(mb)=\mu(b)f(m)$ in the conjugated Levi coordinates.
+By \cite[Remark~3.4.4]{BCGP25} this is precisely the analytic
+model of the completed Verma dual, with action
+$\rho(h)f(m)=f(h^{-1}m)$. A frame change by $h$ changes values by
+$f_{xh}(m)=f_x(hm)$, the required inverse action on coordinates.
+For an algebraic bundle the same expression evaluates its matrix
+coefficients in the finite algebraic fiber. The associated-bundle
+descent therefore gives a morphism of sheaves in both cases.
+
+Formula~\eqref{fi:ev} is pullback along a morphism of affinoid
+domains in their base and Levi variables. In spectral norms its
+norm is at most one on a single product chart; after bounded
+changes of trivialization use the maximum of finitely many
+constants. The entire source Banach ball consequently goes to one
+coefficient stage. On an intersection, restriction to a smaller
+germ ball is allowed. Order the finite incidence and cover
+indices by face degree, choosing the common smaller radius at each
+intersection; a bounded transition on the flag lattices can be
+made integral by enlarging the lattice on its target by a power
+of two. Induction gives one finite integral diagram, and on each
+finite orbit of markings the lattices are transported together.
+These rescalings do not change its rational maps. On a single
+chart use the original Gauss lattice and shrink $K$ so its
+integrated coaction on the coefficient is trivial modulo $2$
+as in the proof of \cite[Theorem~4.5.4(1)]{BCGP25}. Geometrically,
+a sufficiently small group preserves the Gauss ball and acts on
+its Tate algebra by substitutions congruent to the identity;
+the operator norm estimate follows for all monomials, hence for
+their completed free sum. These operations use only the fixed
+finite dyadic diagram. The finite character is still recorded by
+all the labels of the cover in \cite[Proposition~6.3.7]{mctHigherColeman}.
+
+The section \eqref{fi:ev}, including the action on the marked
+point, thus satisfies the compact descent relation and gives a
+section of $M_{r,K,J}$ on restriction to each actual closed face.
+Restriction is performed in the formula itself. It agrees with
+all further restrictions, and with multiplication by a boundary
+equation. At finite level the augmented incidence sequence for
+$\mathcal O_D$ is exact: in local coordinates for an SNC divisor
+the two-term complexes $[\mathcal O\to\mathcal O/(x_a)]$ for the
+separate coordinates tensor to the resolved ideal
+$(\prod_a x_a)$ in degree zero. This follows successively since
+the remaining parameters are nonzerodivisors on all previous
+coordinate intersections. The resulting sequence consists of the
+full term, followed by the single, double, and successive
+intersections. It remains strictly exact with a locally
+orthonormalizable Banach module: the coherent image and quotient
+norms on each affinoid are equivalent to their quotient norms,
+so a bounded lift of each coordinate with uniform norm bound
+carries a null family to a null family. Pass to a direct summand
+for a projective coefficient. This identifies $B_\partial$ with
+the finite supported incidence totalization for $\mathcal V$.
+For a level change use the actual map of reduced boundary ideals
+and the full inverse image of the labels. This proves the first
+map of \eqref{fi:factor}. Apply Proposition~\ref{ib:descent} on
+each intersection with its induced ambient log structure for
+the second map. The rational source retains its original character
+projection at $K_0$; the finite pullback to $K$ uses all the
+markings and places no averaging operator on the integral target.
+\end{proof}
+
+\subsection{The augmentation on the entire incidence diagram}
+
+Write $\mathcal O_X^{\rm sm}$ and $\mathcal O_J^{\rm sm}$ for the
+colimits of the finite-level structure sheaves on the ambient
+tower and on the reduced faces. Use $\operatorname{VB}_X$ as in
+\cite[\S4.5.1]{BCGP25}. On a face denote by
+$\operatorname{VB}_J(\mathcal F)$ the filtered colimit over
+coefficient stages and small levels of $A_{r,K,J}$ on the smooth
+tower, and by $\operatorname{VB}_J^0$ its degree zero.
+
+\begin{lemma}\label{fi:facebase}
+On each closed face the natural coefficient-restriction map is
+an isomorphism
+\[
+ \mathcal O_J^{\rm sm}
+ \otimes^{L}_{i_J^{-1}\mathcal O_X^{\rm sm}}
+ i_J^{-1}\operatorname{VB}_X(\mathcal F)
+ \xrightarrow{\ \sim\ }\operatorname{VB}_J(\mathcal F).
+\]
+The map of the face diagrams from the zeroth cohomology
+coefficients into these derived coefficients has a retraction.
+Its cohomology coefficient in degree $b$ is the degree-zero
+module tensored with $i_J^*\Omega_X^b(\log D)(-b)$, in the
+arithmetic normalization.
+\end{lemma}
+
+Restrict the completed coefficient to the face before taking the
+cohomology of the normal subgroup. Its exterior classes account
+for the additional Tate factors in the comparison map.
+
+\begin{proof}
+Restriction of the actual completed coefficient gives the map by
+adjunction. To compute it use the proof of
+\cite[Theorem~4.5.4(1), (4.5.6)--(4.5.10)]{BCGP25}.
+Let $A$ be the finite-level affinoid algebra, $B$ the completed
+ring on the dyadically marked tower, and $P=B\widehat\otimes F_r$
+the marked coefficient (tensor over the flag algebra). With $K$
+small relative to $r$, the evaluation following (4.5.10) is
+a $K$-equivariant isomorphism
+\[
+ B\widehat\otimes_A M\xrightarrow{\sim}P,\quad M=P^K,
+ \qquad M\text{ a direct summand of }c_0(I,A).
+\]
+Pull this isomorphism to the actual joint frame and root cover
+of the face. The structure map to its reduced ring kills all the
+roots of the vanishing coordinates. For the structural coefficient,
+descent on this cover gives the ring $A_J$ of the finite-level
+reduced face in degree zero. Indeed on adjoining the independent
+roots the finite frame covers become finite \'etale by the
+normalization and Abhyankar calculation preceding (4.5.6).
+They remain so after restriction. Rational almost purity removes
+the frame nerve over the root cover. The remaining root-group
+invariants are the integral-exponent monomials in the surviving
+coordinates, with the \'etale base restored by descent; the
+ghost factors for vanishing coordinates fix all these functions.
+This is the structural example in
+\cite[Example~2.2.7(5), Proposition~3.4.1]{senRCG}. Equivalently
+one may use the rational degree-zero calculation with the two
+nerves taken in the opposite order.
+
+The structural degree-zero equality uses the induced Banach
+topology (restriction to invariant Gauss monomials has the same
+norm). For a coefficient $c_0(I,A)$ the invariants are taken
+coordinatewise and satisfy the same null-family condition over
+$A_J$. The idempotent cutting out $M$ commutes with these
+operations. Thus the map on degree-zero models is
+$M\to A_J\widehat\otimes_A M$. For higher degrees,
+\cite[Proposition~3.4.1, (3.13)--(3.14)]{senRCG} identifies the
+restriction of the geometric Sen operator to this strict face
+and computes the analytic-site direct images by its Higgs complex.
+For the analytic site, (3.14) there requires an almost free
+reduction in the Kummer-\'etale topology. Work locally on each
+of the finite toric charts fixed in Lemma~\ref{fi:entrance}.
+Choose $\varpi\in\mathcal O_C$ with $\varpi^2=2$.
+On the joint cover the Gauss vectors form a basis of the
+completed free sum. Modulo $\varpi$ this becomes a direct sum,
+since a null family has only finitely many entries outside
+$\varpi$ times the unit ball. The marking group acts on these
+basis vectors by the identity modulo $2$, hence also modulo
+$\varpi$. The root group acts on the structural coefficients,
+and no frame change remains on the basis modulo $\varpi$.
+The resulting descent datum is therefore the direct sum of
+the structural ones. Equivalently the reductions of the basis
+vectors give a map from that sum on the Kummer-\'etale site
+whose pullback to the trivializing cover is an almost
+isomorphism. This verifies the lattice hypothesis on the
+ambient chart. Rescaling a chart lattice by a fixed power of
+two transports the same basis calculation. Restriction to a
+face preserves it, with the ghost actions still present. The Sen operator is zero on the ambient coefficient
+by the $\mathfrak u_P^0$ action in
+\cite[Theorem~4.5.4(2)--(3) and its proof]{BCGP25}. Hence its
+restriction is zero as well. Functoriality of the Sen map and of
+cup products identifies the map in each degree with the preceding
+map in degree zero tensored with restriction of the ambient
+logarithmic exterior factor. All normal factors of the root group
+occur in this calculation, including at a zero-dimensional face.
+
+For the derived tensor, resolve $A_J$ at a smooth level by the
+finite Koszul complex of the vanishing boundary parameters. Each
+coherent image has its quotient norm topology, so the null-family
+lifting argument of Lemma~\ref{fi:entrance} proves strict exactness
+off degree zero after tensor with $c_0(I,A)$. It passes to its
+idempotent summands and to their tensor products with finite
+vector bundles. The same calculation computes base change on the
+smooth tower: the relative derived tensor over a filtered diagram
+of algebras is the colimit of the common-stage relative derived
+tensors. Indeed compute the relative tensor by the two-sided bar
+construction; in each simplicial degree finitely many indices
+may be taken equal by cofinality of the diagonal, and geometric
+realization commutes with filtered colimits. Use the cofinal
+tower of principal levels on a fixed smooth fan. In a fixed
+cusp marking the central unipotent consists of $1+B$ with $B^2=0$,
+so sufficiently deep principal congruences scale its central
+lattice by successive powers of two. A fixed cone remains smooth
+in the rescaled lattice. Split branches are retained as distinct
+labels. The Koszul calculation therefore uses the reduced
+intersection at each level, before taking its colimit. In
+particular the argument only uses the natural map from the
+bottom-level quotient to the actual reduced perfectoid face.
+There is no higher Tor on the computed cohomology modules.
+The bounded cohomology base-change spectral sequence now proves
+that the displayed restriction map is a quasi-isomorphism.
+
+The ambient multiplication formula
+\cite[Theorem~4.5.4(2), (4.5.11)]{BCGP25} has as structural factor
+the exterior differential graded algebra with zero differential.
+Apply its augmentation in \cite[Definition~4.5.13]{BCGP25};
+\cite[Remark~4.5.14]{BCGP25} identifies the result with
+$\operatorname{VB}_X^0(\mathcal F)$. Composed with the canonical
+degree-zero inclusion it is the identity, since multiplication by
+the structural unit represents that inclusion. Restrict this
+one ambient retraction to all faces using the natural isomorphism
+just proved. Transitivity of restriction yields a retraction on
+the entire incidence diagram. No local splitting of the Sen
+complex has to be glued. For example, the log point in a
+one-dimensional disc has the surviving normal cohomology
+$\Hom_{\rm cont}(\Z_2(1),C)=C(-1)$, as the exterior factor predicts.
+\end{proof}
+
+\subsection{Detection on the original tower}
+
+\begin{theorem}\label{fi:injection}
+For either specified standard coefficient, fix a degree $i$ and
+a local Fredholm factor $Q$ in Lemma~\ref{fi:cone}. After
+extension of scalars to $C$, \eqref{fi:factor} induces an injection
+\[
+ H^i(B_\partial(Q))\lhook\joinrel\longrightarrow
+ H^i\!\left(\Phi(A_{r,K,\bullet}^+[1/2])\right).
+\]
+The target is the rationalization of the actual integral
+supported diagram at the chosen stages. The injection commutes on
+cohomology with good-prime pullback and sum trace on the marked
+correspondence diagram.
+\end{theorem}
+
+Derived completeness identifies the reductions of the integral
+diagram. To test the kernel, pass from its rationalization to
+the smooth tower. The augmentation there detects the degree-zero
+coefficient, and reversing finitely many transitions acts on
+the original summand by a power of an invertible operator.
+
+\begin{proof}
+By Proposition~\ref{ib:descent}, the integral object is
+derived complete up to almost isomorphism. Its derived quotient
+modulo $2^s$ is the true finite-coefficient descent, and
+$M_{r,K,J}[0]\to A^+_{r,K,J}[1/2]\to A_{r,K,J}$ is the
+zeroth truncation inclusion. On proper direct images and
+quasi-compact quasi-separated tests the same proposition
+commutes rationalization with sections. Support fibers and the
+finite incidence totalization preserve the comparisons. Use
+the finite stage of the compact factorization for a
+neighborhood presentation.
+
+Map the rational diagram to its level and coefficient colimit,
+then to the Bruhat-support object by the maps of
+\cite[Lemmas~4.6.31, 4.6.32 and the proof of Theorem~4.6.60]
+{BCGP25}. On a full marking \eqref{fi:ev} induces the germ map
+of \cite[Lemma~4.6.6, Remark~4.6.9]{BCGP25}; for the analytic
+induction its right-character and frame rules were checked in
+Lemma~\ref{fi:entrance}. Changing the external parameter multiplies
+the positive operator by the character in \eqref{cv:operators}.
+On the smooth tower the image from the original invariant
+level has the specified invariance and exact compact character
+by equivariance of pullback and evaluation. One can equivalently
+apply that character projection on its rational finite orbit.
+
+The smooth supported incidence object with degree-zero
+coefficients computes the cusp-to-full cone for
+$\operatorname{VB}_X^0(\mathcal F)$. Indeed on the finite models
+of \cite[Lemmas~4.6.32 and 4.6.45]{BCGP25} the degree-zero
+modules are locally direct summands of orthonormalizable modules.
+Apply the finite strictly exact SNC resolution in
+Lemma~\ref{fi:entrance}; its restrictions are the degree-zero
+models of Lemma~\ref{fi:facebase}. The cusp term is the smooth
+boundary ideal times the degree-zero coefficient, as in
+\cite[Theorem~4.5.4(5) and its proof on pp.~81--82]{BCGP25}.
+Transitions use restriction and the natural inclusion of the
+pulled-back ideal in the reduced upper ideal. Filtered colimits
+commute with the finite support and incidence diagrams. This
+identifies the arrow and its connecting maps on the smooth tower.
+
+Denote the resulting smooth supported object with degree-zero
+coefficients by $M_\infty^\partial$, and the one with derived
+coefficients by $A_\infty^\partial$. Support, totalization and
+the specified transition functors preserve the retraction from
+Lemma~\ref{fi:facebase}. Consequently
+$H^i(M_\infty^\partial)\to H^i(A_\infty^\partial)$ is injective.
+Here is a direct kernel test for the map into
+$H^i(M_\infty^\partial)$, before finite-slope localization.
+The fixed source maps into the unipotent invariants on the
+filtered colimit of the translates of the support pair of
+\cite[Lemmas~4.6.31, 4.6.32]{BCGP25}. Compact unipotent invariants
+are exact on these smooth cohomology representations. Each orbit
+of a smooth vector under the compact group is finite, and the
+normalized finite orbit sum lifts an invariant class. The external
+algebraic character is trivial on the unipotent. On the compact
+torus first remove its algebraic factor and retain the prescribed
+finite character on all its markings. Thus vanishing in the
+underlying cohomology implies vanishing in the invariant colimit.
+At a fixed translate the cofinal levels have Iwahori decomposition
+$K_U K_{\bar B,n}$, and the extra full compact torus acts on the
+finite marking quotient as in the proof of
+\cite[Theorem~4.6.60, pp.~102--103]{BCGP25}.
+
+Consequently, if a source class dies in $H^i(M_\infty^\partial)$,
+its representative vanishes after finitely many forward
+transitions in level, support translate, compact approximation
+of support, and analytic radius. Here filtered colimits are exact,
+and passing to cohomology of a finite support and incidence
+diagram commutes with them. For each such transition $a$ between
+the cofinal models there is a reverse correspondence $b$ with
+$ba=U_t^k$ on the earlier stage, for some $k>0$. For changing the
+support translate it is the translation, restriction and
+unipotent trace in the first factorization of the proof of
+Theorem~4.6.60 on p.~102. For the finite-level and support
+indices use the two factorizations on p.~103 of the same proof.
+For the Verma radius use the improvement in
+\cite[Lemma~6.3.10(2)--(3), Theorem~6.4.10]{mctHigherColeman}.
+Choose a sufficient power of $t$ to carry the earlier, larger
+argument ball into the smaller ball on which the later function
+is given, evaluate the modified torsor pullback there, and trace.
+After the forward germ restriction its composite is exactly
+the earlier positive correspondence. In a change requiring several
+radii or support steps, use these factorizations successively.
+All the equalities hold on the cusp-to-full arrow. Its trace is
+the compatible trace of ideals and its multiplication is
+independent of the fiber radius, as checked in
+Lemma~\ref{fi:cone}. The powers commute with forward transitions.
+Reversing a finite sequence in reverse order therefore shows
+that a power of the original corrected $U_t$ kills the class.
+This operator is invertible on $H^i(B_\partial(Q))$ by its
+actual Fredholm decomposition. The class was zero already on
+the original summand. This uses the cofinal geometric transitions,
+which also account for the stronger solid localization
+distinguished in \cite[Remark~4.6.51]{BCGP25}.
+
+The composite from the source via $H^i\Phi(A^+_{r,K,\bullet}[1/2])$
+and $H^i\Phi(A_{r,K,\bullet})$ to $H^i(A_\infty^\partial)$
+equals the composite via $H^i(M_\infty^\partial)$, by the
+zeroth truncation identity on every face. The latter composite
+is injective. This detects the kernel already at the fixed
+rationalized integral stage.
+
+On the fully marked good-prime correspondence its two legs
+transport the same dyadic level, de Rham torsor and Hodge--Tate
+coordinate, including its Tate marking
+\cite[Proposition~4.4.27, Remark~4.4.28]{mctHigherColeman}. The maps therefore
+pull back the same support pair, flag coefficient and integral
+chart lattice. Formula~\eqref{fi:ev} agrees on the two legs.
+On a splitting root and frame cover the transfer is the sum over
+the actual sheets. It descends to the marked log groupoid,
+commutes with restrictions and face incidence, and preserves
+the lattice. For instance the map $x=y^e$ has $e$ sheets over a
+root marking and its trace on a constant is multiplication by
+$e$, also above the log point of the divisor. On the coherent
+side ordinary and subcanonical transfer have the indicated
+compatibility by \cite[\S4.2.1]{mctHigherColeman}. This proves equivariance on
+the actual pullback and trace diagram. When compatible fans are
+refined, compare the given maps on their common refinement;
+the finite sheet sum belongs to the transfer leg. No assertion
+of invariance of arbitrary integral complexes under birational
+maps enters the kernel test. The tame operator commutes with the
+dyadic positive operator on source cohomology by composition on
+the common markings. The generalized kernel of $Q^*(T)$,
+hence the source summand, is preserved.
+\end{proof}
+
+In particular, if $H$ is one such operator and $H-h$ acts
+injectively on the indicated target cohomology, then every
+$(H-h)^a$ is injective there. The generalized $h$-primary in the
+finite spectral source is zero. Applying this criterion to an
+integral Hecke character requires an independent calculation of
+the actual boundary action. The source-to-target injection uses
+only the rational Fredholm summand on the source.

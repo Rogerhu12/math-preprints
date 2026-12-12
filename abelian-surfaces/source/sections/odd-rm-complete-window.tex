@@ -1,0 +1,303 @@
+\section{An endomorphism field ramified at an odd prime}
+\label{orr:section}
+
+Odd ramification permits the quadratic endomorphism field to be
+kept disjoint from the radical fields used in choosing auxiliary
+primes. The construction combines this disjointness with the full
+framed dyadic deformations to obtain the Betti window and its
+geometric edges on the same tame level.
+
+\begin{theorem}\label{orr:window}
+Let $A/\mathbf Q$ have geometric endomorphism algebra a
+real quadratic field $M$ and quadratic endomorphism field
+$K$ ramified at an odd prime. There exists a totally real
+solvable Galois extension $F/\mathbf Q$ disjoint from $K$
+over which the following data exist simultaneously. The field
+may depend on the local preparations and the precision of the
+marking.
+\begin{enumerate}
+\item A fixed tame level and a scalar-two distribution
+window over the effective Taylor parameters, with an
+original arithmetic ball centred at $A_F$ and first
+readings on a finite flat cover. The old dyadic
+coordinates are the full crystalline ones in potential
+toric rank zero and the full ordered semistable ones
+in potential toric rank two.
+\item The actual regular approximations and scalar-two
+characters of Theorem~\ref{dbn:nearby} and the Iwahori
+windows of Theorem~\ref{dib:window}, with the common
+word comparisons of Proposition~\ref{dmt:identify}
+and the logarithm tests of
+Remark~\ref{rem:asmp-log-mixed-traces}. The original
+compact diagram satisfies Proposition~\ref{dqc:diagram}.
+The spin trace determinant $D_4$ is a unit on each
+retained primary after shrinking.
+\end{enumerate}
+These assertions include arbitrary polarization, the
+two possible behaviours of an unramified prime two in
+$K$, and ramification of two in $K$.
+\end{theorem}
+
+Odd ramification keeps the endomorphism field separate from the
+radical extensions used for the auxiliary primes. The local
+constructions preserve this disjointness while placing both
+endpoints on common crystalline or split toric balls. Propagation
+from the Betti component over the auxiliary surface then gives
+simultaneous good, dyadic and mixed word readings at the original
+end.
+
+\begin{proof}
+Reduce the polarization by Proposition~\ref{pol:squarefree}.
+The rational isogeny identifies the endomorphism algebras
+with Galois action and the rational Tate modules at every
+prime. The surface is geometrically simple because $M$
+contains no proper idempotent. The toric rank after
+semistable extension is zero or two by
+Proposition~\ref{prop:rm-toric-rank}. Choose the normal
+dyadic completion to give split semistable reduction,
+include the local field of the odd polarization quotient,
+and retain the full polarized order at two. None of
+these choices requires a principal polarization on
+a rational surface in the isogeny class.
+
+The radical extension $\mathcal P$ is unramified at
+odd primes, since the discriminants of $X^{2^j}-2$
+and of the $2$-power cyclotomic polynomials have no
+odd prime divisor. Thus $K\not\subset\mathcal P$.
+Fix both lists of Lemma~\ref{lem:asmp-rm-matrix-tables}
+and its bound $d_0$ in the chosen paired lattice.
+With $a_0\in\{0,1\}$ the valuation of the last
+polarization divisor, choose
+\[
+ N\ge 100(d_0+a_0+3)
+\]
+and increase it for the fixed lattice and local losses
+in Proposition~\ref{prop:asmp-rm-gauss-chart}.
+Use the following old local choices before applying
+Theorem~\ref{nd3:pair}.
+
+In the potentially good case take the framed ball and
+cluster cover of Lemmas~\ref{dcy:local} and~\ref{dcy:monic}.
+Here the use of those local calculations is justified as
+follows. The odd isogeny is a paired isomorphism at two.
+The unrefined framed ring only fixes the multiplier and
+the filtration ranks of $H^1$, which are two and two.
+The pure semisimple crystalline return follows from good
+reduction and semisimplicity of the Frobenius endomorphism
+of the special fibre. The smoothness and approximation
+arguments there impose no endomorphisms on a lift.
+The nearby actual auxiliary point has the identical return
+polynomial by the auxiliary five-power comparison in
+Lemma~\ref{dcy:local}. The four roots have total valuation
+two in residue-cardinality units, so choose one $S_v$ of
+valuation at most $1/2$ at each place. Keep the whole
+cluster of multiplicity $m_v$.
+
+In rank two use the calculation of Lemma~\ref{dto:old}.
+The local data are the split lattice, its symmetric Kummer
+extension with nonsingular valuation pairing and a marked
+odd quotient. The proof there first transports the full
+five-adic local action and then uses paired two-power
+torsion to put the actual points in a single neighbourhood
+of the split divisor. These steps use the toric rank and
+the local polarization, both as specified here. In
+particular they put the two points on the divisor for
+\emph{both} isotropic orders in advance. The deformations
+allow variation of the extension and of the hyperbolic
+coordinate without requiring the two endomorphism planes
+to persist. Their unpowered readings are $1+b_v$.
+
+In either case the framed balls have dimension
+$10+3[F_v:\mathbf Q_2]$ and their matrix variation is in
+$2^N\mathcal R_{a_0}$ on a strict enlargement. Take the
+odd and real neighbourhoods of Proposition~\ref{oob:balls}
+with the enlargement at three of Theorem~\ref{nd3:pair}
+when the reduction there is potentially good. Its ten
+unramified coordinates have the same completed germ at
+each actual endpoint by Lemma~\ref{nd3:unramified}.
+Call the number of old places, including the archimedean
+ones, $s_0$ and write $d=[F:\mathbf Q]$ on the final
+ground. The full old dimension is $10s_0-d$, since the
+real orbits contribute six each and the degrees at two
+sum to $d$.
+
+Apply Theorem~\ref{nd3:pair} with the two finite lists.
+Part (2) of Theorem~\ref{thm:asmp-simultaneous-geometric-pair}
+applies by odd ramification. It gives $K\not\subset F$
+and simultaneous based readings $(X,X,1)$ for all list
+elements through the required precision, in the order
+including its divided block. It gives the genuine
+polynomial path, the relative splitting at old places
+and the radical-kernel lifts. The available source for
+the auxiliary $B$ is holomorphic of scalar weight two,
+with cuspidal spin transfer over this $F$. All these
+are conclusions about one pair. The order congruences
+preserve the matrix basis at both ends: the determinant
+on the sixteen ordinary matrix columns has valuation
+at most $d_0<N$ at the first end and the same valuation
+at the second. The trace pairing in matrix units pairs
+each off-diagonal unit with the transposed one, so the
+trace Gram determinant is up to sign the square of that
+column determinant. Its nonvanishing survives conjugation,
+duality and scalar twists. This supplies the common
+words for the Betti tests.
+
+Proposition~\ref{prop:asmp-rm-gauss-chart} now supplies
+the selected graph and its relative minor. In its finite
+test quotient include the determinant precisions of
+both endpoints. Apply
+Proposition~\ref{prop:asmp-regular-paired-limits} to its
+radical words and all conjugate systems. This preserves
+the tested classes and discriminant valuations. In a
+slot interchanging the two planes the original root
+multiset is its own negative. Use part (3) of that
+proposition, which only requires the stronger separation
+on the donor readings. The central Laurent operation
+then has nonzero limiting value at both ends. The
+discriminant probe for the middle test is taken
+independently, by the commutator choice in the proof of
+Lemma~\ref{irb:probes}: the derived projections on the
+original planes are the two special linear groups and
+that on the auxiliary is symplectic. A diagonal torus
+in each projection has members with four distinct
+eigenvalues. Pulling these nonempty opens back to the
+connected joint derived group and intersecting over
+the finitely many conjugates gives a nonempty open.
+The fixed split-prime ratio test holds at both actual
+surfaces by purity. Their residual determinant laws
+agree on all words, by constant binary action or the
+two fixed graded actions of the paired path.
+
+These verifications give the positive Betti construction
+of Theorem~\ref{irb:betti} also in the present case.
+Indeed its use of the imaginary field was to construct
+the simultaneous Gram basis and compatible pair, just
+obtained here by the two lists. The local parahoric
+vectors at $B$ are those of Lemma~\ref{dso:local}
+with the chosen roots or the toric unit. The uniform
+approximation of Lemma~\ref{dba:uniform} concerns $B$,
+whose full ternary image gives scalar geometric
+endomorphisms by Corollary~\ref{cr3:unit}. The tame
+level and the unitary central projection are fixed.
+Thus Proposition~\ref{prop:odd-rm-positive-weight-window}
+gives the actual middle module and
+Proposition~\ref{prop:odd-rm-donor-galois} its finite
+dominant source of dimension $2q+1$, with the indicated
+$q$ effective pairs of variables.
+
+In rank two apply the Betti alternative of
+Proposition~\ref{dto:tensor}. Its regular finite-stage
+tests are those just constructed, the ordered periods
+are available by Proposition~\ref{prop:odd-rm-dyadic-period-slice},
+and the relative minor is invertible before imposing
+the old equations by
+Proposition~\ref{prop:asmp-rm-gauss-chart}. Use the
+simultaneous reached tuple of orders. Its unmarked
+germs are the full ones chosen above. The relative
+Jacobian with old entries fixed is independent of
+the insertion of these ordered variables. The same
+based rows therefore work for the reached order.
+
+In rank zero use the crystalline comparison in the
+proof of Theorem~\ref{dbc:occupied} on this source.
+For precision, adjoining first lines to the dominant
+component gives a point over the donor by
+Proposition~\ref{prop:odd-rm-first-period-jet}. The
+scalar slice there has dimension at least $2q$ since
+only one equation was imposed. With $s_0$ frames and
+the interpolation variable its completed component
+has dimension at least $10s_0+2q+1$. The relative
+minor leaves $2q$ variables before any old condition.
+The fixed-multiplier old line incidences of
+Proposition~\ref{prop:odd-rm-critical-completion}
+are quotients of the product of the indicated
+independent quadric cones and smooth factors, of
+combined dimension $10s_0$ including odd and real
+places. The resulting parameter domain with the
+relative and interpolation variables has dimension
+$10s_0+2q+1$. The map to the completed source is
+finite by the closed-fibre calculation in
+Theorem~\ref{dbc:occupied}: the distinct slot roots
+recover the Taylor parameters, the common Gram basis
+leaves only scalar signs as symplectic stabilizers,
+and the projective line coordinates are fixed.
+A nonzero kernel in the domain would lower its
+dimension, so this map is injective. Setting the
+transverse variables to zero retains full support
+by lying over. Forgetting the line dominates the
+unrefined crystalline completion by the same local
+proposition, including for a repeated root. This
+proves dominance for the unmodified Betti source on
+the full crystalline chart, with its actual first
+readings on the chosen cluster cover.
+
+In either case the completed finite comparison gives
+a ball with an occupied sheet arbitrarily near the
+donor by Lemma~\ref{lem:asmp-analytic-finite-ball}.
+All remaining stabilized arithmetic relations hold
+on the enlarged base by the last assertion of
+Proposition~\ref{prop:asmp-rm-gauss-chart}. This
+uses its finite-fibre and dimension hypotheses
+just checked at $B$. In rank zero the enlarged base
+retains the product of the monic algebras of
+Lemma~\ref{dcy:monic}, with just one geometric point
+over either marked end and degree $m=\prod_v m_v$.
+In rank two take $m=1$.
+
+For each positive slot $i$ write $a_i$ for the constant
+coefficient of the tame matrix in the ordered basis of
+Lemma~\ref{dbc:conventions}. At either marked point this
+matrix is the identity. The four distinct Frobenius roots
+make evaluation of the degree-four algebra faithful there,
+so the four coefficients are $(1,0,0,0)$. In particular
+the two effective Taylor variables vanish, whereas the
+factor $1+a_i$ equals $2$. With $R_v$ the unpowered reading,
+$2=\varpi_v^{e_v}\eta_v$ and $Q_v$ the residue cardinality,
+the local contribution to the rational translation at
+scalar two is
+\[
+ \operatorname{Nm}(\eta_v)^{-1}
+ \left(\frac{Q_vR_v}{\operatorname{Nm}(\varpi_v)}\right)^{e_v}
+ =R_v^{e_v},
+\]
+since $\operatorname{Nm}_{F_v/\mathbf Q_2}(2)=Q_v^{e_v}$.
+Hence the controlling value in Theorem~\ref{dbr:return} is
+\[
+ a=8^q x^{M_0} G\prod_{i=1}^q(1+a_i)\prod_{v\mid2} R_v^{e_v}
+\]
+up to the same fixed nonzero integral scaling on the
+operator and its reading. Here the exponent $M_0$ is that
+of Proposition~\ref{prop:odd-rm-graph-middle}. The middle
+and central tests $x,G$ were chosen to be nonzero at both
+ends. Each $R_v$ specializes to the chosen nonzero root
+in rank zero and to one in rank two. The image of $a$ in each marked
+characteristic-zero residue field is therefore nonzero.
+It is a unit in the corresponding local fibre algebra
+even when that algebra has nilpotents. The formula on the occupied sheet uses
+the same ordered readings throughout.
+Thus the propagation proof of
+Theorem~\ref{dbn:nearby} applies on the selected
+punctured disc with its actual strict enlargement.
+In particular the norm of a test on the cover uses
+degree $m$ and one occupied sheet, so one takes tail
+slope greater than $m v_2(a(o))/\theta$ for the exponent
+of Theorem~\ref{thm:analytic-propagation}. Such a slope
+is available by
+Proposition~\ref{prop:odd-rm-graph-coefficients}.
+The simultaneous selection then works on a ball of
+the full original old and free parameters.
+Take the products of the sixteen basis words, local
+generators and the six logarithm words of
+Lemma~\ref{lem:asmp-six-logarithms} as additional
+good probes, before each finite-stage comparison.
+The coefficient laws use precisely the same finite
+quotients and unitary sheet. The common determinant
+remains nonzero after shrinking. The Iwahori and
+compact comparisons in the last paragraph of
+Theorem~\ref{irm:nearby} now apply: the parahoric
+vectors, middle factorization, bounded first slopes
+and common frame tests were all verified above.
+The mixed traces of
+Remark~\ref{rem:asmp-log-mixed-traces} use only
+these additional products. This proves both assertions.
+\end{proof}

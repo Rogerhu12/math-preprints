@@ -1,0 +1,381 @@
+\section{Betti occupation at a dyadic torus of rank one}
+\label{dtr:section}
+
+Let $A/\mathbf Q$ have geometric endomorphism ring $\mathbf Z$
+and potential toric rank one at two. Use the polarized isogeny
+reduction, order $\mathcal R_{a_0}$ and based covariant matrices
+of Theorem~\ref{dcy:occupied}. Fix a finite Galois extension
+$K/\mathbf Q_2$ over which the original reduction is split
+semistable, its period lattice is constant, and the chosen odd
+polarized quotient $A'$ and isogeny to it are defined. Include
+the local requirements of the geometric donor theorem in $K$.
+All these require only finite extension; the local Galois
+solvability and the global preparation are as in
+Section~\ref{sp:section}. Put $g=[K:\mathbf Q_2]$ and let $Q$
+be the residue cardinality. Use $H^1$ for the filtered
+semistable module and the individual unpowered Siegel reading.
+
+\begin{lemma}\label{dtr:old}
+For each prescribed comparison precision $N$ there is an
+actual framed fixed-multiplier semistable polydisc of type
+$(0,0,1,1)$ and dimension $10+3g$, centred at the two-adic
+representation of $A_K$. On a strict enlargement all Galois
+matrices differ from the centre by $2^N\mathcal R_{a_0}$
+in analytic norm. One can impose a marked geometric
+neighbourhood of $A'$ so that its local objects lie on this
+same polydisc in their paired comparison frames. They have
+split toric rank one, constant period lattice and the same
+Frobenius polynomial on their good elliptic quotient.
+The distinguished first reading is identically one. The
+assertion allows ordinary or supersingular good quotient
+and a repeated middle root.
+\end{lemma}
+
+The odd local quotient identifies the dyadic polarized lattices.
+The rank-one monodromy image recovers its low period line
+throughout the smooth semistable deformation germ. Shrinking a
+framed polydisc bounds all generator matrices and places both
+marked local systems on the same chart.
+
+\begin{proof}
+Use the sufficiently small actual marked geometric deformation
+of $A'$ from Theorem~\ref{thm:odd-geometric-donor} or
+Theorem~\ref{thm:rm-even-geometric-donor}. Here the base is
+dyadic and the coefficient prime for transport is five.
+On a closed coordinate polydisc over $K$ about $A'$ the
+geometric five-torsion is constant: after a finite Galois
+extension splitting the central fibre, continue its points
+by the inverse function theorem for the finite \'etale
+cover, shrink to a common radius in $|K^\times|$, and use
+the degree to exhaust the cover. Over $\widehat{\overline K}$
+no connected cyclic cover of degree five exists on this
+disc. Indeed the factoriality and unit calculation in the
+proof of Lemma~\ref{oob:transport} apply to this Tate algebra
+over the complete algebraically closed field. The character
+summand for a generator of the character group of a cyclic
+torsor is invertible, and its fifth tensor power maps
+isomorphically to the base by multiplication, as is seen
+on an \'etale trivialization. It is free by factoriality.
+The fifth power of a generator is thus a unit, a constant
+times $1+h$ with $\|h\|<1$. The constant has a fifth root
+and $1+h$ has one by Hensel's lemma since five is a dyadic
+unit. Rescaling the generator splits the torsor. At every
+$5^r$ level the geometric image is a five-group by the first
+level comparison. A nontrivial such image has a quotient of
+order five and would give a connected cyclic torsor.
+Consequently the same disc splits the geometric torsion
+at every level. Evaluating the unique sections through
+torsion points at the two $K$-rational fibres gives compatible
+$G_K$-equivariant isomorphisms, by uniqueness also for
+addition and multiplication by five. Thus $T_5Y\simeq T_5A'$
+for each of the local objects $Y$ on this disc.
+The comparison $V_5A'\simeq V_5A$
+by isogeny is only needed over $\mathbf Q_5$. Unipotence of
+inertia gives semistability over $K$ by
+\cite[Expos\'e~IX, Proposition~3.5 and Th\'eor\`eme~3.6]{SGA7I}.
+The nondegenerate monodromy pairing on the toric lattice
+shows that the rank of monodromy, hence the toric rank, is
+one. The three weight pieces give the degree-one period
+lattice, the rank-two cohomology of the good quotient, and
+the Tate-twisted dual of the first piece. Their geometric
+Frobenius roots in cohomological convention have complex
+absolute values $1,\sqrt Q,Q$, respectively. Thus the
+central weight-zero Frobenius value one persists on the
+rank-one period lattice. Its finite-order action is trivial,
+and the polarization gives trivial action on the torus
+character lattice as well. The middle polynomial persists
+with its multiplicities. These are the exact sequences and
+weight identifications of Proposition~\ref{prop:asmp-toric-one-reading}.
+
+The original two-adic lattice and that of $A'$ are integrally
+isometric by the odd quotient isogeny. Consider the unrestricted
+integrally framed representation space at this matrix point
+and its closed semistable fixed-Hodge-type quotient for the
+trivial splitting extension. Its characteristic-zero
+completion is the functor $\mathcal D$ of
+Proposition~\ref{prop:asmp-toric-one-germ}. More explicitly,
+start with the unrestricted affinoid with universal matrices
+used in the proof of Lemma~\ref{dcy:local}; its finite cosets,
+maximal pro-two generators and relators describe the full
+framed Artin germ independently of any Hodge condition.
+Apply the semistable period quotient
+\cite[Theorems~1.1.3 and~1.1.4]{ASMBellovin15} to the dual
+family with the fixed interval of filtration indices zero
+and one. The fixed multiplier pairs these indices and forces
+multiplicity two for each at every embedding. Equivalently
+use the framed quotient cited at the end of the proof of
+Proposition~\ref{prop:asmp-toric-one-germ}. These quotients
+test the actual family on finite coefficient algebras.
+
+That proposition gives formal smoothness of dimension $10+3g$.
+Analytic smooth coordinates through the point can be obtained
+by solving a nonsingular Jacobian minor as in the proof of
+Lemma~\ref{dcy:local}. Any remaining defining equations restrict
+to zero on the resulting smooth germ, since a nonzero ideal
+in its completed regular local domain would decrease dimension.
+The rational source therefore contains a closed coordinate
+polydisc in its smooth locus. Choose it and a strict
+enlargement small enough for the matrix bound at every $g'\in G_K$.
+The universal matrices are continuous in the affinoid norm:
+one may shrink a generic-fibre affinoid in the formal tube,
+where its residual parameters have norm strictly less than one.
+Compactness of $G_K$ gives a finite norm net of matrices to
+check, and uniform estimates survive restriction to smaller
+affinoids. Equivalently use the simultaneous bound for the
+finite coset representatives and pro-two generators in
+Lemma~\ref{dcy:local}. Measure the bounds in the based
+order, including the fixed cost of the divided block.
+
+The unique marked section over this unmarked semistable germ
+is the image of monodromy on periods. To recall the calculation
+in Proposition~\ref{prop:asmp-toric-one-germ}, the two simple
+extreme roots at the centre are $1,Q$ and the middle factor
+is coprime to both. Their factors lift over any finite
+local coefficient algebra. The sole possible monodromy block
+from the upper extreme to the lower is a unit there by
+reduction, as all other blocks of the monodromy relation
+are invertible linear tests away from that pair. The two
+extreme Frobenius values are consequently $S,QS$ and form
+a dual pair of product $Q$. Thus $S^2=1$ and $S=1$ in the
+completed local ring at the chosen point, including its
+nilpotent thickenings. The isolated first line has all
+filtration degrees zero and is admissible; the cited
+proposition identifies it and its middle on the Galois
+side and shows that forgetting this section is an isomorphism
+of functors. This calculation uses only separation of
+the extreme factors. It holds throughout a sufficiently small
+semistable ball.
+
+Finally impose a paired two-power torsion comparison at a depth
+sufficient to place the matrices in the interior of the chosen
+ball. This is an open condition on the geometric neighbourhood
+at $A'$. It may be imposed together with the five-adic condition
+already arranged. To prescribe the markings and the
+order precision, first choose a level $m$ in ordinary
+matrix entries large enough to absorb division of the
+upper right block by $2^{a_0}$ and to determine the
+required graded markings. Both paired lattices have the
+fixed elementary divisors, so choose bases putting each
+pairing in the same normal form. For $n\ge m$ the images
+at level $m$ of the paired comparisons modulo $2^n$ form
+a descending sequence of finite sets. Their intersection
+is the image of the integral isometries: for a class in
+the intersection the closed sets of integral invertible
+lifts satisfying the pairing congruence modulo $2^n$
+are nested nonempty compact sets. Thus these images
+stabilize at some finite depth depending only on the
+normal form and $m$. Impose the comparison at that
+depth, and lift its reduction at $m$. The inverse frame
+compares the donor coordinates to the original coordinates
+as in Theorem~\ref{thm:asmp-simultaneous-geometric-pair}.
+No lifting at unchanged precision is used. A sufficiently close tuple in the
+finite unrestricted matrix coordinates lies in the required
+local chart, since the tuple represents a semistable object
+of the specified type. Both true endpoints and their indicated
+frames are now on this one ball before the Taylor comparison.
+\end{proof}
+
+\begin{theorem}\label{dtr:occupied}
+For the stated $A$ the prepared pair and selected arithmetic
+chart of Theorem~\ref{thm:asmp-genuine-common-chart} can be
+chosen with rank-one split semistable conditions at all
+dyadic places. The chart contains the actual unramified-at-Taylor
+points of $A_F$ and $B$ with their paired old frames, has
+dimension $10s-d+2q+1$, and has actual first unpowered
+reading one at every dyadic place. On a polydisc arbitrarily
+close to the donor the joint scalar-two source of the positive
+Betti window of Theorem~\ref{dba:approach} occurs.
+Here the source includes the $s$ symplectic frames and
+the independent interpolation coordinate. It is cut by
+the full old semistable conditions and first readings one,
+with the auxiliary period lines forgotten. Its finite map
+to the completed selected semistable arithmetic germ
+is dominant, and the stabilized global equations vanish on
+the common chart.
+\end{theorem}
+
+The local semistable ball supplies the same canonical low line at
+both endpoints. The Betti characters at regular weights give a
+proper family of period lines through the auxiliary point.
+Comparing its completed dimension with the framed incidence
+yields dominance over the chart with first reading one.
+
+\begin{proof}
+First fix the dyadic completion and the uniform first-digit
+depth of the geometric pairs. Choose the comparison precision
+from Theorem~\ref{thm:asmp-genuine-common-chart} with that
+depth fixed, then use Lemma~\ref{dtr:old} at this precision.
+Apply Theorem~\ref{nd3:pair} with these
+neighbourhoods, Proposition~\ref{oob:balls} at the remaining
+old places and the finite digits and genuine Taylor selections
+in the proof of Theorem~\ref{dcy:occupied}. The odd comparison
+and its possible precision-dependent extension at three leave
+the prescribed dyadic completion unchanged. Splitting at the
+old places in the subsequent based interpolation leaves the
+neighbourhoods on the same fields. This gives the scalar-two
+actual donor, its simple transfer, central character and
+absolutely irreducible spin system, together with the two
+actual end points and the invertible relative arithmetic minor.
+The dimension contributed by the old factors is
+\[
+        10(s-d-r)+6d+\sum_{v\mid2}(10+3g_v)=10s-d ,
+\]
+where $r$ is the number of dyadic places and $g_v=[F_v:\mathbf Q_2]$.
+
+The genuine Betti approximations and their positive window are
+Theorem~\ref{dba:approach}. The existing local packet member
+has its prescribed parahoric vector by
+Proposition~\ref{prop:asmp-toric-one-reading} and
+Lemma~\ref{dso:local}. Use
+Propositions~\ref{prop:odd-rm-positive-weight-window},
+\ref{prop:odd-rm-donor-galois} and
+\ref{prop:odd-rm-marked-taylor} for the $2q+1$-dimensional
+family, stabilized matrices, ordered moving words and
+four distinct moving roots. The joint high-weight period
+and terminal tests of Propositions~\ref{prop:odd-rm-dyadic-period-slice}
+and~\ref{prop:odd-rm-ordered-readings} apply on this same
+trivial unitary central sheet. In particular the residual
+cut and sixteen-word Gram factor of
+Proposition~\ref{prop:odd-rm-donor-galois} remove the
+exceptional and reducible systems at each prescribed
+precision before passage to the limit. On the remaining
+regular terminals the transfer is cuspidal of general type
+by Proposition~\ref{prop:odd-rm-donor-galois}, the level
+has Siegel fixed vectors by Theorem~\ref{dba:approach}, and
+Proposition~\ref{prop:odd-rm-dyadic-period-slice} gives the
+local semistable comparison. Write $p_v$ for the return
+polynomial at $v$, $y_v$ for the powered reading after
+removing the norm unit and $X_v$ for the corresponding
+unpowered variable. Take the same global word letters,
+including the sixteen Gram letters, for all the local tests.
+Impose jointly at every $v\mid2$
+\[
+ X_v^{e_v}=y_v,\qquad p_v(X_v)=0,
+\]
+and impose the closed alternative
+\[
+ N_v=0\quad\text{or}\quad
+ p'_v(X_v)p_v(Q_vX_v)p_v(X_v/Q_v)=0 .
+\]
+When the individual reading
+is retained, set $X_v$ equal to it. The finite-terminal
+Jacquet calculation in the proof of
+Proposition~\ref{prop:odd-rm-toric-crystalline-middle}
+gives this alternative, independently of the monodromy
+rank at the donor. Take the intersection over the places
+before projecting the labelled finite root covers and the
+projective period spaces, so every terminal is tested with
+a single tuple of witnesses.
+Hence Corollary~\ref{cor:asmp-toric-one-family}
+applies to the dominating projective graph. Its argument
+retains the actual uniformizer reading over the powered
+translation, removes the norm unit and imposes all tests
+jointly before the proper projection. At the central
+point only the simple extreme value one is a root of
+unity: the absolute values of the other three are
+$\sqrt{Q_v},\sqrt{Q_v},Q_v$. Consequently the first
+line specializes to the unique toric line, even if either
+middle root is a two-adic unit. On the scalar-two slice
+the first line is unramified and its middle is crystalline
+of degrees zero and one also on Artin points of that graph.
+
+Form the following completed products. At each place take $T_v$ to
+represent the framed first line with unramified parameter
+and crystalline middle in the functor $\mathcal P$ of
+Proposition~\ref{prop:asmp-toric-one-germ}. The tangent
+dimension is at most $10+4g_v$ by that proposition, so a
+power series ring $P_v$ on that many variables surjects
+onto $T_v$. The full unmarked semistable ring $C_v$ is
+regular on $10+3g_v$ variables. Its unique marked section
+just proved gives $T_v\twoheadrightarrow C_v$, surjective
+already on the matrix coordinates. On it the first reading
+is one. Adjoin the $2q$ free relative coordinates and the
+based interpolation coordinate to the completed product
+with the odd and real old factors. This gives
+$P\twoheadrightarrow T\twoheadrightarrow C$ with $P$
+a power series domain of dimension $10s+2q+1$ and $C$
+a power series domain of dimension $10s-d+2q+1$.
+
+The base here is the component over the weight variable
+and the $2q$ Taylor graph coordinates of
+Proposition~\ref{prop:odd-rm-positive-weight-window}.
+The projective graph of the simultaneous high lines is
+generically finite over this component. Its closure through
+the specified donor therefore has dimension $2q+1$ there.
+Cutting by the single scalar-weight parameter gives a
+component through that point of dimension at least $2q$.
+Adjoin the $s$ frames and interpolation variable. Completion
+preserves dimension, so there is a minimal prime of the
+completion whose domain quotient $D$ has dimension at least
+$10s+2q+1$. The stabilized based relations hold at each
+finite order by the donor comparison. Together with the old
+line conditions above, these give the map $T\to D$ by
+separation and the unique relative elimination with old
+variables fixed. In its closed fibre use the actual ordered
+slot matrices. By Lemma~\ref{dbc:conventions}, passing to
+the covariant dual and taking arithmetic Frobenius and the
+inverse tame generator cancels the two inversions in each
+matrix. Transposing the cohomological polynomial identity
+therefore gives
+\[
+ T_{\mathrm{in}}=a+z_1U+\Phi(b+z_2U),\qquad
+ U=\Phi+\nu\Phi^{-1}.
+\]
+The four matrices $1,\Phi,U,\Phi U$ are independent at this
+point: multiplying any relation by the invertible $\Phi$
+gives a polynomial of degree at most three on its four
+distinct roots. Comparing the coefficients, using $\nu\ne0$,
+kills the relation. Thus fixing the actual matrices fixes
+both $z_1,z_2$ at each slot. The original Betti Hecke
+algebra is finite over these graph coordinates on the
+scalar slice. The sixteen-word test fixes the common
+symplectic frame up to a finite scalar: an endomorphism
+centralizing the spanning words is scalar and a scalar
+preserving the pairing has square one. The relative frames
+and interpolation coordinate are recorded on the arithmetic
+side, as are the projective lines. Thus the closed fibre is
+zero-dimensional, hence Artinian. Lift a finite vector-space
+basis of it and solve successively modulo powers of the
+maximal ideal of $T$. Its extended ideal is primary for the
+maximal ideal of $D$, so the approximations converge and
+these lifts generate $D$ over $T$, hence over $P$. The dimension forces $P\hookrightarrow D$,
+hence $P=T$. Upon quotient to $C$, lying over and the
+reducedness of $C$ give
+\[
+  C\ \lhook\joinrel\longrightarrow\
+      D/\sqrt{\ker(T\to C)D}.
+\]
+Forgetting the lines on this cut identifies its unmarked
+base with $C$ itself. Let $H$ be the completed ring of
+the framed scalar-two Betti germ with the interpolation
+variable, pulled back to these semistable equations on
+the matrices and with the first readings set to one.
+For the map $C\to H$ use the actual based matrices
+before making any choice of a component of the line graph.
+They satisfy the relative equations on each finite
+integral jet and hence on the analytic source by separation.
+Their old restrictions on this cut factor through the
+$C_v$ by the framed semistable quotient used in
+Lemma~\ref{dtr:old}. Take the same free relative coordinates,
+frames and interpolation variable. The dependent entries
+are forced by the invertible relative minor, successively
+at each order with those old matrices fixed. This gives the
+map on completions without choosing a period line.
+These equations hold in the displayed quotient because
+the unique marked section over $C$ has those readings.
+Thus the injection factors as
+$C\to H\to D/\sqrt{\ker(T\to C)D}$.
+The first arrow is injective and finite by the same
+closed-fibre argument with projective coordinates omitted.
+The equations defining this germ are analytic on the
+unmarked Betti source, so this step does not require
+algebraizing the chosen formal minimal prime. The finite analytic representative therefore contains
+a polydisc near the donor, by
+Lemma~\ref{lem:asmp-analytic-finite-ball}. Shrink inside the
+generically separable locus for an actual sheet after coefficient
+extension. Finally apply the stabilized arithmetic identities
+and the injection from the connected smooth common chart
+to its donor completion, as in
+Corollary~\ref{cor:asmp-strict-image}. This gives the
+stated conclusion.
+\end{proof}

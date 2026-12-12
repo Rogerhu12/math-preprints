@@ -1,0 +1,106 @@
+\subsection{Separating the low operators on one finite thickening}
+\label{sec:asm-total-jet}
+
+The exact scalar weight has repeated roots. Its first-order
+variations separate the labeled operators if one retains a
+single sufficiently large finite power of the parameter
+ideal. This also avoids requiring a reduced spectral algebra.
+
+\begin{proposition}\label{prop:asm-total-jet}
+Let $A$ be a commutative $\mathbf Q$-algebra, and let
+\[
+ R_N=A[x_1,\ldots,x_d]/(x_1,\ldots,x_d)^N,\qquad
+             N>d+(3^d-1)/2 .
+\]
+On a finite projective $R_N$-module let $H_i$ be internally
+commuting endomorphisms with annihilating polynomials
+\[
+ (T+2+x_i)(T+2)(T+3-x_i)(T+3).
+\]
+Let $H'_i$ be another internally commuting family with the
+same polynomials and $\sum_i H_i=\sum_i H'_i$. The projectors
+where every label is in the low pair $-3+x_i,-3$ agree.
+On this common summand the actions of $H_i$ and $H'_i$
+agree after reduction to $A[x_i:1\le i\le d]/(x_i^2)_i$.
+No pairwise commutation of operators from different
+families is needed. The same conclusion holds using
+$x_i^N=0$ for each $i$ instead of the total degree truncation.
+\end{proposition}
+
+The total operator first separates the summand on which every
+label lies in its low quadratic pair. On that summand the
+independent scalar increments distinguish the possible subset
+sums. Multiplication by their discriminating product recovers
+each individual operator to an order high enough to survive
+reduction by the squares of the increments.
+
+\begin{proof}
+The two quadratic factors at one label are comaximal, since
+the cross differences are units. Split all labels by these
+projectors. On a piece with $j$ high pairs the total operator
+plus $3d-j$ is nilpotent: each shifted summand is nilpotent
+modulo the parameter ideal and these summands commute. The
+parameter ideal is nilpotent. On that piece the total plus
+$3d$ is therefore invertible if $j>0$. For $j=0$ it is
+nilpotent. The projector onto the latter part is uniquely
+determined by the total, being the projection to the kernel
+along the image of a sufficiently large power of the total
+plus $3d$.
+
+On that projective summand put $X_i=H_i+3$, and
+$X'_i=H'_i+3$. Both satisfy $X_i^2=x_i X_i$ in their
+respective families. Consider first the universal algebra
+\[
+ \mathbf Q[x_1,\ldots,x_d,z_1,\ldots,z_d]/
+                              (z_i^2-x_i z_i)_i .
+\]
+It is free over the parameter polynomials on the square-free
+monomials in the $z_i$, by successive monic division. Over
+the rational function field it splits as the product over
+subsets $S$ given by setting $z_i=x_i$ on $S$ and zero
+otherwise. Then $Z=\sum_i z_i$ takes the pairwise distinct
+values $\ell_S=\sum_{i\in S}x_i$. Let $\Delta$ be the product
+of the linear forms $\sum_i c_i x_i$ with
+$c_i\in\{-1,0,1\}$, not all zero, taking just the sign
+in which the first nonzero coefficient is positive.
+For fixed $S$, the forms $\ell_S-\ell_T$ with $T\ne S$
+are distinct even up to sign, since at each index the sign
+of a nonzero difference is fixed by membership in $S$.
+Their product divides $\Delta$ up to sign. Interpolation
+therefore gives the polynomial identity
+\[
+ \Delta z_i=
+  \sum_{S\ni i} x_i
+  \frac{\Delta}{\prod_{T\ne S}(\ell_S-\ell_T)}
+                      \prod_{T\ne S}(Z-\ell_T).
+\]
+Freeness proves the identity already before localization.
+Substitute the two families. Equality of their totals gives
+$\Delta(X_i-X'_i)=0$ on the finite thickening.
+
+The endomorphism module of the common summand embeds as a
+summand in a finite matrix module. The form $\Delta$ has
+degree $m=(3^d-1)/2$. It is a nonzerodivisor over $A$
+before truncation, since its leading coefficient in a
+monomial order is a unit. Any matrix entry with first
+nonzero homogeneous term of degree $k\le d$ therefore has
+a nonzero product term of degree $k+m<N$. It survives
+either truncation. Hence all entries of $X_i-X'_i$ are
+in the ideal of terms of degree greater than $d$. Each
+such monomial contains a square. This proves the assertion.
+\end{proof}
+
+For the scalar variations in
+Lemma~\ref{lem:asm-scalar-idempotent} one may take this
+higher finite order by using the truncated exponential
+of $x_\tau\log(\tau(t_1t_2/\nu))$. The character relation
+follows by the binomial expansion of the exponential
+modulo the parameter ideal power. The projective kernel
+comparison in Proposition~\ref{prop:native-bt-root-projective}
+is compatible with this base change. Consequently an
+identification of total operators on this one thickening,
+with the two commuting quartic actions of the proposition,
+identifies the low actions used in
+\eqref{eq:asm-reverse}. The proposition only uses the total
+on the original source. It does not put a Galois action
+on a geometric target.

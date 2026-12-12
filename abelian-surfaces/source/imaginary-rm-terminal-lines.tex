@@ -1,0 +1,369 @@
+\section{Terminal lines at split crystalline and split toric points}
+\label{sec:asmp-rm-terminal-lines}
+
+Work over a finite coefficient field containing the labelled embeddings.
+At a dyadic place let $K$ denote the local field, $q$ its residue
+cardinality and $\Phi=\varphi^{[K_0:\mathbf Q_2]}$ the return on one
+residue factor. Use the cohomological filtration numbers of
+Section~\ref{sec:asmp-two-unramified-periods}. A common crystalline
+twist changes all four numbers and all four smooth readings together.
+Write $\omega$ for the actual multiplier, $\delta_3,\delta_4$ for
+the two last parameters in the chosen order, and put
+$\alpha=\omega/\delta_4$, $\beta=\omega/\delta_3$.
+
+The local tests used here come from a full ordered flag on a determining
+set in a reduced affinoid with an actual polarized four-dimensional
+system. Its first line and first Lagrangian give a point of the
+projective incidence of Lemma~\ref{lem:asmp-wedge-proper}:
+\[
+ l:\mathcal R(\alpha)\longrightarrow\mathcal D,\qquad
+ u:\mathcal R(\alpha\beta)\longrightarrow\bigwedge^2_0\mathcal D,
+ \qquad l\wedge u=0.
+\]
+That proof applies to arbitrary invertible parameters in the two Hom
+modules. At a finite list of places take the fibre product of the
+incidences before projecting. It is proper and its image contains the
+determining set, so every geometric field fibre has a simultaneous
+witness. In each window the parameters include their full unit factors.
+
+When $l$ is saturated at a field point, put $L=\mathcal R(\alpha)$
+inside $\mathcal D$. Wedge by $l$ identifies
+$L\otimes(L^\perp/L)$ with the submodule of primitive two-vectors
+killed by wedge with $L$. Indeed, locally complete a generator $e$
+of $L$ to a symplectic basis $e,f,e',f'$. A two-vector killed by
+$e\wedge{}-$ is of the form $e\wedge y$, and contraction gives
+$\langle e,y\rangle=0$. This description is independent of the
+choice of $f,e',f'$ and works integrally over the Robba ring.
+Thus $u$ yields a nonzero map from $\mathcal R(\beta)$ to
+$L^\perp/L$. The perfect alternating pairing on this middle, with
+multiplier $\omega$, equivalently gives a nonzero row
+\begin{equation}\label{eq:asmp-rm-true-middle-row}
+              L^\perp/L\longrightarrow\mathcal R(\delta_3).
+\end{equation}
+There is no saturation requirement for this row.
+
+\subsection{A marked line on the split crystalline slice}
+
+\begin{proposition}\label{prop:asmp-rm-crystalline-singleton}
+At a split crystalline point take the framed local slice with fixed
+orthogonal symplectic planes $U,W$, each of fixed determinant, and
+labelled filtration numbers $0,1$ on each plane. Mark a return
+eigenline in $U$ with its unramified reading. Suppose the central
+marked line is transverse to the high line of $U$ at each label.
+On every sufficiently small smooth ball in this full marked slice
+there is a determining set of finite-extension points with the
+following property. The first map with the marked parameter is
+unique up to scalar and saturated. Its polarized last row is strict
+on each filtration step. A singleton window with the same actual
+local system and the same fourth character cannot pass the joint
+incidence if the third target has the lower filtration number at
+its shifted label. This exclusion holds for every such singleton
+and at simultaneous determining points for any finite product of
+these slices.
+\end{proposition}
+
+At a transverse crystalline point an ordered period line has its
+induced filtration determined at every label. The exterior-square
+period for a shifted singleton would require an additional Hodge
+jump at its shifted label. The two conditions are incompatible on
+the determining crystalline locus.
+
+\begin{proof}
+On one residue factor the marked crystalline plane is described by
+a variable line and a return preserving it. In an adapted basis its
+matrix is upper triangular with entries $S,b$ in the first row and
+diagonal entries $S,d/S$, where $d$ is the fixed nonzero determinant.
+The return on $W$ is an independent arbitrary matrix of determinant
+$d$. At each embedding the two high lines vary independently in the
+two projective lines. These are smooth coordinates with the auxiliary
+period frames: frames on all other residue factors are obtained by
+Frobenius transport. Adding the two Galois frames or the two period
+frames gives the smooth torsors of the proof of
+Proposition~\ref{prop:asmp-plane-critical-bound}. In particular this
+description applies at a central scalar return.
+
+The four return roots can simultaneously be made distinct with no
+ratio $q^{\pm1}$. Vary $S$, and then vary the trace on $W$ to exclude
+a finite set. The latter trace is nonconstant on every open ball of
+the fixed-determinant matrix space: elementary unipotent
+multiplication detects any nonzero off-diagonal entry, and diagonal
+multiplication by $t,t^{-1}$ gives a nonconstant trace on a diagonal
+invertible matrix. Once the roots are simple, avoid the two
+transported eigenlines in each plane when choosing each high line.
+Equivalently for a generator $h$ of the high line avoid the zero of
+$h\wedge\Phi_\tau h$, using the return transported to that label.
+There are only finitely many such conditions. Their product with the
+return discriminant and the forbidden-ratio resultants is nonzero
+in the smooth coordinate ring by the independent variables just
+described. Their zero sets descend through the auxiliary frame
+torsors since all the conditions are invariant under change of basis.
+Period and filtration coordinates are analytic on the fixed
+crystalline locus by \cite[Theorems~1.1.3--1.1.4]{ASMBellovin15}.
+A nonzero convergent series on a polydisc cannot vanish on an open
+subball, by the one-variable identity theorem in successive
+variables. The simultaneous open therefore determines analytic
+functions on every subball, also on the product of the local balls.
+
+At any such point the marked eigenline is the only return eigenline
+of reading $S$ on $U\perp W$. In the filtered module its induced
+filtration has jump zero at every embedding, by transversality.
+Hence its unramified parameter maps isomorphically onto the
+filtered line, and the quotient carries its quotient filtration.
+Under the crystalline filtered-module equivalence for $B$-pairs
+\cite[Theorems~1.18(3) and~1.36]{Nakamura09}, this is a saturated
+rank-one submodule. The Hom space has dimension one since a map
+is determined by an eigenvector on one residue factor. In $U$
+the orthogonal to the line is the line itself, so its polar row
+on $U$ is nonzero on the high filtration and its full middle is
+canonically $W$, with its given filtration. This gives the
+asserted strictness. On any reduced ordered window where the
+last Hom is everywhere nonzero, the rank-one kernel near such
+a point commutes with coefficient base change: invert the minor
+leaving one column in its first Herr differential, and use
+reducedness and the full-column minor identities to make the
+remaining column zero.
+
+Transport a putative singleton witness by the given isomorphism of
+actual local systems, preserving the pairing up to scalar. In
+particular this transport is valid under the common word and mixed
+local trace tests of Remark~\ref{rem:asmp-log-mixed-traces} when
+their Gram determinant is invertible. The unchanged fourth
+character fixes the same $L$. Equation~\eqref{eq:asmp-rm-true-middle-row}
+would give a nonzero row from $W$. For a locally algebraic character
+times a smooth character, kill any finite target inertia by a
+totally ramified extension as in the proof of
+Proposition~\ref{prop:asmp-singleton-wedge}. The return and
+the high line at a prolonged embedding are unchanged. Crystalline
+comparison makes the row a nonzero filtered Frobenius row. It is
+nonzero on every residue factor by Frobenius transport. Its kernel
+is a return eigenline. At the shifted label the strictly higher
+filtration of $W$ maps to zero, so its high line equals this
+eigenline, excluded by construction. With the common twist restored, the
+unshifted ordering $2,2,3,3$ changes there to $2,3,2,3$,
+with fourth parameter unchanged and third jump $2$. Removing the
+common twist gives exactly the lower jump used above.
+\end{proof}
+
+\subsection{All terminal directions for the interleaved toric order}
+
+\begin{proposition}\label{prop:asmp-rm-toric-interleaved}
+Suppose the original system over $K$ has split totally toric
+reduction, with both real multiplication planes defined over $K$.
+In the $H^1\varepsilon^{-2}$ normalization put
+$\lambda=q^2$, $\mu=q^3$. Suppose the \emph{unpowered smooth}
+order at the centre is $(\lambda,\mu,\lambda,\mu)$, the fourth
+character is the actual upper character $\varepsilon^{-3}$, and the
+third target is crystalline as a rank-one $B$-pair with smooth
+reading $\lambda$. Its labelled filtration may vary between the
+unshifted and singleton windows. Every central projective pair
+$(l,u)$ in the joint incidence has the following properties.
+The fourth row is saturated, and on every labelled Sen fibre it
+restricts nontrivially to both original planes. The possible
+fourth directions comprise at most two geometric points.
+\end{proposition}
+
+In the interleaved toric order the fourth character is the actual
+upper Galois character. Its quotient kills the lower plane, and
+the third period pairs with the complementary monodromy
+direction. This restricts the fourth direction to one of the two
+isotropic lines and gives nonzero fourth-row evaluations on both
+planes at every label.
+
+\begin{proof}
+Write $T,T'$ for the two-dimensional return eigenspaces of
+eigenvalues $\lambda,\mu$ on a residue factor of $D_{\rm st}$.
+The split uniformization gives a lower Galois plane of character
+$\varepsilon^{-2}$ and an upper quotient of character
+$\varepsilon^{-3}$; see Proposition~\ref{prop:odd-rm-toric-donor}.
+Frobenius is scalar on the two grades and their eigenvalues are
+distinct, giving precisely the two stated eigenspaces. The
+polarization pairs them perfectly and vanishes on each separately,
+since the multiplier has value $\lambda\mu$. Trivialize this
+multiplier on the residue factor and identify $T'=T^\vee$.
+The monodromy is zero on $T$ and is an isomorphism $N:T'\to T$.
+By the uniformization computation in that proposition, in bases
+adapted to the multiplication planes the symmetric valuation
+matrix is $\operatorname{diag}(n_1,n_2)$ with $n_1n_2\ne0$;
+the diagonal assertion also follows by equivariance for the
+two self-adjoint real multiplication idempotents.
+
+Both the source and target of the fourth map are \emph{\'etale}.
+It is an actual Galois row and kills the true lower Galois plane,
+whose character differs from the upper one. Every nonzero
+functional on the upper quotient is onto and gives a saturated
+fourth row. Let $kz\subset T'$ be the kernel of the functional on
+the upper grade. Its polarized lower line is
+$L=\ker(z:T\to k)$, where $k$ is the coefficient field of the
+point. The semistable middle has respective return lines $T/L$
+and $kz$ and its monodromy is $z\mapsto Nz\bmod L$.
+Equation~\eqref{eq:asmp-rm-true-middle-row} is a nonzero morphism
+of semistable $B$-pairs. By \cite[Theorems~1.18(2)
+and~1.36]{Nakamura09} it gives a nonzero filtered Frobenius and
+monodromy row on their semistable modules. The target has return
+$\lambda$, so the row kills $kz$ and is nonzero on $T/L$.
+The target monodromy vanishes. Commutation with monodromy thus
+forces
+\[
+             0=z(Nz)= n_1 z_1^2+n_2 z_2^2 .
+\]
+This nonsingular binary quadratic has two distinct geometric
+projective roots, each having both coordinates nonzero. The
+functional with kernel $kz$ consequently has nonzero restriction
+to both upper multiplication lines. These lines are actual
+quotient characters in their respective rank-two Galois planes.
+Thus the restriction of the fourth map to either plane is a
+surjection of representations onto the upper character, and its
+polar first map is a genuine injection there. Tensoring with the
+labelled $\mathbf C_2$-fibres preserves these statements. In
+particular the two evaluations of the first map modulo the period
+variable are nonzero at every label.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-rm-toric-all-windows}
+Consider a finite collection of reduced old affinoid windows, including
+each nonzero normalized singleton in the comparison. In each window
+assume an actual continuous local family at every dyadic place,
+the determining ordered flags for the joint projective incidence,
+and a central system satisfying
+Proposition~\ref{prop:asmp-rm-toric-interleaved} at \emph{every}
+dyadic place, with the readings of that window. Suppose the
+six logarithm tests of Lemma~\ref{lem:asmp-six-logarithms} apply.
+After a single shrinking around these central systems, at every
+field point of the reduced locus where the adjoint matrix span
+is deficient, at every dyadic place and every label, the two
+local planes have a common Sen root. In fact every joint witness
+there has nonzero projections to both planes modulo the labelled
+period variable. The assertion holds over arbitrary finite
+coefficient extensions. If the windows are finite over joint
+labelled weight and auxiliary parameter spaces and the hypotheses
+hold at every central point under consideration over the base
+centre, the shrinking can be taken on the common base around it,
+after retaining those central local factors.
+
+Suppose also that the four roots of the labelled Sen polynomial
+are the prescribed weight functions, that different positions
+have nonconstant affine differences in the two independent
+weight coordinates at that label, and that these coordinates
+are independent across all labels. On each such parameter
+space the image of the deficient locus then has codimension
+at least $\sum_{v\mid2}[F_v:\mathbf Q_2]=[F:\mathbf Q]$.
+\end{corollary}
+
+Properness of the joint period incidence makes the images of the
+unwanted projective directions closed. The interleaved toric
+calculation excludes those images in the central fibre of each
+retained component. Taking a common neighbourhood and using the
+independent extension coordinates gives the dimension bound for
+the entire finite collection.
+
+\begin{proof}
+Work first at one central factor of one window. The failure of full
+matrix span is the vanishing of all the corresponding minors.
+Their ideal is finitely generated on an affinoid, including when
+the tests run over a whole group. Give this closed subspace $Z$
+its reduced structure. In the proof of
+Lemma~\ref{lem:asmp-six-logarithms} the matrix $H$ has four separated
+simple eigenvalues near $1,-1,4,-4$. Its spectral projectors,
+obtained by simple-root lifting and polynomial interpolation, are
+analytic after shrinking. The sums for each of the two paired sets
+give complementary symplectic plane projectors $P,1-P$. At every
+point of $Z$ the full group permutes these planes, by that lemma.
+Pass to the connected component of $Z$ containing the centre
+after a finite coefficient extension splitting the central data.
+For each $h\in G_{F_v}$ the analytic function
+\[
+       \tfrac12\operatorname{tr}\bigl(P r(h)P r(h)^{-1}\bigr)
+\]
+is one or zero according as $h$ fixes or exchanges the planes.
+Its square equals itself by reducedness, so it is constant on
+this component. Its central value is one for every $h$, because
+the local real multiplication is defined there. This proves that
+\emph{all} $h$ preserve both projectors on the same component:
+connectedness was imposed before choosing $h$. Affinoid connected
+components are finite and open and closed. The complement of the
+chosen component in $Z$ can consequently be removed near the
+centre in the ambient space. Thus on the remaining reduced $Z$
+the two local representations and their relative Robba modules
+are actual direct summands.
+
+Pull the simultaneous proper incidence back to $Z$. A projective
+line of cycles in a strict finite projective Herr model is evaluated
+by a cochain comparison to the actual Herr complex. More explicitly,
+the degree-zero term of this comparison takes finitely many module
+generators to Robba vectors on one common annulus, as in the proof of
+Proposition~\ref{prop:rm-common-herr-line-incidence}. Project to either
+direct summand after this evaluation. At a sufficiently large
+\emph{fixed} finite cyclotomic level $n$, specialization by
+$\iota_n$ and reduction modulo $t$ thus give bundle maps on the
+whole projective incidence. They map the first tautological line,
+with its parameter factor, to the labelled differential fibres of
+the two summands. These maps commute with coefficient
+specialization. One may first extend the finite coefficient field
+to split the factors of the level-$n$ cyclotomic field and take all
+prolongations of each label. This is a finite test. In particular
+vanishing of either projection at any of these labels cuts out a
+closed subspace upstairs. This uses a genuine equivariant period
+in the differential lattice; a nonzero map after inverting $t$
+alone would not give this closed test with nonvanishing central
+value.
+
+The union of these closed subspaces has closed image by properness.
+Proposition~\ref{prop:asmp-rm-toric-interleaved} excluded
+\emph{every} joint witness in the central fibre from that union.
+Remove its image. The full simultaneous incidence is still onto
+at field points by the determining-set argument at the start of
+this section. The remaining points of $Z$ therefore have witnesses
+at all places, and each such witness has both labelled projections
+nonzero modulo $t$. For an embedding and a fixed prolongation,
+a nonzero map from the differential fibre of the parameter line
+to a plane is equivariant for an open cyclotomic subgroup. Its
+labelled Sen endomorphism intertwines the scalar on the parameter
+line and the endomorphism on the plane (differentiate the action
+of a sufficiently small generator). The same scalar is thus a
+root in each plane. This argument allows a further finite
+coefficient extension at a field point.
+
+Intersect these neighborhoods for all the finitely many old factors,
+places and singleton windows. For a finite base map, the closed
+complement has closed image. When every point of the retained
+central fibre has been treated, removing that image gives one base
+neighborhood. Finally at each label one of the finitely many
+differences of roots vanishes. Choosing one pair per label cuts
+out an affine subspace of codimension equal to the number of
+labels, by the stated independence. Their finite union has the
+same dimension bound and contains the entire image.
+\end{proof}
+
+There is a further consequence at the toric centre which does
+not require giving a preferred ordering to the two isotropic
+directions. Suppose a terminal row on a reduced branch is represented
+generically by a point of the joint incidence. The closure of its
+graph in the proper incidence has central points only in the fibre
+computed above. On a neighborhood of that fibre the evaluations into
+the labelled projective row spaces are defined since the central
+row is nonzero at each label; the same closed-image argument applies.
+Their images over the centre contain every limiting direction of that
+generic graph. Indeed the graph closure upstairs maps properly to the
+product with the projective row spaces, its image is closed and
+contains the generic graph, and thus contains its closure downstairs.
+Consequently for all the places and all the windows these limits
+give only finitely many central directions at each label. If their
+four-dimensional fibres are transported to one polarized space with
+two original planes and the transports preserve the unordered pair
+of planes, a single vector in either original plane can be chosen
+with all the corresponding row evaluations nonzero. Each excluded
+linear kernel is proper by the toric proposition, even if the
+transport exchanges the planes. Finitely many proper linear
+subspaces cannot cover a vector space over an infinite field:
+choose a nonzero linear functional vanishing on each subspace and
+use their nonzero product. The same conclusion holds if evaluations
+are over a larger field, since a row nonzero on a scalar-extended
+plane is nonzero on a vector of its original basis. Tensoring this
+one vector over the labels gives a nonzero evaluation under every
+one of the resulting tensor rows.
+
+The hypotheses here concern the actual ordered windows simultaneously.
+In particular the toric calculation uses the lower smooth value for
+the third target at every indicated place. With upper smooth value
+a row can kill $T/L$, and the monodromy equation used above supplies
+no restriction on $z$.

@@ -1,0 +1,410 @@
+\section{Introduction}
+\label{sec:introduction}
+
+An abelian surface over $\Q$ gives a four-dimensional compatible system
+with Hodge--Tate weights $0,0,1,1$. Its expected automorphic description
+depends on its endomorphisms. The geometric endomorphism ring $\Z$
+leads to a holomorphic Siegel cusp form of scalar weight two. Extra
+endomorphisms can instead lead to two-dimensional factors, characters,
+or an induced system. This distinction is essential for a statement
+covering every rational isogeny class.
+
+The work of Wiles \cite{Wiles95} and Taylor--Wiles \cite{TaylorWiles95}
+established the modularity of semistable elliptic curves over $\Q$.
+Breuil--Conrad--Diamond--Taylor \cite[Theorem~A]{BCDT01} completed the
+elliptic-curve theorem. Modularity lifting results, including the
+finite-flat techniques of Kisin \cite{Kisin09}, explain why a residual
+automorphic realization and suitable local deformation information can
+determine a characteristic-zero realization. For surfaces the repeated
+Hodge--Tate weights and the range of possible reductions at small primes
+require further input.
+
+Boxer--Calegari--Gee--Pilloni
+\cite[Theorem~1.1.3]{BCGP21} proved potential modularity for abelian
+surfaces over totally real fields. Their later theorem
+\cite[Theorems~9.5.2 and~10.2.1]{BCGP25} proves modularity over $\Q$
+in two different ways. The first treats geometric endomorphism ring
+$\Z$ under specified residual and local conditions. The second treats
+every Galois type except $\mathbf A$ and $\mathbf B[C_2]$, independently
+of polarization type. These are separate results: the hypotheses on
+ordinary reduction, residual image, and local behavior at $2$ in the
+first theorem do not occur in the second.
+
+The paramodular conjecture of Brumer--Kramer
+\cite[Conjecture~1.1 and the corrected Conjecture~8.2]{BrumerKramer14} predicts a precise relation
+between rational abelian surfaces and paramodular forms. It specifies
+more than the existence of an automorphic source: it relates the
+arithmetic conductor to a prescribed level and includes a converse
+construction; the corrected version also allows quaternionic abelian
+fourfolds on the geometric side of that converse. The existence statement considered here is stated in
+terms of Galois representations and their compatible systems.
+
+\subsection{The automorphic description}
+
+For a number field $F$, let $G_F=\Gal(\Qbar/F)$ and put
+\[
+ V_\ell(A)=H^1_{\mathrm{\acute et}}
+             (A_{\Qbar},\overline{\Q}_\ell).
+\]
+The cohomological convention assigns the cyclotomic character
+$\varepsilon_\ell$ Hodge--Tate weight $-1$. A rational polarization
+then gives $V_\ell(A)$ a symplectic pairing with values in
+$\overline{\Q}_\ell(-1)$, and its similitude is
+$\varepsilon_\ell^{-1}$. Local reciprocity sends a uniformizer to
+geometric Frobenius.
+
+\begin{definition}\label{def:modularity}
+An abelian surface $A/F$ is modular if there are $C$-algebraic
+cuspidal automorphic representations $\Pi_i$ of
+$\GL_{n_i}(\A_F)$, with $\sum_i n_i=4$, such that at every finite
+place $v$ of $F$
+\begin{equation}\label{eq:definition-local}
+ \WD_v(H^1(A))\simeq
+ \bigoplus_i\rec_{F_v}
+       \bigl(\Pi_{i,v}\otimes|\det|^{(1-n_i)/2}\bigr).
+\end{equation}
+The common geometric Weil--Deligne representation on the left is
+Frobenius semisimplified and includes its monodromy operator.
+An explicit compatible-system description consists in addition of
+fixed automorphic sources and fixed operations on their Galois
+realizations that yield $V_\ell(A)$ for every prime $\ell$.
+\end{definition}
+
+The local definition is \cite[Definition~1.8.25 and (1.8.26)]{BCGP25}.
+References to \cite{BCGP25} use the revision on Pilloni's
+homepage. Where the first arXiv numbering is needed the
+reference is to \cite{ASMPBCGP25}. The warning about extra
+endomorphisms in the revision is
+\cite[Remark~1.8.27]{BCGP25}. The requirement of one compatible-system
+description records which characters, two-dimensional sources,
+finite-order twists, inductions, and multiplicities occur. In
+particular, equality at good primes is applied only after all the
+representations being compared have been constructed.
+
+\begin{theorem}\label{thm:all-surfaces}
+Every abelian surface $A/\Q$ is modular. If
+$\End_{\Qbar}(A)=\Z$, there is a general-type holomorphic cuspidal
+representation $\pi$ of $\GSp_4(\A_\Q)$ of weight $(2,2)$ such that
+\[
+                  V_\ell(A)\simeq\rho_{\pi,\ell}
+                  \quad\text{for every prime }\ell.
+\]
+For extra endomorphisms the automorphic description is given by
+the sources and operations in Definition~\ref{def:modularity}.
+In particular, if $\End^0_{\Qbar}(A)$ is real quadratic and
+$\End^0_\Q(A)=\Q$, let $K$ be the quadratic field defining the
+endomorphisms. A two-dimensional coefficient summand of $V_\ell(A)|_{G_K}$
+is realized, at every coefficient prime, by one fixed weight-two
+$\GL_2(\mathbb A_K)$ source. Over a real quadratic $K$ this means
+parallel Hilbert weight two; over an imaginary quadratic $K$ it means
+the weight-zero cohomological normalization used below. Induction
+of that summand from $K$ gives $V_\ell(A)$ over $\Q$.
+\end{theorem}
+
+Here $\rho_{\pi,\ell}$ uses the cohomological spin convention
+of Lemma~\ref{lem:one-prime-all-primes}. General type means that the spin transfer to $\GL_4$ is
+cuspidal, as in \cite[\S1.8.22]{BCGP25}. The theorem quantifies
+over all polarization types, including rational isogeny classes that
+have no principally polarized member. The reductions below retain
+precisely this quantifier.
+
+\subsection{An explicit existing criterion}
+
+\begin{proposition}[An existing type $\mathbf A$ criterion]
+\label{prop:bcgp-exact-criterion}
+Let $A/\Q$ have geometric endomorphism ring $\Z$. Suppose that
+it admits a rational polarization of degree prime to $3$ and that
+all the following conditions hold.
+\begin{enumerate}
+\item The image of its mod-$3$ cohomological representation, in a
+symplectic basis for this polarization, is one of the conjugacy classes
+with the following LMFDB labels in \cite[Table~6.4.4]{BCGP25}:
+\[
+\begin{array}{llll}
+3.1620.1&3.1620.5&3.1620.10&3.1296.1\\
+3.810.2&3.810.6&3.540.1&3.405.1\\
+3.270.1&3.216.1&3.135.1&3.135.2\\
+3.45.1&3.27.1&1.1.1&
+\end{array}
+\]
+\item This residual representation is unramified at $2$, and the
+characteristic polynomial of its Frobenius there is neither
+$(X^2+X+2)^2$ nor $(X^2-X+2)^2$ over $\mathbb F_3$.
+\item The surface has good ordinary reduction at $3$. In an ordinary
+flag for $V_3(A)$ the diagonal characters
+\[
+ \chi_1,\quad\chi_2,\quad
+ \varepsilon_3^{-1}\chi_2^{-1},\quad
+ \varepsilon_3^{-1}\chi_1^{-1}
+\]
+are pairwise distinct as characteristic-zero characters of
+$G_{\mathbb Q_3}$. Here $\chi_1$ and $\chi_2$ are unramified.
+\end{enumerate}
+Then $A$ has the general-type holomorphic cuspidal weight-$(2,2)$
+source required by Theorem~\ref{thm:all-surfaces}, with one
+compatible-system description for every coefficient prime.
+\end{proposition}
+\begin{proof}
+The polarization degree ensures a perfect alternating form on the
+mod-$3$ cohomology, so its image has precisely the stated meaning
+in $\mathrm{GSp}_4(\mathbb F_3)$. The first list consists of the
+fifteen checked rows of \cite[Table~6.4.4 and Lemma~6.4.3]{BCGP25}.
+The unramified condition and the two excluded polynomials are exactly
+condition (2) of \cite[Theorem~9.5.2]{BCGP25}. By
+\cite[Definition~1.8.10]{BCGP25}, the last hypothesis is good ordinary
+reduction together with $3$-distinguishedness; it concerns the actual
+$3$-adic characters. No reduction of these four characters is part
+of that hypothesis. The base field, dimension, geometric endomorphism
+ring and polarization satisfy the remaining assumptions of that theorem.
+Thus $A$ is modular in the sense of
+\cite[Definition~1.8.25]{BCGP25}. To select the holomorphic
+member at infinity, it suffices to use this conclusion. In
+\cite[Definition~1.8.16]{BCGP25} the weight condition specifies
+a nondegenerate limit of discrete series.
+
+Indeed, let $\Pi_i$ be the cuspidal sources of degrees $n_i$
+in \eqref{eq:definition-local}. Form the isobaric sum
+\[
+ \Pi^u=\boxplus_i
+       \left(\Pi_i\otimes|\det|^{(2-n_i)/2}\right).
+\]
+At a common good prime $q$, the twist of each local parameter
+relative to \eqref{eq:definition-local} is $|\cdot|^{1/2}$.
+Its value on geometric Frobenius is $q^{-1/2}$, so the four
+Satake eigenvalues of $\Pi^u$ are precisely the four eigenvalues
+on $H^1(A)$ divided by $\sqrt q$. This is \eqref{ws:matching}.
+Moreover $\End_{\Q}^0(A)=\Q$ since the geometric endomorphism
+ring is $\Z$. Proposition~\ref{ws:cusp} gives unitarity and
+cuspidality of $\Pi^u$ and the exterior-square pole.
+Theorem~\ref{ws:holomorphic} then gives the holomorphic
+weight-$(2,2)$ member with this cuspidal spin transfer and
+identifies its cohomological realization with $V_\ell(A)$
+for every $\ell$. In the algebraic normalization the transfer
+is $\Pi^u\otimes|\det|$, so its defining twist by
+$|\det|^{-3/2}$ recovers the parameters in
+\eqref{eq:definition-local}. Lemma~\ref{lem:general-type-local-monodromy}
+also gives this comparison directly at every bad prime.
+\end{proof}
+
+\subsection{The nonexceptional and split cases}
+
+\begin{theorem}\label{thm:established-extra}
+Let $A/\Q$ be an abelian surface and set
+$D=\End^0_{\Qbar}(A)$ and $D_0=\End^0_\Q(A)$.
+Suppose that $D\ne\Q$ and that it is not the case that
+$D$ is a real quadratic field and $D_0=\Q$.
+Then $A$ is modular. The same conclusion holds when $D$ is real
+quadratic, $D_0=\Q$, and the endomorphism field is
+$\Q(\sqrt d)$ for $d\in\{2,13,17,33,41\}$.
+If $D=\Q\times\Q$, its fixed
+elliptic sources, their multiplicities, and their induction to
+$\Q$ give the description for every $\ell$ in
+Theorem~\ref{thm:split-automorphy}.
+\end{theorem}
+
+\begin{proof}
+Proposition~\ref{prop:exhaustive-cases} identifies the two Galois
+types excluded by \cite[Theorem~10.2.1]{BCGP25}. The hypothesis
+$D\ne\Q$ excludes $\mathbf A$. Among the
+$\mathbf B[C_2]$ cases, the real quadratic algebra with
+$D_0=\Q$ is excluded by the stated hypothesis, while
+$D=\Q\times\Q$ is covered by
+Theorem~\ref{thm:split-automorphy}. Every remaining type satisfies
+exactly the type hypothesis of the external theorem. The base field
+is $\Q$ and $A$ has dimension two, which are its other hypotheses.
+The conclusion is modularity in Definition~\ref{def:modularity}.
+For the additional cases, the hypothesis that the endomorphism
+field is quadratic means that the two embeddings of $D$ are
+interchanged over $\Q$. Corollary~\ref{cor:rational-sqrt2-rm}
+applies for $d=2$, Proposition~\ref{prop:odd-rm-thirteen} for
+$d=13$ and Proposition~\ref{prop:odd-rm-split-dyadic-fields}
+for $d=17,33,41$. Each gives the conjugate parallel-weight-two
+sources over the indicated real field and identifies the
+induction with the given compatible system. All five statements hold for an
+arbitrary polarization. On either plane the parallel-weight-two
+cuspidal source has cohomological weight zero, and the given
+identification at every coefficient prime includes an identification
+at one place as required by
+Corollary~\ref{cor:rm-finite-parameters}. The endomorphism field
+is quadratic in each case. That corollary gives precisely the
+local identity of Definition~\ref{def:modularity} at every
+finite prime, with monodromy.
+\end{proof}
+
+\subsection{Conventions for comparison in families}
+\label{asmp:families-terms}
+
+Several arguments below vary the weights or auxiliary characters
+while keeping a fixed set of local conditions. Three distinctions
+are important even for a single commuting matrix. A character
+can have multiplicity, an eigenvalue can require a finite cover
+of the base, and the value of an analytic function at the centre
+can vanish even when its germ is nonzero.
+
+\begin{definition}[Characters and primary spaces]
+Let \(P\) be the algebra of a closed polydisc over a finite
+extension of \(\mathbf Q_p\), and let \(V\) be a finite
+projective \(P\)-module with commuting endomorphisms.
+Write \(B\) for the subalgebra of \(\operatorname{End}_P(V)\)
+they generate over \(P\). A character above a point \(y\) is
+a homomorphism \(x:B\to E\) to a coefficient field extending
+evaluation at \(y\). The reading of \(T\in B\) at this
+character is \(x(T)\). Specifying a set of tests, or probes,
+means prescribing the operators whose readings are compared.
+A joint reading uses one character for the entire set.
+
+For a field containing the eigenvalues, put \(V_y=V\otimes_{P,y}E\).
+The primary space for \(x\) is
+\[
+ V_y[x^\infty]=
+ \bigcup_{a\ge1}\{v\in V_y:\mathfrak m_x^a v=0\},
+ \qquad
+ \mathfrak m_x=\ker(B\otimes_{P,y}E\longrightarrow E).
+\]
+The eigenspace \(V_y[x]\) is the term with \(a=1\).
+An ordered system includes the chosen order of the torus
+parameters, in addition to the symmetric Hecke polynomials.
+A refinement specifies these extra parameters. A character
+sheet for a finite abelian group acting on the coefficients
+is the summand with the specified character, in characteristic
+zero over a splitting field.
+\end{definition}
+
+Indeed \(B\) is finite as a submodule of a finite module
+over the Noetherian ring \(P\). The union stabilizes by
+finite dimension. For a finite abelian group \(H\) the
+projector for \(\chi\) is
+\(|H|^{-1}\sum_{h\in H}\chi(h)^{-1}h\):
+translation by \(h_0\) multiplies its value by \(\chi(h_0)\),
+and its restriction to the \(\chi\)-eigenspace is the identity.
+This formula explains why the full group action is retained
+over integral coefficients when \(p\) divides \(|H|\).
+
+\begin{definition}[Parameter domains and specialization]
+A finite-slope window consists of a specified parameter
+domain and the finite spectral summand cut out there by the
+indicated factor of the Fredholm determinant of a compact
+operator. In a complex this means the corresponding summand
+of the complex. The construction in each application must
+exhibit the factor and its separation from the complement.
+The old level is the level prescribed before introducing
+the auxiliary primes. A marking records the chosen bases,
+lines, or finite-level identifications included in a
+parameter problem. Forgetting a marking is a map of
+parameter spaces.
+
+For a map \(X\to Y\) of parameter spaces, occupation of a
+ball \(U\subset Y\) means that every geometric point of \(U\)
+is in the image. If an ordered root or a line is specified,
+\(Y\) here includes this datum. A donor is the auxiliary
+surface at which a cohomological source is already available
+for the comparison in question. A set of parameters is
+determining if an analytic function zero on the set vanishes
+on the specified reduced domain. For a maximal ideal
+\(\mathfrak m\), a jet of order \(a\) uses the coefficient
+ring modulo \(\mathfrak m^{a+1}\).
+\end{definition}
+
+\begin{remark}
+For example, over \(P=E\langle t\rangle\) let
+\(U=\left(\begin{smallmatrix}1&1\\0&1+t\end{smallmatrix}\right)\).
+At \(t=0\) the eigenspace for one has dimension one and
+the primary space has dimension two, since \(U-1\) has
+rank one and square zero there. The eigenvectors
+\((1,0)^t\) and \((1,t)^t\) at \(t\ne0\) specialize to the same
+vector. Their difference has first coefficient \((0,1)^t\).
+Thus controlling both eigenvalues on field-valued points
+and retaining the entire module on powers of the parameter
+ideal are different requirements. The latter is used in
+the comparison of the canonical quotient in
+Corollary~\ref{dqc:image}.
+\end{remark}
+
+\subsection{How the four cases fit together}
+
+Put $D=\End^0_{\Qbar}(A)$ and $D_0=\End^0_\Q(A)$. The
+classification in Proposition~\ref{prop:exhaustive-cases} has
+four disjoint cases. The proofs can be read in the following order.
+
+\begin{enumerate}
+\item For $D=\Q\times\Q$ with $D_0=\Q$, the primitive
+idempotents give two elliptic curves over the field fixing
+them. Theorem~\ref{thm:split-automorphy} identifies the
+induction, including the ramified parameters. When both
+idempotents are rational the sources are already over $\Q$.
+\item Outside the two exceptional Galois types of
+\cite[Theorem~10.2.1]{BCGP25}, Section~\ref{sec:other-endomorphisms}
+specifies the two-dimensional constituents, character
+inductions and finite twists. This includes geometric squares
+and the potentially abelian cases.
+\item For $D=\Q$, Theorem~\ref{dac:main} supplies the desired
+Siegel form. The task here is to produce a classical section
+with the good spherical character of the \emph{original}
+surface. The construction uses two auxiliary surfaces, each
+for a different change of coefficient prime.
+\item For $D$ real quadratic and $D_0=\Q$, the two planes
+over the endomorphism field have no defining elliptic factors.
+Theorem~\ref{thm:established-extra} lists five real quadratic
+fields with separate proofs. For an imaginary quadratic
+endomorphism field $K$ there is also a distinct argument in
+Theorem~\ref{thm:rm-cm-nine} when three is inert in the
+\emph{coefficient field} $D$ and the residual Tate plane
+remains absolutely irreducible over $K(\zeta_3)$.
+The general construction for an odd ramified prime or either
+imaginary field unramified away from two must allow the
+adjoint representation to split.
+Sections~\ref{orr:section}, \ref{rwr:section} and
+\ref{irot:section}, together with the two imaginary-field
+preparations in Theorems~\ref{irm:graph} and~\ref{irm:nearby},
+treat this change. Theorem~\ref{rma:induced} gives the fixed
+sources over the quadratic field. The four cases are combined
+in Section~\ref{rma:section}.
+\end{enumerate}
+
+The following distinctions are useful in following the two
+longer arguments. The surface denoted by $D$ in the ordinary
+construction is an auxiliary surface, separate from the
+endomorphism algebra just used for the classification.
+It has a prescribed pairing on three-torsion. Its classical
+nonvanishing in Theorem~\ref{ocs:donor} supplies an automorphic
+entry for a second surface $B$ carrying the three-torsion
+marking. The ordinary hypothesis on the first surface need
+not hold for $B$. Corollary~\ref{cr3:unit} treats the local
+possibilities needed for $B$ after the choices in
+Theorem~\ref{nd3:pair}. The latter theorem is where the
+construction of $B$ takes account of the original surface
+$A$. It uses a chosen power of two, and allows the field at
+three to depend on this power. No residual condition at three
+on $A$ is obtained or needed.
+
+At two the tame level is fixed before taking limits in weight.
+For scalar endomorphisms Theorem~\ref{dbr:return} produces the
+regular approximations. Theorems~\ref{dbn:nearby} and
+\ref{dib:window} keep the arithmetic tests together on one
+parameter space. At a repeated root, selecting an eigenvalue
+before specialization could discard part of the generalized
+eigenspace. Consequently the comparison in
+Proposition~\ref{dqc:diagram} takes place on the full finite
+modules, including the translated weights. The first nonzero homogeneous
+Taylor term used in Proposition~\ref{prop:scalar-two-taylor-return}
+enters the original canonical extension at finite level.
+
+In the real multiplication case the two planes are interchanged
+globally. This allows the four-dimensional matrix calculations
+at the original system. The corresponding ten-dimensional
+adjoint calculation fails there because the subgroup preserving
+the pair of planes has a proper invariant Lie subalgebra.
+Proposition~\ref{rwr:window} uses the Hodge degrees of the
+individual real chambers to recover the needed multiplicity.
+For an odd ramified prime the adjoint calculation can then be
+made at varying points of the full local parameter space.
+For the two imaginary fields unramified away from two, the
+arithmetic specialization retains two planes. The matrix
+action has to extend from the ambient parameters before this
+specialization. Lemma~\ref{rwr:hartogs} and
+Proposition~\ref{irot:extreme} explain respectively the
+extension and the choice of a nonzero quotient in the toric
+case. In each case the final descent starts with a single
+isobaric representation over a totally real solvable field
+whose local polynomials match at almost all places of
+\emph{every} residue degree.

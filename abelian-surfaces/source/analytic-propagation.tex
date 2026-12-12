@@ -1,0 +1,255 @@
+\section{Quantitative propagation on a disk with holes}
+\label{sec:analytic-propagation}
+
+An analytic function bounded by one on a strict enlargement of a
+disk with holes can be small on one ball only if it is also small at
+a specified point of the disk. The exponent in the estimate below
+depends on the radii and the number of holes. It is uniform in the
+function and in the number of additional polydisk coordinates.
+
+\subsection{The domains and the rational approximation}
+
+Let $k$ be a finite extension of $\mathbb Q_2$, with $|2|=1/2$, and
+compute geometric supremum norms over the completion $C$ of its
+algebraic closure. Fix $n\geq 0$ and write $x=(x_1,\ldots,x_n)$.
+Choose $m\geq 0$ distinct centers $a_i\in k$, $|a_i|\leq1$, and
+radii $s_i\in 2^{\mathbb Q}$ satisfying
+\[
+ 0<s_i<d_i:=\min\{|a_i|,|a_i-1|\},\qquad
+ |a_i-a_j|>\max\{s_i,s_j\}\quad(i\ne j).
+\]
+Empty lists impose no conditions. Fix $\epsilon\in\mathbb Q_{>0}$.
+Put $R=2^\epsilon$ and $r_i=2^{-\epsilon}s_i$. Use the domains
+\[
+ \begin{aligned}
+ D&=\{\,|u|\leq1,\ |u-a_i|\geq s_i\ (1\leq i\leq m)\,\},\\
+ D^+&=\{\,|u|\leq R,\ |u-a_i|\geq r_i\ (1\leq i\leq m)\,\},\\
+ X&=D\times\{\,|x_j|\leq1\ (1\leq j\leq n)\,\},\\
+ X^+&=D^+\times\{\,|x_j|\leq R\ (1\leq j\leq n)\,\}.
+ \end{aligned}
+\]
+Thus the enlargement increases every outer radius and decreases every
+hole radius. A fixed finite extension of $k$ makes $R,r_i,s_i$ absolute
+values of nonzero field elements. Make this extension at the outset.
+The algebra of analytic functions on $X^+$ is the rational affinoid
+algebra: it is generated as a quotient of a Tate algebra by
+$u/\lambda,x_j/\lambda,\mu_i/(u-a_i)$, where
+$|\lambda|=R$ and $|\mu_i|=r_i$. On $X$ use the generators with
+outer radius one and hole radii $s_i$. Write $\|H\|_Y$ for
+the geometric supremum on a domain $Y$.
+
+The following elementary fact will be used for both the coefficient
+norms and the propagation. In coordinates $z=(u,x)$ at a center $z_0$
+with polyradius $\rho$ in $|C^\times|^{n+1}$, the polynomial Gauss
+norm is
+\[
+  \left|\sum_\nu c_\nu(z-z_0)^\nu\right|_{z_0,\rho}
+       =\max_\nu |c_\nu|\rho^\nu.
+\]
+After rescaling each coordinate to radius one and dividing by a
+coefficient of maximal absolute value in the rescaled polynomial, the
+reduction is a nonzero polynomial over the residue field of $C$.
+The product of two nonzero reductions is nonzero, proving
+multiplicativity. For any finite list of polynomials, their Gauss
+norms at this same center and polyradius are attained at one point
+of the polydisk. Choose residual coordinates
+where the product of their nonzero reductions does not vanish, and
+lift those coordinates to the unit balls. Such residual coordinates
+exist because the residue field of $C$ is infinite. Zero polynomials
+require no condition. Multiplicativity therefore defines a norm on
+the fraction field by taking quotients of polynomial norms.
+
+\begin{lemma}\label{lem:analytic-partial-fractions}
+Every analytic function on $X^+$ admits a unique expansion
+\[
+ \sum_{j\geq0,I} b_{jI}u^j x^I+
+ \sum_{i=1}^m\sum_{j\geq1,I} b^{(i)}_{jI}(u-a_i)^{-j}x^I ,
+ \qquad I\in\mathbb Z_{\geq0}^n .
+\]
+Its supremum norm is the supremum of the numbers
+\[
+ |b_{jI}|R^{j+|I|},\qquad |b^{(i)}_{jI}|r_i^{-j}R^{|I|}.
+\]
+For every positive threshold only finitely many of these numbers
+exceed it. The same assertions hold on $X$ with $R,r_i$ replaced by
+$1,s_i$.
+\end{lemma}
+
+The outer Gauss norm detects a largest polynomial coefficient,
+while the Gauss norm at a boundary circle detects a largest
+principal part at its own pole. Disjointness of the holes
+prevents cancellation with terms from the other poles. The
+resulting exact norm formula extends by completion to the
+partial-fraction expansion.
+
+\begin{proof}
+For a finite expansion, let $M$ be the maximum of the displayed
+numbers. The inequalities defining the domain give the upper bound
+$M$. If $M=0$, they give equality. Otherwise, if some polynomial
+term attains $M$, use the Gauss norm at zero of radius $R$ in every
+coordinate. The polynomial part has Gauss norm $M$. Each
+$u-a_i$ has Gauss norm $R$ since $|a_i|\leq R$, and $r_i<R$.
+Every principal term therefore has Gauss norm strictly less than
+$M$. The entire expression has Gauss norm $M$.
+
+If no polynomial term attains $M$, choose $i$ at which a principal
+term attains it. Take the Gauss norm centered at $u=a_i$ and $x=0$
+of radii $r_i,R,\ldots,R$. The principal part at $i$ has norm $M$:
+multiplication by a sufficiently large power of $u-a_i$ turns it
+into a polynomial with distinct monomials in $u-a_i,x_1,\ldots,x_n$.
+Every principal term at $a_h$, $h\ne i$, has strictly smaller norm
+since $|u-a_h|$ has Gauss value $|a_i-a_h|>r_h$. The polynomial
+part has norm less than $M$ by the choice of case. Thus the norm of
+the whole expression is again $M$. In both tests the selected norm
+is attained on the domain. Apply simultaneous residual specialization
+to a common numerator and to all $u-a_i$. The latter have Gauss
+values at least $r_i$, so the specialization avoids all the holes.
+The argument works with $R=1$ and $r_i=s_i$ since all $s_i<1$. The quotient Tate norm of a finite expansion also
+equals $M$. It bounds point evaluations from above, and writing each
+term as a scalar multiple of a monomial in the normalized affinoid
+generators bounds the quotient norm by $M$.
+
+A convergent Tate series in the generators is uniformly approximated
+by its polynomial truncations: each generator has supremum at most
+one and the coefficients of its Tate series tend to zero. Grouping by
+$x^I$ gives polynomials in $u$ and inverses of the distinct $u-a_i$.
+Euclidean division separates the polynomial part. The powers
+$(u-a_i)^{h_i}$ in the remaining denominator are pairwise coprime,
+so the Chinese remainder identity splits the proper fraction into
+fractions with those individual denominators. Expanding each
+numerator of degree less than $h_i$ in powers of $u-a_i$ gives the
+finite expansion in the statement. Thus such expansions are dense
+for the geometric supremum norm. The finite-sum norm equality
+shows that a Cauchy sequence of expansions has a limit in each
+coefficient and that the weighted coefficient tails converge uniformly
+to zero: approximate within any prescribed threshold by one finite
+expansion, and only its finitely many indices can exceed that
+threshold in the limit. The truncations of a Tate series also converge
+in the quotient Tate norm. The finite partial fraction identities
+hold in that quotient, so the limiting expansion represents the
+original element of the algebra. Its norm is the supremum of its weighted
+coefficient sizes. Applying the equality to a difference proves
+uniqueness.
+\end{proof}
+
+\begin{proposition}\label{prop:analytic-approximation}
+Suppose $H$ is analytic on $X^+$ and $\|H\|_{X^+}\leq1$. For any
+real $T>0$, put $N=\lfloor T/\epsilon\rfloor$. There are
+$P\in k[u,x_1,\ldots,x_n]$ and
+$Q=\prod_{i=1}^m(u-a_i)^N$ such that
+\[
+ \|H-P/Q\|_X\leq 2^{-T},\qquad
+ \deg P,\ \deg Q\leq(m+1)N\leq (m+1)T/\epsilon .
+\]
+Degrees are total degrees, with $\deg 0=-\infty$, and $Q$ has no zero on $X$.
+\end{proposition}
+
+\begin{proof}
+Use Lemma~\ref{lem:analytic-partial-fractions} on $X^+$. Passing to
+$X$ decreases the upper bound for each term by the factor
+$2^{-\epsilon(j+|I|)}$, for both the polynomial and the principal
+terms. For a principal term this follows from $r_i/s_i=2^{-\epsilon}$
+and from the decrease by $2^{-\epsilon}$ in each $x$ radius. Keep
+the terms with $j+|I|\leq N$. The ultrametric inequality bounds the
+tail by $2^{-\epsilon(N+1)}\leq2^{-T}$. Multiplication by $Q$ clears
+all retained denominators. A polynomial term then has degree at most
+$mN+j+|I|\leq(m+1)N$ and a principal term at $i$ has degree at most
+$mN-j+|I|\leq(m+1)N$. The denominator has degree $mN$, and its
+factors are bounded away from zero on $X$.
+\end{proof}
+
+\subsection{Two paths of Gauss norms}
+
+Write $v_Y(H)=-\log_2\|H\|_Y$, with $-\log_2 0=+\infty$;
+for a geometric point use the absolute value of the evaluation.
+The propagation estimate follows by transferring a rational
+approximation between two Gauss norms of nearby logarithmic radii.
+
+\begin{theorem}\label{thm:analytic-propagation}
+Let $\mathcal B\subset X$ be the entire closed polydisk of common
+radius $0<\rho\leq1$, $\rho\in2^{\mathbb Q}$, centered at
+$(c,\beta)\in X(C)$. If $m>0$, assume $|c-1|<\min_i d_i$.
+Let $A=(0,\alpha)$ with $|\alpha_j|\leq1$ for all $j$. Choose
+$r_0\in2^{\mathbb Q}$ with $0<r_0<1$ and $r_0<d_i$ for every $i$.
+Set
+\[
+ C_0=(m+1)/\epsilon,\qquad
+ b=\left\lceil4C_0\log_2(1/\rho)\right\rceil+
+   \left\lceil4C_0\log_2(1/r_0)\right\rceil,\qquad
+ \theta=2^{-b}.
+\]
+Every $H$ analytic on $X^+$ with $\|H\|_{X^+}\leq1$ satisfies
+\[
+ v_A(H)\ \geq\ \theta\,v_{\mathcal B}(H).
+\]
+In particular, vanishing on the entire comparison ball implies
+vanishing at every specified point $A$.
+\end{theorem}
+
+A path of Gauss norms joins the initial and terminal balls
+through the unit Gauss point while keeping every allowed
+denominator away from zero. Rational approximants have degree
+bounds that control the change of valuation between successive
+radii. Iteration gives a quantitative lower bound at the terminal
+ball from a bound at the initial one.
+
+\begin{proof}
+Start with the Gauss norms of common radius $t$ about $(c,\beta)$,
+from $t=\rho$ to $t=1$. Then take the Gauss norms about $(0,\alpha)$
+from $t=1$ to $t=r_0$. The norms at $t=1$ agree: translation by a
+vector with coordinates of modulus at most one preserves the Gauss
+norm, as expansion of each monomial by the binomial formula gives
+one inequality and the inverse translation gives its reverse. Only
+values of $t$ with rational logarithm will be needed. On the first
+path $|c-a_i|=|1-a_i|\geq d_i$ by the strict assumption on $c$, and
+on the second $|0-a_i|=|a_i|\geq d_i$. Hence the Gauss value
+of $u-a_i$ on each path is
+$\max\{t,|u_0-a_i|\}\geq d_i>s_i$, where $u_0$ is its center.
+
+These norms act on analytic functions on $X$ even when the
+corresponding geometric polydisk meets a hole. For a rational
+expression whose only denominators are powers of the $u-a_i$, apply
+simultaneous residual specialization to its numerator and every
+$u-a_i$. The chosen point satisfies all the inequalities of $X$
+and realizes the rational expression's Gauss norm. Thus each such
+norm is bounded by the supremum norm on $X$. Density in
+Lemma~\ref{lem:analytic-partial-fractions} extends it uniquely to a
+multiplicative seminorm on functions on $X$: on uniformly
+approximating sequences the values are Cauchy by the triangle
+inequality, and passage to the limit preserves products. In
+particular, the approximation error in
+Proposition~\ref{prop:analytic-approximation} is at most $2^{-T}$
+at every one of these seminorms.
+
+At the initial ball every denominator has constant absolute value
+because $\mathcal B\subset X$: if $|c-a_i|\leq\rho$, the point
+$(a_i,\beta)$ would belong to $\mathcal B$. At the terminal ball
+$|a_i|\geq d_i>r_0$ gives the same assertion. On either ball the
+Gauss norm of a rational expression is therefore its supremum there,
+by the numerator Gauss formula and the constant denominator norm.
+Uniform limits give the assertion for $H$. In particular the starting
+valuation is $v_{\mathcal B}(H)$ and the terminal valuation is at
+most $v_A(H)$.
+
+Subdivide each interval in the coordinate $\log_2 t$ into equal
+steps of length at most $1/(4C_0)$, using exactly the respective
+ceiling in the definition of $b$; an interval of length zero has no
+steps. All division points have rational logarithm. For a nonzero
+polynomial $F$ of total degree $d$, the logarithm of its Gauss norm
+at a fixed center is the maximum of finitely many affine functions
+of $\log_2 t$ with slopes between $0$ and $d$, by its finite Taylor
+expansion. Its valuation thus changes by at most $d$ times the
+step length. For the nonzero rational approximant $P/Q$ at
+precision $T$, the bound is $(\deg P+\deg Q)/(4C_0)\leq T/2$.
+
+Write $v_1,v_2$ for consecutive valuations. Whenever
+$0<T\leq v_1(H)$, Proposition~\ref{prop:analytic-approximation} and
+the ultrametric inequality give $v_1(P/Q)\geq T$. The step bound
+gives $v_2(P/Q)\geq T/2$, also true if $P=0$. The error has
+$v_2(H-P/Q)\geq T$, so $v_2(H)\geq T/2$. If $v_1(H)$ is finite
+and positive take $T=v_1(H)$. If it is infinite take arbitrarily
+large $T$, and if it is zero use $\|H\|_{X^+}\leq1$. Each step
+therefore loses at most a factor two in valuation. Iteration through
+the $b$ steps and evaluation on the terminal ball give the stated
+inequality.
+\end{proof}

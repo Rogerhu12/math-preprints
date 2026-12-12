@@ -1,0 +1,219 @@
+\subsection{The extreme Hodge degree in the old weight family}
+\label{sec:old-weight-extreme-hodge}
+
+Work on the common-similitude Hilbert--Siegel PEL datum of genus two
+over a totally real field $F$. Put $d=[F:\mathbf Q]$ and $n=3d$.
+Fix the old tame level, the finite unit sheet, the diagonal central
+character and a genuine interior controlling operator. Over a finite
+extension $E/\mathbf Q_2$ splitting the embeddings, choose a small
+old weight ball $\Omega$ with independent derived weight coordinates
+at all $d$ labels. On a sufficiently small torsion-free compact in
+the torus, the logarithm identifies the character differentials with
+the $E$-linear dual of its Lie algebra. Fixing the diagonal central
+differential leaves $2d$ dimensions. Integral weights are chosen in
+the character lattice of this same group, with their central parity.
+
+Let $P$ be the plus, subcanonical analytic coefficient on the
+minimal Bruhat stratum, on a bounded nonzero slope window of this
+old ball. It is finite projective in degree zero. Indeed
+\href{https://www.ma.imperial.ac.uk/~gboxer/HigherColeman.pdf}
+{Boxer--Pilloni, \emph{Higher Coleman theory}, Theorems
+6.4.8, 6.5.2 and 6.7.3} give the projective Banach model on the
+allowed support, its compact control operator, specialization
+spectral sequence and fibrewise plus cuspidal amplitude
+$[0,\ell(w)]$. At the minimal cell $\ell(w)=0$. After splitting
+the Fredholm factor, cancellation of unit entries in a local
+bounded finite free complex therefore leaves a single projective
+term in degree zero. The same minors work on a neighborhood.
+The construction permits a fixed central weight. A subsequent
+common finite-Hecke cut on the direct sum with the old arithmetic
+middle complex has an idempotent acting on each summand. Its
+minimal summand remains projective, including when the primary at
+the center is nonreduced.
+
+Use an actual old perfect compactly supported arithmetic weight
+complex on the same ball and cut. Assume it is concentrated in
+degree $n$ at the given point. The same cancellation gives a locally
+free middle module $V$ with derived specialization. On $V$ use the
+actual mutually commuting labelled operators with the partial
+polynomials of Proposition~\ref{prop:common-multiplier-partial-sen}.
+Assume their sum is the arithmetic Sen operator in the left-orbit
+convention with cyclotomic derivative $+1$.
+
+\begin{proposition}\label{prop:old-extreme-hodge-rank}
+Suppose that at one sufficiently deep regular integral weight the
+whole selected old arithmetic specialization and the minimal
+plus subcanonical specialization have their classical comparisons
+with the same generalized finite-Hecke cut and the same smooth
+torus normalization. Require the four roots of each labelled
+partial polynomial to be distinct at this weight. Let $r$ be the
+rank of the joint fourth projector over the old weight fraction
+field. Then $\operatorname{rank}P=r$.
+\end{proposition}
+
+At a deep regular weight the simultaneous fourth Sen eigenspace
+is the extreme Hodge graded piece of the arithmetic cohomology.
+Logarithmic de Rham comparison on a smooth compactification
+computes it using the top automorphic bundle. The minimal-cell
+classical comparison identifies this same space with the
+subcanonical specialization on the given Hecke summand.
+
+\begin{proof}
+Write the standard derived weights as $(a_\tau,b_\tau)$ with
+$a_\tau>b_\tau>0$. Their right-flag coordinates are
+$(-b_\tau,-a_\tau)$. Choose compatible central lifts $c_\tau$,
+with $c_{\rm av}=d^{-1}\sum_\tau c_\tau$. In the convention of
+Proposition~\ref{prop:common-multiplier-partial-sen}, the fourth
+root is the strict minimum at every label:
+\[
+ h_{\tau,4}=\frac{-6-a_\tau-b_\tau-c_{\rm av}}{2},
+      \qquad H_4=\sum_\tau h_{\tau,4}.
+\]
+The difference between using the diagonal center and the individual
+lifts is a shift at each label whose sum is zero. On inverting
+the root differences the joint fourth projector splits a finite
+projective module. Its rank is constant on the irreducible open
+of the weight ball, hence equals $r$ at the chosen regular weight.
+There the partial operators are simultaneously diagonalizable and
+their sum has eigenvalue $H_4$ precisely on their joint fourth
+space. Strict minimality in each label suffices, irrespective of
+possible coincidences among the other sums.
+
+At the common finite level take a smooth toroidal compactification
+$X$ with normal crossings boundary $D$, using a smooth refinement
+and finite characteristic-zero descent if needed. The local system
+on the open is $V_\kappa^\vee$ with
+$\kappa_\tau=(-b_\tau,-a_\tau;c_\tau)$. Its logarithmic
+de Rham realization $\mathcal E$ is the filtered automorphic
+bundle from the universal PEL abelian scheme and tensor
+operations, by
+\href{https://arxiv.org/abs/1803.05786}
+{Diao--Lan--Liu--Zhu, Theorem 1.5}.
+Neat refinement makes the boundary monodromy unipotent. The
+compactly supported complex uses the canonical logarithmic
+extension twisted by $-D$.
+
+The largest Hodge index on $\mathcal E$ is
+$t=\tfrac12\sum_\tau(a_\tau+b_\tau+c_\tau)$. Indeed the Siegel
+cocharacter is scalar on a rank-two Hodge plane and trivial on
+the complementary graded piece. Pairing with the highest weight
+gives the indicated value. Subtracting a non-Levi positive root
+strictly lowers the index; subtracting a Levi root preserves it.
+Consequently its maximal piece has derived Levi highest weight
+$(a_\tau,b_\tau)$ at each label. In the compactly supported
+logarithmic de Rham complex use the convolution filtration,
+whose index $s$ term in degree $i$ is
+$\operatorname{Fil}^{s-i}\mathcal E\otimes\Omega_X^i(\log D)(-D)$.
+Its grade $t+n$ consists only of the term in degree $n$. Thus
+the degree-$n$ contribution on the graded complex is
+\[
+ H^0\bigl(X,\operatorname{Fil}^t\mathcal E\otimes
+                       \Omega_X^n(\log D)(-D)\bigr).             \tag{1}
+\]
+Logarithmic Kodaira--Spencer gives at each label the determinant
+of the symmetric square of the Hodge plane, with the polarization
+character correction. Since
+$\det(\operatorname{Sym}^2 H)=(\det H)^3$ for a plane $H$, the
+derived highest weight increases by $(3,3)$, while differentials
+have trivial central character. The resulting holomorphic
+subcanonical coefficient is $(a_\tau+3,b_\tau+3;-c_\tau)$.
+For an explicit check of the dual and central sign,
+\href{https://arxiv.org/html/2502.20645v1#S4.SS8}
+{Boxer--Calegari--Gee--Pilloni, \S4.8 and Remark 4.8.1}
+give the extreme coherent weight $(3-k_2,3-k_1;-w)$ and
+Hodge index $(6-k_1-k_2+w)/2$ for $V_{(k_1,k_2;w)}^\vee$.
+Substitute $(k_1,k_2;w)=(-b_\tau,-a_\tau;c_\tau)$. On the
+common-similitude group the Hodge Levi and flag split into the
+labelled factors over $E$. Exterior determinants multiply, and
+restriction of the central characters fixes their sum, so the
+resulting indices add.
+
+\href{https://www.kwlan.org/articles/comp-dual.pdf}
+{Lan--Liu--Zhu, \emph{De Rham comparison and Poincar\'e duality
+for rigid varieties}, Theorem 3.1.10, (3.1.13)--(3.1.15)}
+gives compactly supported filtered comparison and $E_1$-degeneration
+for this geometric de Rham local system. The top term (1) therefore
+survives and its Hodge--Tate summand has cyclotomic twist $-(t+n)$,
+equal to $H_4$. One may take a stable lattice at the fixed compact
+level and invert two. Comparison commutes with pullback and trace.
+On a common finite normal cover the trace is the sum of the deck
+transformations and the pullback is injective. Toroidal refinements
+give the same comparison for the common open and its canonical
+logarithmic extension. Thus the dimension equality applies after
+the same generalized Hecke cut including its finite unit character
+and dyadic positive correspondences, with the full character
+divided by $\kappa$ on the smooth side.
+
+On the minimal plus cell, Boxer--Pilloni, Corollary 6.8.4 and
+Theorem 5.12.3, composed as in the proof of their Theorem
+6.9.3(2), compare the locally analytic coefficient with the
+overconvergent algebraic one and then with classical cohomology.
+These are module isomorphisms on the stated strict small-slope
+ranges. The plus subcanonical term has its sole degree zero.
+Consequently $P$ at this weight has the dimension of (1) on the
+whole selected cut. By projectivity this dimension is
+$\operatorname{rank}P$ and by the Sen comparison it is $r$.
+\end{proof}
+
+Such regular weights exist on every old ball based at the indicated
+arithmetic origin. Root-lattice increments preserve the central
+character. Write $Q_v$ for the residue cardinalities at two.
+Multiply the increments by
+$M=2^s\operatorname{lcm}_{v\mid2}(Q_v-1)$. The odd part kills
+the residue-unit characters. The remaining principal units
+form a finite-rank pro-two group, so increasing $s$ puts every
+power in any prescribed open subgroup of these units, including
+the kernel of the fixed finite conditions. This also preserves
+the required parity. In particular, increments
+$(2M r_\tau,2M t_\tau)$ in the standard derived coordinates
+belong to this lattice: the roots $(1,-1)$ and $(-2,0)$
+generate the pairs of even coordinate sum. Taking $t_\tau$
+and $r_\tau-t_\tau$ independently large gives both gaps.
+These choices are determining in the weight ball. Indeed one can
+choose either integer in every sufficiently deep residue class
+above any lower bound. In the linear weight coordinates the
+resulting grid has a product of infinite sets with accumulation
+points in the ball, so repeated one-variable uniqueness applies.
+
+Here are the two control checks on this grid. For the actual old
+completed compactly supported Borel complex,
+Lemma~\ref{lem:old-borel-classical-control} compares its whole
+bounded arithmetic primary to $H_c^n$ with coefficient
+$V_\kappa^\vee$ and smooth torus character $\eta/\kappa$, where
+$\eta$ denotes the full refinement. For the plus minimal cell,
+write $\nu$ for the dominant algebraic character in the convention
+of Boxer--Pilloni, Definition 5.11.14 and \S6.9. Its coherent
+weight there is $\kappa_{\rm coh}=-w_{0,M}(\nu+\rho)-\rho$.
+If $\gamma$ is the sum of positive coroots in every derived
+factor, then it is rational even for ramified dyadic places;
+$\gamma(2)$ is strictly interior. Use this controlling element,
+or a fixed strictly interior element on the same old cut.
+The eigenvalues of the full genuine positive action and its
+inverse on the finite window are bounded, so
+$v_2(\eta(\gamma(2)))$ is bounded. At this weight the smooth
+slope on $\gamma$ is this bounded number minus
+$\langle\nu,\gamma\rangle$.
+
+For the geometric strongly small-slope test outside the identity
+chamber the first threshold in Definition 5.11.14 is
+$w^{-1}w_{0,M}\kappa_{\rm coh}=-w^{-1}\nu+O(1)$, $w\ne1$.
+For compact Levi control it is
+$w_{0,M}w'\kappa_{\rm coh}=-w_{0,M}w'w_{0,M}\nu+O(1)$,
+$w'\ne1$. The errors belong to fixed finite sets. Each resulting
+$u\ne1$ has $\gamma-u^{-1}\gamma$ a nonzero nonnegative
+combination of simple coroots. Thus
+$\langle\nu-u\nu,\gamma\rangle$ tends to infinity with the
+simple gaps. The smooth slope evaluated on $\gamma$ is strictly
+below the first threshold in each test; it cannot dominate that
+threshold in cone order. This verifies both strict plus control
+conditions uniformly on the old cut.
+
+In Proposition~\ref{prop:formal-canonical-closed-image}, the actual
+surjection at old low weight followed by the injection from
+subcanonical to canonical sections gives
+$\dim\operatorname{im}q_k\geq\operatorname{rank}P=r$.
+The generic simultaneous fourth projector after adjoining Taylor
+parameters also has rank $r$ under the specialization at their
+prime in that proposition. These give the two rank bounds required
+there. The existence of the old primary and its concentration and
+the central comparison morphism are separate hypotheses.

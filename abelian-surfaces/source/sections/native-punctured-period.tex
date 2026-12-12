@@ -1,0 +1,201 @@
+\subsection{The Siegel condition and the marked period line}
+\label{sec:asm-punctured-period}
+
+Use the discs of Proposition~\ref{cs:membership} with their
+exterior-product exclusions. At an ordered point of the
+puncture put $K=F_v$, $Q=\#k_v$, and write $F_i$ for the
+Frobenius flag and $L_\tau$ for the Hodge plane transported
+to the label $\tau$. In particular $F_{2,\tau}\cap L_\tau=0$.
+
+\begin{lemma}\label{lem:asm-prefix-period}
+At such a point the ordered parameter of the unchanged
+representation obtained by subtracting the first Levi root
+from the scalar highest weight at a nonempty set of labels
+does not belong to the product of the trianguline spaces.
+The translation is the algebraic translation of the full
+torus character, including its uniformizer values.
+\end{lemma}
+
+A shifted simple root changes the period character in the second
+exterior power. The return eigenvalue of a putative period there
+occurs on the unique line \(\bigwedge^2 F_2\). At a shifted
+embedding the Hodge condition would kill its image modulo the
+Hodge plane, whereas transversality identifies this projection
+with an isomorphism.
+
+\begin{proof}
+Choose a place with a nonempty set $I$ of shifted labels.
+On its trianguline space the following condition is closed
+and holds everywhere:
+\[
+ H^0_{\varphi,\Gamma_K}\left(
+ \bigwedge\nolimits^2 D_{\rm rig}(r)
+ \otimes\mathcal R_K((\delta_1\delta_2)^{-1})\right)\ne0 .
+\]
+Indeed the tautological representation is continuous on
+affinoids and free of rank four, so
+\cite[Theorem~2.2.17]{ASMKPX14} gives its relative Robba
+module. The two exterior factors and the twist by the
+continuous product character give a finite projective
+$(\varphi,\Gamma_K)$-module on each chart. By
+\cite[Theorems~4.4.3(2) and 4.4.5(1)]{ASMKPX14}, the
+cohomology complex is perfect in degrees zero through two
+and computes the fiber complexes by derived base change.
+Locally represent it by projectives in these degrees.
+The asserted failure of injectivity of the first differential
+on a fiber is closed by the maximal minors. On the defining
+saturated locus the determinant of the first two steps gives
+the required nonzero morphism. The assertion follows on its
+closure, using the standard representation of the paired
+Borel as in Section~\ref{cs:section}.
+
+On the four spin cocharacters the root $t_1/t_2$ restricts
+to $(1,x,x^{-1},1)$. Thus the lowered vertex would have
+\[
+             \delta_1\delta_2=
+    \left(\prod_{\tau\in I}\tau^{-1}\right)
+                       \operatorname{unr}(\beta_1\beta_2).
+\]
+The fixed twists in Proposition~\ref{prop:asm-whole-trianguline}
+do not change this ratio. In the displayed cohomology the
+source of the corresponding morphism is the line with
+character $\delta_1\delta_2$. This is a crystalline Robba
+line of return eigenvalue $\beta_1\beta_2$ and decreasing
+filtration jump one at each $\tau\in I$, zero elsewhere.
+Indeed the algebraic factors give de Rham lattices
+$t^{-1}B_{\rm dR}^+$ at exactly these embeddings by
+\cite[Lemma~2.12]{Nakamura09}, and the unramified
+factor supplies the return scalar by
+\cite[Example~6.2.6(3)]{ASMKPX14}. No unit condition on that
+scalar is needed. The target is the exterior square of a
+crystalline module. Full faithfulness of the filtered
+equivalence \cite[Th\'eor\`eme~III.2.4]{csBer} makes a
+nonzero morphism a nonzero filtration-preserving Frobenius
+map of these period objects, with monodromy zero.
+
+Put $a=\beta_1$ and $b=\beta_2$. The six return eigenvalues
+on the exterior square are
+\[
+            ab,\quad Qa/b,\quad Q,\quad Q,\quad Qb/a,
+                         \quad Q^2/(ab).
+\]
+Simplicity of the original four entries excludes $a^2=Q$
+and $b^2=Q$. The additional exclusions $ab\ne\pm Q$ show
+that the $ab$-eigenspace is the line $\bigwedge^2 F_2$.
+Any nonzero image must be this line, including after transport
+to every labeled de Rham space. At a shifted label the
+filtration requires the line to lie in
+$L_\tau\wedge D_{{\rm dR},\tau}$, the kernel of projection
+to the exterior square of the quotient by $L_\tau$.
+Transversality makes the projection an isomorphism on
+$\bigwedge^2 F_{2,\tau}$. This is impossible.
+\end{proof}
+
+\begin{proposition}\label{prop:asm-punctured-kernel}
+At every punctured point of the supported disc of
+Proposition~\ref{prop:native-flag-propagation} take the
+whole simultaneous primary at the given compact character
+and patch point, including the original framed coordinates,
+torus and good readings. On this primary the scalar Siegel
+highest-vector space is the entire Borel highest-vector
+space. In particular it is nonzero.
+\end{proposition}
+\begin{proof}
+Form the first-root cube of
+Proposition~\ref{prop:native-bt-root-projective}. The
+translated coordinates on a target have to be read before
+undoing their algebraic shift. For any nonempty vertex the
+underlying matrices and smooth roots of the indicated primary
+would be unchanged and the parameter would be exactly the
+one excluded in Lemma~\ref{lem:asm-prefix-period}. Its compact
+character is algebraic. Applying
+Proposition~\ref{prop:asm-whole-trianguline} to that Borel
+module shows that its matching primary is zero.
+All these are finite primary projections for the same
+commuting operators after the column translations. Consequently
+every first-root arrow has zero restriction to the selected
+source. Its simultaneous kernel is the required Siegel space
+by the defining presentation of the scalar parabolic quotient.
+The source itself is nonzero by
+Corollary~\ref{cor:asm-full-bt-transfer}.
+\end{proof}
+
+\begin{proposition}\label{prop:asm-marked-period}
+At a punctured point let $B$ be the local Artin image of
+the presentation and torus on the preceding primary at
+exact compact weight. Extend the coefficient field $E$ so
+the residue is $E$ and put $B_C=B\otimes_E C$ for a completed
+algebraic closure $C$. For the actual four-dimensional
+representation over $B$ at each label, twisted by
+$\varepsilon^{-2}$, let $P_\tau$ be its generalized
+Sen summand of exponent $-2$. Then $P_\tau$ is free of
+rank two over $B_C$, and it has a direct summand line killed
+by $N_\tau=\Theta_\tau+2$. In a basis beginning with this
+line,
+\[
+                  N_\tau=
+      \begin{pmatrix}0&b_\tau\\0&0\end{pmatrix},\qquad
+                    b_\tau\in\mathfrak m_{B_C}.
+\]
+For any nonzero finite $B_C$-module $L$ the tensor
+$W=(\bigotimes_{\tau} P_\tau)\otimes_{B_C} L$ over $B_C$ satisfies
+\[
+       \bigcap_\tau\ker(N_\tau:W\to W)
+                \ \not\subset\ \sum_\tau N_\tau W ,
+\]
+where the operators act in their respective labeled factors.
+\end{proposition}
+
+The complementary period flags isolate the block of filtration degree
+zero over the Artin algebra. Computing the cyclotomic action on
+horizontal sections identifies its period operator with
+$\Theta_\tau+2$ after twisting. The marked lines then give a tensor
+with nonzero residue in the common kernel, whereas every image
+vanishes after reduction.
+
+\begin{proof}
+Proposition~\ref{prop:asm-whole-trianguline} gives a map
+from the completed trianguline local ring to $B$.
+Corollary~\ref{cs:opposite} applies since the ratios exclude
+$1,Q,Q^{-1}$ and the planes are transverse at every label.
+Use its period flags on the full Artin algebra. The two
+free summands $F_2,L_\tau$ remain complementary by reduction
+and Nakayama. The period operator $N$ preserves both, with
+zero diagonal increments since all compact characters are
+fixed. On $F_2$ it kills $F_1$ and maps $F_2/F_1$ into
+$F_1$. This identifies $F_2$ with the degree-zero quotient
+of the Hodge filtration, with its operator.
+
+Here is the comparison with the labeled Sen operator,
+including the sign. In the conventions of
+\cite[\S3.1, Proposition~3.2.1, (3.6)--(3.7) and
+Lemma~3.2.2]{csBHS}, put $z=\log t$. The period derivation
+is $-\partial_z$, and $g(z)=z+\log\varepsilon(g)$.
+The two complementary summands split the filtered period
+module over the Artin algebra, with jumps zero and one.
+For a vector $u$ in the block with jump $j$, its horizontal
+representative in the lattice is
+$t^{-j}\exp(zN)u$: the derivative $-\partial_z+N$ kills
+it, and the power of $t$ is the one in the filtered lattice
+formula. These columns give a basis because the exponential
+is a finite polynomial with inverse $\exp(-zN)$ on each
+block. Modulo $t$ in the lattice the semilinear matrix on
+these columns is
+$\varepsilon(g)^{-j}\exp(\log\varepsilon(g)N)$.
+Taking the cyclotomic logarithmic derivative gives
+$-j+N$ on the corresponding Sen space. This calculation is
+on each factor of $K\otimes_{\Q_3}E$ and is compatible
+with the Artin coefficients by the cited filtered comparison.
+After twisting, the zero-jump block is precisely $P_\tau$.
+At the crystalline residue point the period operator is
+zero. Thus its upper entry on the free rank-two summand is
+in the maximal ideal, as asserted.
+
+Choose a basis vector of each marked line and an element of
+$L$ with nonzero residue, which exists by Nakayama. Their
+tensor lies in the common kernel. It has nonzero residue in
+$W$ since all the marked lines split as modules before
+tensoring with $L$. Every image $N_\tau W$ is contained
+in $\mathfrak m_{B_C}W$, proving the last assertion without
+any flatness assumption on $L$.
+\end{proof}

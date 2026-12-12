@@ -1,0 +1,259 @@
+\section{The two middle cells of the scalar Siegel localization}
+\label{plh:section}
+
+At one absolute embedding write the derived simple roots
+as $\alpha=(1,-1)$ and $\beta=(-2,0)$, and put
+$\gamma=(-1,-1)$, $\Delta=(0,-2)$. The half sum is
+$\rho=(-1,-2)$. The central exponent of each root is
+zero. Let $\mathfrak p$ be the Siegel parabolic with
+Levi root $\alpha$, and put
+\[
+   \lambda=(1,1;2),\qquad
+   Q=U(\mathfrak g)\otimes_{U(\mathfrak p)}E(\lambda).
+\]
+Here the nilradical and the derived Levi act trivially
+on the line. Use the cells $C_i$ of dimensions $i$,
+with representatives
+\[
+ u_0=1,\quad u_1=s_\beta,\quad
+ u_2=s_\beta s_\alpha,\quad u_3=s_\beta s_\alpha s_\beta,
+ \qquad \mathfrak n_i=\operatorname{Ad}(u_i^{-1})\mathfrak u_P.
+\]
+The positive Levi root on the middle two cells is $\gamma$.
+For a rank-one Levi write $M(\nu)$ for the Verma module
+and $D(\nu)$ for its restricted contragredient dual
+with the transposition exchanging the two root vectors.
+A one-dimensional module is written $L(\nu)$.
+
+\begin{proposition}\label{plh:homology}
+The nonzero groups $H_j(\mathfrak n_i,Q)$ are given
+by the table. Each pair in the third column has
+central exponent two.
+\[
+\begin{array}{c|c|c|c}
+ i&j&\nu& H_j\\ \hline
+ 0&3&(-2,-2)&L(\nu)\\
+ 1&1&(1,-1)&D(\nu)\\
+ 1&2&(2,-2)&M(\nu)\\
+ 2&1&(-1,1)&D(\nu)\\
+ 2&2&(-2,2)&M(\nu)\\
+ 3&0&(1,1)&L(\nu)
+\end{array}
+\]
+On each middle cell the degree-one module fits into
+the nonsplit sequence
+\begin{equation}\label{plh:dual}
+ 0\longrightarrow L(\nu)\longrightarrow D(\nu)
+        \longrightarrow M(\nu-\gamma)\longrightarrow0 .
+\end{equation}
+\end{proposition}
+
+A polynomial realization turns the radical actions into explicit
+differential and multiplication operators. Their Koszul homology
+yields representatives in the two middle degrees. Acting on those
+representatives by the Levi root vectors distinguishes the Verma
+modules from their nonsplit dual extensions.
+
+\begin{proof}
+Use the alternating matrix with $J_{14}=J_{23}=1$,
+$J_{41}=J_{32}=-1$ and other entries zero. Take
+\[
+\begin{array}{c|cccc}
+ r&\alpha&\beta&\gamma&\Delta\\ \hline
+ e_r&E_{12}-E_{34}&E_{41}&E_{31}+E_{42}&E_{32}\\
+ f_r&E_{21}-E_{43}&E_{14}&E_{13}+E_{24}&E_{23}.
+\end{array}
+\]
+Let $H_1,H_2$ be the diagonal elements with first
+two entries $(1,0)$ and $(0,1)$, respectively, and
+last entries their reversed negatives. The opposite
+radical is abelian with basis $x=f_\beta,y=f_\gamma,
+z=f_\Delta$. Ordered monomials in this basis freely
+generate the enveloping algebra as a right
+$U(\mathfrak p)$-module. Indeed order a basis of
+$\mathfrak p$ after these three vectors. Interchanging
+a descending pair $b,a$ replaces $ba$ by $ab+[b,a]$.
+Length and then inversion number decrease. Disjoint
+interchanges commute, and for a descending triple
+$c,b,a$ reducing the two first choices to the same
+ordered triple leaves the difference
+$[c,[b,a]]+[b,[a,c]]+[a,[c,b]]=0$ after reordering
+the shorter terms. Induction on the two indices thus
+makes the normal form independent of all choices.
+It kills the ideal of defining relations, proving
+independence as well as spanning. This identifies
+$Q$ with $E[x,y,z]$.
+
+Write $\partial_x,\partial_y,\partial_z$ for the
+polynomial derivatives. The actions are
+\begin{align*}
+ H_1&=1+2x\partial_x+y\partial_y,&
+ H_2&=1+y\partial_y+2z\partial_z,\\
+ e_\alpha&=2x\partial_y+y\partial_z,&
+ f_\alpha&=y\partial_x+2z\partial_y .
+\end{align*}
+For the remaining three actions put
+\begin{align*}
+ e_\beta&=-x\partial_x^2-y\partial_x\partial_y
+                         -z\partial_y^2-\partial_x,\\
+ e_\Delta&=-z\partial_z^2-y\partial_z\partial_y
+                         -x\partial_y^2-\partial_z,\\
+ e_\gamma&=-y\partial_x\partial_z-2x\partial_x\partial_y
+              -2z\partial_z\partial_y-y\partial_y^2-2\partial_y .
+\end{align*}
+To verify them, $H_1,H_2$ count torus weights on the
+three variables with the stated initial values.
+The brackets of $e_\alpha,f_\alpha$ with $(x,y,z)$
+are $(0,2x,y)$ and $(y,2z,0)$. For the last three
+rows the commutators with multiplication by $x,y,z$,
+using $[\partial_x,x]=1$ and its two counterparts, are
+\[
+ \begin{pmatrix}
+ -H_1&-f_\alpha&0\\
+ 0&-e_\alpha&-H_2\\
+ -e_\alpha&-H_1-H_2&-f_\alpha
+ \end{pmatrix}.
+\]
+These are precisely the matrix brackets from the
+displayed root vectors by $E_{ij}E_{kl}=\delta_{jk}E_{il}$.
+All the root operators in $\mathfrak p$ kill $1$.
+These tests determine their action on every monomial.
+
+Applying the reflections (coordinate exchange for
+$s_\alpha$, first sign change for $s_\beta$) to the
+three radical roots gives the respective ordered bases
+\[
+\begin{array}{c|ccc}
+ 0&e_\beta&e_\gamma&e_\Delta\\
+ 1&x&e_\alpha&e_\Delta\\
+ 2&z&f_\alpha&e_\beta\\
+ 3&x&y&z .
+\end{array}
+\]
+Each row is abelian. The homology differential deletes
+the $t$th exterior factor with sign $(-1)^{t-1}$ and
+applies that factor to the polynomial.
+
+For the last row tensor the three one-variable
+complexes for multiplication by the variable. Each
+is injective with quotient the constants, and as a
+complex over $E$ splits as the constants and a
+contractible summand. This gives the last entry.
+For the first row embed the polynomial space in
+$E[a_1,a_2,b_1,b_2]$ by
+\[
+       x=(a_1^2+a_2^2)/2,\quad
+       y=a_1b_1+a_2b_2,\quad z=(b_1^2+b_2^2)/2.
+\]
+Indeed with $a_2=0$ one can prescribe $x\ne0$, then
+$y$, then $z$ over an algebraic closure, by solving
+successively for $a_1,b_1,b_2$. Over the rationals
+give the monomials the diagonal pairing with entries
+the products of their exponent factorials. Its
+restriction to each homogeneous subspace of the
+embedded polynomial ring has nonzero determinant,
+since over the reals it is positive definite. Thus
+it stays nondegenerate over $E$. Multiplication by
+each ambient variable is adjoint to differentiation.
+On the subring the adjoints of $x,y,z$ are
+$-e_\beta,-e_\gamma,-e_\Delta$: the three ambient
+operators are $\sum\partial_{a_j}^2/2$,
+$\sum\partial_{a_j}\partial_{b_j}$ and
+$\sum\partial_{b_j}^2/2$. The chain rule with
+$\partial_{a_j}=a_j\partial_x+b_j\partial_y$ and
+$\partial_{b_j}=a_j\partial_y+b_j\partial_z$ on the
+subring gives exactly the three formulas above.
+Pair exterior powers by the top wedge in complementary
+degrees. Deleting a common index on opposite sides
+of this pairing gives the same term up to the exterior
+differential sign, by applying contraction to a
+wedge of degree four. Thus the homology in degree $j$
+is dual to that in degree $3-j$ of the multiplication
+complex. The pairing is taken on finite pieces:
+polynomial degree minus exterior degree on the first
+row corresponds to polynomial degree plus exterior
+degree minus three on the last row. The generator
+is $e_\beta\wedge e_\gamma\wedge e_\Delta\otimes1$,
+of weight $\lambda+\beta+\gamma+\Delta$.
+
+On the second row abbreviate $A=e_\alpha,B=e_\Delta$.
+First take homology for $x$. Projection to $E[y,z]$
+killing the exterior $x$ is a quasi-isomorphism
+to the complex for
+\[
+ \bar A=y\partial_z,\qquad
+ \bar B=-z\partial_z^2-y\partial_z\partial_y-\partial_z .
+\]
+Indeed filtering by the number of $A,B$ factors gives
+on each graded the two-term complex for the injective
+multiplication by $x$. Now
+$\bar B(y^b z^a)=-a(a+b)y^b z^{a-1}$, so $\bar B$
+is onto with kernel $E[y]$ and right inverse
+\[
+               S(y^bz^a)=-\frac{y^bz^{a+1}}{(a+1)(a+b+1)} .
+\]
+On this kernel $\bar A$ vanishes. In degree one the
+class of $\bar A\otimes f+\bar B\otimes g$ is
+$g+\bar A S(f)$: subtract the boundary of
+$\bar B\wedge\bar A\otimes S(f)$. The result has
+coefficient in the kernel, and any ambiguity lies
+in $\bar A\ker\bar B=0$. In degree two take the
+coefficient of $\bar A\wedge\bar B$. Thus the two
+nonzero rows both have basis indexed by $y^b$, $b\ge0$.
+
+The original cycles giving these bases are
+\begin{align*}
+ v_b&=B\otimes y^b+b(b-1)x\otimes y^{b-2},\\
+ w_b&=A\wedge B\otimes y^b-b(b-1)x\wedge A\otimes y^{b-2}
+                        -2b x\wedge B\otimes y^{b-1}.
+\end{align*}
+Zero coefficients suppress terms with negative exponents.
+Indeed $By^b=-b(b-1)xy^{b-2}$ and $Ay^b=2bxy^{b-1}$
+cancel the components without an exterior $x$.
+In the remaining component of $d w_b$ the two
+coefficients of $xy^{b-3}$ are $2b(b-1)(b-2)$
+and its negative.
+
+For the induced Levi action put $e=e_\gamma$,
+$f=f_\gamma$, $[e,f]=-H_1-H_2$. On exterior factors
+use
+\[
+ [f,A]=-2x,\quad [f,B]=A,\quad [e,x]=-A,\quad [e,A]=2B,
+ \qquad [f,x]=[e,B]=0 .
+\]
+After projection the two components of $fv_b$ are
+$y^b,y^{b+1}$. Those of $ev_b$ are
+$-b(b-1)y^{b-2},-b(b+1)y^{b-1}$. Applying the
+degree-one class formula gives
+\[
+ f[v_b]=\frac{b}{b+1}[v_{b+1}],\qquad
+ e[v_b]=
+ \begin{cases}
+ 0& b=0,\\
+ -2[v_0]& b=1,\\
+ -b^2[v_{b-1}]& b\ge2 .
+ \end{cases}
+\]
+The surviving coefficient of $fw_b$ is $y^{b+1}$.
+That of $ew_b$ is
+$(-b(b+1)+2b)y^{b-1}$, the second summand coming from
+$[e,x]$ on the last term. Hence the $w_b$ give the
+ordinary Verma with derived highest weight zero.
+The full highest weights are $\lambda+\Delta$ and
+$\lambda+\alpha+\Delta$. For the first row of cycles
+use $v_0$ and $(-1)^b v_b/(2(b!)^2)$ for $b\ge1$.
+In this basis $e$ lowers with coefficient one and $f$
+raises with coefficient $-b(b+1)$. These are the
+transposed Verma matrices. The highest line is a
+submodule, its quotient freely generated under $f$
+by the next weight, and the unique line at that next
+weight maps nontrivially back to the highest one under
+$e$. This proves \eqref{plh:dual}, including nonsplitting.
+Interchanging $x,z$ and $H_1,H_2$ conjugates the three
+operators of the second row to the ordered third row,
+takes $A$ to $f_\alpha$, $B$ to $e_\beta$, and fixes
+both $e$ and $f$ in the polynomial formulas. This is
+an isomorphism of the two complexes, interchanging
+the two weight coordinates. It gives precisely the
+other two middle entries.
+\end{proof}

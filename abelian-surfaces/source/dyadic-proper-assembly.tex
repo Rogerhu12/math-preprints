@@ -1,0 +1,181 @@
+\section{The finite centre and the spin normalization at the dyadic return}
+\label{dpa:section}
+
+Let \(A/\mathbf Q\) have geometric endomorphism ring \(\mathbf Z\),
+and let \(F/\mathbf Q\) be the totally real solvable Galois
+extension in Theorem~\ref{dbr:return}. Write \(\nu\) for the
+similitude. Use the right action on the finite adelic variable
+and geometric Frobenius on first cohomology.
+
+\paragraph{The input at augmentation.}
+Theorem~\ref{dac:main} establishes the three hypotheses of
+Proposition~\ref{prop:scalar-two-taylor-return} for this \(F\).
+Its first condition uses the joint geometric quotient of
+Corollary~\ref{dqc:image} and Proposition~\ref{dor:quotient}
+before specialization in weight. Its second uses
+Proposition~\ref{dmt:identify}, Theorem~\ref{dho:deep} and
+Theorem~\ref{dgs:exclude} on the determining points of the
+same arithmetic chart. Its third uses Proposition~\ref{dqc:diagram}
+on all Artin orders, including the two-cell arrows and their
+old augmentation. The output is a nonzero old primary in the
+canonical proper line \(\mathcal L=\omega^{(2,2;-2)}\), with its
+finite unit phases and old tame components. The full spherical
+system retained in Theorem~\ref{dac:main} already satisfies
+Corollary~\ref{cor:type-a-classical-criterion} after removal
+of its Tate twist. The proof computes the central character
+and recovers the full action from the derived spherical action
+on one matched common-similitude component.
+This recovery requires the old scalar signs and the genuine
+derived pull--trace operations at augmentation.
+
+\begin{proposition}\label{dpa:centre}
+On the incoming central-weight-two diagram the finite scalar
+\(zI\), \(z\in\mathbf A_{F,f}^{\times}\), has central character
+\[
+ \Omega(z)=N_{F\otimes\mathbf Q_2/\mathbf Q_2}(z_2)^2
+                 \prod_{v<\infty}|z_v|_v^2 .
+\]
+On the full-centre extension of the old smooth proper class the
+corresponding character of the centre of \(\operatorname{Res}_{F/\mathbf Q}\mathrm{GSp}_4\)
+is \(\omega_f(z)=\prod_{v<\infty}|z_v|_v^2\). In particular
+every single-place scalar sign on a matched common-similitude
+component acts trivially on the class used for component
+extension.
+\end{proposition}
+\begin{proof}
+The starting point is the \emph{full} old level and unitary
+central-trivial sheet of Theorem~\ref{dbr:return}. On the Betti model its unnormalized sum over the retained finite
+central group has eigenvalue the order of that group. After
+inverting two and passing to characteristic zero, division by
+that order gives the trivial-character projector. In the conversion of Section
+\ref{don:section} a correspondence with transporter \(g\) gains
+the factor
+\[
+ \xi_2(g)=N_{F\otimes\mathbf Q_2/\mathbf Q_2}(\nu(g_2))
+                          |\nu(g)|_{\mathbf A_{F,f}} .
+\]
+It multiplies along composition and is a unit in the dyadic
+coefficient field. For \(g=zI\) the identity \(\nu(g)=z^2\) thus
+gives the displayed \(\Omega\). For \(z=e\in F^\times\)
+the product formula gives \(\Omega(e)=1\). In passing from the
+integrated action to the smooth action one removes its algebraic
+scalar factor \(N_{F\otimes\mathbf Q_2/\mathbf Q_2}(z_2)^2\).
+Equivalently a rational scalar on the proper line of central
+weight \(-2\) acts by \(N_{F/\mathbf Q}(e)^{-2}=\omega_f(e)\).
+This calculation also applies to negative real components
+because the exponent is even. The finite central projector
+fixes the residual finite character on unit scalars. In
+particular \(\Omega\) and \(\omega_f\) take value one at every
+local scalar \(-I\).
+
+For the passage through the marked diagram, Proposition
+\ref{mct:marked-transport} keeps the initial component labels,
+all the intermediate correspondence levels and the
+pullback--transport--trace operators on both support conventions.
+Corollary~\ref{mct:exact-slice} retains the action of the
+diagonal centre and of the finite initial labels after taking
+the extra trace-zero central character. The exact-character
+projector on any prescribed old finite central quotient is the
+average against its character. These finite projections commute
+with all the equivariant support arrows and with the complete
+old augmentation of Proposition~\ref{dqc:diagram}. More
+explicitly, a scalar sign preserves the coefficient maps and
+permutes the lifts in each finite-sheet trace. On both sides
+of a coefficient extension the sign still has order two. Its
+projector \((1+[-I])/2\) on the characteristic-zero diagram
+commutes with reduction in the Taylor order and with taking the
+first nonzero homogeneous coefficient at augmentation. The
+restriction to each old coordinate, transport by a component
+representative and finite-sheet trace commute with the central
+sign. Its multiplier is one, so it preserves the matched
+component. A nonzero old coordinate of a retract consequently
+retains the given sign. The
+integral diagram retains the unnormalized sums and sign
+equivariance before passage to characteristic zero. Thus taking
+the old section preserves the specified signs. At new auxiliary
+tame places used solely for the level refinement in
+Lemma~\ref{dfs:central-orbit} the old level was hyperspecial,
+so the local sign fixes its pullback. At a dyadic refinement
+the original finite cosets are retained. This verifies the
+stabilizer action needed for the refined component extension.
+
+For clarity, the normalized smooth action of \(zI\) now has
+the form \(\omega_f(z)^{-1}R(z)\), where \(R(z)\) denotes the
+actual right action. The rational and level scalars act
+trivially under this normalization. By Lemma
+\ref{dfs:central-orbit} every stabilizer of a matched component
+is generated modulo these scalars by the just-checked
+single-place signs. Translating a nonzero component class by
+the normalized action throughout its finite central orbit
+therefore defines one smooth full-centre class with character
+\(\omega_f\). Outside that orbit take the zero class.
+The old derived pull--trace operators preserve the component
+and commute with those transports. This constructs the
+prescribed full-centre normalization from the old sheet and
+the component stabilizers.
+\end{proof}
+
+\begin{corollary}\label{dpa:spin}
+For the old proper class above the genuine derived spherical
+readings identify the full geometric system by global
+untwisting. In particular the fixed source over \(\mathbf Q\)
+has trivial unitary centre, holomorphic weight \((2,2)\),
+cuspidal degree-four transfer, and the prescribed geometric
+system at every coefficient prime.
+\end{corollary}
+\begin{proof}
+Let \(v\nmid2\) be good outside the fixed finite exceptional set,
+put \(q=\#k(v)\), and write the four first-cohomology roots
+as \(\alpha_i\). Polarization pairs them with products \(q\).
+The marked object in Lemma~\ref{dft:old} carries the system
+\(H^1(A_F)\otimes\varepsilon_2^{-2}\). Its roots are \(q^2\alpha_i\)
+and its multiplier is \(q^5\). The passage to the unitary
+multiplier-one multiset therefore divides these marked roots
+by \(q^{5/2}\), giving \(s_{A,v}=\{\alpha_i/q^{1/2}\}_i\).
+Lemma~\ref{don:terminal} writes the normalized roots in the
+inverse left-action order. Inversion fixes the multiset
+\(s_{A,v}\) since its elements occur in reciprocal pairs.
+This verifies the normalization for the unoriented spherical
+polynomial. The individual ordered readings at two retain
+the order and unit phases of Proposition~\ref{don:ordered}.
+
+On the derived side \(\xi_2(g)=1\) for every transporter with
+\(\nu(g)=1\). Proposition~\ref{mct:marked-transport} identifies
+its genuine marked pullback and trace at augmentation with the
+derived correspondence on the proper component. The smooth
+full scalar \([\varpi_vI]\) acts as \(q^{-2}\) by
+Proposition~\ref{dpa:centre}. Thus after unitarizing the full
+action by \(|\nu|^{-1}\) the multiplier is one. The fibre of
+its parameter over the derived \(\mathrm{SO}_5\) conjugacy
+class consists of the possibilities \(s_{A,v}\) and
+\(-s_{A,v}\), by the spin central isogeny in Proposition
+\ref{dfs:proper-lift}. A simultaneous derived primary remains
+nonzero under the marked-component extension. On its whole
+finite-dimensional full spherical stable space one can choose
+a simultaneous full character.
+
+Apply Corollary~\ref{dfs:mixed-weights} to the complex
+concentrated in degree zero with its single canonical
+\((2,2;-2)\) bundle. This is the smooth finite-line weight in
+Proposition~\ref{prop:scalar-two-taylor-return}. The inducing
+Borel weight \((1,1;2)\) used in the first-face calculation
+occurs before the highest exterior projection in Proposition
+\ref{prop:old-first-face-geometric-square}. The endomorphism
+hypothesis of Corollary~\ref{dfs:dense-proper} holds over \(F\).
+Its removal of the local signs, equivalently Theorem
+\ref{dfs:remove-signs} when all good places are retained,
+produces a single quadratic or trivial Hecke character
+\(\chi\) of \(F\) and a unitary cuspidal transfer after
+twisting through the determinant by \(\chi^{-1}\).
+Thus the transfer satisfies \eqref{ws:matching-D} with its
+original roots for \(A_F\). Since \(F/\mathbf Q\) is totally
+real, solvable and Galois, Theorem~\ref{ws:native-return} gives
+the claimed fixed source over \(\mathbf Q\). In its
+cohomological normalization the form is
+\(\pi^M=\pi^u\otimes|\nu|\). The local comparison in
+Corollary~\ref{dfs:finite-monodromy}, or equivalently the one
+in Corollary~\ref{cor:type-a-classical-criterion} for a full
+good eigensection, identifies the Frobenius-semisimple
+Weil--Deligne parameter including monodromy at each finite
+place, using a coefficient prime away from that place.
+\end{proof}

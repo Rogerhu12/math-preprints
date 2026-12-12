@@ -1,0 +1,127 @@
+\section{Exhaustive endomorphism and reduction classes}
+\label{sec:classification}
+
+This section partitions all rational abelian surfaces before imposing
+any local condition. The partition singles out the two Galois
+endomorphism types left outside the general theorem of
+Boxer--Calegari--Gee--Pilloni, and it applies to every polarization
+from Section~\ref{sec:foundations}.
+
+\begin{definition}\label{def:four-classes}
+For $A/\mathbb Q$ put $E=\operatorname{End}^0_{\overline{\mathbb Q}}(A)$.
+The following four classes are used:
+\begin{enumerate}
+\item Class $\mathcal A$: $E=\mathbb Q$.
+\item Class $\mathcal S$: $E=\mathbb Q\times\mathbb Q$ and the
+Galois action interchanges the two factors.
+\item Class $\mathcal R$: $E$ is a real quadratic field and the
+Galois action on it is nontrivial.
+\item Class $\mathcal C$: all remaining endomorphism algebras with
+their Galois actions.
+\end{enumerate}
+The field $K$ denotes the smallest extension of $\mathbb Q$ over
+which all geometric endomorphisms are defined.
+\end{definition}
+
+\begin{proposition}\label{prop:class-coverage}
+These classes are disjoint and cover all abelian surfaces over
+$\mathbb Q$. Class $\mathcal A$ is precisely
+$\operatorname{End}_{\overline{\mathbb Q}}(A)=\mathbb Z$.
+Classes $\mathcal S$ and $\mathcal R$ have quadratic $K$.
+In the Galois endomorphism classification of
+\cite[\S10.2]{BCGP25}, they are together exactly type $\mathbf B[C_2]$,
+whereas $\mathcal A$ is type $\mathbf A$.
+Thus Theorem~10.2.1 of that paper applies to every member of
+$\mathcal C$.
+\end{proposition}
+\begin{proof}
+The alternatives on $E$ and its action in
+Definition~\ref{def:four-classes} are disjoint. Testing the first
+three alternatives puts any pair into exactly one of them or their
+complement, which proves coverage. The assertions about these
+alternatives require the following endomorphism facts.
+
+The geometric endomorphism ring is a finite free abelian group by
+\cite[Theorem~12.5]{MilneAV}; its Galois action therefore factors
+through a finite group. In detail, a finite set of generators is
+defined over a finite extension, and the normal closure of that
+extension fixes the whole ring. The kernel defines $K$; descent
+of morphisms identifies its fixed endomorphisms with those over
+$K$. The same kernel acts on $E$, because multiplying a rational
+endomorphism by a nonzero integer gives an integral endomorphism.
+
+If $E=\mathbb Q$, every element of the integral ring is a rational
+number integral over $\mathbb Z$: multiplication on the finite free
+endomorphism group supplies its monic characteristic equation.
+Such a rational number is an integer. Conversely integers act by
+multiplication, so the ring is exactly $\mathbb Z$.
+The automorphism groups of both quadratic algebras in the other two
+classes are of order two. Their nontrivial actions consequently
+have image of order two, and $[K:\mathbb Q]=2$.
+
+For the identification with the external classification, the real
+endomorphism algebra of type $\mathbf B$ is
+$\mathbb R\times\mathbb R$. A rational algebra $E$ with this
+scalar extension has dimension two and has no nilpotents. It is
+commutative, since its commutator becomes zero over $\mathbb R$.
+Hence it is a quadratic \'etale algebra. The two real embeddings
+exclude an imaginary quadratic field, leaving exactly
+$\mathbb Q\times\mathbb Q$ and a real quadratic field. The symbol
+$[C_2]$ specifies that the two real factors are exchanged by the
+Galois action. These are precisely the two nontrivial actions in
+classes $\mathcal S$ and $\mathcal R$. Conversely either of those
+actions gives this real algebra with that exchange, hence this
+Galois endomorphism type. The description of $\mathbf A$ in
+\cite[\S10.2, paragraph preceding Theorem~10.2.1]{BCGP25}
+is the geometric integer endomorphism ring already identified above.
+Theorem~10.2.1 assumes an abelian surface over $\mathbb Q$ whose
+type is neither of these two. These hypotheses hold for every
+member of $\mathcal C$, and that theorem imposes no condition on
+the degree of a polarization.
+\end{proof}
+
+\begin{lemma}\label{lem:dyadic-fields}
+The nontrivial quadratic extensions of $\mathbb Q$ unramified at
+every odd prime are
+$\mathbb Q(\sqrt2)$, $\mathbb Q(i)$ and $\mathbb Q(\sqrt{-2})$.
+\end{lemma}
+\begin{proof}
+Write $K=\mathbb Q(\sqrt d)$ with squarefree $d\ne0,1$.
+The integral basis is $1,(1+\sqrt d)/2$ for $d\equiv1\pmod4$
+and $1,\sqrt d$ otherwise; its trace-pairing determinant is
+$d$ or $4d$, respectively. Every odd prime dividing $d$ therefore
+ramifies. Absence of such primes leaves $d=-1,2,-2$.
+Their discriminants are $-4,8,-8$, which indeed have no odd
+prime divisor.
+\end{proof}
+
+\begin{lemma}\label{lem:local-six-types}
+Suppose an abelian surface has semistable reduction over a
+nonarchimedean local field of residue characteristic $p$.
+Let $t$ be the dimension of the torus in the geometric identity
+component of its N\'eron special fibre, and let $f$ be the $p$-rank
+of its abelian quotient. Then
+\[
+(t,f)\in\{(0,0),(0,1),(0,2),(1,0),(1,1),(2,0)\}.
+\]
+If a real quadratic field acts by rational endomorphisms defined
+over this local field, then $t$ is zero or two.
+\end{lemma}
+\begin{proof}
+Semistability gives an exact sequence of connected algebraic groups
+$1\to T\to\mathcal A^0\to B\to1$, where $T$ is a torus and
+$B$ an abelian variety. Dimensions add, so $\dim B=2-t$.
+The $p$-rank of a $g$-dimensional abelian variety lies between zero
+and $g$. This gives the displayed list by taking $t=0,1,2$.
+
+Every endomorphism of the generic fibre extends to the N\'eron
+model by its defining mapping property. It preserves the torus:
+after splitting the torus, a homomorphism from any coordinate
+$\mathbb G_m$ to the abelian quotient extends to $\mathbb P^1$
+by properness, and is constant since the Jacobian of
+$\mathbb P^1$ is zero. Therefore the rational cocharacter space
+$X_*(T)\otimes\mathbb Q$ is a unital module over the real
+quadratic field. If $t>0$ this is a nonzero vector space over
+that field, so its rational dimension is even. Since $t\le2$,
+the only possibilities are zero and two.
+\end{proof}

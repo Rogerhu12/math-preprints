@@ -1,0 +1,188 @@
+\subsection{The cyclotomically reducible residue over the two imaginary dyadic fields}
+
+Continue with $E$ and $K$ as in Proposition~\ref{prop:rm-blocks}.
+The automorphy inputs for imaginary $K$ used below are proved
+in Proposition~\ref{prop:rm-imaginary-small-residue} and
+Theorem~\ref{thm:rm-cm-nine}; their proofs do not use these
+criteria. In the three-adic arguments below, reducibility of a residual
+plane always means reducibility over $\overline{\mathbf F}_3$.
+
+\begin{lemma}\label{lem:rm-dyadic-three-classes}
+Let $K=\mathbf Q(i)$ or $\mathbf Q(\sqrt{-2})$ and
+$L=K(\zeta_3)$. Then $L$ has ideal class number one. The ray class
+group of $K$ of modulus $3\mathcal O_K$ has order two; its
+nontrivial character is the mod-three cyclotomic character
+$\omega$.
+\end{lemma}
+
+\begin{proof}
+The biquadratic discriminant formula gives absolute discriminants
+$144$ and $576$ for $L$, using respectively the three quadratic
+discriminants $-4,-3,12$ and $-8,-3,24$.
+The Minkowski bound for either totally imaginary quartic is
+$\frac{4!}{4^4}(\frac4\pi)^2\sqrt{|\operatorname{disc}(L)|}$.
+Its values are less than two and four, respectively. In the second
+field no prime has norm two, since $2$ is inert in
+$\mathbf Q(\zeta_3)$. Both primes of norm three are principal.
+Indeed put $\alpha=\sqrt{-2}+\zeta_3$. Its norm to
+$\mathbf Q(\zeta_3)$ is $\zeta_3^2+2=1-\zeta_3$, of rational
+norm three. The two primes over $3$ in $K$ split apart because
+$x^2+2$ has two distinct roots modulo $3$, and each ramifies in
+$L/K$. Conjugating $(\alpha)$ by the automorphism negating
+$\sqrt{-2}$ gives the second prime. This proves the class number
+assertion. Both fields $K$ themselves have class number one by
+the imaginary quadratic Minkowski bound. Thus the ray group is
+$(\mathcal O_K/3)^\times$ modulo the image of the units.
+For $\mathbf Q(i)$ the numerator has order eight and the image of
+the units has order four. For $\mathbf Q(\sqrt{-2})$ the
+numerator is $(\mathbf F_3^\times)^2$ and the two units embed
+diagonally. Finally $K(\zeta_3)/K$ is nontrivial, quadratic,
+tame at three and unramified elsewhere. It realizes the indicated
+ray character.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-dyadic-three-inertia}
+Let $K$ be either field of Lemma~\ref{lem:rm-dyadic-three-classes},
+let $E$ be the real quadratic endomorphism field, and let $s$ be
+the semisimplified reduction of the covariant $\lambda$-adic
+plane for $\lambda\mid3$. Suppose $s$ is absolutely irreducible
+over $G_K$ and reducible over $G_{K(\zeta_3)}$. Its projective
+image is dihedral with rotation order $n=2,4$ or $5$.
+There is a bad place $w\nmid3$ of potentially good reduction at
+which the projective inertia image contains an element of order
+$n$. On the geometric good special fibre at this place the
+specialized $E$-action extends, up to isogeny, as follows:
+\begin{enumerate}
+\item For $n=2$ it extends to $E(i)$.
+\item For $n=4$ one has $E=\mathbf Q(\sqrt2)$ and the action
+extends to $\mathbf Q(\zeta_8)$.
+\item For $n=5$ one has $E=\mathbf Q(\sqrt5)$ and the action
+extends to $\mathbf Q(\zeta_5)$.
+\end{enumerate}
+In particular, for any $E$ other than the last two specified
+fields only the Klein four projective image can occur in this
+cyclotomically reducible case. No condition on the polarization
+or on reduction at any prime is imposed.
+\end{proposition}
+
+The two lines over the cyclotomic extension give characters whose
+ramification is bounded by the class field calculation. Lifting
+the remaining inertia actions and computing the algebra they
+generate imposes the stated restrictions on the special fibre.
+
+\begin{proof}
+Write $L=K(\zeta_3)$. There are exactly two lines invariant
+under $G_L$: a unique such line would be $G_K$-stable, and a
+scalar restriction would give an invariant eigenline of an
+element lifting the generator of the cyclic quotient.
+Thus the projective kernel cuts out a dihedral extension $P/K$
+whose rotations fix $L$. The rotation subgroup is cyclic of
+order $n>1$, acting faithfully by the ratio of the two
+characters on $G_L$. Over the residue field $k$ of $\lambda$,
+of size $q=3$ or $9$, the linear rotations have determinant one.
+A generator is semisimple: its image is diagonal over the
+algebraic closure, and the scalar subgroup has order prime to
+three. Its two eigenvalues are $\xi,\xi^{-1}$. They lie in
+$k$ or in its quadratic extension, in the latter case satisfying
+$\xi^{q+1}=1$. The ratio $\xi^2$ therefore has order dividing
+$(q-1)/2$ or $(q+1)/2$. This gives exactly the three listed
+possibilities for $n$. Reflections interchange the two lines
+and square to the identity projectively.
+
+At every place above $3$, $L/K$ is ramified, since $K/\mathbf Q$
+is unramified at three. The projective inertia is cyclic, as
+the entire projective image has order prime to three. Its
+generator is a reflection, so its order is two and $P/L$ is
+unramified above $3$. All inertia subgroups of $P/L$ generate
+its rotation group: their fixed field would otherwise give a
+nontrivial everywhere unramified cyclic extension of the totally
+imaginary field $L$, contradicting
+Lemma~\ref{lem:rm-dyadic-three-classes}. As $n$ is a prime
+power, all proper subgroups of the cyclic rotation group are
+contained in its unique maximal proper subgroup. Some inertia
+subgroup away from $3$ therefore has order $n$. Its place lies
+above a place $w$ of $K$ where $L/K$ is unramified, so the
+projective inertia at $w$ is this same rotation group.
+
+A good place has trivial inertia. At a potentially toric place,
+the rational cocharacter and period lattices in the toric
+uniformization have rank one over $E$. Inertia commutes with
+$E$ and has finite image on those lattices, so on each it acts
+by signs. The cyclotomic twist is unramified away from three,
+and the determinant-one inertial action on the plane makes the
+two signs equal. The only remaining projective contribution on
+reduction would be unipotent, which the prime-to-three dihedral
+group excludes. By the rank of the $E$-action, the potential
+toric rank is zero or two. Thus the chosen $w$ is bad and
+potentially good.
+
+For the prime $\ell$ dividing $n$, a pro-$\ell$ Sylow subgroup
+of inertia at $w$ surjects onto the rotation group. Choose $h$
+there mapping to a projective generator. Its characteristic-zero
+action has finite $\ell$-power order by potential good reduction.
+On the chosen plane its eigenvalues are inverse, as the
+determinant is unramified. Reduction at three is injective on
+roots of $\ell$-power order, so their ratio has exact order $n$
+in characteristic zero. It follows that an eigenvalue has
+order $4$, $8$, or $5$ respectively (in the last case $h$ has
+$5$-power image).
+After a finite Galois extension giving good reduction, descent
+and smooth proper base change identify this inertia action with
+a finite-order automorphism $J$ of the geometric special fibre,
+up to inversion if dual conventions are used. It commutes with
+the specialized $E$. One field factor of the separable algebra
+$E[J]$ is $E(\zeta_4)$, $E(\zeta_8)$ or $E(\zeta_5)$, as can
+be seen by evaluating on the chosen eigenline. The degree of
+$E[J]$ over $\mathbf Q$ is at most four: a primitive element of
+this product of fields is annihilated by its rational degree-four
+characteristic polynomial on a prime-to-residue-characteristic
+Tate module. In the first case $E(i)$ already has degree four.
+In the other two cases the cyclotomic field is quartic, so it
+contains $E$ as its real quadratic subfield. In every case the
+factor is the entire algebra. This proves the assertions.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-dyadic-three-semistable}
+Let $K,E,\lambda,s$ be as above and suppose $A_K$ is semistable
+at every place away from three. If $s$ is absolutely irreducible
+over $G_K$, a single weight-zero cuspidal representation over
+$K$ realizes the plane at every coefficient prime. The same
+conclusion holds, without any residual hypothesis, if $A$ has
+good supersingular reduction at three.
+\end{corollary}
+
+\begin{proof}
+In the absolutely irreducible case,
+Proposition~\ref{prop:rm-dyadic-three-inertia} rules out
+cyclotomic reducibility: a semistable place of potentially good
+reduction is good. If the residue field is $\mathbf F_3$, use
+Proposition~\ref{prop:rm-imaginary-small-residue}. If it is
+$\mathbf F_9$, then $3$ is inert in $E$ and
+Theorem~\ref{thm:rm-cm-nine} applies.
+
+If $s$ is reducible, each constituent character is unramified
+outside three because semistable inertia acts unipotently.
+Its image has order prime to three, so at the places over $3$
+it is at most tamely ramified. Each character thus factors
+through the ray group of Lemma~\ref{lem:rm-dyadic-three-classes}.
+Their product is $\omega$, so $s^{\rm ss}=1\oplus\omega$.
+Suppose now the reduction at three is good. On a
+maximal-order isogenous model the uniformizer kernel of the
+$\lambda$-divisible group is finite flat over each unramified
+$\mathcal O_{K_v}$, $v\mid3$. A constituent equal to $1$ gives
+an unramified finite flat subquotient: take the schematic closure
+of the generic stable line and the finite flat quotient, enlarging
+scalar coefficients if needed, as in the proof of
+Lemma~\ref{lem:rm-reducible-good-ordinary}.
+Full faithfulness for finite flat group schemes killed by three
+over this unramified base identifies the model of that constituent
+with its \'etale model
+\cite[Corollary~3.3.6]{Raynaud74}.
+The geometric special fibre of the uniformizer kernel therefore
+has a nonidentity point; a finite flat quotient onto the
+constituent is surjective on points over the algebraic closure.
+If scalar extension was used, its special-fibre test is on a
+finite direct sum of the original kernel. Thus the special fibre
+of $A$ has positive $3$-rank, excluding supersingularity. This
+proves the assertion at good supersingular reduction.
+\end{proof}

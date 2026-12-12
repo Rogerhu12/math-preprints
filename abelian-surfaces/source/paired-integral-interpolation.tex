@@ -1,0 +1,545 @@
+\section{Interpolation of two marked systems over one field}
+\label{sec:asmp-paired-integral}
+
+This section constructs a representation over a polynomial ring modulo
+a prescribed power of two. It requires two input representations.
+In particular it does not turn two prescribed residual actions into
+two characteristic-zero lifts. The relative nature of the local
+condition matters: it includes the change of basis, even at a real
+place. All the cochains below are continuous.
+
+\subsection{Removing a framed obstruction}
+
+Let $K$ be totally real with totally real solvable normal closure
+over $\mathbf Q$. Let $S$ be a finite set of places containing the
+archimedean and dyadic ones, and let $P$ be a finite set of rational
+primes containing the finite primes below $S$. Use the notation
+$G_{K,S}$ for the quotient unramified outside $S$.
+The operations below may also preserve an auxiliary Galois extension
+$\mathcal E/K$, possibly infinite, unramified outside finitely many
+rational primes. To preserve it means that the field extension made
+is linearly disjoint from it over the current ground. Enlarge
+$\mathcal E$ by any fixed finite Galois data to be retained.
+
+\begin{lemma}\label{lem:asmp-paired-aux-field}
+Let $T$ be a finite set of finite places above odd rational primes
+outside $P$. There is a totally real quadratic extension $K'/K$,
+split over every prime in $P$, disjoint from $\mathcal E$, and
+ramified at every place of $T$. Its normal closure over $\mathbf Q$
+is solvable and totally real. If $K$ is Galois over $\mathbf Q$ one
+may instead take $K'$ Galois over $\mathbf Q$ of even relative degree.
+\end{lemma}
+\begin{proof}
+Choose a fresh odd rational prime split completely in the normal
+closure of $K$, outside $P$, the primes below $T$, and all primes of
+ramification of $\mathcal E$. This uses the identity conjugacy class
+in the finite Galois Chebotarev theorem
+\cite[Theorem~8.31]{MilneANT}; removing the listed finite
+set still leaves a positive-density set. At one place above this
+prime prescribe valuation one and at all others valuation zero.
+Prescribe valuation one above the primes below $T$, a local square
+above $P$ and positivity at all real places. The conditions are
+nonempty open sets for pairwise inequivalent places of $K$,
+so weak approximation \cite[Theorem~7.20]{MilneANT} gives $a\in K^\times$
+satisfying them. Then $K(\sqrt a)$ works: ramification at the fresh
+place proves disjointness, and over the normal closure of $K$ the
+normal closure is obtained by adjoining square roots of totally
+positive conjugates. If $K$ is Galois, adjoin all those square
+roots already over $K$. The parity matrix of the conjugates at
+the places of the fresh prime is a permutation matrix. Their
+square classes are independent and every nonempty product ramifies
+there at some place. Any nontrivial intersection with $\mathcal E$
+would contain a quadratic subfield of this multiquadratic extension,
+contrary to that ramification. The imposed splitting and even
+ramification indices persist.
+\end{proof}
+
+Write $c_g f$ for the cochain obtained
+by conjugating each argument by $g$ and acting by $g^{-1}$ on its
+value. For a cochain $f$ of degree $j$ put
+\[
+ (H_g f)(h_1,\ldots,h_{j-1})=
+ g^{-1}\sum_{i=0}^{j-1}(-1)^i
+ f(gh_1g^{-1},\ldots,gh_i g^{-1},g,h_{i+1},\ldots,h_{j-1}).
+\]
+
+\begin{lemma}\label{lem:asmp-paired-obstruction}
+Let $H$ be a finite quotient of $G_{K,S}$ and $L$ a finite
+$\mathbf F_2[H]$-module. Put $M=L^\vee(1)$, the Cartier dual.
+Suppose a normalized two-cocycle $C$ of $G_{K,S}$ in $L$ comes
+with one-cochains $b_v$ such that $db_v=C|_v$ for $v\in S$.
+After an even split restriction as in
+Lemma~\ref{lem:asmp-paired-aux-field}, retaining $H$, and the
+addition of finitely many temporary places $T$ away from $P$,
+the restricted data satisfy
+\[
+ C=da,\qquad b_w=a|_w+dr_w \quad(w\in S')
+\]
+for a global one-cochain $a$ on $G_{K',S'\cup T}$ and local
+zero-cochains $r_w$. Here $S'$ denotes the places above $S$.
+For a based embedding transported by $g$ the transported $b_w$,
+in the old coefficient coordinates, is $b_v+H_gC|_v$ with $H_g$
+as just defined. The assertion includes these transported
+primitives. In particular the local invariant in the
+compactly supported pairing against a global dual cocycle
+is unchanged when the local data, the dual cocycle and
+the chosen global primitive of the cup product are all
+transported along this based embedding.
+\end{lemma}
+
+Compactly supported duality expresses the obstruction as a sum of
+local invariants against global one-cocycles. A first extension
+of even degree kills the pairings descending from the finite
+quotient, while auxiliary places detect the remaining classes.
+Local duality at those places supplies corrections that cancel
+the obstruction with the original local primitives intact.
+
+\begin{proof}
+Use the mapping fibre of the global cochains into the direct sum of
+local cochains at all allowed places, with complete Tate cochains
+at the real places. In degree two the ordinary version gives the
+same group: the adjacent local cohomologies have degrees one and
+two and agree with Tate cohomology. Thus vanishing gives the stated
+ordinary coboundary, including the real frames. Apply
+J.~Nekov\'a\v r, \emph{Selmer complexes}, Ast\'erisque 310 (2006),
+\S\S5.7.1.4--5.7.1.7, 5.7.2, Lemma~5.7.3 and
+Proposition~5.7.4. The module is finite discrete, killed by two,
+unramified outside the indicated finite set, which contains all
+places over two and all infinite places. These results give a
+perfect pairing of compactly supported degree two with ordinary
+degree one of the dual, using the sum of the local invariants
+in compactly supported degree three.
+
+Here is its cochain formula. For $z\in Z^1(G_{K,S},M)$ choose
+$T_z\in C^2(G_{K,S},\mu_2)$ with
+$dT_z=C\cup z$, evaluating the coefficient pairing in the cup.
+The right hand side is exact locally at every real place, and
+restriction in global degree three is injective there by
+\cite[Part~I, Theorem~4.10]{MilneADT}. The desired value is
+\[
+ \lambda(z)=\sum_{v\in S}\operatorname{inv}_v
+          [T_z|_v-b_v\cup z|_v].
+\]
+Indeed the product in the mapping fibre has global entry $C\cup z$
+and local entries $b_v\cup z|_v$; subtract the coboundary of $T_z$.
+Signs agree in binary coefficients. The sum is independent of this
+choice by reciprocity.
+
+Make the first extension of Lemma~\ref{lem:asmp-paired-aux-field}
+with empty temporary list, including the extension cut out by $H$
+in the avoidance. Restriction means composing cochains with the
+natural map from the new unramified-outside-$S'$ quotient to the old
+one, which exists because restriction preserves unramifiedness.
+Every class inflated from $H^1(H,M)$ pairs to zero upstairs.
+To check the frame convention, use the operator $H_g$ above.
+In the inhomogeneous differential all terms multiplying two
+arguments away from the insertion cancel with the corresponding
+insertion in the differential. At the insertion the two adjacent
+products agree by $(gh_i g^{-1})g=gh_i$; the first and last faces
+give $dH_g+H_gd=c_g-1$ in characteristic two. Separating insertions
+in the first and second cup factors gives
+$H_g(C\cup z)=(H_g C)\cup z+(c_g C)\cup H_gz$.
+Consequently $b'_v=b_v+H_g C|_v$ has differential $(c_g C)|_v$
+and, on the local group,
+\[
+ c_g T_z-b'_v\cup c_g z
+ =T_z-b_v\cup z+d(H_g T_z+b'_v\cup H_gz).
+\]
+This computes the same invariant also in positive Tate degrees.
+Every old place has $[K':K]$ lifts with unchanged completion.
+An inflated cocycle is the restriction of the very same cocycle on
+$H$ downstairs. Its pairing is therefore $[K':K]\lambda(z)=0$.
+
+For the new ground the old group $H^1(G_{K',S'},M)$ is finite by
+\cite[Part~I, Corollary~4.15]{MilneADT}. For every class having
+nonzero restriction to the kernel of $G_{K',S'}\to H$, select a
+kernel element on which a representative is nonzero. The restriction
+is a homomorphism, unchanged by coboundaries. Apply \cite[Theorem~8.31]{MilneANT} to
+the finite joint quotient of $H$ and the crossed homomorphisms
+(the maps into $M\rtimes H$). Select one prime outside $P$ for
+each such element, choosing the embedding to give the specified
+Frobenius. Its action on $M$ is trivial, so this nonzero value
+is nonzero also in Frobenius coinvariants. Let $T$ be this finite
+list. All these new places have odd residue characteristic.
+
+Inflate $C$ to the group with ramification allowed at $T$. At
+$w\in T$ choose a primitive $b_w$ through the unramified quotient:
+the discrepancy is unramified and $\widehat{\mathbf Z}$ has
+two-cohomological dimension one. For degree two this last assertion
+also follows by taking a finite cyclic quotient through which the
+cochain and action factor. In $H^2$ a class is represented by
+the invariant value of a lift of the generator raised to the
+group order, modulo norms. Inflation along the cyclic quotient of
+twice the order doubles that value, hence kills it. The same
+argument applies to each of the new places.
+
+The new compactly supported class pairs trivially with the kernel
+of
+\[
+ H^1(G_{K',S'\cup T},M)\longrightarrow\bigoplus_{w\in T}H^1(K'_w,M).
+\]
+In fact a class in this kernel is unramified at $T$: locally it
+is a coboundary and inertia acts trivially. A crossed homomorphism
+vanishing on inertia vanishes on all its conjugates since inertia
+acts trivially on $M$. It therefore descends to the old group.
+The detection primes show it vanishes on the kernel of the map
+to $H$, so it is inflated from $H$. Choose that representative
+and the restriction of $T_z$ from downstairs. The new local
+two-cocycles $T_z|_w-b_w\cup z|_w$ are unramified, hence their
+invariants vanish. The old sum was proved zero above.
+
+The remaining pairing functional factors through the image of the
+displayed localization map. Extend it linearly to the direct sum.
+By local duality each summand of the resulting functional is cup
+product against a class in $H^1(K'_w,L)$. Add representative
+one-cocycles of these classes to the chosen primitives at $T$.
+In characteristic two this cancels the functional on every global
+class, without changing a single old primitive. The full perfect
+pairing now gives a compactly supported coboundary. Reading its
+global and old local components proves the lemma. In particular
+no injectivity assertion about restriction from $H$ to its cyclic
+subgroups has been made.
+\end{proof}
+
+\subsection{Interpolation in the polarization order}
+
+Write $J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$,
+$d=2^a$, $a\geq0$. Use the free integral order and involution
+\[
+ \mathcal R_a=\left\{\begin{pmatrix}A&dB\\ C&D\end{pmatrix}\right\},
+ \quad
+ \begin{pmatrix}A&dB\\ C&D\end{pmatrix}^{*}
+ =\begin{pmatrix}A^\#&dC^\#\\ B^\#&D^\#\end{pmatrix},
+ \qquad X^\#=J^{-1}{}^tXJ ,
+\]
+where the blocks are two by two. For an arbitrary coefficient ring
+over $\mathbf Z_2$ first tensor this free module and then use the
+integral multiplication law. In particular $B$ is retained whether
+or not multiplication by $d$ is injective. Let $\mathcal G_a$ be
+the group $x^*x=\nu I$ with $\nu$ invertible. The equation gives
+a left inverse, hence an inverse by the determinant trick on the
+finite free module of left multiplication. Its kernel at $\nu=1$
+is denoted by $\mathcal G_a^1$. For $a=0$ this is the usual
+symplectic group in the basis with alternating matrix $J\oplus J$.
+
+\begin{proposition}\label{prop:asmp-paired-path}
+Keep $K,S,P,\mathcal E$ as above. Fix $N\ge2$. Suppose
+$r_0,r_1:G_{K,S}\to\mathcal G_a(\mathbf Z/2^N)$ are continuous
+with the same multiplier $\nu$. If $a=0$ require equality of their
+whole binary representations in the given bases. If $a>0$ require
+only equality of both ordered binary diagonal blocks.
+At each $v\in S$ choose a frame $D_v$ with
+$D_vr_1D_v^{-1}=r_0$ on the based local group. Its whole reduction
+for $a=0$, or its two diagonal blocks for $a>0$, must be the
+identity modulo two. One may add a finite set of distinct finite
+places of $K$ outside $S$, with one based embedding and one such
+frame per place. Include their underlying primes in $P$.
+
+There is a totally real extension $F/K$, with totally real solvable
+normal closure over $\mathbf Q$, split relatively above $P$ and
+disjoint from $\mathcal E$, and a single continuous homomorphism
+\[
+ r_u:G_{F,S_F}\longrightarrow \mathcal G_a((\mathbf Z/2^N)[u])
+\]
+with the polynomial ring discrete. It has multiplier $\nu$, values
+$r_0,r_1$ at $u=0,1$ and at every prescribed place over $v$ a
+polynomial frame $D_{w,u}$ conjugating it to $r_0$. The frame
+endpoints are $1$ and the transported $D_v$. The frame can be taken
+symplectic if $D_v$ is. The reductions of the representation and
+frames are constant for $a=0$; for $a>0$ the diagonal blocks are
+constant and the lower left block interpolates affinely. Here $S_F$
+consists only of places above the original $S$. If $K/\mathbf Q$
+is Galois, $F/\mathbf Q$ can be taken Galois as well.
+\end{proposition}
+
+The matrix equations for the paired order lift smoothly at each
+successive binary precision with prescribed multiplier.
+Correcting provisional lifts at both endpoints leaves an additive
+cocycle obstruction with the given local primitives. Auxiliary
+places and a further field extension remove that obstruction
+while retaining the required local models.
+
+\begin{proof}
+For $a>0$ the equations are
+\[
+ \det A+d\det C=\nu,\qquad
+ \det D+d\det B=\nu,\qquad A^\#B+C^\#D=0 .
+\]
+The other cross equation is the adjugate of the third. In binary
+coefficients $A,D$ have determinant one and determine $B$ from $C$.
+The product in the three independent blocks is
+$(AA',CA'+DC',DD')$. The affine interpolation of the two lower
+left blocks is therefore a representation. Conjugation by a binary
+frame with identity diagonal adds $ZA-DZ$ to $C$, where $Z$ is
+its lower left block. The affine frame with lower left block $uZ$
+satisfies the required identity. This representation has finite
+image $H$: it factors through the joint binary endpoint quotient.
+For $a=0$ take the common binary representation and identity
+frames. Include the field cut out by $H$ in the auxiliary avoidance.
+Only at this point enlarge the list of places used for comparisons
+by the extra based places. They are given the original unramified
+local representation as prescribed model.
+
+Suppose all assertions hold up to precision $2^n$, $1\le n<N$.
+The reduction from $2^{n+1}$ with prescribed lifted multiplier is
+surjective on the polynomial matrices in question. For $a>0$ lift
+$C$ freely, then lift $A,D$ with common determinant
+$\nu-d\det C$ and recover $B=-(A^\#)^{-1}C^\#D$. Indeed
+$\det B=\det C\det D/\det A$, so the determinant equations reduce
+to this common determinant because $\nu$ is a unit. A determinant
+lift is obtained by scaling one column of any lift by the ratio
+of the desired determinant to the lifted one. For $a=0$ the
+linearized correction is onto alternating matrices: in the standard
+alternating form $\mathcal J$ it is
+$X\mapsto X^t\mathcal J+\mathcal J X$, and one can prescribe
+the strictly upper triangle of $\mathcal J X$ with its other
+entries zero. Both arguments apply to frames too, taking frame
+multiplier $1+u(\nu(D_v)-1)$, which is a unit. Transport preserves
+this multiplier. The fixed-multiplier kernel at this step is
+$1+2^n\mathfrak l[u]$ where $\mathfrak l$ is the binary Lie
+algebra of $\mathcal G_a^1$. For $a>0$ its four blocks are
+$(U,-W^\#,W,V)$ with $\tr U=\tr V=0$, directly from the equations.
+For either model the kernel is additive because $2^{2n}=0$
+at the new precision.
+
+Lift each global word and local frame provisionally. Correct its
+endpoint discrepancies by left multiplication by
+$1+2^n((1-u)X_0+uX_1)$ with the two indicated Lie corrections.
+The provisional map $A(g)$ can be normalized at the identity and
+chosen through a common finite quotient: only the old polynomial,
+multiplier and two new endpoint values enter its choice.
+Use $D$ for a provisional local frame. Define
+\[
+ \begin{split}
+ 1+2^n C(g,h)&=A(g)A(h)A(gh)^{-1},\\
+ 1+2^n b_v(\sigma)&=A(\sigma)(D^{-1}r_0(\sigma)D)^{-1}.
+ \end{split}
+\]
+Both discrepancies lie, after division, in
+$u(u-1)\mathfrak l[u]$, since they vanish at both endpoints.
+The action is the polynomial adjoint action of $H$; the
+coefficients of different powers of $u$ need not be stable
+separately. Take $L$ to be the binary span of all $H$-translates
+of all values of these cochains. It is finite, by finiteness of
+the image of each cochain and of $H$. Expanding the two products
+of three provisional matrices gives $dC=0$; comparing products
+with the prescribed local homomorphism gives $db_v=C|_v$.
+These identities hold in this finite module.
+
+Apply Lemma~\ref{lem:asmp-paired-obstruction}. To verify its
+transport rule choose the frame
+$r_0(g)D A(g)^{-1}$ at the transported embedding. Comparing
+$A(g)^{-1}A(g\sigma g^{-1})A(g)$ with $A(\sigma)$ gives the
+additional term
+$g^{-1}(C(g\sigma g^{-1},g)-C(g,\sigma))=H_gC(\sigma)$
+in old coordinates, as required. At the two endpoints this rule
+uses exactly $r_0(g)$ and $r_1(g)$ on the right, respectively.
+Use this latter formula through precision $2^N$ to transport the
+prescribed final frame at every stage. After the split restriction
+replace $A(g)$ by $(1+2^na(g))A(g)$ and each frame by
+$D(1+2^nr_w)$. The first discrepancy becomes $C+da=0$;
+the second becomes $b_w+a|_w+dr_w=0$. These corrections are
+in the endpoint ideal and preserve the multiplier and every
+lower coefficient. No restriction at the temporary primes is
+required of the correcting cochain.
+
+At a temporary prime all new inertia lies in the additive binary
+kernel. Wild inertia is pro-odd. On tame inertia the kernel of the
+action therefore contains the even multiples. Use
+Lemma~\ref{lem:asmp-paired-aux-field} again with this temporary
+list and the base change of the retained auxiliary field. The
+even ramification index restricts tame inertia to the even
+multiples, killing the new ramification. At every other place
+outside the original support the representation was unramified,
+including the extra comparison places by the frame equality.
+Transport the frames this time using the actual homomorphism in
+place of $A$. In binary coefficients the diagonal frames remain
+identities, and the formula for the lower block remains affine.
+The auxiliary avoidance persists since at each extension the
+compositum with the current field is retained. This proves the
+induction and the proposition.
+\end{proof}
+
+The restriction to one prescribed frame per place matters even for
+identical endpoints. For example take $K=\mathbf Q$, $S=\{2,73,\infty\}$,
+$a=0$, $N=4$ and multiplier one. In the two symplectic planes put
+\[
+ U=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad
+ V=\begin{pmatrix}0&-1\\1&-1\end{pmatrix},\qquad
+ \Phi=U\oplus V\pmod {16}.
+\]
+Both determinants are one. Modulo sixteen, $U^2$ has diagonal
+entries one and off-diagonal entries $8,12$, so $U^4$ has just
+one nonzero off-diagonal entry, $8$ below the diagonal, and $U^8=1$.
+Also $V^3=1$. The element $5$ generates $(\mathbf Z/73)^\times$,
+since its powers of exponents $24,36$ are $8,-1$ respectively.
+Compose the action on $\mu_{73}$ with the homomorphism sending
+$5$ to $\Phi$ for both endpoints. This is unramified outside $S$
+since the roots of $X^{73}-1$ are distinct in residue characteristic
+different from $73$. Use identity frames on $S$. At the same
+based place over $5$ ask for two frames, ending at $I$ and at
+$(-I_2)\oplus I_2$. Both centralize arithmetic Frobenius and
+reduce to the identity. Relative splitting retains this Frobenius.
+At a common lift of this embedding, the second polynomial frame
+times the inverse of the first would give a symplectic polynomial
+centralizing $\Phi$, with these endpoints and constant binary
+reduction. It is block diagonal. Indeed the characteristic
+polynomials of $U,V$ reduce to $(X+1)^2,X^2+X+1$, so a
+Bézout identity lifts modulo sixteen by inverting a polynomial
+of the form $1+2f$. Applying the two annihilators to an
+intertwiner forces it to vanish. As $U=3I_2+
+2\left(\begin{smallmatrix}0&2\\1&0\end{smallmatrix}\right)$,
+commutation forces the first block modulo eight to be
+$\left(\begin{smallmatrix}x&2y\\y&x\end{smallmatrix}\right)$,
+by equating its four entries after division by two. Write
+$x=1+2p$, $y=2q$. Its determinant condition gives
+$1+4(p+p^2)-8q^2=1\bmod 8$. Thus the reduction of $p$ is
+idempotent in $\mathbf F_2[u]$, hence constant, whereas its
+two endpoint values modulo two are zero and one.
+
+\subsection{Preserving simultaneous tests in the radical kernel}
+
+Let $\mathcal P=\mathbf Q(\mu_{2^\infty},2^{1/2^j}: j\ge1)$,
+and put $\Gamma=\operatorname{Gal}(\mathcal P/\mathbf Q)$.
+The following assertion distinguishes matching a table at both
+ends from keeping an entire polynomial constant.
+
+\begin{proposition}\label{prop:asmp-paired-radical}
+In Proposition~\ref{prop:asmp-paired-path} fix a finite list
+$X_i\in\mathcal G_a^1(\mathbf Z_2)$.
+Use one dyadic embedding and a fixed finite extension $L/\mathbf Q_2$
+containing the intended final completion at this embedding. Choose
+an open normal $\Gamma'\subset\Gamma$ contained in the image of
+$G_L\cap\ker(r_0\bmod 2^N)$ in $\Gamma$. Assume that the actual
+joint image over $K$ contains
+\[
+ (X_i\bmod 2^N,X_i\bmod 2^N,1)
+ \quad\text{in the two marked groups and }\Gamma/\Gamma'
+\]
+for each $i$. Then the interpolation can be chosen so that on
+the final field there are elements $h_i$ trivial on $\mathcal P$
+giving exactly these two endpoint matrices modulo $2^N$.
+If $X_i=1+2^t p_i\bmod 2^{t+1}\mathcal R_a$ for $1\le t<N$,
+then
+\[
+ r_u(h_i)=1+2^t p_i\pmod{2^{t+1}\mathcal R_a[u]}
+\]
+identically in $u$. After normalizing a first old frame the $p_i$
+are conjugated by one and the same binary polynomial change of
+basis. Further extensions are allowed provided the selected
+comparison places stay split and the chosen dyadic completion
+is contained in $L$.
+\end{proposition}
+
+Chebotarev supplies comparison places whose Frobenius elements
+realize the prescribed matrices at both endpoints. A dyadic element
+in the kernel of the local representation cancels the action of each
+Frobenius on $\mathcal P$ while preserving its matrix throughout the
+interpolation. At the chosen lift of each comparison place
+the frame reduces to the identity. Conjugation by this frame
+preserves the first nonzero digit.
+
+\begin{proof}
+Such a $\Gamma'$ exists. The extension $\mathcal P$ is pro-two
+and unramified away from two and infinity. Its only possible
+quadratic subfields are obtained by adjoining square roots of
+$-1,2,-2$, by the squarefree discriminant formula, and all
+three ramify at two. The image of inertia at two is therefore
+the full group: a proper closed subgroup is proper in a finite
+two-group quotient and hence contained in an index-two subgroup.
+The given local kernel has finite index in the local absolute
+group, so its compact image has finite index and is open.
+Take its normal core, or that of the intersection for finitely
+many prescribed embeddings.
+
+Use \cite[Theorem~8.31]{MilneANT} on the finite joint quotient over $K$ to choose
+distinct unramified places outside the old support with the
+specified based Frobenius lifts $x_i$. Both endpoint restrictions
+are unramified there, so agreement on the Frobenius is agreement
+on the entire decomposition group. Use these places as extra
+comparisons in Proposition~\ref{prop:asmp-paired-path}, with
+identity endpoint frames. At each extension use the original
+based embedding for one place above each such comparison. For
+this place transport uses $g=1$ and all provisional lifts are
+normalized. Thus these frames $D_{i,u}$ still reduce to the
+identity, including their lower left blocks. At a different
+lift the transported frame can instead reduce to
+$\overline r_0(g)\overline r_u(g)^{-1}$, whose lower left
+block need not vanish when $a>0$. The argument uses the
+designated lift throughout. On the final ground the same local
+groups and lifts can be used because the chosen places split
+relatively. There
+\[
+             r_u(x_i)=D_{i,u}^{-1}X_iD_{i,u}\pmod{2^N}.
+\]
+The restriction of $x_i$ to $\mathcal P$ lies in $\Gamma'$.
+Choose $y_i$ in the stated dyadic kernel with
+$y_i|_{\mathcal P}=(x_i|_{\mathcal P})^{-1}$.
+The completion hypothesis ensures that this local element gives
+a global element over the final ground. The old dyadic comparison
+gives $r_u(y_i)=1$ because $r_0(y_i)=1$ at this precision.
+Consequently $h_i=x_i y_i$ works. Conjugation by $D_{i,u}$
+preserves the first nonzero digit. A subsequent simultaneous
+frame change acts by its common reduction. All assertions are
+in the order itself rather than just its ordinary matrix image.
+The absolute elements can be read in the quotient unramified
+outside the original set because $\mathcal P$ is unramified
+away from two and infinity.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-paired-depth}
+Suppose the two integral norm-one projections jointly contain
+$\Gamma_b^1\times\Gamma_b^1$ over the comparison ground, where
+$\Gamma_b^1$ is the principal congruence group in
+$\mathcal G_a^1(\mathbf Z_2)$. If $a,b$ are fixed in advance,
+a depth $t$ for any prescribed list of leading Lie digits can be
+chosen before $N$ and before specialization to any such pair.
+This criterion concerns pairs having the stated uniform joint image.
+\end{corollary}
+
+The radical extension has metabelian Galois group, so the second
+derived subgroup acts trivially on it. Brackets spanning the
+symplectic Lie algebra give an invertible differential for the
+product of parametrized powers of suitable commutators. Applying the
+inverse function theorem twice gives a depth depending only on $a,b$
+at which exponentiation realizes the prescribed digits in both
+factors.
+
+\begin{proof}
+The radical Galois group is metabelian, since adjoining the radicals
+over the cyclotomic field is abelian by the action on each root.
+The second closed derived subgroup of the joint image is thus
+attained by elements acting trivially on the radical extension.
+Indeed under a continuous surjection of compact groups the image
+of a closed commutator subgroup is the closed commutator subgroup
+of the image. Each factor of the given product has open second
+closed derived subgroup in the rational symplectic group. To check
+this, use the rational Lie algebra of a fixed alternating space of
+rank four. In a symplectic basis its matrices have blocks
+$(A,B;C,-{}^tA)$ with $B,C$ symmetric. Bracketing with
+$\operatorname{diag}(I,-I)$ produces either off-diagonal block
+up to a factor $\pm2$. Brackets of upper and lower blocks give
+$A=BC$; symmetric matrix products span every matrix unit by
+using a diagonal projector and a symmetric elementary matrix.
+Choose ten such brackets forming a rational basis and scale
+their inputs into the integral Lie lattice. For sufficiently
+large $k$ the commutators of the exponentials of $2^k$ times
+these inputs lie in the first derived subgroup, and their
+logarithms divided by $2^{2k}$ still form a rational basis.
+Indeed the terms of degree two in the commutator series give
+the bracket, and the higher terms divided by $2^{2k}$ tend
+to zero by convergence on a fixed small disk. The product
+of the ten exponentials of these logarithms multiplied by
+independent $\mathbf Z_2$ parameters lies in the closed derived
+subgroup by approximation by integral powers. Its differential
+at zero is invertible, so the local inverse function theorem
+gives an open neighbourhood of the identity. Repeating the
+argument inside that neighbourhood proves the second derived
+assertion. All choices use only $a,b$. Take $t\ge2$ so deep
+that both derived factors contain $\Gamma_t^1$. For each Lie
+digit lift to $\widetilde p_i$ in the integral Lie lattice and
+use $X_i=\exp(2^t\widetilde p_i)$. This exponential has the
+prescribed digit since $v_2(n!)\le n-1$ and $t\ge2$; its
+adjoint is its inverse. Thus $(X_i,X_i)$ lifts with trivial
+radical action at every finite precision, as required.
+\end{proof}

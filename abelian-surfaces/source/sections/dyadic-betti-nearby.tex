@@ -1,0 +1,261 @@
+\section{Simultaneous Betti readings near the original point}
+\label{dbn:section}
+
+Keep the arithmetic chart and the marked system of
+Theorem~\ref{dbr:return}. Denote its finite first-root
+cover by $\mathcal L\to X^+$ and the rank of the cover
+by $m$. Let $o$ be the original point, $a$ the function
+for $V$ and $z$ the effective graph map. In particular
+$z(o)=0$. Besides the fixed good operators and individual
+Siegel operators, allow the characteristic coefficients of
+based words with the following interpretation. At each Taylor
+stage they are read by good spherical probes using the
+finite quotients of Proposition~\ref{prop:odd-rm-donor-galois}.
+The same probes are used in the arithmetic graph, the
+coefficient complexes, and the weight and graph window.
+They commute with the graph and the other tests before
+compression. Thus, for example, one may read products in a
+chosen tuple of moving elements by using the probes for the
+products themselves. One cannot replace such an operator
+on a nonzero graph fibre by evaluation of a representation
+constructed only at the augmentation.
+
+\begin{theorem}\label{dbn:nearby}
+There is a closed polydisc $Y$ about $o$ of positive radius
+and a single finite projective middle-degree Siegel
+distribution window on a neighbourhood of weight two and
+$z=0$ with the following property. For every finite-extension
+point $y\in Y$, some lift $\tilde y$ to $\mathcal L$ and
+one character of that window at weight two and $z=z(y)$
+give all the prescribed readings of $\tilde y$ and its
+nonzero $V$-value, simultaneously. The window can be
+restricted to the factors continuing the compatible old
+primaries at $o$.
+
+For any finite list of the readings there are also regular
+algebraic-coefficient graph characters at this same $z(y)$
+approaching the values at a common lift for the list,
+with $V$-readings of bounded slope. One can include all
+the unpowered first readings and $x,G$ in the list.
+The original weights of the sequence are used up to
+subsequence. At a nonzero graph point this assertion
+concerns the high coefficient complex over the graph;
+it does not assert finite-level automorphy at that point.
+\end{theorem}
+
+Taking the norm from the first-root cover makes the propagation
+estimate uniform near the original fibre. A fixed slope cutoff
+bounds the number of possible eigencharacters at each regular
+weight. Testing finitely many linear combinations by a
+Vandermonde matrix forces all prescribed readings to approach
+those of one lift and one character.
+
+\begin{proof}
+Use the stage choices in Theorem~\ref{dba:approach}.
+At each stage the finite group for the Galois tests includes
+the actual finite comparison quotients, the first prescribed
+algebraic weights and the products needed in the Gram test.
+One can include the finite quotients of the selected relative
+system to any fixed adic precision eventually. For the latter
+assertion take a stage tending to infinity together with the
+precision. On the integral graph the based generators have
+polynomial reductions modulo each fixed power, with a finite
+group of words there by the finite-word argument of
+Proposition~\ref{prop:asmp-strict-integral-order}. The
+finite-stage probes use the corresponding actual based
+quotients, including the finite cocycle tests. For
+continuous readings on a smaller affinoid through the
+donor the finite-image verification is also given at the
+end of Proposition~\ref{prop:odd-rm-donor-galois}.
+Choose one probe per class of the joint quotient, so that
+no enumeration of a collection of infinite sequences of
+words is required. Only finitely many tests at a time
+are used in the polynomial argument below. An additional
+probe is allowed whenever it satisfies the compatibility
+in the first paragraph. Its reading is an analytic matrix
+coefficient function on the enlarged chart by the uniform
+word estimates of
+Theorem~\ref{thm:asmp-genuine-common-chart}, and on the
+occupied section it equals the Betti reading by the
+finite-stage trace identities. Characteristic coefficients
+can be read using traces of the first four powers and
+Newton identities over the coefficient field, with the
+fixed denominators cleared on the integral complexes.
+
+Let $s=v_2(a(o))$, in the integral scaling of
+Theorem~\ref{dbr:return}. Take a rational slope cutoff
+$\sigma>s$ larger also than the donor slope and missing
+every cochain slope at the old origin, as in
+Proposition~\ref{prop:odd-rm-positive-weight-window}.
+Use the resulting finite projective cohomology $W$ near
+weight two and $z=0$. Its construction includes the
+whole indicated $V$-slope range. In fact the complementary
+Laurent resolvent is invertible for this range, and at
+all sufficiently high weights the kernel of algebraic
+specialization has no slopes below $\sigma$, by the
+bound $k-2>\sigma$ in the proof there. Thus on a single
+small graph ball the regular algebraic graph characters
+of $V$-slope below $\sigma$ all occur on the high fibres
+of $W$. The complexes and the bound precede the choice
+of individual tests. The window is in degree
+$D=3[F:\mathbf Q]$ because on the invertible $V$-part
+the fixed power of the middle operator factors through
+that degree. All auxiliary operators act there by the
+resolvent homotopy calculation of the same proposition.
+
+Choose the donor comparison ball $U_0$ and its section
+as in Theorem~\ref{dbr:return}, shrinking for this
+window. Shrink $Y$ about $o$ so that $z(Y)$ lies in the
+same small ball, also inside the uniform tail domain of
+Proposition~\ref{prop:odd-rm-graph-coefficients}.
+Every lift above $Y$ can be required to have
+$v_2(a)=s$. Indeed $a$ has a common nonzero value
+$a_o$ over $o$. In the characteristic polynomial of
+multiplication by $a-a_o$ in the finite free cover,
+all nonleading coefficients vanish at $o$, even on
+a nonreduced fibre. Make the coefficient of degree
+$m-i$ have norm less than $|a_o|^i$ for $1\le i\le m$.
+The leading term then dominates at every candidate root
+of norm at least $|a_o|$. This proves the assertion and
+also gives simultaneous proximity for every fixed finite
+list of functions with common fibre value.
+
+The propagation exponent $\theta$ in
+Theorem~\ref{thm:analytic-propagation} works for every
+$y\in Y$. To see this, write the coordinates as $(u,w)$
+with $o=(0,w_o)$. Require $|u(y)|$ smaller than every
+hole radius on the enlarged domain and smaller than
+the common radius of $U_0$. Translation of $u$ by
+$u(y)$ then preserves the whole enlarged domain and
+$U_0$, and $(0,w(y))$ is one of the target points of
+that theorem. If there are no holes only the latter
+ball restriction is needed. Scalar extension to contain
+$y$ preserves these inequalities.
+
+Fix $y$. Take any finite list $B_1,\ldots,B_l$ of
+readings with the integral scalings of
+Theorem~\ref{dbr:return}. For the additional good tests
+use a fixed power of two for each to clear denominators
+and bound its norm on the enlargement. On the high graph
+fibres these good tests are integral on every nonzero
+$V$-slot. Indeed the polynomials for $V B_i^h$ are
+integral for every fixed integer $h>0$ by
+Proposition~\ref{prop:odd-rm-graph-middle}; the products
+use the integral good operators before compression.
+The inequalities $v_2(V)+h v_2(B_i)\ge0$ imply
+integrality. The individual Siegel insertions preserve
+the intermediate lattices by
+Proposition~\ref{prop:odd-rm-occupied-terminal}.
+The same conclusion for $x$ and $G$ follows by their
+definition as stabilized integral good operations with
+the central sum. For these two functions include the
+actual scalar factors in the definition of $a$.
+
+Use a finite collection of tests
+$T=1+\sum c_i B_i$ with $|c_i|<1$. Each test is a
+unit both on all the relevant lifts and on every
+high nonzero $V$-slot. Write $P_{j,T}$ for the
+reciprocal polynomial on the algebraic graph for
+$VT$. Fix the whole sequence of weights of
+Theorem~\ref{dba:approach} before these tests.
+By Propositions~\ref{prop:odd-rm-graph-middle} and
+\ref{prop:odd-rm-graph-coefficients} the coefficients
+are integral on the formal base, with superlinear
+tails on the common small ball. The moving insertions
+use precisely the same integral estimate: at each
+stage they are integral polynomials in the good
+correspondences and the compression bound is independent
+of these words. Take a common subsequence with limits
+$c_{i,T}(z)$ of the reciprocal coefficients, by compactness
+of the coefficient ring and diagonal extraction on all
+monomials. The pullbacks converge at each fixed degree
+uniformly on $X^+$ since $z$ is strictly small there.
+On the occupied section
+\[
+                 \sum_{i\ge0} c_{i,T}(z)(aT)^{-i}=0.
+\]
+For this assertion the determining computation of
+Proposition~\ref{prop:odd-rm-occupied-terminal} applies
+unchanged to the additional probes: $W$ on the high
+slice is the bounded-slope summand of the algebraic graph,
+its determinant converges to the scalar-two determinant,
+and the complementary factors at $(aT)^{-1}$ are
+uniformly bounded by the tail estimate for $V$ and
+the unit property of $T$.
+
+For $b\ge0$ put $H_b=\sum_{i=0}^b c_{i,T}(z)(aT)^{b-i}$.
+Choose $L$ larger than $s$, the donor valuation and
+$ms/\theta$. The omitted tail gives valuation at least
+$L(b-C_L)$ on the section for $b\ge C_L$. The other
+factors of the norm to the base are integral. Propagation
+of this norm to $y$ and division by the product of the
+$m$ values of $(aT)^b$ there gives the lower bound
+\[
+                         \theta L(b-C_L)-mbs
+\]
+for the valuation of the product of the truncated series.
+All factors converge, with the usual fibre lengths.
+The product therefore tends to zero, so some lift
+$\tilde y_T$ satisfies
+\[
+       P_{j,T}\bigl(z(y),(aT)(\tilde y_T)^{-1}\bigr)
+                         \longrightarrow 0 .
+\]
+The limit is valid along the chosen common subsequence
+by the uniform tail at $z(y)$.
+
+The remaining selection is finite. A slot of slope
+greater than $s$ contributes a factor of norm one to
+this last product. All remaining slots occur in $W$
+and there are at most $r=\operatorname{rank}W$ of them,
+with multiplicity. Thus for each test a slot with
+$VT$ approaching $(aT)(\tilde y_T)$ exists along
+the subsequence. Indeed the minimum of the norms
+of its at most $r$ factors must tend to zero. Choose
+$mr l+1$ distinct scalars $t$ of norm less than one
+and use $T=1+\sum_{i=1}^l t^iB_i$. At every sufficiently
+late weight at most $mr$ pairs of a lift and a
+simultaneous diagonal slot are involved. One pair
+works for at least $l+1$ tests. The finitely many
+inverse Vandermonde matrices have a common norm bound.
+On a further subsequence this gives a single lift,
+$V$ tending to its $a$ and every $VB_i$ tending to
+its $aB_i$. Division by the nonzero limit proves
+the finite-list approximation. These are genuine
+simultaneous characters of the regular graph. They
+may be taken on the whole commuting image by extending
+each joint character of the finite list to one of the
+simultaneous diagonal slots.
+
+On $W$ at $z(y)$ these approximations force one
+scalar-two character realizing the finite tuple. If
+it were missing, an integral linear combination
+separating the tuple from the finite central spectrum
+would have invertible difference at weight two.
+Such a combination exists by avoiding finitely many
+proper hyperplanes over an infinite field. Its determinant
+would remain nonzero with constant absolute value
+near that weight, contradicting the approximations.
+There are only finitely many pairs of a lift and a
+character on the scalar-two fibre of $W$. The finite
+intersection property gives a single pair for all
+tests. For any desired finite list the approximations
+may also be made to this pair's readings by adjoining
+distinguishing tests for the other pairs, choosing
+the pair among those obtainable as limits for every
+finite list. More explicitly the subsets of pairs
+obtainable on a list are nonempty and decrease under
+enlarging the list, by the same finite selection and
+specialization. Their intersection is nonempty.
+
+Finally separate the finitely many wrong central
+characters at $o$ with finitely many of the common
+tests. Lift the coprime factorization for a separating
+linear combination to a smaller neighbourhood by the
+monic-factor argument of Lemma~\ref{dcy:monic}.
+The resulting spectral idempotents preserve $W$ and
+all the tests. The preceding proximity calculation for
+the selected finite functions on $\mathcal L$ excludes
+the wrong summands on a smaller $Y$. This proves the
+assertion on compatible old primaries.
+\end{proof}

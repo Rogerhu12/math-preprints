@@ -1,0 +1,693 @@
+\begin{lemma}[Mixed rational subdomains of a relative toric chart]
+\label{lem:mixed-rational-cover}
+Let $Z$ be an affinoid over a finite extension $L/\mathbf Q_p$,
+and let $U$ be a rational subdomain of the closed relative unit
+polydisc $Z\times\mathbb D^r$, with coordinates $x_1,\ldots,x_r$.
+It admits a finite affinoid cover of domains
+$U_I\times\mathbb D^I_{\rho}$ with $0<\rho<1$ in $|L^\times|$,
+where all the $x_j$, $j\notin I$, are invertible on $U_I$
+and have absolute value at least $\rho$. The same description
+applies to finite intersections, with residual closed annuli
+regarded as invertible directions. All the domains may be
+chosen over $L$.
+\end{lemma}
+\begin{proof}
+Present $U$ by $|f_i|\le|g|$, where $f_i,g$ generate the unit
+ideal in the chart algebra. On $U$, $g$ is a unit: dividing a
+unit-ideal relation by $g$ expresses $1/g$ as a bounded analytic
+combination of $f_i/g$ there. Choose $d>0$ in $|L^\times|$
+with $|g|\ge d$ throughout $U$. The finitely many input functions
+have bounded Gauss norms, say $M$. For any $I$ and $|x_i|\le\rho$
+($i\in I$), subtracting from each input function its restriction
+at $x_I=0$ changes its value by at most $M\rho$, by termwise
+expansion on the polydisc. Choose $\rho$ with $M\rho<d$.
+On these boxes and imposing $|g|\ge d$, each displayed
+inequality and the lower bound for $g$ are equivalent to the
+corresponding conditions with $x_I=0$, by ultrametricity.
+Impose also $|x_j|\ge\rho$ for $j\notin I$, giving an affinoid
+$U_I$ in the remaining coordinates. Every point of $U$ belongs
+to one of these $2^r$ domains by choosing its smaller coordinates.
+On intersections a coordinate required both small and large
+satisfies $|x_i|=\rho$ and belongs with the invertible coordinates.
+For finitely many rational conditions use a single sufficiently
+small $\rho$, and the same argument with all their denominators.
+\end{proof}
+
+\begin{lemma}[Uniform relative Sen estimates on a mixed toric chart]
+\label{lem:mixed-toric-sen}
+In a domain of Lemma~\ref{lem:mixed-rational-cover} over
+$\mathbf C_p$, begin with the fixed smooth-coordinate toric tower
+on $U_I$ including the nonvanishing $x_j$ and with the independent
+$p$-power roots of the small $x_i$, $i\in I$. Coordinates that
+are units for the Sen torus may also have lower bound one.
+Let $M\subset M'$ be any finite-index lattice change of order
+prime to $p$. Include a finite étale coefficient over the
+integral bottom non-toric parameter base as in
+Lemma~\ref{lem:marked-mumford-square}, with its independent
+marking fixed by the toric translations. Use the simultaneous
+normalized tower. If the individual bottom Sen traces at depth
+$n$ and the inverse of $\gamma_j^{p^s}-1$ on each of their
+complements satisfy logarithmic bounds $c_1(n),c_2(n)\to0$
+for fixed $s$, then the corresponding bounds on every marked
+tower tend to zero uniformly in $M'$ and the finite étale
+coefficient. This holds for every finite set of fixed $s$.
+Norms here are the geometric spectral norms on the specified
+rational domains.
+\end{lemma}
+
+The relative norm calculation determines the coordinate
+projections on a mixed toric domain. Their bounds allow the
+arithmetic action to be differentiated while keeping the distinct
+character components separate.
+
+\begin{proof}
+Consider the relative norm computation, first when the
+small-disc index set is empty. Write $A_h$ for the old rings
+at toric depth $h$ after the allowed non-toric extension. The
+old proofs and norm bounds extend to that coefficient: at each
+integer precision its integral algebra is finite projective
+over the integral bottom parameter base, the toric action fixes
+the coefficients of its idempotent, and all the defining
+projections and differentials are linear over that base. The
+finite étale extension of a normal integral base is normal.
+On the actual pullback to a perfectoid toric limit it is still
+finite étale on the integral model; on affines it is integrally
+closed in its generic fiber, by étale invariance of normality.
+Equivalently one may use the identification of power-bounded
+lattices up to almost isomorphism for finite étale extension
+over an integral perfectoid ring. Such almost lattice identities
+imply the same spectral norm inequalities, by multiplying with
+arbitrarily small positive-valuation scalars. Extending a bounded
+integral operator to an integral direct summand preserves its
+bound in this sense. The number of terms in a presentation does
+not affect the sup norm.
+
+Put $D=M'[1/p]/M[1/p]$. Over $\mathbf C_p$ the toric marking
+has the action of the diagonalizable group dual to $D$, whose
+order is prime to $p$. Every isotypic projection has norm at
+most one: the group acts isometrically on functions and its
+averaging denominator is a $p$-adic unit. Only the toric
+translations are projected, after retaining all non-toric
+marking functions. On the locus under consideration all the
+$x_j$ appearing in the toric lattice are units as analytic
+functions. The morphism of tori is a finite étale torsor there,
+including after every lower rational localization. Thus for
+$\beta\in D$ and a monomial $X^u$ of degree $\beta$, division of
+a $\beta$-section by $X^u$ yields a genuine invariant analytic
+section on the base, by ordinary finite étale descent. This
+argument includes disconnected torsors. It does not approximate
+a meromorphic function at a vanishing boundary coordinate.
+It applies first at a common finite $p$-stage and then after
+completion, since division by a fixed unit is bounded. The same
+statements hold for a torus torsor with character lines: trivialize
+the bottom lines on the original integral toroidal charts. The
+new line with a fixed power identified with a trivialized old
+line has a torsor of frames respecting that identification. Its
+degree divides a power of the lattice index and it is finite
+étale integrally, since that degree is a unit. After this
+additional integral base change the split calculation applies.
+All the assertions descend because the cover is surjective, the
+spectral norm is detected after pullback, and the intrinsic
+projections and kernels commute with this coordinate
+trivialization. In particular no ramified extension of the
+coefficient field is needed to split that torsor.
+
+For any $m$ choose representatives
+$a_{\beta,m}\in p^{-m}M'$, each having every coordinate in
+$[0,p^{-m})$ in the old smooth basis, as in
+Lemma~\ref{lem:saturated-toric-flat}. Write $u=X^{a_{\beta,m}}$.
+If $p^{-C}\le |x_j|\le1$ and there are $h$ such directions,
+\[
+       \|u\|\le1,\qquad \|u^{-1}\|\le p^{Ch/p^m}.
+\]
+For each fixed $m$ the actual completed ring is consequently
+the finite sum of $uA_\infty$, with coefficient norm loss at
+most $p^{Ch/p^m}$; the integral model agrees almost with the
+filtered union of these presentations at increasing $m$.
+Indeed every integral section has integral projections and its
+coefficient after division has at most the displayed loss.
+Multiplication by any fixed scalar of positive valuation absorbs
+that loss for all sufficiently large $m$. The inclusions of
+these presentations use monomial ratios and the resulting almost
+conclusion is independent of their chosen bases.
+
+For any coordinate and $m\le n$, its depth-$n$ translation
+subgroup fixes $u$. The actual normalized trace over this
+subgroup on $uf$ is $uR_n(f)$, first for the finite towers by
+summing translates, and then by continuity. Thus its logarithmic
+bound is at most $c_1(n)+Ch/p^m$. For a fixed generator
+$\gamma^{p^s}$ let $\zeta$ be its eigenvalue on $u$. Its order
+divides $p^{\max(m-s,0)}$, since $p^m a_{\beta,m}$ lies in $M'$
+and $M'_p=M_p$. On the traced complement the action on
+coefficients is $\zeta\gamma^{p^s}$. Choose $m=m(n)\le n$
+tending to infinity sufficiently slowly that, when $m>s$,
+\[
+  c_2(n)<1/((p-1)p^{m-s-1}).
+\]
+This is possible since $c_2(n)\to0$. For finitely many
+coordinates and $s$ take the maximum of the bottom errors and
+the minimum of the allowed thresholds. On the old trace kernel,
+write $T=\gamma^{p^s}$. Its isometric action preserves that
+kernel. For $\zeta\ne1$,
+\[
+       \|(T-1)^{-1}(\zeta-1)T\|<1
+\]
+by the cyclotomic valuation formula and the choice of $m$.
+The geometric series for the inverse of one plus this operator
+therefore gives $(\zeta T-1)^{-1}$ of norm at most $p^{c_2(n)}$.
+For $\zeta=1$ this is the old inverse. After conjugating by
+multiplication by $u$, the inverse on the new kernel has
+logarithmic bound $c_2(n)+Ch/p^m$. Both errors tend to zero.
+
+When $I\ne\varnothing$, retain the character projections and
+expand at any simultaneous finite toric stage in the small-disc
+variables. A homogeneous term has a nonnegative exponent vector
+$w$ in those variables and residual label $\beta$. For its
+nonvanishing coordinates use exactly the representative
+$a_{\beta,m}$ above: changing only the small-coordinate entries
+of that representative to $w$ amounts to adding an element of
+$M[1/p]$, because the term has that coset $\beta$. The remaining
+coefficient is an old analytic function of the nonvanishing
+coordinates on $U_I$. This follows at any common finite stage
+by the monomial description of the normalized chart: after
+ordering the nonnegative small exponents one localizes the
+remaining torus coordinates, so the individual graded module
+is its invertible character line on the remaining base. On this
+localized base the finite étale descent argument above applies.
+For a rational restriction from $U_I$ this expansion is the
+completion of the restricted monomial algebra. The Gauss norm
+is the supremum of the coefficient norms times
+$\rho^{\sum_i w_i}$. Indeed this is the relative closed-polydisc
+norm after choosing coordinates on a finite covering torus with
+all these exponents integral, and isometrically restricting to
+the invariant character components. Passing to the increasing
+$p$-tower and its completion preserves the estimates on the
+dense finite-stage algebra. The nonvanishing-coordinate bounds
+act coefficientwise with the same weights in input and output.
+For a small-disc direction its trace deletes the nonintegral
+depth characters and its kernel contraction is the ordinary
+diagonal cyclotomic inverse of
+Lemma~\ref{lem:saturated-toric-flat}, since the Gauss weights
+again occur on both sides. Combining coordinates uses a finite
+number of projections: project successively and contract on
+the first complementary coordinate, so the logarithmic bounds
+increase only by the sum of the individual bounds. This proves
+the asserted uniform result.
+
+All calculations use the unscaled tower $x_i^{1/p^n}$. A
+smaller old radius enters only through the numerical factors
+$\rho^{\sum_i w_i}$ in the norms. No system of $p$-power roots
+of the radius or varying trivialization of an arithmetic field
+is part of the maps. Geometric character projection over
+$\mathbf C_p$ here proves a norm estimate for the given
+geometric operators; it does not split the arithmetic descent
+datum into individual character components.
+\end{proof}
+
+\begin{lemma}[A common norming subdomain for all finite tower stages]
+\label{lem:shilov-kummer-norm}
+Let $U$ be a normal strictly affinoid space in characteristic zero.
+Let $x_1,\ldots,x_r$ be analytic functions of norm at most one such
+that their product is nonzero on each component. For one $C\ge0$
+the rational domain $V=\{p^{-C}\le |x_i|,\ 1\le i\le r\}$
+detects the spectral norm on $U$. Its inverse image detects the
+spectral norm at every finite stage of every finite generically
+Galois normalization over $U$, and on its intermediate covers.
+These inverse images also detect the norm on their uniform
+completions. The statements apply separately to the normal
+components of a reduced boundary intersection, omitting the
+identically zero coordinates.
+\end{lemma}
+\begin{proof}
+The Shilov boundary of a strictly affinoid algebra is finite and
+detects its spectral norm. Its characterization by generic
+points of the reduction and the exclusion of a nowhere dense
+Zariski closed locus are, respectively, Proposition~2.2 and
+Corollary~2.10 of Bhatt and Hansen, \emph{The six functors for
+Zariski-constructible sheaves in rigid geometry}. Thus its
+finitely many values $|x_i|$ have a positive common lower
+bound. Take $C$ an integer with $p^{-C}$ at most that bound.
+For an upstairs section $f$ on a finite normal Galois cover
+with group $H$, the coefficients of
+$\prod_{h\in H}(T-hf)$ are invariant analytic functions on $U$:
+the fixed algebra of its integral normalization in the Galois
+function algebra is the original normal algebra. If the
+upstairs norm of $f$ on $V$ is $M$, all conjugates are bounded
+there by $M$, so the coefficient of degree $|H|-i$ has norm
+at most $M^i$ on $V$ and hence on $U$. At each point all roots
+therefore have norm at most $M$ by the ultrametric inequality.
+Intermediate covers pull back isometrically under the finite
+surjection from the normal cover. A finite separable normal
+closure exists at every finite stage by excellence of affinoid
+algebras. The last assertion follows by the density of the
+finite-stage union. This argument never divides by $|H|$.
+\end{proof}
+
+\begin{proposition}[Tame marks on fixed log charts]
+\label{prop:mixed-log-marked-chart}
+On a neat PEL toroidal model with smooth bottom fan, at a
+fixed integral $p$-level, use the Hodge--Tate modifications
+pulled back on each cusp from the lower parameter base.
+On a formal affine where the horizontal branches are split
+and have local Cartier equations $x_1,\ldots,x_r$ let
+$e$ be a prime-to-$p$ multiple of the exponents of the toric
+lattice quotients for one auxiliary marking. After normalizing
+the integral chart in the cover adjoining the $e$th roots of
+all $x_i$, the normalization with this additional marking is
+finite étale over the resulting chart. This remains so
+after any fixed admissible modification followed by normalization.
+On a fixed strict rational affinoid of its generic fiber choose
+a bottom log-étale chart whose boundary coordinates are these
+$x_i$ up to integral units. Suppose its toric $p$-root tower
+is the one used for the geometric Sen comparison. The actual
+marked normalized tower has the two Sen norm estimates of
+Lemma~\ref{lem:mixed-toric-sen}, uniformly in the auxiliary
+marking and without requiring this affinoid to be a product
+near a boundary.
+\end{proposition}
+
+First describe the tame marking on the open chart and extend it
+by adjoining roots of the boundary parameters. Passing to the
+indicated invariants and the marked summand preserves the
+estimates established on that simultaneous cover.
+
+\begin{proof}
+On the complement of the horizontal boundary, the prime-to-$p$
+torsion and its mark are finite étale on the original integral
+model, using the abelian scheme of the open. At any special
+or generic point on the boundary, check the claim after
+completion and strict henselization along the stratum. Lan's
+individual cusp description
+\cite[Theorem~6.1(3),(4) and Propositions~7.1,7.3]{Lan17RamTor}
+and Lemma~\ref{lem:marked-mumford-square} describe the marked
+normalization there by a finite étale integral change of its
+non-toric parameter algebra and a lattice extension $M\subset M'$.
+Smith normal form gives $M'\subset e^{-1}M$. Adjoining all
+the $e$th roots of the primitive Cartier equations over a
+smooth bottom cone therefore contains every needed lattice
+character after adjoining any invertible torus characters
+by a finite étale integral extension. Ratios between Cartier
+equations and toric generators are units. Their $e$th roots
+also give an integral finite étale extension, including in
+the presence of an invertible character line by its torsor
+of compatible frames. Over that application of faithfully flat
+finite étale descent the remaining normalization is a disjoint
+union of finite étale non-toric base changes. The same holds
+before this splitting by descent. Completions of excellent local
+rings commute with the finite normalizations in question:
+their map is regular, and the completed finite normal algebra
+is normal and has the specified dense generic algebra. Etaleness
+at these local rings is detected after their faithfully flat
+completions. This proves the integral assertion over the whole
+original formal chart. For the prescribed modifications the
+actual completed description still has a twisted torus embedding
+over the modified lower base. This is Theorem~4.4.35(2)--(4)
+and Remark~4.4.36 in the revised author edition of Boxer--Pilloni,
+\emph{Higher Coleman theory}. More generally a fixed subsequent
+admissible modification pulled back to the $e$-root normalization
+preserves this finite étale algebra: after normalizing the
+modified target its étale pullback is normal and is exactly the
+normalization in its generic algebra. Thus the argument does not
+assert an ordinary Cartesian identity before taking normalization.
+
+Write $U^{(e)}$ for the normalized simultaneous root cover.
+The residual marked algebra on this cover is integral finite
+projective over this depth-zero model. In the independent
+$p$-tower its coefficient entries are fixed by the toric group,
+since only the $p$-roots are translated, using the action
+lifting the original translations and fixing the $e$-roots
+($e$ is a $p$-adic unit). Therefore all coordinatewise toric
+trace and inverse bounds on $U^{(e)}$ extend to the integral
+projective coefficient, as in Lemma~\ref{lem:mixed-toric-sen}.
+The actual intermediate marked algebra is obtained from this
+larger simultaneous cover by invariants of the subgroup acting
+on the added $e$th roots. Over $\mathbf C_p$ the finite
+group $(\mu_e)^r$ acts with quotient the marked normalization.
+Indeed these roots were adjoined on the original chart, and
+invariants of the normalization are the original normal algebra;
+the assertion allows disconnected covers and nonfaithful actions.
+This subgroup has order prime to $p$ and commutes with the
+toric $p$-translations; its averaging projection has norm at
+most one.
+
+It remains to establish the bounds on $U^{(e)}$ without any
+product requirement. Write $x_i=u_i t_i$ if the actual logarithmic
+$p$-tower uses $t_i$. Adjoin only $y_i^e=u_i$, a finite étale
+integral torsor from depth zero. On this cover the $e$th roots
+of $x_i$ are $y_i$ times $e$th roots of $t_i$; the original
+independent $p$-roots are still precisely those of $t_i$. All
+$u_i$ and their inverses have norm at most one on the relevant
+model. The geometric norm is detected by this surjective finite
+cover, and all normalized sums and kernel inverses preserve
+descent. In the following toric argument use $t_i$ in both
+towers. Select $V$ by
+Lemma~\ref{lem:shilov-kummer-norm}, and take the bottom
+Rodr\'iguez Camargo bounds on the fixed rational domain $V$
+in the chosen log chart by Proposition~2.2.14 of
+\emph{Geometric Sen theory over rigid analytic spaces}.
+On $V$, all $x_i$ are analytically invertible with the fixed
+norm bounds, and $U^{(e)}$ is just the Kummer covering torus.
+The nonvanishing-coordinate proof of
+Lemma~\ref{lem:mixed-toric-sen} works here verbatim: it only
+uses finite étale descent in the torus torsor on $V$, the
+bottom bounds on $V$, and $p^{-C}\le |x_i|\le1$.
+The geometric projections on a finite $p$-stage $h\ge n$
+are the actual normalized sums of the depth-$n$ subgroup.
+On the kernel of such a one-coordinate sum the inverse of
+$1-\gamma^{p^s}$, $n\ge s$, also exists on that very finite
+stage: over the characteristic-zero coefficient field the
+cyclic action is semisimple after splitting its roots of unity.
+The occurring characters have exact $p$-order greater than
+$p^n$, so their $p^s$-power is nontrivial. Equivalently a
+polynomial in the generator with coefficients in the base
+field gives this inverse on the kernel by B\'ezout's identity
+for its coprime finite cyclotomic factors. It follows that
+this globally defined inverse restricts to the inverse estimated
+on $V$. Both domain and image norms on the finite covering
+affinoid are detected over $V$, by
+Lemma~\ref{lem:shilov-kummer-norm}. The same estimates hold over
+the entire $U$ at every finite stage, and extend to the
+completion since applying one minus the trace projects a dense
+finite-stage subspace onto a dense subspace of the kernel.
+Taking the marked summand preserves both estimates.
+\end{proof}
+
+\begin{proposition}[Integral change of coefficients on the full-frame diagram]
+\label{prop:mixed-marked-frame-bar}
+Under Proposition~\ref{prop:mixed-log-marked-chart}, let
+$A_\infty^+$ be the power-bounded bottom toric limit and
+$B_\infty^+$ its actual marked normalization. In the
+$\mathcal O_{\mathbf C_p}$-almost category, $B_\infty^+$ is
+derived $p$-completely flat over $A_\infty^+$. The comparison
+of Proposition~\ref{prop:saturated-sen-comparison} holds
+on the indicated arbitrary fixed strict affinoid, for the
+complete orthonormalizable coefficient over the actual flag
+algebra. It holds on the reduced boundary intersections and
+their finite relative diagrams as well.
+\end{proposition}
+
+Begin with the cover where the boundary roots have been chosen
+together. An idempotent describes the frame conditions on that
+cover and passes to the cochain models, giving compatibility with
+each face map.
+
+\begin{proof}
+Begin with the cover by simultaneous $e$th roots of the
+log coordinates $t_i$, retaining any independent unit-root
+cover as integral finite étale data. At simultaneous finite
+$p$-depth $m$ on the toric coordinates, one has a free
+generic analytic module basis given by the monomials
+$u_{\beta,m}=X^{a_{\beta,m}}$ of the previous proof.
+For the full $e$th-root cover these are the box exponents
+$k_i/(ep^m)$, $0\le k_i<e$, relabelled by their cosets $\beta$.
+Indeed form the finite root extension of the actual bottom
+log-étale affinoid chart; in the split smooth toric model the
+new coordinates satisfy $s_i^e=t_i^{1/p^m}$, with the
+usual free basis of powers of $s_i$. Étale base change
+preserves this model and its normality on the generic fiber,
+as does rational localization. A chain of finite étale maps
+and rational restrictions has this same property. Thus it is
+the normalized simultaneous generic model. Equivalently at a
+fixed finite stage the quotient of a homogeneous function
+by its corresponding box monomial has no poles: on the
+normal irreducible chart, along a horizontal prime the
+valuation in this character class is at least its least
+nonnegative residue, which is the exponent of the box
+monomial there, and elsewhere that monomial is invertible.
+This alternative description is stable on overlaps.
+
+Put $P_m=\sum_\beta u_{\beta,m}A_\infty^+$. It is a finite
+free module, since the summands have independent toric
+characters; the inclusion $P_m\subset P_{m+1}$ uses the
+actual nonnegative monomial difference on each coset. Let
+$P=\varinjlim_m P_m$. For a finite-stage integral function
+$f$ and any sufficiently large $m$ it is possible to write
+$f=\sum_\beta u_{\beta,m} f_{\beta,m}$ with globally analytic
+$f_{\beta,m}$. They are the actual coefficients in the above
+generic basis, so this division has been performed before
+any estimate. For the whole affinoid the norm of each
+coefficient agrees with its norm over the inverse image of
+$V$, by Lemma~\ref{lem:shilov-kummer-norm}. Extracting an
+isotypic part on $V$ costs at most one, and the reciprocal
+monomial there has norm at most $p^{Cr/p^m}$. Hence
+$\|f_{\beta,m}\|\le p^{Cr/p^m}\|f\|$. The same bound holds
+for any $f\in P[1/p]$ and all $m$ beyond its defining stage:
+the globally analytic coefficients at stage $m$ are then
+obtained by multiplying the old coefficients by the
+nonnegative basis-ratios. The norm-detecting assertion
+extends to the completed bottom algebra.
+
+At each precision $p^j$, the map
+$P/p^j\to B_\infty^+/p^j$ for the root cover is an almost
+isomorphism. For almost surjectivity approximate an integral
+function within $p^j$ by one at a finite stage, which remains
+integral by the ultrametric inequality. Multiplying by any
+given positive-valuation scalar makes its coefficients in
+the displayed expansion integral for $m$ sufficiently large.
+For almost injectivity take $g\in P$ whose image is in
+$p^jB_\infty^+$. The globally defined $p^{-j}g\in P[1/p]$
+has norm at most one, so the same bound places
+$\alpha p^{-j}g$ in some $P_m$ for every given almost scalar
+$\alpha$. Thus $\alpha g\in p^jP$. No injectivity of the
+individual transition maps after reduction is required.
+The module $P$ is flat as a filtered colimit of free
+modules; the initial and target integral models are
+$p$-torsion-free, so their derived reductions agree with
+the ordinary ones. This proves the claimed almost derived
+$p$-complete flatness in the root case.
+
+The residual marked algebra on the $e$-root model is finite
+étale integrally at depth zero. Finite affine presentations
+cut it out by a matrix idempotent over that integral algebra.
+After pullback to the full toric limit this integral algebra
+agrees almost with the power-bounded model by almost purity,
+or by integral étale normality on the normal base. Thus the
+same almost presentation and flatness hold for its direct
+summands. Taking invariants under the added prime-to-$p$
+toric root group is an integral idempotent as in the preceding
+proof. At every stage these operations commute with the
+independent full $p$-frame action: each integral coefficient
+is from the depth-zero marked model, and the box monomials
+are pulled back from the separately adjoined, saturated
+toric cover. A change of the frame leaves both fixed. There
+is no such assertion for the toric translation itself.
+
+For a discrete coefficient module the continuous cochains
+of the compact frame group in degree $h$ are the filtered
+union over finite clopen partitions of its $h$th power of
+the modules of functions constant on that partition. They
+commute with direct sums, filtered colimits, and the indicated
+fixed finite projective summands. At each precision the
+preceding almost-flat presentation therefore commutes with
+these cochains. An almost-isomorphism of underlying
+coefficient modules remains one on these cochains by the
+same finite-partition calculation. Take the derived
+inverse limit over the coefficient precisions. At full
+frame level the Hodge--Tate map supplies the same map from
+the flag algebra into both completed function rings, so
+the actual completed tensor over the flag algebra with its
+orthonormalizable source coefficient is computed modulo
+each precision by the restricted sum of the free basis.
+For finite $p$-frame covers over the complete geometric toric
+limit, log Abhyankar followed by almost purity identifies
+this constructed tensor with the normalized marked function
+ring, precisely as in
+Proposition~\ref{prop:saturated-sen-comparison}.
+All these identifications are the canonical forward ones.
+
+For a reduced intersection impose the designated vanishing
+coordinates first, remove them from its lattice, and take
+the finite residual orbit markings as an integral finite
+étale coefficient. A branch on which the coordinate is
+identically zero has no reciprocal-coordinate estimate to
+check. The independently rooted variables cut out the same
+closed boundary ideal on both towers after passing to
+infinite $p$-depth: for $p^a\ge e$ each root $t^{1/(ep^h)}$
+is divisible by $t^{1/p^{h+a}}$, and conversely each old
+root is divisible by a new one. The inclusions hold in the
+actual saturated monoid, hence extend to the completed
+ideals. Thus reduced closed restriction, its Čech
+intersections, and the finite cones computing the cusp
+condition use the very same forward ring maps. The
+multiplications, restrictions, corner maps and finite
+sum traces are functorial along frame and marking changes.
+The boundary map is the one induced by the original logarithmic
+deck-coset trace. On the simultaneous root tower it sums all
+original cosets, including distinct cosets with the same image
+on a reduced stratum. For example for $x=y^e$ it sends $1$
+to $e$ also at $y=0$. Thus restriction to each stable ideal
+commutes termwise with that original sum. It then induces the
+corresponding finite maps on the quotient and relative cones.
+Equality of two presentations of the entire-domain trace can
+also be checked on the dense open, then by normality. Tensor
+and the discrete cochain description preserve these identities.
+\end{proof}
+
+\paragraph{Choice of fixed charts and descent of the support conditions.}
+Here is the order in which the diagrams in these propositions
+are chosen. Start with the finite list of finite-precision
+higher Coleman support pairs, group radii, finite-arrow
+compositions and positive correspondences under consideration.
+Use the fixed Hodge embedding and a neat prime-to-$p$ level,
+and enlarge a common finite coefficient field to define these
+bottom objects, their cusp labels and their fixed fan.
+The toroidal Hodge-type model here is normal. The horizontal
+boundary of a bottom cone smooth for its lattice has
+locally Cartier branches. Indeed on the individual completed
+cusp charts they are the coordinate divisors in the twisted
+smooth torus embedding, even when the integral lower parameter
+scheme has bad reduction. After splitting the finitely many
+bottom branch labels on the usual étale charts, invertibility
+of their ideals descends from the faithfully flat completed
+local rings. The first and subsequent Hodge--Tate
+modifications keep this description, as established in the
+proof of Proposition~\ref{prop:mixed-log-marked-chart}. A
+fixed refinement can eliminate self-identifications of cone
+faces; equivalently work on the finitely many labeled
+individual charts with the original finite-level descent.
+
+One may arrange the bottom logarithmic $p$-coordinate chart
+to use the chosen integral Cartier equations up to integral
+units. Here are the local details on its generic fiber.
+At a point where some $x_i$ vanish, their differentials are
+independent by the normal-crossings condition on the smooth
+generic toroidal variety. For each remaining $x_i$ choose an
+additional smooth coordinate $y_i$ with independent differential
+modulo those already chosen, and shrink to a rational neighborhood
+where all $y_i$ are bounded. Replace $x_i$ by $x_i(1+c_i y_i)$
+with $c_i$ of sufficiently small positive absolute value to
+give an integral unit with integral inverse. The differentials
+of the revised coordinates may be made simultaneously independent.
+Indeed the wedge determinant is a polynomial in the $c_i$.
+Its highest mixed coefficient uses
+$d(x_i y_i)=x_i\,dy_i+y_i\,dx_i$; translate $y_i$ to local
+parameters when a rational point is used. More intrinsically
+choose the $dy_i$ successively outside the span already
+constructed when $dx_i$ is dependent there. Then at most one
+small $c_i$ makes
+$(1+c_i y_i)dx_i+c_i x_i\,dy_i$ lie in that span.
+If $dx_i$ is initially independent, simply use $c_i=0$.
+This latter argument works directly over the residue field
+of every analytic point. The $dy_i$ can be taken among the
+affinoid differentials generating its cotangent space.
+Complete the result to an étale chart by unit coordinates
+$1+c y$ in the remaining directions. Shrink once more to
+a factorization by rational localizations and finite étale
+maps, as in the toric-chart construction used by
+\cite[proof of Theorem~4.5.4]{BCGP25}.
+The new unit-root factors of the preceding proposition thus
+live on a fixed rational formal model: take an admissible
+modification representing the rational subdomain, and if
+necessary multiply $y$ by an additional fixed power of $p$
+so $cy$ is in its integral ring with topologically nilpotent
+norm. Passing to the normal admissible model does not change
+the generic domain. Quasicompactness gives finitely many fixed
+charts for each fixed affinoid and incidence. In the interior
+of the integral model only the abelian finite étale marking
+is needed. Normalizations after this fixed sequence of choices
+are precisely those in Proposition~\ref{prop:mixed-log-marked-chart}.
+
+If a support chart is initially given by a Hodge--Tate flag
+condition at the full-frame limit, this only requires descending
+the finite list of its quasi-compact opens. On a fixed full-frame
+affinoid the rational conditions have the form $|f_i|\le|g|$
+with $|g|\ge d>0$ on the domain, by the unit-ideal argument of
+Lemma~\ref{lem:mixed-rational-cover}. Approximate all $f_i,g$
+to error strictly less than $d$ by functions from a common finite
+bottom stage. This is possible in the completed function algebra
+of the tower, by density of the union of its finite-stage
+function algebras; the relevant finite-level descent on the
+toroidal tower is precisely the one used at the beginning of
+the proof of BCGP Theorem~4.5.4. The descended inequalities,
+with the additional bound $|g'|\ge d$, define exactly the
+original open upon pullback, by ultrametricity in both
+directions. Fixed coefficients over $\mathbf C_p$ can be
+approximated by algebraic coefficients to the same finite
+precision, over a common finite extension. Perform this
+operation also on the finite intersections and both legs of
+the finite list of correspondences. A common sufficiently
+small $p$-frame level suffices. The source flag algebra and
+its $K$-equivariant Hodge--Tate ring map are still taken on
+the full frame; only the underlying open sets have been
+descended. Equivalently on the higher Coleman stages use
+the $K_p$-saturated sets on the minimal compactification of
+Boxer--Pilloni Section~4.5, and the fixed torsor trivializing
+level from their Proposition~4.6.15 and the proof of
+Lemma~6.6.2. Neither construction varies the underlying
+modifying ideals across the auxiliary levels: a prime-to-$p$
+isogeny transports the $p$-adic frame and its Hodge--Tate
+flag, so the same fixed ideals and their normalized pullbacks
+describe the marked stages. Their structural comparison
+morphisms are retained.
+
+\paragraph{The second, arithmetic descent at fixed toric depth.}
+Here is why sorting toric characters to estimate norms does
+not require an increasing splitting field for arithmetic
+descent. At a fixed geometric depth $n$, keep the actual
+marked algebra over the bottom field $L$. For the simultaneous
+$e$th roots on the log chart its finite free generic basis
+consists of the monomials $u_{\beta,n}$ of the preceding
+proof. These are sections of the root algebra defined over
+$L$, even when the geometric points of a root fiber are not
+rational over $L$. Their character grading is the ordinary
+grading associated to a diagonalizable group scheme over $L$.
+Over $\mathbf C_p$ character projection by averaging gave
+\[
+ \Big\|\sum_\beta u_{\beta,n}a_\beta\Big\|
+       \le\sup_\beta\|a_\beta\|,
+ \qquad
+ \sup_\beta\|a_\beta\|
+       \le p^{Cr/p^n}
+                 \Big\|\sum_\beta u_{\beta,n}a_\beta\Big\|.
+\]
+The same estimates on reduced boundary rows use only the
+surviving coordinates. The proof uses the norming affinoid
+and therefore holds also for the geometric scalar extension of
+the entire finite marked algebra. The arithmetic action fixes
+the basis *as functions* and acts on the coefficients in the
+usual semilinear way. The residual integral finite étale
+marking over the $e$-root algebra, including its independent
+unit-root cover, has an integral projective presentation over
+the fixed depth-zero model over $L$. Its defining idempotent
+is arithmetic invariant, and each arithmetic scalar-tower
+trace at depth $n$ and inverse on the complementary part
+commutes with it: its entries are from the fixed $L$-model.
+The projection back from the added root cover to its
+degree-zero grading is the degree-zero coaction projection
+over $L$; over a splitting field it is the prime-to-$p$
+averaging idempotent. Thus all these operations descend
+without trivializing a finite marking algebra.
+
+For a fixed source first prescribe a positive smallness
+tolerance for its Tate--Sen inversion. Choose the geometric
+depth $n$ sufficiently large that $Cr/p^n$ is below that
+tolerance as well as satisfying the preceding geometric
+bounds. At this fixed $n$ choose the bottom finite arithmetic
+extension and cyclotomic depth so that the bottom source
+coaction and the arithmetic Tate trace and kernel-inverse
+bounds fit the remaining tolerance. This is the arithmetic
+step in BCGP Theorem~4.5.4(4) for a coefficient defined over
+the rational flag, or Rodríguez Camargo, \emph{Locally
+analytic completed cohomology}, Theorem~7.2.1, Steps 3--4.
+These choices concern the bottom stage only. The free
+presentation extends its linear operator bounds at the
+cost $Cr/p^n$ in logarithmic norm. The integral invariant
+idempotents preserve them. For the ordinary scalar-tower
+function rings this produces the actual traces and inverses,
+since on every finite arithmetic subextension the trace is
+the normalized sum on the scalar argument and the original
+geometric variables are defined over the fixed field.
+Coefficient cocycles and their finite-chart matrices are
+pulled back from the fixed source, as in
+Proposition~\ref{prop:mixed-marked-frame-bar}; the Neumann
+inversion uses the same strict smallness inequality. All
+degrees, sums, restrictions and relative Čech maps in a
+fixed finite-stage diagram consequently have a common choice
+of source field, smaller radii, geometric and arithmetic
+depths, and clearing power for this local construction.
+A fixed finite number of bounded cones preserves such a bound by
+Lemma~\ref{lem:one-scalar-on-diagram}. This is a uniform
+comparison for the specified marked diagrams. Passing from
+those diagrams to a whole patched perfect complex still uses
+the completed deck equations and the finite-slope comparison
+for the actual upper-level complexes.

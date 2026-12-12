@@ -1,0 +1,231 @@
+\subsection{Individual arithmetic matrix actions on the finite Jacquet windows}
+\label{sec:native-true-matrix-recovery}
+
+\begin{lemma}[Separating based split primes]\label{lem:native-separating-split}
+Let $F/\mathbf Q$ be totally real and Galois and let $U$ be an open coset in $G_F$.
+For each member of a finite list take a spin system satisfying the two hypotheses of
+Theorem~\ref{ct:isotypy}. There are infinitely many based completely split rational
+primes outside any fixed finite set whose geometric Frobenius belongs to $U$ and
+whose tensor spin eigenvalues for each listed system are pairwise distinct.
+\end{lemma}
+\begin{proof}
+Lemma~\ref{ct:monodromy} gives the product of the derived symplectic groups in the
+connected algebraic image of each tuple of conjugates. The Zariski closure of every
+open subgroup of $G_F$ has the same identity component, since finitely many of its
+translates cover the full Zariski closure. On every translate of the derived product
+the discriminant of the tensor representation is nonzero at some point: each
+similitude over the algebraic closure is a scalar times a symplectic matrix and the
+$4^d$ weights of the independent diagonal symplectic tori are distinct Laurent
+monomials. Thus for each system the discriminant-zero set has nowhere dense preimage
+in every open coset of $G_F$. Intersect the finitely many dense opens inside $U$ and
+shrink to a coset of a subgroup normal and open in $G_{\mathbf Q}$ and contained in
+$G_F$. Chebotarev gives infinitely many rational primes in its conjugacy class in
+this finite quotient. Choosing a place in $\overline{\mathbf Q}$ above the prime
+realizes the specified representative. These primes split completely in $F$.
+\end{proof}
+
+\begin{lemma}[Recovering the individual arithmetic factors on a bounded
+window]\label{lem:native-true-matrix-recovery}
+Let $M$ be an actual finite-projective compact-weight/patch Jacquet head. At the
+genuine finite Taylor levels suppose the following data are available on the same
+integral middle tower.
+\begin{enumerate}
+\item Its full compact-projective dual, local presentation, finite-level global
+representation over the good algebra, and continuous comparison on each fixed
+finite-lattice compact algebraic capture preserve all good and frame operators. The
+change from fixed positive Jacquet heads at deep regular weights to the hyperspecial
+algebraic capture is as in Proposition~\ref{prop:native-deep-parameters}.
+\item On each separated pure regular arithmetic capture at a finite level the
+original cohomology with its $G_F$-action is an actual direct sum of copies of the
+tensor of the conjugates of the attached spin representation in the normalization
+$r_i=\rho_i^\vee\varepsilon^{-3}=\rho_i\varepsilon^{-2}$. The additional total
+character after these individual twists is trivial. This is required on each entire good eigensystem.
+\item At a based good completely split rational prime $\ell$ the labelled geometric
+partial Frobenius endomorphisms preserve the integral middle lattices, compatibly
+over the compact three-level tower and its effective covers. They commute with each
+other, with the three-adic group, and with Hecke correspondences away from $\ell$.
+On each of the preceding arithmetic captures the partial Frobenius at $w\mid\ell$
+satisfies the actual spin Frobenius polynomial of that labelled factor, and their
+product is the original based full geometric Frobenius. This requires precisely the
+cohomological conventions of Theorem~\ref{ct:isotypy}, including its cyclotomic
+twist on each individual factor. 
+\end{enumerate}
+Then on $M$, after a common integral extraction of the finite local word readings at
+Taylor levels and restriction to the original chart, there are commuting copies of
+$\mathrm M_4(B)$ for the $d$ labels, where $B$ is the common faithful scalar image
+including those finitely many extracted readings. On the resulting identification
+\[
+        M\simeq (B^4)^{\otimes d}\otimes_B L
+\]
+the local arithmetic Galois action is the tensor of the original conjugate local
+matrices and the identity on $L$, in this cohomological normalization. The
+multiplicity $L$ is finite projective over the original compact-weight/patch base.
+No global representation on the nonaugmented parameter space and no uniform
+separation of eigenvalues near the target are needed.
+\end{lemma}
+
+Sixteen Galois words with invertible trace Gram matrix form a
+basis for each four-dimensional matrix algebra. On regular
+cohomology, separating the factors of simultaneous Frobenius
+recovers the action belonging to one embedding at a time.
+Integral limits preserve their multiplication tables and their
+commutation across embeddings, which identifies the resulting
+action on the Jacquet module.
+
+\begin{proof}
+For the original sufficiently small full restriction-of-scalars tower, (2) is
+Theorem~\ref{ct:isotypy} on the deep grid chosen below. For (3) use
+Proposition~\ref{gf:integral} with $\ell\ne 2,3$ completely split, all bad and
+Taylor primes excluded, the unaltered hyperspecial level at $\ell$, and the integral
+marking descent of the algebraic coefficient. Its product acts by geometric
+Frobenius on this very tower. The based choice is transported under the chosen lift
+of each field automorphism, with the lift convention of Theorem~\ref{ct:isotypy}. The formulas describe actions on cohomology. Transpose to the compact dual only when extracting
+convergent operators, and transpose back before forming multiplication tables.\par
+Choose for each label sixteen elements $g_a$ of $G_F$ whose images under that
+residual four-dimensional representation form a basis of $\mathrm M_4(k)$. One can
+take the same sixteen based elements for all labels by
+Proposition~\ref{prop:native-based-matrices}.
+Corollary~\ref{cor:native-matrix-units} proves the change of basis integrally,
+including for nonreduced scalar images. The choice may depend on the label. At each
+finite level the determinant of their matrix entries stays a unit, so these sixteen
+integral matrices are a basis over the complete local scalar ring. Express products
+and any local $r(h)$ uniquely in this basis; all change-of-basis coefficients are
+integral.
+
+To construct the corresponding cohomological operator at a single finite level,
+fix a label and one chosen $g=g_a$. Enumerate the deep dominant grid, excluding
+local arithmetic progressions of the four labelled spin weights and all coincidences
+among the $4^d$ total Hodge sums, and all its finite-level good eigensystems on the
+appropriate fixed compact algebraic captures. These exclusions are finitely many
+proper affine hyperplanes on the independent labelled deep progressions. Indeed each
+of the four spin weights at a label has a different linear part in its two effective
+coordinates, and the two consecutive gap parameters can be varied independently. All
+prescribed finite torus congruences can be retained. Its remaining points are
+Zariski dense: multiplying a function by the product of the linear equations of
+those hyperplanes reduces to the density of the full grid. The residual system
+remains the original absolutely irreducible one.
+
+First fix the residual projector at this Taylor level as in
+Proposition~\ref{prop:effective-integral-compact-tower}.
+The chosen lift $h_0$ of the residual idempotent is a polynomial
+in finitely many good Hecke operators. Exclude the rational
+primes below \emph{all} these operators at every stage. For the
+first $m$ tests choose a completely split good prime by
+Lemma~\ref{lem:native-separating-split}, approaching $g$ on
+these Galois representations modulo the $m$th coefficient
+precision. Require it also to avoid the first $m$ primes in
+an enumeration of the good Hecke primes, all bad places, and
+all rational primes below the sets $S$ of
+Section~\ref{ct:section} for these $m$ tests. These are
+finitely many conditions at each stage. In particular every
+place above $\ell$ has a specified spherical character on
+each test. Keep the based choices, and for a fixed conjugate
+representation use consistently the transported prime above $\ell$.
+
+On the finite compact covers in this tower the correspondences
+in $h_0$ have their given maps on the marking modules: for an
+away-from-three translation trivial at three, the two coefficient
+actions on the common level agree by restriction and the map
+there is the identity on the three-adic coefficient lattice.
+Proposition~\ref{gf:integral} thus gives commutation with $h_0$
+on finite cohomology, including torsion. It gives commutation
+with every $h_0^{n!}$ and hence with the projector, since
+these powers stabilize on each finite quotient. The integral
+operators therefore restrict to the chosen summand before
+passage to the compact dual. This uses no commutation with
+the spherical algebra at $\ell$ on torsion. In particular
+the integral bound is independent of the varying $\ell$.
+
+On such a test eigensystem write $A_i$ for the arithmetic Frobenius on its $i$th
+tensor factor and $P_i(X)$ for its spin polynomial. By (2), full Frobenius is
+$\bigotimes_i A_i$ with no further outside line. By (3) the commuting geometric partial
+operators are killed by the corresponding $P_i$, and their product is full
+Frobenius. The simple separated total eigenvalues imply that each $P_i$ is
+squarefree. On the full-Frobenius eigenspace with eigenvalue $\prod_i a_i$ the tuple
+of partial geometric eigenvalues must be precisely the tuple $(a_i)$: choose a
+simultaneous diagonalization of the commuting squarefree operators, and use
+uniqueness of that product. This holds on the entire multiplicity space. Thus on
+this test the geometric $i$th partial operator equals $A_i$ on the corresponding
+tensor factor and identity on every other factor. This is an equality of operators
+in the same tensor realization; it identifies their products at different auxiliary
+primes in the same basis. Separation was used only on a single test over a field and
+did not define any integral geometric operator.
+
+The partial operators have a convergent subsequence on the original integral compact
+tower. In fact the compact dual at that finite Taylor level is a finite projective
+module over the complete compact group algebra of a small three-adic open (with the
+retained finite decks). Its continuous compact-group-linear endomorphisms are a
+closed summand of a finite matrix space over that profinite group algebra, hence
+compact metrizable. Each indicated geometric operator is one of these endomorphisms.
+Its limit acts on every fixed compact-type capture by the limit there: this
+operation uses a fixed finite lattice, hence at any fixed coefficient precision a
+single finite compact quotient, up to a fixed index if one passes from a normal
+pro-three open to the prescribed compact. Consequently this integral limit acts on
+every one of the countable test captures as $r^i(g)$ in the $i$th tensor factor. It
+commutes with all good Hecke operators by the successive exclusions and with the
+given three-adic group. The same holds for a fixed finite list of basis words, after
+diagonal extraction. Global good coefficient readings are continuous limits of good
+Frobenius coefficients in the actual residual good algebra, so these too commute.
+The divided-difference formulas that might express a partial operator in an
+individual full Frobenius are never passed to an integral limit.
+
+At each finite level the limits on the chosen grid therefore satisfy the
+multiplication table of the sixteen basis matrices, commute between distinct labels,
+and express the full local Galois action at each $h$ by the product of the basis
+expansions of its true conjugate local matrices on these captures. The original
+global presentation yields integral lifts of the entries of the finitely many basis
+matrices to the same unrestricted presentation ring; at the successive Taylor levels
+take a common convergent subsequence in that compact ring. One can choose their
+inverses of unit basis determinants at the same time. Thus the tables extracted on
+the patch are tables of explicit $4$ by $4$ matrices of scalars. At every fixed deep
+arithmetic weight the compact-type capture commutes with patching at each finite
+precision, by finite projectivity and the fixed coefficient lattice. The geometric
+operators also commute with these comparisons because their integral actions
+preserve the compact group and all the fixed correspondences. Hence all the test
+identities pass on that fixed-weight hyperspecial capture to the full patch,
+including its nonaugmented compact patch characters. For the asserted local Galois
+identity one may first take $h$ in a countable dense subgroup and require its
+finitely many matrix readings and corresponding identities at each finite precision
+in the diagonal extraction, then extend by continuity of the original local
+representation. No other global word action on the patch occurs here.
+
+Transfer these identities to the entire original Jacquet head. Over a sufficiently
+deep grid weight the singular-vector argument of
+Proposition~\ref{prop:native-deep-parameters} works on a whole generalized positive
+eigenspace: after each root shift the resulting generalized eigenvalue would have
+negative valuation, so the entire shifted space is zero. The finite smooth Iwahori
+central primaries have only regular spherical simple constituents there. On such a
+primary the ideal generated by its hyperspecial idempotent is the whole finite
+acting algebra: otherwise its quotient would admit a simple module annihilated by
+that idempotent. Consequently a relation commuting with the full smooth group and
+killing the entire hyperspecial-type multiplicity kills the whole Iwahori primary,
+including all its possible nonsimple extensions. The word operators, partial
+products and global coefficient readings in the preceding identities all commute
+with that local group. The same is true of the local arithmetic action, on the
+cohomology action rather than on the smooth group argument. The highest-vector
+comparison thus transports the identities on every generalized finite-slope space,
+not just on eigenlines. This holds for the entire patch fiber at every test weight.
+The Jacquet head is finite projective over the weight-and-patch base, so a matrix of
+endomorphisms vanishing on all these whole fibers vanishes identically by
+trivialization and entrywise analytic detection on the dense grid. In particular no
+intersection of arithmetic support with only strict augmentation has been used.
+
+Let $S_a$ be the sixteen extracted scalar matrices for one label and $D_a$ its
+sixteen geometric word limits acting on the head. The assignments $S_a\mapsto D_a$
+now define a unital $B$-algebra map $\mathrm M_4(B)\to\operatorname{End}_B(M)$ by
+the verified multiplication table and identity. Here the extra scalars belong to the
+commuting presentation image (or its finite joint image on this head). Copies for
+the different labels commute. Hence they provide a unital action of $\mathrm
+M_{4^d}(B)$. Let $L$ be the image of the product of their first diagonal matrix
+units. The maps given by each column of matrix units and their inverse rows
+explicitly identify $M=(B^4)^{\otimes d}\otimes_B L$. As a direct summand of the
+finite projective module over the patch/weight base, $L$ is finite projective there,
+with no requirement of flatness over $B$. Faithfulness of the scalar image implies
+faithfulness of this matrix action. The already verified group identity is exactly
+the stated tensor action in these coordinates. Along a cyclotomic local subgroup its
+Sen derivative is accordingly the sum of the derivatives of the labelled factors,
+in this same normalization. In particular this
+construction gives the arithmetic factors also at a collision; matching their
+individual derivatives with operators on a geometric edge involves the labelled
+comparison on that edge.
+\end{proof}

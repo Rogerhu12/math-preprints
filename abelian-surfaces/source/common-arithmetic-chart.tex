@@ -1,0 +1,405 @@
+\section{A common arithmetic chart across the two endpoints}
+\label{sec:asmp-common-arithmetic-chart}
+
+Normalize $v(2)=1$. Work over a finite extension $E/\mathbf Q_2$;
+a further finite extension is allowed to realize finitely many radii,
+residue choices and zeros. The Gauss path consists of the two increasing
+families of disks centred at $0$ and $1$, from radius zero to radius one.
+They terminate at the same Gauss point.
+
+\begin{lemma}\label{lem:asmp-common-minor}
+Let $J$ be an integral overconvergent matrix on the closed unit disk.
+For a seminorm let $M_j$ be the largest norm among its $j$-minors,
+with $M_0=1$. Fix $r>0$ and an integer $c\ge0$. Suppose that at every
+point of the Gauss path
+\[
+             M_r\ge 2^{-rc},\qquad M_{r-1}\le 2^c M_r .
+\]
+A sufficient condition is that at every finite-extension integral point
+the first $r$ Smith valuations are at most $c$. After a finite extension
+there are constant invertible integral row and column changes $B,C$ such
+that the top left $r$-block of $BJC$ has determinant of norm $M_r$
+throughout this path. Its inverse has norm at most $2^{c+1}$ on a disk
+$D$ with finitely many disjoint open disks removed containing $0,1$,
+and on a strict enlargement $D^+$ obtained by enlarging the outer radius
+and decreasing the hole radii.
+\end{lemma}
+
+Integral row and column changes can be chosen so that one minor
+attains the required bounds along the Gauss paths from both
+endpoints. Factoring this determinant exhibits its zeros and
+gives an explicit inverse bound away from small disks around
+them. A slight change of their radii leaves a connected domain
+containing both marked points.
+
+\begin{proof}
+For the sufficient condition the determinantal divisor formulas give the
+two inequalities at ordinary points. At each nonzero radius with rational
+logarithm, the finite lists of nonzero minors attain their individual
+Gauss maxima at a common finite-extension point: scale the coordinate to
+unit radius, normalize the series separately, and avoid the zeros of all
+their nonzero reduction polynomials. Continuity gives the other radii.
+
+Expand all $r$-minors at each endpoint. Only finitely many coefficients
+can contribute to their maximum anywhere along the interval since the
+remaining coefficient sizes fall below $2^{-rc}$. At a retained power
+choose a coefficient of largest size among the minors. The coefficient
+of this power in the top left determinant of $BJC$, divided by that
+coefficient, has nonzero reduction as a polynomial in the entries of
+$B,C$: by Cauchy--Binet it has integral coefficients, and permutation
+matrices can select the winning original minor. In the algebraic closure
+of the residue field avoid the zeros of all these polynomials at both
+ends and of both change-of-basis determinants. Lift over a finite
+unramified extension. This gives the asserted maximum throughout both
+intervals. The cofactors have norm at most $M_{r-1}$ by the integrality of
+the basis changes. Thus the inverse bound on the path is $2^c$.
+
+Denote the selected determinant by $\Delta$. Its zeros $a_j$ in the disk,
+with multiplicity, are finite and differ from either endpoint. Factor
+$\Delta$ as their product times a unit of constant absolute value by
+one-variable Weierstrass preparation. The unit remains of constant
+absolute value on a slight enlargement because its constant coefficient
+strictly dominates all its positive ones. Dividing by a linear factor
+preserves overconvergence by the divided-difference expansion. Set
+$d_j=\min(|a_j|,|a_j-1|)$. Remove the open disks with centres $a_j$ and
+radii $2^{-\eta}d_j$ for a sufficiently small positive rational $\eta$.
+For a point of the remaining unit disk let $p$ be a nearest endpoint
+and $R=|u-p|$. Each factor has value $\max(R,|p-a_j|)$ unless there
+is a tie with loss. In that case $d_j=R$: for $R<1$ both $u,a_j$ are
+in the same endpoint disk; for $R=1$ a loss forces both distances from
+$a_j$ to the endpoints to be one. Each factor therefore loses by at
+most $2^\eta$ compared to the Gauss denominator. The cofactors are
+bounded above by their Gauss norms. Choose $\eta$ with the product loss
+less than two, leaving a strict margin. For $|u|>1$ just above one,
+the factors only grow and the finitely many numerator norms approach
+their outer Gauss norms. This yields the claimed inverse bound. If two
+centres have distance less than the larger $d_j$, their $d_j$ are equal;
+for small $\eta$ their holes coincide. The remaining holes are disjoint
+and their radii strictly below the centre distances. Choose a small
+rational $\epsilon>0$ so the inverse bound persists when the outer radius
+becomes $2^\epsilon$ and every hole radius is multiplied by $2^{-\epsilon}$.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-common-analytic-chart}
+Let $w$ run in an $e_0$-dimensional unit old polydisk. Suppose finitely
+many actual stabilized based word, frame and tame-graph equations take
+the form
+\[
+ F(u,w,Y)=f(u)+J(u)Y+E_2(u,Y)+W(u,w,Y)
+\]
+with $n$ transverse variables $Y$. Require Lemma~\ref{lem:asmp-common-minor}
+for integers $c,r=n-2q$ if $r>0$. Suppose the degree-$j\ge2$ terms of
+$E_2$ have coefficient norm at most $2^{a(j-1)}$ and its lower terms
+vanish. Suppose $f$ and $W(u,w,2^hY')$ have norm at most $2^{-P}$ on the
+unit polydisks and all scaled series converge on a strict enlargement.
+Take $a,c,h,P$ integers with $h\ge a+c+5$ and $P\ge h+c+5$. Some $r$
+constant linear combinations cut out an analytic graph of dimension
+$1+e_0+2q$ over $D^+$ and slightly enlarged old and free polydisks.
+It contains each supplied actual endpoint solution whose divided
+relative coordinates have norm at most $2^{-h-c-2}$.
+\end{proposition}
+\begin{proof}
+Use the preceding $B,C$ or identity if $r=0$. Set
+$Y=C(2^hZ,2^{h+c+2}y)$ and take the first $r$ rows after applying $B$.
+Divide by $2^h$ and apply the inverse selected block. On $D$ and the
+unit polydisks the equations become $Z+\mathcal E=0$. The free linear
+error is at most $2^{c+1-c-2}$, the degree-$j$ contribution at most
+$2^{c+1-(h-a)(j-1)}$, and constants and old terms at most $2^{c+1+h-P}$.
+Factoring differences of monomials gives the same Lipschitz bounds in
+$Z$. Thus $-\mathcal E$ preserves the unit ball and is a strict
+contraction, with strict margins that persist upon shrinking the
+enlargement if necessary: use convergence on an enlargement to bound the
+tails, followed by continuity for the finitely many remaining coefficients.
+Banach iteration in the affinoid algebra gives a unique solution on
+the whole enlarged base. The endpoint bound and integrality of $C^{-1}$
+put each supplied true solution in this ball, hence on the graph.
+At each point its relative solved block is invertible in characteristic
+zero by the same contraction; the old parameters are held fixed here,
+before imposing any further old quotient.
+\end{proof}
+
+\begin{lemma}\label{lem:asmp-analytic-finite-ball}
+Suppose an affinoid germ at a closed point $b$ maps to a smooth affinoid
+germ of dimension $m$. Suppose the fibre at $b$ is zero dimensional and
+a source component there has dimension at least $m$. There are arbitrarily
+small neighbourhoods of $b$ on which a dominating component is finite
+over a target neighbourhood. After discarding nilpotents, some closed
+ball in the latter has an analytic section over a finite extension of
+coefficients, through a smooth point of the finite component. The source
+may first be confined to any prescribed neighbourhood of $b$.
+\end{lemma}
+\begin{proof}
+Extend coefficients to make the closed point rational and use affinoid
+coordinates $(x,y)$ centred there, $x$ the target coordinates, presenting
+the source as a closed analytic subspace near $(0,0)$. In the fibre
+the localized analytic algebra at $y=0$ is Artinian, hence every
+$y_i^l$ vanishes for some common $l$. Lift the resulting identities
+into the germ: modulo the source ideal,
+$y_i^l=\sum_j x_j g_{ij}(x,y)$. Shrink a fixed source polydisk of
+radius $\rho>0$ until all identities and coefficients converge there;
+then choose a positive target radius $\delta$ with
+$\delta\max\|g_{ij}\|<\rho^l$. On this product the residue classes of
+monomials $y^\alpha$, $0\le\alpha_i<l$, generate the analytic algebra
+over the target. Indeed split each series into these terms and a sum of
+terms divisible by individual $y_i^l$, assigning a monomial to the
+first applicable index. Substitution of the displayed identities
+strictly contracts the residual norm. Iterate to express the original
+class as the desired finite sum with convergent target coefficients.
+The finite map has a component through $b$ of dimension at least $m$,
+hence equal to $m$. The kernel in the regular integral target has
+height zero and is zero. On the reduced irreducible component the
+fraction-field extension is finite and separable in characteristic zero.
+Inverting one nonzero target element gives a finite etale morphism
+by a separable primitive element, clearing its discriminant, denominators
+and the torsion of the finite module. Its nonempty preimage has a closed
+point with finite residue extension. At this etale point the analytic
+implicit function theorem gives a section on a sufficiently small ball.
+\end{proof}
+
+\begin{theorem}\label{thm:asmp-genuine-common-chart}
+Make the following preparation for the open symplectic image comparison.
+The integral form of its finite-word hypotheses is essential.
+\begin{enumerate}
+\item At both actual endpoints and along the prescribed finite
+polynomial there are the common complete first digits of
+Lemma~\ref{lem:asmp-strict-dual} or
+Proposition~\ref{prop:asmp-strict-integral-order}, before
+the comparison precision is chosen. Let $a_0$ be the valuation of
+the second polarization elementary divisor after removing their
+common scalar. Fix $t\ge2$, and put
+\[
+ \begin{aligned}
+ c&=10t+13+8a_0,& a&=3t+1,& h&=a+c+5,\\
+ P&=h+c+5,& N&\ge\max(2c+2t+4,P+2,h+c+4).
+ \end{aligned}
+\]
+Include any further known lattice or old-local precision loss before
+obtaining the donor and the old local neighbourhoods.
+\item At this accuracy require an actual automorphic donor, a common
+totally real ground $F$ with solvable totally real normal closure,
+and a genuine based polynomial interpolation at fixed multiplier,
+including its specified old and finite comparison places, as in
+Propositions~\ref{prop:asmp-paired-path} and
+\ref{prop:asmp-paired-radical}. Both true old systems lie in a
+single smooth $e_0$-dimensional framed local polydisk at the relevant
+old cut; the actual old matrices change by multiples of $2^N$ in
+analytic norm there and admit an enlargement. The old local
+restrictions, multipliers, finite central data, root-cluster choices
+and frames refer to these very matrices in the integral order.
+Auxiliary comparison primes used to construct the polynomial are
+not additional final old frames.
+\item At the moving Taylor slots require actual based Frobenii
+approximating all finite word tests and the prescribed nonzero
+endpoint selectors on both systems. Take regular limiting matrices
+at both endpoints whenever the indicated source operations use
+distinct roots; the first binary cyclic digit alone does not imply
+four distinct characteristic-zero roots. The genuine finite-jet
+stabilization for the unrestricted old arithmetic equations, the
+actual effective tame readings, and the characteristic-zero local
+source on the final old cut are as in
+Corollary~\ref{cor:asmp-strict-image} for the occupation conclusions.
+\end{enumerate}
+There is one selected chart over $X^+$ with $2q$ free relative
+parameters, $e_0$ old parameters and the interpolation variable,
+containing the true unramified endpoints. Its effective tame
+coordinates extend analytically and are strictly small on a strict
+enlargement, and vanish at both endpoints. Under the stated source
+hypotheses all genuine arithmetic equations vanish there and there
+are occupied comparison balls arbitrarily near the donor. With the
+additional high-weight spectral and positive-source inputs in the
+last part of the proof, the graph admits the quantitative propagation
+required in Proposition~\ref{prop:odd-rm-occupied-terminal}.
+\end{theorem}
+
+A common minor in the arithmetic deformation equations allows
+both marked representations to lie on one analytic graph. After
+rescaling the old coordinates, the nonlinear variation is smaller
+than the chosen minor, so the same implicit solution works along
+the graph. Bounds for analytic functions there transfer the donor
+identities to the other marked endpoint.
+
+\begin{proof}
+The common ten independent first directions are an assumption at the
+original endpoint, as well as at its donor. Indeed on an actual
+symplectic lattice the digits of the $h_i$ span the whole dimension
+ten modulo two; squaring at depth $t\ge2$ repeats their first digits
+at all subsequent depths, and successive products approximate the
+whole congruence subgroup by completeness. A genuine geometrically
+RM surface has a finite extension on which its representation commutes
+with a nonscalar endomorphism and hence cannot have this open image.
+The odd-ramified RM comparison uses different endpoint matrix tables
+and its own proposition in Section~\ref{sec:asmp-rm-two-endpoint-tests}.
+
+Use the finite quotient and based primes in the strict arithmetic
+lemmas. Choose the open kernel exponent $2^N$, retain the actual
+old marks for the polynomial, and realize all prescribed regular and
+radical filters on true words before taking Chebotarev approximations.
+The finite quotient precedes the Taylor list and its number $q$;
+$N$ precedes the choice of the donor. At a finite stage use the
+old and new $S\cup Q$ based global presentation. Its bounded number
+of generators and all old frame variables, with first frame fixed to
+one, were proved in Proposition~\ref{prop:asmp-strict-relative-rank}.
+Use the scaled generator and frame coordinates about polynomial lifts
+$2Y$, where all $Y$ include the two added tame variables at each
+slot. Take the actual variation of the old matrices on the old ball.
+One can first hold these matrices as independent parameters for the
+unrestricted relative derivative and only then substitute this ball.
+At the finite stage the true Taylor power relation is retained.
+Since its residue norms tend to one, on each fixed integral jet
+the relation stabilizes to commutation, compatibly with the fixed
+multiplier and both true unramified endpoints.
+
+Retain one actual row of each occurring polynomial derivative type
+through $2^{c+2}$. Stabilize the same integral marked rows, the full
+matrix and frame readings and the auxiliary choices on a common
+subsequence or stabilization filter. Bounded generation, the finite
+polynomial image and the proof in
+Proposition~\ref{prop:asmp-strict-integral-order} show there are
+finitely many such row types at each fixed precision. The limits
+are analytic on a strict enlargement by its uniform word bound,
+also for a nonconstant residual lower-left block. They are limits
+of the genuine equations, not arbitrary analytic lifts of the
+few linear jets. At every finite-extension integral point the
+kernel calculation and the two-level Smith bound give at least
+$r=n-2q$ valuations at most $c$. An actual change of frame on the
+whole polynomial may change the chosen minor, but preserves its
+unit ideal. Lemma~\ref{lem:asmp-common-minor} supplies the needed
+two-path bound. The full characteristic-zero unramified system need
+only agree to precision $N$, not satisfy the entire polynomial
+as an exact representation.
+
+Here are the nonlinear estimates. At $Y=0$ the true finite polynomial
+solves all raw old and global equations to $2^N$, including unramified
+inertia. Thus the divided constant errors have norm at most $2^{1-N}$.
+The variation in the old parameters has the same bound because it
+comes from based matrix identities whose old entries vary by $2^N$,
+multiplied by integral words and frames. At a Taylor slot write
+$\Phi=1+2^t P_1$, $\nu=1+2^{2t}c_0$,
+$R_1=c_0-P_1P_1^*$. The central $\Phi-1$ has the stated divisibility
+coefficientwise on the $u$-disk. In a relative variable $2Y$, the
+coefficients for $P_1,R_1$ and their monic quadratic/power-basis
+multiplication constants are integral on $|Y|\le2^{-(t-1)}$.
+Indeed $P_1$ there is integral directly from its denominator,
+and every remaining expression is polynomial in integral entries,
+using the alternating pencil or the explicit two-block quadratic.
+Cyclicity modulo two at the point keeps a unit basis minor on a
+small transverse ball; all power algebra operations can also be
+performed in the abstract monic algebras independent of that choice.
+For $T=1+2(A'+B'P_1)$ take the two coordinates of $B'$ in $1,R_1$.
+The norm-one equation
+\[
+ A'+2^{t-1}R_1B'+(A')^2+2^tR_1 A'B'
+                              +(c_0-R_1)(B')^2=0
+\]
+with derivative one gives an integral power series in $B'$ on
+the preceding scaled $Y$-ball, with no constant term. Every degree
+$j$ monomial of its normalized contribution thus contains at least
+one $B'$ coordinate and costs at most $(j-1)(t-1)$ powers of two
+when expressed in the unscaled transverse coordinates. The other
+integral word and frame operations and division by two satisfy the
+larger degree-$j$ bound $2^{a(j-1)}$. They converge strictly on
+the final scaled ball and on a slight enlargement. Because the
+two endpoint matrices and frames agree with their polynomial lifts
+in the full order through $2^N$, their divided coordinates have
+norm at most $2^{1-N}$; the true graph pairs there are zero. An
+ordinary matrix congruence at precision $N$ alone can lose $a_0$
+in the divided upper-right block, and has been accounted for when
+choosing $N$. Thus Proposition~\ref{prop:asmp-common-analytic-chart}
+applies, with one graph of dimension $1+e_0+2q$ as asserted.
+
+On the graph the stabilized multiplier at the slot is one; keeping
+the general reciprocal notation, write $S_\Phi=\Phi+\nu\Phi^{-1}$.
+Since
+\[
+ P_1=(\Phi-1)/2^t,\qquad R_1=(S_\Phi-2)/2^{2t},
+\]
+changing the four coefficients of $T-1$ in the basis $1,P_1,R_1,R_1P_1$
+to those in $1,\Phi,S_\Phi,\Phi S_\Phi$ costs at most $3t$ powers of
+two. With $|B'|\le2^{-h}$ the norm-one solution has $|A'|\le|B'|$,
+so those four coefficients are strictly small, with a margin which
+persists on an enlargement. Write
+$T=\alpha+z_1S_\Phi+\Phi(\beta+z_2 S_\Phi)$. At the true unramified
+cyclic endpoints $\alpha=1,\ \beta=z_1=z_2=0$. At a genuine occupied
+slot these are the same unpowered effective matrix readings. They
+are analytic functions of the independent graph variables $(u,w,y)$;
+there is no coordinate identification $y=(z_1,z_2)_{\rm slots}$.
+On the full split-toric chart the true first old reading varies as
+$1+b_v$ and equals one at both normalized marked split-toric endpoints
+by Proposition~\ref{prop:odd-rm-toric-hyperbolic}. Ramified powers
+of an unpowered root require the corresponding finite monic cover
+until the actual selected unpowered reading has been identified,
+including its fixed analytic norm-unit factor. For good places with
+multiple roots use the finite locally free monic cluster algebras,
+whose ranks are their actual degrees; only distinct clusters need
+be separated by a unit resultant. If an endpoint cluster has more
+than one value, any root-norm identity there must use the actual
+values with their multiplicities.
+
+At the donor the solved minor is invertible in characteristic zero
+relative to the unrestricted old base. Its cyclic centralizer and
+implicit norm equation identify the tame graph on all characteristic-zero
+Artin jets there. The selected equations are therefore available before
+imposing any old Hodge or line test. Apply Corollary~\ref{cor:asmp-strict-image}
+with precisely these row combinations, freely adding the same line
+parameter to source and target. Any further true arithmetic relation
+defined analytically on the enlarged graph vanishes in the donor
+completion. The graph is smooth and geometrically connected. One
+description of the latter fact is that the Berkovich rational disk
+with its disjoint holes is path connected: from an ordinary point
+increase the radius of its centred disk to the outer Gauss disk;
+no excluded open disk is entered since every $|u-a_i|$ is
+nondecreasing; arbitrary seminorms follow by the identical increasing
+disk construction. A polydisk product is likewise connected (increase
+the coordinate radii). Smoothness makes irreducible components
+disjoint, so its coordinate domain is integral after base extension.
+Injection into the local completion then gives the identity everywhere.
+This applies to equations already analytic on $X^+$.
+
+The supplied finite unmarked source is realized by its analytic
+representative at the donor. Lemma~\ref{lem:asmp-analytic-finite-ball}
+gives a full-dimensional comparison ball and a true section arbitrarily
+near it. In a monic cluster cover take an actually occupied dominating
+component away from its discriminants when the local return variations
+supply that dense open, and then a smaller ball on its analytic sheet.
+The corresponding hypothesis in the split-toric case concerns the
+reached isotropic order and the actual varying unit, as in
+Propositions~\ref{prop:odd-rm-toric-crystalline-middle} and
+\ref{prop:odd-rm-toric-donor}. Retain any specified finite list of
+nonzero endpoint spectral factors on the two balls (on an actual sheet of a finite cover when necessary) by continuity, and shrink the donor ball until its centre
+$c_1$ satisfies $|c_1-1|<\min_i d_i$. Fix one common positive
+polyradius $\rho$ of that ball. Theorem~\ref{thm:analytic-propagation}
+then has a fixed positive exponent $\theta$ depending only on the
+domains and that ball.
+
+Concretely suppose the positive comparison supplies uniformly bounded
+analytic truncated functions
+$H_j=\sum_{i=0}^j c_i(z)\alpha^{j-i}$ on the whole enlargement,
+where $\alpha$ is an actual nonzero spectral factor at both ends and the displayed functions descend to $X^+$.
+Suppose the omitted tail gives $v_{\mathcal B}(H_j)\ge L(j-C_L)$
+from an actual root identity on the occupied ball on a fixed high
+sequence. These are additional source hypotheses. The propagation
+theorem gives $v_A(H_j)\ge\theta L(j-C_L)$ at each fixed marked
+target point; the same estimate is uniform on a sufficiently small
+target ball when using the last target Gauss polydisk in its proof.
+Choose $L$ after $\theta$ and the upper bounds for $v(\alpha)$ at the
+two balls, with $\theta L$ exceeding the target bound. Then division
+by $\alpha^j$ gives convergence to zero at that end with the actual
+analytic $z$ still present. For a reading living only on a finite locally free
+monic cover $Y\to X^+$ of degree $m$, apply the propagation theorem on $X^+$ to
+$\operatorname{Norm}_{Y/X^+}(H_j)$ instead. The other sheets contribute
+integral bounded factors, so the estimate from the occupied sheet gives the
+same lower bound on the norm on the comparison ball. At the target this norm is
+the product of the values over the finite geometric fibre, with their algebraic
+lengths. If the target readings are nonzero with valuations at most $s$ on
+every sheet (a common reading gives the same $s$), choose $\theta L>ms$. For
+each $j$ some sheet then gives $v(H_j)\ge \theta L(j-C_L)/m$. The finite fibre
+permits one sheet for an infinite subsequence of truncations. After dividing by
+its $\alpha^j$ and using convergence this gives the endpoint identity at that
+lift. In a multivalued fibre this conclusion is existential in the lift. For
+the identity test $T=1$ fix the entire high-weight sequence and its tail bound
+$C_L$ first. The other tests may use the required finite-family subsequences of
+this same sequence as in Proposition~\ref{prop:odd-rm-endpoint-test}. An actual Hecke
+character in the prescribed
+low window and a classical holomorphic endpoint additionally require
+their positive spectral, integral comparison and classicality inputs.
+\end{proof}

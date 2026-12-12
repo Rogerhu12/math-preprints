@@ -1,0 +1,470 @@
+\section{Preparing the old places after choosing the regular ordinary class}
+\label{opr:section}
+
+Theorem~\ref{thm:asm-prepared-source} first transports the
+scalar packet and then raises the weight. For a prescribed
+regular endpoint it is useful to fix that endpoint over the
+first field and to keep every completion above three unchanged
+in the second step. Here $F_0/\mathbf Q$ is the totally real solvable Galois field of
+the marked construction. At all its places above three the local
+preparation for the target $B$ has already been made.
+In particular its paired three-torsion is trivial locally there.
+The marked auxiliary Jacobian $D/F_0$ has good ordinary reduction
+with permanently distinct roots as in
+Corollary~\ref{cor:native-simple-three-seed}, and its paired
+three-torsion is the paired three-torsion of $B_{F_0}$. Write
+$\bar r$ for the common cohomological representation. Its image
+contains $\operatorname{Sp}_4(\mathbf F_3)$. The construction
+allows $B$ itself to be defined over a subfield of $F_0$.
+
+\begin{lemma}\label{opr:iwahori}
+Let $k$ be a nonarchimedean local field of characteristic zero.
+A tempered parameter for $\operatorname{GSp}_4(k)$ whose smooth
+Weil inertia is trivial has an Iwahori-fixed member. The
+monodromy of this member is the prescribed monodromy of the
+parameter.
+\end{lemma}
+
+Fixing semisimple Frobenius restricts monodromy to one eigenspace of
+its adjoint action. The trace pairing turns genericity into
+surjectivity of the tangent map to the centralizer orbit, and this
+eigenspace has at most one open orbit. The generic member of the
+tempered packet and the generic constituent of the unramified
+principal series therefore have conjugate monodromy.
+
+\begin{proof}
+Use a Frobenius-semisimple representative and write $s$ for
+its geometric Frobenius and $N$ for its monodromy. Put $a=q_k^{-1}$,
+the value of any cyclotomic character at this Frobenius for a
+coefficient prime different from the residue characteristic of $k$.
+Conjugating tame inertia gives $\operatorname{Ad}(s)N=aN$. Write
+$\mathfrak g_b$ for the $b$-eigenspace of $\operatorname{Ad}(s)$
+in the complex Lie algebra of the dual similitude group.
+For fixed $s$ and multiplier there is at most one orbit of
+generic monodromies under $Z(s)$. Indeed the tangent image of
+the orbit of $N$ is $[\mathfrak g_1,N]$ in $\mathfrak g_a$.
+The invariant trace form in the spin realization is
+nondegenerate, including on the scalar line. It pairs
+$\mathfrak g_a$ perfectly with $\mathfrak g_{a^{-1}}$.
+Invariance identifies the annihilator of the tangent image
+with $\ker(\operatorname{ad}N)\cap\mathfrak g_{a^{-1}}$.
+This is the invariant subspace of the adjoint parameter
+twisted by the cyclotomic character. Its vanishing is exactly
+genericity in \cite[\S2.4.21 and Proposition~2.4.22]{BCGP21}.
+Even if the adjoint is taken on the derived Lie algebra, the
+scalar line contributes nothing because $a\ne1$. In
+characteristic zero a surjective tangent map gives an open
+orbit in $\mathfrak g_a$. Every element of $\mathfrak g_a$ is nilpotent here, since
+in the spin
+realization they take the $s$-eigenspace for $b$ to that for
+$ab$ and $a$ has infinite order. Two open orbits in this
+vector space must coincide.
+
+Conjugate $s$ into the dual torus and choose the corresponding
+unramified inducing character with its given multiplier.
+The normalized principal series has a generic constituent by
+\cite[\S2.2, description of Table A.1]{oprRS}.
+Its semisimple spin parameter with multiplier is the one just
+chosen by \cite[Proposition~2.4.6(2)]{BCGP21}. Every constituent
+of this principal series has Iwahori invariants by
+\cite[paragraph after Proposition~2.4.4]{BCGP21}. The monodromy of the generic
+constituent gives an open orbit by Proposition~2.4.22 there.
+The original tempered packet contains a generic member by
+\cite[Main Theorem, (vii)]{GT11}, so its monodromy gives the
+same open orbit. This identifies the full parameter of the
+Iwahori-fixed constituent.
+\end{proof}
+
+\begin{lemma}\label{opr:moment-levels}
+Take a totally real field and residual good block as in
+Theorem~\ref{thm:native-three-middle-concentration}, with hyperspecial
+level at its chosen concentration prime. Work on all components, with
+the Iwahori moment levels at three and the full smooth center
+$|\cdot|^2$. At the neat auxiliary places $w_*$ impose the principal
+level of Lemma~\ref{lem:asm-neat-tame}. At the old places and at a
+disjoint set of ordered Taylor places use the two respective
+residue-torus deck coordinates below. The Taylor set may be empty.
+Keep these places disjoint from three, the neat auxiliary places and
+the concentration prime. The effective tame covers are Cartesian for
+the positive translations, with their original coset fibers and smooth
+central twist, and the localized cohomologies for the required finite
+residual moment coefficients are concentrated in degree $3[F:\mathbf Q]$.
+\end{lemma}
+
+The two torus coordinates define deck actions after the scalar
+quotient. A finite normal cover trivializes the moment
+coefficients, and projectivity after localization permits descent
+with these coefficients.
+
+\begin{proof}
+At each old and Taylor place the respective two deck
+coordinates $a/b,ab/c$ and $a^2/c,b^2/c$ on the residue
+torus kill all scalars. At each $w_*$ keep the deep subgroup with
+torsion-free adjoint image. Consequently a stabilizer on any
+component of the Borel--Serre space at the larger Iwahori
+level at three still maps to a finite adjoint stabilizer which
+is trivial: its rational representative lies at $w_*$ in a
+conjugate of the torsion-free adjoint level. Only a rational
+scalar can remain. It is invisible to the stated tame deck
+maps. This proves effectiveness of the product of the old and
+Taylor covers at the actual Iwahori levels by the stabilizer
+argument of Proposition~\ref{prop:effective-integral-compact-tower};
+that proposition itself is formulated with a sufficiently deep
+product group at three. For a positive translation at three
+the intermediate group $I^{(s)}=a^{-s}Ia^s\cap I$ contains
+the full compact torus $T_I$ and hence all scalar units.
+Projecting the cosets $I/I^{(s)}$ to the adjoint level is
+surjective on the projected cosets. If two images coincide,
+a scalar could intervene in an equality of the two lifts.
+The multiplier forces it to have valuation zero, since both
+Iwahori elements, their conjugated Iwahori representatives and
+the element of the intersection have unit multiplier. This
+scalar already belongs to $I^{(s)}$. For an element of both projected Iwahoris choose one
+lift in each. Their quotient is scalar, and the valuation
+of its multiplier is zero because both lifts have unit
+multiplier. This scalar unit belongs to both Iwahoris, so
+the first lift already belongs to their intersection.
+Projection gives the reverse inclusion. Thus the projected
+correspondence has exactly the original coset fibers. The
+tame deck labels on these fibers are independent because
+their local places are disjoint and rational scalars act
+trivially on them. The central quotient at each level is
+the full finite central idele torsor of the proof of
+Proposition~\ref{prop:native-regular-betti-sources}.
+Using the norm twist on the algebraic coefficient there,
+and descending along these torsors, imposes the entire
+smooth center $|\cdot|^2$.
+
+A specified finite residual
+coefficient system becomes constant on a finite normal
+level at three and at the finite deck places; the good
+concentration prime stays hyperspecial. Use the corresponding
+effective quotient, after the central twist just described.
+Write $H$ for the finite deck group of this cover. The lifted
+cellular complex over the residue field $k$ is bounded finite
+free over $k[H]$. The common good primary is a perfect
+summand in the derived category of $k[H]$-modules, by the
+eventually idempotent polynomial construction in
+Proposition~\ref{prop:effective-integral-compact-tower}.
+Forgetting the deck group, its homology is concentrated in
+the middle degree by Theorem~\ref{thm:native-three-middle-concentration}.
+Its one homology module thus has finite projective dimension
+over $k[H]$. The pairing taking the coefficient of the identity
+in a product makes $k[H]$ self-injective. Splitting off the
+last term of a finite projective resolution therefore proves
+that this homology module is projective. Tensoring the lifted
+chains with the prescribed deck coefficient, or taking the
+corresponding equivariant Hom for cochains, now gives the same
+concentration. The torsor identifies this operation with
+the actual finite-level local system. The analogous localized
+bounded perfect boundary complex is acyclic already upstairs.
+This is the finite-cover argument of
+Proposition~\ref{prop:native-regular-betti-sources}. It applies
+as well to the finite central quotient and does not require
+the deck group to have order prime to three.
+\end{proof}
+
+\begin{proposition}\label{opr:preparation}
+Suppose the strong scalar-two source of Proposition~\ref{prop:native-ordinary-betti-entry}
+is available for $D$. Fix a regular endpoint $\pi_{\rm reg}$
+from that proposition, in its smooth central normalization
+$|\cdot|^2$. Write $R_0$ for a finite set of finite places of
+$F_0$ away from three containing the bad places of $B_{F_0}$
+and of this endpoint, and enlarge it to be stable under
+$\operatorname{Gal}(F_0/\mathbf Q)$. Let $M/\mathbf Q$ be a
+finite Galois field containing $F_0$ and the normal closure
+of the residual division field. There is a finite totally
+real solvable Galois field $F/\mathbf Q$ containing $F_0$
+with the following properties.
+\begin{enumerate}
+\item $F\cap M=F_0$, and every place over three splits completely
+in $F/F_0$. At every $w$ over $R_0$ the common residual action is
+trivial and $q_w\equiv1\bmod9$. The target and the regular endpoint
+are unipotently ramified there, with their actual restricted
+monodromy.
+\item There is a holomorphic regular cuspidal packet member over
+$F$ with center $|\cdot|^2$ whose spin representation at three
+is the restriction of that of $\pi_{\rm reg}$. It is spherical
+at the places above three with the same ordered ordinary refinement
+at each copy of the original completion. It has an Iwahori-fixed
+vector at each place over $R_0$ and a hyperspecial vector at every
+other finite place away from three.
+\item On the final field the residual good block has a nonzero
+cuspidal regular ordinary Betti class with trivial old torus
+character. It gives positive rank on the prime-to-three compact
+character of that class in Proposition~\ref{prop:native-full-torsion-control}.
+The endpoint can be chosen in the prime-to-three compact character
+of the initial scalar specialization.
+\end{enumerate}
+\end{proposition}
+
+Solvable base change makes the old inertial parameters unipotent
+while leaving the completions above three fixed. Absolute
+irreducibility after restriction excludes a self-twist that could
+destroy cuspidality along a cyclic step. The resulting symplectic
+packet admits the prescribed local Iwahori vectors and
+holomorphic archimedean members in middle-degree Betti
+cohomology.
+
+\begin{proof}
+At each $v\in R_0$ use the finite smooth inertial image of the
+surface parameter in \cite[Proposition~2.8.1]{BCGP21} and of the
+Weil--Deligne parameter of the regular specialization to choose
+a finite local extension that makes both representations
+unipotent on inertia. For the regular specialization one can
+equivalently use the actual geometric three-adic realization in
+\cite[Theorem~2.7.1(2)]{BCGP21}. Intersecting open inertia
+subgroups suffices: an open subgroup of inertia contains the
+intersection of inertia with an open normal subgroup of the
+local Galois group. Include the residual division field and
+$\mu_9$ in the same extension. For every rational prime $p$
+under $R_0$, take the compositum of the normal closures over
+$\mathbf Q_p$ of all these fields in all embeddings. Call it
+$H_p$. It contains all completions of $F_0$ at $p$; local
+Galois groups are solvable by the inertia filtration in the
+proof of Proposition~\ref{sp:exact}. Apply
+Corollary~\ref{sp:relative} with these $H_p$, avoidance field
+$M$ and splitting set containing three. Its conclusions give
+the stated global intersection and the literally unchanged
+three-adic completions. At $w$ over $R_0$ the residual field
+has been included and the prime-to-$p$ group $\mu_9$ injects
+into the residue field. The multiplier $\epsilon_3^{-1}$ is
+unramified there and is trivial in the residue coefficients.
+Restriction of a Weil--Deligne pair restricts its smooth Weil
+part and retains its monodromy (up to the usual change of a
+tame generator, a nonzero scalar). In particular positive
+monodromy rank is preserved. New ramification of the ground
+field at a place where the representations have unramified
+parameter with zero monodromy introduces no ramification into
+those parameters.
+
+The endpoint's three-adic representation $r$ has
+absolutely irreducible reduction $\bar r$, full multiplier
+$\epsilon_3^{-1}$ and the regular weights exhibited in the
+proof of Proposition~\ref{prop:native-ordinary-betti-entry}.
+The initial $|\cdot|^2$-central $\pi_{\rm reg}$ is of general
+type by \cite[Lemma~2.9.1]{BCGP21} and irreducibility of $r$.
+Its unitary twist $\pi_{\rm reg}|\nu|^{-1}$ has transfer $\Pi_0$,
+a self-dual unitary cuspidal
+representation of $\operatorname{GL}_4$ with multiplier one.
+Take a tower of prime-degree cyclic extensions from $F_0$
+to $F$. Base change $\Pi_0$ one step at a time using
+\cite[Chapter~III, Theorems~4.2 and~5.1]{AC89}.
+On every intermediate group $r$ is absolutely irreducible:
+the residual image on $G_F$ already equals its full initial
+image by the intersection just proved. A proper characteristic-zero
+invariant subspace would intersect a stable lattice in a
+proper nonzero saturated submodule, including after scalar
+extension.
+
+At a step $K'/K$ failure of cuspidality would give a nontrivial
+self-twist by a character of $\operatorname{Gal}(K'/K)$.
+Throughout the tower the unramified spin polynomials with the
+fixed norm normalization are those of $r|_{G_K}$, since base
+change raises unramified parameters to the residue-degree
+power and the norm twist has the same property. Thus this
+self-twist would give the same self-twist of $r|_{G_K}$ by
+Chebotarev and semisimplicity. Its intertwiner commutes with
+$r(G_{K'})$, hence is scalar by Schur's lemma, contradicting
+nontriviality of the character. This proves cuspidality of
+the full base change $\Pi_F$. Self-duality and regularity are
+preserved, and every real parameter is a copy of an initial one.
+
+For clarity, the symplectic sign here is a global assertion.
+Use the fixed-multiplier dichotomy for regular polarized cuspidal
+representations in \cite[Theorem~2.3 and Lemmas~3.2, 3.4]{ORSPatrikis}
+as in Theorem~\ref{ors:fixed-level}. At a real place, if the
+scalar weight of the endpoint is $2+n$, $n>0$, its unitary
+spin parameter has the two inequivalent two-dimensional
+summands of odd indices $2n+1,1$. Neither admits an invariant
+symmetric form, and inequivalence prevents cross-pairings.
+This excludes the orthogonal alternative with multiplier one
+also after base change. Thus \cite[Theorem~2.9.3]{BCGP21}
+with the classification input of Section~\ref{sec:packet-foundations}
+allows independent choices of finite members and of holomorphic
+discrete series at all real places. The resulting member is
+cuspidal since its real components are tempered, as in that
+theorem. Restore the twist $|\nu|$ for the smooth center.
+The good Frobenius polynomials in the normalization of
+\cite[Theorem~2.7.1]{BCGP21} identify its semisimple spin
+representation with $r|_{G_F}$. By absolute irreducibility,
+parts (2) and (4) give the full Frobenius-semisimple
+Weil--Deligne parameters and purity everywhere for this fixed
+regular system. The same argument applies to every allowed
+finite member.
+
+At the split places above three one may therefore select the
+original spherical representation and its ordered Iwahori
+refinement. One may also see this directly from base change at
+a split place. The local norms, uniformizers, characters and
+both original positive translations are the same. In particular
+the unit factors at a ramified three-adic completion are
+retained. At places over $R_0$ the unitary parameter is
+tempered: in a pure Weil--Deligne parameter each monodromy
+string is centered at the common purity weight, so in the
+unitary normalization the centered Weil action is bounded.
+Its smooth inertia is trivial by preparation. Apply
+Lemma~\ref{opr:iwahori}. The twist restoring the center is
+trivial on every compact torus. Outside $R_0$ and three,
+choose spherical members of the unramified parameters.
+
+Tensor the resulting finite vectors with the holomorphic
+discrete-series classes, using the original algebraic
+coefficient and the fixed norm as in the last paragraph of
+the proof of Proposition~\ref{prop:native-ordinary-betti-entry}.
+This gives nonzero ordinary cuspidal Betti cohomology in degree
+$3[F:\mathbf Q]$. At each old place the Iwahori-fixed vector
+remains fixed on the actual smaller level imposing the finite
+three-primary residue-torus cover. Its old deck character is
+trivial. For the auxiliary neat level, the multiplier of
+the residual image contains $-1$ by complex conjugation
+and $F$ is totally real. Proposition~\ref{ft:persistence}
+therefore gives surjectivity onto $\operatorname{GSp}_4(\mathbf F_3)$.
+Apply Lemma~\ref{lem:asm-neat-tame} away from all the chosen
+places and three. Impose its principal level at every $w_*$
+over the new split rational prime, and mark these places in the
+global presentation. Each local unrestricted fixed-multiplier
+factor is formally smooth of relative dimension ten, as allowed
+in Proposition~\ref{prop:native-old-full-support}. The spherical vector restricts to this level, and the old Iwahoris
+at the places over $R_0$ are untouched. Choose the concentration
+prime of Theorem~\ref{thm:native-three-middle-concentration}
+outside this enlarged set, keeping hyperspecial level there.
+Here $[F:\mathbf Q]>1$ in the present construction, already
+from the prescribed completion above three. That theorem
+applies to the restricted full residual image. With empty Taylor set,
+Lemma~\ref{opr:moment-levels} gives the effective covers, smooth center
+and finite-coefficient concentration for
+Proposition~\ref{prop:native-full-torsion-control}. Its regular-weight
+specialization contains the ordinary cuspidal class just constructed.
+A free module of rank zero would have zero specialization, so the
+retained prime-to-three character component has positive integral rank.
+For the last character assertion, before choosing the endpoint
+take its integer weight increment $n$ divisible by the
+exponent of every prime-to-three torsion subgroup of the local
+compact torus quotients. This adds a fixed prime-to-three
+multiple to the arbitrarily deep arithmetic progression
+in the proof of Proposition~\ref{prop:native-ordinary-betti-entry}.
+The smooth refinements of the spherical packets have
+unramified characters and the change in algebraic scalar
+weight is $n$ times an integral weight. Thus the prime-to-three
+characters agree. The completions above three did not change.
+\end{proof}
+
+The old local problem on the trivial-character side of
+Proposition~\ref{prop:native-old-full-support} imposes
+unipotent inertial characteristic polynomials. Both the
+regular seed and the target satisfy them; their
+monodromy operators may have different ranks. After ordinary
+control the freedom on the full integral deck group in
+Proposition~\ref{prop:native-full-torsion-control} and
+Corollary~\ref{cor:native-old-character-comparison} gives
+positive rank on the auxiliary old-character sheet as well.
+The simultaneous patch requires its additional global
+matrix action and strict specialization as stated in
+Theorem~\ref{thm:native-simultaneous-patch}. The geometric
+object contributing the positive rank above is the
+regular class. The given surface contributes its original
+framed old points when that patch is applied.
+
+\begin{corollary}\label{opr:finite-inputs}
+On the field and prime-to-three compact character of
+Proposition~\ref{opr:preparation}, take the prepared old
+Iwahori levels and the two old characters of
+Proposition~\ref{prop:native-old-full-support}. For any
+fixed finite list of permitted three-primary compact
+characters the finite-level hypotheses (1)--(3) of
+Theorem~\ref{thm:native-simultaneous-patch} are satisfied
+on one system of ordered auxiliary levels. Consequently the
+trivial-old-character patch has full support on the old
+component product on each of these ordinary sheets, with
+the common choices in Corollary~\ref{cor:native-common-frame-all-orders}.
+\end{corollary}
+
+The regular entry and the moment calculation give ordinary
+classes on the finite tower. Comparing the connected components
+and common frame actions identifies their support for each choice
+of the old local characters.
+
+\begin{proof}
+Work at all connected components with the full smooth center.
+The auxiliary sets in Theorem~\ref{thm:native-three-two-tests}
+and Corollary~\ref{cor:native-three-presentation} may avoid the
+concentration prime as well as all old places. Their norm
+congruences, distinct fifth-root spin residues, fixed multiplier
+and two ordered diamonds are exactly those of
+Corollary~\ref{cor:native-ordered-taylor-action}. Choose one
+ordering at every such place and use it on both old sheets.
+
+The choices of Proposition~\ref{opr:preparation} retain the deep
+level at the $w_*$ and the hyperspecial level at the concentration
+prime. With the ordered Taylor set just chosen,
+Lemma~\ref{opr:moment-levels} gives the effective level and finite
+coefficient hypotheses for these moment maps, with the full center.
+
+On the chosen prime-to-three character,
+Proposition~\ref{prop:native-full-torsion-control} now gives
+a finite free ordinary module over the entire deck group ring
+and the compact weight ring. The ordered Taylor chamber is an
+idempotent summand commuting with those rings. It is finite
+projective, hence free over the local coefficient ring. Its
+trivial diamond quotient is the ordinary module at hyperspecial
+Taylor level by Proposition~\ref{prop:native-taylor-augmentation};
+this commutes with the operators at three. The regular class
+of Proposition~\ref{opr:preparation} makes that base module
+nonzero. After taking each old character and each permitted
+three-primary compact weight by quotient, freeness gives
+the same positive rank over the remaining weight and Taylor
+variables. All these assertions precede the adjoining of the
+formally smooth frame variables.
+
+For the actions, Proposition~\ref{prop:native-regular-betti-sources}
+and Lemma~\ref{lem:captured-good-hecke-realization} give the
+single unrestricted global good representation on the integral
+model. The finite regular captures are semisimple for good
+operators, have the fixed central character, and satisfy full
+local spin compatibility there. In particular their spin
+representations are absolutely irreducible by their common full
+residue. Hence Proposition~\ref{prop:native-ordered-ordinary-incidence}
+identifies both recorded characters on units and uniformizers and
+gives the scheme-image factorization at three. Theorem~\ref{thm:native-ordinary-integral}
+applies to the trivial local residue and the completion containing
+$\mu_3$. The two old actions and their common reduction with all
+matrix entries are Corollary~\ref{cor:native-old-character-comparison}.
+At each neat place the unrestricted ring is the smooth common
+factor of Lemma~\ref{lem:asm-neat-tame}. The fixed chamber and the two actual
+Taylor diamond actions are those of
+Corollary~\ref{cor:native-ordered-taylor-action}. These give
+the local and global actions of condition (1).
+
+Use a common residual basis on the unrestricted system before
+specializing. Adjoin the formal choices of a similitude frame
+at each marked place, modulo the single global scalar; this
+adjoins $11s-1$ formal variables as in the paragraph preceding
+Theorem~\ref{thm:native-simultaneous-patch}. Over a
+trivial-diamond quotient the unframed representation is the
+original one by Proposition~\ref{prop:native-taylor-augmentation}.
+Choose its representative there and lift a strict intertwiner
+to the unrestricted group of frames as in that same paragraph.
+The scalar ambiguity acts trivially by conjugation. Taking
+the base frame then recovers the original action, so the
+module identification after killing the frame variables and
+diamonds is condition (2) with its specified ring action.
+The representatives, frame variables and integral torus
+translations can all be chosen before the two old character
+quotients. Both characters reduce to the trivial character.
+Corollary~\ref{cor:native-old-character-comparison}
+and the integral torus formulas in
+Proposition~\ref{prop:native-ordered-ordinary-incidence}
+give the identification in condition (3), including the
+recorded character values. This supplies the three inputs
+with the same unrestricted presentation throughout the finite
+list. Apply Theorem~\ref{thm:native-simultaneous-patch} and
+Corollary~\ref{cor:native-common-frame-all-orders}.
+\end{proof}
+
+The prepared target supplies an actual framed point
+at each old place with its restricted monodromy. The corollary
+permits the resulting tuple throughout the specified ordinary
+patch. For a target whose three-adic point lies outside those
+ordinary sheets, identifying its occurrence still requires
+a comparison with the deformation problem containing that point.

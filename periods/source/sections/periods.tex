@@ -1,0 +1,169 @@
+\section{Period coefficients and a translation criterion}\label{sec:periods}
+
+\subsection{A smooth system for a finite set of coefficients}
+
+For a variety over a number field we use rational Betti cohomology,
+algebraic de Rham cohomology and the arithmetic $2$-adic realization.
+A comparison matrix takes Betti coordinates to de Rham coordinates.
+Its inverse has entries in the same field. A Tate twist changes
+the field of entries at most by adjoining $\theta$. We can therefore
+use either direction of comparison when discussing generated fields.
+
+\begin{lemma}[Finite presentation of coefficients]\label{lem:periods}
+Given a finite subset of $\Pfield$, there is a finite direct sum
+$V$ of cohomology groups of smooth quasi-projective varieties over
+one number field, with Betti-to-de Rham matrix $P$, such that the
+subset lies in $k(P,\theta)$. We can take $V$ of positive rank.
+\end{lemma}
+
+\begin{proof}
+It suffices to treat a finite set of ordinary periods occurring in
+field expressions for the prescribed elements. The comparison
+description of ordinary periods
+\cite[Theorem~12.2.1]{HMS}, \cite[Corollary~2.12]{HM}
+reduces the problem to coefficients of $H^j(X,D)$ for $X$ smooth
+quasi-projective and $D$ a divisor with normal crossings.
+Inverting $2\pi i$ as in \cite{HM} leaves the generated field unchanged.
+For the
+simple normal crossings formulation see also
+\cite[Theorem~2.203]{BF}. We may resolve the boundary, keeping the
+complement unchanged. Indeed, for a proper modification inducing
+an isomorphism on the open complements, the pullback on relative
+cohomology is an isomorphism by excision
+\cite[Proposition~2.1.8]{HMS}. All changes of algebraic bases and
+all fields of definition here can be accommodated in a single
+finite extension of $\Q$.
+
+The systems of \cite[\S8.1]{Monodromy} allow smooth divisors.
+We give the reduction for a crossing boundary in detail. This
+extends the simultaneous suspension of \cite[\S3.4]{OddZeta}
+from principal components of a path boundary to arbitrary simple
+normal crossings divisors and arbitrary cohomological degree.
+
+Write $D=\bigcup_{i=1}^r D_i$ with the components defined over
+our field. There is nothing to do for $r=0$. Let
+$\mathcal L_i=\OO_X(D_i)$ and let $s_i$ be its canonical section.
+Inside the total space of $\bigoplus_i(\OO_X\oplus\mathcal L_i)$
+form the variety
+\[
+   B=\{(x,(u_i,v_i)_i)\mid u_i v_i=s_i(x),\quad 1\le i\le r\}
+       \xrightarrow{\ \pi\ } X.
+\]
+Here $u_i$ is a scalar and $v_i$ belongs to the fiber of $\mathcal L_i$.
+This is quasi-projective. For every equation with
+$(u_i,v_i)\ne(0,0)$ one can use a vertical derivative in that
+factor. For the other equations the differentials of the local
+$s_i$ are independent by the crossing hypothesis. This proves
+smoothness.
+
+The retraction $e_i$ replaces $(u_i,v_i)$ by $(1,s_i)$ over the
+same base point. These maps commute. Put $B_D=\pi^{-1}D$,
+$B^\circ=\{\prod_i u_i\ne0\}$ and
+$\epsilon=\prod_i(1-e_i^*)$. With $N=j+r$ consider
+\begin{equation}\label{eq:susp}
+ \epsilon H^N(B)
+ \ \longleftarrow\
+ \epsilon H^N(B,B_D)
+ \ \longrightarrow\
+ \epsilon H^N(B^\circ,B^\circ\cap B_D).
+\end{equation}
+We check that both maps are isomorphisms in Betti cohomology.
+
+For the first map cover $B_D$ by the inverse images of the $D_i$.
+On an intersection indexed by a nonempty set $I$, choose $i\in I$.
+The equation in that factor is $u_iv_i=0$. Contract both entries
+to zero, then move $u_i$ from zero to one. The homotopy is defined
+even when the line bundle is nontrivial, and gives $e_i$ homotopic
+to the identity on this intersection. The idempotent $\epsilon$
+therefore kills every term on the first page of the closed-cover
+spectral sequence. This sequence follows, for instance, from the
+augmented alternating resolution of the constant sheaf by the
+constant sheaves on the intersections, exact on stalks.
+Thus $\epsilon H^*(B_D)=0$ and the long exact sequence of the pair
+gives the assertion.
+
+For the second map take derived direct images on $X(\C)$ of the
+relative cochain complexes. Off $D$ the pairs coincide. At a point
+of $D$ use a cofinal family of small polydisks trivializing the
+bundles, in which the vanishing sections $s_i$ are coordinate
+functions and the others have no zeros. For $0\le c\le1$ scale each
+of those base coordinates by $c^2$. On $B$ scale $u_i,v_i$ for
+the vanishing factors by $c$ and in the other factors keep $u_i$
+fixed and recompute $v_i=s_i/u_i$ at the new base point. As $c$
+decreases to zero this deforms the pair into its closed member.
+On $B^\circ$ use the same base contraction and keep \emph{all}
+$u_i$ fixed. Both relative complexes have zero cohomology over
+these neighborhoods, so both direct images have zero stalks in
+cohomology along $D$. This proves the second isomorphism without
+any properness assumption on $\pi$.
+
+The final pair in \eqref{eq:susp} is $(X,D)\times\Gm^r$.
+On factor $i$ the projector $1-e_i^*$ keeps precisely $H^1(\Gm)$.
+K\"unneth consequently identifies the last term with
+$H^j(X,D)(-r)$. All maps of \eqref{eq:susp}, the projectors and
+the exterior products come from algebraic maps or algebraic
+cohomology operations. Functoriality of comparison transfers the
+Betti isomorphisms to de Rham cohomology and respects the mixed
+Hodge structures and the arithmetic realizations. The homotopies
+were used only to check invertibility.
+
+In bases adapted to the idempotent, the needed comparison is a
+block of the comparison for $H^N(B)$, up to the indicated twist
+and algebraic changes of basis. We may keep the full cohomology
+as a summand of $V$. Taking the finite direct sum, and adjoining
+$H^0(\Spec\Q)$ if needed, proves the lemma.
+\end{proof}
+
+\subsection{Separating one ratio}
+
+Fix such a system $V$ of rank $r$, and write $P^{\trinv}$ for
+the inverse transpose of $P$. For a tuple $z\in\C^s$ with
+$y_i=\exp z_i\ne1$, consider the $k$-Zariski locus of
+\[
+     x=(P^{\trinv},\theta,z,y).
+\]
+This is the irreducible variety defined by all polynomial relations
+over $k$ among the displayed coordinates. Denote its coordinates
+by $(p,t,Z,Y)$ and take a smooth affine open $W$ containing $x$
+where $\det p,t,Y_i,Y_i-1$ are units. We work near the point $x$,
+which is generic over $k$. A further nonempty Zariski open defined
+over $k$ still contains $x$. For an integral row $m$ put
+$Y^m=\prod_iY_i^{m_i}$ and $mb=\sum_i m_i b_i$.
+
+\begin{proposition}[Translation with a fixed period matrix]
+\label{prop:translation}
+Suppose that $y^m$ is transcendental over $k$.
+There are points $w_0=(p_0,t_0,Z_0,Y_0)\in W(\C)$ arbitrarily
+close to $x$, vectors $b\in\Z^s$ with $mb\ne0$, and holomorphic
+arcs $w(\tau)$ in $W$ based at $w_0$, such that
+\begin{equation}\label{eq:translation}
+ \begin{aligned}
+   p(\tau)&=p_0,\qquad t(\tau)=t_0,\\
+   Z(\tau)-Z_0-\log\big(Y(\tau)/Y_0\big)&=t_0b\,\tau .
+ \end{aligned}
+\end{equation}
+The logarithm is componentwise and zero at the origin. The assertion
+holds after any further shrinking of $W$ over $k$. The vector and
+the arc can depend on $w_0$.
+\end{proposition}
+
+In particular, the arc stays on the algebraic locus of the data.
+The analytic equation $Y=\exp Z$ is required at $x$ only.
+On the arc its failure is measured by the second line of
+\eqref{eq:translation}. This distinction allows the arithmetic
+argument to produce a nonzero derivative.
+
+\begin{proof}[Deduction for $e$ from the first jet]
+Suppose $e$ is algebraic over $\Pfield$. A separable polynomial for
+$e$ uses only finitely many coefficients, so Lemma~\ref{lem:periods}
+gives $P$ for which $e$ is algebraic over $k(P,\theta)$. Take
+$s=1$, $z=1$, $y=e$ and $m=1$. Hermite's theorem gives the required
+transcendence of $y$ over $k$. On the resulting locus $Z=1$ and
+there is a relation $F(p,t,Y)=0$ with $F_Y(x)\ne0$. To obtain it,
+clear denominators in the minimal polynomial over $k(P,\theta)$,
+writing $P$ as the inverse transpose of the first coordinate.
+Shrink to $F_Y\ne0$. Along \eqref{eq:translation} the coefficients
+are constant, so $Y'(0)=0$. The last line of that equation gives
+$-Y'(0)/Y_0=t_0b\ne0$, a contradiction. This calculation uses
+only first-order translation.
+\end{proof}

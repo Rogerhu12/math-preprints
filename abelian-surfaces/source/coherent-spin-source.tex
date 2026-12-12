@@ -1,0 +1,408 @@
+\section{A spin system from classical coherent cohomology in any degree}
+\label{sec:coherent-spin-source}
+
+The descent results require a degree-four isobaric source. This
+section obtains it from proper coherent cohomology by passing to
+the adjoint quotient, then restores the full similitude action
+and the exact central twist needed for comparison with the
+surface.
+
+\begin{proposition}\label{prop:proper-coherent-spin-system}
+Let $F$ be totally real. Take the Shimura datum of
+$\operatorname{Res}_{F/\mathbb Q}\operatorname{PGSp}_4$, or, when
+$F=\mathbb Q$, that of $\operatorname{GSp}_4$. Let $X$ be a smooth
+proper toroidal compactification at neat level with boundary $D$.
+Let $\mathcal V^{\rm can}$ be the canonical extension of an algebraic
+automorphic vector bundle. Suppose that a simultaneous spherical
+Hecke character occurs over $\mathbb C$ in one of the two groups
+\[
+ H^j(X,\mathcal V^{\rm can}),\qquad
+ H^j(X,\mathcal V^{\rm can}(-D)).
+\]
+Then its unramified spin parameters outside a finite set of places
+are those of an automorphic isobaric sum on
+$\operatorname{GL}_4(\mathbb A_F)$. In the adjoint case use the
+standard degree-four representation of the dual group
+$\operatorname{Spin}_5(\mathbb C)\simeq\operatorname{Sp}_4(\mathbb C)$.
+An overall adelic norm twist of the spin parameters gives the same
+twist of the resulting isobaric sum. The assertion uses the normalized
+Satake isomorphism.
+\end{proposition}
+
+The comparison for canonical coefficients places the character in
+automorphic cohomology. The inducing data determine its spin
+parameters, and duality transports the result to subcanonical
+coefficients.
+
+\begin{proof}
+First take canonical coefficients. Su's condition $(\dagger)$ in
+\cite[\S1.1]{SuCoherent} says that the connected reductive group's
+maximal rational split central torus is also maximal real split in
+its center. It holds for both groups in the statement. By
+\cite[Theorem~5.7 and equation~(0.3)]{SuCoherent}, the specified
+coherent cohomology is relative Lie algebra cohomology of automorphic
+forms, equivariantly for the finite Hecke action. The finite exterior
+power in the relative cochain complex and the given coefficient
+space are finite dimensional. A cocycle representing a nonzero
+Hecke eigenclass therefore uses finitely many automorphic forms.
+The same conclusion for a generalized eigensystem follows by taking
+the last nonzero power of the maximal ideal on its finite primary.
+
+Franke's Corollary~1 to Theorem~14
+\cite[Theorem~14 and its Corollary~1]{FrankeWeighted} writes each of these forms as a finite
+sum of coefficients of Laurent expansions of Eisenstein series from
+cuspidal data, including the full parabolic. Here the forms are
+finite under the center of the enveloping algebra and invariant
+under one compact open at finite places, as required in that
+corollary. One may first separate the positive real split central
+character. More explicitly, Franke works modulo the connected real
+points of the rational split center, as on the right in Su's
+Theorem~5.7. In the finite adelic action Su's coefficient $V_o$ acts
+by $a_g^{-1}$ in formula~(1.7), where $g\in a_gG(\mathbb A)^1$.
+On $\operatorname{GSp}_4/\mathbb Q$ the central scalar is
+$a_g=|\nu(g)|^{1/2}$, so a central algebraic weight $c$ contributes
+the common finite character $|\nu(g)|^{-c/2}$. Decompose the
+finite-dimensional coefficient into the finitely many central scalar
+weights first, and restore this norm twist after forming the isobaric
+sum. On the adjoint group $a_g=1$.
+
+The following argument explains why taking Laurent coefficients preserves the simultaneous
+semisimple readings. Each of the finitely many inducing cuspidal
+forms is a finite sum of vectors in cuspidal representations at the
+fixed level and infinitesimal character. Enlarge a finite set $S$
+so that every such representation and section is unramified outside
+$S$; average the sections at the common hyperspecials there.
+For fixed inducing data and fixed complex induction parameter $z_0$,
+the spherical Hecke algebra outside $S$ acts on the spherical induced
+line by the normalized Satake character $a_z$, holomorphic in $z$.
+The Eisenstein operator intertwines these actions, first in its domain
+of convergence and then meromorphically. For a fixed Laurent
+functional, clear the finite order polar hyperplanes at $z_0$.
+The functional on the resulting holomorphic numerator is a finite
+Taylor functional: this follows successively for each of the
+residues and derivatives in Franke's corollary. Multiplication by a
+holomorphic function vanishing at $z_0$ lowers the order of that
+functional. Thus a sufficiently high power of $T-a_{z_0}(T)$ kills
+the given vector for every spherical Hecke operator $T$. This
+argument includes the residues of cuspidal Eisenstein series.
+
+Write $a_1,\ldots,a_h$ for the finite resulting list of characters.
+If a character $\theta$ of the eigenclass differs from all of them,
+for each $i$ choose an operator distinguishing $\theta$ from $a_i$.
+A complex linear combination $T$ avoids all the finitely many
+hyperplanes of equality. The product of sufficiently high powers
+of $T-a_i(T)$ kills every coefficient of the cocycle and acts by a
+nonzero scalar on its class, a contradiction. Thus one set of
+inducing data gives all the prescribed good readings simultaneously.
+
+For use with the adjoint group, inflate its producing cuspidal datum
+to the corresponding Levi in $\operatorname{GSp}_4/F$. The central
+kernel is $\mathbb G_m$. The quotient is surjective on $F$-points
+and on local points by Hilbert's Theorem~90, and on adelic points
+since it is also onto on integral points at almost all places.
+For completeness, the vanishing of the field cohomology used here
+has a direct proof. A multiplicative cocycle $a_\sigma$ for a finite
+Galois extension $L/k$ satisfies
+$a_{\tau\sigma}=a_\tau\tau(a_\sigma)$. Choose $b\in L$ for which
+$x=\sum_\sigma a_\sigma\sigma(b)\ne0$. Such a $b$ exists by
+linear independence of distinct field embeddings: a relation with
+the fewest nonzero terms, evaluated at $bc$ and subtracted from
+one embedding's value at $c$ times the relation at $b$, has fewer
+terms for a suitable $c$, a contradiction. The cocycle identity
+gives $\tau(x)=a_\tau^{-1}x$, so $a_\tau=x/\tau(x)$ is a
+coboundary. Every continuous cocycle over a separable closure is
+represented over a finite extension, giving the field assertion.
+At an integral local place,
+$H^1(\mathcal O_v,\mathbb G_m)=\operatorname{Pic}(\mathcal O_v)=0$
+since every invertible module over this local ring is free. This
+proves the required integral surjectivity as well. The unipotent radicals map
+isomorphically, so inflation preserves cuspidality. Normalized
+induction and the Satake map commute with this inflation.
+
+For the full parabolic the cuspidal representation, after its
+unitarizing norm twist, has the parameter of
+\cite[Remark~6.1.8, Proposition~6.1.9, Theorem~7.4.1]{GeeTaibi19}.
+A summand $\sigma[e]$ contributes the isobaric blocks
+$\sigma|\det|^{(e-1)/2-k}$, $0\leq k<e$.
+For a proper maximal parabolic its Levi is a product of
+$\operatorname{GL}_2$ and $\mathbb G_m$. In the dual group the two
+possibilities for restriction of spin are, respectively,
+\[
+          W\oplus(W^\vee\otimes\mu),\qquad
+          a\oplus W\oplus\mu a^{-1}.
+\]
+Here $W$ is the two-dimensional plane, $a$ the character on the
+isotropic line in the second case, and $\mu$ the multiplier. These
+formulas follow by pairing the isotropic plane with its dual, or by
+passing from the isotropic line to its two-dimensional symplectic
+quotient. The standard two-dimensional constituent and its possible
+character twist or contragredient give cuspidal
+$\operatorname{GL}_2$ representations, and all one-dimensional
+constituents are Hecke characters. The complex induction parameter
+twists the constituents by characters of the split Levi, hence by
+adelic norm powers. A Borel gives four Hecke characters. In each
+case the indicated direct sum is the Satake parameter of one global
+isobaric sum of degree four.
+
+Finally put $n=\dim X$. The logarithmic canonical line
+$\omega_X(D)=\Omega_X^n(\log D)$ is the canonical extension of the
+top exterior power of the automorphic cotangent bundle; see
+\cite[introduction, following equation~(0.3), and Definition~1.5]{SuCoherent}.
+Serre duality identifies the dual of the subcanonical group in the
+statement with the canonical group in degree $n-j$ for the bundle
+$\mathcal V^\vee\otimes\Omega^n$. This pairing interchanges each
+unnormalized pull--trace correspondence with that for its inverse
+double coset. Indeed pullback and trace are adjoint under the
+integral of the cup product at the intermediate level; a common
+refinement of fans gives the same pairing. In normalized Satake
+coordinates this takes a parameter to its inverse up to conjugacy:
+the spherical vector of the contragredient pairs Hecke operators
+by $f(g)\mapsto f(g^{-1})$. Apply the canonical assertion and take
+the contragredient of the resulting isobaric representation.
+\end{proof}
+
+\begin{corollary}\label{cor:full-similitude-proper-spin}
+Let $F$ be totally real and use now the full similitude group
+$G=\operatorname{Res}_{F/\mathbb Q}\operatorname{GSp}_4$, with
+center $Z=\operatorname{Res}_{F/\mathbb Q}\mathbb G_m$. Suppose
+that the automorphic bundle has parallel even algebraic central
+weight. Twist it by the algebraic character which cancels this
+weight. If the simultaneous Hecke class in the resulting canonical
+or subcanonical cohomology is invariant under $Z(\mathbb A_f)$,
+its good spin parameters give the isobaric sum of
+Proposition~\ref{prop:proper-coherent-spin-system} over $F$.
+In particular a parallel center of absolute norm squared is made
+trivial by the corresponding automorphic twist $|\nu|_F^{-1}$,
+where $\nu$ is the similitude.
+\end{corollary}
+
+A parallel even central weight can be removed by a power of the
+similitude. Computing the finite action on its coefficient line
+determines the sign of the twist, after which the fibres of the
+central quotient allow descent of the Hecke class.
+
+\begin{proof}
+The algebraic character required at central weight $2k$ is
+$(\operatorname{Nm}_{F/\mathbb Q}\nu)^{-k}$. Its corresponding
+change of the finite Hecke action is a norm twist. To check its
+magnitude and its sign, use the adelic presentation of the bundle
+on the symmetric domain times $G(\mathbb A_f)$. For the character
+$(\operatorname{Nm}\nu)^k$ trivialize its line by the factor
+\[
+       s(x)^k |\nu(g_f)|_{\mathbb A_{F,f}}^k,
+\]
+where $s(x)$ is the product of the signs of the chosen upper or
+lower Siegel domains at the real places. Under rational left
+translation by $\gamma$ the factor gains
+$(\operatorname{Nm}\nu(\gamma))^{-k}$ by the product formula,
+so it cancels the action on the character line. Under finite right
+translation by $h$ it gains $|\nu(h)|_{\mathbb A_{F,f}}^k$.
+This trivialization is constant on each symmetric domain component
+at fixed finite representative and extends over its toroidal
+charts. In particular the two central exponents differ by twice
+the exponent of the similitude twist. With right translation on
+sections, multiplication by the displayed factor carries a central
+algebraic weight $2k$ to weight zero and multiplies its Hecke
+character by $|\nu|_f^k$. Thus $k=-1$ gives the required
+unitarization for the scalar coefficient of central weight $-2$.
+Henceforth use the
+algebraic coefficient on which $Z$ acts trivially, hence with the
+pullback of a coefficient for $\bar G=G/Z$.
+
+Here are the finite-level details of central descent. Shrink the
+level $K$ so that its image $\bar K$ is neat, keeping the original
+class by characteristic-zero restriction and trace. The morphism
+of Shimura data identifies the symmetric domains: a central
+quotient does not change the conjugacy class once the central
+part of its defining homomorphism is fixed, and the map on real
+points is onto. The maps on rational and finite adelic points are
+onto by the Hilbert~90 argument in the proposition. Thus
+\[
+ C_K=F^\times\backslash\mathbb A_{F,f}^\times/
+                 (Z(\mathbb A_f)\cap K)
+\]
+acts transitively on each fiber of $\mathrm{Sh}_K(G)\to
+\mathrm{Sh}_{\bar K}(\bar G)$. Indeed lift the rational translating
+element and the level element of any equality in the target. Their
+two lifts identify the points up to a finite central idele. This
+group is finite, being a quotient of a finite ray class group.
+
+Choose the same rational cones over each cusp downstairs and
+upstairs. The corresponding map of compactifications exists by
+\cite[Proposition~6.25(b) and \S9.25]{PinkToroidal}.
+It is finite. In the toroidal description the two arithmetic
+groups acting on a connected symmetric domain have finite-index
+image one in the other by the preceding finite fiber computation.
+Consequently their cusp groups, their arithmetic groups on the
+boundary component, and their unipotent lattices have the same
+finite-index relation. On a torus embedding the map is the
+inclusion of monoid algebras for the same cone in commensurable
+lattices: a common multiple of every new exponent lies in the old
+monoid. The monoids are finitely generated, so this is a finite
+map, also after trivializing the character line bundles on the
+torsor. The boundary base changes at the remaining steps in the
+cusp charts are finite covers for these finite-index groups. This
+proves local finiteness on all strata. Equivalently, each component
+is the usual toroidal compactification for a finite-index subgroup
+with its pulled-back fan. The finite quotient by $C_K$ maps
+birationally to the normal downstairs compactification, so this
+quotient is the latter. The canonical extension of the adjoint
+coefficient pulls back to the canonical extension upstairs: the
+homogeneous bundle and its cusp trivializations are pullbacks,
+and the Laurent expansion of a pulled-back section keeps the
+same exponents in the common rational cone. This is the extension
+criterion of \cite[Definition~1.5]{SuCoherent}. If the pulled-back
+fan needs a smooth refinement, canonical cohomology is unchanged:
+a toric subdivision has direct image of its structure sheaf the
+structure sheaf and zero higher direct images, by the rational
+singularity theorem for toric varieties
+\cite[Theorem~11.4.2]{CoxLittleSchenck}. This applies after
+trivializing the torus torsor, and the projection formula treats
+the coefficient. One can first use Serre duality on a smooth
+source for the subcanonical assertion.
+
+Since averaging over $C_K$ is exact in characteristic zero, finite
+pushforward and the projection formula identify the invariant
+canonical cohomology upstairs with the canonical cohomology
+downstairs. At every good place the quotient takes the hyperspecial
+to the hyperspecial. For a local double coset represented by $h$,
+if $k$ is hyperspecial and $h^{-1}kh=z k'$ with $k'$ hyperspecial
+and $z$ central, the valuations of similitudes give $2v(z)=0$.
+Thus $z$ is itself hyperspecial. The finite coset indices in the
+pull--trace operators are consequently the same. This identifies
+all good spherical characters with their inflations; in normalized
+Satake coordinates it is the dual inclusion
+$\operatorname{Sp}_4(\mathbb C)\hookrightarrow
+\operatorname{GSp}_4(\mathbb C)$. Apply the proposition to the
+adjoint group. The contragredient in the duality argument still
+has trivial normalized central character, as required.
+\end{proof}
+
+\begin{corollary}\label{cor:finite-coherent-complex-occurrence}
+Suppose a simultaneous system occurs in hypercohomology of a bounded
+finite-level Hecke complex on the same proper toroidal compactification.
+Assume it has a finite Hecke-equivariant filtration whose graded pieces
+are shifts of finite sums of the algebraic canonical or subcanonical
+bundles in the preceding assertions. At full similitude level over $F$
+assume that the retained system has trivial central action after
+the indicated normalization. Hecke equivariance includes the spherical
+central double cosets at all good places, with the twists on the graded
+pieces included in their actions.
+Then its good spin parameters likewise come from an isobaric sum over
+$F$. A known common or graded-piece-specific norm twist may be removed
+on the graded piece which supplies the system.
+\end{corollary}
+\begin{proof}
+Apply the cohomological spectral sequence of the filtration. All groups
+on its first page are finite dimensional. Take the image of the good
+commuting Hecke algebra in the product of their endomorphism rings and
+those of the abutment. This is a finite-dimensional commutative algebra.
+Its primary idempotents commute with all differentials and preserve the
+filtration on the abutment. A nonzero primary there has a nonzero graded
+piece on the last page, hence a nonzero group in that primary on the
+first page. On a nonzero summand of this primary in a single
+bundle cohomology group, the last nonzero radical power gives a
+simultaneous eigenclass.
+
+Here is why central invariance survives this argument. At full
+similitude level the central double coset of a good scalar is a
+single coset, with index one. Its eigenvalue on the class just
+found is the same as on the abutment. Include the indicated
+norm twist when comparing these two actions. After cancelling
+the algebraic central weight on the selected bundle, the remaining
+central character factors through its finite group $C_K$ above.
+At every good place $v$ its value on a scalar uniformizer is
+$q_v^{-s}$ for one exponent $s$, since the two normalizations
+differ by known norm powers and the normalized system on the
+abutment is invariant. Put $m=|C_K|$. Then $q_v^{-ms}=1$.
+Absolute values give $\operatorname{Re}s=0$. Choose good places
+$v,w$ above two different rational primes. If $s\ne0$, the two
+nonzero numbers $ms\log q_v$ and $ms\log q_w$ are integral
+multiples of $2\pi i$. Their ratio is rational, contradicting
+unique factorization since the two residue cardinalities are
+powers of different primes. Hence the normalized class is fixed
+by every good scalar.
+
+For completeness, let $S$ contain the bad finite places, enlarging
+it so that the level is a product with hyperspecial factors away
+from $S$. Each class of $C_K$ has a representative supported away
+from $S$. Indeed, for a finite idele $z$ choose $a\in F^\times$
+such that the $S$-components of $az$ lie in the open subgroup of
+central level elements supported on $S$. This is weak approximation,
+or the Chinese remainder theorem after clearing denominators at
+$S$. Dividing by that level element leaves an idele trivial on
+$S$. Its action is a product of good central double cosets since
+the good unit factors lie in the level. The class is therefore
+invariant under the entire normalized finite center. Apply the
+preceding assertions to this bundle cohomology group, undoing its
+indicated twist.
+\end{proof}
+
+\begin{lemma}[Specializing an occupied character without fixing its cohomological degree]
+\label{lem:any-degree-spectral-specialization}
+Let $R$ be a noetherian affinoid domain over a finite extension of
+$\mathbb Q_p$, let $P$ be a bounded complex of finite projective
+$R$-modules, and let a finite commutative $R$-algebra $T$ act on
+$P$ in $D(R)$. The action may have a kernel. In particular $T$ can
+be the common derived Hecke algebra of a larger finite diagram
+containing $P$. Suppose
+that $\theta:T\to R$ is a character over $R$. If, for a Zariski
+dense set of rigid points $x$ of $\operatorname{Sp}R$, the character
+$\theta_x$ occurs in some degree of
+$H^*(P\otimes_R k(x))$, it occurs in some degree at every rigid
+point, including any specified central point. Degrees and
+multiplicities may vary. If the central fiber, including its Hecke
+operators, is the hypercohomology complex of
+Corollary~\ref{cor:finite-coherent-complex-occurrence}, this suffices
+for its automorphic conclusion. Here a characteristic-zero arithmetic
+fiber is compared with complex coherent cohomology using the usual
+algebraic model and base change, or a chosen field isomorphism.
+\end{lemma}
+
+The union of the cohomological supports in the finite Hecke algebra
+is closed. At a point of the character section, Nakayama's lemma and
+the highest nonzero localized cohomology group show that membership
+in this support is equivalent to occurrence in the derived fiber.
+Pulling back along the section thus turns occurrence in any degree
+into a closed condition on the base.
+
+\begin{proof}
+If the commuting operators are given on a bounded finite projective
+diagram, their image on the direct sum of its vertices is finite
+over $R$. Indeed its ambient derived endomorphism algebra is the
+degree-zero cohomology of a bounded finite Hom complex, and $R$ is
+noetherian. Restricting the action to a vertex or extending its
+scalars to an affinoid preserves the finite common algebra as an
+available algebra of operators.
+The union $Z=\bigcup_j\operatorname{Supp}_T H^j(P)$ is closed in
+$\operatorname{Spec}T$. Let $\mathfrak m$ be the maximal ideal of
+$x$ and let $\mathfrak n$ be its inverse image under $\theta$.
+The character occurs in the fiber exactly when $\mathfrak n\in Z$.
+Indeed localize the spectral sequence for derived reduction
+\[
+ \operatorname{Tor}^{R}_a(H^b(P),k(x))
+      \Longrightarrow H^{b-a}(P\otimes_R k(x))
+\]
+at $\mathfrak n$. The spectral sequence is constructed from the
+canonical truncation tower of $P$ and is functorial for morphisms in
+$D(R)$. It therefore carries the stated $T$-action on every page
+and on the abutment without choosing a strict $T$-module structure
+on any cochain representative. Localization commutes with these Tor
+groups:
+resolve $k(x)$ by free $R$-modules and use exactness of localization
+over $T$. If all localized $H^b(P)$ vanish, the localized abutment
+vanishes. Otherwise let $b$ be the largest degree with
+$H^b(P)_{\mathfrak n}\ne0$. Its quotient by $\mathfrak m$ is
+nonzero by Nakayama over $T_{\mathfrak n}$, since
+$\mathfrak mT_{\mathfrak n}\subseteq\mathfrak nT_{\mathfrak n}$.
+The top cohomology of the localized derived reduction is precisely
+this quotient: in the localized spectral sequence no term enters
+$(0,b)$ since its source would have higher cohomological degree
+than $b$, and no term leaves it since Tor has nonnegative degree.
+It is the only nonzero graded term in total degree $b$. In the finite fiber
+algebra this means its $\theta_x$-primary is nonzero. The section
+$\operatorname{Spec}R\to\operatorname{Spec}T$ defined by $\theta$
+therefore has closed inverse image of $Z$ containing a dense set.
+It contains every point. This also explains why nilpotent thickening
+or Tor in a lower degree cannot destroy the entire system.
+\end{proof}

@@ -1,0 +1,135 @@
+For use in the polynomial interpolation, a comparison of finite
+torsion must give a change of basis in the integral order. This is
+especially relevant when the pairing has a radical modulo two.
+The following calculation gives the precision of that change of
+basis and explains how to impose the prescribed markings at the
+same time.
+
+\begin{lemma}\label{mdf:frames}
+Use the order $\mathcal R_a$ and the group $\mathcal G_a$ of
+Section~\ref{sec:asmp-paired-integral}, with $a=0$ or $1$.
+Let $\Lambda_0,\Lambda_1$ be free $\mathbf Z_2$-modules with
+alternating forms having elementary divisors $1,2^a$ and values
+in the same free line. Suppose a group $H$ acts by similitudes
+with a common multiplier. For $N\geq 2$, suppose there is an
+$H$-equivariant isometry
+\[
+ f:\Lambda_1/2^{N+a}\Lambda_1
+       \longrightarrow\Lambda_0/2^{N+a}\Lambda_0 .
+\]
+In paired bases there is an integral isometry $D$ reducing to
+$f$ modulo $2^N$ and satisfying
+\[
+       D r_1(h)D^{-1}-r_0(h)\in 2^N\mathcal R_a
+                          \qquad(h\in H),
+\]
+where $r_i$ denotes the action on $\Lambda_i$. The isometry
+induces the same binary map as $f$, in particular on the
+radical and the quotient when $a=1$.
+\end{lemma}
+
+For a perfect pairing, triangular corrections lift the isometry one
+power of two at a time. With elementary divisors $1,2$, the radical
+forces the upper right block to be even, and the extra digit of
+precision permits division by two in the pairing equations.
+Equalizing the two diagonal determinants then determines the
+remaining block and preserves the congruence in $\mathcal R_1$.
+
+\begin{proof}
+Trivialize the value line and use the matrix $J\oplus 2^aJ$,
+absorbing the two possible unit factors into the bases.
+For $a=0$ a lift of the matrix from level $2^j$ to level
+$2^{j+1}$ has alternating error divisible by $2^j$.
+Right multiplication by $1+2^jX$ corrects it, since, with
+$\mathcal J=J\oplus J$, the map
+$X\mapsto X^t\mathcal J+\mathcal J X$ modulo two is onto
+the alternating matrices. Take $\mathcal J X$ strictly upper
+triangular with the required upper triangle. Iteration gives an
+integral isometry inducing $f$, and equivariance gives the
+assertion in the full matrix order.
+
+Suppose $a=1$. Every integral similitude preserves the preimage of
+the radical, which is $2\mathbf Z_2^2\oplus\mathbf Z_2^2$.
+Thus both it and its inverse belong to $\mathcal R_1$. The same
+radical calculation permits a matrix lift of $f$ of the form
+\[
+          L=\begin{pmatrix}A&2B\\ C&E\end{pmatrix}.
+\]
+The block $B$ is specified modulo $2^N$. Both $A$ and $E$
+are invertible modulo two. The equations of the finite isometry,
+using the adjugate $X^\#$, give
+\[
+\begin{aligned}
+ \det A+2\det C&\equiv 1 &&\pmod {2^{N+1}},\\
+ \det E+2\det B&\equiv 1 &&\pmod {2^N},\\
+ A^\#B+C^\#E&\equiv 0 &&\pmod {2^N}.
+\end{aligned}
+\]
+Only the second pairing and the cross pairing were divided by two.
+Taking determinants in the last equation gives
+$\det A\det B\equiv\det C\det E\bmod 2^N$. Substitute this
+in the second equation after multiplying it by $\det A$.
+The first equation gives $\det E\equiv\det A\bmod 2^N$.
+
+Keep $C$ fixed and put $u=1-2\det C$. Multiply the first columns
+of $A$ and $E$ by $u/\det A$ and $u/\det E$, respectively,
+obtaining $A'$ and $E'$. Set
+\[
+       B'=-((A')^\#)^{-1} C^\# E',
+       \qquad D=\begin{pmatrix}A'&2B'\\ C&E'\end{pmatrix}.
+\]
+The two new determinants are $u$, so $\det B'=\det C$.
+All three pairing equations now hold integrally, and each of the
+four order coordinates agrees with that of $L$ modulo $2^N$.
+Equivariance of $f$ gives
+$Lr_1(h)-r_0(h)L\in 2^{N+1}M_4(\mathbf Z_2)$, a subgroup
+of $2^N\mathcal R_1$. Replace $L$ by $D$ in this containment
+in the order and multiply on the right by $D^{-1}$.
+This gives the stated congruence for every $h$ at once.
+\end{proof}
+
+\begin{remark}\label{mdf:loss}
+The extra digit can be necessary even for the lifting of an
+isometry alone. In type $(1,2)$ consider the matrix with
+$A=I$, $B=C=0$ and $E=\operatorname{diag}(1+2^{N-1},1)$.
+It preserves the ordinary pairing modulo $2^N$. An integral
+isometry inducing that same matrix modulo $2^N$ would have
+$\det E'\equiv1+2^{N-1}$ and
+$\det A'\equiv1$ modulo $2^N$. The exact block equations
+force these two determinants to be equal, a contradiction.
+\end{remark}
+
+Here is how the hypothesis on $f$ is imposed in the two parameter
+spaces. For a local quotient $q$ by the chosen maximal isotropic
+subgroup of the odd part of the polarization kernel, the pulled
+back pairing is the original pairing. The kernel and cokernel
+of the Tate module map at two are zero, since a reverse isogeny
+composes with $q$ to multiplication by an odd integer. In the
+marked family near this quotient the scheme of isometries on
+$2^{N+a}$-torsion is finite \'etale. Indeed, after trivializing
+the two finite \'etale torsion groups and the roots of unity,
+the pairing and group equations select a subset of a constant
+finite set. Requiring a particular action on the finite labels
+selects a further open and closed subset. The isometry from $q$
+specifies a rational point in this subset over the quotient.
+On the local charts in Theorems~\ref{thm:rm-even-geometric-donor}
+and~\ref{thm:odd-geometric-donor}, openness of the map on local
+points \cite[Example~2.8 and Proposition~2.9(a)]{CesnaviciusRM15}
+therefore gives a neighbourhood carrying the required comparison
+at each local point.
+
+If both local actions are trivial at the prescribed torsion level,
+one may instead compare any two lattices of the given type.
+For $a=0$ a symplectic binary marking lifts by the first part
+of the proof starting at $j=1$. For $a=1$ the radical and the
+quotient have the two binary label sets of
+Section~\ref{subsec:rm-even-geometric-donor}. Each permutation
+of the three nonzero elements of a binary plane is linear:
+the third is the sum of either two distinct elements.
+Both invertible matrices have determinant one modulo two.
+Lift each to an integral matrix and divide its first column by
+its odd determinant. The block diagonal matrix of these two
+lifts, with the quotient first and the radical second, is an
+isometry inducing the prescribed labels. Triviality of the
+actions makes its reduction equivariant. Thus in this situation
+the isometry is available even for two distinct local moduli points.

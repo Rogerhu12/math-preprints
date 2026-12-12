@@ -1,0 +1,171 @@
+\subsection{Global trace matrices and symplectic frames for real multiplication}
+\label{subsec:rm-global-gram-frames}
+
+Let $A/\mathbf Q$ have geometric endomorphism algebra a real quadratic
+field $E$. Suppose the action on $E$ is nontrivial, and let
+$K$ be the fixed field of its kernel. Thus $K$ is the minimal
+field of definition of the geometric endomorphisms and is
+quadratic. Choose a number field $F$ linearly disjoint
+from $K$ over $\mathbf Q$. This holds for totally real $F$ if $K$ is
+imaginary. For real $K$ it can, for example, be retained in a field
+construction by prescribing a rational prime inert in $K$ to have a
+degree-one place in $F$. Write $G=G_F$ and $H=G_{FK}$. Enlarge the
+coefficient field $k$ of characteristic zero so that $E$ splits. Write
+$r_A$ for the four-dimensional representation on first cohomology,
+equipped with its polarization and with the multiplier fixed.
+
+\begin{proposition}\label{prop:rm-global-gram-words}
+There are sixteen elements $g_1,\ldots,g_{16}$ of $G$ for which
+\[
+ {\mathcal D}(r_A;g)=
+ \det\bigl(\operatorname{tr}(r_A(g_i)r_A(g_j))\bigr)_{1\leq i,j\leq16}
+ \ne0 .
+\]
+They can be chosen to work simultaneously for a finite collection of
+four-dimensional symplectic similitude representations $r_j$ on $G$,
+provided that on $\ker(r_A)\cap H$ the image of each $r_j$ has
+Zariski closure containing $\operatorname{Sp}_4$. All sixteen
+elements can be approximated by independently based Frobenius
+elements at distinct good primes, with any finite set of primes
+excluded. In this last assertion take continuous $p$-adic
+representations, each with coefficients in a finite extension of
+$\mathbf Q_p$ for the corresponding prime $p$. The primes must be unramified for
+all the representations. If all sixteen are required to lie in $H$, the determinant
+for $A$ vanishes for every such choice.
+\end{proposition}
+
+Over the endomorphism field the two planes span the
+block-diagonal algebra, and an element interchanging them
+supplies the missing off-diagonal directions. Words in the kernel
+of the original representation can then adjust the trace Gram
+determinants of the other systems independently of its chosen
+basis. Based Frobenius approximations preserve all the
+nonvanishing determinants.
+
+\begin{proof}
+On $H$ the two eigenspaces of $E$ have dimension two.
+Apply \cite[\S5, S\"atze~3 and~4]{Faltings83} to the abelian
+surface $A_{FK}$ over the number field $FK$. Its rational Tate
+module is semisimple and its commutant is the scalar extension
+of $\operatorname{End}^0_{FK}(A)=E$. Passing to first cohomology
+dualizes the module and takes the opposite algebra. The field
+$E$ is commutative, so after extension to the splitting field $k$
+the commutant on $H$ is $E\otimes k=k\oplus k$.
+The same assertion holds after any finite extension of $FK$, since all
+geometric endomorphisms already occur over $FK$. Scalar extension of
+the semisimple image algebra in characteristic zero preserves
+semisimplicity. The two summands are therefore absolutely irreducible,
+and are inequivalent over an algebraic closure. The double centralizer
+theorem identifies the linear span of the image on $H$ with
+$M_2(k)\oplus M_2(k)$ in block-diagonal position. Here the linear span
+is already an algebra because products of group elements are group
+elements. Choose eight $h_i\in H$ giving a basis of this span. For
+$t\in G\setminus H$, the matrix $r_A(t)$ exchanges the two summands.
+Thus the matrices of the $h_i t$ give a basis of the complementary
+off-diagonal space. The sixteen matrices span $M_4(k)$, on which
+$(X,Y)\mapsto\operatorname{tr}(XY)$ is nondegenerate, as is seen on
+matrix units. This gives the first assertion and proves the
+vanishing claimed for elements restricted to $H$.
+
+Set $J=\ker(r_A)\cap H$. For this algebraic step the coefficient
+fields can all be embedded in one algebraically closed field.
+Indeed their finite tensor product over $\mathbf Q$ is nonzero
+by the vector space basis formula. Pass to a maximal ideal
+quotient and then to an algebraic closure. Each field maps
+injectively. Extension of scalars preserves each individual
+Zariski closure: expand the finitely many coefficients of a
+vanishing polynomial in a basis over the original field.
+Each coefficient polynomial in this expansion vanishes on
+the original set. No continuity of the embeddings is needed.
+
+Take the joint Zariski closure of the tuples $(r_j(x))_j$,
+$x\in J$. Each projection is the corresponding individual
+closure. Indeed the projections are morphisms between affine
+algebraic groups of finite type over a field, hence quasi-compact
+and of finite presentation. By
+\href{https://stacks.math.columbia.edu/tag/054K}{Stacks Project,
+Theorem~29.23.3} each image is constructible. It is dense in
+the corresponding closure and so contains a dense open set:
+on each irreducible component a locally closed piece containing
+the generic point contains an open neighbourhood there, and one
+may discard pairwise component intersections.
+Every translate meets this open set, so every element is a
+quotient of two elements of the image. The same argument for
+the identity component gives a closed image of finite index,
+necessarily the full identity component of the projection.
+In particular each projected identity component contains
+$\operatorname{Sp}_4$. On
+the sixteenth Cartesian power of this connected group, perturb the
+sixteen previously chosen elements independently on the right.
+For each $j$ the nonvanishing of the trace determinant is a
+nonempty open condition. Indeed a translate of $\operatorname{Sp}_4$
+spans $M_4$ in the natural representation: the span of the group is
+an algebra and the natural representation is irreducible, so the
+density theorem gives $M_4$. A matrix can therefore be selected
+successively from each specified translate outside the span of its
+predecessors. The intersection of the finitely many nonempty opens
+is nonempty because the connected group is geometrically
+irreducible. Tuples realized by $J$ are dense there, and these
+perturbations leave all the original $r_A(g_i)$ fixed. This argument
+requires no independence between the different $r_j$.
+
+Return to the original coefficient fields. Nonvanishing is
+unchanged by the field embeddings. These inequalities are open
+in the profinite topology for
+continuous $p$-adic representations. Choose an open normal subgroup
+small enough that independent multiplication by its elements retains
+the inequalities. Each $r_j$ is absolutely irreducible: an
+invariant proper nonzero subspace would remain invariant under
+the Zariski closure of the image of $J$, hence under the
+symplectic group in its natural representation. That group acts
+transitively on nonzero vectors by completion to symplectic
+bases. In particular $r_j$ is semisimple. The base $F$ is a
+number field and the coefficient extensions are finite, so
+\href{https://arxiv.org/abs/math/0011272}{Khare--Rajan,
+\emph{The density of ramified primes in semisimple $p$-adic
+Galois representations}, Theorem~1} applies to each $r_j$.
+The union of their ramification sets has density zero. For $A$
+exclude also the finitely many bad primes and the primes over
+two. Each required conjugacy class in the finite Galois quotient
+has positive density by \cite[Chapter~VII, Theorem~13.4]{Neukirch}.
+Removing the preceding union and any finite list still leaves
+infinitely many primes in each class. Choose them successively
+to be distinct. Choice of a prime above each one gives the specified
+representative in the quotient. This choice of bases for Frobenius
+is material for the traces of products.
+\end{proof}
+
+\begin{lemma}\label{lem:rm-global-symplectic-frames}
+At the original representation the centralizer in the fixed-multiplier
+change-of-frame group $\operatorname{Sp}_4$ is finite on both $H$
+and $G$. If the multiplier is fixed and the complex conjugations at
+real places have eigenvalues $1,1,-1,-1$ and multiplier $-1$, their
+conjugacy classes under $\operatorname{Sp}_4$ have dimension six.
+\end{lemma}
+\begin{proof}
+The Rosati involution is the identity on $E$, so the two eigenspaces
+are orthogonal and their restrictions of the pairing are
+nondegenerate. On $H$ the two scalar actions in the commutant lie in
+$\operatorname{Sp}_4$ exactly when both squares equal one. On $G$ an
+exchanging element also forces the two scalars to agree. At a real
+place the two eigenspaces of the involution are complementary
+Lagrangians, since its multiplier is $-1$. Its symplectic centralizer
+acts by an arbitrary $\operatorname{GL}_2$ on the first and by the
+inverse transpose on the second. The orbit dimension is $10-4=6$.
+\end{proof}
+
+For clarity, suppose the local spaces in an application have
+fixed-multiplier framed dimensions $10+4[F_v:\mathbf Q_2]$ at every
+dyadic place, ten at each of the other marked finite places, and the
+preceding real conjugacy condition at all $d=[F:\mathbf Q]$ real
+places. Let $s$ count all the marked places, including the real ones.
+The sum of the displayed dimensions is $10s$ since
+$\sum_{v\mid2}[F_v:\mathbf Q_2]=d$. Adjoining $2q$ unrestricted
+smooth variables and one independent interpolation parameter gives
+dimension $10s+2q+1$ for this local product with parameters. These
+are dimensions of the specified spaces. Identifying them with a
+global deformation component requires its actual comparison map.
+In particular, auxiliary Frobenius elements required to split $FK/F$
+for a separate level construction cannot serve as the entire trace
+basis in Proposition~\ref{prop:rm-global-gram-words}. Finiteness of the
+symplectic stabilizer on $H$ does not alter that trace calculation.

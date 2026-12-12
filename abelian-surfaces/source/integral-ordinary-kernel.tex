@@ -1,0 +1,241 @@
+\section{The ordinary Newton quotient at a split auxiliary prime}
+\label{sec:integral-ordinary-kernel}
+
+Let $F$ be totally real of degree $e$, let $p$ be an odd rational
+prime split completely in $F$ at which the Hilbert--Siegel PEL datum
+has good reduction, and put $d=3e$.  Use the PEL group with a common
+similitude, so that its local group is
+\[
+ G=\{(g_1,\ldots,g_e)\in\mathrm{GSp}_4(\mathbf Q_p)^e:
+                    \nu(g_1)=\cdots=\nu(g_e)\}.
+\]
+Fix the hyperspecial subgroup $K$ and a normal open pro-$p$ subgroup
+$K_0\subset K$.  Let $K^p$ range over neat prime-to-$p$ levels.
+Let $\mathcal O$ be the integer ring of a finite extension of
+$\mathbf Q_2$ containing a
+choice of $\sqrt p$, with uniformizer $\varpi$, residue field $k$,
+and $\Lambda_m=\mathcal O/\varpi^m$.  The following computation concerns the action of
+prime-to-$p$ correspondences on the ordinary graded piece of usual
+geometric cohomology.  The Weil action is omitted throughout.
+
+Two results of Daniels, van Hoften, Kim and Zhang provide the global input.  For a
+Hodge-type datum their Theorem~8.26 gives the Newton filtration
+with a Noetherian $\mathbf Z_2$-algebra in which $2$ is nilpotent.
+Their Lemma~8.22 identifies the coefficient on the Newton stratum
+with the usual cohomology of the perfect Igusa variety.  Take $b$ to
+be the $\mu$-ordinary class, the largest class in $B(G,\mu^{-1})$
+in their notation.  Write $M=J_b(\mathbf Q_p)$, identified with
+the Newton Levi, and let $P$ be the parabolic with Levi $M$ containing
+the opposite Borel in their convention.  At this class
+$d_b=\langle2\rho,\nu_b\rangle=d$.  Write
+$\mathcal H_m(M)=C_c^\infty(M,\Lambda_m)$, with Haar measure giving
+one fixed pro-$p$ subgroup volume one, and put
+\[
+ I_m=R\Gamma(\operatorname{Ig}^{b}_{K^p},\Lambda_m),\qquad
+ C_m=\bigl(R\Gamma_c(\mathcal M_{G,b,\mu,\infty},\delta_b)
+                  [2d_b]\bigr)^{K_0}.
+\]
+Here $C_m$ is a smooth \emph{left} $M$-complex.  The coefficient
+$\delta_b$ is the modulus character in Theorem~8.26 with its values
+in $\Lambda_m^\times$.  The positive shift and this character both
+belong to the local factor.  For $I_m^{\rm op}$ the left $M$-action
+is turned into a right action by inversion.  The ordinary piece at
+$K_0$ is
+\begin{equation}
+ I_m^{\rm op}\mathbin{\otimes}^{\rm L}_{\mathcal H_m(M)} C_m .
+ \label{eq:ordinary-actual-kernel}
+\end{equation}
+Indeed $K_0$ acts only on the local factor, and averaging over $K_0$
+is an exact idempotent on smooth representations.  On each vector
+the average uses just a finite $p$-power index.  This permits taking
+invariants either before or after the tensor product.
+\href{https://arxiv.org/pdf/2408.01348}{Daniels--van Hoften--Kim--Zhang,
+\S8.1, Lemma~8.22, Theorem~8.26, Proposition~10.6.}
+
+\begin{proposition}\label{prop:ordinary-integral-projective-kernel}
+Choose $g_i$ representing $P\backslash G/K_0$ and let $U_i$ be the
+image of $P\cap g_iK_0g_i^{-1}$ in $M$.  For every $m\ge1$ there
+is an isomorphism of smooth left $M$-complexes
+\begin{equation}
+ C_m\simeq
+   \bigoplus_i \mathrm{c\mbox{-}Ind}_{U_i}^{M}(\Lambda_m)[0].
+ \label{eq:ordinary-integral-kernel}
+\end{equation}
+In particular, as a complex with its prime-to-$p$ Hecke action,
+\eqref{eq:ordinary-actual-kernel} is isomorphic to
+$\bigoplus_i I_m^{U_i}$. The finite list of subgroups is independent
+of $m$ and $K^p$.
+\end{proposition}
+
+For the ordinary Newton point the central Levi modification is
+unique up to trivialization, so its local cohomology is the
+regular Levi bimodule. Accounting for the cohomological shift in
+parabolic induction identifies the full ordinary kernel. Iwasawa
+decomposition then expresses compact invariants as a finite sum
+of Levi invariants over the original coefficient ring.
+
+\begin{proof}
+Apply Hamann--Imai, Proposition~4.12, with coefficients
+$\Lambda_m$, $b'=1$, and with the parabolic $P$ and ordinary
+Newton Levi above. Their coefficient convention is a torsion ring
+of order prime to $p$. In particular it includes $\Lambda_m$ for
+each $m$. The split group is quasi-split, $b'$ is basic, and the
+ordinary triple is Hodge--Newton reducible for $M$: the
+representative of the Hodge cocharacter in $M$ is central and has
+the Newton point of $b$. The parabolic in their formula is opposite
+to the Newton parabolic, with the Levi identified via $J_b$.
+The minuscule Schubert variety has just its open orbit in its
+connected component, so the exact-meromorphy locus of their
+proposition is the full local modification space for the specified bound.
+
+Write $S_G,S_M$ for the geometric compactly supported complexes of
+the two towers with the Satake normalization in that proposition.
+If $d_\mu=\langle2\rho_G,\mu\rangle$ for the dominant representative
+in their convention, and $d_{\mu_M}$ is its Levi counterpart, the
+identity there is
+\[
+ S_G\simeq \operatorname{Ind}_P^G(S_M)
+         \otimes\delta_{P,\theta}\otimes
+         \|\cdot\|^{-d_{P,\theta}/2}[d_{P,\theta}],
+ \qquad d_{P,\theta}=d_{\mu_M}-d_\mu .
+\]
+Here induction is unnormalized and $\theta$ is the Levi reduction
+of $b$. The identity respects the commuting $J_b$-action. On the
+exact-meromorphy locus the Satake normalization of the $G$-complex
+is the constant-coefficient complex shifted by $[d_\mu]$ and
+tensored with $\|\cdot\|^{d_\mu/2}$ in the authors' convention.
+The corresponding exponents for $M$ are $d_{\mu_M}=0$ since the
+Levi cocharacter is central. Thus $d_\mu=d$, $d_{P,\theta}=-d$;
+the Weil norms cancel and after removing the Satake normalization the
+shift in the formula for the constant-coefficient $G$-complex is
+$[-2d]$. The source-side character $\delta_{P,\theta}$ equals
+$\delta_b^{-1}$: the parabolic is the opposite one in the ordinary
+identification, with the same Levi and the root spaces of its
+unipotent radical opposite the positive Newton root spaces. This is
+also the character identity in the proof of DHKZ, Proposition~10.6.
+Consequently the twist $\delta_b$ and shift $[2d_b]$ in
+\eqref{eq:ordinary-actual-kernel} cancel these two factors over
+every $\Lambda_m$.
+\href{https://arxiv.org/html/2401.06342v4}{Hamann--Imai,
+\emph{Dualizing complexes on the moduli of parabolic bundles},
+notation and Proposition~4.12 with its proof.}
+
+For the central Levi modification the underlying modification of
+the trivial $M$-bundle is unique before a trivialization is chosen.
+Its trivializations form $\underline M$ with its commuting translation
+actions over the geometric untilt. The compactly supported
+cohomology is the regular bimodule $\mathcal H_m(M)$ in degree zero:
+compactly supported locally constant functions are the union of
+those at finite partitions of compact open subsets.
+Thus the local complex before taking $K_0$-invariants is ordinary
+unnormalized parabolic induction of the regular bimodule, retaining
+its second $M$-action.
+
+Iwasawa decomposition gives $G=PK$, so $P\backslash G/K_0$
+is finite. Evaluating sections at the representatives $g_i$ yields
+the invariants of the left regular representation by $U_i$.
+Each $U_i$ is compact open pro-$p$: intersection with $P$ gives
+an open subgroup of $P$ inside a pro-$p$ group, and the Levi
+projection is open. Thus the remaining right regular module is
+\[
+            \bigoplus_i C_c^\infty(U_i\backslash M,\Lambda_m).
+\]
+Inverting the function argument gives
+$\bigoplus_i C_c^\infty(M/U_i,\Lambda_m)$ with left translation.
+This is the left module $C_m$ of
+\eqref{eq:ordinary-actual-kernel}: under the anti-involution
+$h^\iota(g)=h(g^{-1})$, right multiplication by $h$ on the
+regular input is left multiplication by $h^\iota$ on the kernel.
+The coefficient identifications are compatible with reduction in
+$m$. Each summand represents the exact functor of $U_i$-invariants
+since $U_i$ is pro-$p$. Derived tensor by it takes the
+$U_i$-coinvariants of the opposite module, which averaging
+identifies with $I_m^{U_i}$. The operators away from $p$ act on
+$I_m$ alone.
+\end{proof}
+
+There is also a purely algebraic way to pass from a residue-field
+identification to each torsion level. Its hypotheses are recorded
+since they explain why such a passage does not increase an
+annihilator exponent. Suppose the local complexes $C_j$ satisfy
+$C_m\otimes^L_{\Lambda_m}\Lambda_j\simeq C_j$ for $j\le m$,
+and $C_1\simeq P_1[0]$ for
+$P_j=\bigoplus_i\mathrm{c\mbox{-}Ind}_{U_i}^M\Lambda_j$.
+These coefficient identities for compact supports on diamonds
+follow from the projection formula, first on compact-support pieces,
+then under their filtered colimit and the averaging idempotent.
+The formula allows arbitrary coefficient complexes, including
+$\Lambda_j$ of infinite Tor dimension.
+\href{https://www.math.uni-bonn.de/people/scholze/EtCohDiamonds.pdf}
+{Scholze, \emph{\'Etale cohomology of diamonds}, Proposition~22.23.}
+Every $P_j$ is projective in the smooth category and free over
+$\Lambda_j$. Tensor with $C_m$ the coefficient sequences
+$0\to k\to\Lambda_{j+1}\to\Lambda_j\to0$. Induction gives
+concentration in degree zero and surjectivity
+$H^0(C_m)\to H^0(C_1)$. The map $P_m\to P_1\simeq H^0(C_1)$
+lifts by projectivity to $P_m\to H^0(C_m)$. Its derived cone
+reduces to zero modulo $\varpi$, since $P_m$ is free over
+$\Lambda_m$. The filtration of $\Lambda_m$ by copies of $k$ shows
+the cone is zero. Consequently each $C_m$ itself is isomorphic
+to $P_m[0]$. After tensoring with $I_m^{\rm op}$ the same
+prime-to-$p$ operators still act on the Igusa factor, even for an
+isomorphism chosen separately at each $m$.
+
+The passage to a finite ordinary Igusa marking is as follows. For the integral ordinary framing object, DHKZ,
+Section~4.3.2 and Corollary~4.6, identify the perfect Igusa variety
+over the associated central leaf as a pro-\'etale torsor under
+$\Gamma_b=J_b(\mathbf Q_p)\cap\mathcal G(\breve{\mathbf Z}_p)$,
+where $\mathcal G$ is the hyperspecial model.  In the standard
+split ordinary representative $b=\mu^{-1}(p)$, isocrystal
+automorphisms preserving the lattice preserve its \'etale and
+multiplicative summands, and the polarization identifies their
+frames as dual up to the common similitude. Thus $\Gamma_b=M\cap K$.
+At every geometric point of the split ordinary PEL locus the
+$p$-divisible group is the direct product of its multiplicative and
+\'etale factors; the $e$ orthogonal PEL idempotents separate pairs
+of rank two, and the pairing identifies each dual pair. This gives
+the indicated central leaf on each permitted component label.
+For $g_i\in K$ as above, reduction to the Levi sends $P\cap K$
+into $M\cap K$, and hence $U_i\subset\Gamma_b$.
+Choosing a sufficiently deep normal principal congruence subgroup
+$U'$ of $\Gamma_b$ contained in all $U_i$ gives an actual finite
+ordinary Igusa marking: the quotient of the torsor by $U'$ is
+finite \'etale over the corresponding perfected central leaf.
+All deeper principal marking transitions have $p$-power degree.
+Their Cartan--Leray comparison in $2$-primary coefficients is
+exact on invariants. It gives $I_m^{U'}$ as the cohomology of the
+cover at that marking, using invariance of the \'etale site under
+perfection and continuity along the finite \'etale tower.
+Thereafter $I_m^{U_i}$ is its $U_i/U'$-invariant direct summand.
+The index of the original hyperspecial subgroup plays no part in
+this last operation.
+
+Consequently, if an integral good-place operator raised to a fixed
+power kills $H^j$ of these finitely marked ordinary Igusa covers
+for $j>d$, with the same exponent at the specified varying
+prime-to-$p$ levels, that exponent kills the same range in the
+ordinary Newton graded piece at all those levels.  The isomorphism of the actual local kernels is valid at each
+coefficient length and preserves this exponent.
+The geometry establishing this annihilator on the finite Igusa
+covers, the annihilator for the nonordinary graded pieces, and the
+passage back to the hyperspecial level are separate inputs to a
+middle-degree concentration theorem.
+
+For comparison, the compact-support product formula of
+Daniels--van Hoften--Kim--Zhang, \emph{Igusa stacks II},
+Theorem~5.4.2, uses the same local factor
+$R\Gamma_c(\mathcal M_{G,b,\mu,\infty},\delta_b)[2d_b]$.
+Its left tensor factor is the \emph{compactly supported}
+$R\Gamma_c(\operatorname{Ig}^{b,v}_{K^p,\mathbf C_p},W)^{\rm op}$
+for the coefficient sheaf $W$ considered there. The integral local
+calculation therefore applies with that left factor as well. For
+the full restriction of scalars its split local group is
+$\mathrm{GSp}_4(\mathbf Q_p)^e$, and the same proposition of
+Hamann--Imai applies with the product ordinary Levi and parabolic. The product formula computes its compact-support
+Newton graded piece with the prime-to-$p$ action. A comparison to
+usual cohomology in a nonproper global variety requires the map
+from compactly supported to usual cohomology on the relevant
+Hecke summand.
+\href{https://arxiv.org/pdf/2603.24921}{Daniels--van Hoften--Kim--Zhang,
+\emph{Igusa Stacks and the Cohomology of Shimura Varieties II},
+\S5.4, Theorem~5.4.2.}

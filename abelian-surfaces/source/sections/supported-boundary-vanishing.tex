@@ -1,0 +1,356 @@
+\section{Vanishing of the boundary on a finite spectral summand}
+\label{sab:section}
+
+The boundary here is the cone from the subcanonical to
+the canonical complex on the chosen support pair. All
+operators away from two are the original sum correspondences.
+
+\begin{theorem}\label{sab:boundary}
+Let $F$ and the joint residual permutation action satisfy
+the hypotheses of Theorem~\ref{ofc:concentration}, and use
+the marked common-similitude tower of
+Section~\ref{mct:section}. Fix any finite family of the
+supported analytic induction sources of
+Theorem~\ref{fi:injection}, with the Fredholm factors,
+compact characters and positive operators specified there.
+Let $\psi$ be an integral good spherical character whose
+residual spin parameters away from the excluded places
+are the prescribed ones up to common scalars at each
+place. It suffices to prescribe its restriction to the
+derived spherical operators by these parameters. On each
+of the indicated spectral boundary cohomology groups the
+simultaneous generalized $\psi$-space is zero in every
+degree. This applies to the good character of the surface
+in Corollary~\ref{ors:target}.
+\end{theorem}
+
+The cusp filtration reduces the supported cone to induced
+complexes on marked lower-dimensional faces. On their inducing
+cohomology the outer unipotent acts trivially and a power of the
+central translation minus one vanishes modulo two. A good Hecke
+operator whose constant term contains this difference therefore
+separates the boundary from the prescribed eigencharacter, even
+after arithmetic descent.
+
+\begin{proof}
+Work over $C=\mathbf C_2$ with its valuation ring for
+integral comparisons. The primary is taken over $C$.
+If it is nonzero in a finite spectral factor, its
+characters take values in a finite extension of the
+factor's field of definition. Indeed the commuting
+image in the endomorphisms of this finite-dimensional
+factor is a finite-dimensional commutative algebra,
+whose residue fields are finite over that field.
+The character of a nonzero generalized primary factors
+through one of these residue fields: any element
+acting by zero must have character value zero.
+Hence in arguing by contradiction the finite extension
+in Proposition~\ref{sob:exclusion} can always be used. The comparison
+will be on the cohomology of the source. The only operator
+that needs a lift to all the integral boundary diagrams
+is one finite linear combination of good correspondences.
+
+\smallskip
+\noindent\emph{Fixing the geometric data.}
+Use Theorem~\ref{fi:injection} for the original sources
+to obtain bounded coefficient evaluations at finitely
+many Banach stages, with their lattices and a small
+integrating subgroup at two. Keep the old Fredholm models
+and the full compact labels. Shrinking the integrating
+subgroup for the evaluations means pulling back the
+entire marked family, including every lift of an original
+label. The injection of that theorem is detected after
+passage to the same infinite level, so remains injective
+after this pullback. In particular one does not move a
+Fredholm projector to the smaller level.
+
+Take a common finite set of outer cusp representatives
+and levels for the resulting tests. By
+Lemma~\ref{smc:lattices} choose an open congruence at two
+which gives the identity on the structural lattices modulo
+two. Impose also membership of the conjugated central
+elements in the groups used for integral frame descent.
+For a representative $c_i$ this is the condition
+\[
+       c_{i,2}^{-1}\zeta_P(u)c_{i,2}\in K_{2,i},
+\]
+where $\zeta_P$ is the cocharacter in
+Lemma~\ref{sob:detector}. At every other bad finite
+place impose membership of the analogous conjugates
+in the given level. Require that the finite label sets
+are fixed pointwise. These are open conditions at one
+by continuity, so a single Galois-invariant narrow ray
+modulus imposes all of them. Enlarge the finite exclusion
+set to contain their supports and the primes in the
+chosen representatives.
+
+\smallskip
+\noindent\emph{The two actions on the inducing complex.}
+Choose $q$ and $\mathcal D_q$ by
+Lemma~\ref{sob:detector} for this modulus. At a place
+$v\mid q$ let $u=\pi_v$ be the resulting totally positive
+generator. In computing the central translation on the
+smooth inducing tower use \emph{all} the $q$-components of
+$\zeta_P(u)$. This element $z$ differs from $z_v$ by a
+central unit of $K_M$ since $u$ is a unit at the other
+places over $q$. Thus $[K_MzK_M]=[K_Mz_vK_M]$. It is
+$z$ that will be used in Lemma~\ref{sob:constant}. This
+retains the units even on the levels where they do not
+act trivially.
+
+In the marked diagram the finite adelic identity is
+\[
+ \zeta_P(u)_f c_i = c_i z\, k_i,\qquad
+ (k_i)_q=1,\qquad k_i\in K_i .
+\]
+Indeed the chosen representatives have $q$-component one
+and the other components of $k_i$ are the imposed
+conjugates. At intermediate $q$-levels right changes of
+frame at $q$ leave those other components unchanged.
+Within the marked parabolic, a Levi change commutes with
+$z$. A change by a unipotent can be moved across $z$ by
+conjugation in the same unipotent group. The unipotent
+action on the cohomology in question is checked next.
+These statements concern the inducing diagram. An arbitrary
+change of the outer $J$ label is retained by induction.
+
+On a finite face use the joint log and frame resolution
+of Proposition~\ref{ib:descent}. The first part of
+Proposition~\ref{smc:structural} verifies the translation
+hypothesis of Proposition~\ref{mbo:ambient}, since the
+group of Lemma~\ref{mbo:deck} has odd order, covers the
+identity of the lower base, translates the abelian torsor
+and centralizes the torus. For the center use the second
+part of Proposition~\ref{smc:structural} with
+Lemma~\ref{smc:lattices}. The multiplier is one and the
+map on the lower symplectic quotient is the identity.
+This includes the residual multiplier line when the
+quotient has genus zero. The calculation applies also
+in the inverse convention since the inverse lattice
+maps are again the identity modulo two. In each rank
+the comparison of the face complex with the full torus
+object precedes the incidence computation. It therefore
+allows the compactified faces to be permuted.
+
+Apply Theorem~\ref{plc:relative} to the proper marked
+maps. The relevant maps on constant coefficients, after
+tensor product with the lower structural quotient, are
+the structural maps on the actual coefficients modulo two.
+For an isomorphism of labels this is functoriality of the
+comparison. For the power isogenies at the auxiliary
+place the same assertion holds on the root-frame covering.
+There each finite Kummer leg splits after a covering
+base change and the trace is the sum over the lifts
+of a frame. The comparison on each lift is natural
+for pullback and hence commutes with the sum. The
+nonreduced inverse images are handled by
+Lemma~\ref{mbo:nilpotent}. A refinement of a face is
+compared by its restriction to the same torus object
+as in Proposition~\ref{tf:restriction}. In particular,
+the central element in this computation acts by one
+translation in the Levi. No unipotent index has been
+included in that translation.
+
+\smallskip
+\noindent\emph{The actual coefficient.}
+Here the finite labels are the cusp, frame, compact
+character and chart labels of the original evaluations.
+On the lower datum the rational isogeny is the identity
+on the pure quotient and on the polarization line. The
+chosen level congruences fix the retained finite labels;
+more explicitly a permutation action is trivial after
+restriction to its open kernel and a smooth finite
+character is trivial on the kernel of its conductor.
+The only other factor in the lower linearization is the
+integrated action on the lattice of analytic functions.
+On a trivializing lower frame this is the pullback by
+the identity of that frame and its period point, by
+Lemma~\ref{lfc:adapted} and Proposition~\ref{lfc:lower}.
+In fact $k_i$ at two belongs to the kernel of the map
+to the lower frame group. No locally algebraic torus
+twist from the later positive operator is inserted into
+this integrated action. This verifies the finite return
+condition of Proposition~\ref{lfc:central}.
+Formula~\eqref{lfc:operator} and the compact descent
+homotopy there consequently apply to the whole diagram.
+The odd deck groups also act over the identity of the
+marked lower coefficient, since their frame changes at
+two are trivial and the quotient by the outer unipotent
+retains the entire lower marking.
+
+Write $R$ for the relative complex on a marked face with
+structural coefficients modulo two. By
+Proposition~\ref{lfc:projection} the actual complex on
+the lower site is almost identified with
+\[
+              R\otimes^L_{B_Y}\mathcal N_0 .
+\]
+The odd averaging complement therefore vanishes on this
+complex, by Corollary~\ref{lfc:relation}. To see the
+central relation on an entire row, make this calculation
+\emph{before} forming the product over marked cones.
+Filter the constant-coefficient torus and abelian direct
+images as in Proposition~\ref{smc:structural}. Apply the
+relative comparison and tensor each marked diagram with
+the lower coefficient. In each of the at most
+$(r+1)(2g+1)$ graded terms the same lower value, including
+its arithmetic action, is used at every cone in the row.
+The map on that value is the identity by the two lattice
+congruences and the preceding lower-frame calculation.
+Only the change of cone remains. Compute the incidence
+object by mapping the finite-support chains of the pair
+of Lemma~\ref{smc:fan} into this common value. The chain
+comparison used there is an equivariant quasi-isomorphism
+before applying derived Hom. In rank two the action fixes
+each rational radical line, and in rank one it fixes the
+single augmentation. Thus the scalar return acts as the
+identity on this graded incidence object with its
+arithmetic action. This calculation does not commute
+tensoring an infinite free sum with a product.
+
+Derived arithmetic descent retains each of these
+identities. Successive application of the triangles of
+the filtration gives
+\[
+                (z-1)^{(r+1)(2g+1)}=0
+\]
+on its total relative row in the almost category. Indeed
+if a commuting endomorphism is zero on a quotient then
+its action on the middle object factors through the
+preceding subobject. Composing with a power killing the
+subobject kills the middle object. The exponent is
+independent of the auxiliary principal level, and the
+filtration and its graded identifications are natural
+for the changes of level. Every section of the smooth inducing tower is represented
+at a finite level. The common power above kills that
+representative and hence its image in the tower. This proves the
+central condition there with no semisimplicity assumption.
+
+\smallskip
+\noindent\emph{Descent and the integral operator.}
+For clarity, carry out the preceding calculation on the
+original integral target of \eqref{fi:factor}. Filter its
+closed-intersection resolution by outer rank as in
+Proposition~\ref{mbo:induced}, retaining the incidences
+within a rank. The integral objects are derived
+two-complete by Lemma~\ref{ib:complete} and the descent
+of Proposition~\ref{ib:descent}. Restriction to a test,
+derived sections and homotopy fibers preserve this
+completeness: the defining vanishing of the derived Hom
+from the localization is preserved by limits, and on
+the sites in question completion and reduction are
+calculated by the given resolutions. Reduction is the
+cofiber of multiplication by two and hence commutes
+with these limits in the stable category.
+
+The tests can be taken on the marked period opens,
+including their intersections and the two opens of each
+support pair, with the full inverse image in the
+level diagram. By Corollary~\ref{mbo:supports} these
+are inverse images of the lower period tests on each
+face. Thus relative direct image followed by the lower
+test just used computes the required restriction. If
+a cover is used to calculate this restriction, take
+the whole descent diagram of the inverse image; an
+individual open in a cover of the Shimura variety need
+not admit a Hecke endomorphism. Both good legs preserve
+the period coordinate. They act on these integral tests
+by pullback and the splitting-cover sum of
+Theorem~\ref{fi:injection}.
+
+Here is also the comparison when the two legs require
+different fans. Use the direct pullback to a common
+subdivision of the labelled closed-intersection
+resolutions. For a subdivided cone the
+map back on cochains is evaluation on the subdivided
+oriented fundamental chain as in
+Proposition~\ref{mbo:induced}.
+With the lower coefficient included, the equivalences
+with the same relative torus object above identify
+each restriction in this calculation, modulo two.
+On a single old cone relative to its boundary,
+evaluation after pullback is the identity on the
+orientation line tensored with that value. Indeed the
+subdivided fundamental chain maps to the fundamental
+class of the original cone with degree one. The two
+relative chain complexes have homology only in that
+orientation degree, so this identifies the inverse of
+pullback. The finite filtration by
+old cones after arithmetic quotient gives an almost
+equivalence on the reductions, compatible with the
+rank filtration. Its cone is derived complete and
+has almost zero reduction. The triangle for
+multiplication by two then gives almost zero reduction
+modulo every power of two by induction, and the
+derived limit gives an almost zero cone. One can thus
+make the comparisons of the two legs on the original
+complete diagram in the almost category. Composition
+is respected by subdivision of oriented chains and
+composition of pullbacks. The sum belongs only to the
+finite covering leg. In particular this comparison
+requires no choice of an integral lift of a rational
+spectral idempotent.
+
+Apply Proposition~\ref{mbo:induced} to the reduction on
+each test. Its finite-frame nerve still computes descent
+with the new coefficient, since that coefficient is
+pulled back on the two legs and the local insertion
+of a frame contracts its augmented nerve. At the
+principal levels the odd averaging complements vanish
+by the calculation above. Thus $N_q\cap K_q$ acts
+trivially on the inducing cohomology. Conjugation by
+a contracting central cocharacter of the Levi
+exhausts $N_q$ by the expanding conjugates of this
+compact subgroup, so the whole $N_q$ acts trivially
+there. Descent through the last finite quotient is
+derived even if the quotient has even order. It gives
+at the original level the complex
+\[
+       R\Gamma\bigl(K_q,\operatorname{Ind}_{P_q}^{J} C_P\bigr)
+\]
+on the reduced test, with its sum operators, for each
+outer summand. The bounds below are uniform in the
+choice of principal level: sheaf coefficients in
+degree zero, nonnegative degrees in the two descent
+nerves, finite incidence length, and a fiber for a
+support pair. These bounds persist for the reductions
+modulo higher powers of two by the coefficient triangles.
+For each fixed total degree only finitely many degrees
+of the bounded below inducing complex enter the
+spectral sequence of compact descent. The preceding
+central bound on each outer summand therefore supplies
+the degreewise almost version of Lemma~\ref{sob:constant}.
+
+\smallskip
+\noindent\emph{Exclusion.}
+The constant term of $\mathcal D_q$ is divisible by
+$[K_M zK_M]-1$ on the reduction by
+Lemma~\ref{sob:detector}. In particular
+$\mathcal D_q-\psi(\mathcal D_q)$ acts invertibly after
+inverting two on each of the integral tests above, by
+the cone argument of Proposition~\ref{sob:exclusion}.
+This is an equivalence of diagrams, since the original
+maps commute with restriction on the period tests and
+with all incidences. Apply the remaining rational
+operations in $\Phi$, which are restrictions, derived
+sections, fibers and the indicated limits or colimits.
+Each preserves equivalences. The finite filtration by
+rank gives the equivalence on the entire target of
+Theorem~\ref{fi:injection}. The theorem injects every
+source under consideration equivariantly on cohomology.
+A generalized $\psi$-vector is killed by a power of
+$\mathcal D_q-\psi(\mathcal D_q)$, hence is zero.
+This also proves descent of the assertion to the
+original coefficient field.
+
+For Corollary~\ref{ors:target} the character comes from
+the good polynomials of $\rho_{D,2}\epsilon^{-2}$ in
+the indicated integral generators. At the auxiliary
+places the cyclotomic factors and the similitude are
+units. The common lattice of the geometric representation
+is stable, and reduction has the prescribed joint action
+by Proposition~\ref{gd:geometric-seed}. Thus the same
+detector applies. More generally only its value on
+$\mathcal D_q$ is used, so agreement of the residual
+parameters on the derived operators suffices.
+\end{proof}

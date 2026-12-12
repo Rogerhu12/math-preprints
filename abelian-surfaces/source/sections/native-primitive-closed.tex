@@ -1,0 +1,124 @@
+\subsection{Extraction of the all-quotient coefficient}
+\label{sec:asm-primitive-closed}
+
+Retain $A,R,J,e_*,B_R$ from the preceding subsection. Write
+$P_R$ for a finite $B_R$-module projective over $R$. For
+each label take the low plane $U_\tau$ in its paired basis
+$f_{\tau,1},f_{\tau,2}$ and put
+\[
+ \mathsf A_\tau=\Theta_{\tau,l}+3I
+       =\begin{pmatrix}\epsilon_\tau&0\\-b_\tau&0\end{pmatrix},
+ \qquad \pi_\tau:U_\tau\to U_\tau/B_R f_{\tau,2}.
+\]
+Use the following modules and morphism, with tensors over
+$B_R$:
+\[
+ M_R=\left(\bigotimes_\tau U_\tau\right)\otimes P_R,\qquad
+ Q_R=\left(\bigotimes_\tau\operatorname{im}\pi_\tau\right)
+                 \otimes P_R,\qquad
+ \pi_R=\left(\bigotimes_\tau\pi_\tau\right)\otimes1 .
+\]
+In particular a common multiplicity appears just once.
+A subscript zero denotes reduction by $J$.
+
+\begin{theorem}\label{thm:asm-primitive-closed}
+Suppose an $R$-module $C_R$ and $R$-linear maps
+$q_R:M_R\to C_R$, $s_R:C_R\to M_R$ satisfy
+\begin{equation}\label{eq:asm-reverse}
+ s_R q_R=\prod_{\tau\in\mathcal I}\mathsf A_\tau,\qquad
+       (\mathsf A_\tau-\epsilon_\tau)s_R=0
+                          \quad (\tau\in\mathcal I).
+\end{equation}
+There is a canonical $A$-linear map $t_0:C_0\to Q_0$
+satisfying $t_0q_0=\pi_0$. If $C_0$ is torsion-free over
+$A$ and $q_0\mathsf A_{\tau,0}=0$ for each label, then
+$q_0$ factors through a split injection $Q_0\to C_0$.
+The equality $t_0q_0=\pi_0$ survives arbitrary base change
+over $A$. No $B_R$-action on $C_R$ is required.
+\end{theorem}
+
+Reduction modulo each $\epsilon_\tau$ forces the projection of the
+reverse map into the corresponding coordinate ideal. Their
+intersection retains just the coefficient of the product of all the
+$\epsilon_\tau$, which defines $t_0$ on the special fibre. Under the
+extra hypotheses, passage to the fraction field and torsion-freeness
+show that $q_0$ kills the kernel of $\pi_0$, so $t_0$ splits the
+induced map.
+
+\begin{proof}
+The stable lines and their quotients split as underlying
+$B_R$-modules. Tensoring these decompositions with $P_R$
+exhibits $M_R$ as a sum of $2^d$ copies of $P_R$ and $Q_R$
+as one copy. Both are projective over $R$, and $\pi_R$
+is split surjective. For a fixed label reduce the second
+identity in \eqref{eq:asm-reverse} modulo $\epsilon_\tau$.
+In the indicated decomposition the operator sends the first
+coordinate of every pair to minus $b_\tau$ times that
+coordinate in the second place. By
+Lemma~\ref{lem:asm-scalar-cancellation} its kernel consists
+precisely of the second coordinates. Hence
+$\pi_Rs_R(C_R)\subseteq\epsilon_\tau Q_R$ at every label.
+
+For any finite projective $R$-module $Q$,
+\[
+ \bigcap_\tau\epsilon_\tau Q=e_*Q,\qquad
+         Q/JQ\xrightarrow{\ \sim\ }e_*Q,\quad
+                              \bar u\longmapsto e_*u .
+\]
+For a free module these identities follow from the
+square-free monomial basis over $A$: membership in every
+coordinate ideal leaves only the full monomial, which
+kills exactly the elements with zero constant coefficient.
+For a summand apply its idempotent to the free calculation.
+Thus $\pi_Rs_R$ has image in $e_*Q_R$, annihilated by $J$.
+Compose the induced map on $C_0$ with the inverse of the
+displayed isomorphism to obtain $t_0$. Since
+$\pi_R\mathsf A_\tau=\epsilon_\tau\pi_R$, the first identity
+of \eqref{eq:asm-reverse} gives
+$\pi_R s_R q_R=e_*\pi_R$. This proves the required equality,
+including after any change of the $A$-module coefficients.
+
+Assume the two additional hypotheses. In $M_0$ the kernel
+of $\pi_0$ is the sum of the submodules with the second
+coordinate at one specified label, allowing all other
+coordinates. For each such summand the image of
+$\mathsf A_{\tau,0}$ is $b_{\tau,0}$ times that summand,
+up to sign. After tensoring with $\operatorname{Frac}(A)$
+multiplication by that entry is invertible by
+Lemma~\ref{lem:asm-scalar-cancellation} and finite dimension.
+Thus $q_0$ kills each indicated submodule over the fraction
+field. Torsion-freeness of $C_0$ gives the same conclusion
+over $A$. The resulting factor $Q_0\to C_0$ has left inverse
+$t_0$ since $\pi_0$ is onto.
+\end{proof}
+
+\begin{corollary}\label{cor:asm-socle-closed}
+Under \eqref{eq:asm-reverse}, at the residue fiber of the
+punctured point suppose the
+multiplicity is nonzero and the specialization of $C_0$
+maps to the intended closed cohomology by an isomorphism.
+Then there is a vector killed by every $\mathsf A_{\tau,0}$
+whose closed image is nonzero. The vector may be taken in
+the simultaneous eigenspace for the specified finite local
+scalar image acting on the source.
+\end{corollary}
+\begin{proof}
+At this fiber the finite commutative algebra of the selected
+primary is local Artin, allowing the possibly larger quotient
+of the formal coefficient image before forming its faithful
+image anew. Indeed all idempotents of its residue fiber
+would lift by completeness, whereas a single whole primary
+was selected. Its maximal ideal $\mathfrak m$ is nilpotent.
+In the multiplicity choose a nonzero $p$ in the last nonzero
+power of $\mathfrak m$ times that module. It is killed by
+$\mathfrak m$. Each $b_\tau$ is in $\mathfrak m$, since
+the residual crystalline point has zero period operator.
+The vector $(\bigotimes_\tau f_{\tau,1})\otimes p$ is killed
+by every shifted operator at zero scalar variation and is an
+eigenvector for the scalar image. Its projection is nonzero
+in the all-quotient module by the direct sum decomposition.
+The specialized identity of Theorem~\ref{thm:asm-primitive-closed}
+implies that its closed image cannot vanish. This argument
+does not require the socle vector to survive reduction of the
+multiplicity by $\mathfrak m$.
+\end{proof}

@@ -1,0 +1,228 @@
+\section{Separating the first faces on the arithmetic ball}
+\label{sec:asmp-first-face-separation}
+
+Let $Y$ be a closed polydisc over a complete nonarchimedean
+field of characteristic zero, with algebra $R$ and centre $o$.
+The map from $Y$ to any auxiliary parameter space in this
+section may be constant. All modules and operators referring
+to $Y$ are taken \emph{after} the actual coefficient pullback.
+In particular the following construction does not pull a
+generic kernel basis through a possibly nonflat map.
+
+\begin{lemma}\label{lem:asmp-first-face-minors}
+Let $V,D_1,\ldots,D_k,Q$ be finite free $R$-modules. Use a
+commuting family of common operators on $V$ and the $D_i$,
+including the identity and all products, and $R$-linear maps
+$H:V\to V^{\oplus l}$ and $p:V\to Q$. Suppose a determining
+set of parameter points has the following property after
+algebraic residue extension. For each point there is a
+simultaneous character of the operators on $V$, absent on
+all the $D_i$, and a vector $v$ of that literal character
+with $Hv=0$ and $pv\ne0$.
+
+Then there is a vector $w\in V$ which is a finite sum
+$\sum_j t_j v_j$, with $t_j$ in the common algebra acting by
+zero on every $D_i$, such that $Hw=0$ and $pw\ne0$. In
+particular $w$ dies under every common-operator-equivariant
+map $V\to\bigoplus D_i$, also after reduction modulo every
+power of the ideal of $o$.
+\end{lemma}
+\begin{proof}
+The common algebra lies in a finite free endomorphism module.
+It has a finite generating list $a_1,\ldots,a_m$ as an
+$R$-module by Noetherianity. Form the matrix of
+\[
+       C:R^m\longrightarrow\bigoplus_i\operatorname{End}_R(D_i),
+         \qquad u\longmapsto
+               \left(\sum_j u_j a_j|_{D_i}\right)_i .
+\]
+Over the fraction field choose a basis of its kernel by
+elimination using a nonzero maximal minor, taking the empty
+minor to be one if the rank is zero. Clear denominators by
+that minor. This gives actual vectors $u_b$ over $R$, still
+a kernel basis at every geometric point where that minor
+is a unit in the residue field: all larger minors already
+vanish identically. Put $t_b=\sum_j (u_b)_j a_j$ and let
+$W:\bigoplus_b V\to V$ be the row of these operators.
+
+On a determining fibre outside the minor zero set the
+chosen character projector lies in the geometric span of
+the common algebra. Indeed the commutative image on the
+direct sum is finite-dimensional. For each of its finitely
+many other characters choose an element distinguishing it
+from the chosen character; subtract its value on the other
+character and scale to give one on the chosen character.
+The product of those elements raised to the dimension of
+the direct sum kills all other primary spaces by nilpotence,
+and acts as one on the chosen literal eigenvectors. If an
+idempotent is desired, apply a polynomial congruent to zero
+modulo $T^r$ and to one modulo $(T-1)^r$, where $r$ is that
+dimension. The two moduli are coprime. In particular a
+combination of the $a_j$ kills all the $D_i$ and fixes the
+given $v$. Its coefficient vector belongs to the span of the
+$u_b$, so $v$ belongs to the image of $W$ on that fibre.
+Consequently
+\[
+           \operatorname{rank}\begin{pmatrix}HW\\pW\end{pmatrix}
+                           >\operatorname{rank}(HW)
+\]
+there, by applying the two matrices to a preimage of $v$.
+
+Intersect also with the nonvanishing sets of two minors
+realizing the generic ranks on the two sides. Their product
+with the first minor is nonzero in the domain $R$, so
+determination supplies a point where all three are nonzero.
+The strict inequality holds over the fraction field. Solve
+$HWu=0$ there with $pWu\ne0$ and multiply by a common
+denominator. Then $w=Wu$ is the required integral vector.
+All killing identities are identities of matrices over $R$.
+For any intertwiner $\partial$, one has
+$\partial(t_b v_b)=t_b\partial(v_b)=0$ over $R$ and over
+every quotient. There is no requirement that $\partial$ be
+defined on the full parameter space before pullback.
+\end{proof}
+
+\begin{lemma}\label{lem:asmp-first-face-jet}
+Write $R_m=R/\mathfrak m_o^{m+1}$, and take a morphism
+$C^\bullet\to J^\bullet$ of complexes over the completed
+ring at $o$. Write $C_m,J_m$ for their derived tensors with
+$R_m$. Suppose $H^{-1}(J_0)=0$. If the map
+$H^0(C_m)\to H^0(J_m)$ has nonzero kernel at some $m$,
+then it has nonzero kernel at $m=0$.
+\end{lemma}
+\begin{proof}
+For $m\ge1$ put $I_m=\mathfrak m_o^m/\mathfrak m_o^{m+1}$.
+The triangle from $I_m\to R_m\to R_{m-1}$ has first term
+$J_0\otimes_{R_0} I_m$ after derived tensor with $J^\bullet$.
+Induction gives $H^{-1}(J_m)=0$ and injectivity of
+$H^0(J_0)\otimes I_m\to H^0(J_m)$. If the arrow on degree
+zero were injective at zero and at $m-1$, a kernel element
+at $m$ would reduce to zero at $m-1$, hence lift from
+$H^0(C_0)\otimes I_m$. Its image in
+$H^0(J_0)\otimes I_m$ would be zero by the just-proved
+injectivity, so the lift itself would be zero. Induction
+proves the contrapositive.
+\end{proof}
+
+\begin{theorem}\label{thm:asmp-first-face-arithmetic}
+Assume the following data on one arithmetic ball $Y$, using
+the same common symbols and the same normalization of
+characters throughout.
+\begin{enumerate}
+\item The unshifted module $V$, the single-shift modules $D_i$
+and the quotient $Q$ are finite free after pullback. The maps
+$p,H$ of Lemma~\ref{lem:asmp-first-face-minors} are the last
+quotient and the column of $\Theta_i-h_i$ respectively.
+On a determining set there is a supported unshifted character
+giving the actual four-dimensional system, with the same
+local restrictions, multipliers and ordered target numbers.
+The unshifted module before pullback satisfies the two
+hypotheses of Proposition~\ref{prop:asmp-mixed-recovery}
+and its fourth-root quotient has the domain, distinct generic
+root and saturated-kernel properties of
+Corollary~\ref{cor:asmp-mixed-socle}. The specialization at
+the parameter under each such character is the actual
+parameter fibre used on $Y$.
+
+\item At the selected points every dyadic restriction is
+semistable after the stated common twists, with two pairs
+of filtration numbers $a,a,a+1,a+1$, passing the separated
+squares and five-direction tests at all labels. The model
+Sen operators there are the actual semisimple labelled ones
+with the two distinct values. For full adjoint span either
+the four-dimensional model already has a hundred-word
+adjoint basis, or the finite trace and multiplier tests of
+Lemma~\ref{lem:asmp-six-logarithms} and
+Remark~\ref{rem:asmp-log-mixed-traces} hold near the given
+real-multiplication surface. The local representations are
+restrictions of that model. This hypothesis is about an
+actual model, not merely its semisimplified local Weil data.
+\item On the unshifted and each single-shift family the
+flag and relative module hypotheses of
+Proposition~\ref{prop:asmp-singleton-wedge} hold before the
+arithmetic pullback. Require that equality on the common
+symbols at one of the selected points gives equality of the
+four-dimensional local systems up to the fixed common twists,
+including their pairings up to scalar. It suffices to include
+the sixteen-word table and the mixed traces of
+Remark~\ref{rem:asmp-log-mixed-traces} for a dense set
+of local generators, with the same multipliers. On the
+unshifted family the last parameter has the upper filtration
+number and is semistable over the comparison field; the
+actual labelled Sen derivatives are normalized as in
+Proposition~\ref{prop:asmp-last-sen-lift}. On a single shift
+the last two parameters have product of filtration number
+$2a+1$ at the shifted embedding, semistable after at most
+a totally ramified extension. Labels are measured after
+the common twist. All common characters on the fibres lift
+to characters of the respective commuting ordered algebras.
+
+\item For every $m$ there is a finite-coefficient comparison
+on the horizontal kernel $\ker H_m$ with a source
+$H^0(C_m)$ as in Lemma~\ref{lem:asmp-first-face-jet},
+detecting nonzero values of $p_m$. Its first face to
+$H^0(J_m)$ kills the comparison image of any such vector
+annihilated by the single-shift arrows. These arrows are
+equivariant maps from $V\otimes R_m$ to the corresponding
+$D_i\otimes R_m$, or restrictions of those maps. Impose
+$H^{-1}(J_0)=0$. Here $J_m$ denotes the target complex
+of that lemma; the indexed modules $D_i$ of the first
+three assumptions are the individual shifts.
+\end{enumerate}
+Then the first face at the original centre has a nonzero
+kernel.
+\end{theorem}
+\begin{proof}
+Fix one of the selected points. The adjoint criterion follows
+in the second alternative from Proposition~\ref{prop:asmp-one-adjoint}
+and its semistable extension, since the high plane is
+transverse to both paired planes. The finite trace conditions
+there identify actual matrices in the required neighborhood.
+Projective infinitude follows from the two distinct local
+Sen numbers. On the unshifted primary, apply
+Proposition~\ref{prop:asmp-mixed-recovery} at the specified
+character. The unshifted hypothesis and
+Corollary~\ref{cor:asmp-singleton-monodromy} give a last
+row space of dimension one with filtered surjectivity at
+each label. Proposition~\ref{prop:asmp-last-sen-lift} supplies
+the split rows on the completed factor. Hence
+Corollary~\ref{cor:asmp-mixed-socle} gives a literal
+eigenvector killed by $H$ with nonzero $p$-image on that
+parameter fibre. If the coefficient field has been enlarged
+to make this calculation, kernels, matrix ranks and the
+condition of nonzero image descend to an algebraic residue
+extension whenever the matrices and character are defined
+over it: they are detected by minors.
+
+If the same character occurred on any single shift, lift
+it to the ordered algebra there. For a finite commutative
+image preserving a common eigenspace the lift can be
+obtained by successively taking an eigenspace of any
+nonscalar generator on it. The mixed traces identify the
+four-dimensional representations, since they identify
+the matrices of all specified elements in the same basis
+and the local restrictions are continuous. The second
+Herr morphism on that shift now contradicts
+Corollary~\ref{cor:asmp-singleton-monodromy}. This excludes
+the character simultaneously on every single shift without
+requiring an adjoint test on the shifted family itself.
+
+Apply Lemma~\ref{lem:asmp-first-face-minors} on the actual
+ball. The resulting $pw$ has a nonzero coefficient of least
+total degree in its expansion at $o$ in a free basis. At
+that degree $m$ its image in $Q\otimes R_m$ is nonzero.
+The vector $w_m$ is horizontal and every single-shift arrow
+kills it, since the annihilating operators act by zero on
+the entire targets before reduction. By the last hypothesis
+its comparison image is a nonzero kernel element in
+$H^0(C_m)$. Lemma~\ref{lem:asmp-first-face-jet} now gives
+the conclusion at $o$.
+\end{proof}
+
+The statement requires the comparison for all finite
+coefficients, including nonreduced coefficients. A map
+available only on field points would not suffice: the
+nonzero coefficient of $pw$ used in the proof need not be
+its constant coefficient. Also, the theorem proves no
+initial occurrence of the indicated character on a
+determining set.

@@ -1,0 +1,123 @@
+\begin{lemma}[Separation by arbitrarily deep regular algebraic captures]
+\label{lem:deep-regular-capture-separates}
+Let $p$ be odd, let $F_v/\mathbb Q_p$ be a finite list of finite
+extensions, and take a coefficient field $E$ containing their
+normal closures. Put
+\[
+ G=\prod_v\operatorname{Res}_{F_v/\mathbb Q_p}\mathrm{Sp}_4.
+\]
+Fix at each embedding the parity of the highest weight on the
+central element $-1$. After replacing a compact open subgroup of
+$G(\mathbb Q_p)$ by a sufficiently small compact open subgroup
+$K$, the matrix coefficients of algebraic $E$-representations
+of these parities, with all simple coroot pairings above any
+given bound, span a dense subspace of $C(K,E)$ in the supremum
+norm. In particular their continuous $K$-equivariant captures
+separate every element of a finite projective
+$\mathcal O_E[[K]]$-module and every continuous $K$-equivariant
+endomorphism of such a module.
+\end{lemma}
+
+Matrix coefficients of a faithful adjoint representation separate
+the points of the compact group. Multiplication by powers of a
+highest-weight coefficient approximates them by coefficients of
+arbitrarily deep regular weights with the prescribed parity.
+Integration against a bounded measure then detects every nonzero
+element of the completed group algebra.
+
+\begin{proof}
+Choose a faithful algebraic representation of $G_{\rm ad}$ over
+$E$, for example the product adjoint representation. Its
+restriction to $K$ is injective after shrinking $K$ to exclude
+the nonidentity elements of the finite center. Use a stable
+lattice to view its entries as coordinates in $\mathcal O_E$.
+These coordinates give a homeomorphism onto their image, by
+compactness and the Hausdorff property. Polynomials in them are
+dense in $C(K,E)$, as the following explicit approximation shows.
+Let $q$ be the residue cardinality and $\pi$ a uniformizer. The
+polynomial $D(x)=(x^q-x)/\pi$ maps $\mathcal O_E$ to itself.
+If $0\ne x-y\in\pi\mathcal O_E$, then
+\[
+       v_\pi(D(x)-D(y))=v_\pi(x-y)-1,
+\]
+since $(x^q-y^q)/(x-y)$ reduces to $q x^{q-1}=0$.
+The residues of $D^j(x)$ for $0\le j<m$ determine
+$x$ modulo $\pi^m$. For any fixed list of coordinate
+residues $a_j$ of these iterates, take integral lifts and multiply
+the factors $1-(D^j(x)-a_j)^{q-1}$ over the iterates and
+coordinates. The result is congruent to one on the indicated
+residue cell and zero on its complement. Its $p^n$-th powers
+converge uniformly to the characteristic function of the cell:
+powers of elements in $\pi\mathcal O_E$ tend uniformly to zero,
+and $p^n$-th powers on $1+\pi\mathcal O_E$ tend uniformly to
+one by the binomial theorem. Continuous functions on the compact
+set are uniform limits of functions constant on sufficiently
+fine such cells. Each coordinate polynomial is a sum of matrix
+coefficients of finite tensor powers of the adjoint
+representation, hence of algebraic representations with trivial
+action of each central element.
+
+Choose a strictly dominant highest weight $\lambda$ having the
+prescribed parity at every embedding. Choose a highest vector
+$v$ and linear form $l$ with $l(v)=1$. Shrink $K$ so that the
+matrix coefficient $s(x)=l(xv)$ is congruent to one modulo $\pi$
+on $K$. Then $s(x)^{p^n}$ tends uniformly to one and is a matrix
+coefficient of $V_{p^n\lambda}$: the vector $v^{\otimes p^n}$
+generates that highest-weight summand in characteristic zero.
+If $W$ has trivial central action, then for all sufficiently
+large $m$, the highest weights of the summands of
+$V_{m\lambda}\otimes W$ are $m\lambda+\eta$, with $\eta$ a
+weight of $W$. Indeed all these weights are then dominant, and
+multiplying the Weyl numerator for $m\lambda$ by the
+Weyl-invariant character of $W$ expresses the product as the
+sum of the Weyl numerators for $m\lambda+\eta$, taken with the
+weight multiplicities of $W$. All simple coroot pairings tend
+to infinity. For $m=p^n$ the prescribed parities are retained,
+as $p$ is odd. Multiplying a fixed coordinate polynomial by
+$s^{p^n}$ therefore approximates it uniformly by the claimed
+deep regular matrix coefficients.
+
+Identify $\mathcal O_E[[K]]$ with the bounded integral measures
+on $K$. A nonzero measure takes a nonzero value on a clopen
+coset, and integration is continuous in the supremum norm.
+The proved density gives a coefficient $l(gv)$ with nonzero
+integral. The continuous map $m\mapsto\int_K gv\,dm(g)$ is
+$K$-equivariant for left translation and detects that measure.
+For a direct summand of a finite free module, project onto
+one free coordinate after the summand embedding and apply this
+test. Applying it to a nonzero value of an endomorphism proves
+the second assertion. Restriction of a finite projective module
+from a larger compact group to the chosen open subgroup preserves
+finite projectivity, since each group ring is finite free over
+the group ring of its open subgroup.
+\end{proof}
+
+\begin{remark}
+At a fixed finite Taylor--Wiles set, consider the characteristic-zero
+coefficient DVR and the integral compact dual of the actual localized
+completed cohomology in its concentrated middle degree. Retain a
+specified effective central slice when present. Suppose this module
+is finite projective over the derived compact group algebra just
+used. This projectivity is a hypothesis about that very tower.
+Suppose its
+deep regular captures have been identified with actual
+finite-dimensional classical cohomology and good Hecke acts
+semisimply on each of them. The preceding lemma then proves the
+injectivity of the product of classical eigencharacters on
+the completed good Hecke algebra. Indeed an element killed
+by every character vanishes on each such capture by
+semisimplicity, and hence on the integral compact module
+by separation. The eigencharacters are continuous for the
+finite-quotient topology: after a stable lattice is chosen in
+a finite-dimensional capture, take an open normal $K_j$ acting
+trivially on its target lattice modulo $\pi^j$. All such equivariant
+maps then factor through
+$M/(\pi^j,I_{K_j})M$, a finite module because $M$ is finitely
+generated over $\mathcal O_E[[K]]$ and $K/K_j$ is finite.
+This tests the action of each Hecke operator modulo $\pi^j$.
+This supplies the capture hypothesis of
+Lemma~\ref{lem:captured-good-hecke-realization} on this projective
+integral module. For a different cochain complex, or for another
+Hecke algebra acting only on a torsion quotient, an identification
+with the integral operator action is an additional hypothesis.
+\end{remark}

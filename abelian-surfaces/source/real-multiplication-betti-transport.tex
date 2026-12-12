@@ -1,0 +1,232 @@
+\section{Transport through the common-similitude Shimura tower}
+\label{sec:odd-rm-effective-component-covers}
+
+Passing between full and common rational similitudes changes the
+arithmetic stabilizers of the connected components. Bounding the
+effective covering degrees permits pullback, transfer and their
+adjoints to be compared uniformly as dyadic and auxiliary levels
+vary.
+
+\begin{proposition}\label{prop:odd-rm-effective-component-covers}
+Let \(G=\operatorname{Res}_{F/\mathbf Q}\mathrm{GSp}_4\) and let \(G^*\)
+be the subgroup of common rational similitude. At a fixed neat tame
+level allow effective Taylor kernels at mutually different rational
+residue characteristics, as well as the cofinal principal dyadic tower of simultaneous rational
+levels \(1+2^m\) at every place above two. Also allow intersections
+with a fixed finite list of dyadic Hecke conjugates of these levels.
+For this statement an intersection of adjacent tower levels uses the
+larger simultaneous depth. Independent, unbounded differences in the
+depths at distinct dyadic places are excluded from the degree bound.
+Fix the number of Taylor slots. Suppose the ineffective scalar
+units act trivially on the chosen coefficient, and use standard
+spherical diagonal correspondences outside the indicated finite set.
+Every \(G\) finite-level connected component of the associated
+locally symmetric space has a finite cover by an actual \(G^*\)
+connected Shimura component. The cover degrees have a common bound
+independent of the Taylor slots, their depths and the principal
+dyadic depth. The restriction and transfer exhibit the \(G\) component
+diagram, including the good spherical Hecke words, marked Taylor spans and
+individual dyadic positive correspondences, as a diagram of summands and transported maps of these
+\(G^*\) component diagrams. A normalized individual uniformizer
+move is transported by its full geometric span; no assertion of a
+single such Hecke element of \(G^*(\mathbf Q_2)\) is involved.
+
+\end{proposition}
+
+On each positive component the multiplier maps its arithmetic
+stabilizer into the totally positive units. Passing to multiplier
+one gives a cover whose effective degree is controlled by squares
+of these units. Tracking adelic representatives through both legs
+of a correspondence gives compatible transfers throughout the
+tower.
+
+\begin{proof} Represent an archimedean connected
+component by the positive product of Siegel spaces and a finite
+adelic representative \(c\). Write \(\Gamma=G(\mathbf Q)^+\cap
+cKc^{-1}\) and \(\Gamma^1=\ker(\nu|_\Gamma)\).
+The positive identity component of the \(G^*\) variety at
+\(G^*(\mathbf A_f)\cap cKc^{-1}\) has group \(\Gamma^1\):
+a rational multiplier of a stabilizer must be an everywhere
+integral positive rational unit. The covering group modulo scalar
+stabilizers is the image of \(\nu(\Gamma)\), modulo multipliers
+of ineffective scalar elements. Its order is uniformly bounded
+as follows. Write \(H_m=\{u\in\mathcal O_F^{\times,+}:
+uI\in K_{2,m}\}\) for the dyadic principal condition, also allowing
+the original dyadic parahoric at the initial level. At a principal
+level any multiplier in \(\nu(\Gamma)\) lies in \(H_m\); at the
+original parahoric all scalar units belong to it. Require also the
+finitely many original tame scalar congruences in a fixed subgroup
+of finite index \(J\subset \mathcal O_F^{\times,+}\). At each
+moving slot the positive kernel is effective, hence contains all
+scalar units. The same statements hold at the standard intersection
+levels used by the correspondences (conjugation does not change a
+scalar). Thus the effective index divides
+\([H_m:(H_m\cap J)^2]\le 2^{d-1}[\mathcal O_F^{\times,+}:J]^2\),
+for all these components, since a subgroup of the totally positive
+unit lattice has rank at most \(d-1\). For an intersection at two between fixed Hecke conjugates of
+simultaneous principal levels impose the larger scalar depth.
+The multiplier conditions from both principal levels are
+necessary, and their scalar intersection is exactly the scalar
+subgroup at this larger rational depth. The simultaneous tower is
+cofinal for the completed dyadic cohomology limits. No uniform
+finite-level degree follows by cofinality at arbitrary unequal
+local depths. The positivity
+of the real component eliminates \(-1\) as a unit of \(\nu(\Gamma)\).
+On the resulting cover \(\pi\) one has
+\(\pi_*\pi^*=i\,1\) and \(\pi^*\pi_*=\sum_{g\in D}g\), with
+\(D\) the effective finite group; these statements persist for
+the pair with compact support. Thus all normalized projectors
+have denominators bounded independently of the level.
+
+To see functoriality for a full Hecke operator, write its two
+legs as level maps and a right translation. On the source
+component choose a representative \(c'\), and at a target
+write \(c' h=\gamma c k\) with \(\gamma\in G(\mathbf Q)^+\)
+and \(k\) in the target compact. Conjugation by \(\gamma^{-1}\)
+normalizes \(G^*\) and gives an automorphism of its Shimura datum.
+Indeed at each real embedding a positive square root of
+\(\nu(\gamma)\) rescales the symplectic map to multiplier one;
+this leaves conjugation unchanged. On the chosen components
+the map of domains is consequently induced by this rational
+automorphism and the evident inclusion of the corresponding
+\(G^*\) levels. More generally finite fibre products of
+component covers above the two legs decompose according to the
+finite deck groups and compact cosets. Their connected stabilizers
+are finite intersections of conjugates of the specified multiplier-
+one groups and hence are again precisely \(G^*\) connected
+levels. Pullback, finite trace and the deck maps on these diagrams
+are therefore genuine geometric operations. An equivalent formula
+which avoids the choice of coset representatives is to send a
+full-level arrow \(T_{ba}\) from level \(a\) to \(b\) to
+\(\pi_b^*\,T_{ba}\,\pi_{a,*}/i_a\) on the summands. The middle
+restriction and normalized trace cancel in every composite.
+The fibre product description realizes the numerator by the full
+pulled-back span on the indicated \(G^*\) components. Conjugation
+also transports the dyadic frame, the Hodge--Tate flag and its
+cocharacters. With the Gauss norm the finite pullbacks and
+unnormalized traces use integral sums. All occurrences of
+\(\pi_*\pi^*/i\) may be cancelled inside a word; there is
+only the denominator for its source component, even for long
+Hecke words. This proves compatibility for full joint Taylor
+relations, not only for the two invariant spherical tests.
+
+There is also a bounded comparison of whole arithmetic towers
+over their common reflex field, which here is \(\mathbf Q\).
+Indeed strong approximation for the simply connected derived group
+identifies the two component groups at finite level with
+\[
+ C_G=F_+^\times\backslash\mathbf A_{F,f}^\times/\nu(K),\qquad
+ C_*=\mathbf Q_+^\times\backslash\mathbf A_{\mathbf Q,f}^\times
+                                  /\nu(K^*).
+\]
+The adelic diagonal section of the multiplier is surjective on
+finite adelic points, and weak approximation with the open real
+positive condition gives the stated rational positive denominators. The
+inclusion of Shimura data induces the diagonal map of these
+component groups. For a single representative of each coset of
+its image take the entire \(G^*\) Shimura variety at the
+conjugated level above, followed by right translation by the
+representative \(c\). Both maps are defined over the reflex
+field. Their disjoint union is surjective on the full variety.
+Over each geometric component the number of components so obtained
+is the size of the kernel of the component map. Conjugation by \(c\)
+leaves the possible rational multipliers unchanged, since it
+normalizes \(G^*(\mathbf A_f)\).
+
+To bound that kernel, multiply a rational finite idele by a positive
+rational scalar to represent it by \(a\in\widehat{\mathbf Z}^\times\).
+If it maps to the identity in \(C_G\), its image in the \(F\)-ideles
+is a totally positive global unit \(u\) times an element of
+\(\nu(K)\); this follows by taking valuations at every finite
+place. At simultaneous principal dyadic depth \(m\) its local
+image is congruent to \(u\) modulo \(2^m\).
+Since \(N_{F/\mathbf Q}u=1\) this gives
+\(a_2^d\equiv1\bmod 2^m\). There are at most
+\(2^{1+v_2(d)}\) such unit classes modulo \(1+2^m\).
+Intersecting with a conjugate principal level still contains the
+squares of central scalar units \(1+2^m\); for \(m\ge2\) these
+squares contain \(1+2^{m+1}\), of fixed index two in
+\(1+2^m\). The two shallower depths cost a fixed further index.
+At each of the \(q\) odd Taylor residual characteristics the
+effective levels all contain central units, so their common
+multipliers contain all rational unit squares, of index at
+most two. At the finitely many original tame places there is
+one fixed open scalar subgroup. At the others the rational
+unit section \(\operatorname{diag}(I_2,aI_2)\) realizes every
+unit multiplier. This remains true for the standard intermediate
+level of a good spherical diagonal translation; conjugating it
+by an integral change of basis does not change the multiplier
+image. The bound for the number of component preimages is
+therefore independent of \(n,m\). The analytic covering on a
+geometric component has degree at most this bound times the
+preceding bound for the effective arithmetic index. All those
+degrees divide one fixed integer (take the least common multiple
+up to that product). This yields restriction and normalized
+trace by maps with uniformly bounded denominators on the
+global Galois-equivariant finite-level complexes, including
+their support cones.
+
+By weak approximation the representatives \(c\) may always be
+taken with dyadic coordinate one: prescribe a small neighborhood
+in the desired finite coset and the real sign condition on a
+rational symplectic similitude, and absorb the compact factor on
+the right. Thus \(\gamma_2\) for an odd correspondence belongs
+to a fixed dyadic compact, and for a specified dyadic \(h\)
+belongs to its fixed translate by that compact. Its action on
+the dyadic Gauss lattices and analytic domains has a bound
+independent of the Taylor depth. There is no assumption that
+a representative at the archimedean places lies in a bounded
+subset. To see that the local rational
+automorphisms used above transport the Hodge--Tate period maps,
+restrict the polarized PEL interpretation to a common subgroup
+where all finite prime-to-two markings are rigidified. On the
+interior the changing framing identifies the rational dyadic
+Tate modules via the relevant rational symplectic similitude.
+Functoriality of the Hodge--Tate sequence sends its Lagrangian
+kernel to the conjugated Lagrangian. It extends to the fixed
+toroidal logarithmic charts by analytic continuation of the
+period map on a normal chart and by working on common refinements
+of the fans. Alternatively this is functoriality of the
+Hodge--Tate period map for the automorphism of Shimura data;
+the actual flag variety is the product indexed by the embeddings,
+and no product decomposition of the global Shimura variety is
+used. The scalar centre acts trivially on the flag; any surviving
+fixed coefficient character is transported as well, and by
+hypothesis the ineffective units act trivially on the original
+coefficient. Separate finite restricted sums of components at
+each depth are allowed. Count growth affects neither the
+integral transport estimates nor the size of the relative
+orientation shift, which is \(2D\) on every component.
+\end{proof}
+
+\subsection{The effective central Lie algebra}
+
+
+For the effective central Lie directions one may work on a
+sufficiently small principal dyadic subgroup. Its central logarithm
+is an open lattice in \(F\otimes\mathbf Q_2\); let \(U\) be the
+closed span of the logarithms of the ineffective scalar units
+satisfying the fixed tame congruences. They have rational norm
+one, so \(U\) is in the trace-zero hyperplane. The common rational
+scalar line intersects \(U\) trivially. Choose a linear complement
+of \(U\) in the trace-zero hyperplane, of dimension
+\(s=d-1-\dim U\). Multiplication gives, up to finite index on
+sufficiently small integral lattices, a direct product of the
+effective common-similitude dyadic subgroup and a central
+\(\mathbf Z_2^s\). This follows by exponentiation of the
+central factorization and extraction of square roots in a
+smaller principal-unit group; the derived symplectic parts
+of the two groups agree. The finite cosets are retained.
+No assertion about the rank of the global \(2\)-adic regulator
+is required. The extra \(\mathbf Z_2^s\) is in the compact
+parabolic, fixes the entire Hodge--Tate flag, and acts on
+the full-level function marking by translation. On each
+product coordinate chart the Chevalley--Eilenberg complex
+for this factor, after dividing by its actual integrated character,
+is the de Rham complex on its \(s\)-dimensional analytic ball.
+Successive integration on smaller balls kills positive cohomology,
+and the required smooth compact covariance makes its remaining
+functions constant along this factor. Thus one compares with
+the \(G^*\) parabolic localization only after the extra integrated
+central directions have been imposed, and in the effective Lie
+algebra. Their number need not have been known in advance.

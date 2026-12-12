@@ -1,0 +1,867 @@
+\section{Old Siegel refinements and critical crystalline periods}
+\label{sec:odd-rm-refinements}
+
+On the automorphic side, an old Siegel refinement retains an
+individual uniformizer reading at every dyadic place. On the
+Galois side these readings prescribe Frobenius lines whose
+incidence with the Hodge filtration can become critical. The two
+calculations give the approximation and the local equations
+needed at such a line.
+
+\subsection{Unpowered readings on genuine regular old spaces}
+
+\begin{proposition}\label{prop:odd-rm-old-refinements}
+Suppose \(f\) is an actual proper holomorphic cuspidal scalar-two
+eigenform on the fixed finite-index full-similitude Hilbert--Siegel
+old level, on the trivial unitary central sheet used in
+Proposition~\ref{prop:odd-rm-dyadic-period-slice}, with its specified
+unit characters. At every dyadic Siegel parahoric suppose its
+eigenvalue for the individual positive unpowered uniformizer move
+is prescribed and nonzero. Work on the same component of scalar
+weight and with the same fixed tame level and central convention.
+There are genuine holomorphic cuspidal regular characters at
+parallel scalar weights \(k_j\to+\infty\) with \(k_j\to2\)
+\(2\)-adically whose fixed good readings and all the individual
+star-normalized dyadic readings converge simultaneously to those of
+\(f\). Their full rational positive-move slopes are bounded.
+The same conclusion holds with a fixed finite set of commuting
+integral tame correspondences, that is, fixed integral
+combinations of away-from-two isogeny double cosets,
+with coefficient marking transported by the isogenies.
+
+More precisely, the canonical group on the strict tube can
+be taken free of rank two over \(\mathcal O_v/(2)\) at
+each \(v\mid 2\), including ramified places. The full
+rational move admits a compact analytic family on the
+unflagged tube with its canonical flags. Its finite-slope
+projection of the Hasse multiples of \(f\) is classical
+at the indicated integral weights. On the resulting
+classical spaces of bounded dimension the good ordinary
+supremum norm is faithful and bounds each of the individual
+moves uniformly in weight.
+
+To specify the readings, use $Q_v=\#k(v)$,
+$e_v=v(2)$ with $v(\varpi_v)=1$, and
+$\eta_v=2\varpi_v^{-e_v}$. Write $N_v$ for the local norm.
+At each classical weight $k$ in this comparison, in ideal
+component coordinates rescaled by the inverse $k$-th power
+of the ideal norm, the geometric and star multipliers of the
+raw unitary sum are respectively $Q_v^{k-3}$ and
+$N_v(\varpi_v)^{k-3}$. For the full move the geometric
+trace is the full star operator times
+$\prod_{v\mid2}N_v(\eta_v)^{k-3}$, retaining the same
+compact marking. The geometric trace denominators are
+$Q_v^3$ for one step and $2^{3[F:\mathbf Q]}$ for the full
+move.
+\end{proposition}
+
+A lift of a power of the Hasse invariant varies scalar weight on
+a fixed ordinary tube. The full positive translation cuts out a
+finite Fredholm summand, but each individual uniformizer
+translation still has to be detected there. Evaluation on the
+canonical multiplicative component bounds the individual
+operators and their characteristic polynomials, retaining their
+unpowered eigenvalues in the limit.
+
+\begin{proof}
+Write \(d=[F:\mathbf Q]\), \(Q_v=\#k(v)\), \(e_v=v(2)\),
+and take a local uniformizer \(\varpi_v\). The two types of positive
+correspondence used below must be kept distinct until their effect
+on weights has been computed. For a strict neighborhood of the
+ordinary locus use the full rational move
+\(t=\operatorname{diag}(I_2,2I_2)\) at all \(v\mid2\).
+On the canonical parahoric component its geometric description
+is the adjacent ordinary isogeny correspondence. The source has
+the canonical multiplicative flag, the kept kernels are the
+maximal isotropic complements, and the return from the opposite
+leg is quotient by the full canonical multiplicative subgroup.
+The composite of the complementary isogenies is \([2]\),
+with its actual multiplication-by-two action on the prime-to-two
+marking. Use the full strict tube on the minimal model in
+Proposition~\ref{prop:window-old-vanishing}. Its notation is
+\(V_s=\{|H|^s\ge |2|\}\) downstairs, with \(H\) of weight
+\(a\), and \(U_s\) on the toroidal model. The full
+correspondence has to take the abelian locus of \(V_s\)
+into that of \(V_{2s}\), even at points specializing to a
+nonordinary boundary stratum. The calculation will use the
+formal group of Lemma~\ref{lem:hasse-dyadic-formal-group}.
+In particular there is no appeal at two to Theorem~6 of
+Fargues, \emph{La filtration canonique des points de torsion
+des groupes \(p\)-divisibles}, cited in
+\cite[Theorem~3.4]{MokTan15}, which excludes this prime.
+
+Write \(\mathcal A\) for the universal PEL abelian scheme at a
+sufficiently small fixed prime-to-two level on the good reduction
+charts. Its dyadic marking uses a trace-self-dual lattice, with
+prime-to-two polarization. Locally one may take the summands
+\(\mathcal O_v^2\) and
+\((\mathfrak d_{F_v/\mathbf Q_2}^{-1})^{\oplus 2}\)
+paired by the trace of the standard cross pairing, since the
+second ideal is the trace dual of \(\mathcal O_v\). Choosing a
+generator of that ideal identifies the alternating form with the
+standard one with values in this line. The diagonal change of
+basis commutes with the translations in question. This choice
+concerns the Shimura variety and imposes no condition on the
+polarization of a surface giving a Hecke character.
+
+Let \(H\) be the fixed lift as above, and write \(w\) for Hodge height,
+with \(v_2(2)=1\). The valuation truncated at one of the
+determinant of Verschiebung on invariant differentials is
+\(w\): the dual group used in the definition of Hodge height
+is identified by the prime-to-two polarization. Consequently
+\(\min(1,v_2(H))=\min(1,aw)\), since the indicated sections
+agree modulo two in an integral frame. On the tube
+\(V_s\) take \(s\) sufficiently large that
+\(1/(as)<1/8\), so \(aw<1\) and \(w<1/8\). Apply
+\cite[Theorem~1.1(1)--(3), Corollary~1.2]{Hattori12Dyadic}
+to \(\mathcal A[2]\) and \(\mathcal A[4]\), of height \(4d\)
+and dimension \(2d\) as truncated Barsotti--Tate groups.
+One may work over each of finitely many quasi-compact admissible
+formal charts over the complete valuation ring. The height bound
+lies inside both family ranges \(2/3\) and \(1/4\).
+The canonical groups agree on overlaps by their specified
+geometric fibres in the finite \'etale generic torsion.
+On geometric points \(C_2\simeq(\mathbf Z/4)^{2d}\) and
+\(C_2[2]=C_1\). The Hodge--Tate kernel description makes
+them stable under \(\mathcal O_F\).
+
+At \(v\mid2\) put \(R_v=\mathcal O_v/(2)\). For a cyclic
+\(\mathcal O_v\)-summand of \(C_2\) of length \(b\le2e_v\),
+the kernel and image of two have lengths \(\min(e_v,b)\)
+and \(\max(0,b-e_v)\). They agree on \(C_2\) by freeness
+over \(\mathbf Z/4\), and hence on each summand. Thus every
+nonzero length is \(2e_v\), so \(C_{1,v}\) is free over
+\(R_v\). Its inclusion in \(R_v^4\) splits: a relation with
+a unit coefficient modulo \(\varpi_v\) between its basis
+columns would, on multiplication by \(\varpi_v^{e_v-1}\),
+contradict injectivity. Canonical duality in
+\cite[Theorem~1.1(1)(b)]{Hattori12Dyadic} gives isotropy for
+the trace pairing. Pairing also with every scalar multiple
+of the second vector gives isotropy in the ideal-valued
+pairing by perfect trace duality modulo two. The rank is at
+most two at each place, by reduction modulo \(\varpi_v\);
+the total order \(2^{2d}\) forces equality everywhere.
+Dual vectors for a basis can be made mutually orthogonal
+by adjusting one of them by a multiple of a basis vector.
+Thus Lagrangian complements exist also in residue
+characteristic two. On this component the flag at
+\(\varpi_v\) is \(C_{1,v}[\varpi_v]=
+\varpi_v^{e_v-1} C_{1,v}\). For the full move retain
+\(C_{1,v}\) itself. This lift is supplied by the canonical
+group on the unflagged tube. No uniqueness of a lift of an
+arbitrary residue flag is used.
+
+For a complementary branch take the finite flat closure
+\(D\subset\mathcal A[2]\) of its kernel over the valuation
+ring of a finite extension. Indeed the integral coordinate
+image in the generic quotient is finite torsion-free, hence
+flat, and the subgroup identities extend by flatness.
+Its geometric generic fibre complements \(C_1\). For
+\(\mathcal B=\mathcal A/D\), write \(2^{-1}D\) for the
+inverse image in \(\mathcal A[4]\). Then
+\cite[Proposition~3.7(1),(2)]{Hattori12Dyadic} applies
+since \(w<1/2\), and gives
+\[
+ \mathcal B[2]=2^{-1}D/D,\qquad
+ \operatorname{Hdg}(\mathcal B[2])=w/2,\qquad
+ C_{\mathcal B,1}=\mathcal A[2]/D .
+\]
+The last group is the kernel of the isogeny back to
+\(\mathcal A\) induced by multiplication by two. The map
+out of \(\mathcal A\) carries \(C_1\) isomorphically to
+that group on generic fibres. In particular it transports
+any chosen level-one frame. The target has \(v_2(H(\mathcal B))=aw/2\), hence lies in
+\(V_{2s}\).
+
+For a boundary specialization use the Mumford presentation
+\([Y\to G]\) of Section~\ref{sec:actual-hasse-complex}.
+Write \(T\) for the torus, \(B_0\) for the good abelian
+quotient and \(g=2d\), \(t=\dim T\). There the analytic flag
+of Lemma~\ref{lem:hasse-dyadic-formal-group} is the inverse
+image of the canonical group of \(B_0\) in \(G[2]\).
+The determinant on the toric block is a unit. Here the
+height computed on the group equals the height on its
+dual by \cite[proof of Theorem~3.5]{Hattori12Dyadic}.
+For \(t<g\)
+the same length argument with \(G[4]\), of height \(2g-t\)
+and dimension \(g\), gives freeness of the canonical group
+over every \(R_v\). For \(t=g\) this follows directly from
+\(T[4]\). The polarization pairs the toric subgroup with
+\(Y/2Y\), with \(G[2]\) orthogonal to \(T[2]\) and the
+remaining pairing on \(B_0[2]\), as in
+\cite[\S3.3, \S4.1, Remark~4.1.2]{AIP15Siegel}.
+Thus the inverse image is isotropic and the splitting and
+order argument above gives rank two at every place.
+In the notation of Section~\ref{sec:actual-hasse-complex}
+let \(D'\) be the flat closure in \(G[2]\) of the
+intersection of the complementary kernel with \(G[2]\)
+on the generic fibre. The kernel projects onto \(Y/2Y\)
+because the canonical subgroup lies in \(G[2]\).
+Consequently \(D'\) is complementary there on generic
+fibres. Proposition~3.7(2) just cited on \(G[4]\) identifies
+\(G[2]/D'\) with the target canonical group, so the
+isogeny transports the flag itself. The height halves by
+the calculation in that section. For \(t=g\) one has
+\(D'=0\) and both heights are zero.
+
+On the abelian locus trivialize the two-torsion by a finite
+\'etale cover. The analytic flag then selects a locally constant
+submodule, so the first projection is finite \'etale there,
+a disjoint collection of copies locally on this cover indexed
+by the isotropic complements. The trace is the sum over these
+copies. At ramified places the rational move is the full
+ideal \((2)\), with \(e_v\) uniformizer steps and the unit
+from \(2\varpi_v^{-e_v}\).
+
+The fibre degree and trace normalization in genus two can be
+read directly. Relative to one Lagrangian complement all other
+complements are its graphs; isotropy says that their coordinate
+matrix is symmetric. At \(v\) this gives
+\(\#\operatorname{Sym}_2(\mathcal O_v/2)=Q_v^{3e_v}\) graphs.
+The full trace is divided by their product, \(2^{3d}\).
+For the individual move divide by \(Q_v^3\). Equivalently the
+upper triangular translations are indexed by the same symmetric
+matrices modulo \(\varpi_v\). Composing the positive branches
+gives the higher powers, since successive digits give all the
+symmetric matrices modulo the corresponding uniformizer power.
+The finite unit action is included when changing back to \(2\).
+For a component described by a nonprincipal polarization ideal
+the correspondence transports the polarization ideal and finite
+marking to the indicated component. Retain the whole finite set
+of components. For the full restriction of scalars use the
+invariants of the finite group of positive units modulo the relevant
+unit squares, as in Mok--Tan, Remark~4.5. One may first impose
+a finer fixed auxiliary level for these formulas and then take
+the given finite descent in characteristic zero.
+
+For compactness take the unflagged minimal compactification
+\(X^{\min}\) at this level over a finite coefficient field
+\(E\), and write \(Y_s\) for the abelian locus of \(V_s\).
+Use the normal model, the toroidal map \(\pi\), the determinant
+\(\omega\), the ample power \(\mathcal L\) of weight \(a\)
+and \(H\) of Proposition~\ref{prop:window-old-vanishing}.
+If a finite unit quotient is required, take a product of
+the finitely many translates of the lift, increasing \(a\)
+and \(s\) as needed. This still lifts a power of Hasse and
+descends. Take the coherent sheaf
+\(\mathcal F=(\pi_*\omega^{\otimes 2})^{\vee\vee}\) on the
+generic minimal compactification and use its analytification.
+The direct image is coherent by properness. Put
+\[
+  B_s=\Gamma(V_s,\mathcal F)
+       =\Gamma(Y_s,\omega^{\otimes 2}).
+\]
+For the equality, the normal minimal space has dimension
+\(3d\) and the proper boundary strata are given by groups
+of genus one or zero, of dimensions \(d\) and zero: a
+nonzero isotropic subspace of the four-dimensional
+symplectic \(F\)-space has dimension one or two and the
+symplectic quotient has dimension two or zero. The boundary
+therefore has codimension at least two. Apply the second
+extension theorem in
+\href{https://arxiv.org/abs/1711.06903}{Louren\c{c}o,
+\emph{The Riemannian Hebbarkeitss\"atze for pseudorigid spaces},
+Theorem~1} to functions on the normal rigid affinoid.
+Locally a finite presentation of the dual of the pushforward
+exhibits \(\mathcal F\) as the kernel of a map of free
+modules. Extend each coordinate. The relations hold by
+uniqueness. This also proves the equality after product
+with a closed weight disc: normality persists under smooth
+base change, and the finite presentation pulls back to
+the same kernel by flatness. The product sections are
+\(B_s\langle z\rangle\), by the finite module presentation
+on the affinoid. No cusp condition on all of \(B_s\) is
+asserted.
+
+Restriction \(B_s\to B_{2s}\) is a norm limit of finite-rank
+maps. In the projective embedding in the proof of
+Proposition~\ref{prop:window-old-vanishing} take \(N\) even.
+The affinoid coordinates \(Z_i=2^N f_i/H^{sN}\) have
+absolute value at most \(2^{-N/2}\) on \(V_{2s}\), since the
+\(f_i\) are integral and \(|H|^{2s}\ge |2|\). The same
+coordinates with this smaller radius define \(V_{2s}\)
+since one of the \(f_i\) has absolute value one at each
+specialization. A lift to a finite sum of Tate algebras
+via generators of \(B_s\) can be chosen bounded and
+linear. Indeed over the discretely valued field \(E\)
+use the unit-ball norm rounded up to the value group.
+Lift a residue vector-space basis of the unit ball modulo
+a uniformizer. Successive expansion in these lifts gives
+unique convergent coordinates tending to zero. Each lift
+has a preimage with a common norm bound by the open mapping
+theorem for the original Banach surjection, so lifting the
+coordinates gives a bounded linear section. Restrict the
+resulting series and multiply by the restricted generators.
+The tail of degrees greater than \(h\) has norm at most
+a fixed constant times \(2^{-N(h+1)/2}\) on the unit ball.
+Truncation proves the assertion.
+
+For the full trace in weight \(2+am\), divide sections by
+\(H^m\). Write \(\Phi\) for the determinant pullback on a
+branch \(x\to y\). The weight-two pullback is multiplied
+by \(R^m\) for \(R=\Phi^aH_y/H_x\). The integral
+Verschiebung comparison of
+Section~\ref{sec:actual-hasse-complex} gives on every branch
+\[
+ v_2(R-1)\ge 1-w/2-aw>1/2
+\]
+after increasing \(s\). Indeed \(\Phi(V_x-\Phi V_y)=0\)
+modulo two for the two Verschiebung determinants and
+\(v_2(\Phi)=w/2\); raising to the \(a\)-th power in the
+difference and dividing by \(H_x\) gives the inequality.
+Here \(V_x,V_y\) denote determinants, not tubes. Squaring
+twice gives \(v_2(R^4-1)>2\) uniformly. Choose \(m=Kz\)
+with \(4\mid K\), taking \(K\) also divisible by the
+orders of the fixed finite phases. On \(|z|\le1\),
+\(\exp(z\log R^K)\) converges uniformly. At nonnegative
+integer \(z\) it is the exact weight factor. The same
+coefficient formula works after transporting the tame
+marking on the fixed unit sheet.
+
+The finite trace along the first leg now gives a linear map
+\(P:B_{2s}\to B_s\langle z\rangle\): evaluate on \(Y_s\)
+using the flag and targets just constructed, then apply
+unique extension. Its graph is closed, because evaluation
+at each abelian point and each weight is continuous and
+uses only a finite sum of target values. A limit over zero
+therefore vanishes on the abelian locus and hence everywhere.
+The Banach closed graph theorem gives boundedness. In
+\(P=\sum_i P_i z^i\) the operators \(P_i\) are uniformly
+bounded and tend pointwise to zero. They tend uniformly to
+zero on the relatively compact image of the unit ball under
+restriction, by a finite net and the common bound. Thus
+composition with restriction gives an operator-norm analytic
+family of compact operators on \(B_s\); each coefficient
+is a norm limit of finite-rank maps. This remains true on
+the specified direct summands after finite descent.
+
+Here are the normalizations needed for the individual readings.
+On a split complex symplectic upper half space the scalar slash
+on the trivial-unitary-central representation is
+\(\nu(g)^k\det(CZ+D)^{-k}\); the induced isogeny on differentials
+is given by \(\nu(g)(CZ+D)^{-\mathrm t}\).
+For an upper triangular positive branch at \(v\), comparison
+of the raw translation with the geometrically pulled-back
+section and the trace denominator gives
+\[
+ U_{v,\mathrm{geom}}=Q_v^{\,k-3}U_{v,\mathrm{raw}}^{\,u},
+ \qquad
+ U_{v,\mathrm{star}}=
+  \operatorname{Nm}_{F_v/\mathbf Q_2}(\varpi_v)^{\,k-3}
+                 U_{v,\mathrm{raw}}^{\,u}.
+\]
+For example on a principal rational parameter the unitary raw
+branch has the factor \(Q_v^{-k}\), whereas the geometric
+normalized trace on that branch has factor \(Q_v^{-3}\) in
+the transported trivialization. To check the direction for a
+nonprincipal ideal, take a finite adelic marking \(h_x\)
+with lattice \(F^4\cap h_x\widehat\Lambda\) in the chosen
+component. Use the \emph{inverse} multiplier ideal
+\[
+ I_x=F\cap \nu(h_x)^{-1}\widehat{\mathcal O}_F,\qquad
+ n_x=\operatorname{Nm}(I_x)=|\nu(h_x)|_f .
+\]
+Choose representatives prime to two. Indeed, left
+multiplication by a rational similitude can prescribe
+the opposite valuations at all dyadic places, by weak
+approximation on its totally positive multiplier.
+In paired coordinates let \(n(X)\) be the upper shear
+by a symmetric matrix. In the direction of lattice
+inclusion the local target is \(h_x g_X\) with
+\[
+ g_X=n(X)\operatorname{diag}(I_2,\varpi_v^{-1}I_2)
+     =(\varpi_v^{-1} I_4)n(X)
+                   \operatorname{diag}(\varpi_v I_2,I_2).
+\]
+Its new generators modulo the old lattice are
+\(\varpi_v^{-1}(Xy,y)\), precisely the graph kernel.
+Its inverse is the slash matrix with diagonal blocks
+\(I_2,\varpi_v I_2\) and upper block \(-X\).
+The central translate on the right has trivial unitary
+character. The multiplier of \(g_X\) is
+\(\varpi_v^{-1}\), so the inverse ideal becomes
+\(I_x\mathfrak p_v\). On writing the representative
+of the target as \(h_y=a h_x g_X k_0\), with \(a\)
+a rational positive similitude and \(k_0\) in the level,
+the identity is
+\[
+ I_x\mathfrak p_v=(\alpha)I_y,\qquad
+ \alpha=\nu(a),\qquad
+ \operatorname{Nm}(\alpha)=Q_v n_x/n_y .
+\]
+Before the adjustment of bases the ratio on the pullback
+from \(y\) to \(x\) is therefore
+\(Q_v^{-3}(Q_v n_x/n_y)^k\): the determinant on two
+differentials contributes the square of the multiplier
+where the slash has its first power. Rescaling the geometric
+coordinates at \(x\) by \(n_x^{-k}\) and at \(y\) by
+\(n_y^{-k}\) multiplies this ratio by \(n_x^{-k}n_y^k\).
+These fixed norms are dyadic units. This gives the
+display componentwise and is independent of choosing a global
+uniformizer. In particular star divided by geometric is the
+unit \((\operatorname{Nm}(\varpi_v)/Q_v)^{k-3}\). For the
+full \([2]\) move the same calculation puts the actual unit
+\(2\varpi_v^{-e_v}\) back at every place.
+
+Put \(u_v=\operatorname{Nm}(\varpi_v)/Q_v\) and
+\(h=k-2\). On comparing the two normalizations in weight
+\(k\) with their values in weight two, the varying factor
+from geometric to star is \(u_v^h\), and that from star
+back to geometric is \(u_v^{-h}\). Indeed these are
+\(u_v^{k-3}/u_v^{-1}\) and its reciprocal. If
+\(\eta_v=2\varpi_v^{-e_v}\), then
+\(\operatorname{Nm}(\eta_v)=u_v^{-e_v}\), since
+\(\operatorname{Nm}(2)=Q_v^{e_v}\).
+
+There are two different full operators here. Write
+\(t_v(x)=\operatorname{diag}(1,1,x,x)\) at \(v\).
+With the uniformizer splitting used for the individual
+readings, the compact projection \(\sigma\) of Barrera
+Salazar--Williams, (3.6)--(3.8), sends \(t_v(2)\) to
+\(t_v(\eta_v)\). For
+\(\lambda_k=\operatorname{Nm}(ab/\nu)^{k-3}\) on the
+diagonal torus \((a,b;\nu)\), the multiplier of star
+over raw is \(\lambda_k(\sigma(t)t^{-1})\).
+At \(t_v(\eta_v)\) this is one. At \(t_v(2)\) it is
+\(\operatorname{Nm}(\varpi_v)^{e_v(k-3)}\).
+In particular the star operator for the full move retains
+the actual compact marking and takes the \(e_v\)-th
+powers of the individual star operators. Indeed on the
+Siegel radical the successive coset parameters concatenate
+as the digits in a symmetric matrix modulo \(\varpi_v^{e_v}\);
+the compact torus permutes these parameters. On an auxiliary
+marking one transports the marking along each branch before
+taking the next sum.
+
+For the geometric trace on the full move the raw multiplier
+is instead \(\prod_{v\mid2} Q_v^{e_v(k-3)}\), by the same
+differential and degree calculation. Thus, on classical
+sections, with the same marking on both sides,
+\[
+ U_{\mathrm{geom},2}=c(k)U^\star_{t(2)},\qquad
+ c(k)=\prod_{v\mid2}\operatorname{Nm}(\eta_v)^{k-3}.
+\]
+The scalar is an extra change of normalization. In fact
+\(\operatorname{Nm}(\eta_v)^{k-3}u_v^{e_v(k-3)}=1\).
+It removes no action on markings. On the parallel weight
+disc it is the inverse of the varying coefficient character
+evaluated at the tuple \( (t_v(\eta_v))_v \), with its
+fixed finite part included. This gives an analytic unit
+with integral inverse on a sufficiently small disc: divide
+by its central value and expand the pro-two unit character
+in the weight parameter, shrinking so the nonconstant part
+has norm less than one. Thus either full normalization gives
+the same slopes. The compact family on the tube below is
+in the geometric normalization.
+Prime-to-two component and marking units and fixed odd-prime
+normalizations are continuous in \(h\) after restricting to
+the same weight sheet. These formulas transport precisely the
+specified individual star readings. No varying power of a
+nonunit has to be interpolated.
+
+The full translation has nonzero reading at \(f\) by the
+hypothesis on every local reading and the product description.
+Take a finite Fredholm factor for the full compact family
+containing this nonzero eigenvalue in the central weight fibre,
+with a strict cutoff avoiding the remaining slopes on its
+boundary. After shrinking in weight its image \(W\) is finite
+projective of fixed rank, with analytic projector \(e(m)\).
+For positive integers \(m\) approaching zero in the chosen
+weight disk the sections \(H^m f\) are genuine classical cusp
+forms of weight \(2+am\). In the \(H\)-trivialized Banach
+space they are all \(f\). Put
+\(g_m=e(m)(H^m f)\), in the relevant trivialisations. Then
+\(H^{-m}g_m\to f\) on the strict tube. At these integer weights
+\(g_m\) is classical: the finite-dimensional full-level
+classical cuspidal space is invariant under the full operator,
+and its Riesz projection there is the polynomial primary
+projection for its finite characteristic polynomial. This is
+also its projection inside the Banach space, by the resolvent
+or the coprime factorization. Here restriction is along the canonical flag on
+\(Y_s\), and the two descriptions of the full operator
+commute with it by the transport of the flag proved above.
+The full classical operator preserves cuspidality since
+right translation commutes with taking each constant term.
+Write \(W_m^{\rm cl}\) for the image of the classical cusp
+space under this projection in the indicated trivialization.
+It has dimension at most \(\operatorname{rank}W\) and is
+stable under every commuting classical positive move.
+
+To test an individual unpowered translation use the supremum
+over finite-extension-valued good ordinary points in the
+canonical Siegel-parahoric component, with its multiplicative
+Lagrangian at every dyadic place. This is faithful on the
+restricted classical space. Indeed the full-similitude
+components are indexed by finite idele multipliers modulo
+totally positive principal multipliers and level multipliers
+by \cite[\S3.2, decomposition before Lemma~3.2.2]{BCGP21}:
+the derived restriction of scalars of \(\mathrm{Sp}_4\) is
+simply connected and noncompact at infinity, so strong
+approximation applies. Both levels have the full dyadic
+unit multiplier by their diagonal Levi. Thus forgetting
+the flag gives the same component set. Good ordinary
+points exist on the unflagged space. For example tensor
+the square of the elliptic curve \(y^2+xy=x^3+1\) with
+\(\mathcal O_F\): its discriminant is \(-433\), and its
+coefficient \(a_1=1\) gives ordinary reduction at two.
+Use the product polarization and the trace form
+\(\operatorname{Tr}_{F/\mathbf Q}(\xi xy)\) with \(\xi\)
+totally positive in the inverse different and a generator
+at each dyadic place. The Chinese remainder theorem and
+addition of a large positive even integer give such a
+choice. This makes the polarization prime to two by trace
+duality. Give the resulting point the prime-to-two marking
+after finite extension. Every multiplier class has an
+away-from-two representative by approximation, hence its
+Hecke translates give good ordinary points in all components.
+Their canonical flags supply nonempty opens above, since
+a section of the finite \'etale forgetful map locally
+selects an open sheet. A nonzero algebraic section on a
+smooth connected component cannot vanish on such an open,
+as its zero locus has smaller dimension.
+
+The Banach convergence also bounds this supremum.
+On \(Y_s\) the product of \(a\) sections of weight two
+divided by \(H^2\) is a function. It extends to \(V_s\)
+by the same codimension argument. In local finite
+generators this construction is a morphism
+\(\mathcal F^{\otimes a}\to\mathcal O_{V_s}\), since
+all relations extend by uniqueness. It is bounded on
+the finite affinoid modules. At ordinary points \(|H|=1\),
+so for a section \(u\) the supremum of \(|u|^a\) is
+bounded by a fixed constant times \(\|u\|_{B_s}^a\).
+Use differential frames of unit determinant for this
+norm. The normalized \(H\)-trivialized \(g_m\) converge in this
+norm and \(\|g_m\|\) stays bounded below. At an ordinary point
+the complementary finite flat kernel for an unpowered
+\(\varpi_v\) branch is étale. Indeed its projection to the ordinary étale quotient is
+generically injective. After a finite extension split this finite
+étale quotient and the point and branch. The finite flat closure
+of the kernel maps to the constant subgroup which is its generic
+image, by flatness on the source. Its inverse image over each
+section of this constant group is open and closed and is finite
+flat of rank one over the valuation ring, since its generic
+rank is one. A finite locally free unital algebra of rank one
+is the base ring, by reduction to the residue field and
+Nakayama. This proves that the closure maps isomorphically
+onto its étale image, also for a partial uniformizer step.
+Consequently the quotient has good ordinary reduction and the
+isogeny is an isomorphism on invariant differentials. Its two
+Hasse reductions agree by naturality of Verschiebung. At all such points the
+\(H\)-ratio belongs to \(1+2\mathcal O\); its \(m\)-th powers
+converge uniformly to one for highly two-divisible \(m\).
+Fixed finite trace normalizations bound the norms of the
+operators here independently of the integer weight in the
+chosen sheet. Odd good operators satisfy the same estimate
+directly by their prime-to-two isogenies. The same estimates
+hold for each of the specified tame double cosets, since
+such an isogeny identifies the two-divisible groups, preserves
+ordinary reduction and transports the flag. The fixed finite
+sums and the fixed changes in marking cost a bounded factor.
+Consequently, for each fixed combination \(T\) of the commuting
+good and individual operators with original reading \(b(T)\),
+\[
+ \|(T_m-b(T))g_m\|_{\rm ord}\longrightarrow0 .
+\]
+Here \(T_m\) includes the unit normalization above; \(g_m\)
+and its translates use the same \(H\)-trivialization. This
+argument only uses the individual operators on classical
+forms and their ordinary points.
+
+Let \(r=\operatorname{rank}W\). The characteristic polynomial
+of \(T_m\) on \(W_m^{\rm cl}\) has degree at most \(r\) and
+uniformly bounded coefficients: its operator norm for the
+ordinary norm is uniformly bounded, hence so are its
+eigenvalues, after any finite splitting extension by the same
+supremum norm. Applying Cayley--Hamilton to \(g_m\) and
+factoring the difference of the powers of \(T_m\) and \(b(T)\)
+shows that this characteristic polynomial tends to zero at
+\(b(T)\). In fact the difference is bounded by a fixed
+constant times \(\|(T_m-b(T))g_m\|_{\rm ord}\), while
+\(\|g_m\|_{\rm ord}\) is bounded below. Thus one diagonal
+slot of the common triangularization approaches each tested
+scalar combination. For a list of \(l\) readings test
+\(\sum_{i=1}^l t^{i-1}B_i\) at \(r(l-1)+1\) distinct fixed
+integral \(t\)'s for \(l\ge1\). Some slot matches at least
+\(l\) of them along a subsequence, so a fixed invertible
+Vandermonde matrix gives one common character approaching the
+entire original list. Successively enlarge the finite list
+of good operators and decrease the error. Choose \(m_j\) as
+large as desired in the ordinary sense and sufficiently divisible
+by two at each step. This yields the stated regular sequence,
+including all unpowered dyadic readings and the bounded full
+slope.
+\end{proof}
+
+\subsection{The crystalline incidence at a critical labelled line}
+
+\begin{proposition}\label{prop:odd-rm-critical-completion}
+Let a central conventional symplectic dyadic representation be
+crystalline, with fixed multiplier, labelled filtration degrees
+\(0,0,1,1\), and semisimple return whose eigenvalues have common
+complex weight one. Let \(g=[K:\mathbf Q_2]\). Retain the
+unramified Herr eigenparameter and a projective period line
+through a fixed return eigenline. Use the two-jet condition of
+Proposition~\ref{prop:odd-rm-first-period-jet} at scalar two:
+at each labelled embedding the normalized logarithm on its
+four-dimensional central cluster is \(l_\tau\odot v_\tau\),
+with \(v_\tau\) in its \(t\)-layer \(H_\tau\) and
+\(\langle l_\tau,v_\tau\rangle=0\). Write \(T_K\) for this
+framed formal local incidence. These conditions apply to the
+scalar-two positive first-period family of that proposition.
+They allow the central period to belong to \(H_\tau\).
+Let \(c\) be the number of such critical embeddings.
+
+The framed crystalline subincidence \(C_K\) in \(T_K\) is
+smooth of dimension \(10+3g\), and forgetting the period
+line dominates the unrefined crystalline germ. There is a
+surjection onto \(T_K\) from a complete local domain of
+dimension \(10+4g\), with a presentation as a power series
+ring on \(10+3g\) crystalline coordinates and \(g+c\)
+further variables, modulo one equation
+\(z_{\tau,1}v_{\tau,1}+z_{\tau,2}v_{\tau,2}=0\) for each
+critical \(\tau\). The \(2c\) coordinates \(z_{\tau,i}\)
+can be taken among the crystalline coordinates. The quotient
+of \(T_K\) obtained by sending all of the \(v\)'s to zero
+is \(C_K\).
+\end{proposition}
+
+The two-jet cyclotomic action measures the failure of a chosen
+period to lift to a crystalline period at each embedding. When
+the obstruction vanishes, all further lifts are unique because
+the higher powers of the period parameter have nontrivial
+cyclotomic weight. Comparing this crystalline locus with the
+framed flag space gives the local bilinear equation at each
+critical embedding.
+
+\begin{proof}
+Use a small framed characteristic-zero neighborhood and the
+unramified character of \(K^\times\) with varying return parameter;
+its associated rank-one Robba module need not be étale.
+The relative Herr complex on that neighborhood is perfect
+with fibre comparison in degrees zero through two, by
+Kedlaya--Pottharst--Xiao, Proposition~2.3.7 and
+Theorems~4.4.3--4.4.5. Choose locally a strictly perfect model
+in those degrees; the projective kernel of the first differential
+represents the marked line of maps on all Artin coefficients
+by its degree-zero fibre comparison. The two-jet of that map
+has a nonzero value over every chosen central embedding, since
+its originating crystalline eigenvector is nonzero and
+\(\operatorname{Fil}^2=0\). Normalize a corresponding projective
+coordinate locally. Over a single annulus and suitable finite
+cyclotomic extension \(K_n\), form \(D^+_{{\rm dif},n}/t^2\)
+and the separated characteristic cluster \(P_\tau\) of size
+four near \(1\) for an open generator \(\gamma\) fixing \(K_n\).
+Take a finite coefficient extension containing the labelled
+embeddings and the chosen lifts to \(K_n\). The action of
+\(\gamma\) in degree zero of the fixed multiplier, the
+\(t\)-filtration, and the symplectic pairing are as in the
+first-period proposition. In particular
+\(H_\tau=P_\tau\cap t(D^+_{{\rm dif},n}/t^2)\) is
+Lagrangian of rank two and the induced pairing has values in
+the trivial part of the multiplier's \(t\)-jet. These assertions
+about the universal germ follow by the coprime factorization on
+the two-jet and on its graded terms, and by nondegeneracy at the
+central crystalline point. The map
+\(v\mapsto l_\tau\odot v\) is split injective in a basis
+beginning with the primitive \(l_\tau\). Consequently existence
+of \(v_\tau\in H_\tau\) with the indicated logarithm is a
+closed equation, and its coordinates define actual functions
+on the formal incidence. Shrink once so that
+\(\|\gamma-1\|<1/2\) on the cluster; logarithm and exponential
+are inverse there. The unramified Herr parameter has trivial
+cyclotomic action, so \(l_\tau\) is fixed at scalar two for
+all these Artin points. Fixed multiplier is used throughout
+this argument.
+
+First identify the zero locus of all \(v_\tau\).
+For crystalline Artin points of this fixed Hodge type choose
+adapted de Rham bases over their coefficient rings. After
+passing high enough in the cyclotomic tower the neutral
+four-dimensional two-jet summand is spanned by invariant
+sections. In fact an invariant adapted basis vector of
+filtration degree \(i=0,1\) gives the lattice basis vector
+\(t^{-i}e\), where \(e\) denotes the original invariant.
+The neutral jet vector is \(t^i(t^{-i}e)\) modulo \(t^2\).
+In particular for \(i=1\) it lies in the second layer.
+The projection to that jet of a crystalline return
+eigenline, with its eigenparameter, is its natural unramified
+Herr period, including when it vanishes modulo \(t\).
+Indeed \(D_{\rm cris}\) after inverting \(t\) identifies the
+unramified maps with the return eigenvectors, and the condition
+for the associated integral differential map is membership
+in \(\operatorname{Fil}^0\) at every label. This is the whole
+module for type \(0,0,1,1\). In detail, use Berger's
+Theorems~A and C(2) cited in the proof of
+Proposition~\ref{prop:odd-rm-first-period-jet}, here with
+crystalline ambient representation. A map from the
+unramified line of filtration degree zero is a Frobenius
+map preserving \(\operatorname{Fil}^0\). It need not be a
+strict filtered injection. Full faithfulness applies also
+on Artin coefficients by taking the underlying \(E\)-objects
+and requiring commutation with every coefficient multiplication. A line
+whose vector is nonzero in the residue is recorded by the
+projective coordinates, with no requirement of nonvanishing
+in \(D_{\rm dif}^+/t\). Thus on this subincidence the logarithm
+vanishes and all \(v_\tau=0\).
+
+Conversely, over a finite local Artin \(E\)-algebra \(B\) with
+all \(v_\tau=0\), \(\gamma\) is the identity on the four
+neutral two-jet vectors. For each \(m\ge2\) the action of
+\(\gamma-1\) on
+\(t^mD^+_{{\rm dif},n}/t^{m+1}D^+_{{\rm dif},n}\)
+is invertible. At the closed fibre its eigenvalues are
+\(\varepsilon(\gamma)^m-1\) and
+\(\varepsilon(\gamma)^{m-1}-1\), both nonzero. This uses
+the \emph{central} graded action of the fixed Hodge type and
+then Nakayama on the finite algebra \(B\); it imposes no
+separate Sen-polynomial condition on an unrestricted nearby
+representation. Subtracting in each successive layer the
+inverse image of the \(\gamma-1\) error lifts every fixed
+two-jet vector to a fixed vector in the full \(t\)-adic
+completion. No common bound on these inverse matrices is
+needed for a \(t\)-adic lift. The resulting vectors span after
+inverting \(t\). On the residue they are the adapted period
+basis: two have initial degree zero and the two from \(H_\tau\)
+have initial degree one, and the central determinant has the
+corresponding \(t\)-degree. Nakayama after inverting \(t\)
+then gives spanning with coefficients \(B\). The lifts from
+\(H_\tau\) still lie in \(tD^+_{{\rm dif},n}\); together with
+the two degree-zero vectors, these initial terms are bases in
+the corresponding filtered directions by reduction. This also
+proves freeness and the same labelled ranks for the recovered
+filtration.
+
+The closure of the subgroup generated by \(\gamma\) is open
+in the cyclotomic group. For a fixed embedding of \(K\)
+the lifts to \(K_n\) form a transitive set under
+\(\operatorname{Gal}(K_n/K)\). Lift a transporting element
+to \(\Gamma_K\). It commutes with \(\gamma\) because the
+cyclotomic group is abelian, so the same fixed bases are
+obtained by transport on the other factors, without changing
+the Artin coefficients. Invariants for this open subgroup
+give the full de Rham basis above a finite cyclotomic extension;
+semilinear finite Galois descent gives the de Rham module over
+\(K\), respecting the coefficient action. This is the differential
+criterion \(D_{\rm dR}=(D_{\rm dif})^\Gamma\), with the union
+over sufficiently large \(n\), of Bellovin, Theorem~1.1.1(2).
+The underlying \(E\)-representation is therefore de Rham and
+potentially semistable by Berger, \emph{Repr\'esentations
+\(p\)-adiques et \'equations diff\'erentielles}, arXiv:math/0102179v3,
+Theorem~0.6. In its coefficient-length filtration the
+finite inertial action on potentially semistable periods is
+unipotent because the central representation is crystalline.
+It is trivial in characteristic zero. Unramified descent gives
+semistability over \(K\). On the semistable periods the linear
+operator \(X\mapsto X\Phi-Q\Phi X\) on endomorphisms of a
+residue factor is invertible by reduction: the central pure
+return eigenvalues have equal nonzero complex absolute value,
+so none differs from another by the factor \(Q\). Hence
+\(N=0\) on the Artin object. This proves the equality of the
+zero locus with the fixed-type crystalline incidence on all
+Artin rings. The closed crystalline condition may equivalently
+be obtained from its local framed deformation quotient and
+Artin test. Passing to all Artin quotients identifies the
+completed rings, including nilpotents. On a tangent vector \(u\) the value of \(v_\tau\)
+over the dual numbers is \(\epsilon\,dv_\tau(u)\).
+The Artin criterion just proved therefore identifies the
+kernel of \(\bigoplus_\tau dv_\tau\) in the tangent space
+of \(T_K\) with the tangent space of \(C_K\).
+
+For the dimension and smoothness of \(C_K\) use weakly
+admissible filtered Frobenius modules with the fixed alternating
+pairing. Put \(f_0=[K_0:\mathbf Q_2]\) and choose symplectic
+bases in all \(f_0\) residue factors. The successive Frobenius
+matrices with fixed similitudes are torsors under \(\mathrm{Sp}_4\),
+contributing \(10f_0\) coordinates. The labelled filtrations
+are independent Lagrangian planes, contributing \(3g\).
+Changing the bases removes the auxiliary
+\(\mathrm{Sp}_4^{f_0}\); keeping an actual Galois symplectic
+frame adds \(10\). These counts can be made before either
+quotient: on Artin rings the auxiliary module bases form a
+smooth \(10f_0\)-dimensional torsor over the framed deformation,
+and the Galois frames form a smooth ten-dimensional torsor
+over the based filtered modules. Lifting the based modules
+and flags over a small extension gives admissible objects on
+forgetting coefficients, since they are strict successive
+extensions of the original admissible filtered objects.
+The crystalline equivalence and functoriality recover their
+coefficient and symplectic actions. This proves smoothness
+and dimension \(10+3g\) for the unrefined framed ring.
+
+A line in one residue space adds three variables; its stability
+under the return imposes three independent equations, and its
+eigenparameter is then determined. Keeping the other Frobenius
+matrices fixed, vary the final matrix with its fixed similitude.
+For any nonzero \(l\), the tangent map \(X\mapsto Xl\bmod El\)
+from \(\mathfrak{sp}_4\) to the quotient is onto. Indeed
+\(\mathfrak{sp}_4\) identifies with symmetric bilinear forms
+and evaluation in the first slot at \(l\) is arbitrary.
+The other lines are transported through the residue cycle.
+This proves the same smoothness and dimension for \(C_K\).
+
+At a critical label choose symplectic coordinates on \(P_\tau\)
+with \(H_\tau\) the standard Lagrangian, and let \(z_{\tau,i}\)
+be the two coordinates of the image of \(l_\tau\) in
+\(P_\tau/H_\tau=H_\tau^\vee\). On the crystalline locus this
+is precisely the variation, up to a local unit and an invertible
+basis change, of the marked eigenvector modulo the corresponding
+filtered Lagrangian: a de Rham basis in filtration degrees
+zero and one identifies the constant-term projection of the
+neutral two-jet with the filtration quotient. The two
+differentials are independent on \(C_K\) at this point.
+Indeed move only that labelled filtration by a symmetric
+graph \(S:H_\tau\to H_\tau^\vee\). Varying \(S\) gives all
+values of \(S(l_\tau)\). This works independently for all
+critical labels, without altering the return or its line.
+Thus all \(2c\) functions extend to crystalline regular
+parameters, and their specified lifts to \(T_K\) may be used.
+At each noncritical label one coefficient in the image of
+\(l_\tau\) is a unit, so orthogonality solves for one of the
+two coordinates of \(v_\tau\). At a critical label the
+equation is exactly \(z_{\tau,1}v_{\tau,1}
++z_{\tau,2}v_{\tau,2}=0\).
+
+Lift the remaining crystalline parameters to \(T_K\). Together
+with the \(g+c\) surviving \(v\)-coordinates they span its
+cotangent space by the tangent-kernel calculation. Thus they
+induce a surjection of complete local rings by successive
+lifting in the maximal-ideal filtration. The indicated \(c\)
+equations hold identically in the target. In the power series
+source they involve disjoint sets of four independent variables.
+Their initial forms over \(E\) cut out the product of
+geometrically integral quadric cones with an affine space:
+each bilinear form \(z_1v_1+z_2v_2\) is irreducible even
+over an algebraic closure. They are a homogeneous regular
+sequence; their associated graded quotient is the domain just
+described (successive reduction of initial forms, or the
+Koszul initial-form criterion). Hence the completed source is
+a domain, and its dimension is \(10+3g+(g+c)-c=10+4g\).
+The construction proves the asserted upper quotient and makes
+no smoothness assertion for the entire unrestricted incidence.
+
+Finally the forgetful morphism of the two smooth crystalline
+germs has nonzero generic Jacobian. After a finite splitting
+extension take a symplectic eigenbasis of the central semisimple
+return containing the chosen vector. Its paired basis vector
+can be taken in the reciprocal-value space, or within the same
+space for a self-reciprocal root, and then take the orthogonal
+complement. Perturb the return on the two symplectic pairs by
+the diagonal factors \(1+t,(1+t)^{-1}\) and
+\((1+t)^2,(1+t)^{-2}\). This changes only the last based
+Frobenius matrix, keeps its similitude and the line, and
+separates all four roots generically. There the linearized
+line equations in the three projective variables are invertible
+because return minus the chosen root is invertible on the
+quotient. Removing the two smooth choices of frames preserves
+this Jacobian assertion. For equal-dimensional characteristic-
+zero power series rings a generically invertible Jacobian
+forces injectivity: if a series maps to zero, the chain rule
+forces each partial derivative to map to zero after inverting
+the determinant and hence before inversion in the target
+domain. Iterating derivatives to a lowest nonzero coefficient
+contradicts its nonzero constant term. Faithful flatness
+descends this injectivity from the splitting extension to
+the original coefficient field. This proves dominance even
+at a repeated central return value.
+\end{proof}

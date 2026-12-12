@@ -1,0 +1,52 @@
+\subsection{A criterion for the remaining rational surfaces}
+
+\begin{corollary}\label{cor:any-coherent-modularity}
+Let $A/\mathbb Q$ have Galois type $\mathbf A$ or
+$\mathbf B[C_2]$ as in Proposition~\ref{prop:exhaustive-cases}.
+Let $F$ be totally real with solvable normal closure over
+$\mathbb Q$. On a smooth proper toroidal compactification of the
+full Hilbert--Siegel variety for $F$, at one neat finite level,
+suppose that a nonzero simultaneous spherical Hecke character
+occurs in some degree of the canonical or subcanonical coherent
+cohomology of the parallel scalar-weight-two bundle, with algebraic
+central weight $-2$ and smooth central character $|\cdot|_F^2$.
+After the twist $|\nu|_F^{-1}$, require its full good-place spin
+Euler polynomial at every place $v$ outside one finite set to equal
+\[
+ P_{A_F,v}(q_v^{-1/2}T)\;=\;
+ q_v^{-2}T^4 P_v(A_F,q_v^{1/2}T^{-1}).
+\]
+Then $A$ is modular in Definition~\ref{def:modularity}.
+There is one holomorphic cuspidal weight-$(2,2)$ source over
+$\mathbb Q$ with cuspidal spin transfer realizing $V_\ell(A)$
+for all $\ell$. In type $\mathbf B[C_2]$ the
+quadratic-field sources and their endomorphism labels can be fixed
+for all coefficient primes as well.
+\end{corollary}
+\begin{proof}
+Twisting the character by $|\nu|_F^{-1}$ makes the entire finite
+central action trivial, since $\nu(aI)=a^2$. The algebraic central
+weight is parallel and even. Corollary~\ref{cor:full-similitude-proper-spin}
+therefore constructs one isobaric automorphic representation
+$\Pi_F$ on $\operatorname{GL}_4(\mathbb A_F)$ with precisely
+these normalized polynomials. In particular it satisfies
+\eqref{ws:matching-D} at almost every place, separately for each
+place above a rational prime.
+
+Let $N$ be the normal closure of $F$. In type $\mathbf A$ the
+endomorphism algebra over $N$ is $\mathbb Q$. In type $\mathbf B[C_2]$ let $K$ be the quadratic field defining the geometric
+endomorphisms. If $K$ is not contained in $N$, the action of
+$G_N$ on the quadratic \'etale endomorphism algebra remains nontrivial,
+so its fixed algebra is $\mathbb Q$. If $K\subseteq N$, all
+endomorphisms are defined there. These are exactly the two cases
+of Theorem~\ref{ws:solvable-return}. That theorem and
+Theorem~\ref{ws:holomorphic} give a fixed unitary holomorphic
+source $\pi^u$ and its compatible representations at every prime.
+Its cuspidal spin transfer makes its parameter simple generic.
+Apply Lemma~\ref{lem:general-type-local-monodromy} to
+$\pi=\pi^u\otimes|\nu|$ to identify the full local parameters
+at every finite place, including monodromy. Finally
+Proposition~\ref{ws:quadratic-source} supplies the stated fixed
+quadratic sources and labels in type $\mathbf B[C_2]$. All its hypotheses hold because their rational
+endomorphism algebra is $\mathbb Q$.
+\end{proof}

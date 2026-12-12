@@ -1,0 +1,75 @@
+\begin{corollary}[An ordinary auxiliary Jacobian with permanent simple roots at three]
+\label{cor:native-simple-three-seed}
+In the local preparation preceding the construction of
+Proposition~\ref{gd:geometric-seed}, the prescribed completion at three may
+be chosen so that the auxiliary Jacobian has four distinct crystalline
+Frobenius roots at every place over three after every finite extension.
+One retains the stated marking, the dyadic and real conditions, the
+simultaneous five-point permutation image, the geometric endomorphism
+ring, and the field-intersection condition of Corollary~\ref{sp:relative}.
+For an already fixed $F$, the same assertion holds when every $F_v$ for
+$v\mid3$ trivializes the given paired module and contains the
+three-torsion field of the Jacobian of
+$C'_3:y^2=x^5+x^2-x+1$ over $\mathbf Q_3$.
+\end{corollary}
+
+Counting points on a particular good curve determines its two
+quadratic Frobenius factors. The distinct fields of the unit
+roots keep them separated under every allowed unramified power.
+
+\begin{proof}
+Write $J'_3$ for the Jacobian of the smooth projective model of
+$C'_3$. Modulo three the derivative of its defining quintic $f$
+is $2(x^4+x+1)$.
+Since $f-x(x^4+x+1)=x+1$ and $x^4+x+1$ takes the value $1$ at $-1$,
+the polynomial is separable. Its monic odd-degree equation gives a
+smooth hyperelliptic reduction with a rational Weierstrass point at
+infinity.
+On $x=0,1,-1$ the values of $f$ in $\mathbf F_3$ are $1,2,2$, so the
+number of points is $3$, including infinity. To count over
+$\mathbf F_9=\mathbf F_3[i]$ with $i^2=-1$, take in order
+\[
+ x=0,\ 1,\ -1,\ i,\ 1+i,\ -1+i,\ -i,\ 1-i,\ -1-i .
+\]
+The corresponding numbers of affine points above $x$ are
+$2,2,2,1,2,2,1,2,2$. Thus the number of projective points is $17$.
+The two point counts and the functional equation of the zeta function
+give the Frobenius polynomial
+\[
+ X^4-X^3+4X^2-3X+9=(X^2+X+3)(X^2-2X+3).
+\]
+Each quadratic has one three-adic unit root and one root of valuation
+one, so the reduction is ordinary. Fix an embedding into
+$\overline{\mathbf Q}_3$ and denote the two unit roots by $\alpha,\beta$.
+Their imaginary quadratic fields are $\mathbf Q(\sqrt{-11})$ and
+$\mathbf Q(\sqrt{-2})$. If $\alpha^h=\beta^h$ for a positive integer
+$h$, that power belongs to the intersection $\mathbf Q$. A rational
+algebraic integer of three-adic valuation zero cannot have complex
+absolute value $3^{h/2}$: squaring its absolute value gives $3^h$.
+This excludes equality. The other two roots are $3/\alpha,3/\beta$,
+so their powers are distinct as well, and slope separates the two
+pairs. Unramified residue degree raises geometric Frobenius roots to
+the corresponding power. This proves the assertion over any finite
+local extension.
+
+Take the compositum of the prescribed finite Galois extension of
+$\mathbf Q_3$ with $\mathbf Q_3(J'_3[3])$ before using
+Corollary~\ref{sp:relative}. This compositum is finite Galois and
+solvable: the wild inertia in a finite local Galois group is a
+three-group, the tame inertia quotient is cyclic, and the residue
+quotient is cyclic. All earlier local inclusions persist, and the
+corollary gives the prescribed global intersection with the same
+finite field of comparison. If $F$ already satisfies the stated
+local hypotheses, this preparation is unnecessary. At each $v\mid3$,
+both paired modules are trivial over $F_v$. Choosing symplectic
+bases gives a three-level marking for $J'_3$ on the odd-theta
+parameter variety, using its rational point at infinity. A sufficiently
+small neighbourhood of the equation has the same smooth reduction.
+The characteristic-zero finite \'etale marking cover supplies an
+analytic neighbourhood of the marked point with this property.
+Use this neighbourhood at each such $v$ in the weak-approximation
+argument of Proposition~\ref{gd:geometric-seed}. The rational chart,
+the auxiliary Hilbert conditions imposing the product of symmetric
+groups, and the real and dyadic opens are those of that proof. Hence
+the Zariski-dense specializations have all its other conclusions.
+\end{proof}

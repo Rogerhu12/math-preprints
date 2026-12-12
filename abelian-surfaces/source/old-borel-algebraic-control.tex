@@ -1,0 +1,209 @@
+\subsection{Old compactly supported character cohomology at deep algebraic weights}
+\label{sec:old-borel-algebraic-control}
+
+Fix the old tame level of the common-similitude Hilbert--Siegel datum.
+Write $\widetilde C_c$ for the genuinely completed compactly supported
+cochain complex at infinite dyadic level. Its derived locally analytic
+vectors have commuting tower, arithmetic Galois and tame Hecke actions.
+At a neat effective level a relative cellular model, after forgetting the
+Galois action, has terms which are finite sums of $C^{\rm la}(I,E)$.
+Indeed the lifts of each relative Borel--Serre cell to the compact
+$I$-tower form a free $I$-set over that cell. They give $C(I,E)$ on
+completion, whose derived locally analytic vectors are $C^{\rm la}(I,E)$
+in degree zero. One may pass to a smaller compact with Iwahori
+factorization and restore the finite symmetry in characteristic zero.
+Let $B=TN$ be the actual Borel, $B_0=T_0N_0$, and $t$ a torus element
+strictly contracting $N_0$. On smooth $N_0$-invariants use
+\[
+ U_t v=e_{N_0}tv=[N_0:tN_0t^{-1}]^{-1}
+                \sum_{x\in N_0/tN_0t^{-1}}xtv .
+ \tag{1}
+\]
+The derived character correspondence is restriction, translation and
+corestriction with this normalization. At a compact unit character
+retain its finite part as well as its differential.
+
+For a regular dominant integral weight $\kappa$, let $V_\kappa$ be the
+algebraic highest-weight representation. In the right-flag convention
+of Boxer--Calegari--Gee--Pilloni, \S4.8, the chamber is
+$0\geq k_1\geq k_2$, and the regular derived labels here are
+$(-b_\tau,-a_\tau)$ with $a_\tau>b_\tau>0$. The old Borel column
+is $R\operatorname{Hom}_{\mathfrak b}(\kappa,\widetilde C_c^{\rm la})$
+with the smooth compact character cut. On a regular cell the
+Chevalley--Eilenberg cochains in the $B_0$ direction compute the
+local analytic de Rham complex after untwisting by the group
+character. On group balls and their smaller subballs its cohomology
+in positive degrees vanishes by termwise integration. Degree zero
+consists of locally constant functions in the orbit variable. Thus
+the residual diagonal Borel action is smooth after this twist;
+compact smooth invariants are exact over $E$. The alternative
+full-character action restores the algebraic weight on this diagonal
+action. More precisely, if the untwisted smooth eigenvalue
+in (1) is $u$, the full eigenvalue is $\kappa(t)u$:
+each summand has the same torus projection $t$ and the
+algebraic character is trivial on $N$. The following lower
+bound uses the full eigenvalue.
+
+\begin{lemma}\label{lem:old-borel-uniform-lower-bound}
+The finite slopes $v_2(U_t)$ on the old compactly supported
+Borel column at any integral algebraic weight $\lambda$ are bounded
+below by a constant $L_t$ independent of $\lambda$.
+\end{lemma}
+
+The support spectral sequence bounds the slopes by those of the Levi
+terms. Subtracting a Levi highest weight from the ambient weight
+leaves a sum of positive roots and an error from an exterior power.
+These errors belong to one finite set independent of the weight.
+
+\begin{proof}
+The common-similitude group is of Hodge type and quasi-split at two,
+with Borel obtained from the standard Borels and the common-multiplier
+condition. These are the hypotheses of
+\href{https://arxiv.org/html/2502.20645v1#S4}
+{Boxer--Calegari--Gee--Pilloni, \S4.1}; Remark 2.3.31 gives the
+non-Liouville condition for each algebraic weight. In the coefficient
+normalization $CC_{\mathrm{cusp},\lambda}(M(\mathfrak g)_\lambda)$
+their Theorem 4.7.2 gives a finite Bruhat spectral sequence with
+higher Coleman terms. For a stratum $u$ the input to its Levi
+functor has homology $H_i(\mathfrak u_{P_u},M(\mathfrak g)_\lambda)$,
+in the finite-length Levi category $\mathcal O$ by Corollary 2.3.14.
+Let $\nu$ be the highest weight of a simple factor. Since the Cartan
+acts semisimply, this weight occurs in the Chevalley--Eilenberg chain
+$\bigwedge^i\mathfrak u_{P_u}\otimes M(\mathfrak g)_\lambda$.
+By PBW,
+\[
+  \nu=\lambda+\xi-\sum_{\alpha>0}n_\alpha\alpha ,
+  \qquad n_\alpha\geq0 ,
+\]
+where the possible exterior weights $\xi$ form a fixed finite set
+$S$ as $i,u$ vary.
+
+For a Levi Verma of highest weight $\nu$, the general weak bound on
+the higher Coleman slopes is $\geq\lambda-\nu$.
+This is the normalization of Boxer--Calegari--Gee--Pilloni, Theorem
+4.6.57 and Remark 4.6.62, using
+\href{https://www.ma.imperial.ac.uk/~gboxer/HigherColeman.pdf}
+{Boxer--Pilloni, \emph{Higher Coleman theory}, Theorem 6.8.3}.
+It gives the same bound for the simple $L_\nu$. Indeed, induct
+from lower to higher weights in its finite infinitesimal-character
+block. The kernel of $M_\nu\twoheadrightarrow L_\nu$ has finite
+length and all its simple factors have highest weight $\nu'<\nu$.
+The bounds $\lambda-\nu'$ on these factors evaluate at $t$ at least
+as high as $\lambda-\nu$. Apply the contravariant derived functor
+and use its triangle. This gives the induction and hence the bound
+through every finite filtration above. Positivity of $t$ gives
+\[
+        v_2((\lambda-\nu)(t))
+          \geq -\max_{\xi\in S}v_2(\xi(t))=:L_t.
+\]
+In the stratum spectral sequence apply the derived restriction
+to any bounded slope annulus below $L_t$, as in their \S4.6.46.
+All the Levi terms vanish there, so the abutment also vanishes.
+Scalar extension to $\mathbf C_2$ in that spectral sequence detects
+nonzero finite primary support. This uses the weak estimate for
+general Hodge-type data.
+\end{proof}
+
+\begin{lemma}\label{lem:old-borel-classical-control}
+On any fixed bounded slope cut, a sufficiently deep regular
+arithmetic specialization of the old Borel column in degree $i$
+identifies with the corresponding compactly supported finite-level
+$H^i$ with coefficient $V_\kappa^\vee$. The full character $\eta$
+corresponds on the finite-level side to the smooth character
+$\eta/\kappa$, including the value $\eta(t)/\kappa(t)$. The comparison
+preserves Galois, tame Hecke and the full commuting positive-torus
+action in this normalization, on whole generalized primaries.
+\end{lemma}
+
+The algebraic BGG resolution compares the highest-weight
+coefficient with its Weyl translates. On a fixed slope range the
+additional columns disappear because their positive translation
+gains an arbitrarily large valuation at sufficiently deep
+weights. The surviving Lie cohomology identifies the full primary
+with compactly supported cohomology at a finite level and with
+its smooth character.
+
+\begin{proof}
+Apply contravariant derived Lie-Hom into this same
+$\widetilde C_c^{\rm la}$ to the finite algebraic BGG resolution of
+$V_\kappa$ by $M(w\cdot\kappa)$ in degrees $-\ell(w)$, with
+$w\cdot\kappa=w(\kappa+\rho)-\rho$. The algebraic resolution
+is over a finite splitting coefficient field. The root systems
+are the labelled $C_2$ systems and the diagonal center has one
+fixed character. For every column, PBW freeness over the Borel
+and the finite Chevalley--Eilenberg resolution give Shapiro's
+identification with the corresponding Borel Lie-Hom. The finitely
+many differential operators on locally analytic vectors may be
+evaluated on smaller group balls. The algebraic Borel acts on the
+Verma by its adjoint action and highest character, with its PBW
+degree pieces lying in finite algebraic Borel modules. The residual
+diagonal action in cohomology is smooth by the regular-cell calculation,
+equivalently by the target category of $CC_{\mathrm{cusp},0}$ in
+Boxer--Calegari--Gee--Pilloni, \S4.7. Thus one can take the exact
+$N_0$-invariants and fixed smooth $T_0$ character in the resulting
+spectral sequence. All differentials commute with the normalized
+$e_{N_0}t$ on these smooth groups.
+
+Give every column the same full torus normalization as the empty-Weyl
+column. On the $w$-column its operator is operator (1) of that column
+at that weight multiplied by
+\[
+                       (\kappa-w\cdot\kappa)(t).
+\]
+Indeed the diagonal torus action on a map evaluated at its highest
+vector gives $t$ on the target divided by $(w\cdot\kappa)(t)$.
+Restoring $\kappa(t)$ throughout gives this factor. The unipotent
+index is common to all columns. The compact unit characters are
+matched by the same rule. For $w\ne1$, the valuation of the factor
+tends to positive infinity with the simple-coroot gaps of $\kappa$.
+The valuation cocharacter of $t$ is strictly dominant. Its difference
+from its $w^{-1}$ translate is a nonzero nonnegative combination of
+simple coroots. Such a rational controlling translation exists also
+at ramified places, by taking the sum of positive coroots and
+evaluating at two. By Lemma~\ref{lem:old-borel-uniform-lower-bound}
+all other columns vanish on the chosen bounded cut for sufficiently
+deep $\kappa$. Restrict the finite BGG spectral sequence to that cut.
+Its sole surviving column identifies the old Borel cohomology with
+the algebraic-source Lie-Hom by the actual augmentation of the
+resolution. In particular the comparison commutes with the arithmetic
+Galois action on the original complex.
+
+On a regular cell $R\operatorname{Hom}_{\mathfrak g}
+(V_\kappa,C^{\rm la}(I,E))$ is the de Rham complex on group balls
+after the algebraic change of frame. Its degree-zero answer is
+locally constant functions with values in $V_\kappa^\vee$; higher
+cohomology vanishes on germs. The comparison map on the tower
+pairs the tautological trivialization of the algebraic local system
+with the algebraic source vector. Locally constant coefficients
+then give the corresponding algebraic orbit functions. This map
+is compatible with the tower markings, pullback, trace and Galois
+descent, and the cell calculation proves it is a quasi-isomorphism.
+This gives the smooth direct limit of compactly supported finite-level
+complexes with coefficient $V_\kappa^\vee$, as in the Siegel statement
+of Boxer--Calegari--Gee--Pilloni, Theorem 4.8.3 (Emerton, Corollary
+2.2.18). The argument on the effective tower gives the same result
+for the common-similitude group in the same degree.
+
+Finally take $I_s=N_0T_0\bar N_s$ with $\bar N_s$ sufficiently
+deep that the smooth character $\chi$ of $T_0$ extends to this
+compact open, trivially on the two unipotents. Use a congruence
+preimage of the Borel at least as deep as the conductor. For a
+vector in a finite generalized primary let $W$ be its finite
+$U_t$-cyclic subspace. Choose $\bar N_r$ fixing $W$ and $m$ with
+$t^{-m}\bar N_st^m\subset\bar N_r$. For $v\in W$,
+\[
+ e_{I_s,\chi}t^mv=e_{N_0}e_{T_0,\chi}e_{\bar N_s}t^mv
+                  =e_{N_0}t^mv=U_t^mv .
+\]
+For the first equality, the normalized Haar measure on
+$I_s=B_0\bar N_s$ is the product of the two normalized measures:
+it is the unique left-$B_0$, right-$\bar N_s$ invariant probability
+measure on this compact transitive product space. The last equality
+uses $tN_0t^{-1}\subset N_0$. Since the chosen slope is finite,
+$U_t$ is invertible on $W$, so $W$ already belongs to the fixed
+$I_s$ character space. Conversely (1) there is the normalized
+$I_s$ correspondence by the same equality with $m=1$ and $r=s$.
+Finite-level pullback and trace identify this character subspace
+with the finite-level coefficient cohomology. This realizes the
+whole primary at an actual level and preserves the other commuting tests.
+\end{proof}

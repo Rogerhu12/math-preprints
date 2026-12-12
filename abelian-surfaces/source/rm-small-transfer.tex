@@ -1,0 +1,303 @@
+\subsection{Transfer from a plane with residue field of order three}
+\label{sec:asm-transfer-small-plane}
+
+Let $K$ be the imaginary quadratic field of definition of the
+real multiplication by $E$. Write $\eta_K$ for its quadratic
+character and $\omega$ for the mod-three cyclotomic character.
+Here the characters of a residual plane refer to the covariant
+Tate module. For a quadratic field $J$ write $\Delta_J$ for its
+discriminant.
+
+\begin{theorem}\label{thm:asm-rm-small-transfer}
+Assume that three is inert in $K$ and is split or ramified in
+$E$, and that $A$ has good nonordinary reduction at three.
+Unless the conclusion of Corollary~\ref{cor:rm-finite-parameters}
+holds, there is an even character
+$\nu:G_\Q\to\mathbf F_9^\times$ of order dividing four
+whose restriction to inertia at three is $\omega$.
+It is unramified at every good prime different from three.
+If three ramifies in $E$, then $\nu=\omega\eta_K$.
+
+Put $\xi=\nu^2$. The character $\xi|_{G_K}$ is unramified at
+every finite place. The following restrictions hold.
+\begin{enumerate}
+\item If $\xi$ is nontrivial, every prime ramified in its real
+quadratic field $J$ ramifies in $K$. In addition,
+every odd prime ramified in that field is one modulo four.
+\item At a prime of $K$ above each odd rational prime $q$
+ramified in $K$, the unramified character $\xi|_{G_K}$ takes
+the value $\left(\frac{-3}{q}\right)$ on Frobenius. At two ramified in $K$,
+the corresponding value is $-1$ if $A_K$ has potentially
+toric reduction there.
+\end{enumerate}
+For any good $q\ne3$ write $w$ for its residue in
+$\mathbf F_3^\times$ and $v=\nu(\operatorname{Frob}_q)$. The
+covariant polynomial on the original $A[3]$ is constrained by
+\[
+ P_q(X)=
+ \begin{cases}
+ (X^2-v)(X^2-v^{-1}) & \text{if $q$ is inert in $K$},\\
+ (X-a)(X-a^3)(X-v/a)(X-(v/a)^3)
+           & \text{if $q$ splits in $K$},
+ \end{cases}
+\]
+where some $a\in\mathbf F_9^\times$ with $a^4=w$ is allowed in
+the second line.
+\end{theorem}
+
+First compute the possibilities over the maximal order from the
+plane with the specified residual property. Separating the odd
+and two-primary parts of a group element then gives polynomial
+restrictions which survive lattice changes.
+
+\begin{proof}
+Use the model of Proposition~\ref{prop:rm-maximal-polarization}.
+Choose the plane $s$ with zero \'etale rank at the place
+over three, as in the proof of
+Corollary~\ref{cor:rm-three-good-nonordinary}. Such a plane
+exists because the split ranks add to at most one and in
+the ramified case the total rank is even. Its residue field
+is $\mathbf F_3$. The absolute ramification index of $K$ at
+three is one, so the finite flat subgroup and quotient
+argument of Theorem~\ref{thm:rm-imaginary-split-three-supersingular}
+excludes an unramified constituent. If $s$ is absolutely
+irreducible then so is its restriction to $K(\zeta_3)$ by
+the cyclic inertia calculation in that proof.
+Proposition~\ref{prop:rm-imaginary-small-residue} now applies
+over the imaginary quadratic $K$ with residue field $\mathbf F_3$.
+Proposition~\ref{prop:rm-frobenius} and
+Corollary~\ref{cor:rm-finite-parameters} give the claimed
+description. Thus if the conclusion fails, the plane is
+reducible over $\overline{\mathbf F}_3$.
+
+The two characters have product $\omega$ by
+Proposition~\ref{prop:rm-blocks}. Their restrictions
+to inertia at three are $\theta,\theta^3$, where $\theta$ is
+fundamental of niveau two. Indeed each character on the local
+group kills wild inertia and has tame order dividing eight
+since the residue field has order nine. The allowed digits in
+\cite[Corollary~3.4.4]{Raynaud74} are zero and one because the
+ramification index is one. Of the exponents $0,1,3,4$, the only
+pair summing to four modulo eight without exponent zero is
+$1,3$. A stable line over $\overline{\mathbf F}_3$ and its
+coefficient Frobenius conjugate therefore have distinct inertia
+characters. They span the plane. In particular, for one
+character $\chi$ of $G_K$,
+\[
+        s=\chi\oplus\chi^3,\qquad
+        \chi^4=\omega|_{G_K},\qquad
+        \chi(G_K)=\mathbf F_9^\times .
+\]
+Indeed the coefficient Frobenius permutes the two lines and
+its square fixes each, and inertia already supplies order eight.
+
+Fix complex conjugation $\tau$, which is outside $G_K$, and
+write $\chi^\tau(h)=\chi(\tau h\tau^{-1})$. Define
+$\nu|_{G_K}=\chi\chi^\tau$ and $\nu(\tau)=1$. This gives a
+character by invariance and $\tau^2=1$. It satisfies
+\[
+ \nu(g)=\chi(g^2)\quad(g\notin G_K),\qquad
+ \nu^4=1,
+\]
+the first identity by expanding $(h\tau)^2$ and the second
+since $(\chi^\tau)^4=\omega|_{G_K}$. On $G_K$ conjugation of
+$\chi$ by any element outside $G_K$ agrees with conjugation
+by $\tau$. Taking an arithmetic Frobenius lift at three, this
+conjugation cubes tame inertia, hence $\nu$ restricts to
+$\theta^4=\omega$ on that inertia. At every other good prime
+inertia fixes the geometric endomorphisms by the faithful
+Tate realization and acts trivially on the three-adic Tate
+module. It therefore lies in $G_K$ and kills both factors
+of $\nu$.
+
+If three ramifies in $E$, there is a unique residue plane
+and the automorphism of $E$ acts trivially on its residue
+field. Thus $s^\tau\simeq s$. Comparison on inertia at three
+gives $\chi^\tau=\chi^3$ since $\theta^3\ne\theta$.
+Then $\nu|_{G_K}=\omega|_{G_K}$, and evenness of $\nu$
+gives $\nu=\omega\eta_K$.
+
+For the split case consider inertia over $K$ away from three.
+At potentially toric reduction all the eigenvalues on both
+planes are signs by the toric calculation in the proof of
+Theorem~\ref{thm:rm-negative-quadratic}. At potentially good
+reduction take any element of the finite inertia image.
+Its two-primary part is a power of the element, obtained by
+taking the exponent one modulo the two-part of its order and
+zero modulo the odd part. This preserves both residual
+character values. Let $j$ be the corresponding special-fibre
+automorphism. It commutes with $E$. The argument of
+Theorem~\ref{thm:rm-negative-quadratic} excludes a primitive
+eighth root, since $E=\Q(\sqrt2)$ would make three inert in
+$E$. If one character value has order four, $E[j]$ admits
+$E(i)$ as a quotient, by evaluating a characteristic-zero
+eigenvalue lifting that value. Here reduction preserves the
+order of two-power roots. The degree bound four proved there
+makes this quotient an isomorphism since $E$ is real. It
+follows that $j^2=-1$ on the entire Tate module. Both
+characters then have order four on this element: the other
+plane on $G_K$ is $s^\tau$, since the two coefficient primes
+are exchanged. If neither has order four, both have squares
+one. In either case their squares have product one. Together
+with the inertia calculation at three and the ramified
+coefficient case this proves unramifiedness of $\xi|_{G_K}$.
+
+Rational inertia at an unramified prime of $K$ is contained
+in $G_K$. Thus the prime divisors of $\Delta_J$ must divide
+$\Delta_K$. At an odd ramified prime of $J$, $\nu$ on inertia
+has order four and kills wild inertia. Conjugation by rational
+Frobenius raises the value on a tame generator to the $q$th
+power by \cite[Tag 09EE]{OLStacks}, as explained in
+Corollary~\ref{cor:rm-negative-splitting}. Since $\nu$ is a
+character this forces $q\equiv1\bmod4$.
+
+For the Frobenius constraint let $q$ be odd and ramified in
+$K$. It differs from three. Take a lift $u$ of a tame
+generator in rational inertia and a Frobenius lift $F\in G_K$
+at $q$, possible since the residue degree is one. Then $u$
+lies outside $G_K$ and $u^2$ belongs to inertia over $K$.
+The character $\chi$ kills wild inertia, so the same tame
+relation gives
+\[
+    \frac{\chi^\tau(F)}{\chi(F)}
+       =\chi(u^2)^{(1-q)/2},\qquad
+    \chi(u^2)^{q-1}=1.
+\]
+The first equality evaluates $uFu^{-1}F^{-1}$ and the
+second evaluates $Fu^2F^{-1}$. Hence the ratio is a sign,
+and $\xi(F)=\chi(F)^4=\omega(F)$, as asserted. If two is
+ramified in $K$, choose any $u$ in rational inertia outside
+$G_K$ and again a Frobenius lift $F\in G_K$. Their commutator
+lies in inertia over $K$, where $\chi$ has sign values under
+the stated potentially toric hypothesis. This gives
+$\xi(F)=\omega(F)=-1$.
+
+Finally, if three splits in $E$, the two planes on $G_K$
+give exactly the split-prime formula with $a=\chi(F)$.
+For $g\notin G_K$ the two planes are exchanged and the
+polynomial is $\det(X^2I_2-s(g^2))$ by block elimination.
+Its two roots in the variable $X^2$ are $\nu(g),\nu(g)^3$.
+If three ramifies in $E$, reduction modulo three has two
+layers given by the unique plane and its twist by $\eta_K$.
+Indeed a uniformizer can be chosen with square in $\Q_3$
+and conjugate its negative, so multiplication by the
+uniformizer identifies the layers with precisely this twist.
+On $G_K$ the two layers coincide and $\chi^\tau=\chi^3$,
+giving the split formula. An outside element interchanges
+the two distinct character lines on the first layer and
+its square acts there by $\chi(g^2)=\nu(g)\in\{1,-1\}$.
+Both layers thus have polynomial $X^2-\nu(g)$. This proves
+the inert formula as well. The comparison of stable lattices
+in Theorem~\ref{thm:rm-three-field} transfers the polynomials
+back to the original surface.
+\end{proof}
+
+\begin{corollary}\label{cor:asm-rm-small-transfer-example}
+Under the hypotheses of Theorem~\ref{thm:asm-rm-small-transfer}
+the automorphic description holds in each of the following
+cases:
+\begin{enumerate}
+\item $K=\Q(\sqrt{-55})$.
+\item The discriminant of $K$ is odd, every prime dividing it is
+three modulo four and at least one is two modulo three. This
+includes $K=\Q(\sqrt{-1771})$.
+\item Three ramifies in $E$ and some odd $q$ ramified in $K$
+is two modulo three.
+\item $K=\Q(i)$ and $A_K$ has potentially toric reduction
+at the prime over two.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+For discriminant $-55$, the prime eleven forces $\xi$ to be
+nontrivial because $\omega(\operatorname{Frob}_{11})=-1$.
+Only five can ramify in $J$, so $J=\Q(\sqrt5)$. Yet five
+is a square modulo eleven, giving the forbidden value $+1$
+there. In the second case no prime is eligible to ramify in
+$J$, so $\xi$ must be trivial. The prime which is two modulo
+three contradicts its Frobenius value. Here $1771=7\cdot11\cdot23$
+and $-1771$ is one modulo four and two modulo three.
+In the third case $\nu=\omega\eta_K$ makes $\xi$
+trivial, contradicting the specified Frobenius sign. In the
+fourth case the sign at two forces $J$ to be a real quadratic
+field ramified only at two, hence $\Q(\sqrt2)$. The compositum
+$KJ=\Q(\zeta_8)$ is totally ramified at two, since
+$(1+T)^4+1$ is Eisenstein. This contradicts unramifiedness
+over $K$.
+\end{proof}
+
+\begin{corollary}\label{cor:asm-rm-all-three-types}
+Suppose that three is inert in the imaginary quadratic field
+$K$, and $A$ has good nonordinary reduction at three.
+Assume $E\ne\Q(\sqrt2)$, or impose the following local
+conditions when $E=\Q(\sqrt2)$:
+\begin{itemize}
+\item at two, $A_K$ has semistable or potentially toric reduction,
+\item at every odd bad prime $q\ne3$ unramified in $K$ which
+is split and one modulo eight or inert and three modulo eight,
+$A_K$ has semistable or potentially toric reduction.
+\end{itemize}
+If the automorphic description fails, there is a real quadratic
+field $J$ or the trivial field $\Q$ such that $JK/K$ is
+unramified at all finite places and its quadratic character has
+Frobenius value $\left(\frac{-3}{q}\right)$ at every odd
+ramified prime of $K$. The value at two is $-1$ if two is
+ramified in $K$ and $A_K$ has potentially toric reduction
+there. In particular, the automorphic description holds for
+$K=\Q(\sqrt{-55})$, and for $K=\Q(i)$ with potentially
+toric reduction over $K$ at two, under the assumptions just given.
+\end{corollary}
+
+When three is inert in the coefficient field, the residual characters
+give an even quadratic character whose restriction to $G_K$ can be
+tested on inertia prime by prime. Tame conjugation controls its
+ramification, and a commutator calculation fixes its Frobenius values
+at the indicated ramified primes. For the two specified fields these
+values exclude every real quadratic character that could give the
+obstruction.
+
+\begin{proof}
+If three is split or ramified in $E$, use
+Theorem~\ref{thm:asm-rm-small-transfer}. When three is inert in
+$E$, use the characters $\chi,\lambda$ constructed in
+Theorem~\ref{thm:rm-inert-three-polynomials}. Take $J$ to
+be the field of the even character $\lambda\omega\eta_K$.
+On $G_K$ its value is $\chi^4\omega$. At three the two factors
+agree on inertia. For a prime away from three,
+Theorem~\ref{thm:rm-negative-quadratic} excludes order eight
+in $\chi$ on inertia over $K$ when $E\ne\Q(\sqrt2)$: its
+special-fibre argument only uses the local inertia action
+commuting with $E$. The signs in potentially toric reduction
+and the unipotent action in semistable reduction exclude it
+as well. At an odd prime $q$ ramified in $K$, take a lift
+$u$ of a rational tame generator. Then $\chi(u^2)$ is fixed
+by cubing since $u$ is outside $G_K$ and commutes with $u^2$.
+Its square is one. Wild inertia is killed by $\chi$, so the
+whole inertia over $K$ has sign values. At an odd $q\ne3$
+unramified in $K$, a rational tame generator $t$ lies in
+$G_K$. If $\chi(t)$ has order eight, tame conjugation by
+Frobenius raises it to the $q$th power. Conjugation on
+$\chi$ is trivial at a split prime and is cubing at an inert
+one. This forces exactly one of the congruences listed in
+the local hypotheses. A good prime has trivial inertia on
+the three-adic Tate module. These arguments establish the
+asserted unramifiedness also for $E=\Q(\sqrt2)$.
+
+At an odd ramified prime use $u,F$ of the proof of
+Theorem~\ref{thm:asm-rm-small-transfer}. The quotient
+$\chi(uFu^{-1})/\chi(F)$ is a sign by the inertia calculation,
+and equals $\chi(F)^2$ by cubing. Thus $\chi(F)^4=1$.
+At two ramified with potentially toric reduction, the same
+commutator belongs to inertia over $K$, where the character
+has sign values. This gives the stated values of
+$\chi^4\omega$ at both kinds of primes.
+
+For discriminant $-55$, the required sign at eleven forces
+$J\ne\Q$. Since $JK/K$ is unramified, the discriminant
+of $J$ is supported on five and eleven. Only five among the
+positive squarefree integers $5,11,55$ is one modulo four.
+Thus $J=\Q(\sqrt5)$, which has the wrong sign at eleven.
+For $K=\Q(i)$ the same total ramification argument as in
+Corollary~\ref{cor:asm-rm-small-transfer-example} excludes
+the only real quadratic possibility $\Q(\sqrt2)$, while
+the required sign at two excludes $J=\Q$.
+\end{proof}

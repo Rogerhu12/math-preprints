@@ -1,0 +1,222 @@
+\begin{lemma}[Changing the fan in the integral period calculation]
+\label{lem:period-fan-change}
+On a smooth toroidal chart in characteristic zero over
+$C=\widehat{\overline{\mathbf Q}_p}$ take all Kummer roots of its
+boundary coordinates, and take an affinoid perfectoid cover in
+the remaining smooth coordinates. A smooth toroidal subdivision induces
+an almost isomorphism on the derived direct image of the completed
+integral structure sheaf, also modulo $p^a$ for any $a\ge1$.
+The same holds for restriction to the reduced boundary, and hence
+for the cone of this restriction. These almost assertions use the
+maximal ideal of $\mathcal O_C$ independently of the subdivision
+and of a finite tame change of cocharacter lattice.
+\end{lemma}
+
+Integral sections on the log affinoid perfectoid chart give an
+almost comparison for the derived sections. Keeping the
+annihilator fixed while taking subdivisions and tame lattice
+changes gives the required uniformity.
+
+\begin{proof}
+The finite toroidal charts are locally noetherian over
+$\operatorname{Spa}(\mathbf Q_p,\mathbf Z_p)$ with fine saturated
+divisor log structure. Work first on the product of the smooth
+base with the monoid chart for the sharp fine saturated monoid
+$P=\mathbf N^r$ of boundary exponents. The base has trivial log
+structure and carries the given affinoid perfectoid pro-\'etale
+cover. Its product with the charts for $\frac1n P$, ordered by
+divisibility over all $n\geq 1$, is log affinoid perfectoid by
+Diao--Lan--Liu--Zhu, \emph{Logarithmic adic spaces: some
+foundational results}, Lemma~5.3.4. In particular the limit
+monoid is divisible by every positive integer. Strict \'etale
+localization to a toroidal chart and rational localization at
+a finite stage are Kummer \'etale maps of affinoids, so their
+pullbacks keep this property by Lemma~5.3.8 there. Every rational
+open of the associated space is obtained this way by the proof
+of Lemma~5.3.6. For a boundary intersection with the induced log
+structure the immersion at finite level is strict and closed,
+so Lemma~5.3.7 applies. Its associated space sees the reduced
+equations because every root of a vanishing coordinate vanishes
+in a uniform perfectoid ring. On these charts their
+Theorem~5.4.3(1)--(3) identifies the completed integral sections
+with $R^+$ for the associated space $\operatorname{Spa}(R,R^+)$,
+and gives almost vanishing in positive degrees. Modulo $p^a$ it
+gives $R^+/p^a$ up to almost isomorphism with the same vanishing.
+
+On the $v$-site over $C$ keep this characteristic-zero space and
+its integral structure sheaf. Scholze, \emph{\'Etale cohomology
+of diamonds}, Theorem~8.7 gives the sheaf property and sections
+$R^+$, and Proposition~8.8 gives almost vanishing in positive
+degrees since this space is affinoid perfectoid. Multiplication by
+$p^a$ on the integral sheaf is injective over $C$, so its cone
+gives the same calculation modulo $p^a$. Both comparisons use the
+natural maps from integral sections to derived sections on each
+chart. They therefore agree in the almost category on the
+affinoid perfectoid basis and its restrictions, and descent on
+that basis identifies the two calculations on arbitrary analytic
+opens. All roots remove a finite
+lattice change: the rational cones and their divisible exponent
+groups then agree. In a smooth chart write $x,y$ for two of its
+parameters. The star subdivision at the sum of the two primitive
+generators inserts the two charts of the blowup of $(x,y)$. After
+taking the roots their ratio coordinates are all $(y/x)^{1/m}$
+on the first chart and the reciprocal coordinates on the second,
+with their monomial relations. Denote the resulting modification by
+$Y\to X$, its center by $D$, and its inverse image by $Y_D$.
+Over $D$ the ratios give a relative projective line with every
+root of its affine coordinate, covered by these two discs.
+
+In $v$-sheaves the square with rows $Y_D\to Y$ and $D\to X$ is
+a pushout. To check this, first $Y\to X$ is a $v$-cover: every
+valuation field with a map to $X$ lifts to the chart in which
+the ratio of its two nonzero coordinates is integral; if only
+one is zero choose the corresponding chart, and over the center
+choose a section. All the compatible ratios are supplied by the
+given roots, and the two charts are quasi-compact locally over
+$X$. Two such lifts over a valued field agree if either coordinate
+is nonzero, or both lie over $D$. Thus the diagonal together
+with $Y_D\times_DY_D$ covers the relation $Y\times_XY$
+in the $v$-topology, also after base change, by the same valuative
+criterion. Descent for the map $Y\to X$ now gives precisely the
+pushout equivalence for sheaves of sets. It is a homotopy pushout
+as well: $Y_D\to Y$ is a monomorphism, a pushout of discrete
+spaces along an injection is discrete, and sheafification
+preserves colimits. This argument applies after pulling back to
+any analytic open of $X$.
+
+For an affinoid perfectoid chart of $D$, sections on the two discs
+of $Y_D$ are restricted series in the nonnegative and the
+nonpositive rational exponents; their intersection chart is the
+Laurent algebra on all rational exponents. The coefficients tend
+to zero off finite sets by definition of the completed root
+algebra. Splitting the exponents by sign proves surjectivity of
+the difference map with integral norm at most one, and its kernel
+is exactly the diagonal constants. The two-chart complex computes
+the derived sections almost by the affinoid perfectoid theorem.
+Thus $D\to Y_D$ induces an almost isomorphism on these sections
+and all their restrictions. Applying derived sections of the
+integral sheaf to the pushout square now gives the same conclusion
+for $X\to Y$ on pullback. The square restricts to the reduced
+boundary as well. One may check this on its coordinate components
+and intersections by the finite closed $v$-cover. This use of
+restriction only involves the reduced boundary, independent of
+possible multiplicity in a pulled-back equation.
+
+It remains to dominate the prescribed smooth subdivisions by the
+indicated elementary ones, locally on the cone complex. Starting with a
+smooth cone complex and an integral supporting linear form, if
+one cone has rays of both strict signs, choose an opposite-sign
+pair of its generators for which the ordered pair of their absolute
+values, sorted in decreasing order, is lexicographically maximal
+among all such pairs. Subdivide their smooth two-dimensional face
+by their sum. In each subdivided cone an opposite-sign pair
+involving the new ray replaces one of these old rays of the same
+sign by one with strictly smaller absolute value; the other ray
+was already in the same old cone. All other pairs were old, and
+the selected two generators now lie in no common cone.
+For a finite complex the largest pair or the number of pairs
+attaining it strictly decreases. The procedure terminates and
+no cone then crosses the hyperplane. Repeat on the finite
+supporting hyperplanes of the prescribed subdivision; a list
+already resolved stays resolved. All steps preserve smoothness
+since replacing one basis vector by the sum of two is unimodular.
+The result refines the prescribed subdivision. For a smooth
+subdivision $X'$ of a smooth initial cone complex, produce in
+this way a smooth domination $Z$ by steps from $X$, then a
+further domination $Z'$ by steps from $X'$ refining $Z$.
+On the sequence $X\leftarrow X'\leftarrow Z\leftarrow Z'$
+the composites of the first two and of the last two pullback maps
+are almost isomorphisms. In the almost category the middle map
+has both a left inverse and a right inverse, so it and the first
+map are isomorphisms. One may use smooth common refinements of
+rational fans throughout. The argument is local on each finite
+chart complex and all identifications are the natural pullbacks,
+so it descends even when no order of subdivisions is fixed on
+all arithmetic cusp translates. Almost zeros stay almost zero
+under successive extensions since the ideal of positive valuation
+is idempotent. Reduction modulo $p^a$ follows by the two-term
+coefficient triangle. In particular the errors across all the
+tame levels are killed by any one fixed positive-valuation scalar.
+\end{proof}
+
+\begin{proposition}[The actual tame spans on the logarithmic generic fiber]
+\label{prop:actual-log-positive-torsor}
+On the smooth characteristic-zero toroidal compactification of a
+neat Hilbert--Siegel Shimura variety choose a smooth fan with
+normal-crossings boundary. Keep all adelic components. A finite
+system of effective tame normal level covers and their intermediate
+Hecke spans on the open Shimura variety gives a system of genuine
+finite coverings on the Kummer-\'etale site of this compactification
+using normalized models. In particular the positive-to-Iwahori
+cover, whenever its open marking is the effective diamond torsor,
+has regular diamond sets of lifts at logarithmic geometric points,
+also above the boundary. On cochains of period pullbacks, finite
+traces and their double-coset identities are the corresponding
+sums on lifts. The assertion holds through smooth common toroidal
+refinements for integral period comparisons up to almost isomorphism.
+\end{proposition}
+
+A Kummer cover makes the finite morphisms manageable in
+logarithmic coordinates. Pullback and summation over lifts then
+define the correspondences on the integral period sheaves and
+respect composition.
+
+\begin{proof}
+Apply the rigid Abhyankar lemma of Diao--Lan--Liu--Zhu,
+Proposition~4.2.1, at each level after passing to a finite common
+normal cover on the open Shimura variety. Its hypotheses are a
+smooth rigid space over a nonarchimedean field of characteristic
+zero, a normal-crossings divisor, and a finite \'etale surjection
+on its complement. These are exactly the generic-fiber
+toroidal setting and the neat level covers in question.
+The resulting finite normal extension has the divisor log
+structure and is Kummer \'etale. It is unique as a normalization:
+on an affinoid this is integral closure in the finite extension
+of the rings of meromorphic functions of the components.
+Every deck automorphism extends by this description. Finite
+Kummer \'etale objects are \'etale locally obtained from standard
+Kummer covers and strict \'etale maps (loc. cit., Remark~4.1.18
+and Lemma~4.2.6). In such a standard chart, after adjoining the
+indicated roots, the saturated log fiber product splits the Kummer
+cover into sheets indexed by the root characters. Thus all the
+finite covers are locally constant finite sets in that topos.
+Any equivariant map between the level-normalized covers which
+is an isomorphism on the complement is an isomorphism of these
+locally constant objects: trivialize both on a further Kummer
+cover, use normality and the equality of connected components
+with those meeting the complement in the local basis from
+Proposition~4.2.1. It follows in particular that the torsor map
+$X'\times \Delta\to X'\times_X^{\rm fs} X'$ is an isomorphism,
+because this is the actual torsor identity on the open. Here
+the fiber product is in fs log adic spaces. The argument applies
+componentwise if a normal level is disconnected.
+
+Pullback along any given finite leg and sum over its lifts define
+the cochain maps, for example using the resolution by products
+of geometric stalks and its iterations on the Kummer-\'etale
+site. These resolutions exist since this topos has logarithmic
+geometric points detecting sheaves (loc. cit., Lemma~4.4.4).
+On a finite locally constant cover the stalk of a finite direct
+image is the product indexed by the set of lifts, which can be
+checked after trivializing the cover. Products of finite direct
+images therefore commute with the terms of the stalk resolution;
+its natural augmentation gives the same maps on derived sections.
+On a common normal cover the Mackey formula is just the
+disjoint-coset partition of a finite sum. This verifies strict
+corresponding identities before reduction and bounded products.
+For the Hodge--Tate sheaf a tame Hecke span acts on the level away
+from $p$, leaving the marked $p$-adic local system and period
+flag unchanged. Thus restriction to each of the flag open pairs
+commutes with every such span, by pulling the same pair back to
+the common cover. A finite level diagram may be defined on compatible
+toroidal refinements: the projective transitions and simultaneous
+Hecke legs are Lan, \emph{Integral models of toroidal
+compactifications with projective cone decompositions},
+Propositions~7.1, 7.3; the cusp torus description is its
+(7.10)--(7.14). In the same geometric cone the finite map of
+lattices gives the Kummer normalization above, by that chart
+description. Lemma~\ref{lem:period-fan-change} compares further
+smooth refinements and their restrictions to the reduced boundary.
+The conclusion only uses the generic-fiber logarithmic topos
+and integral \emph{period sheaves} on it.
+\end{proof}

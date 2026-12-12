@@ -1,0 +1,504 @@
+\section{A split torus of rank one at two}
+\label{sec:asmp-toric-one}
+
+Let $K/\mathbf Q_2$ have degree $g$, residue degree $f$ and residue
+cardinality $Q$. Use a sufficiently large finite coefficient field
+$E/\mathbf Q_2$, enlarging it to split the residue factors and the
+labelled embeddings. Use the cohomological convention: the fixed
+similitude is $\varepsilon^{-1}$, and $E(-1)$ has filtration number
+one. In the local deformation problems all symplectic frames are
+retained.
+
+\subsection{The old eigenvalue}
+
+\begin{proposition}\label{prop:asmp-toric-one-reading}
+Let $B/K$ be an abelian surface with semistable reduction of toric
+rank one, with split torus and constant period lattice. Put
+$V=H^1_{\rm et}(B_{\overline K},E)$. It has a trivial line $L$
+with $W=L^\perp/L$ crystalline of labelled weights $0,1$. The
+linear Frobenius $\Phi=\varphi^f$ on one residue factor of its
+semistable module has roots
+\[
+                 1,\quad \alpha,\quad Q/\alpha,\quad Q ,
+ \qquad |\iota\alpha|=\sqrt Q
+ \quad\text{for each complex embedding }\iota.
+\]
+The monodromy has rank one and image the first line. If an actual
+scalar-two automorphic source at this place has globally generic simple cuspidal
+spin transfer, local compatibility of this transfer with its packet,
+and the indicated semisimplified unramified Weil parameter, the
+Siegel parahoric space has dimension one. Its unpowered geometric
+eigenvalue in the normalization of
+Proposition~\ref{prop:odd-rm-dyadic-period-slice} is $1$.
+\end{proposition}
+
+The Raynaud filtration identifies the two outer unramified
+characters and the weight-one crystalline middle. Monodromy has
+rank one and connects the outer return values. The resulting
+local packet calculation gives a Siegel-parahoric vector with
+arithmetic reading one.
+
+\begin{proof}
+Use C.~Gunton, \emph{Semistable abelian varieties and maximal
+torsion $1$-crystalline submodules}, arXiv:1812.07936,
+(2.3), (2.13) and Proposition~2.14. The variety is semistable over
+a complete mixed-characteristic discrete valuation field with
+finite residue field. Write $Y$ for its period lattice and $G$
+for the extension of the good elliptic part $B_0$ by the split
+torus. At every $n=2^m$ the uniformization gives
+$0\to G[n]\to B[n]\to Y/nY\to0$; the projection sends a lift to
+its multiple by $n$ in the period lattice, up to the choice of
+sign of the period map. There is also
+$0\to\mu_n\to G[n]\to B_0[n]\to0$ over $\overline K$:
+a lift of an $n$-torsion point can be adjusted by an $n$-th root
+in the torus. The transition maps on these finite groups are
+surjective. Take inverse limits, extend coefficients and dualize.
+The resulting successive subquotients are $E$, $H^1(B_0)$ and
+$E(-1)$. The first line is isotropic. Its orthogonal is the
+middle step since the alternating form maps to $E(-1)$ and
+there is no map from $H^1(B_0)$ to $E(-1)$: the linear Frobenius
+roots on the good part have complex absolute value $\sqrt Q$,
+by the finite-field elliptic curve bound and the determinant
+$Q$, whereas the target root is $Q$. The crystalline comparison
+for the good elliptic curve gives precisely that polynomial
+on the middle term. One can compute the two roots on the
+special fibre from the relation
+$\Phi^2-a\Phi+Q=0$ for its Frobenius isogeny, with
+$a=Q+1-\#B_0(k_K)$; in the repeated case the determinant and
+this same relation suffice.
+
+By O.~Brinon, \emph{Filtered $(\varphi,N)$-modules and
+semi-stable representations}, Theorem~2.4, the representation
+is semistable and is not crystalline: the toric rank is positive.
+The comparison is exact on semistable representations, giving the
+displayed roots. The relation $N\Phi=Q\Phi N$ allows only the
+map from the simple $Q$-line to the simple $1$-line, by the
+absolute values. This map is nonzero since otherwise the
+representation would be crystalline.
+
+For the packet use unitary normalization. The four values have
+absolute values $Q^{-1/2},1,1,Q^{1/2}$ and the extreme two are
+positive real. The local transfer is generic as a local component
+of the globally generic $\mathrm{GL}_4$ transfer: fix all other
+entries of a decomposable vector with nonzero Whittaker coefficient
+to obtain a nonzero local Whittaker functional. By Zelevinsky,
+\emph{Induced representations of reductive $p$-adic groups II},
+Theorem~9.7, the segments are pairwise unlinked. The extremes
+must form one length-two segment: if they did not, they would
+be linked singletons, and neither middle value is a norm step
+from either extreme. The middle values give two singleton
+segments, even if equal.
+
+Choose $\sigma$ unramified with
+$\sigma(\varpi^{-1})=\alpha/\sqrt Q$ in the chosen complex
+realization, and put $\chi=\sigma^{-1}$, $\nu=|\cdot|_K$.
+The exclusions $\chi^2=\nu^{\pm1}$ and
+$\chi=\nu^{\pm3/2}$ are impossible by unitarity. By
+Gan--Takeda, \emph{Theta correspondences for $\mathrm{GSp}(4)$},
+Proposition~13.1(v), the type IIa representation
+$\chi\operatorname{St}_{\mathrm{GL}_2}\rtimes\sigma$ has
+parameter $\sigma\oplus S_2\oplus \sigma^{-1}$ of similitude
+one, where $S_2$ is the two-dimensional Deligne factor. This
+is exactly the parameter just determined. Its alternating form
+is unique up to commuting changes of basis: the Steinberg
+summand has a unique form up to scale, while the two singletons
+are dual or form a single alternating multiplicity plane. The
+centralizer consists of a scalar $z$ on the Steinberg summand
+and the commuting matrices on the other plane of determinant
+$z^2$. For distinct characters this is a torus, and for equal
+characters the second matrix is $z$ times an arbitrary element
+of $\mathrm{SL}_2$. Both groups are connected. The component
+group in the main theorem of Gan--Takeda, \emph{The local
+Langlands conjecture for $\mathrm{GSp}(4)$}, part (ii), is
+therefore trivial, so the given member is this one.
+
+Apply Miyauchi--Yamauchi, \emph{An explicit computation of
+$p$-stabilized vectors}, Proposition~2.3 and
+\S\S7.1.2, 7.2.2. The Siegel parahoric has the required
+Iwahori decomposition, the translation is positive in its
+Siegel Levi, and the inducing characters are unramified with
+the exclusions just checked. There is one invariant line.
+Its normalized Jacquet reading is
+$(\nu^{-1/2}\chi\sigma)(\varpi^{-1})=Q^{-1/2}$.
+The three entries of a symmetric two-by-two matrix give the
+three root factors in the Siegel modulus. Thus passing to the
+raw translation multiplies by $Q^{3/2}$. The geometric
+normalization contributes $Q^{2-3}$, giving one.
+\end{proof}
+
+\subsection{Two local deformation problems}
+
+At the framed representation of
+Proposition~\ref{prop:asmp-toric-one-reading} consider the following
+functors of local Artin $E$-algebras with residue field $E$.
+Use continuous lifts, fixed multiplier $\varepsilon^{-1}$, and
+direct summands for all flags.
+\begin{itemize}
+\item In $\mathcal P$ retain a stable line lifting $L$, with
+unramified character of variable return $S$, and require
+the middle quotient to be crystalline of labelled type $0,1$.
+\item In $\mathcal D$ impose semistability of the full lift
+with labelled type $0,0,1,1$ and do not retain a line.
+\end{itemize}
+Here return for unramified characters means the value on geometric
+Frobenius, consistently with the crystalline return. Assertions
+about periods over an Artin algebra require free modules and
+filtration summands of the indicated ranks.
+
+\begin{lemma}\label{lem:asmp-one-cohom}
+For a continuous finite-dimensional $E$-representation $T$ of
+$G_K$ write $h^i(T)=\dim_E H^i(K,T)$. There are perfect pairings
+in degrees $i,2-i$ with $T^\vee(1)$, and
+\[
+ \dim_E Z^1(K,T)=(g+1)\dim_E T+h^2(T).
+\]
+For an unramified additive character $\ell$ taking value $1$
+on geometric Frobenius, the kernel of cup with $\ell$ on
+$H^1(K,E(1))$ is the span of the unit Kummer classes. Extensions
+of $E$ by $E(1)$ in this kernel are crystalline.
+\end{lemma}
+
+Finite-coefficient local duality and the Euler characteristic
+formula give the dimension of the continuous cocycle space. Under
+Kummer theory, cup product with the unramified character reads
+the valuation. Unit Kummer classes lift to finite flat
+extensions, giving the crystalline description of the kernel.
+
+\begin{proof}
+Take a stable $\mathbf Z_2$-lattice $T_0$ by taking the span of
+the compact translates of a basis after restriction of scalars.
+For $T_0/2^m$ the order is invertible in $K$, whose characteristic
+is zero. Thus \cite[Chapter~I, Corollary~2.3 and
+Theorem~2.8]{MilneADT} give finite perfect duality with the
+dual lattice modulo $2^m$ twisted by one, and the alternating
+sum of the binary logarithms of the group orders is
+$-mg\operatorname{rank}_{\mathbf Z_2} T_0$.
+Cohomology of the lattice is the inverse limit: the cochain
+maps between successive levels are surjective by lifting the
+finitely many values of locally constant functions; the
+difference map $(x_m)\mapsto(x_m-\mathrm{red}(x_{m+1}))$
+on the product of cohomology groups is onto by compactness,
+since every finite subsystem can be solved backwards.
+Applying the cohomology sequence of the difference map on
+cochains gives the assertion. These compact pro-$2$ groups
+are finitely generated: their quotients by two inject into the
+finite groups at level one, and lifts of generators span by
+successive approximation, since powers of two tend to zero
+uniformly in each finite quotient. At level $m$, reduction
+of lattice cohomology modulo $2^m$ has cokernel the
+$2^m$-torsion in the next lattice cohomology group, of bounded
+order. Hence the leading coefficients in $m$ give the Euler
+formula over $\mathbf Q_2$. The pairing on free lattice parts
+is nondegenerate after inverting two: a kernel vector primitive
+in a free part would give a subgroup of order $2^m$ annihilating
+a subgroup of bounded index in its finite perfect dual. Apply
+this in both directions. Compactness of the cochain domains
+allows denominators to be cleared after inverting two.
+The trace pairing of $E/\mathbf Q_2$ identifies the dual after
+restriction of scalars; dividing dimensions by $[E:\mathbf Q_2]$
+gives the Euler formula over $E$. Adding the dimension
+$\dim T-h^0(T)$ of coboundaries gives the displayed equality.
+
+The Kummer isomorphism identifies $H^1(K,E(1))$ with the
+pro-$2$ completion of $K^\times$ tensored with $E$ over
+$\mathbf Z_2$. Indeed at level $2^m$ the kernel of extracting
+a root is $\mu_{2^m}$, and a multiplicative cocycle $c_\sigma$
+in a finite Galois splitting field is a coboundary: for some
+$z$ the sum $\sum_\sigma c_\sigma\sigma(z)$ is nonzero by
+independence of distinct field embeddings, and its transforms
+give the required ratios. Independence follows by taking a
+shortest relation and subtracting a scalar multiple from its
+evaluation after multiplication by an element separating two
+embeddings. Passage to the limit is as above.
+Units span a hyperplane by the valuation sequence. At level
+$2^m$ every unit is a norm from the unramified extension of
+degree $2^m$. The residue norm is onto by cyclicity and the
+norm exponent; on each successive layer of principal units
+the norm is residue trace, onto since the finite field
+extension is separable. Corrections converge by completeness.
+Kummer classes of norms are corestrictions, by multiplying
+the conjugates of a root. Cupping a corestriction with $\ell$
+modulo $2^m$ gives zero: the projection formula takes the
+restriction of $\ell$, zero on this extension. In cochain
+terms the transfer is a sum over coset representatives, and
+in the unramified additive factor the changes of representative
+contribute a coboundary. Perfectness and $\ell\ne0$ now give
+the hyperplane assertion.
+
+For a unit $u$, form the disjoint union over $0\le i<2^m$
+of $x^{2^m}=u^i$ over $\mathcal O_K$. Add indices modulo $2^m$,
+multiplying the coordinates and dividing by $u$ for a carry.
+Associativity follows since the total carries are the quotient
+of the total index by $2^m$. These finite free groups form a
+$2$-divisible group: the inclusion sends $(i,x)$ to $(2i,x)$,
+and multiplication by two into the preceding level squares
+$x$, dividing by $u$ when reducing the index across the
+preceding modulus. The latter map is faithfully flat by the
+monic square-root equations, and its kernel is the first level.
+The Tate module is an extension of $\mathbf Z_2$ by
+$\mathbf Z_2(1)$ with class $u$, as seen on compatible roots
+in the component of index one. Gunton, Theorem~3.5(i), applies
+to this divisible group over the valuation ring, including at
+two. The rational module is crystalline. A linear combination
+of these extensions is obtained from a direct sum by pullback
+along the diagonal and pushout along the linear combination
+on the subobjects. Crystalline representations are closed
+under these operations by exactness on subquotients.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-toric-one-germ}
+The tangent dimension of $\mathcal P$ is at most $10+4g$.
+The functor $\mathcal D$ is formally smooth of dimension $10+3g$.
+It embeds in $\mathcal P$ with $S=1$, and forgetting the
+line on this embedded functor recovers $\mathcal D$.
+\end{proposition}
+
+A stable line splits the tangent calculation into its Levi part
+and cocycles valued in the unipotent radical. On the semistable
+locus the coprime return factors and the image of monodromy
+recover the line functorially. Lifting the period matrices with
+this recovered line gives the smaller smooth deformation space.
+
+\begin{proof}
+First count tangent vectors for $\mathcal P$. Moving the line
+uses three parameters; there is no scalar parameter for its basis.
+On the affine chart of lines use a first vector with one coordinate
+fixed at one, rescale a paired vector to pair to one, and orthogonally
+project a fixed complementary plane, rescaling one of its vectors
+to obtain a symplectic basis. Thus for fixed line the following
+count uses actual matrix entries. Its unramified character uses at
+most one parameter. A framed crystalline middle with prescribed
+determinant has dimension $3+g$: in bases of its period modules
+there are $3f$ Frobenius parameters with prescribed determinants,
+one line at each of the $g$ embeddings, and three parameters
+for the symplectic Galois frame, less $3f$ period frame changes.
+
+Here and in the semistable count below the use of period matrices
+over Artin rings follows from Brinon, Theorem~3.28, over the
+field. In detail, first forget the coefficient action, using the
+product over the residue factors and the labelled filtration
+over $K$. A lift with free filtration summands has a strict
+filtration by powers of the maximal ideal; the gradeds are sums
+of the given admissible module. In a strict extension of weakly
+admissible modules, for any stable subobject its intersection
+with the kernel has the induced filtration, and the quotient
+filtration on its image is contained in the filtration induced
+from the target. Thus the Hodge number is at most the sum of
+the two induced Hodge numbers, whereas the Newton numbers add.
+Equality holds on the full object. This proves weak admissibility
+by induction. The equivalence transports the coefficient action,
+pairing and determinant. The underlying representation is free:
+its quotient by the maximal ideal has the prescribed rank by
+exactness, and its length equals that of the free module by the
+graded calculation. Conversely, period comparison on the
+successive layers of a free semistable lift gives the same
+freeness, including on each step of the strict filtration.
+Tensoring with a quotient of the coefficient algebra is computed
+by cokernels of maps of finite sums and hence commutes with
+comparison. Auxiliary period frame changes act freely after
+the Galois frame is included by full faithfulness. A lift of a
+symplectic basis exists by the same projection and rescaling
+operations as above. This justifies both the dimensions and
+the lifting of unobstructed period coordinates.
+
+For a fixed line and Levi action the differences of lifts over
+$E[\delta]/\delta^2$ are continuous cocycles in the Lie algebra
+$\mathfrak n$ of the unipotent radical, with action by the
+\emph{actual} central representation. Indeed the quotient of
+the two matrices for each $\sigma$ has form $1+\delta X_\sigma$,
+and multiplication gives the adjoint cocycle law. In the block
+order $L,W,E(-1)$, with the first and last vectors pairing to one
+and $J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$
+on the middle, the elements are
+\[
+ X(u,z)=\begin{pmatrix}0&u&z\\0&0&Ju^{\mathrm t}\\0&0&0\end{pmatrix},
+ \qquad
+ [X(u,z),X(v,w)]=X(0,2uJv^{\mathrm t}).
+\]
+Consequently there is an exact sequence of modules
+\[
+ 0\longrightarrow Z=E(1)\longrightarrow\mathfrak n
+       \longrightarrow U=W^\vee\longrightarrow0 .
+\]
+Write the central representation as
+$\exp X(e_\sigma,c_\sigma)m_\sigma$, where $m_\sigma$ is its
+block diagonal part. Then $e$ is a cocycle in $U$. The preceding
+bracket gives a perfect alternating pairing $U\times U\to Z$.
+The connecting homomorphism $H^1(K,U)\to H^2(K,Z)$ is cup
+with $e$ for this pairing: lifting $v_\sigma$ to $X(v_\sigma,0)$
+in the inhomogeneous differential leaves precisely
+$2e_\sigma J(\sigma v_\tau)^{\mathrm t}$.
+
+The module $U$ has no invariants since its return roots have
+absolute value $Q^{-1/2}$, and it is its own Tate dual. Hence
+$h^2(U)=0$, whereas $h^2(Z)=1$. If $[e]\ne0$, the connecting
+map is onto by Lemma~\ref{lem:asmp-one-cohom}, so
+$h^2(\mathfrak n)=0$. The resulting upper bound is
+\[
+              3+1+(3+g)+(3g+3)=10+4g.
+\]
+If $[e]=0$, conjugate once over $E$ by an element of the
+unipotent radical so that $e=0$. Then $h^2(\mathfrak n)=1$.
+Now $c$ is an $E(1)$-cocycle and its class does not lie in the
+unit hyperplane. Otherwise the extreme extension, after twisting
+by one, would be crystalline by Lemma~\ref{lem:asmp-one-cohom};
+the middle is crystalline and the representation is their direct
+sum after untwisting the extremes, contradicting $N\ne0$.
+If the lifted line character is $1+\delta b\ell$, the central
+coefficient action becomes $\varepsilon(1+2\delta b\ell)$.
+The two horizontal entries in the group product are now both
+multiples of $\delta$, so their bracket contributes zero.
+The first-order central cocycle equation therefore forces
+$2b[\ell\cup c]=0$. This implies $b=0$. Exactly the additional
+dimension allowed in the radical count is removed from the
+upper bound for the Levi data.
+
+For $\mathcal D$ work on one residue factor. The three coprime
+central factors corresponding to $1$, the middle quadratic,
+and $Q$ lift uniquely, giving free generalized return summands
+of ranks $1,2,1$. Indeed, across a square-zero step the
+linearization of polynomial multiplication on monic factors is
+invertible by reducing modulo each coprime factor. The resulting
+idempotents are given by the polynomial remainder decomposition.
+The equation $N\Phi=Q\Phi N$ forces every block of $N$ except
+the last-to-first block to vanish: on each of those other blocks
+the reduced linear operator has nonzero determinant by the
+absolute values, including for a repeated middle root. The
+surviving block is an isomorphism by reduction. The alternating
+pairing identifies the two extreme lines up to the multiplier
+and pairs them trivially with the middle, by the same invertible
+linear equations for the products of eigenvalues. If the lower
+root is $S$, the upper root is $Q/S$, while monodromy requires
+it to be $QS$. Since $S+1$ is a unit over this Artin $E$-algebra,
+$S=1$.
+
+Transport the lower line by the consecutive Frobenius maps. It
+is $\operatorname{im} N$ and transverse to the positive filtration
+at every embedding by reduction. This is the constant filtered
+line: its return is one, so a basis on one factor propagates
+consistently round the cycle, and its filtration number is zero.
+The corresponding subrepresentation is a free trivial line.
+Reduction and a nonzero coordinate of the reduced vector show
+that it is primitive. The orthogonal quotient has zero monodromy
+and type $0,1$: the positive Lagrangian cuts the orthogonal in
+one dimension because the lower line is not in that Lagrangian.
+A marked unramified subline reducing to $L$ necessarily maps to
+the lower summand by its separated return root. This proves
+uniqueness and functoriality on Artin points.
+
+For smoothness choose symplectic period bases on all $f$
+factors. Each possible $N$ on one factor is specified by its
+image line and a nonzero tensor in the symmetric square of
+that line, using the symplectic form to identify the dual:
+its kernel is the orthogonal by skew adjointness. Conversely
+each such tensor gives a rank-one square-zero skew endomorphism.
+This is smooth of dimension four. At each step the allowed
+Frobenius isomorphisms with fixed multiplier and required
+conjugation of $N$ up to the factor of two form a torsor
+under the symplectic centralizer of the source $N$. In the
+line parabolic this centralizer has arbitrary three-dimensional
+unipotent radical, arbitrary $\mathrm{SL}_2$ on the middle,
+and first scalar with square one. The torsor lifts: in bases
+adapted to the two lines the scalar transporting the tensors
+must solve one square equation between units with prescribed
+nonzero residue solution, so it lifts uniquely; the other
+Levi coordinates and unipotent coordinates lift freely. Each
+step has dimension six, including the closing step. The
+positive Lagrangian at each embedding is specified near its
+reduction by a symmetric two-by-two matrix, of dimension
+three. All lifts in these coordinates are admissible by the
+strict extension argument above. The dimension after adding
+and removing the frames is
+\[
+                4f+6f+3g+10-10f=10+3g .
+\]
+The inclusion in $\mathcal P$ is a closed formal cut: impose
+semistability and fixed type on the full representation by the
+local framed quotient of \cite[Theorems~6.4 and~6.6]{ASMWangErickson18}
+at the fixed characteristic-zero point (choose any stable
+residual lattice before completion). On this cut the incidence
+is the unique line just constructed. This proves the proposition.
+\end{proof}
+
+\subsection{Selection on the positive family}
+
+\begin{corollary}\label{cor:asmp-toric-one-family}
+Take the donor of Proposition~\ref{prop:asmp-toric-one-reading}
+on a genuine positive family as in
+Propositions~\ref{prop:odd-rm-donor-galois}
+and~\ref{prop:odd-rm-dyadic-period-slice}. Require at the regular
+finite terminals the same general-type transfers, semistable
+comparison, Siegel fixed vectors and joint mixed readings as in
+Proposition~\ref{prop:odd-rm-toric-crystalline-middle}. On the
+reduced dominating closure at this donor the scalar-two
+specialization, including its Artin points, factors through
+$\mathcal P$ after the actual line incidence. For the unmarked
+semistable cut in Corollary~\ref{cor:asmp-strict-image} this
+place contributes a smooth $10+3g$ dimensions, with unpowered
+reading one, and costs at most $10+4g$ in the old tangent count.
+\end{corollary}
+
+The canonical line supplied by monodromy maps the full rank-one
+semistable deformation into the period incidence. The smooth
+coordinates there allow both the framed local restrictions and
+the return character to be read analytically. Taking products
+gives the family with its first reading fixed at all specified
+places.
+
+\begin{proof}
+Restrict to the unit neighborhood of the donor reading.
+If only the powered reading is given, remove its fixed norm
+unit and adjoin all roots $X$ of $X^{e_K}=y$ for that powered
+reading $y$ and the absolute ramification index $e_K$. At each
+high weight impose $P(X)=0$ for the return polynomial, with
+the terminal alternatives
+\[
+             N=0\qquad\text{or}\qquad
+             P'(X)P(QX)P(X/Q)=0 .
+\]
+The terminal argument in the proof of
+Proposition~\ref{prop:odd-rm-toric-crystalline-middle} depends
+only on the high packet and its Jacquet reading: a linked middle
+pair with unlinked simple extremes gives type IIa, whose only
+Siegel reading is in the linked pair. Its proper projection
+argument uses the joint readings and no condition on the old
+monodromy rank. Thus these tests hold with a common witness on
+each determining high slice. At weight $2+j$ for $j>1$ the
+degrees $0,j,j+1,2j+1$ force every slope nonnegative and the
+sum of the first two at least $j$, by the initial stable flag
+argument of Proposition~\ref{prop:odd-rm-toric-donor}. The
+unit root $X$ is simple and has neither neighbor, forcing
+crystallinity. Its admissible return line has filtration zero
+at every embedding. The corresponding Galois line transforms by
+the unramified character of return $X$.
+
+Adjoin the projective equations for that character as in
+Proposition~\ref{prop:odd-rm-toric-donor}, taking the closure
+of the actual high lines. These equations specialize even when
+the powered reading was used: near each root of unity the
+unramified character is the product of its finite central
+character with the binomial character of a principal unit.
+At the donor the possible returns are roots of unity, yet only
+one of the four returns in
+Proposition~\ref{prop:asmp-toric-one-reading} is a root of
+unity, and its multiplicity is one. Thus the line is exactly
+$L$. The middle twisted down by the scalar weight has fixed
+type $0,1$ at every high slice, and is crystalline there.
+The fixed-type closed ideal for this actual rank-two family
+vanishes on the reduced dominating closure by the local density
+argument in Proposition~\ref{prop:odd-rm-toric-donor}, using
+\cite[Theorems~1.1.3--1.1.4]{ASMBellovin15} with trivial
+extension and crystalline periods. Its equations vanish also
+on every quotient of the completed local ring, even when the
+scalar slice is not reduced. At scalar two the twist disappears.
+This gives the claimed factorization.
+
+The unmarked cut and its marked pullback agree on Artin points
+by Proposition~\ref{prop:asmp-toric-one-germ}; the section is the
+image of monodromy, with parameter one. This gives the identical
+completed rings in the forgetting step of
+Corollary~\ref{cor:asmp-strict-image}. The two local bounds there
+are exactly those of Proposition~\ref{prop:asmp-toric-one-germ}.
+This application does not infer the existence of the required
+horizontal family from the local donor.
+\end{proof}

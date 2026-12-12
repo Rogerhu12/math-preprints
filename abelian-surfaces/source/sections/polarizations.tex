@@ -1,0 +1,208 @@
+\section{Polarizations and local Jacobians}
+\label{pol:sec}
+
+Let $k$ be a field of characteristic zero. A polarization over $k$ is
+a homomorphism $\lambda:A\to A^\vee$ whose base change to an
+algebraic closure is induced by an ample line bundle. For a surface,
+write $(d_1,d_2)$ for its elementary divisors, with $d_1\mid d_2$.
+Thus the geometric kernel is
+$(\mathbf Z/d_1)^2\oplus(\mathbf Z/d_2)^2$, with its perfect
+alternating commutator pairing $e_\lambda$. All the quotients below
+are taken by finite subgroup schemes. In characteristic zero it
+suffices to describe their geometric points and check Galois stability.
+
+\begin{proposition}
+\label{pol:squarefree}
+A polarized abelian surface over $k$ is $k$-isogenous to a surface
+admitting a $k$-polarization of type $(1,D)$ with $D$ squarefree.
+One may take $D$ to be the product of the primes appearing to odd
+order in $d_2/d_1$.
+\end{proposition}
+
+Dividing out the first elementary divisor leaves a polarization
+with only one nontrivial divisor. For every square factor in the
+latter, a characteristic subgroup of the kernel gives a quotient
+which lowers the exponent by two.
+
+\begin{proof}
+The group $(\ker\lambda)[d_1]$, where the brackets denote
+$d_1$-torsion in the kernel, has $d_1^4$ geometric points and is
+contained in $A[d_1]$. The two groups are therefore equal.
+By the quotient property of $[d_1]:A\to A$ there is a unique
+$k$-homomorphism $\mu:A\to A^\vee$ such that $\lambda=d_1\mu$.
+The difference $\mu-\mu^\vee$ has image in $A^\vee[d_1]$,
+so it is zero by connectedness. By Corollary~11.3 of
+\cite{polAV}, a symmetric homomorphism over the algebraic closure
+comes from a line bundle $L$. Its $d_1$-st power has the class of
+the ample bundle defining $\lambda$ in the N\'eron--Severi group.
+Ampleness is invariant under numerical equivalence, and a line bundle
+with an ample positive power is ample. This proves that $\mu$ is a
+polarization over $k$. Moreover $[d_1]$ identifies the geometric
+quotient $\ker\lambda/A[d_1]$ with $\ker\mu$. Consequently
+$\mu$ has type $(1,d_2/d_1)$.
+
+Suppose now that the type is $(1,M)$ with $p^a\Vert M$ and
+$a\geq2$. Write $K_p$ for the $p$-primary part of the kernel.
+Over the algebraic closure $K_p=(\mathbf Z/p^a)^2$. Its pairing
+can be written, after choice of basis and of a primitive $p^a$-th
+root $\zeta$, as
+\[
+ ((x,y),(x',y'))\longmapsto \zeta^{xy'-yx'} .
+\]
+Indeed the alternating form in a basis has one off-diagonal
+entry, which must be a unit by perfection. Distinct primary
+parts pair trivially since their orders are coprime. The subgroup
+$H=K_p[p]=p^{a-1}K_p$ is defined over $k$. Pairing two of its
+elements gives an exponent divisible by $p^{2a-2}$ and hence by
+$p^a$. Pairing an arbitrary element of $K_p$ with $H$ shows that
+$H^\perp\cap K_p=pK_p$.
+
+For $f:A\to A/H$, the isogeny descent criterion
+\cite[Proposition~11.25]{polAV} applies to the symmetric isogeny
+$\mu$, since $H\subset\ker\mu$ is totally isotropic. It gives a
+unique $k$-polarization $\mu'$ with $f^\vee\mu'f=\mu$. The
+geometric kernel of $\mu'$ is $H^\perp/H$. To see this formula
+on a geometric fiber, write $\Lambda$ for a complex homology lattice
+and $\Lambda^*$ for its dual under the rational alternating form of
+$\mu$. The kernel is $\Lambda^*/\Lambda$: a vector belongs to it
+precisely when it pairs integrally with $\Lambda$. The lattice for
+the quotient is the inverse image $\Lambda'$ of $H$ in
+$\Lambda^*$. Integrality against $\Lambda'$ cuts out the inverse
+image of $H^\perp$, so $(\Lambda')^*/\Lambda'=H^\perp/H$.
+This geometric computation applies over $k$ because the varieties,
+maps and finite groups have a finitely generated field of definition
+over $\mathbf Q$, which embeds into $\mathbf C$; the kernels and
+pairings commute with extension of algebraically closed fields.
+The $p$-part of the new kernel is thus
+$pK_p/p^{a-1}K_p\simeq(\mathbf Z/p^{a-2})^2$. All other
+primary parts are unchanged. Each iteration divides $M$ by $p^2$.
+Iteration terminates and gives the asserted $D$.
+\end{proof}
+
+\begin{corollary}
+\label{pol:prime-to}
+Let $A/k$ be an abelian surface and $p$ a prime such that $A[p]$
+is irreducible as an $\mathbf F_p[\operatorname{Gal}(\bar k/k)]$-module.
+The surface $A$ itself admits a $k$-polarization of degree prime to $p$.
+\end{corollary}
+\begin{proof}
+A projective embedding over $k$ gives an ample bundle and hence a
+$k$-polarization. The first step in the proof of
+Proposition~\ref{pol:squarefree} gives a $k$-polarization $\mu$ of
+type $(1,M)$ on this same surface. If $p\mid M$, then
+$(\ker\mu)[p]$ is a two-dimensional stable subspace of the
+four-dimensional $A[p]$. Irreducibility excludes this case, so
+$\deg\mu=M^2$ is prime to $p$.
+\end{proof}
+
+\begin{proposition}
+\label{pol:neighbor}
+Let $(A,\lambda)$ have type $(1,D)$ with $D=2^e m$ squarefree,
+$m$ odd and $e\in\{0,1\}$. Over a characteristic-zero local
+field $k$ the following constructions are available.
+\begin{enumerate}
+\item Over a finite Galois extension of $k$ splitting
+$\ker\lambda$, there is a polarized isogeny of degree $m$ to a
+surface $A'$ of type $(1,2^e)$, followed by a polarized isogeny
+$A'\to J$ of degree $2^e$ to a principally polarized surface.
+At a finite place the splitting extension has solvable Galois
+group. Over $\mathbf R$ both quotients can be made over $\mathbf R$.
+\item If $A$ is geometrically simple, $(J,\lambda_J)$ is the
+canonically polarized Jacobian of a smooth genus-two curve over the
+field of the two quotients.
+\item The first isogeny gives an integral isometry on covariant
+$2$-adic Tate modules. When $e=1$, under the rational identification
+induced by the second isogeny, the lattices satisfy
+\[
+            2T_2J\subset T_2A'\subset T_2J,
+                \qquad [T_2J:T_2A']=2 .
+\]
+For endomorphisms preserving both lattices, congruence modulo
+$2^{n+1}$ in either lattice implies congruence modulo $2^n$ in
+the other, for each $n\ge0$.
+\end{enumerate}
+\end{proposition}
+
+First choose isotropic subgroups on the odd primary planes over
+the prescribed fields. The remaining dyadic modification fits
+between two adjacent lattices, so the loss of precision can be
+read from their inclusions.
+
+\begin{proof}
+For each $p\mid D$ the geometric group $K_p$ is a symplectic
+plane over $\mathbf F_p$ after a choice of generator of $\mu_p$.
+Any line $L_p$ in the plane satisfies $L_p=L_p^\perp$. Over the
+splitting field choose such a line for each $p$. The product of
+the lines for $p\mid m$ is isotropic and has order $m$.
+Proposition~11.25 of \cite{polAV} descends the polarization. The
+kernel formula in the proof of Proposition~\ref{pol:squarefree}
+removes these primary parts and identifies the remaining part
+with $K_2$ when $e=1$. In that case take the quotient by $L_2$;
+its perpendicular quotient is zero. When $e=0$ take $J=A'$ and the
+identity isogeny. These quotients are defined wherever the chosen
+subgroups are Galois stable.
+
+For the assertion on the finite place, let $L/k$ be the
+splitting field and let $I$ be its inertia group. Its quotient in
+$\operatorname{Gal}(L/k)$ acts faithfully on the residue field
+extension and is cyclic. For a uniformizer $\varpi_L$ of $L$ the
+map $\sigma\mapsto \sigma(\varpi_L)/\varpi_L\bmod\varpi_L$
+is a homomorphism on $I$ to the multiplicative group of the residue
+field. Its kernel is $I_1$, where for $n\ge1$ the subgroup $I_n$
+consists of those $\sigma\in I$ such that
+$\sigma(\varpi_L)/\varpi_L\equiv1\bmod \varpi_L^n$.
+On $I_n$ the coefficient of $\varpi_L^n$ in this ratio modulo
+$\varpi_L^{n+1}$ is additive under composition: inertia fixes
+residues, and $\sigma(\varpi_L)^n\equiv\varpi_L^n$
+modulo $\varpi_L^{n+1}$ for $\sigma\in I_n$.
+Its kernel is $I_{n+1}$. The intersection of the $I_n$ is
+trivial, since its elements fix both $\varpi_L$ and every
+Teichm\"uller representative of the residue field, hence all
+uniformizer expansions. Finiteness then gives a terminating
+series with abelian quotients, as asserted.
+
+Over $\mathbf R$, complex conjugation $c$ acts on each pairing
+value by inversion. For odd $p$, its two eigenspaces in $K_p$ are
+therefore isotropic: on either eigenspace a pairing value is its
+own inverse, and $\mu_p$ has odd order. Their direct sum is $K_p$
+since $2$ is invertible. Each has dimension at most one, so both
+have dimension one, and the positive eigenspace gives $L_p$.
+For $p=2$, $(c-1)^2=0$ on $K_2$. Its fixed space contains a
+nonzero vector, which spans the required real line.
+
+The image of any positive-dimensional proper abelian subvariety of
+$J$ under an isogeny from $J$ to $A$ would be a positive-dimensional
+proper abelian subvariety of $A$. Such a reverse isogeny exists:
+multiplication by the degree of the composite $A\to J$ kills
+its kernel and hence factors through $J$. Thus geometric simplicity
+passes to $J$. Theorem~1.3 of \cite{polHNR}, stated over a field
+for a principally polarized abelian surface, has three possibilities.
+In its product case and its quadratic restriction of scalars case
+the surface is geometrically a product of elliptic curves. Geometric
+simplicity excludes both, giving the genus-two Jacobian over the
+field of definition of $J$ and its polarization.
+
+For an isogeny of odd degree the reverse homomorphism just
+constructed is an inverse on $T_2$ after division by that odd degree,
+a unit in $\mathbf Z_2$. The pullback identity for the
+polarizations implies equality of the pairings on the Tate modules.
+For the degree-two quotient, write $T'=T_2A'$ and $T=T_2J$ in
+their common rational vector space. In the lattice description
+of a quotient by a subgroup of order two the latter lattice
+contains the former with index two. Tensoring the geometric
+homology lattices with $\mathbf Z_2$ gives the same index on the
+Tate modules, since on a complex torus $V/\Lambda$ its $2^n$-torsion
+is $2^{-n}\Lambda/\Lambda$. This also gives $2T\subset T'$.
+If the difference $u$ of two operators sends $T$ into $2^{n+1}T$,
+then $uT'\subset 2^{n+1}T\subset 2^nT'$. Conversely,
+$uT'\subset2^{n+1}T'$ implies
+$uT\subset 2^{-1}uT'\subset 2^nT'\subset2^nT$.
+\end{proof}
+
+For each prime $\ell$, an isogeny over the original field induces
+an isomorphism of its rational $\ell$-adic Tate modules: the
+reverse homomorphism divided by the degree is an inverse. The same
+holds on first \'etale cohomology by duality. Proposition~\ref{pol:squarefree}
+therefore preserves the original compatible system.
+Proposition~\ref{pol:neighbor} produces Jacobians over the particular
+local fields on which the subgroup choices are made.

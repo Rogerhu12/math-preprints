@@ -1,0 +1,167 @@
+\section{A spin representation over the acting algebra}
+\label{dsf:section}
+
+The following construction uses genuine scalar tests of group
+words, including products in the group. Fix a closed polydisc
+over a finite extension $E$ of $\mathbf Q_2$, with coordinate
+algebra $A$ and centre $o$. Let $V$ be free of finite positive
+rank over $A$ and $B$ a commutative $A$-subalgebra of
+$\operatorname{End}_A(V)$ containing $1$. It is convenient
+to allow norm closure in the matrix Gauss norm. The restriction
+of $B$ to a smaller disc will mean the closed algebra generated
+by the restricted matrices and scalars on that disc. Suppose
+the image on $V(o)$ is local with residue field $E$. This is
+a condition on the image and allows arbitrary primary structure.
+For $b$ in this image write $\bar b$ for its residue, also
+using the bar for the composite with restriction to $o$.
+
+\begin{lemma}\label{dsf:matrix}
+Let $\Gamma_0$ be a group. Suppose its trace readings $t(g)$,
+characteristic coefficients $c_j(g)$ in
+$\sum_{j=0}^4(-1)^j c_j(g) X^{4-j}$, and multiplier readings
+$\mu(g),\mu(g)^{-1}$ lie in $B$. Suppose they obey every
+polynomial identity over $E$ in finitely many such readings
+that holds for the four-dimensional similitudes of all the
+terminal representations used in the test. Assume these
+terminals are actual group representations, and the residue
+readings are those of a split four-dimensional symplectic
+similitude representation $s_o$ over $E$. Take $g_1,\ldots,g_{16}$
+whose $s_o$ matrices are a basis of $M_4(E)$. Then, after
+one shrink, there is a representation
+\[
+                   s:\Gamma_0\longrightarrow\mathrm{GSp}_4(B)
+\]
+with the specified readings. Uniform boundedness of the
+trace readings gives uniform boundedness of the matrices.
+For a subgroup, norm continuity of the translated traces
+$g\mapsto t(gg_i)$ on it gives norm continuity of $s$ there.
+\end{lemma}
+
+An invertible trace Gram matrix expresses the coefficients of
+each product of basis words in terms of mixed traces. These
+coefficients recover the algebra multiplication and the action of
+further words. On splitting the corresponding matrix algebra its
+ordinary matrix units give a framed four-dimensional realization.
+
+\begin{proof}
+The Gram matrix $G=(t(g_i g_j))$ has invertible determinant
+at the residue, since the trace form on $M_4$ pairs the
+matrix units with their transposes. Any element of $B$ with
+nonzero residue acts invertibly at $o$ by locality. On a
+smaller disc its determinant on $V$ is invertible by a
+geometric series. The characteristic equation on $V$ then
+gives its inverse in $B$. Apply this to $\delta=\det G$.
+
+Use the free module with basis $e_1,\ldots,e_{16}$,
+pairing matrix $G$, and define $e(g)$ and products by
+\[
+ (e(g),e_k)=t(gg_k),\qquad
+ (e_i e_j,e_k)=t(g_i g_j g_k).
+\]
+These are unique by the inverse Gram matrix. Define a linear
+map $*$ by $e_i^*=\mu(g_i)e(g_i^{-1})$. The following
+relations hold:
+\[
+\begin{gathered}
+ e(g_i)=e_i,\qquad e(g)e(h)=e(gh),\qquad
+ e(g)^*=\mu(g)e(g^{-1}),\\
+ (e_i e_j)e_k=e_i(e_j e_k),\qquad
+ (e_i e_j)^*=e_j^*e_i^*,\qquad (e_i^*)^*=e_i .
+\end{gathered}
+\]
+Indeed at any terminal with $\delta\ne0$ the matrices of
+$g_i$ give a basis by the Gram condition. The coordinates
+above give actual products and adjunction by the alternating
+form there. Clear denominators in each asserted relation
+and multiply by one extra $\delta$, so that on a terminal
+with $\delta=0$ the resulting polynomial is also zero.
+The test hypothesis and invertibility of $\delta$ prove all
+relations. The same test gives the unit $e(1)$, group laws
+for $\mu$ and the symmetric pairing with
+$(e(g),e(h))=t(gh)$. Denote this algebra by $D$. Its
+reduction by the residue map is $M_4(E)$ with its given
+adjunction. All the identities used only the initial unit
+$\delta$ regardless of the number of group symbols.
+
+Here are details of splitting on an analytic neighbourhood.
+In the algebra over the image at $o$ the kernel of reduction
+to $M_4(E)$ is nilpotent. In fact a finite-dimensional local
+commutative algebra has nilpotent maximal ideal: its powers
+stabilize, and if a finite list of generators of the stable
+power is given by a matrix in the maximal ideal times itself,
+the determinant of identity minus that matrix kills all
+generators and is a unit. Lift a rank-one diagonal idempotent
+by iteration of $f(X)=3X^2-2X^3$. For $e=X^2-X$ one has
+\[
+ f(X)-X=-(2X-1)e,\qquad f(X)^2-f(X)=(4e-3)e^2 .
+\]
+This first terminates over the image at $o$. Lift each
+coordinate to $B$ and shrink so the norm of the initial
+error becomes arbitrarily small, since its matrix entries
+are zero at $o$. In a submultiplicative norm on $D$, for
+instance the operator norm for its left regular action
+on $V^{16}$, the error of norm below one decreases at
+least quadratically. The iterates stay bounded by the
+maximum of one and the initial norm, and the differences
+tend to zero. This norm is equivalent to the coordinate
+norm: multiplication uses finitely many fixed coefficients
+and evaluation on the unit recovers the coordinates.
+Completeness gives an idempotent $p$.
+
+Right multiplication by $p$ and $1-p$ has complementary
+images. Lift a residue basis of four columns of $Dp$ and a
+residue basis of twelve columns of $D(1-p)$ by applying
+these projectors to any lifts. The combined determinant is
+a unit after shrinking by the earlier test. Thus $Dp$ is
+free of rank four. Left multiplication gives
+$D\to\operatorname{End}_B(Dp)$, an isomorphism by the
+same determinant test since it is one at the residue.
+The functional sending $e(g)$ to $t(g)$ is pairing with
+the unit. It kills commutators by the trace identity on
+the basis, and takes value four on the unit. Off-diagonal
+matrix units and differences of diagonal units are
+commutators, so this functional is matrix trace.
+The characteristic coefficients agree by the identities
+\[
+ j c_j(g)=\sum_{k=1}^j(-1)^{k-1}c_{j-k}(g)t(g^k),
+ \qquad c_0(g)=1 .
+\]
+These identities hold at every terminal by equating
+coefficients in the logarithmic derivative of
+$\det(1-Xs(g))$, and hence also in $B$.
+
+To put the involution in matrix form, compose it with
+transpose, giving an automorphism $\phi$ of $M_4(B)$.
+Choose a column whose image under $\phi(E_{11})$ generates
+the residue line. Applying $\phi(E_{j1})$ to that image
+gives four columns forming a basis at the residue by the
+matrix-unit identities and hence on a smaller disc.
+In this basis $\phi(E_{ij})$ are the ordinary units.
+Consequently $X^*=J^{-1}X^tJ$ for an invertible $J$.
+Involutivity makes $J^t=aJ$, since a matrix commuting with
+every matrix unit is scalar, and $a^2=1$. At the residue
+$a=-1$ by the original adjunction. Thus $a-1$ is a unit
+after shrinking and $a=-1$. Choose two vectors pairing to
+a unit, divide the second by that unit, and subtract from
+each remaining vector its projections onto this pair.
+Taking lifts of a symplectic residue basis makes the last
+pairing a unit too, so rescaling gives the desired
+symplectic basis. The formula for $e(g)^*$ now gives the
+similitude assertion. The coordinates of $s(g)$ are fixed
+linear combinations of the sixteen translated traces,
+proving both norm assertions.
+\end{proof}
+
+For application to varying words, a terminal at stage $n$
+can evaluate a finite list of words by chosen representatives
+in the finite-stage group. Every finite group equality required
+in this proof holds on a common set of indices in the
+ultrafilter. To obtain the polynomial test hypothesis it
+suffices that on a determining set of weights at every
+Taylor order the scalar identities in question transfer as
+operators by Proposition~\ref{dot:linear}. Indeed each such
+identity is then zero as a matrix on $V$ by testing the
+Taylor coefficients in order. In the proof above all the
+tested identities are universal after the additional
+Gram factor is inserted. This last observation avoids any
+requirement of a common splitting basis at the terminals.

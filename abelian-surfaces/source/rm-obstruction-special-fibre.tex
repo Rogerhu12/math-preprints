@@ -1,0 +1,159 @@
+\subsection{The inertia action on a potentially good special fibre}
+
+Keep the hypotheses on $p,D,S$ and $s$ at the beginning of the
+preceding subsection. Write $E=\mathbf Q(\sqrt m)$ with $m>0$
+squarefree, and put
+\[
+  C=(m,-1)_{\mathbf Q}
+    = E\oplus E j,\qquad j^2=-1,\qquad
+      j a=\sigma(a)j\quad (a\in E).
+\]
+Here $\sigma$ is the nontrivial automorphism of $E$.
+
+\begin{proposition}\label{prop:rm-special-fibre-inertia}
+Suppose $q\ne p$ ramifies in $K$. For an element $h$ of a
+pro-$2$ Sylow subgroup of $I_q$ whose image in
+$\operatorname{Gal}(K/\mathbf Q)$ is nontrivial, consider the condition
+\[
+               h^2\ne -1\quad\text{on }T_pB\otimes\mathbf Q_p.
+\]
+If such an $h$ exists, $s$ is absolutely irreducible. Under this
+condition all conclusions proved using the first hypothesis of
+Lemma~\ref{lem:rm-obstruction-inertia} in
+Lemma~\ref{lem:rm-obstruction-cyclotomic} and
+Corollary~\ref{cor:rm-obstruction-automatic} hold.
+
+Suppose $A$ has potentially good reduction at $q$, with geometric
+special fibre $B_0$ of the good model of $B$. The condition is
+satisfied if $C$ does not embed as a unital $\mathbf Q$-algebra
+in $\operatorname{End}^0(B_0)$. Each of the following suffices.
+\begin{enumerate}
+\item The $q$-rank of $B_0$ is positive and $C$ ramifies at $q$.
+\item The surface $B_0$ is ordinary and, writing $B_0\sim X^2$
+for its geometric isogeny decomposition, a finite prime ramified
+in $C$ splits in the imaginary quadratic field
+$\operatorname{End}^0(X)$.
+\end{enumerate}
+The indicated square decomposition holds for every ordinary
+$B_0$ in this proposition.
+\end{proposition}
+
+A lift of the quadratic inertia generator acts on the special
+fibre and conjugates the real multiplication. Its square
+determines a quaternion algebra, whose possible embeddings can be
+tested on the simple isogeny factors of an ordinary surface.
+
+\begin{proof}
+A pro-$2$ Sylow subgroup of inertia surjects onto its ramified
+quadratic quotient. Its image on $T_pB$ is a finite $2$-group
+because the kernel of reduction modulo $p$ in
+$\operatorname{GL}(T_pB)$ is pro-$p$. For any such $h$, the
+action of $h^2$ is $E_\lambda$-linear, since $h^2\in G_K$.
+The full-order lattice $T_pB$ is free of rank two over
+$\mathcal O_{E_\lambda}$, and its reduction is exactly $S$
+as a vector space. If $S(h)^2=-1$, the eigenvalues of $h^2$
+all reduce to $-1$. They have $2$-power order and $p$ is odd.
+Reduction is injective on roots of unity of order prime to $p$,
+so both eigenvalues are $-1$. A finite-order matrix over a field
+of characteristic zero is semisimple, giving $h^2=-1$ on the
+full Tate space.
+
+If $s$ is reducible, the induction argument in
+Lemma~\ref{lem:rm-obstruction-inertia} makes $S(h)$ antidiagonal
+over $\overline{\mathbf F}_p$. It has determinant one since
+$q\ne p$, and its square is consequently $-1$. This contradicts
+the condition. In the cyclotomic argument of
+Lemma~\ref{lem:rm-obstruction-cyclotomic}, the same antidiagonal
+calculation applies if the character permuting the two lines has
+value $-1$ on $h$. It therefore has value $1$ on $h$. This is
+the precise consequence of the first inertia hypothesis needed
+in the proof there.
+
+Take a finite Galois extension of $\mathbf Q_q$ where $B$ has
+good reduction and all its geometric endomorphisms are defined.
+The generic descent isomorphisms extend by the N\'eron mapping
+property. Inertia acts trivially on the residue field, and hence
+acts by group automorphisms on $B_0$. For $p\ne q$, specialization
+of the $p$-power torsion identifies its action and that of the
+specialized endomorphisms on $T_pB_0$ with their generic actions.
+The action of $\operatorname{End}^0(B_0)$ on this Tate space is
+faithful. Thus if $h^2=-1$, its automorphism $J$ on $B_0$ obeys
+$J^2=-1$ and $JaJ^{-1}=\sigma(a)$ for $a\in E$. These relations
+define a unital map $C\to\operatorname{End}^0(B_0)$, which is
+injective since the quaternion algebra is simple.
+
+If the $q$-rank is $f>0$, the rational \emph{\'etale} $q$-adic
+Tate module of $B_0$ has dimension $f\le 2$ over $\mathbf Q_q$.
+Any such embedding of $C$ would give a unital action of
+$C\otimes\mathbf Q_q$ on this space. A nonzero module over a
+quaternion division algebra has dimension at least four over its
+center. This proves the first special-fibre test. In fact $f=1$
+is already impossible: the actions of the specialized $E$ on a
+one-dimensional space give a unital field homomorphism
+$E\to\mathbf Q_q$, on which conjugation by the invertible action
+of $h$ is trivial. It would identify the images of $a$ and
+$\sigma(a)$ for every $a\in E$.
+
+For ordinary $B_0$, if it were geometrically simple, choose a
+finite field of definition of the surface and all its
+endomorphisms. Its simplicity over that field and ordinariness
+give a commutative endomorphism algebra by
+\cite[Theorem~7.2, first assertion]{WaterhouseRM69}. A product
+of two nonisogenous ordinary elliptic curves likewise has
+commutative endomorphism algebra. Both cases contradict
+$hah^{-1}=\sigma(a)$ in the geometric endomorphism algebra,
+independently of the value of $h^2$. Complete reducibility now
+gives $B_0\sim X^2$, with $F=\operatorname{End}^0(X)$
+imaginary quadratic. An inclusion of $C$ in $M_2(F)$ extends,
+using the center, to a unital map $C\otimes_{\mathbf Q}F\to M_2(F)$.
+Its source is a central simple $F$-algebra of dimension four, so
+the map is an isomorphism. If a prime where $C$ ramifies splits
+in $F$, the completion of $C\otimes F$ at that prime is still a
+quaternion division algebra, which is a contradiction.
+\end{proof}
+
+For example, suppose that $K=\mathbf Q(i)$ or $\mathbf Q(\sqrt{-2})$
+and the odd part of $m$ is congruent to $3$ modulo $4$. Then $C$
+ramifies at $2$. Indeed, after interchanging its two generators,
+$C\otimes\mathbf Q_2$ splits exactly when $m$ is a norm from
+$\mathbf Q_2(i)$. Each element of this field is a power of $1+i$
+times a unit. The norm of $1+i$ is $2$, and the norm of a unit
+is $a^2+b^2$ with $a,b\in\mathbf Z_2$ of opposite parity, hence
+is $1$ modulo $4$. Thus potential good ordinary reduction at $2$
+supplies the required inertia element for every odd obstruction
+prime $p$. At the same dyadic place, potentially toric reduction
+also supplies the first hypothesis of
+Lemma~\ref{lem:rm-obstruction-inertia}, since local division
+implies that $-1$ is not a norm from $E$.
+
+\begin{corollary}\label{cor:rm-inert-ordinary-obstruction}
+Suppose $p\equiv1\pmod4$ and $p$ is unramified in $K$. Assume
+that at a place $v\mid p$ the two semisimplified inertial
+characters of $s$ take values in $\mathbf F_p^\times$.
+If $s$ is absolutely irreducible, then
+$s|_{G_{K(\zeta_p)}}$ is absolutely irreducible. For $p$ inert
+in $K$, absolute irreducibility of $s$ itself is automatic
+under the same local hypothesis. In these cases the corresponding
+system has a single parallel-weight-two cuspidal realization over
+the original $K$. Actual ordinariness of the summand at $v$
+implies the stated character hypothesis.
+\end{corollary}
+
+\begin{proof}
+If the cyclotomic restriction is reducible, the two lines in
+Lemma~\ref{lem:rm-obstruction-cyclotomic} place $S$ in their
+normalizer, of finite image of order prime to $p$. Its permutation
+character on $I_p=I_{K_v}$ is $\bar\epsilon_p^{(p-1)/2}$, since
+$K$ is unramified there. A generator of the finite tame inertia
+image therefore interchanges the two lines and has projective
+order two. Choose a topological generator $t$ of tame inertia.
+The determinant $\bar\epsilon_p(t)$ generates $\mathbf F_p^\times$.
+If the two eigenvalues of $t$ are $\alpha,\beta\in\mathbf F_p^\times$,
+their ratio $\bar\epsilon_p(t)\beta^{-2}$ is a nonsquare. Both
+$1$ and $-1$ are squares since $p\equiv1\pmod4$, contradicting
+the projective order. For inert $p$ absolute irreducibility over
+$K$ follows from Lemma~\ref{lem:rm-obstruction-inertia}, which
+also proves the assertion for ordinary summands. Use
+Proposition~\ref{prop:rm-ramified-coefficients} for real $K$
+and Corollary~\ref{cor:rm-prescribed-polarization} for imaginary $K$.
+\end{proof}

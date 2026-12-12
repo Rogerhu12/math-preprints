@@ -1,0 +1,627 @@
+\section{Ordinary auxiliary surfaces with a fixed three-torsion marking}
+\label{gd:section}
+
+This section constructs an auxiliary surface over one specified
+number field. Its conclusions concern torsion, reduction and
+monodromy. An automorphic realization is an additional assertion.
+A paired three-torsion module means a four-dimensional
+$\mathbf F_3$-representation $\Sigma$ with a nondegenerate
+alternating pairing $\Sigma\times\Sigma\to\mu_3$.
+It need not extend linearly to $G_{\mathbf Q}$.
+
+\subsection{Local points}
+
+Put $k_0=\mathbf F_4=\mathbf F_2[u]/(u^2+u+1)$.
+Consider the elliptic curves
+\[
+ E_1:y^2+xy=x^3+u,\qquad
+ E_3:y^2+xy=x^3+ux^2+1.
+\]
+Their discriminants are $u$ and $1$. Their rational points are,
+respectively,
+\[
+ \{O,(0,u+1),(u,1),(u,u+1)\},\qquad
+ \{O,(0,1)\}.
+\]
+Substitution checks each point. For $x=0,1,u,u+1$, solving the
+quadratic equation in $y\in k_0$ gives respectively $1,0,2,0$
+affine points for $E_1$ and $1,0,0,0$ for $E_3$.
+The traces over $k_0$ are therefore $1$ and $3$.
+Each curve has a nonzero point of order two: at $x=0$ the
+inverse formula $(x,y)\mapsto(x,y+x)$ fixes that point.
+It is ordinary, since an elliptic curve in characteristic two
+has $p$-rank one precisely when it has a nonzero geometric
+point of order two. Thus the product is ordinary.
+Its Frobenius polynomials on the two factors are
+\begin{equation}
+ P_1(X)=X^2-X+4,\qquad P_3(X)=X^2-3X+4.
+ \label{gd:two-polynomials}
+\end{equation}
+
+Choose the lifts of these two equations with the displayed
+coefficients lifted to $W(k_0)$, and write $A_0$ for their
+principally polarized product over
+$K_0=\operatorname{Frac}W(k_0)$.
+The discriminants are units, so these Weierstrass equations
+are smooth elliptic schemes over $W(k_0)$.
+The special fibers and the point at infinity give the
+stated reductions and their principal polarizations.
+Fix once and for all a finite Galois extension
+$H_2^0/\mathbf Q_2$ containing $K_0(A_0[2])$,
+$\mathbf Q_2^{\mathrm{ur},24}$ and $\mathbf Q_2(i)$.
+Taking a normal closure constructs such a field.
+No canonical lift is needed for this choice.
+
+\begin{lemma}\label{gd:two-open}
+Let $H/\mathbf Q_2$ be finite and contain $H_2^0$.
+Suppose $\Sigma|_{G_H}$ is trivial.
+On the odd-theta three-level parameter variety for $\Sigma$
+there is a nonempty $H$-analytic open set whose surfaces
+are genus-two Jacobians, have a rational marked Weierstrass
+point, have all two-torsion rational over $H$, and have good
+ordinary reduction with special fiber $(E_1\times E_3)_{k_H}$.
+Their four characteristic-zero crystalline Frobenius roots
+remain distinct after every finite extension of $H$.
+\end{lemma}
+
+The local three-torsion is constant on a suitable neighbourhood.
+The ordinary deformation and the geometry of the product locus
+permit a Jacobian in that neighbourhood with Frobenius data that
+remain separated after extending the local field.
+
+\begin{proof}
+The group $A_0[3]$ is finite \'etale over $W(k_0)$, so its
+Galois action is unramified. If $M_1,M_3$ are the two
+mod-three Frobenius matrices, reduction of
+\eqref{gd:two-polynomials} and Cayley--Hamilton give
+\[
+ (M_1+1)^2=0,\quad M_1^3=-1,\quad M_1^6=1,
+ \qquad M_3^2=-1,\quad M_3^4=1.
+\]
+The twelfth power of $k_0$-Frobenius is therefore trivial.
+Over $\mathbf Q_2^{\mathrm{ur},24}$ all of $A_0[3]$ is
+rational. Since $\Sigma$ has a perfect pairing into $\mu_3$
+and is trivial over $H$, its pairing values show that
+$\mu_3\subset H$. Choosing symplectic bases identifies
+$A_0[3]$ with $\Sigma$ as paired $G_H$-modules.
+
+The moduli stack of principally polarized abelian schemes
+is smooth, and full level three is a finite \'etale scheme
+cover in residue characteristic two; these are
+\cite[Theorem~2.1.11 and its proof, pp.~301--303]{GDOlsson},
+with $g=2$, polarization degree one and level $3\ge3$.
+Fix the point just constructed and its reduction.
+A sufficiently small analytic neighborhood on the generic
+fiber of the smooth integral model stays in that reduction
+fiber. It is a three-dimensional analytic ball after an
+\'etale choice of coordinates. Every point in it still
+extends to the universal abelian scheme, with that same
+special fiber and the retained three-marking.
+Adding full level two on the characteristic-zero fiber is
+finite \'etale. The chosen point has such a marking because
+$H$ contains $K_0(A_0[2])$. The inverse function theorem
+for this finite \'etale morphism supplies a local analytic
+section after the ball is shrunk. Thus its two-marking can
+also be retained.
+
+The decomposable principally polarized locus is a proper
+closed divisor. Concretely its dimension is two, the sum
+of the dimensions of the two elliptic moduli spaces,
+whereas the smooth surface moduli space has dimension
+three. Its product map is closed on the principally
+polarized locus, as in the Torelli description in
+\cite[Definition~10.2.2 and the following paragraph]{BCGP21}.
+It cannot contain an analytic ball: a nonzero local
+defining function would then vanish on an open ball and
+hence in the completed local ring by its convergent
+power-series expansion. Choose a point off this locus
+inside the retained ball. Theorem~1.3 of \cite{polHNR}
+applies over $H$. The product and quadratic restriction
+cases become products with product polarization over
+$\overline H$ and have been excluded. The point is
+therefore a genus-two Jacobian over $H$.
+The action on its six Weierstrass points is the faithful
+$S_6=\operatorname{Sp}_4(\mathbf F_2)$ action.
+Its trivial two-torsion action fixes all six points;
+choose one as the marked point. The corresponding
+odd-theta cover is \'etale in characteristic zero.
+A further neighborhood preserves this chosen lift.
+
+Let $\alpha_1,\alpha_3$ be the two-adic unit roots of
+\eqref{gd:two-polynomials}. They lie respectively in
+$\mathbf Q(\sqrt{-15})$ and $\mathbf Q(\sqrt{-7})$.
+If $\alpha_1^n=\alpha_3^n$ for some $n\ge1$, their
+common value belongs to the intersection $\mathbf Q$
+of these distinct quadratic fields. It is an algebraic
+integer, hence an integer. Its complex absolute value
+is $2^n$, so it is $\pm2^n$. This contradicts its
+being a two-adic unit. Thus these two powers are
+always distinct. The nonunit roots are
+$\beta_i=4/\alpha_i$; their powers are distinct by
+the same equality test, and cannot equal any unit
+root power because their valuations are $2n$.
+If the residue degree of $H/\mathbf Q_2$ is $f$,
+its Frobenius roots are the $f/2$ powers of these
+four roots. Any further finite extension only
+multiplies that exponent by its residue degree.
+The asserted distinction follows.
+\end{proof}
+
+For the local condition at three take
+$C_3:y^2=x^5+x$ over $\mathbf Q_3$ and let
+$J_3$ be its Jacobian. The reduction is smooth:
+a nonzero root of $x^5+x$ has $x^4=-1$,
+whereas its derivative has value $2(-1)+1=-1$
+in $\mathbf F_3$, and the derivative at zero
+is one. The odd degree also gives the smooth
+point at infinity of the hyperelliptic model.
+In the differential basis $dx/y,x\,dx/y$, the
+Cartier matrix is
+\[
+ \begin{pmatrix}c_2&c_1\\c_5&c_4\end{pmatrix}
+ =\begin{pmatrix}0&1\\1&0\end{pmatrix},
+ \qquad (x^5+x)^{(3-1)/2}=\sum c_jx^j.
+\]
+The formula is \cite[Section~2, Definition~2.2]{GDYui};
+its determinant is nonzero. The equivalence of
+parts (ii) and (iv) of \cite[Theorem~3.1]{GDYui},
+for a smooth hyperelliptic curve over the finite
+field of odd characteristic, proves that $J_3$
+is ordinary. If a finite extension $H/\mathbf Q_3$
+contains $\mathbf Q_3(J_3[3])$ and trivializes
+$\Sigma$, a symplectic marking gives a point on
+the same three-level odd-theta variety. The
+point at infinity is rational. Smooth integral
+curves sufficiently close to this equation have
+the same smooth special fiber. Pulling this
+neighborhood back through the characteristic-zero
+finite \'etale level cover gives a nonempty
+analytic open on which good ordinary reduction
+and the paired marking persist. This argument
+uses \'etaleness only on the characteristic-zero
+fiber, where three is invertible.
+
+At a real place use $C_\infty:y^2=x(x^4+1)$.
+Its Weierstrass points are zero, infinity and
+four nonreal points. Complex conjugation is
+therefore a double transposition on them.
+On every paired $\Sigma$ it is an involution
+with multiplier $-1$. Its positive and negative
+eigenspaces are isotropic, since a same-sign
+pairing must equal its negative. Each has
+dimension at most two, and their dimensions
+sum to four. They are complementary Lagrangians.
+Dual bases put the involution in the form
+$\operatorname{diag}(1,1,-1,-1)$.
+Thus its paired action agrees with that of
+$J(C_\infty)[3]$. Infinity gives the marked
+Weierstrass point. In a small real neighborhood
+the root pattern stays the same because the
+six branch points are distinct.
+
+\subsection{A point over the original field}
+
+\begin{proposition}\label{gd:geometric-seed}
+Let $F/\mathbf Q$ be a finite totally real Galois
+extension, put $d=[F:\mathbf Q]$, and fix a paired
+module $\Sigma$ over $F$.
+Suppose that at every place over two its completion
+contains $H_2^0$ and trivializes $\Sigma$, and that
+at every place over three its completion contains
+$\mathbf Q_3(J_3[3])$ and trivializes $\Sigma$.
+There are genus-two curves $C/F$ with a rational
+Weierstrass point such that $D=J(C)$ satisfies:
+\begin{enumerate}
+\item $D[3]\simeq\Sigma$ with its pairing;
+\item $D$ has good ordinary reduction above two and
+three, with the local special fibers specified above;
+all of $D[2]$ is rational at the places over two,
+and its four Frobenius roots there stay distinct
+under finite extensions;
+\item complex conjugation at each real place is a
+double transposition on the six Weierstrass points;
+\item on the five unmarked points the simultaneous
+image of $G_F$ for the conjugates $D^\sigma$ is
+$S_5^d$, where $\sigma$ runs over
+$\operatorname{Gal}(F/\mathbf Q)$;
+\item $\operatorname{End}_{\overline F}(D)=\mathbf Z$.
+\end{enumerate}
+The parameter points can be chosen Zariski densely.
+Any additional finite list of nonempty analytic
+local opens on that parameter variety can be
+imposed at the same time, provided its intersection
+with the displayed local conditions is nonempty.
+\end{proposition}
+
+The linear three-torsion marking specifies the moduli problem on
+which to impose the local conditions. A specialization avoiding
+the prescribed finite extensions controls the conjugate
+permutation actions and the geometric endomorphism rings
+simultaneously.
+
+\begin{proof}
+Put $\rho=\Sigma^\vee$, of multiplier
+$\bar\epsilon_3^{-1}$. Let $P(\rho)$ be the
+odd-theta three-level variety of
+\cite[Definition~10.2.2]{BCGP21}.
+Proposition~10.2.3 and Lemma~10.2.4 there
+make it $F$-rational. Their input is the
+actual linear paired representation $\rho$
+of $G_F$, which is present here.
+On the open parametrizing smooth genus-two
+curves it has the universal three-marking
+and a rational marked Weierstrass point,
+as in Theorem~10.2.1 of the same source.
+Choose an affine rational chart $U$ on this
+open, birational to affine three-space.
+Ordering the other five Weierstrass points
+gives a geometrically connected finite
+\'etale $S_5$-torsor $T\to U$.
+Indeed the level-six to level-three cover
+in Definition~10.2.2 has group $S_6$;
+this is its geometric group as well.
+Over the complex connected Siegel space,
+the level-three congruence subgroup maps
+onto $\operatorname{Sp}_4(\mathbf F_2)$:
+an integral symplectic transvection with
+parameter three is trivial modulo three
+and reduces to its parameter-one
+transvection modulo two. In the
+six-point model
+$\{x\in\mathbf F_2^6:\sum x_i=0\}/\langle(1,\ldots,1)\rangle$,
+the transposition $(ij)$ acts as
+$x\mapsto x+(x_i+x_j)(e_i+e_j)$.
+It is the transvection for the nonzero
+class of $e_i+e_j$. All transpositions
+therefore occur, and they generate
+$S_6=\operatorname{Sp}_4(\mathbf F_2)$.
+The quotient cover is therefore connected.
+The odd-theta cover fixes one of its six
+points, leaving exactly its stabilizer
+$S_5$. The three-level twist preserves
+this geometric covering. Its arithmetic
+group is also $S_5$, since the chosen
+Weierstrass point is rational and all
+permutations of the other five are
+already present geometrically.
+
+Set $X=\operatorname{Res}_{F/\mathbf Q}U$.
+It has a rational open in affine $3d$-space,
+and
+\[
+ X(\mathbf Q)=U(F),\qquad
+ X(\mathbf Q_v)=\prod_{w\mid v}U(F_w).
+\]
+Over $F$ the conjugate torsors are in
+independent coordinate factors; over
+$\overline{\mathbf Q}$ their product
+is geometrically connected with group
+$S_5^d$. The Galois closure over $X$
+has arithmetic group
+$S_5^d\rtimes\operatorname{Gal}(F/\mathbf Q)$,
+with the latter group acting by the
+regular permutation of the factors.
+To check this last equality, the torsor
+under $\operatorname{Res}_{F/\mathbf Q}S_5$
+gives an embedding of the arithmetic
+group into that semidirect product.
+It contains the whole geometric group
+$S_5^d$ and surjects onto the permutation
+group of the constant field $F$.
+A subgroup with these two properties
+is the entire semidirect product.
+
+For each proper maximal subgroup of
+this finite arithmetic group, take the
+corresponding quotient cover of its
+Galois closure. Its degree over $X$
+is greater than one. The images of
+its rational points, together with
+the locus omitted from the chart,
+form a thin set. There are only
+finitely many such subgroups.
+A specialization outside this set has
+the full arithmetic Galois group:
+otherwise a choice of a point of the
+specialized Galois fiber identifies
+its decomposition group with a proper
+subgroup, contained in a maximal one,
+and the corresponding coset is rational
+on that quotient cover. Quotients with
+nontrivial constant field have no
+rational point and can be omitted.
+For the others the geometric group
+is transitive on the cosets, so the
+cover is geometrically integral, as
+required in the definition of a thin set.
+
+The local opens constructed above
+remain nonempty after shrinking into
+$U$. A proper closed subset of a smooth
+local variety has empty analytic
+interior, by the power-series identity
+argument already used in
+Lemma~\ref{gd:two-open}.
+Apply \cite[Theorem~3.5.3]{SerreTopicsRM08} to
+the indicated thin set, with the original
+finite set of prescribed places excluded.
+It supplies a further finite set of
+places and a nonempty product open
+there disjoint from the closure of the
+thin set. Weak approximation on the
+rational affine chart satisfies these
+additional opens and all the original
+ones simultaneously. Birational passage
+to the chart preserves this approximation
+by \cite[Lemma~3.5.5]{SerreTopicsRM08}.
+The resulting $x\in X(\mathbf Q)=U(F)$
+has full arithmetic specialization;
+restriction to $G_F$ gives exactly
+$S_5^d$. It changes neither $F$ nor
+$\Sigma$. Deleting any specified proper
+closed subset of $X$ before this
+argument proves density.
+
+Let $C$ and $D$ be the resulting
+curve and Jacobian. The universal
+objects give (1), and the chosen
+opens give (2) and (3).
+The Hilbert condition gives (4).
+Moving the rational Weierstrass point
+to infinity writes $C:y^2=f(x)$
+with $\deg f=5$. The group on its
+roots is $S_5$, hence $f$ is separable
+and irreducible. All hypotheses of
+\cite[Theorem~2.1]{GDZarhin} hold:
+the field has characteristic zero,
+the degree is at least five, and
+the Galois group is symmetric.
+Its positive-characteristic alternative
+cannot occur. It gives (5).
+\end{proof}
+
+The local hypotheses in Proposition~\ref{gd:geometric-seed}
+can be achieved while preserving a given finite
+Galois representation. For example, start with
+$B/K$, a polarization of degree prime to three,
+and $K/\mathbf Q$ with solvable totally real
+normal closure $L$. The polarization supplies
+its perfect pairing on $B[3]$.
+At two choose a finite Galois local field
+containing $H_2^0$, all completions of $L$,
+and the three-torsion fields of all the
+local conjugates of $B$. At three choose
+one containing all those completions and
+three-torsion fields, together with
+$\mathbf Q_3(J_3[3])$ and any additional
+fixed local preparation. Let $M/\mathbf Q$
+be a finite normal field containing $L$
+and the global finite representation data.
+Corollary~\ref{sp:relative} supplies
+$F=LP$ with these exact completions and
+$F\cap M=L$. If preservation from $K$
+to $L$ is needed, Proposition~\ref{ft:persistence}
+provides it for full-three data.
+Then $\Sigma=B[3]|_{G_F}$ satisfies
+Proposition~\ref{gd:geometric-seed}.
+The original $B$ is not required to be
+principally polarized or a Jacobian.
+
+\subsection{Independence of the characteristic-zero factors}
+
+\begin{proposition}\label{gd:monodromy}
+For a fixed $D/F$ of Proposition~\ref{gd:geometric-seed}
+and every prime $\ell$, the Zariski closure of
+its simultaneous first cohomology representations
+for all conjugates is
+\[
+ G_{\rm com}=\{(g_\sigma)\in\operatorname{GSp}_4^d:
+                         \nu(g_\sigma)=\nu(g_\tau)
+                         \text{ for all }\sigma,\tau\}.
+\]
+In particular the tensor of the $d$ standard
+four-dimensional factors is strongly absolutely
+irreducible and minuscule for the derived group.
+The same is true for the scalar extension of
+the Lie algebra of the compact Galois image.
+\end{proposition}
+
+The scalar geometric endomorphisms determine the individual
+algebraic monodromy groups. The restrictions on the weights of an
+irreducible factor then rule out smaller Lie algebras in the
+required representation.
+
+\begin{proof}
+Each factor has geometric endomorphism ring
+$\mathbf Z$. In \cite[Theorem~5.14]{GDPink}
+the excluded numerical possibilities for $2g$
+are an odd power of exponent greater than one
+or $\binom{2k}{k}$ for odd $k>1$.
+Here $2g=4$ is neither: the first possible
+nontrivial odd power is $2^3=8$, and the
+first such binomial coefficient is $20$.
+The theorem applies over the number field
+$F$ to each conjugate and every $\ell$.
+Its connected monodromy group is therefore
+$\operatorname{GSp}_4$.
+
+No two distinct conjugates are geometrically
+isogenous. To prove this, suppose that two
+were isogenous. Their geometric rational Hom
+space would have dimension one, because
+both geometric endomorphism algebras are
+$\mathbf Q$. Every homomorphism is defined
+over a finite extension, so the $G_F$ action
+on this one-dimensional rational space has
+finite image, contained in $\{1,-1\}$.
+Thus their rational two-adic representations
+would be quadratic twists of one another.
+The residual representation of the ordinary
+$S_5$ on its four-dimensional space is
+absolutely irreducible. One model is
+\[
+ W=\{(x_1,\ldots,x_5)\in\overline{\mathbf F}_2^5:
+                                      \textstyle\sum x_i=0\}.
+\]
+Let $W'$ be a nonzero invariant subspace and take
+$0\ne v\in W'$. Two coordinates $v_i,v_j$ must differ,
+since a constant vector in $W$ has all five coordinates
+equal to their sum, which is zero. Then
+\[
+        (ij)v-v=(v_i+v_j)(e_i+e_j)\in W'.
+\]
+The scalar is nonzero. Permuting the coordinates gives
+$e_a+e_b\in W'$ for every pair of distinct indices.
+Those with $b=5$ and $1\le a\le4$ form a basis of $W$,
+so $W'=W$.
+The description as the Jacobian two-torsion
+module is \cite[Section~4]{GDZarhin}.
+
+Scale a putative two-adic intertwiner
+between the two stable lattices so that
+it is integral but not divisible by the
+coefficient uniformizer. Its reduction is
+a nonzero equivariant map between the
+absolutely irreducible residual modules,
+so is an isomorphism. Quadratic characters
+reduce to one in characteristic two.
+The two residual representations would
+therefore be isomorphic. This contradicts
+$S_5^d$: an element that is a five-cycle
+in one factor and the identity in the
+other has respective polynomials
+$X^4+X^3+X^2+X+1$ and $(X-1)^4$ over
+$\mathbf F_2$.
+
+Let $H$ be the joint Zariski closure at
+any $\ell$. It is reductive by Faltings's
+semisimplicity theorem, applied to the
+product of the conjugate abelian varieties.
+Its connected derived Lie algebra maps
+onto $\mathfrak{sp}_4$ in each factor.
+A semisimple subalgebra of a product of
+simple algebras which maps onto each
+factor is a product of diagonal blocks.
+Here is the relevant algebra argument.
+Its center has zero projection to every
+simple factor, hence is zero. Decompose
+it into its simple ideals. The image of
+each ideal in a factor is an ideal,
+therefore either zero or the whole
+factor, and a nonzero projection is an
+isomorphism. Two different simple ideals
+commute and therefore cannot both map
+onto the same nonabelian simple factor.
+Each factor belongs to one such ideal;
+an ideal mapping to more than one
+factor gives the stated graph block.
+
+A graph block between two
+$\mathfrak{sp}_4$ factors identifies
+their standard modules. For an explicit
+check of the required small-dimensional
+representation fact, write a dominant
+highest weight as $a\omega_1+b\omega_2$
+with $a,b\ge0$, where
+$\omega_1=e_1$, $\omega_2=e_1+e_2$.
+The root $\mathfrak{sl}_2$ strings
+force these integers and all their
+Weyl conjugate weights. If $a,b>0$
+the Weyl orbit already has eight
+weights. If $a\ge2,b=0$, the weight
+$(a-1)e_1+e_2$ obtained by lowering
+along $e_1-e_2$ lies outside the
+four-element orbit of $ae_1$.
+If $a=0,b\ge2$, lowering $b(e_1+e_2)$
+along $2e_2$ gives $be_1+(b-2)e_2$,
+again outside that orbit. For $a=0,b=1$,
+the weight $e_1-e_2$ occurs; its
+$\mathfrak{sl}_2$ string for the root
+$e_1-e_2$ also contains zero, in
+addition to the four orbit weights.
+Only $a=1,b=0$ can be a nontrivial
+four-dimensional irreducible module.
+The highest-weight module with this
+weight has a unique irreducible
+quotient: in the module generated by
+a highest vector, the sum of all
+submodules not containing that vector
+is the unique maximal proper submodule,
+since their weights avoid the highest
+weight. The standard module realizes
+that quotient. This proves uniqueness
+and the asserted identification under
+any graph isomorphism.
+
+Pass to a finite extension of $F$
+whose Galois image lies in $H^0$.
+The Lie-module intertwiner for a graph
+block commutes with this connected
+algebraic group: its stabilizer is a
+closed algebraic subgroup with the
+whole Lie algebra, hence contains
+the identity component in characteristic
+zero. The common multiplier forces
+the connected central characters on
+the two standard factors to coincide,
+since their squares are that multiplier.
+Faltings's Hom theorem
+\cite[Satz~4]{Faltings83} then gives
+a geometric homomorphism between the
+two conjugates, contrary to the
+preceding paragraph. Thus no graph
+block occurs, and $H^0$ contains
+$\operatorname{Sp}_4^d$.
+All factors have the same cyclotomic
+multiplier, with infinite image.
+The common-multiplier group is
+connected: over an algebraic closure
+it is the image of
+$\operatorname{Sp}_4^d\times\mathbf G_m$
+under $((s_i),z)\mapsto(zs_i)$.
+Its dimension is $10d+1$.
+The subgroup $H^0$ contains its
+derived group and surjects to its
+one-dimensional multiplier quotient,
+so has this same dimension and equals
+$G_{\rm com}$. Since $H\subset G_{\rm com}$,
+the whole $H$ equals it as well.
+
+The tensor standard representation has
+weights obtained by independently choosing
+one weight in each factor from
+\[
+ \{e_1,e_2,-e_1,-e_2\}.
+\]
+They are distinct,
+have multiplicity one, and form one
+orbit of the product Weyl group.
+A nonzero invariant subspace contains
+a weight vector and, by this orbit,
+all weight vectors. It is the whole
+space. This proves irreducibility
+and the minuscule assertion.
+A finite-index subgroup of $G_F$
+still has the same connected Zariski
+closure, proving strong irreducibility.
+
+Finally the scalar span of the
+analytic Lie algebra of the compact
+image is stable under conjugation
+by that image, hence by its Zariski
+closure. It is an ideal in
+$\operatorname{Lie}G_{\rm com}$.
+Its projection to each simple
+$\mathfrak{sp}_4$ factor is nonzero:
+otherwise the corresponding compact
+projective image would have zero
+analytic Lie algebra, hence would
+be finite, contradicting the full
+algebraic projective monodromy.
+As an ideal it therefore contains
+all of $\mathfrak{sp}_4^d$.
+The remaining center acts by scalars.
+The tensor representation has the
+same irreducibility and minuscule
+weights for this Lie algebra.
+\end{proof}

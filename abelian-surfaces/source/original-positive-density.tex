@@ -1,0 +1,124 @@
+\subsection{A positive-density test with a varying eigenform}
+\label{sec:asmp-positive-density}
+
+\begin{theorem}\label{thm:asmp-positive-density}
+Let \(A\) have one of the two endomorphism types in
+Theorem~\ref{thm:asmp-placewise-source}. Put \(K=\mathbf Q\)
+for geometric endomorphism ring \(\mathbf Z\), and let \(K\)
+be the quadratic field of definition in the real multiplication
+case. Fix a finite list \(\mathcal N\) of levels containing
+the conductor of \(A\). For a good rational prime \(p\) prime
+to every listed level, consider the equation
+\[
+ \prod_{N\in\mathcal N}
+  \det\!\left(H_p-a_p I\mid S_2(K(N))\right)=0 .
+\]
+The required source exists if and only if this equation holds
+on a set of primes splitting completely in \(K\) of positive
+upper natural density among all rational primes. If it does
+hold on such a set, the equation holds at every good prime
+prime to the listed levels.
+\end{theorem}
+
+Only finitely many eigensystems occur at the listed levels, so
+one attached representation agrees in trace on a set of positive
+density. On the joint monodromy group this gives trace equality
+on an entire open coset. Independence of matrix coefficients on
+its underlying subgroup identifies the constituents there, after
+which the finite character can be removed.
+
+\begin{proof}
+A source gives the equation at every such prime by the
+conductor-level result. Completely split primes have density
+\(1/[K:\mathbf Q]\) by Milne, \emph{Algebraic Number Theory},
+version 3.07, Corollary~8.32, for the finite Galois extension
+\(K/\mathbf Q\).
+
+Conversely discard primes below \(37\). For each remaining
+prime satisfying the equation choose a spherical eigencharacter
+as in Theorem~\ref{thm:asmp-placewise-source}. There are
+only finitely many such characters on the finite sum of the
+listed spaces. At least one matches the first trace at a set
+of split primes of positive upper natural density, since
+upper density is finitely subadditive. It is of type (G)
+by the first-trace bound there. Write \(W\) for its system
+at two and \(V\) for that of \(A\) in the same convention.
+
+Use probability Haar measure on \(G_{\mathbf Q}\). The closed
+conjugation-stable set
+\[
+ Z=\{g\in G_K:\operatorname{tr} W(g)=\operatorname{tr} V(g)\}
+\]
+has positive measure. To see this, project \(Z\) to any finite
+Galois quotient. Its projection is a union of conjugacy
+classes containing the Frobenius classes of the matching primes
+apart from the finitely many ramified primes of the quotient.
+Milne, Theorem~8.31, applied to this finite Galois extension
+of \(\mathbf Q\) and summed over those classes, shows that
+their fraction of the quotient is at least the indicated
+upper density. Inversion of the classes does not affect the
+bound. The inverse images of these projections decrease to
+\(Z\) along a cofinal sequence of finite quotients: take the
+composita of the first \(n\) fields in an enumeration of the
+finite Galois extensions. Closedness gives the assertion about
+the intersection. Continuity of probability measure from above
+proves the claim.
+
+There is an entire open coset \(gJ\subset Z\) with
+\(J\triangleleft G_{\mathbf Q}\), \(J\subset G_K\).
+Here is a direct proof of this step. Push forward probability
+Haar measure on \(G_K\) to the compact image \(\Gamma\) of
+\(W\oplus V\). In the ambient product of general linear groups
+over \(\overline{\mathbf Q}_2\), the closed algebraic trace
+equality locus meets \(\Gamma\) in a set of positive measure.
+Among closed algebraic subsets of that locus with this property
+choose one, \(Y\), minimal by inclusion. Such a set exists by
+Noetherianity. For \(\gamma\in\Gamma\) the intersection
+\(Y\cap\gamma Y\) has measure zero on \(\Gamma\) unless
+\(\gamma Y=Y\). In fact, positive measure implies \(Y\subset
+\gamma Y\) by minimality, and applying \(\gamma^{-1}\) and
+minimality again gives equality. Consequently distinct translates
+are pairwise disjoint up to sets of measure zero. All have the
+same positive measure, so there are finitely many. The stabilizer
+is closed in the coefficient topology: for each point of \(Y\)
+the condition that its translate lie in \(Y\) is closed, and
+one imposes this also for the inverse. A closed subgroup of
+finite index is open. Translating a point of \(Y\cap\Gamma\)
+by the stabilizer gives the required open coset on pulling back
+to \(G_K\) and shrinking to the normal core in \(G_{\mathbf Q}\).
+
+The coset need not contain the identity. Let \(U_j\) run
+over the distinct irreducible constituents of \(W|_J\)
+and \(V|_J\). Both restrictions are semisimple by the finite
+index argument in Theorem~\ref{thm:asmp-placewise-source}.
+The linear span of the tuples \((U_j(x))_j\), \(x\in J\),
+is the entire product of the matrix algebras. Indeed, in the
+direct sum of \(\dim U_j\) copies of each \(U_j\), take the
+vector whose entries are a basis of each corresponding \(U_j\).
+If the span of its orbit were proper, the quotient would have
+a simple quotient isomorphic to one \(U_j\). The composite
+map would be a nonzero linear combination of the projections
+to those copies by Schur's lemma, yet vanish on the chosen
+vector, contradicting linear independence of the basis.
+Thus the orbit spans, which is the asserted matrix statement
+by taking columns.
+
+For every \(x\in J\) the traces of \(W(g)W(x)\) and
+\(V(g)V(x)\) agree. Each constituent of \(V|_J\) occurs
+once and is preserved by \(V(g)\): this uses \(g\in G_K\)
+in the real multiplication case. If such a constituent were
+missing from \(W|_J\), take a linear combination of the tuples
+just considered which is zero on all other types and equals
+the inverse of the corresponding block of \(V(g)\) on this
+one. The same linear combination of the coset trace equalities
+would have zero on the \(W\) side and the positive dimension
+of that block on the \(V\) side. Thus every constituent
+occurs in \(W|_J\). Equality of dimensions now forces
+\(W|_J\simeq V|_J\). The character-removal argument of
+Theorem~\ref{thm:asmp-placewise-source} applies with precisely
+this normal subgroup and gives the required source.
+\end{proof}
+
+The split-prime qualification matters. In the real multiplication
+case every inert good prime has geometric first trace zero by
+induction, independently of the trace on either plane over \(K\).

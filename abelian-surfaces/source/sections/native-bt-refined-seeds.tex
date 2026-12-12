@@ -1,0 +1,219 @@
+\subsection{Ordered roots over the entire crystalline component}
+\label{sec:native-bt-refined-seeds}
+
+The following algebraic observation will be applied at rational
+points after enlarging a finite coefficient field. Completions in
+this observation are for maximal ideals.
+
+\begin{lemma}\label{lem:asm-products-arc}
+Let $A_i$ be finitely many complete Noetherian local algebras
+over a field $E$ of characteristic zero, all with residue field
+$E$. Suppose that $A_i\otimes_E L$ is a domain for each finite
+extension $L/E$. Then $\widehat\bigotimes_{E,i} A_i$ has the same
+property, and its dimension is the sum of the dimensions.
+\end{lemma}
+
+Noether normalization gives a finite power-series subring for
+each complete local factor. An arc into a one-variable complete
+discrete valuation ring can be chosen to retain any specified
+nonzero coefficient. Applying this detection to finite
+truncations of a completed tensor product proves geometric
+integrality and additivity of dimension.
+
+\begin{proof}
+It suffices to treat two factors $A,B$. Choosing generators of
+their maximal ideals presents them as quotients of power series
+rings over $E$, by lifting coefficients at consecutive orders.
+The completed product is the quotient in the combined variables
+by the two extended ideals. Indeed, modulo powers of both
+maximal ideals this is the ordinary tensor product of the
+corresponding finite jets, and these truncations are cofinal
+with the truncations by total degree. This also proves that
+formation of the product commutes with finite field extension,
+for which tensoring is a finite direct sum on vector spaces.
+
+Put $n=\dim B$. Lifting parameters gives a finite injection
+$R=E[[X_1,\ldots,X_n]]\to B$. In detail, take a system of
+parameters of $B$ and map the $X_i$ to them. Lift an $E$-basis
+of the quotient by their ideal. Repeated expansion of the
+remainders in this ideal expresses every element as a combination
+of these lifts over $R$, by completeness for this primary ideal.
+A nonzero kernel would lower dimension, since a prime chain over
+a nonzero ideal of the domain $R$ extends downwards by $(0)$
+and integral extensions preserve dimension. The resulting finite
+inclusion splits as a module map. The field trace divided by
+the generic degree preserves $R$ and takes integral elements
+into $R$ by normality of the power series ring. This splitting
+is continuous since the parameter topology agrees with the
+maximal ideal topology. Do the same for $A$. The products of
+the two finite lists of generators generate over the combined
+parameter ring, by expansion in the parameter ideals, and the
+tensor of the continuous splittings retracts its inclusion.
+This proves the dimension assertion by integrality.
+
+For any nonzero $b\in B$ there is a continuous local map
+$B\to L[[t]]$, for some finite $L/E$, not killing $b$. For
+$n=0$ the ring is $E$ and constants suffice. For $n>0$, a
+monic equation for $b$ over $R$ of least degree has nonzero
+constant term $h\in bB\cap R$, by cancellation. Choose
+$c\in E^n$ nonzero where the initial form of $h$ does not
+vanish. The surjection $R\to E[[T]]$ given by $X_i\mapsto c_iT$
+preserves $h$ as a nonzero element. Take a prime of $B$ over
+its kernel. The quotient is finite integral over $E[[T]]$
+and $b$ survives. Its fraction field is finite separable over
+$E((T))$. By \cite[Tag 09E8]{OLStacks} the integral closure
+of the complete DVR in this field is a finite local DVR with
+finite residue extension $L/E$. It is complete since it is
+finite and the two ideal topologies agree. Lift a primitive
+element of the separable extension $L/E$ by Hensel's lemma
+applied to its minimal polynomial. This embeds $L$ as a
+coefficient field. Successive division of remainders by a
+uniformizer $t$ identifies the DVR with $L[[t]]$. The map
+from $B$ is local by integrality.
+
+For two nonzero elements $x,y$ of the completed product choose
+$m$ so that their images in
+$(A/\mathfrak m_A^m)\otimes_E B$ are both nonzero. This follows
+from the truncation description and completeness of $B$. Pick
+one nonzero coefficient in $B$ of each in a vector space basis
+of the first factor. Use the map just constructed with $b$ their
+product. In $(A\otimes_E L)[[t]]$ both images are still nonzero,
+as witnessed by those same coefficients at order $m$ in $A$.
+The target is a domain by assumption. Thus $xy\ne0$. Repeating
+over each finite extension and inducting proves the lemma.
+\end{proof}
+
+\begin{proposition}\label{prop:asm-root-seeds}
+Let $K,r,\mu$ satisfy Theorem~\ref{thm:native-symplectic-diagonal}
+with trivial reduction. Put $q=3^f$. On each geometric component
+$X$ of the fixed-multiplier framed crystalline space there is a
+paired diagonal point $z$ for which distinct ordered positions
+have return Frobenius ratios outside $\{1,q,q^{-1}\}$. There
+is a finite free space of ordered roots $Z\to X$ of rank eight.
+Its points over a given representation record exactly the
+ordered eigenvalues of stable self-dual flags, with flags giving
+the same list identified. This assertion about points includes
+nonsemisimple Frobenius.
+
+The sorted character of Proposition~\ref{cs:membership} on $Z$
+lands pointwise in the symplectic trianguline space. At each of
+the eight points over $z$ the completed local ring of that
+trianguline space with fixed multiplier is a domain of dimension
+$10+6[K:\Q_3]$ after any finite coefficient extension. These
+rings satisfy Lemma~\ref{lem:asm-products-arc} over a common
+finite field of definition of the points.
+\end{proposition}
+
+Each crystalline component contains a split diagonal point whose
+four characters can be varied in reciprocal unramified pairs.
+Avoiding the countable resonance divisors gives a nearby return
+polynomial with simple roots. Its eight ordered symplectic flags
+then admit compatible saturated and sorted parameters on the same
+component.
+
+\begin{proof}
+First compare the generic fibres used here. For the reduced flat
+complete crystalline ring $C$ of the indicated type the
+normalization is finite, by \cite[Tag 0335]{OLStacks}
+applied to its finitely many minimal prime quotients. It is
+a product of complete normal local rings finite over $C$.
+Indeed the finite algebra is complete for the extended maximal
+ideal, its quotient is Artin, and lifting the orthogonal
+idempotents of this quotient splits it into local factors.
+All factors are flat over the coefficient DVR because they
+are domains in which the uniformizer is nonzero. Their residue
+fields are finite. Normality after inverting three was proved in
+Theorem~\ref{thm:native-symplectic-diagonal}, so normalization
+changes neither generic fibre. For the analytic assertion, on
+each affinoid in the generic fibre the finite algebra is obtained
+by tensoring the finite presentation with the affinoid algebra,
+as in \cite[Proposition~7.2.1(d) and Lemma~7.2.2]{TypeA-DeJongPoints}. The kernel
+and cokernel of normalization are killed by powers of three,
+so this tensor map is an isomorphism.
+
+Each normal local factor has connected analytic generic fibre
+by \cite[Situation~7.3.1 and Lemma~7.3.5]{TypeA-DeJongPoints},
+taking the identity as the auxiliary finite injection. These
+fibres are smooth by the crystalline calculation in
+Proposition~\ref{cs:membership}. They are irreducible, since
+their connected affinoid neighborhoods have regular local rings
+and hence disjoint irreducible components, and the neighborhoods
+continue along the connected space. Explicitly, a proper analytic
+closed subset containing a nonempty open would contain the
+whole connected affinoid meeting that open by the identity
+theorem, and then every connected affinoid in its overlapping
+chain. The same comparison holds after any finite extension by
+\cite[\S7.2.6]{TypeA-DeJongPoints} for the induced finite extension
+of coefficient DVRs.
+This identifies the geometric components as well, by
+\cite[Theorems~7.12 and 7.16(vii)]{ASMDucrosRoots} for these
+analytic spaces with finitely many components. In particular
+$X$ and a diagonal point on it can be taken over a finite
+extension by Theorem~\ref{thm:native-symplectic-diagonal}.
+
+Twist the four lines there by unramified characters whose
+values on a uniformizer are $u,v,v^{-1},u^{-1}$, respectively,
+where $u,v$ are sufficiently close to one. These give a family
+in the original frames. On the unramified quotient the
+characters factor through $\Z_3$ and are given by the binomial
+series for these units raised to a $3$-adic power. All
+specializations are crystalline of the prescribed type and
+multiplier, so the family factors through the crystalline
+locus by reducedness of the parameter polydisc. The polydisc
+is connected and contains the original point, so the family
+stays on $X$. The return eigenvalues are multiplied by these
+four units in the convention of Proposition~\ref{cs:membership}.
+Every excluded equation is a proper Laurent equation since
+the four exponent vectors are distinct. The product of their
+nonzero polynomial numerators cannot vanish on a product of
+two infinite sets. Choose $z$ in the polydisc off these divisors.
+
+The return characteristic polynomial has the form
+\[
+ P(T)=T^4-sT^3+cT^2-qsT+q^2.
+\]
+Indeed return Frobenius is a similitude of factor $q$ and has
+determinant $q^2$. Its coefficients are analytic by the period
+construction in Proposition~\ref{cs:membership}. First adjoin
+$a$ with $P(a)=0$, and write $w=a+q/a$, which is defined since
+$a$ is a unit. Then
+\[
+ w^2-sw+c-2q=0,\qquad
+ P(T)=(T^2-wT+q)(T^2-(s-w)T+q).
+\]
+Adjoin $b$ satisfying the second quadratic. These two monic
+extensions give the free basis $a^i b^j$ for $0\le i<4$,
+$0\le j<2$ and the list $(a,b,q/b,q/a)$. Over the locus of
+distinct roots both polynomials have simple roots, so the map
+is finite \'etale there.
+
+Over a splitting field choose any eigenline $D$ of eigenvalue
+$a$. It is isotropic and the quotient of the ambient space by $D^\perp$
+has eigenvalue $q/a$. Thus the induced operator on the
+symplectic plane $D^\perp/D$ has the second quadratic as
+characteristic polynomial, even when $a^2=q$. Choose an
+eigenline there of eigenvalue $b$ and take its preimage.
+Together with $D,D^\perp$ this gives the required flag in
+one $K_0$-factor. Transport by $\varphi$ through the other
+factors preserves the perpendicular relations and is consistent
+around the cycle by return stability. A
+stable self-dual flag conversely gives these equations by
+pairing its quotients. Proposition~\ref{cs:membership} now
+applies to every list. The sorted parameters are analytic in
+the roots since their unit restrictions are fixed and their
+uniformizer values are given by the displayed character
+formula in that proposition.
+
+At $z$ the eight lists come from coordinate flags. Their
+saturated and sorted parameters differ by algebraic characters
+and their flags agree upon inverting $t$, as proved following
+Proposition~\ref{cs:membership}. An unramified algebraic
+character is trivial, since the embeddings are linearly
+independent on the Lie algebra of the units. Thus the exclusions
+on the ratios imply both nonalgebraicity conditions of
+Theorem~\ref{cs:local}, the cyclotomic factor contributing the
+unramified value $q^{-1}$ up to the algebraic norm. The claimed
+local conclusions follow from that theorem. At a rational analytic point the residue field of the
+completed local ring is the coefficient field itself. The hypotheses of
+Lemma~\ref{lem:asm-products-arc} therefore hold.
+\end{proof}

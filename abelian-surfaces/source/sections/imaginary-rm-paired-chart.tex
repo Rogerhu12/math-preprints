@@ -1,0 +1,295 @@
+\section{The two imaginary endomorphism fields on the same arithmetic chart}
+\label{irm:chart-section}
+
+For the two imaginary quadratic endomorphism fields unramified at
+odd primes, the original point has two symplectic blocks. A
+scaled deformation joins its split local slices to the auxiliary
+surface while preserving enough transverse word tests to solve
+the relative equations.
+
+\begin{theorem}\label{irm:graph}
+Let $A/\mathbf Q$ have geometric endomorphism algebra a real
+quadratic field and endomorphism field $\mathbf Q(i)$ or
+$\mathbf Q(\sqrt{-2})$. There is a common totally real
+solvable Galois ground $F$, a marked donor as in
+Theorem~\ref{irb:betti} and a selected arithmetic chart
+for the two actual endpoints. It has the following properties.
+\begin{enumerate}
+\item With $q$ positive slots there are $2q$ free relative
+variables, the interpolation variable $s$, and independent
+old variables. In the completion at the donor the selected
+equations eliminate all other relative variables over the
+\emph{unrestricted} framed old representations. Each of the
+marked old models below has the same elimination by base
+change. The positive slots may include the tests of
+Lemma~\ref{lem:asmp-block-relative-tangent}.
+\item The chart has a connected strict enlargement containing
+the two Gauss paths in $s$. Its based matrices include the
+original and the donor matrices at $s=0,1$ with the remaining
+variables central. Their effective inertia coordinates are
+strictly small and zero at these two points.
+\item In the potentially good case the dyadic models at the
+donor are the full germs of Lemma~\ref{irm:local} at
+simultaneously specified transverse lines. At $s=0$ the
+old coordinates give the full split crystalline slices of
+that lemma. The first readings at both endpoints are the
+same selected roots, of slope at most $1/2$.
+\item In the potentially toric case the dyadic models at
+the donor are the full germs of
+Proposition~\ref{prop:asmp-smooth-toric-flags}. Either flag
+at every final place can be selected after construction of
+the common source. At $s=0$ one can retain the independent
+split extensions of Corollary~\ref{cor:asmp-toric-shift-codimension}
+with fixed graded characters and monodromy. Both first readings
+are one at the marked endpoints.
+\end{enumerate}
+The assertion here concerns the selected equations. The
+comparison with all relations is made on the occupied chart.
+\end{theorem}
+
+The two endpoints must first lie in compatible framed local
+models, with the same precision in the crystalline or split toric
+conditions. A scaled transverse deformation supplies an
+invertible relative minor away from the original parameter.
+Retaining the parallel coordinates at the special parameter
+recovers the required split local slices.
+
+\begin{proof}
+Make the reduction of Proposition~\ref{pol:squarefree}, with
+the paired order of Section~\ref{sec:asmp-prepared-pair}.
+The endomorphism algebra and its field of definition are
+unchanged by rational isogeny, since conjugation by the
+rational quasi-inverse is Galois equivariant. In particular
+the geometric surface is simple: a nontrivial abelian
+subvariety would give a proper rational projector by taking
+its orthogonal complement under the polarization.
+Nonzero potential toric rank is two by
+Proposition~\ref{prop:rm-toric-rank}. The local preparations
+below are transported to every conjugate place. Work with the
+covariant lattice in the integral group and take its dual
+for the conventional local periods. The change on infinitesimal
+matrices is negative transpose, identifying the two
+fixed-multiplier Lie algebras and their diagonal and crossed
+summands. Equivalently the pairing identifies the dual
+with a common twist of the two planes. The lattices obtained
+by transport differ by bounded index, including in elementary
+divisors $1,2$.
+
+\smallskip
+\noindent\emph{Original local models.}
+In the good case use Proposition~\ref{prop:asmp-cross-common-field}
+with all the old primes, including the tame preparation and
+three. In each dyadic completion take the line of
+Lemma~\ref{lem:imrm-good-line}. In its unit case the slope
+is zero. Otherwise the return is scalar after the specified
+extension, with slope $1/2$. Call its value $S_v$.
+The nonzero crossed class $c$ of
+Proposition~\ref{prop:imrm-cross-tangent} restricts at this
+place to an allowed tangent of Lemma~\ref{irm:local}.
+Use a frame giving the specified off-diagonal cocycle:
+the discrepancy from any representative is a coboundary,
+realized by infinitesimal conjugation. Choose coordinates
+$z_v=(z_{v,\parallel},z_{v,\perp})$ with the split locus
+given by $z_{v,\perp}=0$. Denote the tangent vector by $v_v$.
+
+The unmarked crystalline calculation of
+Lemma~\ref{dcy:local} uses the finite integral order,
+polarized local quotient, Hodge type and pure semisimple
+return. None of its steps use the geometric endomorphism
+ring. All these properties hold for $A$: the quotient
+has odd kernel, the ranks are $2,2$ on $H^1$, and
+Lemma~\ref{lem:imrm-good-line} gives the required return.
+Thus arbitrary local approximation places the actual
+auxiliary point in the unmarked ball with the identical
+return polynomial. The marked point can also be put
+arbitrarily close. Trivialize the crystalline bundle there
+and take the idempotent obtained by polynomial interpolation
+with value one at $S_v$ and zero at the other \emph{distinct}
+central roots. At the two actual points the returns are
+semisimple, so this polynomial gives projection onto exactly
+the $S_v$-eigenspace. It is the identity for scalar return.
+The image of the original nonzero vector is close to it
+and hence is nonzero and still transverse at the finitely
+many labels. This gives the required donor coordinates $b_v$
+in the enlarged marked model, with arbitrarily small norm.
+This procedure only uses projection at the two actual
+points. No choice of an eigenvector as a function on
+the unmarked ball is required.
+
+In the toric case use
+Corollary~\ref{cor:asmp-toric-shared-ground}. The local two
+tangents of Proposition~\ref{prop:asmp-identical-toric-cross}
+have identical off-diagonal representatives. Use the actual
+neighbourhoods of
+Lemma~\ref{lem:asmp-simultaneous-toric-neighbourhoods} for
+the donor, giving both $b_{v,j}$ in one matrix frame.
+At the original point the split extensions with fixed
+$n_1,n_2$ have analytic coordinates given by the two
+tuples of high-line entries in
+Corollary~\ref{cor:asmp-toric-shift-codimension}. They
+embed in each flag germ. Indeed choose linear cocycle
+representatives for the two extension-class spaces, with
+the original cocycles at the origin. The matrix entries
+vary affinely and independently: evaluations at finitely
+many group elements detect this finite-dimensional space
+of cochains, since the intersection of all their kernels
+is zero. A left inverse to that evaluation recovers the
+parameters. The two isotropic lines remain the indicated
+constant lines, since the valuations of the two cocycles
+are fixed. Their middle extensions have zero valuation
+and are crystalline by the calculation in
+Proposition~\ref{prop:asmp-smooth-toric-flags}. The analytic
+inverse function theorem therefore gives coordinates
+$(z_{v,\parallel},z_{v,\perp})$ on each flag germ with
+this split slice as coordinate subspace.
+
+\smallskip
+\noindent\emph{Common precision and old substitutions.}
+In both cases choose the integral scale of the tangent
+and the primitives before the finite word tests. The
+real restrictions are coboundaries by averaging over
+the order-two group, and the odd local restrictions
+vanish in cohomology. Include the frame primitives there.
+Use the ten left readings in Lemma~\ref{lem:asmp-cross-log-span},
+the coarse prescription of
+Proposition~\ref{prop:asmp-prescribed-coarse-cross} and
+the two-scale version of Theorem~\ref{thm:asmp-global-quadratic-jet}.
+More explicitly, the fixed lattice indices, local norms,
+congruence depth of the auxiliary kernel and determinant
+estimates first give the bounds in
+Proposition~\ref{prop:asmp-scaled-uniform-dual} and
+Lemma~\ref{lem:asmp-block-relative-tangent}. Take their
+larger discriminant and dual bounds. Take the coarse
+precision $M$ to meet the fixed scaled error bounds in
+Proposition~\ref{prop:asmp-scaled-analytic-elimination},
+then $T>M$ large enough for the old chart and lattice
+losses, and finally $N-T$ large enough for the divided
+readings and the contraction there. The uniformity in
+the order of these choices is the determinant assertion
+of Theorem~\ref{thm:asmp-global-quadratic-jet}: the first
+and quadratic tables bound the scaled determinants on
+the path from zero and the auxiliary table bounds them
+on the path from one. The physical factor divided out
+of each of the four crossed columns is $s(s+\lambda)$
+with $\lambda=2^T$. The lower bounds after division are
+independent of $T,N$.
+
+Apply Lemma~\ref{irb:field} with the resulting finite
+detection quotient, the original cocycle and the coarse
+class. Its enlargement at three occurs after choosing
+$N$ and introduces no new dyadic chart. At a changed
+good three-adic place the local system is unramified,
+and the two fixed-multiplier Frobenius matrices agree
+to the required precision in the given frames. Use
+Lemma~\ref{nd3:unramified} there. At the remaining odd
+and real places use Proposition~\ref{oob:balls}. Its
+construction uses only the actual polarized comparison
+and the prescribed completions. Retain real comparison
+paths as in Lemma~\ref{lem:asmp-real-path-extension}.
+All these old matrix maps have dimensions ten at odd
+places and six at real ones. Take old coordinates
+$s^2 b_v+2^\ell s^2w_v$ there with $b_v$ arbitrarily
+small, using the separate frame for the real marking.
+The odd and real first derivatives of these models
+vanish, as required by the chosen primitives.
+
+For each dyadic model take
+\[
+ z_v=s^2 b_v+\lambda s(1-s)v_v+
+             2^\ell(w_{v,\parallel},s^2w_{v,\perp}).
+\]
+Use the corresponding tuple for each possible toric
+flag. Take $\ell$ sufficiently large and require the
+donor points within the prescribed radii above. At
+$w=0$ this gives the original point and specified
+derivative at zero and the donor at one. It is constant
+through $(2^M,s^3)$ there because the chart norms are
+bounded and $T$ and the approximation depths exceed $M$
+by those losses. At all places the comparison primitives
+intertwine the first jets and the coarse class supplies
+the second-jet primitives. Thus the hypotheses on old jets
+of Theorem~\ref{thm:asmp-global-quadratic-jet} have been
+met. In the toric case use one reference flag at each
+place for this application. That theorem gives the
+finite polynomial interpolation on the final field $F$,
+including its three based tables. In particular the
+binary interpolation in the even order fixes both
+graded actions and has lower block $C_0+s^3(C_1-C_0)$.
+The odd binary action is constant. These facts also
+identify the residual determinant laws, since the
+determinant of a block triangular matrix is the product
+of the two diagonal determinants. All Galois
+enlargements after matching the old completions split
+there. The compositum and normal closures are totally
+real solvable, and do not contain either imaginary
+quadratic field.
+
+\smallskip
+\noindent\emph{Relative equations.}
+Use Corollary~\ref{cor:asmp-scaled-relative-rank} with the
+additional six-dimensional tests of
+Lemma~\ref{lem:asmp-block-relative-tangent}. Both sets
+of tests use a finite quotient before adjoining the
+bounded-exponent abelian quotient of the open kernel.
+Take their common refinement and the larger exponent.
+Thus the actual based regular slots of
+Proposition~\ref{prop:asmp-regular-paired-limits} realize
+both sets at every required precision. The other good
+probes of Lemma~\ref{irb:probes} do not add inertia slots.
+For $n$ relative variables the resulting $n-2q$ bounded
+Smith valuations give the common block of
+Lemma~\ref{lem:asmp-scaled-gauss-minor}. Apply
+Proposition~\ref{prop:asmp-scaled-analytic-elimination}
+to the reference equations. Their relative corrections
+are taken in the diagonal and crossed lattices of that
+proposition. All physical crossed entries after removal
+of the original matrices have zero constant term and
+linear term $\lambda c$ by the prescribed jet.
+
+Here is the extra check for the parallel variables at
+zero. In the comparison rows right divide by the reference
+old matrix at $w=0$ as in
+Proposition~\ref{prop:asmp-toric-late-choice}.
+The resulting difference due to the new parallel variables
+has norm at most $2^{-\ell+C_0'}$ on the unit disc for
+a fixed chart bound $C_0'$, by subtraction of the convergent
+series of the old action maps. Its constant coefficient
+is block diagonal, because at zero these variables
+preserve the two fixed planes. Its crossed part is thus
+$sD$ with $\|D\|\le 2^{-\ell+C_0'}$. On
+$|s+\lambda|\ge |\lambda|/2$ the scaled difference
+has norm at most $2^{-\ell+C_0'+T+1}$. Increase $\ell$
+until this is strictly within the contraction tolerance.
+The change is independent of the relative variables.
+The toric change of reference flag at $w=0$ has crossed
+difference divisible by $s^2$ and meets the tolerance
+by Proposition~\ref{prop:asmp-toric-late-choice}.
+This justifies the simultaneous solutions also with
+the split parameters at zero. The strict contraction
+margins and finitely many reference series allow a
+strict enlargement of the retained path domain and
+the other discs. At the marked points all perturbations
+vanish. The actual inertia variables are in the small
+Cayley balls and vanish there, and the effective graph
+coordinates have zero constant term as functions of
+these variables. Shrinking the free radii and the
+enlargement keeps those coordinates strictly small.
+
+Finally at the donor $s(s+\lambda)$ is a unit. The
+selected derivative holds all old matrices fixed.
+Its determinant is nonzero there by the common block
+bound, also after the small correction since the
+linear perturbation times the reference inverse has
+norm less than one. It is therefore invertible over
+the completed unrestricted old factors. Successive
+solution modulo the powers of the maximal ideal uses
+this same invertible residue matrix, leaving exactly
+$2q$ relative variables and $s-1$. The solution
+commutes with imposing any of the old models by
+uniqueness. At $s=1$ the derivative in the old
+coordinates $w$ is $2^\ell$ times the identity,
+invertible in characteristic zero. At $s=0$ the
+parallel variables instead give exactly the stated
+split slices. These verifications give all the
+assertions on the selected equations.
+\end{proof}

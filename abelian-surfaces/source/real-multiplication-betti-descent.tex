@@ -1,0 +1,354 @@
+\section{Duality on the marked Taylor graph}
+\label{sec:odd-rm-graph-duality}
+
+Put \(D=3[F:\mathbf Q]\). Use the full-similitude positive
+tower, integrated scalar weight and finite window of
+Proposition~\ref{prop:odd-rm-positive-weight-window}.
+The adjoint of a span is its reversed span with transposed
+coefficient transport, including the original scalar
+normalization. In particular the adjoint of a star operator is
+specified by its original branch normalization. The geometric
+pairing has target \(E(-D)\) if field descent is retained.
+
+Write \(A_s\) for the analytic functions on the chosen
+parahoric balls and \(D_s\) for their continuous dual. The
+strict models in the statement are ordinary distribution
+singular cochains and, in degree \(j\) on the compactly
+supported side, finite singular chains of dimension \(2D-j\)
+with coefficients in \(A_s\) and differential
+\((-1)^{2D-j}\partial\). Denote evaluation by \(I_n\) at
+level \(n\). For the deck group \(\Delta_n\) put
+\[
+ J_n(c,d)=\sum_{g\in\Delta_n} I_n(g^{-1}c,d)[g].
+\]
+Here \(c\) is on the distribution side. Write \(J\) for the
+resulting weight-and-deck pairing, with \(Y_i=\delta_i-1\)
+for the deck coordinates. On the positive Taylor graph write
+the relations as \(Y_i=R_i\), where \(R_i=P_z(x_i)-1\).
+The opposite graph uses \(R_i^\dagger\). No independence
+of \(R_i\) from the \(Y\)-coordinates is required.
+
+\begin{proposition}\label{prop:odd-rm-graph-pairing}
+On the formal completion at the positive origin, place
+compactly supported cochains with parahoric analytic functions
+opposite the ordinary cochains with parahoric distributions.
+Use the inverse deck actions on the former, the adjoints of
+the translations in all graph equations, and the scalar weight
+character dual to the distribution transport. The finite
+nonzero spectral window on the adjoint graph is the dual of
+the original window, compatibly at every finite joint weight
+and Taylor order. Complementary cohomological degrees sum to
+\(2D\). Each endomorphism of the finite window has the same
+characteristic polynomial as its transpose under this duality.
+For the graph translations, the commuting away and dyadic
+Hecke spans on the marked diagram, and the auxiliary Weyl actions,
+the transpose is the specified geometric adjoint whenever the
+two actions preserve the prescribed cuts. This identification
+also holds for words in those operators and their compressions
+\(p h p\) by the Weyl projection.
+The two graphs are compared using the same Taylor coordinate
+\(z\). More precisely, before the Weyl projection the formula
+\[
+ J_z(c,d)=\sum_{\alpha\in\mathbf N^{2q}}
+           [Y^\alpha]J(R^\alpha c,d)
+\]
+descends to a chain pairing on both graph resolutions. Its
+average under the simultaneous actions
+\((\sigma,(\sigma^{-1})^\dagger)\) induces the asserted
+perfect pairing. This holds for the actual bounded
+ultrapowers at the old fibre, with a fixed contracting
+factor in either position in a product with uniformly
+bounded factors. The spectral comparison includes the
+original return even when only a power is represented by a
+compact cellular map and distinct roots have the same power.
+\end{proposition}
+
+Evaluation on singular simplices pairs compactly supported
+functions with ordinary distributions, exchanging pullback with
+transfer. Summing this pairing over the deck transformations
+makes it compatible with the Taylor equations and their adjoints.
+On a finite slope factor, perfectness at augmentation lifts
+through the weight and Taylor filtrations.
+
+\begin{proof}
+Choose the strict compact-support model before applying any
+Taylor equations. At finite level in cohomological degree \(j\)
+use ordinary singular chains \(C_{2D-j}(X,A_s)\) with the
+analytic function coefficient; the differential is
+\((-1)^{2D-j}\) times the ordinary chain boundary. Poincaré
+duality on the complex-oriented \(2D\)-manifold identifies
+this model with compactly supported cohomology. For example,
+on the interior of the Borel--Serre compactification this is
+Lefschetz duality for the compact core and its boundary, with
+continuous coefficient transport. One may verify the comparison
+by a finite triangulation and its relative dual cells. For
+singular chains one uses the original, possibly unbounded,
+complex, reindexed in complementary degree; the cellular
+deformation retraction gives its bounded replacement before
+any convergence calculation is needed. Coefficient evaluation
+pairs the ordinary distribution cochain complex \(C^i(X,D_s)\)
+with this chain model: a chain is a finite sum of actual
+simplices, and one evaluates the cochain on their function
+coefficients. The displayed sign makes this a chain map
+to the orientation line in degree \(2D\).
+
+For a finite covering the pushforward projects each simplex
+and the transfer sums all of its lifts. On the simplex bases
+these are strictly transpose to the pullback and unnormalized
+trace on cochains, with the dual local coefficient transports.
+The sums compose by the bijection of lifts on the fibre
+product. Thus any two isomorphic finite spans give the
+identical operators, with all their composites, on the very
+models being paired. Poincaré duality is needed here only to
+identify the homology model with compact supports; its trace
+is transitive for composite finite coverings and identifies the
+preceding two operations with the corresponding maps on those
+supports. In particular no compatibility choices among cup
+product homotopies enter the graph construction.
+
+The sum defining \(J_n\) is linear over the deck group
+ring on both sides when an element of the deck group acts
+on the chains by its inverse. Indeed replacing \(c\) by
+\(h c\) multiplies the sum by \([h]\) by reindexing, and
+ordinary evaluation gives \(I_n(c,h^{-1}d)=I_n(hc,d)\)
+for the underlying simultaneous deck transport. Since
+\(\Delta_n\) is abelian these identities agree termwise
+after the change of index.
+On a marked simplex and its dual coordinate it is the original
+coefficient evaluation times one group-ring basis element. It
+therefore passes to simultaneous reductions by powers of
+\((\varpi,Y)\), \(Y_i=\delta_i-1\), without a deck-group
+denominator. The commuting auxiliary translations preserve
+the marking on the two legs of their positive span. They
+and their reversed spans balance \(J_n\) exactly. The crossed
+relations with the simple reflections are those of the positive
+tower: the finite-cardinality correction terms disappear on
+each fixed jet in Proposition~\ref{prop:odd-rm-positive-betti-ball}.
+Take a module ultraproduct at each weight-and-deck precision
+and then the inverse limit. At every such jet the ring of
+pairing values is finite, so its ultrapower is the same
+ring. This gives a pairing \(J\) with values in
+\(S=\mathcal O[[u,Y_1,\ldots,Y_t]]\), \(t=2q\);
+\(u\) is the chosen weight coordinate. The weights pair
+linearly in \(u\) by their indicated dual transports.
+
+At each finite Taylor order invert two, and take the sign
+algebra branch \(a_v=1\bmod (z)\) at every auxiliary slot.
+The derivative of the scalar norm equation there is two,
+so its positive formal root exists uniquely. With the spin
+deck coordinates on both sides write
+\(R_i=P_z(x_i)-1\), \(R_i^\dagger=P_z(x_i^\dagger)-1\),
+taking the adjoint also on the central multiplier. These
+are commuting tuples of positive \(z\)-order and are strictly
+adjoint for \(J\). In the formula for \(J_z\) take
+\(R^\alpha=\prod_iR_i^{\alpha_i}\). Only \(|\alpha|<l\)
+contributes modulo \((z)^l\). Extraction
+of the finitely many indicated deck coefficients is continuous
+on the integral jets, and all divisions from the sign algebra
+have a bound at this fixed Taylor order. Replacing \(c\) by
+\(Y_i c\) shifts the index of extraction by one, with zero
+term when \(\alpha_i=0\). The sum is therefore \(J_z(R_i c,d)\).
+Strict adjunction gives the same cancellation for
+\(Y_i-R_i^\dagger\) in the other variable. This coefficient
+calculation includes translations which themselves vary with
+\(Y\). It is valid on chains, before taking cohomology. On
+the two Koszul resolutions the displayed map on Koszul
+degree zero, extended by zero in negative Koszul degrees, is
+a chain map: precisely the two cancellations above kill the
+first Koszul differentials. The graph division in
+Proposition~\ref{prop:odd-rm-positive-betti-ball} identifies
+the derived quotient with the actual graph termwise.
+Distribution cochains are products of regular deck modules,
+and the chain coefficient uses direct sums of regular deck
+modules; the flat Artin-jet and translated-variable argument
+there applies to both.
+
+For the finite Weyl action average \(J_z\) under simultaneous
+translation of its arguments by \(\sigma\) and
+\((\sigma^{-1})^\dagger\). Write \(J_z^\sigma(c,d)=
+J_z(\sigma c,(\sigma^{-1})^\dagger d)\).
+Let \(h\) be a translation or one of the commuting spans in
+the statement. In the first case the crossed relations identify
+\(\sigma h\sigma^{-1}\) with the translated Laurent operator
+at the permuted weights. In the second case this conjugate
+is \(h\) itself. The reversed spans obey the reversed relations,
+so in both cases the conjugate is balanced for \(J_z\).
+Indeed each commuting span can be moved past every \(R_i\)
+in the coefficient formula, and its reverse past every
+\(R_i^\dagger\). For a Laurent inverse the identity follows by
+applying the balance for the original translation to its inverse
+on both arguments. It follows that
+\[
+\begin{aligned}
+ J_z^\sigma(hc,d)
+ &=J_z\bigl(\sigma c,
+   (\sigma h\sigma^{-1})^\dagger(\sigma^{-1})^\dagger d\bigr)\\
+ &=J_z^\sigma(c,h^\dagger d).
+\end{aligned}
+\]
+The average retains this identity. Simultaneous Weyl transport
+permutes its summands, giving the adjoint identity for each Weyl
+element as well. Applying these identities successively reverses
+any word. In particular the two Weyl averages are adjoint, since
+inversion permutes the Weyl group. On their images a compression
+\(p h p\) has adjoint \(p h^\dagger p\). In this step only the fixed Weyl order is
+divided out. At \(z=0\) the pairing is the augmented value
+of \(J\): on any lifted simplex and matching chain the
+augmentation corresponds to the actual old evaluation. The
+flag trace and restriction then give the hyperspecial pairing
+up to the nonzero flag index \(8^q\).
+
+At the central weight work first on the old finite cellular
+model, before taking a spectral summand. Pair it with its
+transposed cellular model in complementary degrees. These
+models compute the preceding pairing: take the finite cellular
+comparison on one side and its transpose on the other. If
+\(i,p\) are the cellular inclusion and retraction, replacing
+an operator \(T\) by \(pTi\) replaces its adjoint by
+\(i^\dagger T^\dagger p^\dagger\). The homotopy from \(ip\)
+to the identity gives the comparison for a product by inserting
+it between successive factors. The old cellular matrices and
+homotopies are bounded independently of the coefficient depth.
+
+Over the finite coefficient field, evaluation of the analytic
+functions \(A_s\) against distributions \(D_s\) separates both
+spaces, and also separates their two bounded coefficient
+ultrapowers. Indeed the functions, in the monomial bases on
+the finitely many balls, have coefficients tending to zero.
+Their continuous dual consists of bounded coefficient families.
+After scalar multiplication a nonzero class in either
+ultrapower has integral representatives of norm one on a set
+in the ultrafilter. This uses discreteness of the valuation
+and the description of the bounded ultrapower by reductions.
+For a function choose, at each of these indices, a coordinate
+functional detecting a unit coefficient. For a distribution
+choose the corresponding monomial. The resulting tests are
+bounded, and the evaluations have nonzero ultralimit since the
+residue field is finite. The same argument using a single cell
+proves separation termwise. The nonzero old flag factor in
+the pairing does not affect separation.
+
+Use the product representative of
+Proposition~\ref{prop:odd-rm-positive-weight-window}, with the
+compressed strict Siegel operator \(U\) applied last, and the
+reversed product on the opposite model. Choose \(m\geq1\)
+such that the fixed move \(U^m\) contracts the coordinates
+strictly in the fixed chart norms. Such an \(m\) exists because
+powers of the positive translation send each root lattice into
+arbitrarily deep multiples of itself. Integral chart changes
+by elements of the compact subgroup preserve the congruence
+balls. At this fixed level there are finitely many branches.
+Restriction of a function to a smaller ball is approximated
+in norm by truncating the rescaled power series: on the unit
+ball of input functions the coefficients of degree \(i\)
+are bounded by \(\rho^i\) for some \(\rho<1\) after rescaling.
+The fixed analytic multiplier is bounded. Transposition gives
+the same approximation in norm for distributions.
+
+For the \(m\)-th power of the return take the representative
+with all \(m\) strict moves last. On the original span complexes
+the other factors commute with \(U\), since the auxiliary and
+good correspondences are at places away from two. The scalar
+normalizations do not affect this commutation. In the cellular
+model insert the homotopy for \(ip\) between factors as above,
+so the reordered product still represents that power. On the
+opposite side take exactly its transpose.
+The approximants for the fixed compact factor on the two
+ultrapowers still have finite rank by
+Lemma~\ref{lem:odd-rm-compact-ultrapower}. All remaining
+factors are uniformly bounded on the integral old model with
+the fixed flag denominators. Composing on either side therefore
+preserves norm approximation by finite-rank maps. This argument
+does not identify the image of a varying bounded factor applied
+\emph{after} a compact factor with a diagonal subspace.
+
+Here is the precise duality consequence. On any pair of
+complementary terms let \(T,T'\) denote the two adjoint
+products and \(F\) a polynomial cutting out the desired
+nonzero spectral factor, with \(F(0)\ne0\). Write
+\(P=F(T)/F(0)=1-K\), and write \(P'\) for the same expression
+on the opposite term. The maps \(K,K'\) are norm limits of
+finite-rank maps. Each power \(P^r\) has closed image of
+codimension equal to its finite kernel dimension. Indeed
+write \(P^r=1-B-C\) with \(\|B\|<1\) and \(C\) of finite rank,
+and remove the invertible left factor \(1-B\). For the
+remaining identity minus a finite-rank map the assertion
+follows by taking a finite-dimensional space containing the
+image of that map. In detail, for a finite-rank map \(L\) and
+a finite-dimensional space \(W\) containing its range, the
+kernel of \(1-L\) lies in \(W\). Every vector is congruent to
+its \(L\)-image modulo \((1-L)M\), where \(M\) is the whole
+term, and \((1-L)M\cap W=(1-L)W\). The cokernel is thus
+\(W/(1-L)W\) and the quotient map is the continuous map
+given by \(L\) modulo \((1-L)W\). The same proof applies to \((P')^r\).
+
+The kernels of \(P^r\) stabilize. Otherwise in each successive
+kernel choose a unit vector \(v_r\) at distance at least
+\(1/2\) from the preceding kernel, by subtracting a vector
+within twice the infimum distance and rescaling. For \(i<r\)
+the difference \(Kv_r-Kv_i\) is \(v_r\) modulo that preceding
+kernel, contradicting relative compactness of the image of the
+unit ball under \(K\). Here relative compactness follows by
+finite-rank approximation over a local field. Once the kernels
+stabilize, the nested images stabilize by their codimensions.
+For a common sufficiently large \(r\) the kernel of \(P^r\)
+meets its image trivially, by stabilization at \(2r\), and
+their sum is the whole term by the dimension equality.
+The same holds on the opposite side. Adjointness makes either
+kernel orthogonal to the opposite image. Separation on the
+whole terms consequently gives a perfect pairing of the two
+finite-dimensional kernels. The decompositions commute with
+the differentials, and the image summands have invertible
+\(F\). Thus the localization fibre on the residue is exactly
+the kernel summand. On its two finite complexes the annihilator
+of the cycles is the image of the transposed differential,
+by ordinary matrix rank, giving perfect cohomological duality.
+Here \(T\) represents the chosen power, and \(F\) cuts out the
+\(m\)-th powers of the desired roots, including all collisions
+among these powers. On cohomology the original return commutes
+with this power. It and its opposite preserve the two finite
+summands and are adjoint there. A generalized eigenvector
+of the original return with eigenvalue \(\alpha\) belongs
+to the generalized \(\alpha^m\)-part of its power by polynomial
+factorization. Conversely, inside this finite summand separate
+the original roots by coprime primary projectors. These are
+adjoint because they are given by the same polynomials. The
+complementary cohomology has none of those roots even as a
+cokernel: invertibility of the product \(F(T)\) on that
+complement makes each commuting factor invertible.
+
+At a finite weight and Taylor order the associated graded
+complexes on each side are sums of the old complexes. Isolate
+the chosen finite factor by the fibre of the localization
+at a polynomial \(F(V)\) zero on that old factor and
+invertible on its complement, taking a suitable power for
+generalized roots. This localization is formed by the actual
+linear telescope, is exact on coefficient triangles and
+commutes with derived base change. The selected fibre has
+finite Tor amplitude: it can be computed as a cone of
+bounded complexes of flat coefficient modules and their
+filtered colimits, using the bounded fixed-dimensional cellular
+models and finite Koszul resolutions. Its derived residue is
+the given finite old factor, concentrated in degree \(D\).
+Over a local Artin ring such a complex is represented by a
+finite free module in degree \(D\). For example, induct on the
+finite filtration by powers of the maximal ideal with its
+flat-graded cochain models to get finite cohomology, take a
+bounded-above minimal free resolution of that finite complex,
+and reduce modulo the maximal ideal. Its differentials there
+vanish and all terms other than the term in degree \(D\) are
+zero by the residue assertion. This applies to the opposite
+complex as well by old duality. The evaluation map restricts
+to these factors by balanced adjunction; equivalently its
+pairing with the complementary localization vanishes since
+a power of \(F\) acts trivially on one object and invertibly
+on the other. Its determinant is a unit by old perfectness
+and local reduction. In paired bases over the finite coefficient
+ring the adjoint matrix is the transpose. The determinant formula
+for the characteristic polynomial is invariant under transposition.
+For a general endomorphism of the cut this defines the adjoint
+on its finite dual. The geometric identification for the listed
+spans uses the balance proved above. All pairing maps commute with
+reduction of the Artin order, so the same identities hold on the
+formal completion.
+\end{proof}

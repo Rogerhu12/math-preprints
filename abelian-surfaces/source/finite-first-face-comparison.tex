@@ -1,0 +1,469 @@
+\subsection{The finite and analytic first-face maps on the Taylor thickenings}
+\label{sec:finite-first-face-comparison}
+
+Keep the common-similitude datum, its actual ordered dyadic torus
+actions and its compact unit characters. Write $I$ for the closed
+minimal stratum and $W_\tau=I\cup J_\tau$ for the closed curve with
+one adjacent factor. First work on the equivariant analytic
+flag germs over a splitting field in characteristic zero. Then
+apply the unreduced period functor and the finite marking
+operations to the whole diagram. This constructs the geometric
+arrows in Proposition~\ref{prop:scalar-two-taylor-return}.
+Comparison of the resulting full-source period complex with the
+specified arithmetic primary uses the Betti-to-period map.
+
+\begin{proposition}\label{prop:old-first-face-geometric-square}
+On the independent Borel weight and Taylor thickenings the
+canonical analytic minimal projection is induced by right
+top-exterior projection. On the fixed scalar-two weight slice,
+at every Taylor order, there is a commutative square
+\[
+\begin{array}{ccc}
+ C_N &\longrightarrow& C_{\varnothing}\\
+ {\scriptstyle q_N}\downarrow && \downarrow{\scriptstyle q_{\rm an}}\\[-2pt]
+ P_{\rm fin}[-n]&\longrightarrow&P_{\rm an}[-n].
+\end{array}                                                     \tag{1}
+\]
+Here $C_N$ is the realized parabolic character complex,
+$C_{\varnothing}$ the unshifted Borel column, $n=3[F:\mathbf Q]$,
+and the bottom map is the finite-line inclusion on the same
+minimal support. Define $r_\tau$ on the degree-$n$ parabolic
+source by restriction to $W_\tau$ followed by projection on that
+support to the simultaneous generalized $b$-eigenspace for all
+horizontal operators. Then
+\[
+ r_\tau(\Theta_\tau-b)=
+       c_\tau\,\iota_{\tau,*}t_{\tau,*}\,d_\tau q_N,\qquad
+ b=-3,\qquad c_\tau\in\{1,-1\}.                          \tag{2}
+\]
+Here $d_\tau$ is the actual connecting map of the finite line
+on $I\cup J_\tau$, $t_\tau$ is its inclusion into the analytic
+adjacent coefficient, and $\iota_\tau$ is the first map of the
+two-cell truncation triangle. Equations (1) and (2) hold on the
+nonreduced coefficient diagrams and respect derived coefficient
+change. The full compact resolution and (2) are taken at the
+fixed weights of its columns. A variable singular-vector
+differential on the full independent Borel weight ball is not
+used.
+\end{proposition}
+
+The top exterior coefficient can be computed on a single adjacent
+Schubert curve. In opposite Siegel coordinates the resulting map
+is the connecting morphism for the closed endpoint of that curve.
+Exterior products and the coefficient filtration then identify
+this morphism on the entire marked Taylor thickening.
+
+\begin{proof}
+Let $P=M\ltimes U$ be the Siegel parabolic. In the two-sided
+germ model the left moving unipotent action and each right
+inducing action commute. For the Borel construction restrict
+$\mathcal O_{G,e}\to\mathcal O_{P,e}$ and pass by the natural
+pullback
+\[
+ \mathcal O_{M,e}\longrightarrow
+       C^\bullet(\mathfrak u_{\rm left},\mathcal O_{P,e}).
+\]
+This is an equivariant quasi-isomorphism by Poincar\'e on
+unipotent group balls with radius decrease. On the right take
+the Borel Chevalley--Eilenberg complex. The right unipotent acts
+trivially after the pullback, and the remaining $\mathfrak b_M$
+acts on each exterior power. Quotienting onto
+$\bigotimes_\tau\det(\mathfrak u_\tau)^\vee[-n]$ gives precisely
+the edge of Proposition~\ref{prop:formal-canonical-closed-image}.
+The full determinant character has weight $(3,3;0)$ at each
+label in the shift of the right coefficient. It is used on units
+too. This calculation uses a finite complex over the independently
+varying weight algebra, where the right character and its inverse
+provide the analytic gauge on a smaller ball.
+
+For the scalar weight use the one-dimensional $P$-coefficient
+of inducing weight $(1,1;c)$, with $c=2$ at every label and the
+given external twist. Its generalized Verma module is
+$N=U(\mathfrak g)\otimes_{U(\mathfrak p)} E(\lambda)$.
+Right restriction $\mathfrak p\to\mathfrak b$ here means restriction
+of cochains from the larger Lie algebra to the smaller. Apply it
+to the same two-sided germ and the same determinant projection.
+In the bottom left of (1) the remaining right complex is that for
+$\mathfrak m$ on its Levi germ, with the determinant-shifted
+character. This is the analytic de Rham complex after character
+gauge and has just the character function in degree zero. On the
+bottom right it is the analogous $\mathfrak b_M$ complex.
+Restriction sends the character function to itself, the finite
+line in the analytic coefficient. This proves the square on
+equivariant germs; the right cochain restriction commutes with
+top projection term by term. Changing a Levi lift by a radical
+vector cannot contribute a lower exterior term to the top
+quotient. These maps therefore descend independently of any
+choice used to verify the Poincar\'e quasi-isomorphism.
+
+To compute the horizontal map on one actual adjacent curve, use
+the opposite Siegel coordinates
+$X=\left(\begin{smallmatrix}x&y\\y&z'\end{smallmatrix}\right)$
+for the group germ, writing $z'$ to distinguish this coordinate
+from the Taylor parameters. Taking the right parabolic invariants
+first gives $R=E\{x,y,z'\}$: on the right-$P$ factor this is
+the same analytic Poincar\'e assertion. On a moving flag chart
+the remaining complex is the Chevalley--Eilenberg complex of
+the left moving radical acting on $R$. At the closed point it
+has ordered basis
+\[
+\begin{split}
+ Q_1&=-x^2\partial_x-xy\partial_y-y^2\partial_{z'}-x,\\
+ Q_2&=-2xy\partial_x-(xz'+y^2)\partial_y-2yz'\partial_{z'}-2y,\\
+ Q_3&=-y^2\partial_x-yz'\partial_y-(z')^2\partial_{z'}-z'.
+\end{split}                                                       \tag{3}
+\]
+These are obtained by differentiating the opposite-block action
+$X\mapsto X(1+B X)^{-1}$ with character
+$\det(1+BX)^{-1}$ for the two diagonal and the off-diagonal
+symmetric matrices $B$. In particular the scalar terms belong
+to the actual inducing action. The three operators commute.
+Writing $\eta_i=Q_i^\vee$, the horizontal operator has value
+$1+m-r-c/2$ on a homogeneous polynomial of degree $m$ in
+cochain degree $r$. This includes the action on the $r$
+arguments, each radical argument having weight one. This
+description follows either by diagonal conjugation in (3)
+or the horizontal normalizer action of
+\href{https://arxiv.org/html/2502.20645v1#S3}
+{Boxer--Calegari--Gee--Pilloni, Proposition 3.3.14}.
+The common diagonal central lift gives the same number since
+the fixed lifts are all $c=2$.
+
+Put $a=-1-c/2$, $b=-2-c/2$. On the closed germ the $b$-part
+has only $m=0,r=3$, generated by
+$\omega=\eta_1\wedge\eta_2\wedge\eta_3$. On every other homogeneous
+summand the inverse to $\Theta-b$ costs division by a nonzero
+integer of size at most a fixed multiple of $m+1$ in the usual
+absolute value, hence is bounded after shrinking the analytic
+radius. Thus the assertion holds for germs, including generalized
+parts. The $a$-part of the closed germ is the two-term complex
+of constant two-cochains mapping to linear top cochains by
+$(u,v,w)\mapsto-ux+2vy-wz'$; this is an isomorphism.
+The finite minimal map $q_N$ sends $\omega$ to $1$.
+Its torus weight including the CE determinant is $(2,2;-c)$.
+
+The adjacent sheaves needed for (2) can be identified locally.
+At the Weyl point of $J_\tau$ one radical operator is a coordinate
+derivative. After interchanging the two matrix indices if needed,
+it is $\partial_{z'}$, which is surjective on germs. On its
+kernel $E\{x,y\}$ the other two are
+\[
+ A_0=-x\partial_y,\qquad B_0=-x(x\partial_x+y\partial_y+1).
+\]
+They follow by Weyl conjugation of the rank-one block in (3).
+The Euler factor is invertible on germs, so $B_0$ is injective
+with image $xE\{x,y\}$ and $A_0$ induces zero on its cokernel.
+The two nonzero cohomology groups are $E\{y\}$ in degrees one
+and two. The conjugated cocharacter has values $a$ and $b$ in
+these two degrees: the highest right weights at the adjacent
+cell with the first coordinate exchanged are $(1,-1;c)$ and
+$(2,-2;c)$ and the horizontal action is the negative pairing
+with $(1/2,-1/2;1/2)$. These weights follow from the constant
+germ and the dual CE arguments. The monomial $y$ has derived
+weight $(-1,-1)$ and therefore leaves this pairing unchanged.
+In degree two the compact Levi raising and lowering operators
+act on $f(y)$ by $\partial_y f$ and $-y^2\partial_y f$.
+For the latter, the action on a two-cochain introduces a
+component on the translation argument; subtracting the
+coboundary with $B_0$-component $-z'f$ cancels this component
+and leaves exactly $-y^2 f'$. The constants thus give the
+finite Levi line in the degree-two coefficient $\mathcal V$.
+With its actual torus character it is the restriction of
+$\mathcal L=\omega^{(2,2;-c)}$, giving the map $t_J$.
+All coefficient actions integrate on smaller analytic group
+balls. The scalar action on the constant is the original
+algebraic character, so the identification includes its unit
+phases.
+
+Let $i:I\hookrightarrow W$, $j:J\hookrightarrow W$ in this
+one-factor calculation, suppressing $\tau$. On $W$ take the
+$b$-primary of the parabolic localization and shift by $[2]$;
+write this object as $\mathcal Y$. The preceding endpoint
+computations give its canonical truncation triangle
+\[
+ j_!\mathcal V\xrightarrow{\iota}\mathcal Y
+ \xrightarrow{p} i_*\mathcal L_I[-1]\longrightarrow j_!\mathcal V[1].
+                                                               \tag{4}
+\]
+The top map is the closed restriction just calculated. The
+primary may be taken on the restricted bounded complex by the
+coprime polynomial projectors: the restrictions on the open
+have only the two stated scalar eigenvalues and the other
+eigenspaces of the closed top calculation contribute no $b$.
+Equivalently one first takes the $b$ summand on the closed
+and open localizations and applies the support triangle.
+On the closed parabolic germ, the horizontal action on all its
+cohomology has finite spectrum by the infinitesimal-character
+identity of Proposition~\ref{prop:common-multiplier-partial-sen}
+or by the finite column filtration of the compact resolution.
+Indeed the scalar Levi BGG resolution at this fixed weight
+represents the parabolic localization by the total complex of
+the Borel columns with their transported outside characters.
+Each column has its central-polynomial identity. In a triangle
+$L\to M\to R\to L[1]$ compatible with the horizontal operator,
+if $f$ kills $L$ and $g$ kills $R$, then $g$ on $M$ factors
+through $L$ by exactness of $\operatorname{Hom}(M,-)$.
+Thus $fg$ kills $M$. Apply this argument to the successive
+column triangles and the support triangles. The resulting
+product polynomials give the coprime primary projectors on
+the entire object in the bounded derived category.
+
+Choose the curve parameter $t$ by the matrix
+$g_t=\left(\begin{smallmatrix}1&t\\0&1\end{smallmatrix}\right)$
+in the first symplectic plane and put $q=x-t$.
+Conjugating (3) by this translation replaces $x$ by $q$.
+The horizontal action in degree $r$ is now
+$1+q\partial_x+y\partial_y+z'\partial_{z'}-r-c/2$.
+At $t=0$ the top cycle $\omega$ maps to the finite frame $1$.
+On the overlap $t\ne0$, take a germ with $|x|<|t|$ and set
+\[
+ F_t=-\frac{\log(1-x/t)}{x-t},\qquad h_t=F_t\,\eta_2\wedge\eta_3 .
+\]
+Since $(qF_t)'=-1/q$, the first radical operator gives
+$d h_t=\omega$. In degree two,
+\[
+     (\Theta-b)h_t=-q^{-1}\eta_2\wedge\eta_3=:v_t .
+                                                               \tag{5}
+\]
+This cochain is closed and $(\Theta-b)v_t=0$, while
+$(\Theta-b)\omega=0$. The logarithm is its convergent power
+series. On a fixed annulus with $|t|$ bounded below, shrinking
+the group germ makes these identities uniform.
+
+To identify the frame of the finite submodule in (5), put
+\[
+ w=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
+ n_-(u)=\begin{pmatrix}1&0\\u&1\end{pmatrix},\quad
+ p_t=\begin{pmatrix}t&0\\1&t^{-1}\end{pmatrix}.
+\]
+The equality $g_t=p_t w n_-(1/t)$ gives radical scale factors
+$t^2,t,1$. In the open frame this makes the two-cochain
+$\widetilde\eta_2\wedge\widetilde\eta_3
+=t\eta_2\wedge\eta_3$. The induced parabolic action on
+functions is
+\[
+ T_u f=(1+ux)^{-1}f\left(\frac{x}{1+ux},
+          \frac{y}{1+ux},z'-\frac{u y^2}{1+ux}\right).
+\]
+It differentiates to $Q_1$ and open-frame transport uses
+$T_{-1/t}$. Thus the open constant class is
+$-t^2(x-t)^{-1}\eta_2\wedge\eta_3$. The line of weight
+$(2,2;-c)$ changes its frame by $t^{-2}$ since the displayed
+matrix has first Levi entry $t$, second entry $1$, and
+similitude $1$. Its image in the closed frame is exactly $v_t$.
+These are calculations in ambient germs. For the two remaining
+flag coordinates $u,v$, commute the additional translations
+through $g_t$: (3) uses $(x-t,y-u,z'-v)$ and the Euler
+derivative changes accordingly. The primitive depends only
+on $x,t$; the other two translations preserve it. Shrinking
+the transverse chart gives the same equality on the inverse-image
+sheaf of the curve, including its formal normal directions.
+
+Write $\varepsilon:i_*\mathcal L_I[-1]\to j_!\mathcal L_J$
+for the support extension of $\mathcal L$ on $W$. On
+the actual equivariant derived coefficient, the claimed identity is
+\[
+       \Theta-b=\iota\, (c_0 j_!t_J)\,\varepsilon\,p,\qquad
+                       c_0=\pm1 .                             \tag{6}
+\]
+For a two-cohomology object with $H^0=X$, $H^1=Z$, an endomorphism
+zero on both factors has a unique factorization through
+$Z[-1]\to X$. This follows by applying both Hom sequences to its
+truncation triangle; the ambiguity groups are negative Ext.
+The corresponding extension is the short exact sequence for
+$H^1\operatorname{fib}(\Theta-b)$. On the closed chart
+the cycle $(\omega,0)$ is a lift of the finite frame $1$
+in that fibre complex. On the open chart use $t_J$. On
+the overlap subtracting the boundary of $(h_t,0)$ identifies
+the closed lift with $(\Theta-b)h_t$, up to the cone sign.
+By (5) and the frame calculation the two maps glue to an actual
+map of extensions from the finite support extension, with identity
+on the closed endpoint and $t_J$ on the open endpoint.
+Its equivariance follows from uniqueness with these endpoints:
+the difference after either action pullback factors through
+$\operatorname{Hom}(i_*\mathcal L_I,j_!\mathcal V)=0$.
+This vanishing holds on the equivariant germ nerve as well,
+with the actual Borel action, which preserves both strata in
+both directions. Here one pulls back along the action and the
+projection on the germ nerve. At finite nerve degree one may
+first shrink the group balls for the finitely many charts in
+the two pullbacks and then pass to germs. No open compact
+of the full group is required to fix the closed point.
+For the Lie action, the two Leibniz terms containing the
+derivative of a scalar cancel in the difference. For each
+Lie element the defect is therefore a sheaf map with zero
+endpoint maps, killed by the same Hom vanishing. Consequently (6) is an equality of equivariant
+derived arrows. It is stronger than vanishing on their cohomology
+sheaves.
+
+At the other labels use the minimal closed calculation: the
+$b$-part gives the finite line in degree three and is identified
+by the same ordered top projection. Tensor their finite Lie
+complexes before the single global realization; this is a
+calculation on the product flag over the splitting coefficients.
+The actual common central part has already been included in $b$.
+Thus (6) on $W_\tau$ gives (2) with the other labels as spectators.
+The two injections at the residue after support cohomology are
+those proved in Proposition~\ref{prop:scalar-two-taylor-return}.
+
+It remains to explain why (1) and (6) give the arrows on an actual
+nonreduced Taylor jet. The realization can be described on the finite
+diagrams, so that no conclusion about a nilpotent deformation
+is drawn from the values of its maps on the residue. On the
+flag take the unreduced period construction of
+\href{https://arxiv.org/html/2502.20645v1#S4.SS5}
+{Boxer--Calegari--Gee--Pilloni, \S4.5, after Remark 4.5.2}:
+pull the germ coefficient to the Hodge--Tate period tower, tensor
+derivedly with its completed structure sheaf, and take derived
+descent under the sufficiently small compact subgroups integrating
+the chosen stage. Use the same canonical coefficient on the
+minimal and adjacent supports. For a support restriction use the
+cone for its open pair. These operations are defined on the
+equivariant derived coefficient, hence apply to the map of
+extensions proving (6), including its connecting morphism.
+
+Here are details for the marking and the patch of this realization.
+At torsion precision $2^s$ and a finite marking order $a$ use the
+actual effective positive torsor. For a positive cyclic generator
+with order $2^{n_i}$ use the action $1+Y_i$ on
+\[
+   (\mathcal O_E/2^s)[Y_1,\ldots,Y_m]/(Y_1,\ldots,Y_m)^a .
+\]
+For $1\le l<a$ the valuation of $\binom{2^{n_i}}l$ is at least
+$n_i-v_2(l)$, by $\binom{2^{n_i}}l=(2^{n_i}/l)
+\binom{2^{n_i}-1}{l-1}$. Thus this is an actual marking module
+on a tail for each $s,a$. Tensor the pushforward of the marked
+cover over its deck group ring with this module, with the
+same handedness on both legs of each correspondence. Locally
+the pushforward is free regular for the deck group, so this
+operation, applied to a coefficient sequence of markings,
+gives the exact sequence of associated local systems. Augmentation
+is trace on that pushforward. Pullback to the common refinement
+then trace commute with the flag maps, since the level change
+preserves the period flag and the coefficient maps are equivariant.
+In particular this construction applies to the entire square
+and to the entire support extension. It uses no averaging over
+a group of changing order.
+
+One can implement this after the marking-level bounded patch as
+follows. On the quasi-compact flag charts first form the derived
+period input \emph{without} the Lie coefficient, with the
+structure sheaf on the actual marked cover and the \v Cech nerves
+for the compact or constant-field descent being used. Use the
+same operation on charts and on their intersections. At precision
+$2^s$ the positive marking is finite and its local trivialization
+makes the coefficient rows free regular deck rows. If the variant
+with Taylor graph equations and positive Weyl/sign idempotents
+is used, form their derived Koszul cones and common idempotents
+on these period rows, with their actual correspondence actions;
+the maps (1) and (6) commute with the actions. For each fixed
+graph order the Weyl/sign idempotents in the given construction
+are used in characteristic zero with their fixed-order
+denominators. The choice of an actual period input with its
+geometric marking and correspondences is essential; one cannot
+substitute equations in a ring of eigenvalues. No flatness of
+the period sheaf itself is required for the functoriality here.
+
+Tensor derivedly on every term of this ringed chart diagram with
+the pulled-back analytic flag coefficient. In an action face
+use its equivariant germ pullback and the actual inverse action;
+the simplicial identities are the group law and descent of the
+period coefficient. The germs on small analytic group balls
+make sense on each fixed finite part of the nerve after shrinking
+the acting compact. Pullback along action and projection then
+gives the same finite cochain diagrams as above. For the exact
+extension argument, tensoring over a solid coefficient field
+with analytic functions on a closed group ball is exact. This
+follows from
+\href{https://arxiv.org/pdf/2110.11916}{Rodrigues Jacinto--Rodr\'iguez
+Camargo, Lemma 3.21}, since these Banach spaces are quasiseparated.
+Their Lemma 5.13 identifies the category integrated on a smaller
+open identity ball with a full subcategory of solid Lie modules.
+In particular the differentiated and integrated maps in the
+calculation give the same equivariant germ after shrinking.
+One may form the restricted nerve first in analytic group
+variables, then apply derived scalar extension by their evaluation
+on the period nerve. This avoids presuming exactness of an
+underived tensor with the patched period coefficient.
+
+For a direct verification that adding the analytic Lie variables
+in this order computes the marked finite-level construction, use
+the locally free presentations by functions on the group balls.
+On a closed ball they are restricted sums in the extra germ
+monomials. On a strictly smaller ball, the restriction of degree
+$l$ has norm at most $\rho^l$ on the integral unit lattice for
+some $\rho<1$. Modulo each $2^s$ it is therefore enough to use
+a fixed finite number of monomials, uniformly in the auxiliary
+marking level; a finite direct sum commutes with the ordinary
+module ultraproduct at that torsion precision. Passing to the
+derived inverse limit over $s$ and the germ colimit gives the
+natural comparison in both directions, with composites the
+restriction. Finite sums, finite cones, changes of frame,
+top exterior maps and smaller-radius derivatives are compatible
+with this comparison. This argument truncates only the
+\emph{additional} analytic variables. Continuous functions of
+profinite nerve vertices at torsion precision are treated by
+locally constant functions on finite partitions before the patch;
+they are not approximated here by analytic monomials. On a
+punctured chart one fixes its annulus before restricting the
+group germ. In particular no uniform logarithm bound at its
+missing endpoint is used. For arbitrary intermediate derived
+roofs use derived descent and limits on the ringed diagram.
+An exact functor of derived categories preserves (6) itself,
+not merely its associated graded.
+
+These operations commute with the common bounded spectral cut
+and the retained generalized parts, since the defining operators
+act on the entire diagram. In the unreduced realization with
+a second cyclotomic variable, let $\partial$ be right differentiation
+in $\log\chi$ on the analytic cyclotomic functions, with left
+translation for arithmetic descent. Then
+$\partial-\sum_\tau\Theta_\tau$ is a natural endomorphism of
+the geometric diagram. Where the zero generalized summand
+is used to compare with the reduced geometric realization,
+apply the same summand to (1), (4) and (6). Its formation does
+not replace the computation of (6) on the unreduced diagram.
+For example, on a fixed finite-order object whose exterior
+grade $i$ has value $-i$ at augmentation, a product of powers
+of the factors $D+i$, $D=\partial-\sum\Theta_\tau$, kills
+the successive filtered extensions. The relatively prime
+factors define the projector in characteristic zero. On a
+bounded derived complex a further fixed power suffices if the
+first annihilation is given on all cohomology sheaves, by
+the finite truncation filtration. The resulting projector is
+functorial for the diagram maps. Identification of this selected
+source with a given arithmetic primary is an additional period
+comparison; no arithmetic Galois action on an abstract family
+of Taylor characters is inferred here.
+
+Finally make any finite Artin coefficient change on an existing
+jet, including an extension of geometric scalars after the
+arithmetic descent. On a free coefficient row the substituted
+parameters are commuting nilpotent matrices, and a short exact
+sequence of finite coefficient modules splits over their
+ground field. Thus the underlying coefficient rows form an
+exact sequence, with parameter-equivariant face maps; on the
+marking before rationalization this is the regular-torsor
+calculation above. Equivalently one can use the free Koszul
+presentation of the actual graph rows where that presentation
+is given. Derived pullback, derived tensor, support cones,
+totalization and a common idempotent preserve these coefficient
+triangles. Consequently the old complex tensored by a
+square-zero residue layer is the first term of the coefficient
+triangle. Equations (1) and (2) have already been proved as
+equalities of maps before these operations and therefore hold
+on each jet, not just on its layers. In (2), restriction to
+$W_\tau$ and projection there onto the all-$b$ part define
+$r_\tau$ on the full parabolic source. The top projection kills
+the complementary primary, so its composite is the same $q_N$
+as in (1).
+\end{proof}
+
+This constructs the local-support and Taylor-marking part of the
+return diagram. It applies with the usual or subcanonical
+arithmetic source followed by its genuine map to canonical
+coefficients. The actual identification of the full arithmetic
+source and its derivative with the selected part of the
+unreduced period input, the all-plus comparison with the old
+level at augmentation, and the existence of the required
+arithmetic points enter separately.

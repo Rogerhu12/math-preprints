@@ -1,0 +1,1289 @@
+\begin{thebibliography}{100}
+
+\bibitem{AllenRM14}
+Patrick~B. Allen.
+\newblock Modularity of nearly ordinary {$2$}-adic residually dihedral {Galois}
+  representations.
+\newblock {\em Compositio Mathematica}, 150:1235--1346, 2014.
+\newblock arXiv:1301.1113.
+
+\bibitem{ACC+}
+Patrick~B. Allen, Frank Calegari, Ana Caraiani, Toby Gee, David Helm, Bao~V.
+  {Le Hung}, James Newton, Peter Scholze, Richard Taylor, and Jack~A. Thorne.
+\newblock Potential automorphy over {CM} fields.
+\newblock {\em Ann. of Math.}, 197:897--1113, 2023.
+
+\bibitem{AKT21}
+Patrick~B. Allen, Chandrashekhar Khare, and Jack~A. Thorne.
+\newblock Modularity of {$\mathrm{PGL}_2(\mathbf F_p)$}-representations over
+  totally real fields.
+\newblock {\em Proc. Natl. Acad. Sci. USA}, 118:e2108064118, 2021.
+\newblock arXiv:2104.14732v2.
+
+\bibitem{AIP15Siegel}
+Fabrizio Andreatta, Adrian Iovita, and Vincent Pilloni.
+\newblock {$p$}-adic families of {Siegel} modular cuspforms.
+\newblock {\em Annals of Mathematics}, 181:623--697, 2015.
+
+\bibitem{ArthurLTwoLefschetz}
+James Arthur.
+\newblock The {$L^2$}-{L}efschetz numbers of {H}ecke operators.
+\newblock {\em Inventiones Mathematicae}, 97(2):257--290, 1989.
+
+\bibitem{AC89}
+James Arthur and Laurent Clozel.
+\newblock {\em Simple Algebras, Base Change, and the Advanced Theory of the
+  Trace Formula}, volume 120 of {\em Annals of Mathematics Studies}.
+\newblock Princeton University Press, 1989.
+
+\bibitem{SPArtinTate}
+Emil Artin and John Tate.
+\newblock {\em Class Field Theory}.
+\newblock AMS Chelsea Publishing, Providence, RI, 2009.
+\newblock Revised edition.
+
+\bibitem{pfSGA}
+Michael Artin, Alexander Grothendieck, and Jean-Louis Verdier.
+\newblock {\em Th\'eorie des topos et cohomologie \'etale des sch\'emas. Tome
+  3}, volume 305 of {\em Lecture Notes in Mathematics}.
+\newblock Springer-Verlag, 1973.
+
+\bibitem{WSAGIKMS}
+Hiraku Atobe, Wee~Teck Gan, Atsushi Ichino, Tasho Kaletha, Alberto M{\'i}nguez,
+  and Sug~Woo Shin.
+\newblock Local intertwining relations and co-tempered {A}-packets of classical
+  groups, 2026.
+\newblock Version 3, 24 July 2026.
+
+\bibitem{BLGGT14}
+Thomas Barnet-Lamb, Toby Gee, David Geraghty, and Richard Taylor.
+\newblock Potential automorphy and change of weight.
+\newblock {\em Annals of Mathematics}, 179:501--609, 2014.
+
+\bibitem{BLGHTCalabiYau}
+Thomas Barnet-Lamb, David Geraghty, Michael Harris, and Richard Taylor.
+\newblock A family of {Calabi--Yau} varieties and potential automorphy {II}.
+\newblock {\em Publications of the Research Institute for Mathematical
+  Sciences}, 47(1):29--98, 2011.
+
+\bibitem{ASMBartlett23}
+Robin Bartlett.
+\newblock Potential diagonalisability of pseudo-{Barsotti}--{Tate}
+  representations.
+\newblock {\em Journal de Th\'eorie des Nombres de Bordeaux}, 35:335--371,
+  2023.
+\newblock Final author manuscript.
+
+\bibitem{ASMBellovin15}
+Rebecca Bellovin.
+\newblock {$p$}-adic {Hodge} theory in rigid analytic families.
+\newblock {\em Algebra Number Theory}, 9(2), 2015.
+
+\bibitem{jhBellovin}
+Rebecca Bellovin.
+\newblock {$p$}-adic {H}odge theory in rigid analytic families.
+\newblock {\em Algebra \& Number Theory}, 9(2):371--433, 2015.
+\newblock Preprint arXiv:1306.5685.
+
+\bibitem{csBell}
+Rebecca Bellovin.
+\newblock Generic smoothness for {$G$}-valued potentially semi-stable
+  deformation rings.
+\newblock {\em Annales de l'Institut Fourier}, 66(6):2565--2620, 2016.
+
+\bibitem{csBG}
+Rebecca Bellovin and Toby Gee.
+\newblock {$G$}-valued local deformation rings and global lifts.
+\newblock {\em Algebra \& Number Theory}, 13(2):333--378, 2019.
+
+\bibitem{Berger02}
+Laurent Berger.
+\newblock Repr{\'e}sentations {$p$}-adiques et {\'e}quations
+  diff{\'e}rentielles.
+\newblock {\em Invent. Math.}, 148:219--284, 2002.
+
+\bibitem{csBer}
+Laurent Berger.
+\newblock \'equations diff\'erentielles {$p$}-adiques et
+  {$(\varphi,N)$}-modules filtr\'es.
+\newblock {\em Ast\'erisque}, 319:13--38, 2008.
+
+\bibitem{ctBC}
+Laurent Berger and Pierre Colmez.
+\newblock Th{\'e}orie de {Sen} et vecteurs localement analytiques.
+\newblock {\em Ann. Sci. {\'E}c. Norm. Sup{\'e}r. (4)}, 49(4):947--970, 2016.
+
+\bibitem{BDPS15}
+Tobias Berger, Lassina Demb{\'e}l{\'e}, Ariel Pacetti, and Mehmet~Haluk {\c
+  S}eng{\"u}n.
+\newblock Theta lifts of {Bianchi} modular forms and applications to
+  paramodularity.
+\newblock {\em J. Lond. Math. Soc.}, 92(2):353--370, 2015.
+
+\bibitem{ASMBernstein74}
+I.~N. Bernstein.
+\newblock All reductive {$p$}-adic groups are tame.
+\newblock {\em Functional Analysis and Its Applications}, 8:91--93, 1974.
+
+\bibitem{aoBZ}
+I.~N. Bernstein and A.~V. Zelevinsky.
+\newblock Induced representations of reductive {$\mathfrak p$}-adic groups.
+  {I}.
+\newblock {\em Ann. Sci. \'{E}cole Norm. Sup. (4)}, 10(4):441--472, 1977.
+
+\bibitem{plcBH}
+Bhargav Bhatt and David Hansen.
+\newblock The six functors for {Zariski}-constructible sheaves in rigid
+  geometry.
+\newblock \url{https://arxiv.org/abs/2101.09759}.
+
+\bibitem{ASMIntegralHodge}
+Bhargav Bhatt, Matthew Morrow, and Peter Scholze.
+\newblock Integral {$p$}-adic {Hodge} theory.
+\newblock \url{https://arxiv.org/abs/1602.03148}, 2016.
+\newblock arXiv edition.
+
+\bibitem{dtsBijakowski}
+St\'ephane Bijakowski.
+\newblock Formes modulaires surconvergentes, ramification et classicit\'e.
+\newblock {\em Annales de l'Institut Fourier}, 67(6):2463--2518, 2017.
+
+\bibitem{WSBlomerBrumley}
+Valentin Blomer and Farrell Brumley.
+\newblock On the {R}amanujan conjecture over number fields.
+\newblock {\em Annals of Mathematics}, 174(1):581--605, 2011.
+
+\bibitem{pfBCR}
+Jacek Bochnak, Michel Coste, and Marie-Fran\c{c}oise Roy.
+\newblock {\em Real Algebraic Geometry}, volume~36 of {\em Ergebnisse der
+  Mathematik und ihrer Grenzgebiete}.
+\newblock Springer-Verlag, 1998.
+
+\bibitem{BorelCasselmanLTwo}
+Armand Borel and William Casselman.
+\newblock $l^2$-cohomology of locally symmetric manifolds of finite volume.
+\newblock {\em Duke Mathematical Journal}, 50(3):625--647, 1983.
+
+\bibitem{BorelSerreCorners}
+Armand Borel and Jean-Pierre Serre.
+\newblock Corners and arithmetic groups.
+\newblock {\em Commentarii Mathematici Helvetici}, 48:436--491, 1973.
+
+\bibitem{NativeOrdBW00}
+Armand Borel and Nolan Wallach.
+\newblock {\em Continuous Cohomology, Discrete Subgroups, and Representations
+  of Reductive Groups}, volume~67 of {\em Mathematical Surveys and Monographs}.
+\newblock American Mathematical Society, Providence, RI, 2 edition, 2000.
+
+\bibitem{Bosch14Rigid}
+Siegfried Bosch.
+\newblock {\em Lectures on Formal and Rigid Geometry}, volume 2105 of {\em
+  Lecture Notes in Mathematics}.
+\newblock Springer, Cham, 2014.
+
+\bibitem{BCGP21}
+George Boxer, Frank Calegari, Toby Gee, and Vincent Pilloni.
+\newblock Abelian surfaces over totally real fields are potentially modular.
+\newblock {\em Publ. Math. Inst. Hautes \'Etudes Sci.}, 134:153--501, 2021.
+
+\bibitem{ASMPBCGP21}
+George Boxer, Frank Calegari, Toby Gee, and Vincent Pilloni.
+\newblock Abelian surfaces over totally real fields are potentially modular.
+\newblock {\em Publications Mathématiques de l'IHÉS}, 134:153--501, 2021.
+
+\bibitem{BCGP25}
+George Boxer, Frank Calegari, Toby Gee, and Vincent Pilloni.
+\newblock Modularity theorems for abelian surfaces.
+\newblock
+  \url{https://www.imo.universite-paris-saclay.fr/~vincent.pilloni/modularityabeliansurfaces.pdf},
+  2025.
+\newblock Author's version, accessed December 11, 2026.
+
+\bibitem{ASMPBCGP25}
+George Boxer, Frank Calegari, Toby Gee, and Vincent Pilloni.
+\newblock Modularity theorems for abelian surfaces, 2025.
+\newblock Version 1, 28 February 2025.
+
+\bibitem{senBP}
+George Boxer and Vincent Pilloni.
+\newblock Higher {Coleman} theory.
+\newblock \url{https://arxiv.org/abs/2110.10251v1}.
+\newblock arXiv:2110.10251v1.
+
+\bibitem{mctHigherColeman}
+George Boxer and Vincent Pilloni.
+\newblock Higher {Coleman} theory, 2021.
+\newblock Author manuscript, 181 pages.
+
+\bibitem{cvBP}
+George Boxer and Vincent Pilloni.
+\newblock Higher {Coleman} theory, 2021.
+\newblock Revised author manuscript, in particular Theorems 6.8.3 and 6.10.1.
+
+\bibitem{BCDT01}
+Christophe Breuil, Brian Conrad, Fred Diamond, and Richard Taylor.
+\newblock On the modularity of elliptic curves over {$\mathbb Q$}: wild
+  {$3$}-adic exercises.
+\newblock {\em J. Amer. Math. Soc.}, 14(4):843--939, 2001.
+
+\bibitem{TypeA-BHS-Eigen}
+Christophe Breuil, Eugen Hellmann, and Benjamin Schraen.
+\newblock Une interpr{\'e}tation modulaire de la vari{\'e}t{\'e} trianguline.
+\newblock {\em Mathematische Annalen}, 2017.
+\newblock arXiv:1411.7260v2.
+
+\bibitem{csBHS}
+Christophe Breuil, Eugen Hellmann, and Benjamin Schraen.
+\newblock A local model for the trianguline variety and applications.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 130:299--412, 2019.
+
+\bibitem{mbTateSen}
+Olivier Brinon and Brian Conrad.
+\newblock {CMI} summer school notes on $p$-adic hodge theory.
+\newblock \url{https://math.stanford.edu/~conrad/papers/notes.pdf}, 2009.
+
+\bibitem{BrumerKramer14}
+Armand Brumer and Kenneth Kramer.
+\newblock Paramodular abelian varieties of odd conductor.
+\newblock {\em Trans. Amer. Math. Soc.}, 366(5):2463--2516, 2014.
+\newblock arXiv:1004.4699v4, 2018.
+
+\bibitem{Buzzard06}
+Kevin Buzzard.
+\newblock Eigenvarieties, 2006.
+\newblock Author manuscript dated 2 August 2006.
+
+\bibitem{afBuzzard}
+Kevin Buzzard.
+\newblock Eigenvarieties.
+\newblock In {\em L-functions and Galois representations}, volume 320 of {\em
+  London Math. Soc. Lecture Note Ser.}, pages 59--120. Cambridge University
+  Press, 2007.
+\newblock Author manuscript.
+
+\bibitem{Caraiani14LG}
+Ana Caraiani.
+\newblock Monodromy and local-global compatibility for {$l=p$}.
+\newblock {\em Algebra \& Number Theory}, 8:1597--1646, 2014.
+
+\bibitem{TypeA-CEGGPS}
+Ana Caraiani, Matthew Emerton, Toby Gee, David Geraghty, Vytautas
+  Pa{\v{s}}k{\=u}nas, and Sug~Woo Shin.
+\newblock Patching and the {$p$}-adic local {Langlands} correspondence.
+\newblock {\em Cambridge Journal of Mathematics}, 4(2):197--287, 2016.
+\newblock arXiv:1310.0831v5.
+
+\bibitem{CN23}
+Ana Caraiani and James Newton.
+\newblock On the modularity of elliptic curves over imaginary quadratic fields.
+\newblock \url{https://arxiv.org/abs/2301.10509v4}, 2026.
+\newblock Accepted version, 20 October 2026.
+
+\bibitem{TypeA-CasselmanSpherical}
+William Casselman.
+\newblock The unramified principal series of {$p$}-adic groups. {I}. {The}
+  spherical function.
+\newblock {\em Compositio Mathematica}, 40(3):387--406, 1980.
+
+\bibitem{ChenevierDeterminants}
+Ga{\"e}tan Chenevier.
+\newblock The {$p$}-adic analytic space of pseudocharacters of a profinite
+  group and pseudorepresentations over arbitrary rings.
+\newblock In Fred Diamond, Payman~L. Kassaei, and Minhyong Kim, editors, {\em
+  Automorphic Forms and {G}alois Representations. Vol. 1}, volume 414 of {\em
+  London Mathematical Society Lecture Note Series}, pages 221--285. Cambridge
+  University Press, 2014.
+
+\bibitem{ORSClozel}
+Laurent Clozel.
+\newblock Motifs et formes automorphes: applications du principe de
+  fonctorialit{\'e}.
+\newblock In {\em Automorphic Forms, Shimura Varieties, and $L$-functions,
+  Vol.~I}, volume~10 of {\em Perspectives in Mathematics}, pages 77--159.
+  Academic Press, Boston, MA, 1990.
+
+\bibitem{dsoCogdell}
+James~W. Cogdell.
+\newblock Notes on {$L$}-functions for {$\mathrm{GL}_n$}.
+\newblock School on Automorphic Forms on {$\mathrm{GL}(n)$}, ICTP, Trieste,
+  2000.
+
+\bibitem{klgCI}
+Robert~F. Coleman and Adrian Iovita.
+\newblock The {Frobenius} and monodromy operators for curves and abelian
+  varieties.
+\newblock {\em Duke Mathematical Journal}, 97(1):171--215, 1999.
+
+\bibitem{afCF}
+Pierre Colmez and Jean-Marc Fontaine.
+\newblock Construction des repr\'esentations {$p$}-adiques semi-stables.
+\newblock {\em Invent. Math.}, 140(1):1--43, 2000.
+
+\bibitem{ASMRigidComponents}
+Brian Conrad.
+\newblock Irreducible components of rigid spaces.
+\newblock {\em Annales de l'Institut Fourier}, 49(2):473--541, 1999.
+
+\bibitem{Conrad06Amp}
+Brian Conrad.
+\newblock Relative ampleness in rigid geometry.
+\newblock {\em Ann. Inst. Fourier (Grenoble)}, 56:1049--1126, 2006.
+
+\bibitem{Conrad08Approaches}
+Brian Conrad.
+\newblock Several approaches to non-archimedean geometry.
+\newblock In {\em $p$-adic Geometry}, volume~45 of {\em University Lecture
+  Series}, pages 9--63. American Mathematical Society, 2008.
+
+\bibitem{Conrad11}
+Brian Conrad.
+\newblock Lifting global representations with local properties.
+\newblock \url{https://virtualmath1.stanford.edu/~conrad/papers/locchar.pdf},
+  2011.
+\newblock Public author preprint.
+
+\bibitem{csCMQ}
+Andrea Conti, Mohamed Moakher, and Julian Quast.
+\newblock The trianguline variety for reductive groups, 2026.
+\newblock arXiv:2607.02215v1.
+
+\bibitem{CoxLittleSchenck}
+David~A. Cox, John~B. Little, and Henry~K. Schenck.
+\newblock {\em Toric varieties}, volume 124 of {\em Graduate Studies in
+  Mathematics}.
+\newblock American Mathematical Society, Providence, 2011.
+
+\bibitem{pfDHKZ}
+Patrick Daniels, Pol {van Hoften}, Dongryul Kim, and Mingjia Zhang.
+\newblock Igusa stacks and the cohomology of shimura varieties {II}, 2026.
+\newblock arXiv:2603.24921v1.
+
+\bibitem{TypeA-DeJongPoints}
+Aise~Johan de~Jong.
+\newblock Crystalline {Dieudonn{\'e}} module theory via formal and rigid
+  geometry.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 82:5--96, 1995.
+
+\bibitem{DDFP26}
+Lassina Demb{\'e}l{\'e}, Luis~V. Dieulefait, Nuno Freitas, and Ariel Pacetti.
+\newblock Serre modularity over real quadratic fields.
+\newblock \url{https://hexagonmath.org/2611.00071v3}, 2026.
+\newblock Version dated 16 November 2026.
+
+\bibitem{ibDLLZ}
+Hansheng Diao, Kai-Wen Lan, Ruochuan Liu, and Xinwen Zhu.
+\newblock Logarithmic adic spaces: some foundational results.
+\newblock \url{https://arxiv.org/abs/1912.09836v2}, 2022.
+
+\bibitem{Dieulefait26}
+Luis~V. Dieulefait.
+\newblock Some instances of modularity for residually reducible representations
+  in the mixed case.
+\newblock \url{https://arxiv.org/abs/2611.04017v1}, 2026.
+
+\bibitem{DDMMRM23}
+Tim Dokchitser, Vladimir Dokchitser, C\'eline Maistret, and Adam Morgan.
+\newblock Arithmetic of hyperelliptic curves over local fields.
+\newblock {\em Mathematische Annalen}, 385:1213--1322, 2023.
+
+\bibitem{DT26}
+Andrea Dotto and Jack~A. Thorne.
+\newblock On the modularity of residually reducible {Galois} representations of
+  rank {$2$}.
+\newblock \url{https://arxiv.org/abs/2610.41764v1}, 2026.
+
+\bibitem{ASMDucrosRoots}
+Antoine Ducros.
+\newblock Les espaces de {Berkovich} sont excellents.
+\newblock {\em Annales de l'Institut Fourier}, 59(4):1443--1552, 2009.
+
+\bibitem{polAV}
+Bas Edixhoven, Gerard {van der Geer}, and Ben Moonen.
+\newblock Abelian varieties: {Chapter XI, Polarizations and Weil Pairings}.
+\newblock \url{https://www.math.ru.nl/~bmoonen/BookAV/PolWp.pdf}, 2011.
+\newblock Public book chapter, 15 September 2011.
+
+\bibitem{aoEmertonJacquet}
+Matthew Emerton.
+\newblock Jacquet modules of locally analytic representations of {$p$}-adic
+  reductive groups {I}. {C}onstruction and first properties.
+\newblock {\em Ann. Sci. \'{E}cole Norm. Sup. (4)}, 39(5):775--839, 2006.
+
+\bibitem{aoEmertonInterpolation}
+Matthew Emerton.
+\newblock On the interpolation of systems of eigenvalues attached to
+  automorphic hecke eigenforms.
+\newblock {\em Invent. Math.}, 164(1):1--84, 2006.
+
+\bibitem{Faber23}
+Xander Faber.
+\newblock Finite {$p$}-irregular subgroups of {$\mathrm{PGL}_2(k)$}.
+\newblock {\em La Matematica}, 2:479--522, 2023.
+\newblock arXiv:1112.1999v4.
+
+\bibitem{Faltings83}
+Gerd Faltings.
+\newblock Endlichkeitss{\"a}tze f{\"u}r abelsche {Variet{\"a}ten} {\"u}ber
+  {Zahlk{\"o}rpern}.
+\newblock {\em Invent. Math.}, 73(3):349--366, 1983.
+
+\bibitem{livFS}
+Laurent Fargues and Peter Scholze.
+\newblock Geometrization of the local {Langlands} correspondence, 2024.
+
+\bibitem{WSFarmer}
+David~W. Farmer, Ameya Pitale, Nathan~C. Ryan, and Ralf Schmidt.
+\newblock Multiplicity one for {$L$}-functions and applications, 2013.
+
+\bibitem{FKRS12}
+Francesc Fit{\'e}, Kiran~S. Kedlaya, V{\'i}ctor Rotger, and Andrew~V.
+  Sutherland.
+\newblock {Sato--Tate} distributions and {Galois} endomorphism modules in genus
+  {$2$}.
+\newblock {\em Compos. Math.}, 148(5):1390--1442, 2012.
+
+\bibitem{FrankeWeighted}
+Jens Franke.
+\newblock Harmonic analysis in weighted {$L_2$}-spaces.
+\newblock {\em Annales scientifiques de l'\'Ecole Normale Sup\'erieure},
+  31(2):181--279, 1998.
+
+\bibitem{FLHS15}
+Nuno Freitas, Bao~V. {Le Hung}, and Samir Siksek.
+\newblock Elliptic curves over real quadratic fields are modular.
+\newblock {\em Invent. Math.}, 201(1):159--206, 2015.
+
+\bibitem{GT11}
+Wee~Teck Gan and Shuichiro Takeda.
+\newblock The local {Langlands} conjecture for {$\mathrm{GSp}(4)$}.
+\newblock {\em Ann. of Math.}, 173(3):1841--1882, 2011.
+
+\bibitem{ORSGTTheta}
+Wee~Teck Gan and Shuichiro Takeda.
+\newblock Theta correspondences for {GSp}(4).
+\newblock {\em Representation Theory}, 15:670--718, 2011.
+
+\bibitem{dsoTheta}
+Wee~Teck Gan and Shuichiro Takeda.
+\newblock Theta correspondences for {$\mathrm{GSp}(4)$}.
+\newblock {\em Representation Theory}, 15:670--718, 2011.
+
+\bibitem{ASMGeeSavitt}
+Toby Gee and David Savitt.
+\newblock Serre weights for mod {$p$} {Hilbert} modular forms: the totally
+  ramified case.
+\newblock
+  \url{https://math.jhu.edu/~savitt/papers/pdfs/weightsmodptotallyramified.pdf}.
+
+\bibitem{GeeTaibi19}
+Toby Gee and Olivier Ta{\"i}bi.
+\newblock Arthur's multiplicity formula for {GSp}$_4$ and restriction to
+  {Sp}$_4$.
+\newblock {\em Journal de l'\'Ecole polytechnique --- Math\'ematiques},
+  6:469--535, 2019.
+
+\bibitem{OGGeraghty}
+David Geraghty.
+\newblock Modularity lifting theorems for ordinary {Galois} representations.
+\newblock {\em Mathematische Annalen}, 373:1341--1427, 2019.
+\newblock Author manuscript, 12 March 2010.
+
+\bibitem{ndGilles}
+Sally Gilles.
+\newblock Pro-\'etale cohomology for schemes.
+\newblock \url{https://www.esaga.net/f/sally.gilles/proetale-2024.pdf}, 2025.
+\newblock Lecture notes, 3 March 2025.
+
+\bibitem{GregoryLiedtke19}
+Oliver Gregory and Christian Liedtke.
+\newblock {$p$}-adic {Tate} conjectures and abeloid varieties.
+\newblock {\em Documenta Mathematica}, 24:1879--1934, 2019.
+\newblock \href{https://arxiv.org/abs/1903.05630v2}{arXiv:1903.05630v2}.
+
+\bibitem{ASMGrobnerRaghuram14}
+Harald Grobner and Anantharam Raghuram.
+\newblock On some arithmetic properties of automorphic forms of
+  {$\mathrm{GL}_m$} over a division algebra.
+\newblock {\em Int. J. Number Theory}, 10:963--1013, 2014.
+
+\bibitem{livGross}
+Benedict~H. Gross.
+\newblock On the {Satake} isomorphism.
+\newblock \url{https://people.math.harvard.edu/~gross/preprints/sat.pdf}.
+
+\bibitem{SGAOneRM}
+Alexander Grothendieck, editor.
+\newblock {\em Rev\^etements \'etales et groupe fondamental ({SGA 1})}, volume
+  224 of {\em Lecture Notes in Mathematics}.
+\newblock Springer-Verlag, 1971.
+\newblock Recomposed edition, arXiv:math/0206203v2.
+
+\bibitem{SGA7I}
+Alexander Grothendieck.
+\newblock {\em Groupes de monodromie en g\'eom\'etrie alg\'ebrique. {I} ({SGA}
+  7 {I})}, volume 288 of {\em Lecture Notes in Mathematics}.
+\newblock Springer-Verlag, 1972.
+\newblock Avec la collaboration de M. Raynaud et D. S. Rim.
+
+\bibitem{dsoGunton}
+Cody Gunton.
+\newblock Semistable abelian varieties and maximal torsion {$1$}-crystalline
+  submodules.
+\newblock {\em Journal de Th\'eorie des Nombres de Bordeaux}, 33(1):39--81,
+  2021.
+
+\bibitem{HKP09}
+Thomas~J. Haines, Robert~E. Kottwitz, and Amritanshu Prasad.
+\newblock Iwahori--hecke algebras, 2009.
+\newblock Public author manuscript, April 2009.
+
+\bibitem{HalleckDube26}
+Cass Halleck-Dub{\'e}.
+\newblock The weighted fundamental lemma for non-split groups, 2026.
+
+\bibitem{livHI}
+Linus Hamann and Naoki Imai.
+\newblock Dualizing complexes on the moduli of parabolic bundles.
+\newblock {\em Journal f{\"u}r die reine und angewandte Mathematik},
+  825:139--183, 2025.
+
+\bibitem{livHL}
+Linus Hamann and Si~Ying Lee.
+\newblock Torsion vanishing for some {Shimura} varieties.
+\newblock \url{https://arxiv.org/abs/2309.08705v6}.
+\newblock With an appendix by David Hansen, arXiv:2309.08705v6.
+
+\bibitem{HamannLeeV6}
+Linus Hamann and Si~Ying Lee.
+\newblock Torsion vanishing for some {S}himura varieties, 2026.
+\newblock With an appendix by David Hansen. arXiv:2309.08705v6, November 4,
+  2026.
+
+\bibitem{WSHarris}
+Michael Harris.
+\newblock Automorphic forms and the cohomology of vector bundles on {S}himura
+  varieties.
+\newblock In Laurent Clozel and James~S. Milne, editors, {\em Automorphic
+  Forms, Shimura Varieties, and {$L$}-Functions, Vol. II}, volume~11 of {\em
+  Perspectives in Mathematics}, pages 41--91. Academic Press, Boston, 1990.
+
+\bibitem{mbHZone}
+Michael Harris and Steven Zucker.
+\newblock Boundary cohomology of {Shimura} varieties {I}: Coherent cohomology
+  on toroidal compactifications.
+\newblock {\em Annales scientifiques de l'\'Ecole Normale Sup\'erieure},
+  27(3):249--344, 1994.
+
+\bibitem{HarrisZuckerIII}
+Michael Harris and Steven Zucker.
+\newblock Boundary cohomology of {Shimura} varieties, {III}.
+\newblock {\em M\'emoires de la Soci\'et\'e Math\'ematique de France}, 85,
+  2001.
+
+\bibitem{Hattori12Dyadic}
+Shin Hattori.
+\newblock Canonical subgroups via {Breuil--Kisin} modules for {$p=2$}.
+\newblock {\em Journal of Number Theory}, 137:142--159, 2014.
+\newblock Author manuscript, 5 November 2013.
+
+\bibitem{Henniart12}
+Guy Henniart.
+\newblock Induction automorphe globale pour les corps de nombres.
+\newblock {\em Bull. Soc. Math. France}, 140(1):1--17, 2012.
+
+\bibitem{plcHeuer}
+Ben Heuer.
+\newblock The primitive comparison theorem in characteristic {$p$}.
+\newblock \url{https://arxiv.org/abs/2402.00836v3}, 2024.
+
+\bibitem{Howe01}
+Everett~W. Howe.
+\newblock Isogeny classes of abelian varieties with no principal polarizations.
+\newblock In {\em Moduli of Abelian Varieties}, volume 195 of {\em Progress in
+  Mathematics}, pages 203--216. Birkh{\"a}user, 2001.
+\newblock Corrected public version, arXiv:math/0002232v3, 10 December 2022.
+
+\bibitem{polHNR}
+Everett~W. Howe, Enric Nart, and Christophe Ritzenthaler.
+\newblock Jacobians in isogeny classes of abelian surfaces over finite fields.
+\newblock {\em Ann. Inst. Fourier}, 59(1):239--289, 2009.
+
+\bibitem{ASMHuberEtale}
+Roland Huber.
+\newblock {\em {\'E}tale Cohomology of Rigid Analytic Varieties and Adic
+  Spaces}, volume E30 of {\em Aspects of Mathematics}.
+\newblock Vieweg, 1996.
+
+\bibitem{ctHumphreys}
+James~E. Humphreys.
+\newblock {\em Introduction to {Lie} Algebras and Representation Theory},
+  volume~9 of {\em Graduate Texts in Mathematics}.
+\newblock Springer, 1972.
+
+\bibitem{HundleySayag}
+Joseph Hundley and Eitan Sayag.
+\newblock Descent construction for {GSpin} groups, 2012.
+\newblock Version 2.
+
+\bibitem{JS81}
+Hervé Jacquet and Joseph~A. Shalika.
+\newblock On {Euler} products and the classification of automorphic forms.
+  {II}.
+\newblock {\em Amer. J. Math.}, 103(4):777--815, 1981.
+
+\bibitem{ORSJLRS}
+Jennifer Johnson-Leung, Brooks Roberts, and Ralf Schmidt.
+\newblock Stable {Klingen} vectors and paramodular newforms, 2022.
+
+\bibitem{KalyanswamyRM18}
+Sudesh Kalyanswamy.
+\newblock Remarks on automorphy of residually dihedral representations.
+\newblock {\em Mathematical Research Letters}, 25:1285--1304, 2018.
+
+\bibitem{ndKatzMessing}
+Nicholas~M. Katz and William Messing.
+\newblock Some consequences of the {Riemann} hypothesis for varieties over
+  finite fields.
+\newblock {\em Inventiones Mathematicae}, 23:73--77, 1974.
+
+\bibitem{ASMKPX14}
+Kiran~S. Kedlaya, Jonathan Pottharst, and Liang Xiao.
+\newblock Cohomology of arithmetic families of {$(\varphi,\Gamma)$}-modules.
+\newblock {\em J. Amer. Math. Soc.}, 27:1043--1115, 2014.
+
+\bibitem{KW09}
+Chandrashekhar Khare and Jean-Pierre Wintenberger.
+\newblock Serre's modularity conjecture. {I, II}.
+\newblock {\em Invent. Math.}, 178:485--586, 2009.
+
+\bibitem{dorKiehl}
+Reinhardt Kiehl.
+\newblock Der endlichkeitssatz f{\"u}r eigentliche abbildungen in der
+  nichtarchimedischen funktionentheorie.
+\newblock {\em Inventiones Mathematicae}, 2:191--214, 1967.
+
+\bibitem{KisinSurvey05}
+Mark Kisin.
+\newblock Modularity of {$2$}-dimensional {Galois} representations.
+\newblock {\em Current Developments in Mathematics}, 2005.
+
+\bibitem{TypeA-KisinPST}
+Mark Kisin.
+\newblock Potentially semi-stable deformation rings.
+\newblock {\em Journal of the American Mathematical Society}, 21(2):513--546,
+  2008.
+
+\bibitem{KisinBT2}
+Mark Kisin.
+\newblock Modularity of {$2$}-adic {Barsotti--Tate} representations.
+\newblock {\em Invent. Math.}, 178:587--634, 2009.
+
+\bibitem{Kisin09}
+Mark Kisin.
+\newblock Moduli of finite flat group schemes, and modularity.
+\newblock {\em Ann. of Math.}, 170(3):1085--1180, 2009.
+
+\bibitem{smcImm}
+Kai-Wen Lan.
+\newblock Closed immersions of toroidal compactifications of {Shimura}
+  varieties.
+\newblock \url{https://www.kwlan.org/articles/cpt-tor-imm.pdf}.
+
+\bibitem{smcLan}
+Kai-Wen Lan.
+\newblock Compactifications of {PEL}-type {Shimura} varieties and {Kuga}
+  families with ordinary loci.
+\newblock \url{https://www.kwlan.org/articles/cpt-ram-ord.pdf}.
+
+\bibitem{dtsLanFlat}
+Kai-Wen Lan.
+\newblock Compactifications of {PEL}-type {Shimura} varieties in ramified
+  characteristics.
+\newblock {\em Forum of Mathematics, Sigma}, 4:e1, 2016.
+
+\bibitem{Lan16Van}
+Kai-Wen Lan.
+\newblock Vanishing theorems for coherent automorphic cohomology.
+\newblock {\em Res. Math. Sci.}, 3:article 39, 2016.
+\newblock Corrected author version.
+
+\bibitem{Lan17RamTor}
+Kai-Wen Lan.
+\newblock Integral models of toroidal compactifications with projective cone
+  decompositions.
+\newblock {\em International Mathematics Research Notices},
+  2017(11):3237--3280, 2017.
+
+\bibitem{dtsLanRev}
+Kai-Wen Lan.
+\newblock Arithmetic compactifications of {PEL}-type {Shimura} varieties, 2021.
+\newblock Revised dissertation, 14 March 2021.
+
+\bibitem{aoLanPan}
+Kai-Wen Lan and Lue Pan.
+\newblock Some vanishing results for the rational completed cohomology of
+  shimura varieties, 2026.
+\newblock Version 1, March 30, 2026.
+
+\bibitem{LanStroh14}
+Kai-Wen Lan and Beno\^it Stroh.
+\newblock Relative cohomology of cuspidal forms on {PEL}-type {Shimura}
+  varieties.
+\newblock {\em Algebra Number Theory}, 8:1787--1799, 2014.
+
+\bibitem{gfLS}
+Kai-Wen Lan and Beno{\^i}t Stroh.
+\newblock Nearby cycles of automorphic {\'e}tale sheaves.
+\newblock {\em Compos. Math.}, 154(1):80--119, 2018.
+
+\bibitem{ocLS}
+Kai-Wen Lan and Junecue Suh.
+\newblock Vanishing theorems for torsion automorphic sheaves on general
+  {PEL}-type shimura varieties.
+\newblock {\em Adv. Math.}, 242:228--286, 2013.
+
+\bibitem{senLazard}
+Michel Lazard.
+\newblock Groupes analytiques {$p$}-adiques.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 26:5--219, 1965.
+
+\bibitem{ASMLevin15}
+Brandon Levin.
+\newblock {G}-valued crystalline representations with minuscule {$p$}-adic
+  {Hodge} type.
+\newblock {\em Algebra \& Number Theory}, 9:1741--1792, 2015.
+
+\bibitem{WSLiZhang}
+Chao Li and Wei Zhang.
+\newblock A note on {T}ate's conjectures for abelian varieties, 2022.
+\newblock Author version dated 7 May 2022.
+
+\bibitem{Liu15FiniteSlope}
+Ruochuan Liu.
+\newblock Semistable periods of finite slope families.
+\newblock {\em Algebra \& Number Theory}, 9(2):435--458, 2015.
+
+\bibitem{LiuBT13}
+Tong Liu.
+\newblock The correspondence between {Barsotti--Tate} groups and {Kisin}
+  modules when {$p=2$}.
+\newblock {\em J. Th\'eor. Nombres Bordeaux}, 25:661--676, 2013.
+
+\bibitem{TypeA-LRZOrd}
+David Loeffler, Rob Rockwood, and Sarah~Livia Zerbes.
+\newblock Spherical varieties and {$p$}-adic families of cohomology classes,
+  2024.
+\newblock arXiv:2106.16082v3.
+
+\bibitem{Lombardo16}
+Davide Lombardo.
+\newblock Explicit surjectivity of {Galois} representations for abelian
+  surfaces and {GL}$_2$-varieties.
+\newblock {\em Journal of Algebra}, 460:26--59, 2016.
+
+\bibitem{ASMLooijenga25}
+Eduard Looijenga.
+\newblock Hodge decomposition of {$L_2$}-cohomology and intersection cohomology
+  of a {Shimura} variety.
+\newblock \url{https://arxiv.org/abs/2501.19253}, 2025.
+
+\bibitem{Lutkebohmert22Extension}
+Werner L{\"u}tkebohmert.
+\newblock On extension of rigid analytic objects.
+\newblock {\em M{\"u}nster Journal of Mathematics}, 15:83--166, 2022.
+
+\bibitem{mbMaoWu}
+Shengkai Mao and Peihang Wu.
+\newblock Canonical extensions of $p$-adic shtukas on toroidal
+  compactifications of {Shimura} varieties, 2026.
+
+\bibitem{oloMilne}
+James~S. Milne.
+\newblock Introduction to {Shimura} varieties.
+\newblock \url{https://www.jmilne.org/math/xnotes/svi.pdf}.
+\newblock Revised notes.
+
+\bibitem{MilneAV}
+James~S. Milne.
+\newblock Abelian varieties.
+\newblock In Gary Cornell and Joseph~H. Silverman, editors, {\em Arithmetic
+  Geometry}, pages 103--150. Springer, 1986.
+
+\bibitem{RankZeroJV}
+James~S. Milne.
+\newblock Jacobian varieties.
+\newblock In Gary Cornell and Joseph~H. Silverman, editors, {\em Arithmetic
+  Geometry}, pages 167--212. Springer, New York, 1986.
+
+\bibitem{MilneADT}
+James~S. Milne.
+\newblock {\em Arithmetic Duality Theorems}.
+\newblock BookSurge, second edition, 2006.
+
+\bibitem{ndMilne}
+James~S. Milne.
+\newblock Abelian varieties.
+\newblock \url{https://www.jmilne.org/math/CourseNotes/AV.pdf}, 2008.
+\newblock Course notes, version 2.0.
+
+\bibitem{ASMMilneGroups}
+James~S. Milne.
+\newblock {\em Algebraic Groups}, volume 170 of {\em Cambridge Studies in
+  Advanced Mathematics}.
+\newblock Cambridge University Press, 2017.
+
+\bibitem{MilneANT}
+James~S. Milne.
+\newblock Algebraic number theory.
+\newblock \url{https://www.jmilne.org/math/CourseNotes/ANT.pdf}, 2020.
+\newblock Version 3.08.
+
+\bibitem{TSBCFT}
+James~S. Milne.
+\newblock Class field theory.
+\newblock \url{https://www.jmilne.org/math/CourseNotes/CFT.pdf}, 2020.
+\newblock Version 4.03, August 6, 2020.
+
+\bibitem{MilneCFTRM20}
+James~S. Milne.
+\newblock Class field theory.
+\newblock \url{https://www.jmilne.org/math/CourseNotes/CFT.pdf}, 2020.
+\newblock Version 4.03, August 6, 2020.
+
+\bibitem{dtsMY}
+Michitaka Miyauchi and Takuya Yamauchi.
+\newblock An explicit computation of {$p$}-stabilized vectors.
+\newblock {\em Journal de Th\'eorie des Nombres de Bordeaux}, 26(2):531--558,
+  2014.
+
+\bibitem{WSMWI}
+Colette M{\oe}glin and Jean-Loup Waldspurger.
+\newblock {\em Stabilisation de la formule des traces tordue. Vol. 1}, volume
+  316 of {\em Progress in Mathematics}.
+\newblock Birkh{\"a}user, Cham, 2016.
+
+\bibitem{WSMWII}
+Colette M{\oe}glin and Jean-Loup Waldspurger.
+\newblock {\em Stabilisation de la formule des traces tordue. Vol. 2}, volume
+  317 of {\em Progress in Mathematics}.
+\newblock Birkh{\"a}user, Cham, 2016.
+
+\bibitem{Mok14arXiv}
+Chung~Pang Mok.
+\newblock {Galois} representations attached to automorphic forms on
+  {$\mathrm{GL}_2$} over {CM} fields.
+\newblock \url{https://arxiv.org/abs/1109.5392}, 2014.
+\newblock arXiv:1109.5392.
+
+\bibitem{NativeOrdMok14}
+Chung~Pang Mok.
+\newblock Galois representations attached to automorphic forms on
+  {$\mathrm{GL}_2$} over {CM} fields.
+\newblock {\em Compositio Mathematica}, 150(4):523--567, 2014.
+
+\bibitem{NativeOrdMT15}
+Chung~Pang Mok and Fucheng Tan.
+\newblock Overconvergent families of {Siegel--Hilbert} modular forms.
+\newblock {\em Canadian Journal of Mathematics}, 67(4):893--922, 2015.
+
+\bibitem{MokTan15}
+Chung~Pang Mok and Fucheng Tan.
+\newblock Overconvergent families of {Siegel--Hilbert} modular forms.
+\newblock {\em Canad. J. Math.}, 67:893--922, 2015.
+\newblock arXiv:1208.1093v3.
+
+\bibitem{Nakamura09}
+Kentaro Nakamura.
+\newblock Classification of two-dimensional split trianguline representations
+  of {$p$}-adic fields.
+\newblock {\em Compos. Math.}, 145(4):865--914, 2009.
+\newblock arXiv:0801.1230v2.
+
+\bibitem{IRMNakamura10}
+Kentaro Nakamura.
+\newblock Deformations of trianguline {$B$}-pairs and {Zariski} density of two
+  dimensional crystalline representations, 2010.
+\newblock arXiv:1006.4891.
+
+\bibitem{ctNek}
+Jan Nekov{\'a}{\v r}.
+\newblock Eichler--shimura relations and semisimplicity of {\'e}tale cohomology
+  of quaternionic {Shimura} varieties.
+\newblock {\em Ann. Sci. {\'E}c. Norm. Sup{\'e}r. (4)}, 51(5):1179--1252, 2018.
+
+\bibitem{NSWRM08}
+J\"urgen Neukirch, Alexander Schmidt, and Kay Wingberg.
+\newblock {\em Cohomology of Number Fields}, volume 323 of {\em Grundlehren der
+  mathematischen Wissenschaften}.
+\newblock Springer, Berlin, 2 edition, 2008.
+
+\bibitem{Neukirch}
+Jürgen Neukirch.
+\newblock {\em Algebraic Number Theory}, volume 322 of {\em Grundlehren der
+  mathematischen Wissenschaften}.
+\newblock Springer, 1999.
+
+\bibitem{NewtonThorneDerived}
+James Newton and Jack~A. Thorne.
+\newblock Torsion {G}alois representations over {CM} fields and {H}ecke
+  algebras in the derived category.
+\newblock {\em Forum of Mathematics, Sigma}, 4:e21, 2016.
+
+\bibitem{GDOlsson}
+Martin Olsson.
+\newblock Compactifications of moduli of abelian varieties: an introduction.
+\newblock In {\em Current Developments in Algebraic Geometry}, volume~59 of
+  {\em Mathematical Sciences Research Institute Publications}, pages 295--348.
+  Cambridge University Press, 2011.
+
+\bibitem{OpenAIFM26}
+{OpenAI}.
+\newblock {Fontaine--Mazur} modularity at the prime {$2$}.
+\newblock
+  \url{https://github.com/openai/math/tree/main/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026},
+  October 2026.
+
+\bibitem{OpenAIImag26}
+{OpenAI}.
+\newblock Modularity of elliptic curves over imaginary quadratic fields.
+\newblock
+  \url{https://github.com/openai/math/tree/main/preprints/Modularity-of-elliptic-curves-over-imaginary-quadratic-fields-October-4-2026},
+  October 2026.
+
+\bibitem{PanRM22}
+Lue Pan.
+\newblock The {Fontaine--Mazur} conjecture in the residually reducible case.
+\newblock {\em Journal of the American Mathematical Society}, 35:1031--1169,
+  2022.
+\newblock arXiv:1901.07166v2.
+
+\bibitem{ORSPatrikis}
+Stefan Patrikis.
+\newblock On the sign of regular algebraic polarizable automorphic
+  representations, 2014.
+
+\bibitem{mbPilloniStroh}
+Vincent Pilloni and Beno\^it Stroh.
+\newblock Cohomologie coh\'erente et repr\'esentations galoisiennes.
+\newblock {\em Annales math\'ematiques du Qu\'ebec}, 40:167--202, 2016.
+
+\bibitem{PinkToroidal}
+Richard Pink.
+\newblock {\em Arithmetical compactification of mixed {Shimura} varieties},
+  volume 209 of {\em Bonner Mathematische Schriften}.
+\newblock Universit\"at Bonn, Mathematisches Institut, Bonn, 1990.
+
+\bibitem{GDPink}
+Richard Pink.
+\newblock $\ell$-adic algebraic monodromy groups, cocharacters, and the
+  {Mumford--Tate} conjecture.
+\newblock {\em Journal f\"ur die reine und angewandte Mathematik},
+  495:187--237, 1998.
+
+\bibitem{PlatonovRapinchukRM94}
+Vladimir Platonov and Andrei Rapinchuk.
+\newblock {\em Algebraic Groups and Number Theory}, volume 139 of {\em Pure and
+  Applied Mathematics}.
+\newblock Academic Press, 1994.
+
+\bibitem{Poonen17}
+Bjorn Poonen.
+\newblock {\em Rational Points on Varieties}, volume 186 of {\em Graduate
+  Studies in Mathematics}.
+\newblock American Mathematical Society, 2017.
+
+\bibitem{WSRamakrishnan}
+Dinakar Ramakrishnan.
+\newblock A mild {T}chebotarev theorem for {GL}(n).
+\newblock {\em Journal of Number Theory}, 146:519--533, 2015.
+
+\bibitem{RS00}
+Wayne Raskind and Michael Spiess.
+\newblock Milnor {$K$}-groups and zero-cycles on products of curves over
+  {$p$}-adic fields.
+\newblock {\em Compositio Mathematica}, 121:1--33, 2000.
+
+\bibitem{Raynaud74}
+Michel Raynaud.
+\newblock Sch{\'e}mas en groupes de type {$(p,\ldots,p)$}.
+\newblock {\em Bull. Soc. Math. France}, 102:241--280, 1974.
+
+\bibitem{oprRS}
+Brooks Roberts and Ralf Schmidt.
+\newblock {\em Local Newforms for {GSp}(4)}, volume 1918 of {\em Lecture Notes
+  in Mathematics}.
+\newblock Springer, 2007.
+
+\bibitem{lfcRJRC}
+Joaqu{\'i}n Rodrigues~Jacinto and Juan~Esteban Rodr{\'i}guez~Camargo.
+\newblock Solid locally analytic representations of $p$-adic {Lie} groups.
+\newblock {\em Representation Theory}, 26:962--1024, 2022.
+
+\bibitem{senRCL}
+Juan~Esteban Rodr{\'i}guez~Camargo.
+\newblock Locally analytic completed cohomology.
+\newblock \url{https://arxiv.org/abs/2209.01057v4}.
+\newblock arXiv:2209.01057v4.
+
+\bibitem{senRCG}
+Juan~Esteban Rodr{\'i}guez~Camargo.
+\newblock Geometric {Sen} theory over rigid analytic spaces.
+\newblock {\em Journal of the European Mathematical Society}, 28:3385--3451,
+  2026.
+
+\bibitem{Rohrlich94}
+David~E. Rohrlich.
+\newblock Elliptic curves and the {Weil--Deligne} group.
+\newblock In {\em Elliptic Curves and Related Topics}, volume~4 of {\em CRM
+  Proc. Lecture Notes}, pages 125--157. American Mathematical Society, 1994.
+
+\bibitem{ORSST}
+Paul~J. Sally, Jr. and Marko Tadi{\'c}.
+\newblock Induced representations and classification for {GSp}(2,{F}) and
+  {Sp}(2,{F}).
+\newblock {\em M{\'e}moires de la Soci{\'e}t{\'e} Math{\'e}matique de France},
+  52:75--133, 1993.
+
+\bibitem{ibCondensed}
+Peter Scholze.
+\newblock Lectures on {Condensed Mathematics}.
+\newblock \url{https://www.math.uni-bonn.de/people/scholze/Condensed.pdf}.
+\newblock Notes for the course in Bonn, summer 2019.
+
+\bibitem{TypeA-Perfectoid}
+Peter Scholze.
+\newblock Perfectoid spaces.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 116:245--313, 2012.
+
+\bibitem{Scholze13}
+Peter Scholze.
+\newblock {$p$}-adic {Hodge} theory for rigid-analytic varieties.
+\newblock {\em Forum Math. Pi}, 1:e1, 77, 2013.
+
+\bibitem{livDiamonds}
+Peter Scholze.
+\newblock {\'E}tale cohomology of diamonds, 2017.
+
+\bibitem{mbDiamonds}
+Peter Scholze.
+\newblock \'etale cohomology of diamonds, 2017.
+
+\bibitem{ocSchwermer}
+Joachim Schwermer.
+\newblock Eisenstein series and cohomology of arithmetic groups: the generic
+  case.
+\newblock {\em Invent. Math.}, 116:481--511, 1994.
+
+\bibitem{ctSen}
+Shankar Sen.
+\newblock Lie algebras of {Galois} groups arising from {Hodge--Tate} modules.
+\newblock {\em Ann. of Math. (2)}, 97(1):160--170, 1973.
+
+\bibitem{Serre62Compact}
+Jean-Pierre Serre.
+\newblock Endomorphismes compl\`etement continus des espaces de {Banach}
+  {$p$}-adiques.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 12:69--85, 1962.
+
+\bibitem{SPLocalFields}
+Jean-Pierre Serre.
+\newblock {\em Local Fields}, volume~67 of {\em Graduate Texts in Mathematics}.
+\newblock Springer, New York, 1979.
+\newblock Translated by Marvin Jay Greenberg.
+
+\bibitem{Serre87}
+Jean-Pierre Serre.
+\newblock Sur les repr{\'e}sentations modulaires de degr{\'e} {$2$} de
+  {$\operatorname{Gal}(\overline{\mathbf Q}/\mathbf Q)$}.
+\newblock {\em Duke Math. J.}, 54:179--230, 1987.
+
+\bibitem{SerreTopicsRM08}
+Jean-Pierre Serre.
+\newblock {\em Topics in {Galois} Theory}, volume~1 of {\em Research Notes in
+  Mathematics}.
+\newblock A K Peters, 2 edition, 2008.
+
+\bibitem{ndSerreTate}
+Jean-Pierre Serre and John Tate.
+\newblock Good reduction of abelian varieties.
+\newblock {\em Annals of Mathematics}, 88(3):492--517, 1968.
+
+\bibitem{WSShahidi}
+Freydoon Shahidi.
+\newblock On non-vanishing of twisted symmetric and exterior square
+  {$L$}-functions for {GL}(n).
+\newblock {\em Pacific Journal of Mathematics}, 181(3):311--322, 1997.
+
+\bibitem{SilvermanAdv}
+Joseph~H. Silverman.
+\newblock {\em Advanced Topics in the Arithmetic of Elliptic Curves}, volume
+  151 of {\em Graduate Texts in Mathematics}.
+\newblock Springer, 1994.
+
+\bibitem{Skinner09}
+Christopher Skinner.
+\newblock A note on the {$p$}-adic {Galois} representations attached to
+  {Hilbert} modular forms.
+\newblock {\em Doc. Math.}, 14:241--258, 2009.
+
+\bibitem{SWBase01}
+Christopher~M. Skinner and Andrew~J. Wiles.
+\newblock Base change and a problem of {Serre}.
+\newblock {\em Duke Mathematical Journal}, 107:15--25, 2001.
+
+\bibitem{SWOrd01}
+Christopher~M. Skinner and Andrew~J. Wiles.
+\newblock Nearly ordinary deformations of irreducible residual representations.
+\newblock {\em Annales de la Facult\'e des Sciences de Toulouse}, 10:185--215,
+  2001.
+
+\bibitem{Snowden09}
+Andrew Snowden.
+\newblock On two dimensional weight two odd representations of totally real
+  fields, 2009.
+\newblock arXiv:0905.4266v1, 26 May 2009.
+
+\bibitem{ASMSorensen09}
+Claus~M. Sorensen.
+\newblock Potential level-lowering for {GSp}(4).
+\newblock {\em J. Inst. Math. Jussieu}, 8:595--622, 2009.
+
+\bibitem{SuCoherent}
+Jun Su.
+\newblock Coherent cohomology of {Shimura} varieties and automorphic forms.
+\newblock {\em Annales scientifiques de l'\'Ecole Normale Sup\'erieure},
+  57(4):1039--1099, 2024.
+
+\bibitem{TateRM66}
+John Tate.
+\newblock Endomorphisms of abelian varieties over finite fields.
+\newblock {\em Inventiones Mathematicae}, 2:134--144, 1966.
+
+\bibitem{Tate67}
+John Tate.
+\newblock $p$-divisible groups.
+\newblock In {\em Proceedings of a Conference on Local Fields, Driebergen,
+  1966}, pages 158--183. Springer, Berlin, 1967.
+
+\bibitem{mctTaylor}
+Richard Taylor.
+\newblock On icosahedral {Artin} representations, {II}.
+\newblock {\em American Journal of Mathematics}, 125(3):549--566, 2003.
+
+\bibitem{TaylorWiles95}
+Richard Taylor and Andrew Wiles.
+\newblock Ring-theoretic properties of certain {Hecke} algebras.
+\newblock {\em Ann. of Math.}, 141(3):553--572, 1995.
+
+\bibitem{TY07}
+Richard Taylor and Teruyoshi Yoshida.
+\newblock Compatibility of local and global {Langlands} correspondences.
+\newblock {\em J. Amer. Math. Soc.}, 20(2):467--493, 2007.
+
+\bibitem{OLStacks}
+{The Stacks Project Authors}.
+\newblock The stacks project, 2026.
+
+\bibitem{ThorneReducible2015}
+Jack~A. Thorne.
+\newblock Automorphy lifting for residually reducible {$l$}-adic {Galois}
+  representations.
+\newblock {\em Journal of the American Mathematical Society}, 28(3):785--870,
+  2015.
+
+\bibitem{Varma24}
+Ila Varma.
+\newblock Local-global compatibility for regular algebraic cuspidal automorphic
+  representations when {$\ell\ne p$}.
+\newblock {\em Forum of Mathematics, Sigma}, 12:e21, 1--32, 2024.
+
+\bibitem{CesnaviciusRM15}
+K.~\v{C}esnavi\v{c}ius.
+\newblock Topology on cohomology of local fields.
+\newblock {\em Forum of Mathematics, Sigma}, 3:e16, 2015.
+
+\bibitem{WSWaldWeighted}
+Jean-Loup Waldspurger.
+\newblock {\`A} propos du lemme fondamental pond{\'e}r{\'e} tordu.
+\newblock {\em Mathematische Annalen}, 343:103--174, 2009.
+
+\bibitem{WSWaldChange}
+Jean-Loup Waldspurger.
+\newblock Endoscopie et changement de caract{\'e}ristique : int{\'e}grales
+  orbitales pond{\'e}r{\'e}es.
+\newblock {\em Annales de l'Institut Fourier}, 59(5):1753--1818, 2009.
+
+\bibitem{WSWallach}
+Nolan~R. Wallach.
+\newblock On the constant term of a square integrable automorphic form.
+\newblock In {\em Operator Algebras and Group Representations, Vol. II},
+  volume~18 of {\em Monographs and Studies in Mathematics}, pages 227--237.
+  Pitman, Boston, 1984.
+
+\bibitem{SPWang}
+Song Wang.
+\newblock Grunwald--wang theorem, an effective version, 2014.
+\newblock Version 1.
+
+\bibitem{ASMWangErickson18}
+Carl Wang-Erickson.
+\newblock Algebraic families of {Galois} representations and potentially
+  semi-stable pseudodeformation rings.
+\newblock {\em Math. Ann.}, 371:1615--1681, 2018.
+
+\bibitem{WaterhouseRM69}
+William~C. Waterhouse.
+\newblock Abelian varieties over finite fields.
+\newblock {\em Annales scientifiques de l'\'Ecole Normale Sup\'erieure},
+  2:521--560, 1969.
+
+\bibitem{Weiss22}
+Ariel Weiss.
+\newblock On the images of {Galois} representations attached to low weight
+  {Siegel} modular forms.
+\newblock {\em J. Lond. Math. Soc.}, 106(1):358--387, 2022.
+
+\bibitem{Wiles95}
+Andrew Wiles.
+\newblock Modular elliptic curves and {Fermat's Last Theorem}.
+\newblock {\em Ann. of Math.}, 141(3):443--551, 1995.
+
+\bibitem{csWu}
+Zhixiang Wu.
+\newblock Local models for the trianguline variety and partially classical
+  families.
+\newblock {\em Annales scientifiques de l'\'Ecole normale sup\'erieure},
+  57(3):615--711, 2024.
+\newblock arXiv:2103.03823v2.
+
+\bibitem{YanRM23}
+Jiali Yan.
+\newblock Computing the {Cassels--Tate} pairing on the {Selmer} group of a
+  {Richelot} isogeny.
+\newblock {\em Journal de th\'eorie des nombres de Bordeaux}, 35(3):659--674,
+  2023.
+
+\bibitem{GDYui}
+Noriko Yui.
+\newblock On the {Jacobian} varieties of hyperelliptic curves over fields of
+  characteristic $p>2$.
+\newblock {\em Journal of Algebra}, 52(2):378--410, 1978.
+
+\bibitem{GDZarhin}
+Yuri~G. Zarhin.
+\newblock Hyperelliptic {Jacobians} without complex multiplication.
+\newblock {\em Mathematical Research Letters}, 7(1):123--132, 2000.
+
+\bibitem{dsoZelevinsky}
+Andrei~V. Zelevinsky.
+\newblock Induced representations of reductive {$p$}-adic groups. {II}. on
+  irreducible representations of {$\mathrm{GL}(n)$}.
+\newblock {\em Annales scientifiques de l'\'Ecole Normale Sup\'erieure},
+  13(2):165--210, 1980.
+
+\bibitem{ZhangRM26}
+Xinyao Zhang.
+\newblock On the {Fontaine--Mazur} conjecture for {$p=3$}, 2026.
+\newblock arXiv:2412.06812v5, 7 October 2026.
+
+\end{thebibliography}

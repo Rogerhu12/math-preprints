@@ -1,0 +1,223 @@
+\subsection{Individual horizontal Sen operators for the common similitude group}
+\label{sec:common-multiplier-sen}
+
+Let $F$ be totally real of degree $d$, and set
+\[
+ G^*=\{g\in\operatorname{Res}_{F/\mathbf Q}\mathrm{GSp}_4:
+           \nu(g)\in\mathbf G_m\},
+\]
+where $\mathbf G_m$ is embedded diagonally in
+$\operatorname{Res}_{F/\mathbf Q}\mathbf G_m$. Use its
+Hilbert--Siegel Shimura tower at fixed neat tame level. Let $E$
+be a finite extension of $\mathbf Q_p$ splitting
+$F\otimes_{\mathbf Q}\mathbf Q_p$, in the sense that
+$F\otimes_{\mathbf Q}E=\prod_{\tau\in\Sigma}E$. Write
+$C=\mathbf C_p$. Use the actual effective group of the tower
+and its given finite central and compact unit characters. At fixed
+analytic radii all Lie-algebra constructions below are taken after
+inverting $p$.
+
+Use the right flag $P\backslash G^*$ with $P$ the Siegel parabolic,
+and the conventions
+\[
+ \alpha=(1,-1;0),\qquad \beta=(-2,0;0),\qquad
+ \rho=(-1,-2;0),\qquad \mu=(-1/2,-1/2;1/2)
+\]
+in each real factor. The third coordinate measures the central
+direction. Write $z_\Delta=\sum_\sigma(0,0;1)_\sigma$. The
+split Lie algebra of $G^*$ and the following elements of its
+Siegel Levi are
+\[
+ \mathfrak g^*_E=\bigoplus_{\sigma\in\Sigma}
+       \mathfrak{sp}_{4,E,\sigma}\oplus E z_\Delta,
+ \qquad
+ H_\tau=(-1/2,-1/2;0)_\tau+\frac{z_\Delta}{2d}.
+\]
+Each $H_\tau$ is central in the Levi and their sum is the Hodge
+cocharacter in this Lie algebra. The element with the entire
+three-coordinate $\mu$ in just one factor would have unequal
+similitude coordinates if $d>1$.
+
+\begin{proposition}\label{prop:common-multiplier-partial-sen}
+On the genuine locally analytic sheaf of this tower, and on its
+locally analytic boundary ideal, the horizontal actions of the
+$H_\tau$ define commuting $C$-linear operators $\Theta_\tau$.
+They commute with the tower group and with the natural Hecke
+pullbacks and traces. The local Galois action permutes their
+labels, and their sum is the arithmetic Sen operator in the
+stated right-flag convention. The operators act on derived
+Borel-weight cohomology and on the finite-slope and simultaneous
+generalized Hecke parts on which the corresponding functors are
+defined.
+
+Write the weight as $(a_\tau,b_\tau)$ in the derived factors,
+and let $c_{\rm av}=\lambda(z_\Delta)/d$ be the average central
+weight. On this weighted cohomology the following four factors
+annihilate $\Theta_\tau$ when multiplied:
+\[
+\begin{aligned}
+ &T-\frac{-a_\tau-b_\tau-c_{\rm av}}2,\qquad
+ T-\frac{-2+a_\tau-b_\tau-c_{\rm av}}2,\\
+ &T-\frac{-4-a_\tau+b_\tau-c_{\rm av}}2,\qquad
+ T-\frac{-6+a_\tau+b_\tau-c_{\rm av}}2 .
+\end{aligned}
+\]
+In particular at $a_\tau=b_\tau=1$, $\lambda(z_\Delta)=2d$, one
+has $(\Theta_\tau+2)^2(\Theta_\tau+3)^2=0$ on the whole
+cohomology, including nonreduced Hecke primaries.
+\end{proposition}
+
+On the flag variety the geometric Sen action differentiates the
+marked torus in the right-action convention. Projection to the
+Levi identifies a central differential operator with its
+Harish--Chandra image after the prescribed shift. Applying
+derived Borel Hom preserves this identity and the scalar
+contribution from the common multiplier.
+
+\begin{proof}
+Use Rodr\'iguez Camargo, \emph{Locally analytic completed
+cohomology}, \href{https://doi.org/10.1090/jams/1077}{J. Amer.
+Math. Soc. 39 (2026), 1153--1211}, Theorem~6.2.6, Corollaries
+6.2.13--14 and Theorem~7.2.1 with \S7.4
+(\href{https://arxiv.org/abs/2209.01057v4}{accepted version}).
+Theorem~6.2.6 computes the derived locally analytic completed
+cohomology, with its compact-support version, by the locally
+analytic structural sheaf and the boundary ideal on the infinite
+toroidal tower. On the flag the stabilizing parabolic algebroid
+$\mathfrak p^0$ has zero anchor. Its unipotent radical
+$\mathfrak n^0$ acts trivially on the locally analytic sheaf by
+Corollary~6.2.13. A central element of the fixed Levi therefore
+gives a horizontal operator. In a local parabolic frame its
+action on orbit functions is the derivative at zero of
+$t\mapsto f(\exp(-tH)g)$ for the moving Levi element $H$.
+In particular its value for $z_\Delta$ on a right central
+weight $\lambda$ is $-\lambda(z_\Delta)$. Changes of frame act by
+the parabolic, whose action on the Levi fixes its center. The
+operators glue. Their brackets vanish since their brackets vanish
+in the Levi and the parabolic anchor annihilates coefficients
+pulled back from the flag. The tower group carries the section
+at a flag to the one at its translate. The same functoriality
+makes the operators commute with pullbacks and, on a finite Hecke
+correspondence, with trace by passage to a common level and summing
+over the fibres. Group derivatives and multiplication by the flag
+coefficients preserve the boundary ideal. The idempotents in
+$F\otimes E$ label the derived factors and the diagonal central
+summand is fixed. Thus $g\Theta_\tau g^{-1}=\Theta_{g\tau}$
+under the semilinear local Galois action. In particular each
+commutes with $G_E$, after enlarging $E$ to contain the field of
+definition of the local tower if necessary. Theorem~7.2.1 identifies
+arithmetic Sen with the negative horizontal Hodge derivation in
+the left-flag convention. Passing by inversion to the right flag
+makes this the sum of the horizontal operators on the right flag. This is also the
+convention of Boxer--Calegari--Gee--Pilloni,
+\href{https://arxiv.org/abs/2502.20645}{Theorem 4.5.23(2)}.
+
+For an affinoid weight algebra $A$, take the derived
+$\mathfrak b_E$-Hom from $A(\lambda)$ into the locally analytic
+completed complex with coefficients extended to $A$. On its
+Chevalley--Eilenberg complex each $\Theta_\tau$ acts on the
+completed factor and by the identity on the finite exterior
+factors. Tower equivariance makes this a chain map. This
+construction respects derived coefficient change, fixed compact
+characters and finite-slope functors. On a Banach realization one
+may have to change analytic radius when taking derivatives.
+Finiteness of a chosen spectral window, and the existence of
+a specified eigensystem on it, are additional hypotheses whenever
+that window or eigensystem is used.
+
+Here are the center identity and its specialization. In the
+triangular decomposition $\mathfrak g^*=\mathfrak n^-\oplus
+\mathfrak m\oplus\mathfrak n$, order Poincar\'e--Birkhoff--Witt
+monomials with $\mathfrak n$ first. A central element $z$,
+modulo the right ideal $\mathfrak n U(\mathfrak g^*)$, has a
+unique representative $q^-(z)$ in $U(\mathfrak m)$. Indeed its
+weight for the central Siegel cocharacter is zero, whereas a
+remaining monomial involving $\mathfrak n^-$ has strictly negative
+weight. Levi invariance makes $q^-(z)$ central. Projection on
+central elements respects multiplication, because discarded terms
+lie in the right ideal and the other central factor commutes with
+all terms. Write $\iota(X)=-X$ for the antipode. In a moving
+parabolic frame the right central action on the tower equals the
+horizontal action of $\iota q^-(z)$. To verify the assertion on
+the sheaf, use the actual orbit map $v\mapsto(g\mapsto gv)$ on a
+stable open from the proof of Corollary~6.2.13. Evaluation at the
+identity retracts it. Its image consists of simultaneous left
+moving-unipotent invariants and invariants for left translation
+together with its coefficient action, as in Corollary~6.2.14,
+equation (6.25). On orbit functions the original action is right
+translation. Pairing with a distribution $D$ by differentiation
+at the identity, its infinitesimal action by $X$ pairs with
+$DX$, whereas left translation in the horizontal convention pairs
+with $-XD$. The computation is linear over the coefficient
+ring in this orbit model. The left-unipotent invariance kills
+$\mathfrak n U(\mathfrak g^*)$ in this pairing. Since $z$
+commutes with $D$, replacing it by its parabolic projection gives
+the claimed antipode and equality. The resulting operator preserves
+the orbit image because its horizontal Levi element is parabolic
+invariant. Equivalently, in the convention of Boxer--Calegari--
+Gee--Pilloni, Definition~3.2.41 and Lemma~3.2.43,
+$\iota q^-(z)=\mathrm{HC}(\iota z)$, since the antipode exchanges
+the two unipotent ideals. This also verifies the equality after changing frame,
+on the boundary ideal and after the above derived Hom.
+
+Use the Harish--Chandra isomorphisms $\gamma_g,\gamma_m$ with
+highest weight $\eta$ evaluated at $\eta+\rho_g$ and
+$\eta+\rho_m$, respectively. Write $T_b f(x)=f(x+b)$ and
+$\rho_N=\rho_g-\rho_m$. Right-ideal Cartan projection is
+$T_{-\rho_g}\gamma_g$ on the center (equivalently evaluate
+on lowest-weight vectors of dual Verma modules), and for the
+Levi it is $T_{-\rho_m}\gamma_m$. Their transitivity gives
+$\gamma_m q^-=T_{-\rho_N}\gamma_g$. The antipode acts under
+Harish--Chandra by substitution $x\mapsto-x$. Consequently
+\[
+       \gamma_m(\iota q^-(z))(x)=\gamma_g(z)(-x-\rho_N).
+\]
+These calculations use the Lie algebra of $G^*$, whose diagonal
+center passes unchanged through the parabolic projection. On
+derived Borel-weight Hom the right action of $z$ is the scalar
+$\gamma_g(z)(\lambda+\rho_g)$. Indeed induction identifies the
+source with the Verma module and precomposition by its central
+character is the same as postcomposition by the central operator.
+
+The Weyl group is the product of the type-$C_2$ Weyl groups and
+acts trivially on $z_\Delta$. The orbit polynomial of the linear
+element $H_\tau$ over the full Weyl-invariant algebra has four
+factors: the Levi Weyl group stabilizes it. This is an identity
+in the Cartan coordinate ring before imposing any character.
+After the preceding relative-center identity its values are
+$\langle-w(\lambda+\rho_g)-\rho_N,H_\tau\rangle$.
+With $u=a_\tau-1$, $v=b_\tau-2$, the derived Weyl group supplies
+the four choices of signs in
+$(\pm u\pm v-3-c_{\rm av})/2$.
+Reordering them gives exactly the four displayed expressions.
+The diagonal central contribution is $-\lambda(z_\Delta)/(2d)$
+at every label. Specialization preserves the orbit-polynomial
+identity including its repeated factors. This proves the assertion
+without reducing a Hecke algebra or a weight fibre.
+\end{proof}
+
+If a fixed full-group weight lift with central entries $c_\tau$ is
+also specified, $c_{\rm av}=\sum c_\tau/d$. On the weighted
+cohomology the scalar correction
+$(c_{\rm av}-c_\tau)/2$ to $\Theta_\tau$ gives the four roots
+with the specified $c_\tau$ and has total sum zero. In the parallel
+central lift all corrections vanish. Finite characters of the
+actual center are retained throughout.
+
+At a characteristic-zero regular weight suppose all $4^d$ sums
+of one labelled root from each factor are distinct. On the algebra
+generated by commuting symbols satisfying the four indicated
+separable polynomials, each symbol is the interpolation polynomial
+in their sum which assigns its own coordinate to each sum. Suppose
+on the tensor side each factorwise arithmetic Sen operator is
+annihilated by its own labelled polynomial with the specified
+central lift. For instance this follows from the labelled
+Hodge--Tate weights and semisimplicity on those classical factors.
+Then on a genuine classical tensor identification intertwining
+the total arithmetic Sen operator, the individual $\Theta_\tau$
+intertwine the corresponding factorwise arithmetic Sen operators.
+The tensor identification, the occurrence of its entire Hecke
+primary and control of the finite modules through specialization
+are separate geometric inputs. The interpolation denominators at
+these regular weights are unnecessary for the singular quartic
+relation above.

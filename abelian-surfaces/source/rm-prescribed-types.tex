@@ -1,0 +1,235 @@
+\subsection{Prescribed local types over an imaginary quadratic field}
+
+Let $K$ be imaginary quadratic, let $r$ be one of the cohomological
+summands above $p$, and put $U=r^\vee$. At a place $v\mid p$
+distinguish the following three possibilities for $U$:
+potentially crystalline and potentially ordinary, potentially crystalline
+and never ordinary, or not potentially crystalline. In the first case
+ordinarity means that after finite extension $U$ has an unramified
+one-dimensional quotient. Its kernel is the cyclotomic character
+times an unramified character, by the determinant.
+
+\begin{lemma}\label{lem:rm-definite-local-type}
+The covariant summand $U$ at $v\mid p$ has definite type
+$A$, $B$, or $C$, respectively, in the terminology of
+\cite[\S\S2.1, 2.6]{Snowden09}. If $A$ has potentially toric
+reduction at $p$, every summand has definite type $C$.
+\end{lemma}
+
+The semistable torus admits an action of the multiplication
+field. Its dimension therefore confines the monodromy calculation
+to good reduction and a full torus, and in the latter case each
+coefficient plane carries a nonzero monodromy map.
+
+\begin{proof}
+Choose a finite local extension defining the endomorphisms and giving
+split semistable reduction. Functoriality of the identity component
+of the N\'eron model and its maximal torus makes the rational
+cocharacter space of this torus an $E$-module. Its dimension over
+$\mathbf Q$ is therefore either zero or two.
+
+In the first case the abelian variety has good reduction over the
+chosen local extension. On any further finite extension with
+residue-field cardinality $q$, the Frobenius eigenvalues on crystalline
+$H^1$ of the good fibre have complex absolute value $q^{1/2}$.
+Crystalline comparison identifies these with the eigenvalues on the
+cohomological realization; each coefficient summand contributes two
+of them. In particular, no further restriction of $U$ can be an
+extension of $1$ by $\epsilon_p$, since its dual would then have
+crystalline Frobenius eigenvalues $1$ and $q$.
+The ordinary and nonordinary crystalline cases thus have definite
+types $A$ and $B$.
+
+In the second case Raynaud uniformization gives, after extending the
+field to split the torus and the period lattice, an exact sequence
+\[
+ 0\longrightarrow X_*(T)\otimes\mathbf Q_p(1)
+ \longrightarrow T_p A\otimes\mathbf Q_p
+ \longrightarrow Y\otimes\mathbf Q_p\longrightarrow0 .
+\]
+Here $X_*(T)$ and $Y$ are free of rank two over $\mathbf Z$;
+see \cite[Theorem~4.4.1]{RS00}. Functoriality makes each rational
+lattice one-dimensional over $E$. Thus the summand $U$ is an extension
+of $1$ by $\epsilon_p$ over this field. Its monodromy is nonzero.
+Indeed, the local Weil--Deligne representation on the whole $H^1$
+is pure of weight one, including at the coefficient prime, by
+\cite[Proposition~2.8.1]{BCGP21}. This property persists after finite
+local extension: the new geometric Frobenius acts on each monodromy
+graded piece by a power of the old Frobenius after killing finite
+inertia. It also passes to each coefficient summand, because the
+filtration by monodromy on a direct sum is the direct sum of the
+monodromy filtrations. If the chosen summand had zero monodromy,
+its whole Weil--Deligne representation would be its weight-one
+graded piece. In the split toric extension above the Frobenius
+eigenvalues on its dual $r$ are $1$ and $q$, by exactness on the two
+characters. Neither has complex absolute value $q^{1/2}$, a
+contradiction. Each of the two summands therefore has monodromy of
+rank one. This rank persists under finite local restriction. This gives definite type $C$.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-prescribed-imaginary}
+Let $p\ge7$. Suppose $s=\bar r^\vee$ extends to an odd linear
+representation $S$ of $G_{\mathbf Q}$ and $s|_{G_{K(\zeta_p)}}$
+is absolutely irreducible. Suppose the three-way classification
+above gives the same type at every $v\mid p$ of $K$.
+Then a single weight-zero cuspidal representation over $K$ realizes
+the specified summand at every coefficient prime, and its induction
+to $\mathbf Q$ realizes $V_\ell(A)$ for every $\ell$.
+The local-type hypothesis holds whenever $p$ does not split in $K$,
+whenever $p$ does not split in $E$, or whenever $A$ has potentially
+toric reduction at $p$.
+\end{proposition}
+
+The local types on a pair of conjugate places must be compatible
+with a single global lift. First prescribe the types over a
+suitable extension, then use irreducibility under restriction to
+control the return by base change.
+
+\begin{proof}
+There is just one place to consider if $p$ does not split in $K$.
+If $p$ has a unique place in $E$, the two embeddings of $E$ in
+$\overline{\mathbf Q}_p$ are conjugate by a continuous coefficient
+automorphism of $\overline{\mathbf Q}_p$. Applying it to a local
+representation preserves potential crystallinity and potential
+ordinarity. Arithmetic conjugation by the other element of
+$\operatorname{Gal}(K/\mathbf Q)$ exchanges the coefficient
+embeddings, by Proposition~\ref{prop:rm-blocks}. Thus conjugate
+places have the same type. The potentially toric assertion follows
+from Lemma~\ref{lem:rm-definite-local-type}.
+
+The determinant $\det S/\bar\epsilon_p$ is trivial on $G_K$.
+Since $K$ is imaginary and $S$ is odd, it is also trivial on a
+complex conjugation outside $G_K$. Thus $\det S=\bar\epsilon_p$.
+Fix a decomposition group at $p$. Write
+$M=K(\zeta_p)\mathbf Q^{\ker S}$, a finite Galois extension of
+$\mathbf Q$. Choose a real quadratic field $F$ disjoint from $M$
+such that $F\otimes\mathbf Q_p\simeq K\otimes\mathbf Q_p$.
+Indeed, write $K=\mathbf Q(\sqrt a)$ and choose a positive rational
+number in the square class of $a$ in $\mathbf Q_p^\times$ and of
+valuation one at an auxiliary odd prime unramified in $M$. Weak
+approximation gives such a number. Its square root generates $F$,
+which cannot be contained in $M$ since it ramifies at the auxiliary
+prime. Inside a fixed $\overline{\mathbf Q}_p$, each completion $F_w$
+above $p$ therefore equals a completion $K_v$; both are $\mathbf Q_p$
+in the split case. Restrictions of $S$ to these local groups agree,
+after conjugating the chosen embeddings in $G_{\mathbf Q}$.
+
+The image of $G_{F(\zeta_p)}$ under $S$ contains the image of
+$G_{K(\zeta_p)}$: disjointness identifies the image on
+$G_{FK(\zeta_p)}$ with the image on $G_{K(\zeta_p)}$.
+In particular the former restriction is absolutely irreducible.
+The actual reduction of any stable lattice in the global $U$ is
+$s$, since its semisimplification is irreducible. At each $w\mid p$
+transport $U|_{G_{K_v}}$ to the common local field.
+It is a lift of the full $S|_{G_{F_w}}$, including its local
+extension data, of the required definite type by
+Lemma~\ref{lem:rm-definite-local-type}.
+
+Apply \cite[Theorem~7.6.1]{Snowden09} to the totally odd
+representation $S|_{G_F}$, with finite character $\psi=1$.
+Take the ramification set to consist of the primes above $p$ and the
+ramified primes of $S|_{G_F}$, and prescribe types only above $p$.
+The preceding paragraphs give the required local lifts and condition
+(A1), and (A2) only concerns $p=5$. This supplies a finitely ramified
+parallel-weight-two lift $U_F$ with determinant $\epsilon_p$ and the
+prescribed types. Its type is definite by
+\cite[Theorem~1.1.1 and Proposition~2.6.1]{Snowden09}.
+
+Oddness and absolute
+irreducibility give a classical cuspidal eigenform for $S$ in the covariant
+convention, hence for $S^\vee$ in cohomology, by the Serre theorem \cite[Theorem~9.1]{KW09}.
+Its cyclic base change to $F$ is cuspidal since the restricted
+residual representation is irreducible. The definite quaternion
+weight-to-level argument in the proof of
+Proposition~\ref{prop:rm-ramified-coefficients}, applied to the
+real quadratic field $F$, gives a weight-zero cuspidal residual
+witness for $S^\vee|_{G_F}$. The representation $U_F^\vee$
+has determinant $\epsilon_p^{-1}$, de Rham weights $0,1$ at
+every embedding, finite ramification, and the required irreducible
+cyclotomic restriction. Theorem~2.3 of \cite{AKT21} realizes
+$U_F^\vee$ by a weight-zero Hilbert cusp form $\Pi$ over $F$.
+Its central character is trivial by its determinant and strong
+multiplicity one for Hecke characters.
+
+Put $L=FK(\zeta_p)$. This is an abelian CM extension of $\mathbf Q$.
+The representation $\Pi$ base changes cuspidally to $\Pi_L$
+since $S|_{G_L}$ is absolutely irreducible; on every cyclic
+step a noncuspidal base change would give a reducible residue by
+comparison at the unramified places. The same comparison identifies
+$r_\iota(\Pi_L)$ with $U_F^\vee|_{G_L}$, including its full
+characteristic-zero representation, by irreducibility.
+The weight-zero regular algebraic cusp form $\Pi_L$ is conjugate
+self-dual. Complex conjugation fixes its base field $F$ pointwise,
+so base change makes $\Pi_L^c\simeq\Pi_L$, and its trivial central
+character gives $\Pi_L^\vee\simeq\Pi_L$ in rank two.
+Caraiani's full local-global compatibility
+\cite[Theorem~1.1]{Caraiani14LG} therefore identifies its
+Frobenius-semisimplified parameters at every place above $p$,
+including their monodromy, with the Weil--Deligne parameters
+of $U_F^\vee|_{G_L}$ in the cohomological normalization.
+In types $A$ and $B$ the local Langlands parameter consequently
+has monodromy zero. In definite type $C$ it has nonzero monodromy:
+a crystalline extension of $1$ by $\epsilon_p$ would also have
+type $A$. Rank-two local Langlands then makes the local factor
+of $\Pi_L$ a twist of Steinberg, and its trivial central character
+makes the twisting character quadratic. The local computation in the proof of
+\cite[Lemma~6.1.3(4)]{CN23} gives $\iota$-ordinarity of weight
+zero for that twist. The Galois representation at a place of type
+$C$ stays noncrystalline after every finite extension. At a place
+of type $A$ or $B$ the potential ordinarity of $U_F^\vee$ agrees
+with that of $r$ at every place of $L$ above it, by the common
+type hypothesis and the definitions of the types.
+
+To verify decomposed genericity over $L$, note that the projective
+image of the absolutely irreducible $S|_{G_L}$ contains an element
+with distinct eigenvalues in a linear representative. Otherwise
+every element would be the identity or unipotent in the projective
+group, so by Cauchy's theorem the finite projective image would be
+a $p$-group. A nontrivial finite $p$-subgroup of
+$\mathrm{PGL}_2(\overline{\mathbf F}_p)$ fixes a line: a central
+element of order $p$ has a unique fixed point on the projective
+line, which the whole group preserves. The trivial group also
+fixes a line. This contradicts irreducibility.
+Choose $h\in G_L$ giving distinct eigenvalues. Apply Chebotarev to its
+conjugacy class in the compositum of $L$ and $\mathbf Q^{\ker S}$.
+A resulting rational unramified prime $q\ne p$ splits completely
+in $L$ and satisfies $q\equiv1\pmod p$. At every place of $L$
+over $q$ the two eigenvalues are the same unordered pair, since
+$S$ is defined on $G_{\mathbf Q}$. Their ratio and its inverse
+differ from $1=q\bmod p$, also for the dual. This proves the
+decomposed generic condition of \cite[Definition~2.1.27]{CN23}.
+
+Now apply \cite[Theorem~5.2]{CN23} to $r|_{G_L}$ with witness
+$\Pi_L$. The determinant, labelled weights and finite ramification
+follow from the construction of $r$. The field $L$ contains $\zeta_p$,
+so the residual cyclotomic restriction is the absolutely irreducible
+representation already checked and the residual determinant has order
+one. The exceptional hypothesis for $p=5$ is inapplicable. All
+parts of the local matching condition were verified above. The
+theorem proves automorphy over $L$. Along the abelian extension
+$L/K$, the cyclic descent and finite-character adjustment in the
+proof of Proposition~\ref{prop:rm-imaginary-small-residue} apply:
+every intermediate field is CM and $r$ remains absolutely
+irreducible over each one. This gives the required realization
+over $K$. Proposition~\ref{prop:rm-frobenius} and Chebotarev
+give the other coefficient primes, and
+Corollary~\ref{cor:rm-induction} gives the induction assertion.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-prescribed-polarization}
+Let $K$ be imaginary quadratic. On the maximal-order model of
+Proposition~\ref{prop:rm-maximal-polarization}, let $p$ be an odd
+prime dividing the second elementary divisor $D$. If
+$s|_{G_{K(\zeta_p)}}$ is absolutely irreducible, the corresponding
+summand is realized by a weight-zero cusp form over $K$ at every
+coefficient prime, for arbitrary reduction of $A$ at $p$.
+\end{corollary}
+
+\begin{proof}
+The prime $p$ ramifies in $E$ by
+Proposition~\ref{prop:rm-maximal-polarization}. The covariant
+summand is defined over $\mathbf F_p$ residually and extends to
+an odd $S$ by Proposition~\ref{prop:rm-residual-parity}.
+Use Proposition~\ref{prop:rm-imaginary-small-residue} for $p=3,5$
+and Proposition~\ref{prop:rm-prescribed-imaginary} for $p\ge7$.
+\end{proof}

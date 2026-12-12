@@ -1,0 +1,504 @@
+\subsection{Inserting the toric flag selected at each final place}
+\label{subsec:asmp-toric-late-choice}
+
+The two isotropic lines at a split toric point need not give the
+same marked deformation germ. This section constructs an interpolation
+graph for either choice at every dyadic place of the final number
+field, using one arithmetic comparison and one set of auxiliary
+primes. All matrix comparisons use the cohomological representation,
+the fixed multiplier and the original polarized lattice, including its
+elementary divisors.
+
+\begin{lemma}\label{lem:asmp-simultaneous-toric-neighbourhoods}
+On each of the fixed dyadic completions $K$ of
+Corollary~\ref{cor:asmp-toric-shared-ground}, the local neighbourhood
+in Theorem~\ref{thm:odd-geometric-donor} or
+Theorem~\ref{thm:rm-even-geometric-donor} can be chosen so that the
+actual donor has split toric rank two over $K$ and lies as close as
+prescribed to the original point in both smooth flag charts of
+Proposition~\ref{prop:asmp-smooth-toric-flags}. The underlying
+framed donor matrix is the same in both charts.
+\end{lemma}
+
+Both candidate toric flags can be retained by imposing open
+conditions on one marked geometric neighbourhood. Their period
+coordinates vary continuously and agree with the prescribed
+endpoints on the common divisor. Shrinking once keeps the
+required congruences for either later choice.
+
+\begin{proof}
+Use the local odd-degree isotropic quotient in the relevant geometric
+theorem. It has the same rational toric type and its paired two-adic
+lattice is identified with the one used for the comparison. Write
+$Q$ for the fixed residue cardinality of $K$. For every $m$, impose
+simultaneous comparison modulo a prescribed power of two and modulo
+$5^m$ with this local polarized object. In characteristic zero the
+isomorphism schemes of the finite torsion modules with their markings
+are finite \'etale. The identity gives a local lift at the central
+object. The openness used in the proofs of the two geometric theorems
+therefore gives such neighbourhoods over this same $K$.
+
+On the original covariant five-adic Tate module
+$(\rho(g)-1)^2=0$ for $g$ in inertia: its two extremes are the
+trivial period lattice and a split Tate torus, both unramified at two.
+For the donor this square has entries divisible by $5^m$.
+Quasi-unipotence implies that the inertia eigenvalues $\zeta$ are roots
+of unity. Each satisfies $v_5(\zeta-1)\ge m/2$, since an eigenvalue of
+a matrix in $5^mM_4(\mathbf Z_5)$ has valuation at least $m$.
+A nonidentity root of unity has $v_5(\zeta-1)\le1/4$: the prime-to-five
+part reduces injectively and a primitive $5^a$-th root has valuation
+$1/(4\cdot5^{a-1})$ after subtraction of one. Thus inertia is
+unipotent and the donor is semistable
+\cite[Expos\'e~IX, Proposition~3.5, Theorem~3.6 and Corollary~3.8]{SGA7I}.
+In its semistable filtration the characteristic polynomial of an
+arithmetic Frobenius lift is the product of polynomials on a period
+lattice, a good abelian quotient and a twisted torus lattice. The
+lattice eigenvalues before the Tate twist are roots of unity of
+degree at most two, and the good factor has integral coefficients and
+Weil roots of absolute value $\sqrt Q$ in dimension at most two.
+Thus the set of possible products is finite. For sufficiently large
+$m$ the congruence forces equality with $(X-1)^2(X-Q)^2$. There is
+no good factor, and the finite-order Frobenius on the torus lattice
+has both eigenvalues one. Consequently the torus is split over $K$.
+
+Return to two-adic cohomology. In either split representation the
+trivial Lagrangian is the kernel of $\rho(g)-1$ for any fixed $g$
+with $\varepsilon(g)\ne1$, since on the quotient the action is
+$\varepsilon(g)^{-1}$. A fixed nonzero rank-two minor at the central
+point recovers this kernel analytically on a neighbourhood. Use the
+local symplectic section for the Lagrangian there, in the same
+physical basis for both choices of line. The extension entries are
+now symmetric Kummer cocycles. They lie in the fixed finite-dimensional
+space $Z^1(K,E(1))$, where $E$ is the coefficient field. Finitely
+many evaluations determine its elements: start with the entire
+space and, whenever the common kernel is nonzero, evaluate at
+an element where one of its cocycles is nonzero. A nonzero square
+minor in these evaluations gives a continuous linear inverse.
+Hence the Kummer coordinates and their valuation matrix $N$ converge
+to the original ones as the two-adic comparison precision increases.
+Both projective roots of $\alpha N\alpha^{\mathrm t}=0$
+at the centre are simple. Indeed the gradient $2\alpha N$
+is nonzero on every nonzero isotropic row since $N$ is nonsingular. Both roots have been defined over $E$ by a finite
+coefficient extension at the outset. The implicit function theorem
+continues both to the same neighbourhood, retaining their two
+labels. Their kernel lines in the trivial Lagrangian give the desired
+points in the smooth charts. Each point approaches its respective
+origin; forgetting the line gives the identical matrix in both
+cases. The finitely many old completions permit all neighbourhoods
+to be prescribed together.
+\end{proof}
+
+\begin{proposition}\label{prop:asmp-toric-late-choice}
+Use the data of Corollary~\ref{cor:asmp-toric-shared-ground},
+Theorem~\ref{thm:asmp-global-quadratic-jet} and
+Corollary~\ref{cor:asmp-scaled-relative-rank}, including their
+genuine word tests, simultaneous auxiliary slots, local comparisons
+and precision hypotheses. Choose one reference toric flag at each
+initial dyadic place. The old places split completely in the
+subsequent relative extensions. On the resulting final field $F$,
+one may specify either of the two toric flags independently at
+every place above two, after the choice of the arithmetic comparison
+and of the scalar-two source. For every such specification the
+selected relative equations have an analytic graph on one common
+connected neighbourhood of the two Gauss paths. It contains the
+original and donor matrices, with the prescribed physical crossed
+first derivative at the original point and the prescribed comparison
+frames and trivial auxiliary inertia at both endpoints. At the
+donor all parameters of the indicated smooth old germs occur, with
+$2q$ additional relative parameters and the interpolation parameter.
+\end{proposition}
+
+The two toric flags yield framed local parametrizations with the
+same prescribed first variation. Solving the global equations for
+a reference flag gives a minor whose inverse remains bounded on
+the chosen domain. The higher-order difference for the other flag
+is then small enough for the same implicit argument, with the
+arithmetic field and the primes already fixed.
+
+\begin{proof}
+Write $j=+,-$ for the two local charts, with origins
+$(\rho_{0,v},L_{v,j})$. Denote their framed evaluation maps by
+$R_{v,j}(z;\sigma)$, for $\sigma\in G_{F_{0,v}}$ and $z$ a tuple
+of $10+4[F_{0,v}:\mathbf Q_2]$ coordinates. On a fixed smaller
+closed polydisc these matrices and their inverses are bounded
+uniformly in $\sigma$. Indeed the universal action in the proof
+of Proposition~\ref{prop:asmp-smooth-toric-flags} is continuous
+into the Banach algebra of the chart; its image of the compact local
+Galois group is compact. Shrinking the starting polydisc gives a
+bound for the Taylor coefficients in normalized coordinates and a
+strict enlargement for every subsequent smaller substitution.
+The universal flag and its two unramified Frobenius readings are
+analytic on these same discs.
+
+Let $v_{v,j}$ be the marked tangent supplied by
+Proposition~\ref{prop:asmp-identical-toric-cross}. Choose the
+representatives and comparison frames there so that the two
+right-translated derivatives have the same actual projection to the
+off-diagonal Lie space $X$. This equality holds at each $\sigma$.
+It is stronger than equality modulo coboundaries; the allowed
+local change of frame contributes the coboundary
+$Y-\operatorname{Ad}(\rho_{0,v}(\sigma))Y$. The two diagonal
+projections can differ. Scale the initial tangent data once as in
+Corollary~\ref{cor:asmp-toric-shared-ground}. Let $M$ be the
+coarse quadratic precision. Write $\lambda=2^T$, $r=s(s+\lambda)$,
+and take $T$ and subsequently $N-T$ sufficiently large as specified
+below. By the lemma the two donor coordinates $b_{v,j}$ can
+simultaneously satisfy $\|b_{v,j}\|\le 2^{-T}$. In each chart use
+\begin{equation}\label{eq:asmp-late-toric-old-parameters}
+ z_{v,j}(s,w_v)=s^2 b_{v,j}+\lambda s(1-s)v_{v,j}
+                                      +2^\ell s^2 w_v,\qquad \ell\ge T.
+\end{equation}
+Here $w_v$ ranges over the full coordinate polydisc of that chart;
+the two charts have the same number of coordinates. At $s=0$ this
+has value zero and derivative $\lambda v_{v,j}$ for every $w_v$.
+At $s=1$ it is $b_{v,j}+2^\ell w_v$, a change of formal parameters
+in characteristic zero. Both endpoint frames are actual, including
+the comparison frame at the donor. A frame which is not near the
+identity at the donor is carried by the common based frame path in
+Theorem~\ref{thm:asmp-global-quadratic-jet}; it is never placed in a
+near-identity coordinate chart by subtracting its donor value.
+
+Use $w=0$ and the reference flags to make the genuine finite
+polynomial comparison of that theorem. It prescribes the fine
+first jet and the coarse quadratic jet, including the local frame
+primitives of the latter. For any of the other flags the
+coefficients of degrees one and two of its old substitution, apart
+from its common constant matrix, have norm at most $2^{-T+d}$
+in the physical lattice, for one fixed lattice and chart loss $d$.
+This follows by expanding $R_{v,j}$ in
+\eqref{eq:asmp-late-toric-old-parameters}, whose nonconstant
+coefficients have that bound before the fixed change of basis.
+Thus when $T-d\ge M$ all old substitutions have the same reduction
+through $(2^M,s^3)$, with the same quadratic comparison primitive.
+This means equality in $(\mathcal O_E/2^M)[s]/s^3$; it includes
+the prescribed frame when the common frame is applied on both
+sides. In the lattice of elementary divisors $1,2$, the coarse
+lower-block path and its correction still use
+$C_0+s^3(C_1-C_0)$ and $s^3 Z$, respectively, as in the cited
+theorem. The fine diagonal first jet of that genuine polynomial is
+the one chosen for the reference flags.
+
+The arithmetic field $F$, its $q$ slots, the representations of
+the finite words, the comparison frames and the two determinant
+tables are henceforth those of the reference construction. An old
+copy on $F$ is identified with its fixed original completion.
+If its based decomposition group is transported by conjugation, use
+the same transport on both marked charts. At $s=0$ that transport
+preserves or permutes the two original planes. The difference of
+the old matrices has zero constant term; differentiation of its
+conjugation therefore introduces only the constant change of
+basis in its first jet. The conjugation preserves equality of the
+crossed projections. All constant transports belong to the compact
+original matrix image and hence preserve the comparison bounds
+after one fixed lattice adjustment. If a nonconstant change of
+frame occurs, its common matrices and inverses are bounded on the
+reference domain by the based word construction.
+
+Here are the estimates for changing the old equations. Temporarily
+use the domain
+\[
+     |s|\le1,\qquad |s+\lambda|\ge 2^{-e}|\lambda|,
+       \qquad 0<e\le1 .
+\]
+Both $\theta=\lambda/(s+\lambda)$ and $\eta=s/(s+\lambda)$ have
+norm at most $2^e$. A reference comparison of based matrices may
+be written, before projection to its individual rows, as
+\[
+   \big(C_v(Y)\rho_Y(\sigma)C_v(Y)^{-1}
+                          -R_{v,\mathrm{ref}}(s,0;\sigma)\big)
+                          R_{v,\mathrm{ref}}(s,0;\sigma)^{-1}.
+\]
+Here $Y$ denotes all relative variables, including any free frame
+variables, and $R_{v,j}(s,w_v;\sigma)$ now denotes evaluation at
+\eqref{eq:asmp-late-toric-old-parameters}. Keep the rightmost
+factor fixed and insert $R_{v,j}(s,w_v;\sigma)$ in the difference.
+Right multiplication by the reference inverse is an isomorphism on
+the matrix equations. In particular the modified rows still impose
+literal equality with the new marked old matrix when all comparison
+rows are imposed. The change before scaling is the additive matrix
+\[
+      V_{v,j}=
+         (R_{v,\mathrm{ref}}(s,0;\sigma)-R_{v,j}(s,w_v;\sigma))
+                                      R_{v,\mathrm{ref}}(s,0;\sigma)^{-1}.
+\]
+Its norm on the entire unit $s$-disc is at most $2^{-T+d'}$ for a
+fixed $d'$ by the coefficient bounds just proved; adjust $d'$
+for a common based change of frame if used. It has zero constant
+coefficient, and the coefficient of $s$ in its $X$-projection
+vanishes exactly because the right-translated first jets agree
+there. Thus $\operatorname{pr}_X V_{v,j}=s^2D_{v,j}(s,w_v)$
+with $\|D_{v,j}\|\le2^{-T+d'}$: division by $s^2$ simply
+shifts the coefficients in the Gauss norm. In the scaled equations
+the change is
+\[
+   W_{v,j}=\big(\operatorname{pr}_D V_{v,j},
+                            \eta D_{v,j}\big),\qquad
+       \|W_{v,j}\|\le2^{-T+d'+e},
+\]
+where $D$ in $\operatorname{pr}_D$ denotes the diagonal matrix
+space. The formula applies to every $w_v$ in the indicated disc.
+Both components vanish at $s=0$, since $\eta(0)=0$.
+At $s=1,w_v=0$ the underlying matrices and frames agree, so
+both components vanish there as well. The change is independent
+of $Y$. The same conclusion holds after taking the retained
+rows and their constant integral linear combinations. When a row is
+a stabilized sequence of local words, compactness of the fixed
+local Galois group gives a limit for the word in that group along
+the same stabilization filter. The bounded continuous universal
+actions on both fixed charts evaluate at this limit, so changing
+the marked chart preserves this calculation for the limiting row.
+If a single
+reference old direction is already being varied, the identical
+formula with the reference flag and $w_v$ gives its variation
+from the central equation. At old places without alternatives use
+the original model with its sufficiently small full old parameter
+disc.
+
+The constants are independent of the number of final places and
+rows. For the old maps this follows from the finitely many initial
+charts, complete splitting and the maximum norm on a product.
+For the reference word rows the bound is the integral-word bound
+of Proposition~\ref{prop:asmp-strict-integral-order} with the
+two-scale change of Proposition~\ref{prop:asmp-scaled-analytic-elimination}.
+Concretely, products and inverses are taken in the original
+integral order with fixed small Cayley coordinates. At $s=0$
+the matrices have their prescribed permutation type, throughout
+the relative variable ball. In the opposite block the coefficient
+of $s$ in any product is divisible by $\lambda$ up to one fixed
+lattice loss. Differentiate the product in the integral order:
+all undifferentiated factors at zero are integral, and after
+moving the original permutation matrices to the right, only a
+single differentiated crossed factor can contribute to that
+block. The differentiated generator or relative crossed coordinate
+has the factor $\lambda$, since $r'(0)=\lambda$. The maximum
+norm bounds the sum independently of word length; changing basis
+to read the resulting block costs one fixed constant. The same
+argument applies to inverses by differentiating $gg^{-1}=1$ and
+to the convergent Cayley recursion for the slot matrices by
+passing to its uniform limit. Hence the normalized block of a word
+has the form $\theta B+\eta D(s)$ with bounded coefficients in
+the relative variables. For the reference centre the full genuine
+finite comparison to precision $N$ gives ordinary relator errors
+divisible by $2^{N-d''}$, after the fixed endpoint and matrix
+corrections. Their opposite block vanishes at zero and division by
+$r$ costs at most $T+e$ more digits. A separate error already of
+order $2^M s^2$ in a normalized coarse-jet estimate costs at most
+$e$ digits. The accuracy of the genuine word tests is precisely
+the two-precision hypothesis of
+Theorem~\ref{thm:asmp-global-quadratic-jet} and
+Corollary~\ref{cor:asmp-scaled-relative-rank}. There is no new
+coarse test to perform after a flag has been selected.
+
+Use Proposition~\ref{prop:asmp-scaled-analytic-elimination} on
+the reference rows. Its simultaneous minor on the two paths gives
+a selected square derivative $J$ with a bound $2^H$ for the
+inverse depending on the individual relative Smith bound and the
+fixed lattice normalizations. Explicitly, for $h>0$ solved
+variables and $M_i$ the maximum norm of the normalized
+$i$-rowed minors, the simultaneous selection in that proof
+has $|\det J|=M_h$ on both paths. Integral changes of rows
+and columns bound every cofactor by $M_{h-1}$, with $M_0=1$.
+The individual Smith bound gives $M_{h-1}/M_h\le 2^C$.
+The retained domain allows the larger bound $2^H$ for the
+cofactor ratios. For $h=0$ no inversion is needed. Thus this
+bound does not increase with the number of solved variables.
+The domain retaining
+this bound and its punctures are those of the reference derivative.
+All choices at all final places add the preceding $W$ to the
+selected equations; their derivative with respect to the solved
+variables is the very same $J$ at the central relative variables.
+The nonlinear Taylor bound $2^a$ on a fixed smaller normalized
+variable ball is likewise the one for the reference rows, since
+the change is independent of those variables. Choose a radius
+$\rho>0$ with $2^{H+a}\rho<1/2$ and a tolerance $\delta>0$
+with $2^H\delta<\rho/2$. Use the precisions of the reference
+proposition for this tolerance and take
+$2^{-T+d'+e}<\delta$ and $2^{-N+T+d''+e}<\delta$.
+All these are inequalities on fixed costs: determine the lattice,
+chart, word and Smith bounds first, and require the coarse table
+precision, $T$ and then $N-T$ to meet the respective bounds of
+the reference construction. The original determinant bounds there
+are fixed before the choice of the donor and final field.
+The parameter $\ell$ can be increased, and the free relative
+radii decreased, while retaining the complete characteristic-zero
+donor parameters. No bound on the size of the final list of flags
+occurs in a precision inequality.
+
+After shrinking the free parameter discs as in the reference result,
+iteration of $Y_{\rm sol}\mapsto
+Y_{\rm sol}-J^{-1}(\mathcal F_{\rm ref}+W)$ on the solved ball
+therefore maps it into itself and contracts with ratio $<1$.
+The norm here is the Gauss parameter norm over the completed
+affinoid algebra of the retained $s$-domain. Its unique fixed
+point is analytic and specializes compatibly. The estimates have
+strict margins; the reference domain and its strictly enlarged
+neighbourhood can be chosen inside the original $e=1$ domain.
+The old substitutions extend there by the same convergent series
+and estimates, since they are strictly inside the fixed old chart
+radii. For an enlargement in $s$ beyond the outer unit circle,
+take it sufficiently small that the finitely many strict margins
+persist. Consequently one common domain and one set of solved
+rows work for every tuple of choices. Root splitting or constant
+row and column selections in this argument may extend $E$.
+
+At $s=0$ and $s=1$ with the free parameters central the reference
+residual and $W$ both vanish. Uniqueness gives zero solved
+correction at each endpoint. At zero a physical crossed correction
+has the factor $r$ times a function vanishing at zero, so its
+first derivative vanishes. This preserves the prescribed physical
+crossed cocycle, including the based comparisons. Each substituted
+old map retains its own diagonal derivative. The coarse
+quadratic congruence above is used on the input matrices for the
+finite word tests; the contraction proves the endpoint and
+first-derivative assertions stated in the proposition.
+The effective inertia is read in its actual matrices: the central
+point at each endpoint has inertia identity before and after the
+correction. At one $r(1)=1+\lambda$ is a unit. In the completion at
+this endpoint the reference relative Jacobian is invertible before
+substitution of an old chart, since its derivative with respect to
+the solved variables holds the old entries fixed. The same relative
+elimination commutes with substitution of each entire marked old
+germ by formal uniqueness; the linear change $2^\ell w_v$ is
+invertible over $E$. This proves the asserted count of parameters.
+\end{proof}
+
+\begin{corollary}\label{cor:asmp-toric-reached-flags}
+Suppose the actual scalar-two positive source and its finite-jet
+comparisons satisfy the arithmetic assumptions of
+Corollary~\ref{cor:asmp-strict-image}, with the local unit period
+and terminal hypotheses of
+Propositions~\ref{prop:odd-rm-toric-donor} and
+\ref{prop:odd-rm-toric-crystalline-middle}. At every dyadic place
+take the line reached at one simultaneous point of the dominating
+proper line incidence above the donor. The graph of
+Proposition~\ref{prop:asmp-toric-late-choice} for this tuple
+has an occupied neighbourhood in the characteristic-zero donor
+germ. Its first local reading is the unpowered Frobenius reading
+of its marked unramified line and is one at both split endpoints.
+\end{corollary}
+
+A dominant family of actual period lines reaches at least one
+tuple of the finitely many candidate flags. The local comparison
+was prepared for all of these choices with the same arithmetic
+data. Specializing it to the reached tuple therefore preserves
+the established global equations and the independent old
+parameters.
+
+\begin{proof}
+On the reduced dominating closure of the actual positive locus
+the lines coexist over its donor point by the stated proper
+incidence hypothesis. At each place the line lies in the donor's
+trivial Lagrangian $U_B$, and its middle is crystalline in
+every finite Artin quotient there by the two local propositions.
+For a row $\alpha$ annihilating the line in $U_B$, its middle
+extension has Kummer valuation $\alpha N_B\alpha^{\mathrm t}$.
+Indeed restriction and pushout of the symmetric extension apply
+$\alpha$ to both indices. The vanishing of this valuation is the
+crystalline Kummer condition. It singles out exactly the two
+simple roots in Lemma~\ref{lem:asmp-simultaneous-toric-neighbourhoods}.
+On each finite Artin quotient, the unit Frobenius line in the
+crystalline middle is the unramified subrepresentation constructed
+in Proposition~\ref{prop:odd-rm-toric-tangent}; its inverse image
+supplies the second step of the flag, compatibly in the quotient.
+Here the two central return eigenvalues $1,Q_v$ differ by a
+unit, so the two projectors lift uniquely by factoring the
+monic quadratic across successive square-zero extensions.
+The unit summand remains transverse to the positive filtration:
+the determinant of the two lines is nonzero at the centre.
+Its inverse image under the projection from the perpendicular
+of the first Galois line is isotropic of rank two and a direct
+summand. Conversely any prescribed second step with unramified
+graded character gives this same unit summand. Its period map
+to the other factor vanishes by the invertible difference of
+return eigenvalues, and its map to the unit factor is invertible
+by reduction. This proves uniqueness on nonreduced quotients.
+
+There is also an analytic construction on the source. Work
+in a local frame of the rank-two middle $M$ of the first
+marked line. Choose $\sigma$ in inertia with
+$\varepsilon(\sigma)\ne1$. The matrix
+$\rho_M(\sigma)-1$ has a unit entry at the centre, because
+there its eigenvalues are $0$ and
+$\varepsilon(\sigma)^{-1}-1$. Its determinant vanishes in
+every finite quotient by a power of the maximal ideal by
+the unramified-line construction. It vanishes in the
+analytic local ring by separation. After shrinking, the
+unit entry therefore realizes its kernel as an analytic
+line summand, by solving one row and using the determinant
+for the other. In every such quotient this kernel is the
+unramified line: it contains it and both reduce to the same
+line. Its inverse image gives the required analytic plane.
+Stability and the unramified equations for the graded pieces
+hold in the local ring since they hold in every quotient.
+One can impose these equations on a single neighbourhood
+using the finite generator coordinates of
+Proposition~\ref{prop:asmp-smooth-toric-flags}; the crystalline
+ideal there pulls back to zero by the same separation argument.
+Thus the completed arithmetic arrow factors through the actual
+marked germ of Proposition~\ref{prop:asmp-smooth-toric-flags}
+for this choice. The first Frobenius reading belongs to the line
+itself and on the split endpoints that line has trivial action.
+
+Let $s_0$ count the old places, including all real places, and let
+$d=[F:\mathbf Q]$. On the scalar-two fibre the sum of the dimensions
+of the marked old germs is $10s_0$. In fact at $v\mid2$ there
+are $10+4[F_v:\mathbf Q_2]$ parameters, at each old finite odd
+place there are ten on the prescribed smooth unrestricted pure
+germ, and at a real place the fixed-multiplier conjugation orbit
+has dimension six. The latter has stabilizer $\mathrm{GL}_2$ of
+dimension four inside $\mathrm{Sp}_4$: the two distinct real
+conjugation eigenspaces are complementary Lagrangians and the
+action on either determines the contragredient action on the other.
+The excess $4d$ at the dyadic places cancels the deficit $4d$ at
+the real places. At the donor the selected completion is therefore
+a formal power series ring of dimension $b=10s_0+2q+1$,
+including the free interpolation coordinate. The old substitutions
+are formal changes of parameters there, so this statement concerns
+the full marked germs reached by the source.
+The finite-map and dimension argument of
+Corollary~\ref{cor:asmp-strict-image} applies directly with this
+regular domain as the marked ambient: the genuine scalar source
+has the sixteen full-matrix tests and the transported projective
+coordinates appearing in that result. For the effective parameters
+use its matrix alternative. In each ordered slot
+Proposition~\ref{prop:odd-rm-marked-taylor} identifies the actual
+inertia with the graph polynomial
+\[
+ T=aI+b'\Phi+z_1U+z_2\Phi U,\qquad
+ U=\Phi+\nu(\Phi)\Phi^{-1}.
+\]
+The four spin roots at the donor are distinct. Hence the four-row
+minor from Corollary~\ref{cor:asmp-strict-image} recovers both
+$z_1,z_2$ on the closed fibre, including its infinitesimal
+directions, even though $T=I$ at the donor. The ordering cover
+is finite \'etale here, so adjoining those ordered roots does
+not increase the dimension of the fibre.
+They give a finite completed map into the framed marked source
+on the indicated component of dimension at least $b$. A nonzero
+ideal in the $b$-dimensional power series domain has quotient
+of dimension at most $b-1$, whereas finite integral extensions
+preserve dimension after quotient by the kernel. The map has
+zero kernel. The arrow is analytic before completion: it uses the
+actual bounded matrix entries, the same unit projective coordinate
+charts for the reached lines, and the analytic solved variables near
+the donor. Apply the finite analytic mapping argument in the proof
+of Theorem~\ref{thm:actual-donor-occupation}. Its hypothesis on the
+closed fibre holds because that fibre has Artinian completion. In
+local source coordinates $y_i$, fixed powers $y_i^m$ belong to the
+analytic ideal of the target parameters and the source equations;
+this follows from faithful flatness of completion. On a small source
+disc their coefficients are bounded. Shrink the target radius until
+each resulting expression for the normalized $y_i^m$ has norm
+strictly less than one. Successive substitution of these expressions
+writes every function as a convergent combination of the finitely
+many monomials with individual exponents $<m$, over the target
+disc. The resulting finite algebra has zero annihilator by the
+completed injection and the identity theorem on the target disc,
+so its support is the entire disc. This gives a comparison polydisc.
+Any further analytic relation holding on that neighbourhood
+vanishes along the connected graph on which it is defined:
+the smooth connected parameter domain is integral and an analytic
+function on it injects into its local ring. The field $F$, the
+comparison words and the auxiliary slots used throughout are those
+of the single reference construction.
+\end{proof}

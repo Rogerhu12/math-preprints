@@ -1,0 +1,574 @@
+\section{Classical capture and labelled Sen operators on the original ordinary primary}
+\label{oc:section}
+
+Let \(F/\Q\) be totally real Galois of degree \(d\), let
+\(\Sigma=\Gal(F/\Q)\), and fix lifts \(\widetilde\sigma\in G_\Q\).
+Use the full group and original geometric tower of
+Section~\ref{ao:section}. Fix an embedding
+\(\iota:\overline{\Q}\hookrightarrow\overline{\Q}_2\), and take
+the finite coefficient field \(E\) sufficiently large. Write
+\(V=V^{3d}_{\mathfrak m}\). Throughout this section assume Definition~\ref{ao:concentration}
+and assume that compactly supported to ordinary localized
+cohomology is an isomorphism with \(k\)-coefficients in all
+degrees at all sufficiently small levels. These are finite-level
+hypotheses on the original tower. They imply that the boundary
+cohomology is zero by the long exact boundary sequence. A
+coefficient lattice on a sufficiently deep pro-\(2\) level has
+a filtration modulo \(\varpi\) by trivial representations:
+the image is a finite \(2\)-group and all its simple modules in
+characteristic two are trivial. Thus the boundary vanishes
+there also for that coefficient, then modulo \(\varpi^m\) by
+induction, and then in characteristic zero by finite-level
+comparison. All the coefficient classes in the tower used below
+are consequently interior.
+
+Use the actual finite adelic center character
+\[
+ \Omega(a)=N_{F\otimes\Q_2/\Q_2}(a_2)^2
+                            \prod_{w<\infty}|a_w|_w^2 .
+\]
+It is unit-valued, and the product formula makes it trivial on
+\(F^\times\). Suppose the residual standard spin representation
+\(\bar r\) is absolutely irreducible, its image contains the
+four-dimensional deleted permutation representation of \(A_5\)
+in characteristic two, and the joint image of
+\((\bar r^{\,\sigma})_{\sigma\in\Sigma}\) contains the product of
+the \(d\) independent copies of this \(A_5\). The copy of \(A_5\)
+in an individual residual image is assumed normal, as for
+\(A_5\) or \(S_5\) in the deleted permutation representation.
+Here \(r^\sigma(g)=r(\widetilde\sigma g\widetilde\sigma^{-1})\).
+All residual good spherical polynomials and full center values
+are fixed at the given ideal.
+
+\begin{lemma}\label{oc:center}
+Let \(x\) be an actual point of Theorem~\ref{ao:occurrence} with
+the full center character \(\Omega\). Its whole finite primary
+at the exact compact torus character is unchanged on replacing
+\(V\) by its closed \(\Omega\)-isotypic subspace \(V_\Omega\).
+On a sufficiently small compact open \(H\) of
+\(\prod_{v\mid2}\Sp_4(F_v)\), the restriction of \(V_\Omega\)
+is a continuous direct summand of \(C(H,E)^r\) for some
+finite \(r\).
+\end{lemma}
+
+The central character can be imposed on a product of an effective
+compact subgroup with the scalar group. Descent to the finite
+quotient restores the full action and exhibits the required
+direct summand.
+
+\begin{proof}
+Take a torsion-free effective compact open of the form \(H\times Z\).
+Indeed the Lie algebra is the direct sum of its derived algebra
+and its effective center. Exponentiating small commuting integral
+lattices gives the asserted local product, also at \(2\).
+Definition~\ref{ao:concentration} and the coefficient sequences
+identify the localized mod-\(\varpi\) completed space \(V_1\)
+with the reduction of its torsion-free, complete integral lattice.
+Cartan--Leray at \(U=H\times Z\) gives
+\(V_1^U=H^{3d}(X_U,k)_{\mathfrak m}\), finite dimensional, and
+\(H^1(U,V_1)=H^{3d+1}(X_U,k)_{\mathfrak m}=0\). The compact dual
+\(P_1\) is finite over \(k[[U]]\) by compact Nakayama, and
+\(\operatorname{Tor}^{k[[U]]}_1(k,P_1)=0\).
+A minimal surjection \(k[[U]]^r\to P_1\) has zero kernel: tensor
+the kernel sequence with \(k\), use the Tor vanishing, then
+apply compact Nakayama. The integral compact dual \(P\) is
+\(\varpi\)-torsion-free and \(P/\varpi=P_1\) (use the divisible
+discrete dual of the Banach lattice or continuous
+\(\mathcal O\)-linear compact duality). Lift the free basis.
+Nakayama gives surjectivity over \(\mathcal O[[U]]\); mod
+\(\varpi\) the kernel vanishes because \(P\) has no
+\(\varpi\)-torsion. Thus \(V|_U=C(U,E)^r\).
+
+Choose \(Z\) in the range where the given exact compact character
+is \(\Omega|_Z\). Taking this exact character on \(Z\) replaces
+\(C(H\times Z,E)^r\) by \(C(H,E)^r\), by evaluation on the
+identity of \(Z\). This is a closed subrepresentation \(V'\)
+of the full group. Analytic vectors in it are exactly the same
+kernel on analytic vectors in \(V\), as follows by expanding
+the analytic orbit map in a closed subspace. The Jacquet functor
+is left exact and commutes with this simultaneous kernel (take a
+finite set of topological generators of \(Z\)). The adelic center
+on \(V'\), divided by \(\Omega\), acts through
+\(\A_{F,f}^{\times}/(F^\times K_Z^2 Z)\), where
+\(K_Z^2\) is the subgroup of the away-from-\(2\) center lying in
+the tame level and \(Z\) here denotes its central compact lifts
+at \(2\). This is a
+finite ray class group: the chosen compact subgroup contains a
+principal congruence subgroup at every place and is maximal at
+almost every place. Its characteristic-zero character idempotent
+is continuous and projects \(V'\) onto \(V_\Omega\).
+On the specified whole primary each of its finite group elements
+acts with its assigned eigenvalue and is semisimple. This
+projector therefore fixes the whole primary. It commutes with
+\(H\) and gives the asserted direct summand.
+\end{proof}
+
+Call a regular algebraic type of scalar exponent \(2\)
+\emph{separated} if the four spin weights at each label are distinct
+and do not form an arithmetic progression, and all sums of one
+spin weight at each label are distinct. Only types with derived
+simple coroot gaps at least two will be used.
+\begin{lemma}\label{oc:density}
+The span of locally algebraic vectors of these separated types is
+dense in \(V_\Omega\) in the Banach topology. Moreover a vector
+analytic on a sufficiently small compact open can be approximated
+by such vectors in the Banach norm of analytic functions on a
+single fixed refinement of those compact cosets.
+\end{lemma}
+
+Work first in the regular representation of the compact group.
+Algebraic matrix coefficients give approximation in the
+designated congruence classes, and a continuous projection
+transfers density to the summand.
+
+\begin{proof}
+Work first on \(C(H,E)^r\). Use an algebraic coordinate system
+on the split-over-\(E\) adjoint derived group that is \'etale at
+the identity. On a small rational compact ball it gives analytic
+coordinates by the inverse function theorem, with \(10d\)
+independent \(\Q_2\)-variables before scalar extension.
+For instance take independent matrix entries of faithful adjoint
+representations near the identity and \(E\)-linear coordinate
+combinations. Their coordinate polynomials are matrix coefficients
+of finite sums of algebraic representations trivial on the derived
+center (tensor products and direct sums suffice).
+On each of finitely many translates, a convergent analytic
+function is approximated in the Gauss norm on a fixed smaller
+ball by these polynomials in translated coordinates.
+
+For embeddings numbered \(j=1,\dots,d\) choose the dominant
+adjoint weight \(\lambda_j=(8M^j,2M^j)\) in the standard
+\(C_2\) orthogonal coordinates, where \(M>20d+20\).
+It lies in the root lattice. A matrix coefficient \(f\) of
+\(L(\lambda)\) from a highest vector and the coordinate
+functional equal to one on that vector and zero on every other
+weight space, normalized by \(f(1)=1\) satisfies that \(f^N\) is
+a coefficient of \(L(N\lambda)\), by the Cartan component of
+the tensor power. On a single fixed smaller ball
+\(\|f-1\|<1\); consequently \(f^{2^n}\to1\) in its Gauss norm.
+For a coordinate polynomial \(P\), the functions \(Pf^{2^n}\)
+therefore approximate \(P\) on that ball. If \(P\) is a matrix
+coefficient of \(U_0\), every constituent of
+\(L(2^n\lambda)\otimes U_0\) has highest weight
+\(2^n\lambda+\xi\) for a weight \(\xi\) of \(U_0\), when \(n\)
+is large. Indeed multiply the alternating Weyl numerator for
+\(2^n\lambda\) by the Weyl-invariant character of \(U_0\).
+The resulting sum of alternating numerators is indexed by
+\(\xi\) with its weight multiplicity, and all the shifted weights
+are dominant for these \(n\).
+
+After extension by the scalar character (a norm of the similitude)
+these types have central exponent \(2\). The leading terms of
+their four centered spin weights at label \(j\), divided by
+\(2^n\), are \(\{5M^j,3M^j,-3M^j,-5M^j\}\).
+They are not an arithmetic progression. The sums over labels
+are distinct: after subtraction a leading digit is nonzero with
+absolute value at most ten, and cannot be canceled by the smaller
+powers of \(M\). The bounded perturbations from \(\xi\) and the
+fixed shifts are harmless for large \(n\). Thus every constituent
+has the required gaps and separation. On disjoint compact cosets
+one may use separate approximants. Under translation by a common
+smaller open subgroup their finite sum lies in the sum of the same
+locally algebraic types. Locally constant functions give also
+Banach density for all continuous functions. The finite center
+projector of Lemma~\ref{oc:center} is a finite sum of bounded maps
+commuting with \(H\), hence bounded on each orbit-map analytic
+stage. Applying it preserves both density assertions.
+\end{proof}
+
+\begin{proposition}\label{oc:calibration}
+On the finite-dimensional spaces of separated locally algebraic
+coefficients in \(V_\Omega\) at any fixed level, the good spherical
+action is semisimple. For every resulting eigencharacter \(z\)
+there is a symplectic standard spin representation \(\rho_z\)
+with multiplier \(\varepsilon^{-1}\). On its entire original
+geometric coefficient eigenspace the restriction to \(G_F\)
+is a direct sum of copies of
+\[
+ W_z=\bigotimes_{\sigma\in\Sigma}r_z^\sigma,\qquad
+ r_z=\rho_z^\vee\varepsilon^{-3}
+        \simeq \rho_z\varepsilon^{-2},\qquad
+ \det r_z=\varepsilon^{-10}.
+\]
+\end{proposition}
+
+The smooth coefficient representation determines the finite part
+at a classical point. Comparing its relative Lie algebra
+cohomology with the geometric realization fixes the normalization
+and counts the archimedean multiplicity.
+
+\begin{proof}
+An algebraic type \(W^\vee\) displayed above determines its
+smooth multiplicity space by Lemma~\ref{ao:edge}. Under the stated
+interior hypothesis all these are interior classes. The coefficient
+\(W_{\rm ad}=W\otimes N_{F/\Q}\nu\) is trivial on the full center
+and descends to \(\Res_{F/\Q}\operatorname{PGSp}_4\).
+The map from the full group to the adjoint group is onto over the
+rationals and at each completion, by Hilbert 90 for the
+restriction-of-scalars central torus. It is also onto on maximal
+compact integral points at almost all places by the same assertion
+over a discrete valuation ring (its invertible modules are free).
+The domains are identical. The fibers on the adelic double
+quotients are finite central ray-class orbits after taking the
+image level. One can shrink the adjoint level for neatness and
+descend by characteristic-zero finite trace. To see exactly which
+central summand descends, with an adelic label \(g_f\) multiply a
+pulled-back adjoint coefficient cochain by
+\(\operatorname{sgn}_x\,|\nu(g_f)|_f\), where
+\(\operatorname{sgn}_x\) is the product of the upper/lower signs
+of the \(d\) real domains. Under \(q\in G(\Q)\) this factor
+changes by \(N_{F/\Q}(\nu(q))^{-1}\), the change from
+\(W_{\rm ad}\) to \(W\). Right translation gives the character
+\(|\nu|_f\), which on a scalar is precisely
+\(|\,\cdot\,|_f^2\). The algebraic dual on evaluation supplies
+the \(2\)-adic norm squared. Conversely remove this everywhere
+nonzero factor on the specified center summand: the cochain is
+constant on each central orbit with coefficients descending to
+\(W_{\rm ad}\), hence descends at the adjoint level (or by averaging
+over the finite central quotient). This identifies the whole smooth
+summand with central character \(|\,\cdot\,|^2\).
+
+For the adjoint semisimple group there are no nontrivial rational
+characters, it has positive rational rank, and the coefficient at
+each embedding has regular highest weight. On every torsion-free
+arithmetic component, interior equals cuspidal cohomology by
+\cite[Proposition~2.2 and Corollary~2.3]{ocSchwermer}; see also
+\cite[Remark~8.21]{ocLS}. Apply the assertion with the parabolic
+equal to the whole adjoint group. The real groups have equal
+rank, and the regular-coefficient argument in the proof of that
+proposition leaves a Borel as the cohomological
+\(\theta\)-stable parabolic, hence gives discrete series.
+Thus the whole interior coefficient cohomology is an algebraic
+direct sum of cuspidal spaces with all multiplicities. Evaluation
+and the central twist return this to the original full group.
+Good spherical operators are scalar on each summand. For derived
+highest weight \((a_\tau,b_\tau)\) with \(a_\tau>b_\tau>0\) of
+the same parity, the real weights are
+\((a_\tau+3,b_\tau+3)\), satisfying the hypotheses of
+\cite[Theorem~2.7.1]{BCGP21} at every real place. This theorem
+applies to coefficient prime \(2\) and supplies the displayed
+spin representation, its weights, and its off-\(2\) polynomials.
+If identical good characters recur, their semisimple spin systems
+agree by Chebotarev and Brauer--Nesbitt. Absolute residual
+irreducibility implies characteristic-zero absolute irreducibility.
+
+For clarity in applying Lemma~\ref{ct:monodromy} at coefficient
+prime \(2\), the deleted permutation module is the sum-zero
+subspace of \(k^5\). The Klein four group fixing the fifth point
+has a single invariant line there, spanned by \((1,1,1,1,0)\).
+Every nonzero submodule for this \(2\)-group contains a nonzero
+invariant, since its augmentation ideal is nilpotent. Conjugating
+the line by \(A_5\) gives the vectors omitting each of the five
+coordinates. Their differences span the sum-zero module. This
+argument works over \(\bar k\). For the permutation of the at
+most four irreducible isotypic summands of a connected monodromy
+group, the quotient lies in the solvable \(S_4\). The image of
+the kernel modulo \(2\) still contains \(A_5\), since \(A_5\)
+is perfect and normal in the original residual image. Thus the
+same residual-irreducibility and Sen arguments as in the proof
+of Lemma~\ref{ct:monodromy} apply. Distinct weights exclude
+multiplicity, nonprogression excludes the third symmetric power,
+and uniqueness of sums excludes identifications between labels.
+Consequently the tensor is irreducible and minuscule for its
+analytic image Lie algebra. The good geometric Frobenius
+normalization is that of Corollary~\ref{ct:other-monodromy}.
+That corollary applies at \(\ell=2\) to the full original
+coefficient eigenspace in each sufficiently small level, including
+all of its geometric multiplicity.
+\end{proof}
+
+\begin{theorem}\label{oc:matrix}
+Suppose \(V_\Omega\ne0\), as follows if the indicated primary
+\(J_x\) is nonzero. Let \(T\) be the compact closure of the integral good spherical
+image acting on the original lattice of \(V_\Omega\), with its
+effective compact-dual topology. There is a continuous
+\(r_T:G_F\to\GL_4(T)\) specializing to \(r_z\) at all separated
+classical systems, up to isomorphism, and an action
+\[
+ \End_T\left(\bigotimes_{\sigma\in\Sigma}(T^4)^\sigma\right)
+                  \longrightarrow \End_E(V_\Omega)
+\]
+sending \(\bigotimes_\sigma r_T^\sigma(g)\) to the actual geometric
+\(g\)-action for every \(g\in G_F\). For every actual nonzero
+finite whole primary \(J_x\) in Lemma~\ref{oc:center}, let \(A_x\)
+be the faithful joint Artin image of the good Hecke algebra and
+the discrete torus at its exact full compact character. Then
+\(T\to A_x\), and, writing \(R_x=A_x^4\) with the specialization
+of \(r_T\), there is an equality of \(A_x[G_F]\)-modules up to
+the matrix-unit identification
+\begin{equation}\label{oc:morita}
+ J_x\simeq\left(\bigotimes_{\sigma\in\Sigma}R_x^\sigma\right)
+                \otimes_{A_x} L_x ,
+ \qquad L_x\ne0 .
+\end{equation}
+Here \(G_F\) acts on the tensor of the rank-four factors and acts
+trivially on the external multiplicity coordinate.
+\end{theorem}
+
+Use the dual lattice to construct the operator algebra and
+recover group elements from a basis of trace pairings. Matrix
+units then separate the representation from its multiplicity
+module while retaining the topology of the Hecke image.
+
+\begin{proof}
+The compact dual \(P_\Omega\) of a stable Banach lattice is a
+finite compact module over \(\Lambda=\mathcal O[[H]]\), being
+a lattice commensurable with a summand as in
+Lemma~\ref{oc:center}. Its endomorphism algebra is compact for
+the topology of evaluation on module generators: the images
+satisfy closed relations in a finite power of \(P_\Omega\).
+One can choose cofinal open fully invariant submodules using
+powers of the augmentation and uniformizer ideal of \(\Lambda\).
+Thus \(T\) is a profinite commutative \(\mathcal O\)-algebra.
+Let \(\mathcal Z\) range over all the separated classical systems
+above and take stable lattices and coefficient fields
+\(\mathcal O_z\) identifying their residual representations with
+\(\bar r\) after scalar extension. Each classical eigenvalue
+coordinate defines a continuous map \(T\to\mathcal O_z\): pair
+one classical eigenvector with a compact-dual vector not killing
+it and use the specified topology. Lemma~\ref{oc:density} and
+Proposition~\ref{oc:calibration} imply that the map
+\(T\to\prod_z\mathcal O_z\) is injective. By compactness it is
+a closed embedding. Every element has a common diagonal residual
+value in \(k\), since this holds on the dense good Hecke
+algebra. A nonzero common value makes an element \(t\) invertible:
+\(t^{(|k|-1)2^n-1}\) converges coordinatewise to its inverse,
+which belongs to \(T\) by closedness. An element with zero
+residual value cannot be a unit. Thus \(T\) is local. Each
+finite continuous quotient is a local Artin ring, so simple
+roots can be lifted uniquely through these quotients and their
+inverse limit.
+
+The characteristic coefficients of \((r_z(g))_z\) belong to
+\(T\) for every \(g\). At good Frobenius elements they are the
+Betti-normalized spherical operators, including the prescribed
+scalar factors away from \(2\). In general this follows by
+continuity in all finite sets of coordinates, closedness, and
+density of Frobenius conjugacy classes. Choose \(h_1,\ldots,h_{16}\)
+whose residual matrices form a basis of \(\operatorname{Mat}_4(k)\);
+absolute irreducibility and the density theorem for matrix algebras
+give such a choice. Form \(b_i=(r_z(h_i))_z\) inside the product
+matrix algebra. The trace Gram matrix of the \(b_i\) lies over
+\(T\) and is invertible: the pairing \(\tr(XY)\) on the full matrix
+algebra is perfect in characteristic two. The sixteen traces
+\((\tr r_z(gh_i))_z\) give, by its inverse, the \(T\)-coordinates
+of \(b(g)=(r_z(g))_z\) in the \(b_i\). Indeed this holds in each
+coordinate, where the \(b_i\) are a basis by their reduction.
+The free \(T\)-module \(S=\sum T b_i\) is therefore an algebra
+whose reduction is \(\operatorname{Mat}_4(k)\); this uses
+\(b_i b_j=b(h_i h_j)\). The resulting map \(G_F\to S\) is
+continuous by the same trace formula. Enlarge \(k\) initially
+to contain the fifth roots of unity. A five-cycle has four
+distinct residual eigenvalues on the standard module. Lift the
+simple roots of its characteristic polynomial in \(T\), and use
+the Lagrange projectors in \(S\). One projector \(e\) is
+residually of rank one. Right multiplication by \(e\) splits
+\(Se\) as a finite projective, hence free rank-four module over
+the local ring \(T\). Left multiplication \(S\to\End_T(Se)\)
+reduces to the standard isomorphism and is an isomorphism by
+the determinant criterion on two free rank-sixteen modules.
+This is \(r_T\). Its determinant is \(\varepsilon^{-10}\) by
+the closed embedding into all the classical coordinates.
+
+Put \(N=4^d\). The residual external tensor is absolutely
+irreducible on the product of independent \(A_5\)'s, since the
+linear spans of the individual images are full matrix algebras.
+Choose \(g_1,\ldots,g_{N^2}\in G_F\) whose tensor matrices
+span the residual full algebra. Their lifts \(W_T(g_i)\) form
+a \(T\)-basis of \(\operatorname{Mat}_N(T)\). Send
+\(\sum_i t_iW_T(g_i)\) to the bounded operator
+\(\sum_i t_i g_i\) on \(V_\Omega\). On every separated classical
+space Proposition~\ref{oc:calibration} identifies this map with
+the standard matrix action on its tensor factor. The equations
+expressing products, identity, and \(W_T(g)\mapsto g\) thus
+hold on a Banach-dense set. Boundedness gives them on \(V_\Omega\).
+Each matrix operator commutes with the local group and the
+commutative Hecke operators. It therefore acts on the locally
+analytic vectors, on their Jacquet module, and on \(J_x\).
+
+For the last coefficient assertion, canonical finite-slope
+evaluation on a finite torus submodule is injective. Its kernel
+is stable under the positive monoid, hence under its inverses
+by finite dimensionality. The finite-slope adjunction
+\cite[Proposition~3.2.4(ii)]{aoEmertonJacquet} then identifies
+the inclusion of this kernel with zero. Thus \(J_x\) embeds by
+evaluation in the underlying Banach representation. Compact
+Hecke limits agree on this finite subspace with limits of the
+original Hecke actions: pair a basis with finitely many
+compact-dual vectors giving an invertible matrix. The
+restriction of \(T\) lies in the closed finite-dimensional
+image defining \(A_x\), and is continuous. Adding the commuting
+\(A_x\)-action yields \(\operatorname{Mat}_N(A_x)\) on \(J_x\).
+The matrix units give \eqref{oc:morita} with
+\(L_x=e_{11}J_x\), without any flatness of \(L_x\). The Galois
+formula follows from the identity for \(W_T(g)\); it makes
+no claim about a global Galois action on an auxiliary
+unaugmented deformation space.
+\end{proof}
+
+\subsection{Calibration of the individual partial Sen operators}
+
+Put \(C=\mathbf C_2\). In any semilinear comparison involving
+\(C\otimes_E-\), restrict the local decomposition group to the
+open subgroup fixing the chosen copy of \(E\). At a finite
+coefficient extension use the subgroup fixing that extension
+as well. This restriction does not change the Sen operator. Index
+a conjugate factor by its Hodge label at \(\iota\), so that the
+factor \(r^\sigma\) has label \(\tau=\iota\circ\sigma^{-1}|_F\).
+Denote by \(\mu_\tau\) the \(\tau\) part of the parallel Hodge
+cocharacter, in the Cartan of the Siegel Levi at the base flag.
+The horizontal infinitesimal Levi action on locally analytic
+completed cohomology defines
+\(\Theta_\tau=-H(\mu_\tau)\).
+
+\begin{proposition}\label{oc:partial-sen}
+In the situation of Theorem~\ref{oc:matrix}, the operators
+\(\Theta_\tau\) preserve \(C\otimes_E J_x\). Under
+\eqref{oc:morita}, each is the arithmetic Sen operator of the
+rank-four factor with label \(\tau\), tensored with the identity
+on every other factor and on \(L_x\). The equality holds on all
+the generalized multiplicities of the finite Artin algebra.
+\end{proposition}
+
+On the classical summands the individual Sen operators can be
+calculated with the full multiplicity. Extending the identities
+before passage to a finite local quotient preserves the
+derivatives in its nilpotent directions.
+
+\begin{proof}
+The operators in this assertion are taken on the actual full
+tower. Indeed \cite[(3.1.1)--(3.1.3), (4.1.3), \S4.4 and
+(6.1.2)]{aoLanPan} construct the horizontal Levi center on
+\((C\widehat\otimes_E V)^{\rm la}\) from the equivariant
+bundle on the flag variety. Pullbacks and traces along tame
+correspondences commute with it by equivariance and restriction
+to a common refinement. It commutes with the local group and
+the full center. The negative horizontal action of the sum of
+the Hodge cocharacters is precisely the arithmetic Sen operator
+\cite[Theorems~6.2.6 and 7.2.1, Corollary~7.4.1]{senRCL}.
+These constructions are morphisms on the locally analytic
+cohomology with its complete locally convex topology. More
+explicitly their restrictions to Banach analytic stages,
+composed with the map to the ambient Banach representation,
+are continuous: the comparison is functorial in solid spaces
+and a condensed linear map between the underlying Banach spaces
+is continuous, as these spaces are metrizable. Thus identities
+involving a fixed number of the horizontal maps can be tested
+on sequences converging in a fixed analytic stage whenever
+the other maps preserve stages. The matrix operators of
+Theorem~\ref{oc:matrix} are bounded on the Banach representation
+and commute with the compact-group action, so they are bounded
+on the analytic orbit-map stages as well.
+
+At a classical separated weight \(W^\vee_\tau=(a,b;2)\) in
+standard dominant coordinates put \((A,B)=(a+2,b+1)\).
+The ordinary infinitesimal character is its Weyl orbit centered
+at \(\rho\). For the Siegel parabolic with positive holomorphic
+tangent weights, \(\mu_\tau(t)=\operatorname{diag}(t,t,1,1)\);
+the three roots of its unipotent radical have half-sum
+\(\rho_N=(3/2,3/2)\) in the derived coordinates. The map of
+Harish--Chandra centers in \cite[(4.4.3), Theorem~4.4.4 and Lemma~4.4.5]{aoLanPan}
+sends the invariant polynomial \(f(x)\) to \(f(x-\rho_N)\).
+Over a regular Weyl orbit the fiber for the Levi is reduced:
+the map from the Cartan to its Weyl quotient is \'etale away
+from the reflecting hyperplanes, and the Levi invariants collect
+the \(W_M\)-orbits of these lifts. The four cosets give the
+possible eigenvalues of the negative horizontal \(\mu_\tau\)
+\[
+                -\frac52+\frac{\pm A\pm B}{2}.
+\]
+Indeed the central scalar exponent contributes \(-2/2\), and
+the translated half-sum contributes \(-3/2\); the Siegel Levi
+Weyl group permutes the two coordinates. This reduced fiber
+also gives simultaneous semisimplicity of the horizontal
+operators on the whole classical type. Their equivariance
+preserves the finite space
+\(\Hom_H(W^\vee,V_\Omega)\) for each common sufficiently
+small derived \(H\), tensored with the coefficient and \(C\).
+Since the deep compact center \(Z\) acts by the same character
+on both entries, this Hom is \(\Hom_{H\times Z}(W^\vee,V_\Omega)\)
+for an effective full compact open. It is finite dimensional by
+Lemma~\ref{ao:edge} and finite-level cohomology. Scalar extension
+of this finite space follows as for the finite primary below.
+Tame eigenvalues are unchanged.
+
+Substituting \((a+3,b+3)\) and then multiplying the spin
+representation by \(\varepsilon^{-2}\) in
+\cite[Theorem~2.7.1]{BCGP21} gives exactly these four arithmetic
+Sen eigenvalues for \(r_z\). The sum over labels of the horizontal
+operators is the arithmetic Sen operator of the whole classical
+cohomology. By Proposition~\ref{oc:calibration} its arithmetic
+operator is the sum of the individual arithmetic operators on
+the tensor. Every such sum of eigenvalues identifies its unique
+tuple by separation. Each horizontal operator thus agrees with
+the individual arithmetic one at this classical system on the
+entire multiplicity space. In particular, writing \(e_{ij}^\tau\)
+for the actual rank-four matrix units in the \(\tau\) factor,
+the following finite equations hold there:
+\begin{equation}\label{oc:trace}
+ [\Theta_\tau,e_{ij}^{\tau'}]=0\quad(\tau\ne\tau'),
+ \qquad
+ \sum_{i,j=1}^{4}e_{ij}^\tau\Theta_\tau e_{ji}^\tau
+                         =-10\,\mathrm{id}.
+\end{equation}
+The second assertion takes the ordinary trace inside the
+\(\tau\) factor; the four displayed weights sum to \(-10\).
+Lemma~\ref{oc:density} gives analytic-stage approximation
+before and after applying \(C\)-coefficients (first approximate
+convergent vector-valued series by finite sums of scalar
+coefficients). Continuity gives \eqref{oc:trace} on the actual
+analytic cohomology of \(V_\Omega\).
+
+Here are details of passage to the finite primary. Choose the
+residue coefficient field \(E\) at the point after finite
+extension, so that all scalar characters of that primary are
+rational. Evaluation identifies it with vectors in
+\((V_\Omega^{\rm la})^{N_0}\) satisfying its exact compact
+character and all its finite-order primary relations for the
+positive torus and the good Hecke algebra. For the converse,
+the positive torus modulo its compact units is finitely
+generated, and a fixed power of each generator minus its
+nonzero target eigenvalue annihilates the primary. A vector
+satisfying these equations has a finite-dimensional positive
+torus orbit on which all generators are invertible, hence a
+torus extension. Finite-slope adjunction places it in the
+actual Jacquet module. With all Hecke-primary relations added
+it lies in the original \(J_x\). The compact character is
+imposed exactly in this argument.
+
+Apply \(\Theta_\tau\) to the evaluated \(C\otimes_E J_x\).
+It commutes with \(N_0\), the weighted positive translations,
+and the tame operators, hence preserves the equations just
+given. To identify their solutions, use a topological basis
+of \(C\) over the discretely valued field \(E\) (an equivalent
+discrete norm gives an orthonormalizable Banach space by lifting
+a residue basis). Continuous coordinate projections on \(C\)
+carry an analytic \(C\)-valued orbit map to \(E\)-valued
+analytic orbit maps. All resulting coordinates satisfy the
+same equations, hence lie in \(J_x\). Their norms tend to zero
+in the original Banach norm; on the finite space \(J_x\) this
+is its unique finite-dimensional topology. The solution
+therefore lies in \(C\otimes_E J_x\). This proves the required
+invariance without interchanging the Jacquet functor on the
+whole tower with completed scalar extension.
+
+Put \(A=C\otimes_E A_x\). Denote by \(S_\tau\) the arithmetic
+operator on the corresponding rank-four \(A\)-factor. It
+commutes with the other matrix factors, and has trace
+\(-10\) as an element of \(A\): the operator on its top
+exterior power is its trace and the determinant character is
+exactly \(\varepsilon^{-10}\). This determinant computation
+also follows from the ordinary finite-dimensional Sen tensor
+and quotient rules after restriction of scalars from \(A_x\)
+to \(E\); the \(A_x\)-exterior power is a quotient of that
+ordinary tensor construction. The sum \(\sum_\tau S_\tau\)
+is the arithmetic operator of \(C\otimes_E J_x\) by
+\eqref{oc:morita}, and so is \(\sum_\tau\Theta_\tau\).
+Write \(D_\tau=\Theta_\tau-S_\tau\). By the first equation in
+\eqref{oc:trace}, \(D_\tau\) commutes with every other matrix
+factor. Since \(\sum_\tau D_\tau=0\), it commutes with its own
+matrix factor too. Subtract the second equation of
+\eqref{oc:trace} for \(S_\tau\) from that for \(\Theta_\tau\).
+It gives \(4D_\tau=0\), hence \(D_\tau=0\) over this
+characteristic-zero Artin algebra.
+\end{proof}

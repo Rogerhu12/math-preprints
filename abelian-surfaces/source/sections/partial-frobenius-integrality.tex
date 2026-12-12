@@ -1,0 +1,409 @@
+\section{Integral bounds for partial Frobenius at the original level}
+\label{pf:section}
+
+Let $F$ be totally real of degree $d$ and let
+$G=\operatorname{Res}_{F/\mathbf Q}\operatorname{GSp}_4$ carry its
+Hilbert--Siegel Shimura datum. Let $q\ne3$ be a rational prime
+splitting completely in $F$, with $c=v_3(q-1)>0$. Fix the places of
+$F$ over $q$, a decomposition group at $q$ and an arithmetic
+Frobenius lift. At the geometric prime $q$ the group and its chosen
+compact open subgroup are
+\[
+ G(\mathbf Q_q)=\prod_{w\mid q}\operatorname{GSp}_4(\mathbf Q_q),
+ \qquad
+ K_q=\prod_{w\mid q}\operatorname{GSp}_4(\mathbf Z_q).
+\]
+Write $X_K$ for the geometric Shimura variety for $K=K_qK^q$,
+with $K^q$ neat away from $q$. The reflex field of this datum is $\mathbf Q$.
+Each local Siegel cocharacter at $q$ has reflex field $\mathbf Q_q$.
+
+Let $\mathcal O$ be the integers in a finite extension $E/\mathbf
+Q_3$ and let $\varpi$ be a uniformizer. Use standard coefficient
+systems $W_m$ over $\Lambda_m=\mathcal O/\varpi^m$ in the sense of
+\cite[\S5.2.1]{pfDHKZ}. Thus a finite free coefficient
+representation of $K^q$ factors through its image in $G^c$, the
+central quotient used to define that local system. For the
+inverse-limit statements take the reductions of a single such
+$\mathcal O$-lattice. Fix the compatible images of a square root
+of $q$ in $\mathbf Z_3^\times$, which exists since $q\equiv1\bmod3$.
+The shifts and Frobenius normalizations used below are those of
+\cite[\S\S5.6.5, 5.7.5--5.7.6]{pfDHKZ}. They differ from the
+shifted, twisted formulation of their plectic Weil action by
+powers of this unit.
+
+For compact open $B\subset K_q$ and neat $U$ away from $q$
+put $N_q(BU)=\operatorname{pr}_q(BU\cap
+\overline{Z_G(\mathbf Q)})$. By \cite[Lemma~5.3.2 and
+Definition~5.3.3]{pfDHKZ} the effective tower group is
+$B/N_q(BU)$, and $BU$ is acceptable when $N_q(BU)$ is pro-$q$.
+The center of $G$ is connected and the local factors and
+reflex fields are as above. Thus on acceptable levels
+\cite[Theorem~5.7.3]{pfDHKZ} gives partial Weil actions
+at each finite coefficient order.
+
+\begin{lemma}\label{pf:traces}
+Let $BU'\subset BU$ be acceptable levels differing away
+from $q$ and write $C'=N_q(BU')$, $C=N_q(BU)$.
+For pulled-back coefficients, under the comparison of
+\cite[Proposition~5.3.6]{pfDHKZ} the diagonal and sum on
+fine markings at infinite $q$-level induce ordinary pullback
+and $[C:C']$ times ordinary trace on actual finite levels.
+In particular the two ordinary maps commute with all partial
+Weil operators. Restrictions for shrinking $B$ at fixed
+tame level are compatible as well. For lattices and maps of
+lattices the operators of the fixed partial Frobenius lifts
+and their inverses can be chosen simultaneously for all
+coefficient orders on a countable diagram of acceptable
+levels, retaining these compatibilities and the hyperspecial
+polynomial relations wherever applicable.
+\end{lemma}
+
+\begin{proof}
+The compatibility at finite coefficient order includes the
+geometric trace. To see the normalization, fix the subgroup
+$B$ at $q$ and consider two acceptable levels $BU'\subset BU$
+with $U'\subset U$ away from $q$. Put
+\[
+              C=N_q(BU),\qquad C'=N_q(BU').
+\]
+At infinite $q$-level the change from $U'$ to $U$ has the same
+finite covering on the Igusa and Shimura sides of the comparison
+by \cite[Corollary~4.5.4, \S\S5.2.1--5.2.2]{pfDHKZ}.
+In fact both are obtained by passing to the same subgroup in
+the effective prime-to-$q$ marking group. The corresponding
+square in the fiber product of their (4.5.1) is Cartesian.
+On the pushforward of the finer coefficient sheaf the maps for
+pulled-back coefficients are the diagonal and the sum over that
+finite set of markings. These descriptions descend since both
+maps commute with all permutations of the markings.
+
+In \cite[proof of Theorem~5.3.11]{pfDHKZ}, writing $\pi_{\rm HT}$ for
+the Igusa map to the stack of bundles, the ordinary comparison
+applies pullback and pushforward to $R\pi_{\rm HT,*}W$ and uses base
+change. Since the fine Igusa map factors through the coarse
+one by the finite covering, the same calculation with the finite
+pushforward in place of $W$ computes the fine complex. Indeed
+the pulled-back finite pushforward is the pushforward on the
+Cartesian square, and pushforwards compose. The base-change
+maps are natural in both the diagonal and the sum just described.
+The action of a Weil element in the proof of their Theorem~5.7.3
+is on the specified factor of
+$V_\mu=\boxtimes_{w\mid q}V_{\mu_w}$ in the Hecke functor.
+Thus it commutes with both maps of input sheaves, as does its
+inverse. Taking derived $B$-invariants preserves these identities.
+
+By \cite[Proposition~5.3.6 and Lemma~5.3.7]{pfDHKZ} the
+comparison of the quotient stack by $B$ with the actual finite
+level uses the unit for the gerbe with group $C$ or $C'$.
+For a pulled-back sheaf this unit is an equivalence because
+these groups are pro-$q$ and $q$ is invertible in $\Lambda_m$.
+To calculate the effect on the two maps, fix a lift of a coarse
+geometric point to infinite $q$-level. Its stabilizer in $B$
+is $C$ by their Lemma~5.3.2. The set of fine markings over
+this lift is acted on by $C$, and the stabilizer of each
+marking equals $C'$ by that same lemma and centrality.
+The actual finite-level fiber is the orbit set. Each orbit
+has size $[C:C']$, finite since the set of markings is finite,
+and a power of $q$. Under the unit, sections on the orbit set
+are the sections constant on each orbit. This is a calculation
+of sheaf maps after splitting the finite marking set locally:
+the diagonal descends unchanged, whereas the sum is $[C:C']$
+times the ordinary finite-level trace. Since this factor is a
+unit in $\Lambda_m$, the ordinary trace commutes with the
+operators even on torsion. No division by the degree of the
+finite-level covering is involved. Translations conjugate the
+marking groups and transport these same maps. At fixed tame
+level the maps for shrinking $B$ are the restrictions of derived
+invariants from the same equivariant complex, and the gerbe
+units commute with these restrictions.
+
+Here are precise inverse-limit details. At each fixed level the
+integral cohomology complex of a finite free coefficient lattice
+has a bounded finite free representative whose derived reductions
+compute the cohomology complexes of $W_m$. By the comparison
+theorem \cite[Expos\'e~XVI, Theorem~4.1]{pfSGA}, it suffices
+to compute cellular cochains with local coefficients on a finite
+CW model of the complex Shimura variety. Such a model results
+by triangulating a projective compactification compatibly with
+its boundary \cite[Theorem~9.2.1]{pfBCR} and taking the complement
+of a regular neighborhood of the boundary after subdivision. The coefficient maps and the
+pullbacks and traces on finite \'etale covers have their usual
+reductions. The groups $H^j(X_K,W_m)$ are finite, so their
+inverse systems satisfy the Mittag--Leffler condition. In
+particular the stated inverse limit gives the integral
+cohomology and its image gives the torsion-free lattice.
+
+It suffices even to use the plectic theorem at finite coefficient
+orders. For a fixed finite list of acceptable levels, reduce the
+marked operators of order $n$ in the derived category to each
+order $m\le n$ on the preceding finite free models. Hom groups
+between these finite perfect complexes at order $m$ are finite.
+Choose a common subsequence, successively at all $m$, along
+which the reduced operators and their inverses stabilize.
+The resulting morphisms are compatible in $m$. All their
+specified level and coefficient-map identities survive,
+since the original identities at order $n$ were identities on
+the whole diagram. This reduction argument is used only for
+diagrams obtained from lattices and their maps. For a map of
+standard coefficients given only at a finite order, the
+functoriality at that order follows directly from the maps of
+sheaves in the preceding comparison. At hyperspecial acceptable
+levels include
+also the polynomial and product identities of
+\cite[Corollary~5.7.6]{pfDHKZ} in this procedure. The same
+argument works for a countable cofinal collection of levels
+and correspondences by diagonal extraction. With a
+coefficient-compatible realization of the marked operators its
+given reductions may of course be used directly. This argument
+requires no assertion about changing coefficients in an
+unbounded inverse limit of sheaves.
+
+\end{proof}
+
+\begin{proposition}
+\label{pf:bound}
+On $H^j(X_K,W_E)$ there are commuting partial arithmetic
+Frobenius operators $\Phi_w(q)$, $w\mid q$. Their product is
+the actual Frobenius, and the renormalized hyperspecial Hecke
+polynomial $H_{\mu_w}$ of the factor at $w$ annihilates
+$\Phi_w(q)$. If $L_K^j$ is the image in this space of
+$\varprojlim_m H^j(X_K,W_m)$, then
+\[
+                       3^{dc}\Phi_w(q)L_K^j\subseteq L_K^j .
+\]
+The operators can be taken on the whole cohomology of a finite
+diagram of levels and coefficient systems, compatibly with its
+Hecke correspondences, level pullbacks and traces away from
+$q$, and equivariant maps of the coefficient lattices. The
+cleared operators intertwine all these integral arrows on
+the indicated lattices, hence also on their reductions modulo
+any $\varpi^m$. The same integer $dc$ works at
+all these levels. The inverse operators satisfy the same lattice
+bound and compatibility with the diagram.
+\end{proposition}
+
+The projection of the rational centre controls the denominators
+in the marked operators. Calculating their action at finite
+precision yields a bound compatible with the changes of tame
+level.
+
+\begin{proof}
+For each $w\mid q$ mark one nonzero vector of the standard residual
+space $\mathbf F_q^4$. Let $H_q\subset K_q$ be the inverse
+image of the product of their stabilizers. A central scalar
+fixing a marked vector is $1$ in the corresponding residue
+field, so
+\[
+                      N_q(H_qK^q)\subset(1+q\mathbf Z_q)^d .
+\]
+The marked level is acceptable. The symplectic group is
+transitive on the nonzero vectors, since each can be completed
+to a symplectic basis, and symplectic bases lift over
+$\mathbf Z_q$. Consequently
+\[
+   [K_q:H_q]=(q^4-1)^d,\qquad v_3([K_q:H_q])=dc .
+\]
+The last equality uses $3\nmid(q+1)(q^2+1)$.
+For $\pi:X_{H_qK^q}\to X_K$ the effective finite \'etale degree is
+\[
+                D=[K_q:H_qN_q(K)]\ \mid\ (q^4-1)^d .
+\]
+This follows by passing to the subgroup image in the effective
+tower group. In particular the formula also covers a nontrivial
+ineffective center.
+
+At the marked level the hypotheses
+of \cite[Theorem~5.7.3]{pfDHKZ} now hold with coefficient prime
+$3$. That theorem applies to arbitrary $H_q$ at an acceptable
+level. At each finite coefficient order it gives commuting
+partial Weil actions on the actual cohomology complex,
+compatible with the Hecke actions. Undo the cohomological shift
+$[3d]$ and the product of the half Tate twists $(3/2)$, one for
+each three-dimensional Siegel factor. Take the Frobenius lift in
+the factor at $w$, with identity in the other factors, on this
+untwisted object and denote its operator by $\Phi'_{w,m}$. The
+untwisting uses the same unit power of $q^{1/2}$ at every level,
+with the normalization of Corollary~5.7.6. The inverse operator
+is integral as well. The morphisms
+\[
+ \frac{3^{dc}}{D}\,\pi_*\Phi'_{w,m}\pi^*,
+ \qquad
+ \frac{3^{dc}}{D}\,\pi_*(\Phi'_{w,m})^{-1}\pi^*
+ \]
+are defined with integral finite coefficients, since the scalar
+belongs to $\mathbf Z_3$. No assertion of acceptability at the
+original level has entered this construction.
+
+Use the compatible choices of Lemma~\ref{pf:traces},
+including the auxiliary acceptable levels below.
+To check the hyperspecial polynomial on the original level, take
+$U^q\subset K^q$ with $K_qU^q$ acceptable by
+\cite[Lemma~5.3.4]{pfDHKZ}. The two acceptable levels
+$K_qU^q$ and $H_qK^q$ have the common acceptable refinement
+$H_qU^q$. Include these levels and their pullbacks in the same
+finite-coefficient construction. The comparison in
+\cite[Proposition~5.3.6 and Theorems~5.3.11, 5.7.3]{pfDHKZ}
+is natural for these changes of level. At infinite $q$-level
+it is equivariant for $G(\mathbf Q_q)$, and the individual Weil
+actions come from the factors of the same tensor product
+$V_\mu=\boxtimes_{w\mid q}V_{\mu_w}$.
+
+Perform this check on characteristic-zero cohomology. Via
+pullback, a finite-level class identifies with an invariant
+vector at any finer normal level, since normalized trace gives
+descent for the finite deck group. For $v$ on $X_K$, the vectors
+$\Phi'_w\pi^*v$ at $H_qK^q$ and
+$\Phi^U_w(\operatorname{res}_{K_qU^q}v)$ at $K_qU^q$
+agree after pullback to $H_qU^q$ by the stated naturality.
+They therefore give one vector in the direct limit over levels.
+It is fixed by both $K^q$ and $K_q$ and hence comes from $X_K$.
+Its value at the original level is exactly
+\[
+                    \Phi_w(q)v=D^{-1}\pi_*\Phi'_w\pi^*v .
+\]
+For the inverse, naturality is preserved on inverting
+the two compatible isomorphisms. Their common value is fixed
+by the two level factors, so its descent is
+$D^{-1}\pi_*(\Phi'_w)^{-1}\pi^*v$. Pullback identifies
+both composites with the identity. The pullback to
+$K_qU^q$ is injective over $E$ and intertwines the hyperspecial
+Hecke correspondences at $q$. Corollary~5.7.6 there gives the
+claimed commutation, product, polynomial and inverse identities
+at $K$. The degree of $U^q\subset K^q$ has only entered this
+characteristic-zero check. The integral bound follows from the
+two cleared morphisms at the marked level.
+
+For a finite diagram choose a common acceptable refinement
+away from $q$ for all the participating levels and the conjugate
+levels in its Hecke correspondences. A subgroup of an acceptable
+level is acceptable, and Lemma~5.3.4 supplies refinements for
+the finite list. The same pullback argument, or finite-group
+descent followed by normalized trace, intertwines the rational
+operators with each original correspondence. The images
+$L_K^j$ are torsion-free. Equality over $E$ of the integral
+maps obtained after multiplication by $3^{dc}$ therefore gives
+equality on these lattices and all their ordinary reductions.
+\end{proof}
+
+
+\begin{proposition}\label{pf:completed}
+Fix \(q\) as above. At every finite coefficient order the two
+cleared operators constructed at the marked level give endomorphisms
+of the cohomology of the original level, including its torsion.
+They commute with level pullback and trace away from \(q\).
+For a countable tower \(K_qK_s^q\) with a largest starting level
+\(K_qK_0^q\), they induce integral endomorphisms of
+\[
+        \widetilde H^j=
+          \varprojlim_m\ \varinjlim_s
+              H^j(X_{K_qK_s^q},W_m),
+\]
+where the transition maps in \(s\) are pullbacks and the standard
+coefficient systems are compatible. After division by \(3^{dc}\)
+over \(E\) they satisfy the same product, inverse and hyperspecial
+polynomial identities on \(\widetilde H^j[1/3]\).
+\end{proposition}
+
+Realize each marked correspondence by pullback and trace on
+finite covers. The uniform bound permits comparison on the
+inverse systems of lattices and gives operators on the completed
+tower with the same identities.
+
+\begin{proof}
+Write \(X_s=X_{K_qK_s^q}\), \(Y_s=X_{H_qK_s^q}\),
+\(\pi_s:Y_s\to X_s\), \(N_s=N_q(K_qK_s^q)\) and
+\(D_s=[K_q:H_qN_s]\). Use one compatible family of marked
+operators at finite coefficient orders as above. For a refinement
+\(s'\to s\), let \(f:X_{s'}\to X_s\) and \(g:Y_{s'}\to Y_s\).
+There is a morphism of finite \'etale covers of \(X_{s'}\)
+\[
+        u:Y_{s'}\longrightarrow Z=Y_s\times_{X_s}X_{s'} .
+\]
+Over a geometric point of \(X_{s'}\), choose a lift to the full
+\(q\)-tower and take its image at level \(s\). By
+\cite[Lemma~5.3.2]{pfDHKZ} the map on the two fibers of marked
+points is the quotient map
+\[
+          K_q/(H_qN_{s'})\longrightarrow K_q/(H_qN_s).
+\]
+The groups \(N_{s'}\subset N_s\) are central. The map \(u\) is
+therefore finite \'etale of constant degree \(e=D_{s'}/D_s\).
+Denote the projections of \(Z\) to \(Y_s,X_{s'}\) by \(b,a\).
+Then \(g=bu,\ \pi_{s'}=au\), and \(u_*u^*=e\) at every
+coefficient order. Proper base change in the actual Cartesian
+square for \(Z\) gives
+\[
+       \pi_{s',*}g^*= e f^*\pi_{s,*},\qquad
+       g_*\pi_{s'}^*= e\pi_s^*f_*.
+\]
+The marked Weil operator \(\Phi'_s\) and its inverse commute
+with \(g^*,g_*\) by the preceding calculation of the diagonal
+and the sum for \(B=H_q\). The power of \(q\) removed in that
+calculation is a coefficient unit. The factor \(e\) in the
+two displayed identities need not be such a unit. Since
+\((3^{dc}/D_{s'})e=3^{dc}/D_s\) in \(\mathbf Z_3\), it follows
+directly that
+\[
+    T_{s'} f^*= f^* T_s,\qquad f_*T_{s'}=T_sf_*,
+        \qquad T_s=(3^{dc}/D_s)\pi_{s,*}\Phi'_s\pi_s^*.
+\]
+The same applies to the operator formed from \((\Phi'_s)^{-1}\).
+These identities give integral actions on the displayed limit.
+
+Choose \(U_0^q\subset K_0^q\) once, for this fixed \(q\), such
+that \(K_qU_0^q\) is acceptable. At every level let
+\(U_s^q=U_0^q\cap K_s^q\). The degrees of the corresponding
+covers are bounded by \(J=[K_0^q:U_0^q]\). Pullback from the
+original completed tower to the tower \(K_qU_s^q\) has kernel
+annihilated by \(3^{\lfloor\log_3 J\rfloor}\). Indeed, for each \(m\),
+a class mapping to zero in the filtered colimit pulls back to
+zero at some finer level. Trace there kills its image by that
+cover's degree. The stated fixed power is divisible in
+\(\mathbf Z_3\) by every such degree. Taking all \(m\) proves
+the assertion. In particular pullback is injective over \(E\).
+
+At the acceptable hyperspecial levels the finite-order operator
+\(T_s\) is exactly \(3^{dc}\) times the partial Frobenius of
+\cite[Corollary~5.7.6]{pfDHKZ}, as follows by pulling its operator to the marked
+level and applying \(\pi_{s,*}\pi_s^*=D_s\).
+The spherical correspondences themselves commute with comparison
+pullback. Indeed for every spherical double coset represented by
+\(h\in G(\mathbf Q_q)\), its intermediate group
+\(K_q\cap hK_qh^{-1}\) contains \(Z_G(\mathbf Q_q)\cap K_q\).
+For this group the map of fibers used above has degree one.
+The commuting, inverse, product and Hecke polynomial identities
+now follow on the rational original completed tower by the
+injectivity just proved. The index \(J\) served only in this
+characteristic-zero test, while the integral endomorphisms throughout
+were constructed with the bound \(3^{dc}\).
+\end{proof}
+
+\begin{corollary}
+At a geometric spherical Hecke eigencharacter, suppose that
+each specialized $H_{\mu_w}$ has four distinct roots and
+that all products of one root at each $w$ are distinct.
+Then on the corresponding exact eigenspace the partial
+actions are determined by the total arithmetic Frobenius
+and these polynomials, including on the full multiplicity
+of each total eigenvalue.
+\end{corollary}
+
+\begin{proof}
+Work over a splitting field. Write $R_w$ for the roots at $w$
+and $\Phi_w$ for the corresponding partial arithmetic operator.
+For $a\in R_w$ set
+\[
+       e_{w,a}=\prod_{b\in R_w,\ b\ne a}
+                           \frac{\Phi_w-b}{a-b}.
+\]
+Modulo the specialized polynomial, the defining polynomials
+are the characteristic functions of the individual roots.
+Their values on $\Phi_w$ are therefore orthogonal idempotents
+with sum one, and $\Phi_we_{w,a}=ae_{w,a}$. Since the operators
+commute, the products $\prod_w e_{w,a_w}$ are again orthogonal
+idempotents with sum one. On each image the total Frobenius
+acts by $\prod_w a_w$. Distinctness of the products makes each
+nonzero image the entire eigenspace for that eigenvalue.
+There $\Phi_w$ acts by $a_w$. No dimension bound on an image
+is used.
+\end{proof}

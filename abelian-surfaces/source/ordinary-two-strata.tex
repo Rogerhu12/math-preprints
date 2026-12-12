@@ -1,0 +1,188 @@
+\section{The two adjacent strata of an ordinary source}
+\label{sec:asmp-ordinary-two-strata}
+
+\subsection{The coefficient identity before cohomology}
+
+Work first at an individual split flag, over a coefficient
+field containing the labelled images. Take the torus and
+roots of Section~\ref{cv:section}, the Siegel homogeneous
+space and the parabolic for the adjacent pair as in
+\cite[\S3.6.4]{BCGP25}. Put
+\[
+   \lambda=(1,1;2),\qquad \eta=(0,-1;1),\qquad
+   \rho=(-1,-2;0).
+\]
+Both of the first two characters are integral in the
+similitude lattice because the central coordinate minus the
+sum of the other two coordinates is even. The reflection
+$s_\beta$ fixes $\lambda+\rho$ as well as $\eta$, and
+$s_\beta\lambda=(-1,1;2)$. In particular
+$\lambda-s_\beta\lambda=(2,0;0)$.
+
+Let $Y$ be the localized Verma object of
+\cite[Proposition~3.6.6]{BCGP25}, restricted to the open
+union of the cells of lengths three and two. Write $F$
+for extension by zero of its length-three Verma sheaf and
+$G$ for its length-two Verma sheaf on the relatively closed
+cell. Let $E$ be the sheaf of \cite[(3.6.5)]{BCGP25}
+with the Borel action twisted by $\lambda-\eta$. These are
+objects on the flag before taking sections on a Shimura variety.
+
+\begin{lemma}\label{lem:asmp-ordinary-before}
+For the horizontal Hodge operator $\Theta$ there is a
+map $\delta:G[-1]\to F$ such that on $Y$
+\[
+                      \Theta+2=i\delta q ,
+\]
+where $i$ and $q$ are the arrows of the truncation triangle.
+The class of $E$ as an extension of $G$ by $F$ is a nonzero
+scalar times the class of $\delta$.
+\end{lemma}
+
+\begin{proof}
+The singular weight and Levi character computed above are
+precisely those in \cite[\S3.6.4]{BCGP25} with $w=2$.
+Proposition~3.6.6 there gives the triangle $F\to Y\to
+G[-1]$. Both sheaves have horizontal scalar $-2$ by
+\cite[Proposition~3.4.19 and Remark~4.6.8]{BCGP25}.
+The coherent labels are $(1,1;-2)$ on both cells, with
+evaluation $(-2-1-1)/2$. Hence
+Lemma~\ref{lem:asmp-derived-off-diagonal} applies. The
+derived invariants in \cite[(3.6.7)]{BCGP25} are the
+fibre of this endomorphism. Indeed the enveloping algebra
+of the one-dimensional Lie algebra is a polynomial ring
+and the two free terms with differential given by the
+variable minus its scalar resolve the character. The
+degree-one cohomology extension is therefore the class of
+$\delta$ up to sign. Theorem~3.6.9 of the same reference
+identifies this extension with (3.6.5) after the
+specified twist and rescaling by a nonzero scalar.
+\end{proof}
+
+For the common-similitude group the derived Lie algebra over
+the splitting field is the direct sum of the symplectic Lie
+algebras, one per embedding. Restriction from the product
+identifies its centre with the diagonal scalar line. In each
+horizontal operator keep its derived part and distribute the
+common central action equally among the $d$ labels.
+On these coefficient objects each of the original central
+actions has the same scalar. The resulting endomorphism is
+therefore unchanged after restriction. The triangles and
+the two maps in each factorization restrict as well, since
+restriction of an equivariant structure is exact.
+
+\subsection{Ordinary support and return}
+
+\begin{proposition}\label{prop:asmp-ordinary-derived}
+Use the donor $D/F$ of Proposition~\ref{ofn:donor} and
+the original ordinary characters and convention of
+Section~\ref{cv:section}. Take the entire simultaneous
+generalized primary, with the original compact character
+imposed exactly. Suppose the following comparisons hold.
+\begin{enumerate}
+\item Use the marked tower of Section~\ref{mct:section}
+on the standard finite spectral diagrams of
+Theorem~\ref{fi:injection}. The supported localization for
+the tuple of the $Y_i$ is computed by a derived
+totalization as in Corollary~\ref{cor:asmp-clifford-complex}
+on the corresponding coefficient diagrams. The full flag
+localization computes the effective Verma primary of
+Proposition~\ref{ov:comparison}, carrying the horizontal
+operators to the individual operators of
+Proposition~\ref{ofn:donor}.
+\item On the product of the two-cell unions the tensor of
+the $E_i$ uses the coefficient comparison of
+\cite[(4.10.5)]{BCGP25} in each factor, with its map from
+the smooth line of weight $(1,1;-2)$. Its restrictions to
+the product cells are the coefficient maps of
+Proposition~\ref{cv:vertices} with all discrete and unit
+twists. Keep the marked operators of the first hypothesis.
+\item On the entire flag the resulting smooth primary is
+a Hecke-stable direct summand of the original canonical
+or subcanonical coherent cohomology at a neat finite level
+for the full restriction of scalars. This comparison retains
+the original good spherical operators, and the smooth centre
+after removing the algebraic character is
+$|\cdot|_{\mathbf A_F}^2$.
+\end{enumerate}
+Then $D/F$ has a holomorphic cuspidal source of weight
+$(2,2)$ at every real embedding giving its first cohomology
+for all coefficient primes.
+\end{proposition}
+
+\begin{proof}
+The geometric seed gives the prescribed simultaneous
+permutation image. Thus Theorem~\ref{ofc:concentration}
+applies, and the last sentence of Theorem~\ref{sab:boundary}
+identifies its required good character with the one in use.
+For each of the finitely many product cells take all standard
+terms of the finite resolutions in Section~\ref{cv:section}.
+Each is a Levi Verma with the indicated algebraic twist and
+the given compact character. Its geometric comparison uses
+the analytic induction, and the smooth terms use the corresponding
+algebraic bundles. These are precisely the two coefficient
+types of Theorem~\ref{fi:injection}. Use the original level
+and the finite spectral diagrams of the first hypothesis,
+on each source taking the local factor containing the nonzero
+eigenvalue of the strictly positive operator. On sources with
+no such factor the primary is zero. A change from sum to
+average multiplies the operator by the nonzero constant
+$\Delta_B(t)$ of Section~\ref{cv:section}. This carries
+every power of the eigenvalue equation to the corresponding
+power up to a unit in the coefficient field. In particular
+these factors compute the same primary.
+
+Theorem~\ref{sab:boundary} now gives zero cohomology of the
+boundary cone on every indicated primary, so the maps from
+subcanonical to canonical supports are quasi-isomorphisms.
+Proposition~\ref{cv:outside} therefore applies without a
+splitting hypothesis at two. It removes the outside cells
+both from the simultaneous generalized $(-2)_i$ part of
+the localization and from the smooth coefficient. Indeed
+their union is filtered by finitely many cells, and each
+term is zero by that proposition, so the localization
+triangles give vanishing on the union.
+
+On the retained product the horizontal scalars on the
+two cells are both $-2$ in each direction. The endomorphism
+in Lemma~\ref{lem:asmp-ordinary-before} squares to zero
+since $qi=0$. Hence the whole product of those two-cell
+objects contributes to the specified generalized part.
+By the first comparison and Proposition~\ref{ov:comparison}
+its value has cohomology only in degree $3d$. Each vertex
+has bounded finite-dimensional cohomology by the finite
+spectral calculation. Proposition~\ref{ofn:donor} supplies
+on the whole primary a vector in the common kernel outside
+the sum of the images. The lemma and
+Corollary~\ref{cor:asmp-clifford-complex} now give nonzero
+cohomology on the tuple of $E_i$.
+
+For the comparison with the smooth coefficient, a subset $S$
+of adjacent labels has Verma label $\eta_S$ in the notation
+of Section~\ref{cv:section}. The twist at an adjacent label is
+$(2,0;0)$ by the calculation preceding
+Lemma~\ref{lem:asmp-ordinary-before} and
+\cite[(4.10.5)]{BCGP25}. The other labels have zero twist.
+The second hypothesis gives the maps on the supported
+graded pieces, and the character is ordinary at the common
+strictly positive element. Thus Proposition~\ref{cv:vertices}
+gives quasi-isomorphisms on these pieces. The cone of the
+map on the union has a finite filtration by the corresponding
+cones, using the closed unions in order of increasing cell
+dimension. Each graded cone is acyclic, so the localization
+triangles imply acyclicity of the cone on the union.
+
+The last hypothesis gives a nonzero classical primary
+because inclusion of a direct summand is injective.
+At each good odd place outside the fixed exceptional set
+its polynomial is the characteristic polynomial of
+$\rho_{D,2}\epsilon_2^{-2}$ at geometric Frobenius by
+Corollary~\ref{ors:target}. The smooth central character is
+the one required by Proposition~\ref{ncs:native-classical}.
+The geometric endomorphism ring is $\mathbf Z$ by
+Proposition~\ref{gd:geometric-seed}, whence
+$\operatorname{End}_F^0(D)=\mathbf Q$. The identity extension
+of the totally real field $F$ is solvable and Galois. Apply
+Proposition~\ref{ncs:native-classical} with that extension,
+the given level and coefficient prime two.
+\end{proof}

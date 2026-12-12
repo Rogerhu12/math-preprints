@@ -1,0 +1,221 @@
+\begin{proposition}[Regular Betti captures with the full central character]
+\label{prop:native-regular-betti-sources}
+Assume the hypotheses of Theorem~\ref{thm:native-three-middle-concentration}
+and Corollary~\ref{cor:native-three-compact-projectivity}. Work at one
+of the indicated fixed tame auxiliary levels, keeping its full
+Taylor diamond group. Let the good Hecke character have the geometric
+normalization of \cite[Theorem~2.7.1]{BCGP21} with residual multiplier
+$\bar\epsilon_3^{-1}$. Impose the full smooth central character
+$|\cdot|_F^2$. The characteristic-zero regular captures on this central slice are
+semisimple for the good spherical algebra after scalar extension. Every simultaneous character
+in them has a genuine integral spin representation of multiplier
+$\epsilon_3^{-1}$ and residual representation $\bar r$ after extension
+of the coefficient field. These captures separate the good operators
+on the integral compact module of this slice. Consequently
+Lemma~\ref{lem:captured-good-hecke-realization} constructs its
+integral good Galois representation whenever the localized module
+is nonzero.
+\end{proposition}
+
+Passing to the adjoint tower imposes the smooth center through a
+finite deck action while preserving the marked operators.
+Residual concentration makes the localized cellular homology
+projective over the finite deck algebra and identifies algebraic
+capture with interior cohomology. At regular weights the discrete
+spectrum then supplies cuspidal constituents with the prescribed
+spin polynomials.
+
+\begin{proof}
+Write $G=\operatorname{Res}_{F/\mathbb Q}\operatorname{GSp}_4$,
+$Z$ for its center and $G_a=G/Z$. First work with central-trivial
+algebraic coefficients, and with trivial smooth center. The twist
+back to the indicated normalization is as follows. On completed
+cohomology the algebraic representation being tested is
+$W=V\otimes\nu_0$, where $V$ is central-trivial and
+$\nu_0=\prod_{\tau:F\hookrightarrow\overline{\mathbb Q}_3}\tau\nu$.
+The finite-level coefficient is $W^\vee=V^\vee\otimes\nu_0^{-1}$.
+At a good place away from three the corresponding change from the
+central-trivial automorphic representation is $|\nu|_F$. This is
+also seen by trivializing the algebraic character line on each
+component by the product of the signs of its real similitudes times
+the norm of its finite similitude, using the product formula as in
+Corollary~\ref{cor:full-similitude-proper-spin}. In the three-adic
+adelic action the twist is integral: the character
+\[
+ g_f\longmapsto N_{F\otimes\mathbb Q_3/\mathbb Q_3}(\nu(g_3))
+                   |\nu(g_f)|_{\mathbb A_{F,f}}
+\]
+has three-adic valuation zero, agrees with $\nu_0$ on the compact
+three-adic level, and gives $|\nu|$ on the good finite factors.
+The dual coefficient takes the inverse algebraic twist. At a good
+place the twist on a scalar $z$ is $|z|^2$, the prescribed smooth
+central character. Scalar rational points have value one under the displayed
+three-adic character. It therefore suffices to construct the trivial
+central slice integrally and then to restore this twist. In residual
+coefficients the good normalization changes by a quadratic character;
+the image of the commutator subgroup still contains
+$\operatorname{Sp}_4(\mathbb F_3)$, which is perfect. The residual
+concentration and boundary arguments thus apply before the twist
+as well.
+
+The following argument specifies how the finite part of the center is imposed. Choose the
+three-adic derived compact group sufficiently small that its image
+in the adjoint group is torsion-free, as in
+Proposition~\ref{prop:effective-integral-compact-tower}. For the
+full level $L$ and its adjoint image $\bar L$, the morphism of
+Borel--Serre spaces onto the adjoint space is a torsor under
+\[
+ C_L=F^\times\backslash\mathbb A_{F,f}^\times/
+                        (Z(\mathbb A_f)\cap L).
+\]
+Indeed the symmetric domains and their boundary spaces agree under
+the quotient. Surjectivity on rational and finite adelic points
+follows from Hilbert~90 and $H^1(\mathcal O_v,\mathbb G_m)=0$ at
+good integral places. Lifting two equivalent adjoint points shows
+that their full lifts differ by a central idele. A stabilizer would
+give an element of the adjoint level arithmetic group fixing the
+Borel--Serre point. Such a stabilizer is finite by
+\cite[Theorem~9.3]{BorelSerreCorners}; torsion-freeness at three
+makes this element trivial. The original rational element is then a
+scalar, proving freeness for the displayed ray class quotient.
+These are genuine finite covers on all components. At places of a
+good correspondence the scalar quotient does not change the local
+coset index: a hyperspecial element conjugate into a scalar times
+the hyperspecial has scalar valuation zero by its similitude.
+Thus the projected correspondences are the usual adjoint ones.
+Every adjoint double coset has a full lift. At Taylor places the
+hypothesis that the quotient map kills all scalars preserves both
+the quotient and its labeled deck operators on passing to $G_a$.
+
+At any such fixed level the lifted cellular complex is bounded
+finite free over $k[C_L]$. The common good primary is a direct
+summand in this category: take the eventually idempotent power
+of a polynomial lifting its spectral idempotent on total homology,
+as in Proposition~\ref{prop:effective-integral-compact-tower}.
+Viewed over $k$, its full-level homology is concentrated in the
+middle degree. Its single homology module is therefore perfect
+over $k[C_L]$. This finite group algebra is self-injective: the
+coefficient of the identity in a product gives a perfect associative
+pairing with its $k$-dual. A finite module of finite projective
+dimension over it is projective, since the last injective projective
+term in a finite resolution splits off, and one continues by
+induction. Hence tensoring the lifted complex with the trivial
+central character still gives middle-degree concentration. By the
+torsor calculation this tensor is the actual adjoint cellular
+complex on the prescribed primary. The same argument applied to
+the localized boundary complex, already acyclic upstairs by
+Proposition~\ref{prop:finite-borel-serre-three}, gives an acyclic
+adjoint boundary. This computation permits three-primary ray
+class groups of any order.
+
+The actual adjoint tower now has deck group $K\times\Delta$ after
+shrinking $K$: the image of the sufficiently small derived compact
+$K$ is isomorphic to $K$ and is open in the adjoint three-adic group.
+As before, torsion-freeness at the base makes the action on each
+cover effective and free. Lifting adjoint cells gives a bounded
+finite free complex over $\mathcal O[[K\times\Delta]]$. The
+residual concentration just proved and the same minimal-complex
+argument of Proposition~\ref{prop:effective-integral-compact-tower}
+give a single finite free module there. These are the actual
+central-quotient chains at each level, so this computes the full
+fixed-center module. With target $V^\vee$, equivariant homomorphisms
+out of these chains calculate the usual finite-level cohomology
+with coefficients in $V^\vee$: reduce a stable lattice modulo each
+uniformizer power, use the finite covering trivializing that
+coefficient, and lift cells. Restriction to any smaller derived
+compact preserves the same calculation. In the residual boundary
+calculation one can take such a normal level trivializing the
+modulo-uniformizer coefficient. The finite-cover group cohomology
+spectral sequence then has zero terms after localization, since at
+that level the coefficient is constant and the same good primary
+of the boundary vanishes in every degree. Nakayama on its finite
+cellular complex gives integral and characteristic-zero boundary
+vanishing for these coefficients. Thus the corresponding ordinary
+characteristic-zero capture is its interior cohomology.
+
+Over $\mathbb C$ the composite from compactly supported smooth
+differential forms to all smooth differential forms factors through
+the complex of smooth forms whose value and differential are square
+integrable. These maps on cohomology commute with pullback and
+trace for the finite Hecke correspondences. The adjoint group has
+a compact real Cartan, a product of compact Cartans of
+$\operatorname{PGSp}_4(\mathbb R)$. Borel--Casselman,
+\cite[Theorem~4.5]{BorelCasselmanLTwo}, in the Hecke-equivariant
+adelic form of \cite[\S2, (2.2)--(2.3)]{ArthurLTwoLefschetz},
+expresses this square-integrable cohomology at fixed level as a
+finite sum over discrete automorphic representations. Each summand
+is the tensor of its archimedean relative Lie algebra cohomology
+with its finite fixed vectors, repeated with the discrete
+multiplicity. The coefficient formula applies to each complex
+algebraic coefficient by scalar extension and projection to a
+summand of a rational restriction of scalars. The spherical
+algebra outside the ramified set acts by a single character on
+each such summand. Consequently it acts semisimply on its images
+and subquotients, in particular on the interior cohomology. Each
+of its simultaneous characters comes from a single discrete
+representation. This argument also applies in the presence of any
+commuting finite-level selector.
+
+Write $(a_\tau,b_\tau)$ for the derived dominant weight of
+$V^\vee$ at a real embedding in the usual coordinates for $C_2$.
+Duality gives the same derived dominant weight as $V$. Take
+$a_\tau>b_\tau>0$ at every embedding. The proof of
+\cite[Theorem~19(ii), p.~258]{FrankeWeighted} shows that for a
+regular extremal coefficient weight every cohomological unitary
+archimedean constituent is tempered: the one-dimensional Levi
+quotient of the extremal coefficient in the Vogan--Zuckerman
+classification forces the theta-stable parabolic to be a Borel.
+For the equal-rank real symplectic group this theta-stable Borel
+has compact Cartan; the cohomologically induced representation
+at the regular parameter is discrete series. Equivalently the
+resulting Harish--Chandra parameter is the Weyl orbit of
+$(a_\tau+2,b_\tau+1)$, since the half sum of positive roots is
+$(2,1)$. The connected-component reduction is also given in
+Franke's footnote~(3) there. By \cite[Theorem~4.3]{WSWallach}
+the discrete representation is cuspidal. Inflate it from the
+adjoint group to $\operatorname{GSp}_4(\mathbb A_F)$; the
+unipotent radicals agree, so it stays cuspidal. Twisting back by
+$|\nu|_F$ gives the full central character $|\cdot|_F^2$.
+Its real packet in the notation of \cite[\S2.6]{BCGP21} is
+$\phi_{(2;a_\tau+2,b_\tau+1)}$. Thus $k_\tau=a_\tau+3$ and
+$l_\tau=b_\tau+3$. The derived action of $-1$ on $V$ is trivial
+at every embedding, so $a_\tau+b_\tau$ is even and
+$k_\tau\equiv l_\tau\pmod2$. In particular $k_\tau\ge l_\tau>2$
+and both possible members of this real packet are admitted by
+\cite[Theorem~2.7.1]{BCGP21}. It gives a continuous semisimple
+spin representation of multiplier $\epsilon_3^{-1}$ with all the
+good Frobenius polynomials of the specified character.
+
+For clarity the integral realization can be taken over a finite
+extension. The operators on a fixed finite-dimensional algebraic capture
+have simultaneous eigencharacters in a
+finite three-adic field: the commutative image is a finite-dimensional
+algebra over the field of definition. By Chebotarev and continuity
+all traces are in this field, which is closed. A compact subgroup
+of $\mathrm{GL}_4(\overline{\mathbb Q}_3)$ preserves a lattice after
+finite coefficient descent. To see the descent before assuming
+irreducibility, take the finite-dimensional semisimple image algebra
+of the group algebra over $\overline{\mathbb Q}_3$. The trace form
+on that algebra is nondegenerate: each full matrix block is counted
+with a positive multiplicity in characteristic zero. Choose a basis
+from group elements. The trace pairings, including the pairings
+with any other group element, belong to the trace field. Inverting
+the Gram matrix expresses all group elements in that basis over the
+trace field. Adjoin the finitely many matrix entries of the basis;
+then the whole representation is over a finite extension. Its compact
+image preserves a lattice there, by taking the sum of the translates
+of one lattice, all contained in a common bounded lattice. Modulo
+the maximal ideal its semisimplification has the polynomials of
+$\bar r$ at every good place, hence equals $\bar r$ by Chebotarev
+and Brauer--Nesbitt. Absolute irreducibility of $\bar r$ makes
+the reduction itself irreducible. Scale the invariant alternating
+similitude pairing to be integral and primitive on the lattice.
+Its residual radical is a proper invariant subspace and therefore
+zero. A symplectic basis now gives the required integral
+representation. Finally apply Lemma~\ref{lem:deep-regular-capture-separates}
+with trivial parity at every embedding to the actual finite projective
+module above. Semisimplicity just proved makes the simultaneous
+characters detect every nonzero good operator. This verifies all
+classical capture hypotheses of
+Lemma~\ref{lem:captured-good-hecke-realization} on this central slice.
+\end{proof}

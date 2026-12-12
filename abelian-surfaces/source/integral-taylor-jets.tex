@@ -1,0 +1,330 @@
+\subsection{Integral jets and the compact central operator}
+\label{sec:integral-taylor-jets}
+
+Let $\mathcal O$ be the integer ring of a finite extension $E$ of
+$\mathbf Q_2$, with uniformizer $\varpi$ and residue field $k$.
+Put $R=\mathcal O[[X_1,\ldots,X_t]]$, $\mathfrak m=(\varpi,X_1,
+\ldots,X_t)$ and $R_j=R/\mathfrak m^j$. A completed direct sum of
+copies of $R$ means
+\[
+ R\langle I\rangle_{\mathfrak m}=
+ \{(a_i)_{i\in I}\in R^I:
+       \text{for each }j,\ a_i\in\mathfrak m^j
+                         \text{ for all but finitely many }i\}.
+\]
+In particular this is not the unrestricted product $R^I$.
+
+\begin{lemma}\label{lem:jets-profree}
+Fix a nonprincipal ultrafilter $\mathcal U$ on the positive integers.
+For each $j$, suppose that for all sufficiently large $n$ there is
+a flat $R_j$-module $M_{n,j}$. Suppose these modules have transition
+maps inducing
+\[
+              M_{n,j+1}\otimes_{R_{j+1}}R_j=M_{n,j}
+\]
+whenever both sides are defined. Then
+\[
+ M_j=\prod_{\mathcal U}M_{n,j},\qquad M=\varprojlim_j M_j
+\]
+admit compatible identifications $M_j\simeq R_j^{(I)}$ and
+$M\simeq R\langle I\rangle_{\mathfrak m}$ for one index set $I$.
+Every compatible system of integral linear maps between such
+modules is represented by a matrix over $R$ whose columns tend to
+zero $\mathfrak m$-adically.
+
+For any radius $0<\rho<1$ in the value group of a finite extension
+of $E$, these matrices give analytic bounded operators on the
+orthonormalizable Banach modules
+\[
+ c_0(I,E)\widehat\otimes_E
+       E\langle\rho^{-1}X_1,\ldots,\rho^{-1}X_t\rangle.
+\]
+Their operator-valued power-series coefficients have norm at most
+one. The constructions apply term by term to bounded complexes,
+chain maps and homotopies with a common integral bound.
+\end{lemma}
+
+At fixed precision the coefficient ring is finite, so its scalar
+ultraproduct is the same ring and compatible reductions retain
+exactness. Lifting a basis of the residual module gives free
+modules at every truncation. Their inverse limit identifies the
+completed free sum and its continuous maps by the decay of their
+columns.
+
+\begin{proof}
+Deleting finitely many $n$ does not change an ultraproduct, so the
+occasional absence of small indices is harmless. The ring $R_j$ is
+finite. An ultraproduct of the constant family of rings $R_j$ is
+therefore $R_j$: a sequence takes one of its finitely many values
+on a set in $\mathcal U$.
+
+Ultraproducts of modules preserve exact sequences. A vector in a
+kernel is represented by vectors satisfying the defining equality
+on a set in $\mathcal U$, and a preimage can be chosen on that
+set; the complement does not affect its class. They also commute
+with finite direct sums and with every fixed finite matrix.
+Since $R_j$ is Noetherian, a finitely presented module has a free
+resolution whose terms in any fixed finite range have finite
+rank. The preceding observation applied to the first three terms
+of such a resolution gives
+\[
+ \operatorname{Tor}^{R_j}_1(Q,M_j)
+   =\prod_{\mathcal U}
+                 \operatorname{Tor}^{R_j}_1(Q,M_{n,j})=0
+\]
+for every finitely presented $Q$. This is the flatness criterion:
+tensor exactness can be tested on finite systems of linear
+relations, and those systems give precisely such presentations.
+Thus $M_j$ is flat. Quotient by the ideal
+$\mathfrak m^j/\mathfrak m^{j+1}$ commutes with the ultraproduct,
+because that ideal has a fixed finite set of generators. Consequently
+$M_{j+1}\otimes R_j=M_j$, and the transition maps are surjective.
+
+Choose a $k$-basis $(b_i)_{i\in I}$ of $M_1$ and lift it
+compatibly through these surjections. At level $j$ the resulting
+map $R_j^{(I)}\to M_j$ is surjective: express an element modulo
+the maximal ideal as a finite linear combination of the $b_i$,
+subtract this combination, and repeat in the next power of the
+maximal ideal. Its $j$-th power is zero, so only finitely many
+steps and finitely many basis elements are needed for each input.
+If $K_j$ is the kernel, flatness of $M_j$ gives
+$K_j\otimes k=0$. The nilpotence of the maximal ideal gives
+$K_j=\mathfrak mK_j=\mathfrak m^jK_j=0$, without a finite
+generation assumption. This proves the compatible free
+identifications. Taking their inverse limit gives exactly the
+displayed completed direct sum.
+
+A linear map sends each basis vector to a decaying column.
+Conversely such columns specify a continuous map: reduction
+modulo $\mathfrak m^j$ is the ordinary linear map on a direct
+sum, and the reductions are compatible. Expand every matrix
+entry as $\sum_\alpha a_{uv,\alpha}X^\alpha$. For each fixed
+$\alpha$ and fixed input column $v$, the coefficients
+$a_{uv,\alpha}$ tend to zero $\varpi$-adically as $u$ varies.
+They all lie in $\mathcal O$. The coefficient matrix therefore
+defines a bounded operator $T_\alpha$ on the corresponding
+$c_0$ spaces with $\|T_\alpha\|\le1$. The series
+\[
+                         \sum_\alpha T_\alpha X^\alpha
+\]
+converges in operator norm on every polydisc of radius $\rho<1$:
+the norm of its terms of total degree at least $N$ is at most
+$\rho^N$, and there are only finitely many monomials of each
+degree. This proves analytic, rather than merely pointwise,
+dependence. Products, differentials and homotopy equations hold
+modulo every $\mathfrak m^j$, hence in $R$, and hence after
+analytic evaluation. A common bound $|\varpi|^{-c}$ is treated
+by first multiplying each map by $\varpi^c$ and then undoing
+that fixed multiplication over $E$.
+\end{proof}
+
+The usual effective cyclic diamond groups give the rings in this
+lemma without replacing a finite character by a formal character.
+Indeed, if
+$\Delta_n=\prod_{i=1}^{t-1}\mathbf Z/2^{a_{i,n}}\mathbf Z$
+with $a_{i,n}\to\infty$, send its chosen generators to $1+X_i$
+and use $X_t$ for an integral weight coordinate. At fixed $j$ the
+relations $(1+X_i)^{2^{a_{i,n}}}-1$ vanish modulo
+$(\varpi,X_1,\ldots,X_t)^j$ for all sufficiently large $n$.
+For $1\le h<j$ the coefficient of $X_i^h$ has $2$-adic
+valuation at least $a_{i,n}-v_2(h)$, since
+$h\binom{2^{a_{i,n}}}{h}=2^{a_{i,n}}
+\binom{2^{a_{i,n}}-1}{h-1}$; terms of degree at least $j$
+already vanish. Thus the jet of $\mathcal O[\Delta_n][[X_t]]$ at the ideal
+generated by $\varpi$, $X_t$, and the generator differences is
+exactly $R_j$.
+
+\begin{lemma}\label{lem:jets-torsor-flatness}
+Let $Y\to X$ be a finite \'etale torsor for a finite group
+$\Delta$. On an affine open of $X$, let $\mathcal F$ be a
+quasicoherent coefficient module, flat over $\mathcal O$, and
+pull it to $Y$. Then its sections on $Y$ are flat as an
+$\mathcal O[\Delta]$-module. Their derived coinvariants equal
+the sections of $\mathcal F$ on $X$.
+The same statements hold for a bounded \v Cech complex whose
+intersections are affine, and for bounded cones of
+$\Delta$-equivariant chain maps between such complexes, with the
+induced maps downstairs.
+\end{lemma}
+
+\begin{proof}
+Write $X=\operatorname{Spec}B$ and $Y=\operatorname{Spec}C$.
+The torsor identity identifies $C\otimes_B C$, as a module with
+the deck action on one factor, with $\prod_\Delta C$ carrying
+the regular action. Faithfully flat descent along $B\to C$
+therefore identifies $C$ as a finite projective module of rank
+one over $B[\Delta]$. If $P=\Gamma(X,\mathcal F)$, then
+$C\otimes_B P$ is a direct summand of a finite direct sum of
+$B[\Delta]\otimes_B P=\mathcal O[\Delta]\otimes_{\mathcal O}P$.
+This last module is flat over $\mathcal O[\Delta]$ by the assumed
+$\mathcal O$-flatness of $P$, so the summand is flat as well.
+
+Coinvariants of $C$ over the group ring are $B$. The map is
+given by the torsor trace, as can be checked after the same
+faithfully flat extension: the coinvariants of the regular
+permutation module identify all basis vectors, and their sum
+map identifies the quotient with one copy of the coefficient
+ring. Tensor with $P$. The flatness just proved makes ordinary
+and derived coinvariants agree, giving $P$ with no division by
+$|\Delta|$. The argument applies on each of the stated affine intersections,
+and the trace maps commute with restriction. A bounded complex of
+flat modules computes its derived tensor. Ordinary coinvariants
+commute with the differentials and with the formation of the cone
+of an equivariant chain map. This proves the complex assertions.
+\end{proof}
+
+For a weight-dependent coefficient sheaf let $S$ be its
+commutative weight coefficient ring and suppose the sections
+$P$ downstairs are flat over $S$. The projective splitting
+over $B[\Delta]$ exhibits the upstairs sections as a summand
+of copies of $S[\Delta]\otimes_S P$. Tensoring on the right
+with this induced module amounts to forgetting the group
+action and tensoring over $S$ with $P$, which is exact.
+The summand is therefore flat over $S[\Delta]$. For a joint
+diamond and weight quotient $R$ the base change of this
+summand is flat over $R$, since tensoring an $R$-module with
+it is tensoring the underlying $S[\Delta]$-module with the
+original summand. Thus
+using the torsor calculation to verify joint-jet flatness also
+requires flatness of the coefficient module in the weight direction.
+
+\begin{proposition}\label{prop:jets-compact-centre}
+Suppose the integral jet complexes of Lemma~\ref{lem:jets-profree}
+come with a chain operator $F$ having a common integral bound.
+After augmentation $X_1=\cdots=X_t=0$, suppose its actual
+finite-stage operator factors, up to chain homotopy, as
+\[
+                    F_{n,0}\simeq\beta_n U\alpha_n
+\]
+through a fixed bounded integral Banach complex $B^\bullet$.
+Assume $U$ is an integral compact chain operator on $B^\bullet_E$,
+and the chain maps and homotopies realizing this factorization
+have bounds independent of $n$. Their reductions act on the
+augmented finite-stage jets at every precision where those jets
+are defined. Then $F_o$ has a compact chain
+representative on the analytic central fibre constructed above.
+
+If $H^i(B_E^\bullet)=0$ for $i\ne0$, every finite nonzero Riesz
+summand for the compact central representative constructed below
+has cohomology only in degree zero. Let $A=\kappa\alpha$ and
+$\beta$ be the limiting maps to and from
+the fixed old complex constructed below. If a nonzero class
+$b\in H^0(B_E^\bullet)$ satisfies $A\beta(b)=\lambda b$ for
+$\lambda\in E^\times$, a central window containing $\lambda$
+has positive-dimensional degree-zero cohomology. If in addition
+$H^i(B_E^\bullet)=0$ for $i\ne0$,
+Proposition~\ref{prop:window-deformation} gives a finite free
+module of positive rank on a joint diamond and weight polydisc.
+
+The old eigenclass hypothesis holds under the following finite-stage
+test. Suppose $dB_E^{-1}\subseteq B_E^0$ is closed. Fix one cocycle
+$b_0$ for $b$. Suppose that on a set in $\mathcal U$ the vectors
+$U\alpha_n\beta_n(b_0)-\lambda_n b_0$ belong to $dB_E^{-1}$,
+where the scalars $\lambda_n\in E$ are bounded and have nonzero
+ultrafilter limit $\lambda$.
+\end{proposition}
+
+Uniformly bounded maps from the augmented Taylor complexes into
+the old complex survive in the inverse limit of their finite
+jets. Compactness of the old operator lets its finite-rank
+approximations descend from the ultraproduct to a compact
+operator on that limit. The resulting factorization detects the
+nonzero central spectral summand in the required degree.
+
+\begin{proof}
+For a map whose norm is at most $|\varpi|^{-c}$, multiply it by
+$\varpi^c$ before taking reductions and divide by the same scalar
+after extending to $E$. This convention preserves the original
+maps, their factorization identities, and their eigenvalues.
+The degreewise augmentation of the jet construction is
+$c_0(I,\mathcal O)$ after completion. To see this directly,
+write the constant coefficients of a decaying family of power
+series: they tend to zero $\varpi$-adically. Its kernel is
+generated by the finitely many $X_i$, since every nonconstant
+monomial may be assigned to its first variable of positive
+degree and divided by it; this division decreases adic order
+by at most one and preserves the decaying-family condition.
+At every finite precision the same description follows from
+the flat modules and commutation of ultraproducts with a
+finitely generated ideal quotient. Thus it is the augmentation
+of the actual jet complexes, not an independently chosen
+specialization.
+
+For each degree put
+\[
+ B^{i,\mathcal U}=\varprojlim_j
+                 \prod_{\mathcal U}(B^i/\varpi^jB^i).
+\]
+The uniform maps $\alpha_n$ give a bounded map from the
+central fibre to $B^{\bullet,\mathcal U}$, while the maps
+$\beta_n$ on constant inputs give a bounded map
+$\beta:B^\bullet\to M_o^\bullet$. Compactness of $U$ makes its
+image on bounded sequences diagonal. More precisely, for any $j$ choose a finite-rank approximation $U_j$ with
+$\|U_j-U\|\le|\varpi|^j$. It preserves the unit lattice because
+$U$ does and $j\ge1$. Its image of the unit lattice is bounded in
+a finite-dimensional $E$-space and therefore totally bounded,
+since $E$ is locally compact. Its reduction modulo $\varpi^jB^i$
+is a finite set containing the entire reduction of the image of
+$U$. An ultrafilter chooses one value in that finite set.
+These values are compatible for different $j$, so they define
+a unique element of the complete lattice $B^i$. This constructs
+a bounded map $\kappa:B^{\bullet,\mathcal U}\to B^\bullet$.
+
+The operator $\beta\kappa\alpha$ is compact. For a finite-rank
+approximation $U_j$ of $U$, take the ultralimit in its finite
+dimensional range. This gives $\kappa_j$ of rank at most
+$\operatorname{rank}U_j$ and
+$\|\kappa-\kappa_j\|\le\|U-U_j\|$. Thus
+$\beta\kappa_j\alpha$ are finite-rank approximations converging
+in norm. Taking the uniformly bounded central homotopies through the
+augmented jets gives a bounded degree $-1$ map $H_o$ such that
+\[
+             F_o-\beta\kappa\alpha=d_oH_o+H_od_o.
+\]
+Indeed the equality holds on each finite precision after a fixed
+common clearing of denominators, so it holds on their inverse
+limit and after extending scalars to $E$. Use the common bases
+of Lemma~\ref{lem:jets-profree} to extend $H_o$ as a constant
+bounded map between the Banach spaces in adjacent degrees.
+Throughout the joint polydisc put
+\[
+             F'_x=F_x-d_xH_o-H_od_x .
+\]
+This is an operator-norm analytic chain map, since $d_x^2=0$.
+Its central value is the degreewise compact map
+$\beta\kappa\alpha$. The same bounded homotopy identifies $F'$
+with $F$ on the entire family and after specialization. In
+particular, any chain map commuting up to bounded homotopy with
+$F$ also commutes up to bounded homotopy with $F'$.
+
+Write $A=\kappa\alpha$ for the map to the fixed old complex.
+On cohomology $F'_o=F_o=\beta A$ factors through $H^i(B_E^\bullet)$.
+It is therefore zero for $i\ne0$, while on a nonzero Riesz
+summand it is invertible. Those cohomology groups of the
+summand vanish. For the old composite, $A\beta(b)=\lambda b$ with
+$\lambda\ne0$ implies $\beta(b)\ne0$ and
+$F'_o\beta(b)=\lambda\beta(b)$. Choose a threshold less than
+$|\lambda|$ which avoids the central spectral values. On its
+complement $\lambda-F'_o$ is invertible in each degree, and
+these inverses are chain maps. The eigenclass thus belongs
+to the finite summand, whose degree-zero cohomology is nonzero.
+
+To prove the finite-stage test, compactness of $U$ and boundedness
+of the maps identify $A\beta(b_0)$ with the norm ultralimit
+of $U\alpha_n\beta_n(b_0)$ in $B_E^0$, just as in the construction
+of $\kappa$. On the stated set the differences
+\[
+                w_n=U\alpha_n\beta_n(b_0)-\lambda_n b_0
+\]
+form a bounded family in the closed subspace $dB_E^{-1}$.
+The open mapping theorem for the bounded surjection of Banach
+spaces $d:B_E^{-1}\to dB_E^{-1}$ gives primitives of uniformly
+bounded norm. As elements of the old Banach
+space the $w_n$ converge along $\mathcal U$ to
+$A\beta(b_0)-\lambda b_0$. Closedness puts this limit in
+$dB_E^{-1}$ itself. Passing to cohomology gives the required
+equality with the original class $b$.
+Lemma~\ref{lem:jets-profree} gives the single operator-norm
+analytic family to which Proposition~\ref{prop:window-deformation}
+applies with chain operator $F'$.
+\end{proof}

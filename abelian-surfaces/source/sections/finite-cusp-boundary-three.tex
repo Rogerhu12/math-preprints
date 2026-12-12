@@ -1,0 +1,188 @@
+\begin{proposition}[The residual boundary at a finite Hilbert--Siegel level]
+\label{prop:finite-borel-serre-three}
+Let $F$ be totally real and let $X$ be the full Hilbert--Siegel
+variety of genus two at a finite level whose effective arithmetic
+subgroups are torsion-free. Let $k$ be a finite extension of
+$\mathbb F_3$ and let $\bar r:G_F\to\mathrm{GSp}_4(k)$ be
+continuous, unramified outside a finite set, with image containing
+a conjugate of $\mathrm{Sp}_4(\mathbb F_3)$. Suppose its good
+spin polynomials and its multiplier define the specified residual
+spherical Hecke character. Then its primary in
+$H^*(\partial\overline X^{\rm BS},k)$ vanishes. This holds for
+each fixed auxiliary level. The separating good prime may be
+chosen after fixing that level.
+\end{proposition}
+
+The Borel--Serre filtration expresses each proper boundary face
+in terms of a Levi space with coefficients in unipotent lattice
+cohomology. At a prime in a suitable narrow ray class, a central
+Levi translation acts trivially on those coefficients and on the
+base. A spherical polynomial divisible by the corresponding
+difference has nonzero residual reading on the prescribed
+symplectic class.
+
+\begin{proof}
+Use the standard torus
+$\operatorname{diag}(t_1,t_2,\nu/t_1,\nu/t_2)$.
+In the dual torus coordinates the four spin values are
+$x_0,x_0x_1,x_0x_2,x_0x_1x_2$, with multiplier $x_0^2x_1x_2$.
+The normalized discriminant polynomial of this representation is
+\[
+ d=(x_1x_2)^{-6}
+   \prod_{i<j}(v_i-v_j)^2,\qquad
+       (v_1,v_2,v_3,v_4)=(1,x_1,x_2,x_1x_2).
+\]
+This is integral and Weyl invariant. For the Siegel parabolic
+the central cocharacter $t\mapsto(t,t;1)$ of the Levi has
+dual monomial $x_1x_2$. For the Klingen parabolic it is
+$t\mapsto(t,1;1)$ with monomial $x_1$. In each case write
+$m$ for this monomial. The displayed formula is divisible by
+$m-1$, and the quotient is invariant under the Levi Weyl
+group since both $d$ and $m$ are invariant. For the Borel
+either factor may be used.
+
+One may work at a neat factorizable normal sublevel, so that
+the arithmetic groups acting effectively on the Levi spaces
+also have no torsion stabilizers. If the
+localized boundary vanishes there in every degree, the finite
+cover Hochschild--Serre sequence gives the same result at the
+given level: localization in the commuting good operators is
+exact and commutes with the finite group cochain groups in
+each degree. At a noneffective level use the finite effective
+group of the cover. No division by its order is required.
+Fix representatives of the cusps and level types at the finitely
+many nonhyperspecial places. The Borel--Serre stratification at
+finite level is the stratification of the adelically induced
+proper parabolic faces. Its open filtration and the corresponding
+cohomology sequences commute with good Hecke. This follows from
+the description of the faces as
+$G(\mathbb A_{F,f})\times^{P(\mathbb A_{F,f})}e(P)$ in
+\cite[Lemma~3.10]{NewtonThorneDerived}. One can equally form the
+faces in the adjoint symmetric domain: scalar arithmetic units
+acting trivially are divided out, and the unipotent groups and
+their root cocharacters are unchanged. The following calculation describes the actual
+action on the terms of the proper nilmanifold projection of
+such a face to its Levi locally symmetric space. These statements
+also apply with compact supports on the Levi base.
+
+The fibers have the form $\Gamma_N\backslash N(F\otimes\mathbb R)$
+for $N$ the unipotent radical, and $\Gamma_N$ the lattice cut
+out by the corresponding finite level. The cohomology in degree
+$b$ is $H^b(\Gamma_N,k)$. For a conjugate cusp write $U_{N,3}$
+for the closure of $\Gamma_N$ in $N(F\otimes\mathbb Q_3)$.
+The comparison
+\[
+ H^b_{\rm cont}(U_{N,3},k)\longrightarrow H^b(\Gamma_N,k)
+\]
+is an isomorphism, functorial for restrictions and conjugations.
+For clarity, the proof of
+\cite[Lemma~4.5]{NewtonThorneDerived} applies here to these
+split unipotent radicals. Strong approximation identifies the
+arithmetic lattices with dense subgroups of their compact
+adelic closures. One may check the cohomology comparison by
+successively quotienting by the last nonzero root-height group.
+At each step its intersection with the arithmetic lattice is
+a free abelian lattice, central in the remaining unipotent
+group. The projected arithmetic lattice has the same kind of
+central series. Closure at three takes this exact sequence
+to an exact sequence: in rational ordered root coordinates
+the finite-level conditions cut out a compact open subgroup
+at three and at the other primes. A point in a projected
+three-adic open, or in its central kernel, can be approximated
+by rational points obeying all the finite level conditions,
+by strong approximation for the split unipotent group and for
+its central vector group. Projecting commutes with closure
+by compactness. On a free abelian layer completion gives its
+three-adic lattice, and both cohomologies are the exterior
+algebra of its mod-three dual. The two Hochschild--Serre
+sequences now give the assertion by induction. Equivalently
+this is the nilpotent lattice completion argument of the cited
+lemma. In particular a change of level only at a place of
+residue characteristic different from three does not change
+this cohomology under restriction. The usual restriction--corestriction formula makes transfer equal
+to the index times the inverse of this restriction.
+
+The good spherical action on the Leray terms is the constant
+term to the Levi, acting on this cohomology local system.
+Here is the normalization in the situation used below.
+At a hyperspecial place $w$ let $K_w$ be the hyperspecial,
+and write $K_M=K_w\cap M(F_w)$ and $K_N=K_w\cap N(F_w)$.
+Iwasawa decomposition gives
+$G(F_w)/K_w=P(F_w)/(P(F_w)\cap K_w)$, with
+$P(F_w)\cap K_w=K_M K_N$. Group the cosets of a spherical
+double coset first according to their image in $M(F_w)/K_M$.
+The summands above one Levi coset are the cosets of the
+unipotent integral subgroups. Restriction on the unipotent
+cohomology lattice is the canonical identification just proved.
+Unipotent translations at $w$ induce the identity on its
+three-adic model: vectors and conjugations at $w$ have
+identity component at every place above three. Summing the
+unipotent cosets thus gives the constant-term integral with
+$K_N$ of volume one. This is the unnormalized Satake
+calculation of \cite[Lemmas~2.4, 2.7 and Corollary~2.6]{NewtonThorneDerived}.
+Changing between the two orders $mn$ and $nm$ or to normalized
+Satake introduces the usual powers of $q_w^{1/2}$. At the
+place used below $q_w=1$ in $k$, and choose the square root
+reducing to one. All these factors are one. The normalized
+spherical Satake isomorphism, with $q_w$ invertible, realizes
+$d$ as an actual good operator over $k$; the Weyl group here
+has order eight, invertible in $k$. Thus on the
+Leray terms the given spherical discriminant acts through
+$(m-1)$ times the spherical Levi element attached to the
+invariant quotient above. This argument takes place on the
+tower of all cusps at $w$; it allows a correspondence to permute
+cusps at the given finite level.
+
+The action of the specified central cocharacter of $M$ at
+$w$ is now explicit. Prescribe a narrow ray modulus on $F$
+including all bad level factors and the three-adic levels for
+the finitely many cusps just chosen. For each of their
+$U_{N,3}$ and each $b$, choose continuous cocycles for a
+basis of its finite $k$-cohomology. They factor through some
+finite congruence quotient in their arguments, by uniform
+continuity on the compact group. A sufficiently small
+three-adic unit inserted in the central cocharacter normalizes
+$U_{N,3}$ and acts trivially on this quotient. Enlarge the ray
+modulus accordingly. If $w=(a)$ with $a$ totally positive
+and $a$ congruent to $1$ modulo this modulus, the Levi
+correspondence for $m$ is the single central translation.
+If needed multiply the local uniformizer by a unit of $K_M$
+to use precisely $a_w$. The rational element defined by $a$
+cancels this translation on the adelic Levi quotient. Its
+remaining finite components belong to the relevant levels:
+at other hyperspecial places $a$ is a unit, and at the bad
+places this is the imposed ray congruence. On the coefficient
+at three they act trivially by the preceding comparison.
+On the archimedean Levi space a positive central translation
+is isotopic to the identity along its positive real
+one-parameter path, which commutes with the arithmetic group.
+It induces the identity also on compactly supported
+cohomology, since this isotopy over a compact time interval
+is proper. Thus $m-1$ acts by zero on every Leray term.
+
+It remains to choose one $w$ satisfying both requirements.
+The commutator of the image of $G_F$ contains
+$\mathrm{Sp}_4(\mathbb F_3)$, since the latter group is
+perfect. Indeed each short-root subgroup is in its commutator
+by conjugation with a diagonal sign element having root value
+$-1$. The commutator of the short roots $e_i-e_j$ and $e_i+e_j$
+gives the long root $2e_i$, with nonzero coefficient $2$ up
+to sign. Opposite long roots follow by Weyl conjugation, and
+elementary symplectic row reduction generates the group by
+these root subgroups. It contains an element $g$ of order five: its group
+order is divisible by five. Such an element has polynomial
+$\Phi_5$ since $3$ has order four modulo five, and the
+representation has dimension four and is faithful. Choose
+$h\in[G_F,G_F]$ mapping to $g$. It is trivial on every prescribed
+narrow ray class field, and on $F(\mu_3)$. Chebotarev in the
+compositum of these finite extensions with the residual
+representation field supplies $w$ outside all excluded primes
+with the stipulated ray generator, $q_w\equiv1\pmod3$, and
+Frobenius conjugate to $g$. Normalization by a common central
+spin scalar leaves $d$ unchanged. The value of $d$ at $g$ is
+nonzero because $\Phi_5$ is separable. Consequently this good
+operator is invertible on the prescribed primary, whereas its
+constant term acts by zero on every Leray term for each proper
+parabolic face. Localization and the finite stratification now
+give the asserted vanishing.
+\end{proof}

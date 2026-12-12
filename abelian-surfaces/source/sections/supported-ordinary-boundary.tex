@@ -1,0 +1,326 @@
+\section{A spherical operator on supported parabolic cochains at two}
+\label{sob:section}
+
+Let $F/\mathbf Q$ and the residual permutation action be as in
+Theorem~\ref{ofc:concentration}. Put
+\[
+ G_*=\operatorname{Res}_{F/\mathbf Q}\operatorname{GSp}_4
+      \times_{\operatorname{Res}_{F/\mathbf Q}\mathbf G_m}\mathbf G_m,
+ \qquad D=\operatorname{Res}_{F/\mathbf Q}\operatorname{Sp}_4.
+\]
+At a completely split good odd prime $q$ put
+$J=G_*(\mathbf Q_q)$, $K=G_*(\mathbf Z_q)$ in integral symplectic
+coordinates. For a standard parabolic $P=MN$ of $J$ put
+$K_M=M\cap K$, $K_N=N\cap K$. All inductions in this section are
+smooth and unnormalized; all Hecke actions use sums. At a finite
+level which is a quotient by a compact group the cohomology in
+question is derived invariant cohomology.
+
+\subsection{The sum constant term on derived invariants}
+
+\begin{lemma}\label{sob:constant}
+Let $k$ be any algebra over $\mathbf F_2$. Suppose $C$ is a
+bounded below complex of smooth $k[P]$-modules whose cohomology
+has trivial $N$-action. There is a natural identification
+\[
+ R\Gamma(K,\operatorname{Ind}_P^J C)
+       \simeq R\Gamma(K_M,C_N).
+\]
+A spherical operator $f$ acts, under this identification, by
+\[
+ f_P(m)=\int_N f(mn)\,dn,\qquad \operatorname{vol}(K_N)=1.
+\]
+If a central $z\in M$ acts locally unipotently on each $H^i(C)$,
+and $f_P$ belongs to the ideal of $[K_MzK_M]-1$ in the spherical
+algebra of $M$, then $f$ acts locally nilpotently on each
+cohomology group on the left. Local unipotence means that every
+vector is killed by some power of $z-1$.
+\end{lemma}
+
+Taking coinvariants under successive root groups reduces the
+computation to the Levi subgroup. The torus action on its
+coefficient factors then determines the action on the resulting
+constant term.
+
+\begin{proof}
+Coinvariants by $N$ are exact. Indeed ordered root coordinates
+give an increasing exhaustion of $N$ by conjugates of $K_N$
+under negative powers of a strictly contracting integral
+cocharacter of the split center of $M$. In this assertion
+the cocharacter can be taken in $D$: take the sum of the
+fundamental coweights for the omitted simple roots and clear
+denominators. The compact opens in the exhaustion are pro-$q$;
+averaging a smooth vector over one of them uses only the inverse
+of the order of a finite $q$-group. Its average is independent
+of the choice of open normal fixing subgroup and the kernel is
+the span of differences under that compact open. Thus compact
+coinvariants are exact and passing to the filtered union proves
+the assertion. The canonical map $C\to\operatorname{Inf}_M^P C_N$
+is a quasi-isomorphism since it induces the quotient by $N$ on
+cohomology.
+
+Restriction from $J$ to $P$ is exact and smooth induction is its
+right adjoint. This induction is exact here: the compact flag
+space $P\backslash J$ has local continuous sections given by
+translates of the opposite big cell. A finite clopen partition
+subordinate to these charts permits lifting the locally constant
+values of any section of a quotient on each piece; the lifts
+define a smooth function by equivariance. Indeed on $K$ a
+locally constant function into a discrete space has a common
+open right stabilizer by compactness, and $J=PK$ by symplectic
+integral basis extension for a saturated isotropic flag.
+To see the latter assertion, a primitive vector of such a
+flag has a partner with pairing one by unimodularity; split
+off the hyperbolic plane and continue on the projected
+saturated flag in its orthogonal complement. The resulting
+changes of basis can all have multiplier one.
+
+Resolve $C_N$ by a bounded below complex of smooth injective
+$M$-modules. Such resolutions exist: forgetting the action is
+exact with right adjoint smooth coinduction from the trivial
+subgroup, and embedding the underlying module in an injective
+module gives an embedding by adjunction, as is seen by evaluation
+at the identity. Inflation preserves injectives by exactness
+of coinvariants and induction does so by exactness of
+restriction. Restriction to the open compact $K$ or $K_M$
+preserves injectives as compact induction from an open subgroup
+is exact (a direct sum over cosets on underlying modules).
+Consequently ordinary invariants on these resolutions compute
+both derived objects. On each term evaluation at one identifies
+the two invariant modules: a value fixed by $K_M$ extends by
+$u(mnk)=mu(1)$, well defined because $P\cap K=K_MK_N$.
+
+For fixed representatives $m$ of $M/K_M$, the cosets $mnK$
+are indexed by $nK_N$. Indeed equality of two such cosets
+first implies equality of their projected Levi cosets and
+then equality modulo $K_N$. On evaluating the sum at one,
+each such coset contributes $f(mn)mu(1)$. This gives precisely
+the displayed integral, with no division by a Levi index.
+Thus the assertion holds on the resolutions, including the
+transfer multiplicities.
+
+Finally consider the spectral sequence
+\[
+ H^a(K_M,H^b(C_N))\Longrightarrow H^{a+b}(K_M,C_N).
+\]
+Each continuous cochain on a finite power of $K_M$ has finite
+image in the discrete module. A common power of $z-1$ kills all
+its values and centrality makes the action on these cochains
+the action on coefficients. Here continuous cochains compute
+the indicated derived invariants: the augmented homogeneous
+cochain resolution contracts on underlying modules by insertion
+of the identity, and its terms are coinduced from the trivial
+group, hence acyclic. For the latter claim, coinduction on
+a compact group is exact by lifting the finite image of a
+locally constant map, and takes injectives to injectives.
+Thus $z-1$ is locally nilpotent on every entry. Truncation in
+$b$ is functorial in the complex of $M$-modules, so the filtration
+is preserved by the spherical action and its central factor.
+Only finitely many pieces occur in any total degree. Applying
+one annihilating power at a time, beginning with the quotient
+by the next filtration step, proves local nilpotence on the
+abutment. The remaining factor commutes with $z$, proving the
+claim for $f$.
+\end{proof}
+
+The same calculation works in a category of almost modules
+over a valuation ring modulo two when powers annihilate the
+cohomology objects there, with a bound allowed to depend on
+the degree. Here is a precise version avoiding any choice of
+representatives of almost elements. Localize complexes of
+ordinary smooth modules at maps with almost zero cohomology.
+The functors of exact induction and coinvariants preserve this
+class of maps, by exactness and linearity. Derived invariants
+of a compact group preserve it on uniformly bounded below
+complexes: an annihilating scalar acts by zero on the cohomology
+of a module it kills, and extensions of almost zero modules are
+almost zero since the almost ideal is idempotent. Apply the
+same finite filtration in each degree. All the identifications
+therefore descend. A zero power of $z-1$ on a cohomology
+object in the localized category induces a zero power on its
+derived invariant cohomology. Adding the finitely many powers
+in a fixed total degree suffices. No vanishing of the higher
+cohomology of an even finite quotient has been used.
+
+\subsection{One integral spherical lift for both maximal parabolics}
+
+\begin{lemma}\label{sob:detector}
+Fix a finite exclusion set and a narrow ray modulus of $F$.
+There is a completely split odd $q$ outside the set with a
+totally positive generator $\pi_v$ of each $v\mid q$ satisfying
+the imposed congruences, and an integral sum operator
+$\mathcal D_q$ supported on $K D(\mathbf Q_q) K$, with the
+following properties.
+\begin{enumerate}
+\item Its value at any integral spherical character with residual
+spin roots the prescribed four roots at each $v$, up to a common
+scalar at that place, is a unit.
+\item For either maximal parabolic of the rational group, the
+sum constant term of $\mathcal D_q$ modulo two belongs to the
+ideal of $[K_Mz_vK_M]-1$ for each $v\mid q$. Here $z_v$ is
+trivial off $v$ and is the value on $\pi_v$ of a primitive
+central cocharacter of the local derived-group Levi. The
+cocharacter can be taken to scale the marked isotropic subspace
+by $a$, the dual quotient by $a^{-1}$, and the remaining
+symplectic quotient by one.
+\end{enumerate}
+The same operator on the full product of similitude groups
+uses the same derived representatives and sum multiplicities.
+\end{lemma}
+
+First enlarge the modulus so its conjugates can be handled on one
+level. The derived representatives and their multiplicities
+determine the scalar after summing, so its reduction decides
+whether the operator is a unit.
+
+\begin{proof}
+Enlarge the modulus to a Galois-stable one by taking the
+least common multiple of its conjugates. The commutator and
+ray-field argument in the proof of
+Theorem~\ref{ofc:concentration} gives $q$ and the generators,
+with five-cycles at all its places. At one such place use
+the diagonal coordinates
+$(t_1,t_2,\nu/t_2,\nu/t_1)$, and write $x_i$ for the monomial
+of the cocharacter varying $t_i$ alone. In the full dual
+torus the spin characters are
+$x_0(1,x_1,x_2,x_1x_2)$: the four cocharacters with multiplier
+$a$ and each $t_i$ either $1$ or $a$ form the minuscule
+orbit. Put
+\[
+ V=(1,x_1,x_2,x_1x_2),\qquad
+ \delta_v=(x_1x_2)^{-6}\prod_{i<j}(V_i-V_j)^2.
+\]
+This expression is unchanged by permutations of the entries
+and simultaneous scaling, since the denominator is
+$(\prod_i V_i)^3$. It is therefore invariant under the Weyl
+group, which permutes the original four characters. It involves
+only the derived cocharacter lattice, in particular it is
+defined for $G_*$ without an independent multiplier at each
+place.
+
+Over $\mathbf F_2$ take the inverse spherical transform of
+$\prod_{v\mid q}\delta_v$ for $D$. Indeed
+\cite[Equation~(3.5) and Proposition~3.6]{livGross}
+apply to these split groups with $q$ invertible and the
+chosen square root of $q$ equal to one modulo two. The
+distinct orbit sums of cocharacters form a basis of the
+invariant module before and after reduction, so no invertibility
+of the Weyl order is required. Lift the finitely many double
+coset coefficients to zero or one over $\mathbf Z_2$.
+
+To pass to $J$ or the full group, the corresponding compact
+subgroup is the product of its derived integral subgroup
+with the diagonal section of its multiplier units
+$(1,1,u,u)$. This section normalizes the derived integral
+subgroup and commutes with the diagonal Cartan representatives.
+The right cosets of a derived Cartan double coset therefore
+remain a complete list after enlargement of the compact
+subgroup: existence follows by moving the unit section through
+the representative, and equality can be tested in the derived
+group by taking multipliers. The unipotent groups in the
+spherical integrals are unchanged. For a torus term to
+contribute, its multipliers must be units, so after removing
+the integral section its value is exactly the derived one.
+This proves the asserted compatibility and defines $\mathcal D_q$.
+
+Transitivity of the sum constant term follows by decomposing
+the upper unipotent as the product of the upper unipotent
+in $M$ and $N$. The two integral compact subgroups give the
+same decomposition and product measure, as conjugation by
+the unipotent factor has determinant one. Taking the transform
+in $M$ thus gives the same product of $\delta_v$.
+For a marked first line the monomial of $z_v$ is $x_1$;
+for a marked plane it is $x_1x_2$. Both are primitive in the
+indicated central cocharacter lattices. In each case subtracting
+one gives a factor of a difference in the product, and the
+quotient is Levi invariant since the factor is invariant
+and the Laurent polynomial ring has no zero divisors.
+The Levi spherical isomorphism now gives the claimed divisibility;
+a central translation has transform its monomial, with
+no index. Reversing the choice of translation replaces the
+factor by a unit multiple. Finally the residual roots are the
+distinct roots of $\Phi_5$ times a scalar, so the value of
+the product is nonzero after reduction. This proves the unit
+assertion.
+\end{proof}
+
+\subsection{Exclusion before taking rational support functors}
+
+\begin{proposition}\label{sob:exclusion}
+Fix the modulus and exclusions before choosing $q$ as in
+Lemma~\ref{sob:detector}. Let $\psi$ be one of the integral
+characters there, over the integers $\mathcal O$ of a finite
+extension $E$ of $\mathbf Q_2$. Use $\mathcal O$-linear operators
+on integral objects and a common coefficient field containing
+$E$ on all rational objects. Suppose a rational cohomology
+space $W$ with its good Hecke action injects equivariantly
+into a cohomology group of a filtered complex $B$ with a
+finite filtration preserved by $\mathcal D_q$. Make the
+following assumptions on each graded piece.
+\begin{enumerate}
+\item It is obtained by functorial operations on diagrams of
+complexes $A[1/2]$, with $A$ derived two-complete and carrying
+the indicated integral operator. The operations are linear over this field
+on maps and preserve equivalences, and induce the indicated
+operator. Different graded pieces may have different diagrams.
+\item At each test in this diagram the derived reduction
+$A/2$ with its operator is the compact descent
+$R\Gamma(K,\operatorname{Ind}_P^J C)$ for one of the parabolics
+in Lemma~\ref{sob:detector}, or a finite extension of such
+objects with the operators. Here $C$ satisfies
+Lemma~\ref{sob:constant}, with a locally unipotent action of
+at least one of the corresponding $z_v$. In the almost version
+require an annihilating power on each cohomology object, allowed
+to depend on the test and degree.
+\end{enumerate}
+Then the generalized $\psi$-space in $W$ is zero. It suffices
+to have these assumptions after a scalar extension detecting
+vanishing.
+\end{proposition}
+
+\begin{proof}
+Put $h=\psi(\mathcal D_q)$ and $u=\mathcal D_q-h$.
+By the two lemmas the endomorphism $\mathcal D_q$ acts locally
+nilpotently on the cohomology of $A/2$, while $h$ is a unit.
+On any element the inverse of $u$ on cohomology is
+\[
+ -h^{-1}\sum_{j\ge0}(\mathcal D_q/h)^j,
+\]
+with only finitely many nonzero terms. In the almost version
+use the finite geometric sum in each degree. For a finite
+extension the assertion that $u$ is an equivalence passes
+through each triangle. Hence $L=\operatorname{cone}(u:A\to A)$
+has $L/2=0$. Multiplication by two on $L$ is therefore an
+equivalence and $L/2^s=0$ for every $s$. Since taking the
+cone commutes with the derived inverse limit defining
+completeness, $L=0$. If the calculation of the reduction
+is only up to almost isomorphism, the same argument gives
+$L/2^s$ almost zero for each $s$, by the triangles for
+successive powers of two. The inverse limit remains almost
+zero for the uniformly bounded below complexes of sections
+used here: derived products preserve this assertion by
+the cohomology spectral sequence, since multiplication by
+every element of the almost ideal is zero on a family of
+almost zero modules and therefore on each derived product
+of that family. The fiber of the difference map on products
+is then almost zero, since the ideal is idempotent. It
+suffices in this version to have completeness up to almost
+isomorphism and a common lower bound for the reductions.
+After inverting two the cone is zero.
+
+Equivalences of diagrams are detected objectwise. Consequently
+$u$ is an equivalence after rationalization and after the
+specified operations, including derived invariants and support
+cones if present. Passing through the finite filtration now
+gives an equivalence on $B$. In the target cohomology no
+nonzero element is killed by any power of $u$; on the image
+of each generalized $\psi$-vector some such power is zero.
+Injectivity proves the assertion.
+\end{proof}
+
+This argument makes no exchange between inverting two and
+taking infinite arithmetic invariants. In particular it
+requires neither a common integral model for different lower
+Shimura varieties nor a common exponent for all lengths in
+a resolution. The input about $A/2$ concerns the original
+complex before rational spectral projection.

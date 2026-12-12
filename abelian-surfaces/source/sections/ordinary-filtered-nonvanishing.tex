@@ -1,0 +1,234 @@
+\section{From a filtered ordinary primary to a classical eigenclass}
+\label{ofn:section}
+
+The ordinary construction has produced an arithmetic eigenspace
+and a collection of horizontal operators. To reach classical
+coherent cohomology the next argument identifies the marked
+character on a filtered space, using the flag comparison to
+retain the same local and central parameters.
+
+\begin{lemma}\label{ofn:cube}
+Let $I$ be an ordered finite set, $W$ a finite dimensional
+vector space over a field of characteristic zero, with increasing
+filtration $0=F_{-1}\subset F_0\subset\cdots\subset F_{|I|}=W$.
+Let $N_i$, $i\in I$, be commuting square-zero operators
+with $N_i F_j\subset F_{j-1}$. Suppose
+\[
+ \operatorname{gr}_j W=\bigoplus_{|S|=j} W_S
+\]
+and the degree minus one component of $N_i$ vanishes on $W_S$
+for $i\notin S$, while for $i\in S$ it equals
+$c_i u_{S,i}: W_S\to W_{S\setminus\{i\}}$ for a scalar
+$c_i\ne0$ independent of $S$. If
+\[
+ \bigcap_{i\in I}\ker N_i\not\subseteq \sum_{i\in I}N_iW,
+\]
+then the complex of the $W_S$ with differential
+\[
+ d|_{W_S}=\sum_{i\in S}(-1)^{\#\{s\in S:s<i\}}u_{S,i}
+\]
+has nonzero cohomology, with $W_S$ placed in degree $b-|S|$
+for any fixed $b$.
+\end{lemma}
+
+Anticommuting auxiliary generators combine the commuting square-zero
+operators into a single differential. A common kernel vector outside
+the sum of the images gives a nonzero cohomology class for this
+differential. On the associated graded, a change of coordinates
+recovers the signed cube differential, whose acyclicity would allow
+every cycle to be removed one filtration step at a time.
+
+\begin{proof}
+Replace $N_i$ by $c_i^{-1}N_i$. Commutation on the second
+successive quotient shows that the two unsigned composites
+around each face agree, so $d^2=0$. Introduce the algebra
+$A$ with generators $e_i$ satisfying $e_i^2=1$ and
+$e_ie_j=-e_je_i$ for $i\ne j$. The increasing products
+$e_S$ form a basis. Reordering and canceling proves spanning.
+For independence take the vector space on all subsets and
+let $e_i$ toggle membership of $i$, multiplying by
+$(-1)^{\#\{s\in S:s<i\}}$ on the vector of $S$. Toggling
+twice has sign one, and for distinct indices exactly one
+of the two possible orders changes that sign. This is a
+representation of $A$, and the increasing products applied
+to the empty subset give distinct basis vectors.
+
+Consider the endomorphism
+\[
+ \partial=\sum_{i\in I}N_i\otimes L_{e_i}
+ \qquad\text{of }W\otimes A
+\]
+where $L$ denotes left multiplication. Its square vanishes:
+the diagonal terms use $N_i^2=0$, and the other terms cancel
+in pairs. Take $w$ in the intersection of the kernels but
+outside the sum of the images. Then $w\otimes1$ is a cycle.
+If it were a boundary, the coefficient of the empty product
+in that boundary would put $w$ in the sum of the images.
+
+On the associated graded for $F_j\otimes A$, the component
+lowering the index by one is conjugate to $d\otimes1$.
+Indeed on $W_S\otimes A$ change coordinates by left
+multiplication by $e_S$, which is invertible. For $i\in S$,
+\[
+ e_i e_S=(-1)^{\#\{s\in S:s<i\}}e_{S\setminus\{i\}} .
+\]
+This calculation uses the same $c_i$ at every vertex in
+direction $i$.
+
+If the displayed complex for $d$ were acyclic, its tensor
+with $A$ would be acyclic. For any $\partial$-cycle in
+$F_j\otimes A$ its leading class would then be the boundary
+of a class of index $j+1$ for the index-lowering component.
+At the top index this says that the leading class is zero.
+Otherwise lift that class arbitrarily to $F_{j+1}\otimes A$
+and subtract its $\partial$-boundary. The new cycle has
+index at most $j-1$. Descending to $-1$ expresses every
+cycle as a boundary, contradicting $w\otimes1$. This proof
+does not require that the filtration split compatibly with
+any of the operators.
+\end{proof}
+
+\begin{proposition}\label{ofn:donor}
+Let $D/F$ be a donor of Proposition~\ref{gd:geometric-seed}
+with the ordering of Section~\ref{og:section}. In the original
+tower take the entire primary $J_x$ of Corollary~\ref{ors:target}
+and write $C=\mathbf C_2$. On $J_x\otimes_E C$ use the
+operators $\Theta_\tau$ of Proposition~\ref{oc:partial-sen}.
+The joint generalized $(-2)_\tau$ part $\mathcal P$ is
+nonzero. Its operators $N_\tau=\Theta_\tau+2$ commute,
+square to zero and satisfy the kernel condition of
+Lemma~\ref{ofn:cube}. The same statement holds for the
+corresponding whole primary of the effective Verma
+calculation in Proposition~\ref{ov:comparison}, with the
+operators transported through that identification.
+\end{proposition}
+
+The geometric marking fixes the local data on the chosen field.
+The filtered comparison then controls the four labelled weights
+and the action on the eigenspace needed for classical
+nonvanishing.
+
+\begin{proof}
+The geometric construction gives $F/\mathbf Q$ Galois,
+simultaneous $S_5^d$ on the five unmarked letters and an
+ordinary dyadic representation with distinct unit roots.
+For the latter distinction it suffices to use distinctness
+of the four roots of the good special fiber. Let $P_\infty$
+be the marked branch point. In an odd degree model
+$y^2=f(x)$ with this point at infinity, the classes of
+$P_i-P_\infty$ for the five other branch points have order
+dividing two, by the divisors of $x-x(P_i)$, and sum to
+zero by the divisor of $y$. There is no shorter relation:
+after taking the complement one would have a function with
+at most a double pole at $P_\infty$ and prescribed simple
+zeros at one or two distinct branch points. Such functions
+are spanned by $1,x$, since every regular function on the
+affine smooth curve has form $a(x)+b(x)y$ and the two pole
+orders have opposite parity. A nonconstant linear polynomial
+in $x$ has a double zero at a branch point if it vanishes
+there. The classes therefore generate all sixteen geometric
+two-torsion points, and the module is the five-letter
+permutation module modulo constants, equivalently its
+sum-zero summand since five is odd. Thus Theorem~\ref{ofc:concentration} gives both
+finite-level hypotheses in Section~\ref{oc:section}, and
+Lemma~\ref{og:a5} gives absolute irreducibility with the
+required normal $A_5$. The conditions at real places in
+Section~\ref{og:section} hold since every complex conjugation
+is a double transposition.
+
+At the closed point $x_D$, the exponents of the ordered
+surface characters on units are $0,0,-1,-1$. Those of
+$d_i=u_i\epsilon^{i-1}$ are therefore $0,1,1,2$.
+Lemma~\ref{ao:ordinary} gives compact weight $(1,1;2)$,
+and the sum character has valuation zero on the original
+positive operator since the $d_i$ come from compact Galois
+groups. The scalar character there and the fixed smooth
+tame center give precisely $\Omega$ of Section~\ref{oc:section}.
+Theorem~\ref{oc:matrix} supplies the rank-four representation
+on the whole primary. At its closed point the good polynomials
+are those of $H^1(D)\epsilon^{-2}$ by
+Corollary~\ref{ors:target}. The latter is irreducible by
+the irreducibility of its reduction: intersection with a
+proper nonzero invariant subspace would give a saturated
+sublattice with nonzero proper reduction. Chebotarev and
+semisimple character comparison thus identify the closed
+representation itself, since a representation with irreducible
+semisimplification is irreducible. Its local ordinary
+characters and Hodge--Tate property are the ones fixed in
+Section~\ref{og:section}.
+
+All the hypotheses of Theorem~\ref{af:artin} are now met.
+In its tensor description each operator acts on its own
+rank-two factor of the indicated primary, with square zero,
+giving commutation and nilpotence. That theorem supplies
+a vector outside the sum of the images, in particular
+nonvanishing. The comparison with the effective Verma
+calculation is first made over $E$ on the finite whole
+primary by Proposition~\ref{ov:comparison}. One then extends
+this finite-dimensional isomorphism to $C$ and transports
+the operators. This last assertion concerns those transported
+operators only.
+\end{proof}
+
+\begin{corollary}\label{ofn:geometric-test}
+In Proposition~\ref{ofn:donor} suppose there is a finite
+filtration $0=F_{-1}\subset F_0\subset\cdots\subset F_d=\mathcal P$
+preserved by the original Hecke action, with
+$\operatorname{gr}_j\mathcal P=\bigoplus_{|S|=j}W_S$
+indexed by subsets of the embeddings, satisfying the following
+properties.
+\begin{enumerate}
+\item Each $N_\tau$ lowers filtration by one. Its first
+component on the graded pieces $W_S$ of index $|S|$ is a
+fixed nonzero scalar in direction $\tau$ times the unsigned
+Cousin arrow to $W_{S\setminus\{\tau\}}$ if $\tau\in S$,
+and zero otherwise.
+\item The alternating complex of these arrows, with $W_S$
+in degree $3d-|S|$, computes after extension to $C$ the
+cohomology of a Hecke-stable direct summand in the original
+good Hecke primary of the parallel $(1,1;-2)$
+canonical or subcanonical coherent complex on a smooth
+proper toroidal compactification at a neat finite level.
+This summand may impose the specified compact character and
+positive torus refinement after the weight twist. The comparison
+intertwines the full good spherical action,
+uses the full finite labels and removes the
+algebraic weight from the compact character, leaving smooth
+center $|\cdot|^2$.
+\end{enumerate}
+Then this classical primary contains a nonzero simultaneous
+eigenclass in degree $j$ with $2d\le j\le3d$. The surface
+$D/F$ has a fixed holomorphic cuspidal source of parallel
+weight $(2,2)$ realizing its first cohomology for every
+coefficient prime.
+\end{corollary}
+
+\begin{proof}
+The given filtration and Proposition~\ref{ofn:donor} satisfy
+Lemma~\ref{ofn:cube} with $b=3d$ and $I$ the $d$ embeddings.
+The alternating complex consequently has nonzero cohomology
+in the stated range. The cohomology of this direct summand embeds into that of
+the original primary because its inclusion has a retraction.
+The finite-level complex has finite
+dimensional cohomology and extension from $E$ to $C$ is
+faithfully flat, so the corresponding primary was nonzero
+over $E$ after splitting the character. On this primary the
+commutative Hecke image is a local Artin algebra. The last
+nonzero power of its maximal ideal applied to the cohomology
+is killed by that ideal; any nonzero vector in this subspace
+is an exact eigenclass. This argument takes the socle only
+after computing cohomology.
+
+At every good odd place the original Betti polynomial is
+the characteristic polynomial of
+$\rho_{D,2}\epsilon^{-2}$ by the normalization checked in
+Corollary~\ref{ors:target}; in the integral spherical
+generators this is precisely the $P_v$ of
+Proposition~\ref{ncs:native-classical}. The geometric
+endomorphisms of $D$ are $\mathbf Z$ by
+Proposition~\ref{gd:geometric-seed}, so its endomorphism
+algebra over $F$ is $\mathbf Q$. Apply
+Proposition~\ref{ncs:native-classical} to the identity
+extension of $F$ at coefficient prime two with this
+eigenclass. It gives the stated single source.
+\end{proof}

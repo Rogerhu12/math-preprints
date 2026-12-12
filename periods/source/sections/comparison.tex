@@ -1,0 +1,341 @@
+\section{A mean order bound for arithmetic subquotients}
+\label{sec:comparison}
+
+We need to bound the average vanishing order on a subquotient
+defined by an arithmetic orbit. Proposition~7.1 of \cite{Monodromy}
+treats chains of sub-mixed Hodge structures. In our application
+we have no such Hodge-theoretic description of the chain. The proof of
+\cite[Theorem~7.3]{Monodromy} uses a lower bound from a single
+weight on a fixed quotient. We use two single-weight filtrations,
+one for each direction of the estimate, on a chain which may vary
+with the approximation. The resulting constant uses the weights
+and Hodge indices of the ambient system.
+
+\subsection{Hypotheses and bound}
+
+Use $W,x,f$, the fine sheets $S_K$ and the exponents
+\eqref{eq:exponents} of Section~\ref{sec:inputs}. Let $U$ be a
+compatibly presented system of rank $r_0$, with Betti lattice
+$\Lambda$. Fix a descending, exhaustive and separated algebraic
+filtration $F$ on its de Rham bundle, indexed by the integers,
+satisfying
+\[
+       \nabla F^j\subset F^{j-1}\otimes\Omega^1_{W/k}.
+\]
+Include the fixed spreading for $(U,F)$ required by
+\cite[Theorem~5.5]{Monodromy} before forming $D_K/E_K$ and its
+arithmetic image $\Gamma_K$ acting on $\Lambda\otimes\Z_2$.
+Let $a\ge0$ be an integer bounding the absolute values of the
+weights and the Hodge indices on $U$. The index range of $F$ is
+fixed as $K$ tends to infinity and can be arbitrarily large
+relative to $a$.
+
+In this section $P_0\subset P\subseteq U_B$ denotes a chain of rational
+subspaces of low height, stable under $\Gamma_K$ after extension
+to $\Q_2$. The chain may vary with $K$. Put
+\[
+ Q=P/P_0,\qquad q=\dim Q>0,\qquad
+ L_Q=(P\cap\Lambda)/(P_0\cap\Lambda).
+\]
+All intersections are saturated. Low height gives a unimodular
+basis of $\Lambda$ of low height adapted to the chain. Indeed,
+clearing denominators and dividing by the gcd gives a primitive
+vector in the smallest nonzero space. Extend it by the Euclidean
+algorithm and induct on the remaining coordinates. In fixed
+dimension the basis changes and their inverses stay of low height.
+Use the resulting bases on the subquotients.
+
+For $b\in S_K$ let $F_b$ denote the pullback of $F$ to Betti
+coordinates. We impose two more conditions.
+\begin{enumerate}
+\item A replacement $\widetilde F_b$ has distance $o(e^{-CK})$
+from $F_b$ for every fixed $C>0$, uniformly in $b$, in the
+maximum norm of the differences of the orthogonal projections
+onto corresponding steps. There is a basis simultaneously adapted
+to $\widetilde F_b,P_{\C},(P_0)_{\C}$, with matrix and inverse
+of norm at most $\exp(O(K^\gamma))$, uniformly in $b$.
+Here each step and each subspace is spanned by a subset of the
+basis. The induced filtration
+\[
+   (F'_b)^j=
+   \big((\widetilde F_b^j\cap P_{\C})+(P_0)_{\C}\big)/(P_0)_{\C}
+\]
+has nonnegative indices.
+\item There is a single integral row $e\in L_Q^\vee$ of low height
+at this scale which annihilates $(F'_b)^1$ for all $b\in S_K$.
+Its translates satisfy
+\[
+ s_K=\big[L_Q^\vee\otimes\Z_2:
+             \langle e g\mid g\in\Gamma_K\rangle_{\Z_2}\big]
+       \le K^{o(1)} .
+\]
+\end{enumerate}
+For a filtration $D$ write $h(D)=\sum_j j\dim\operatorname{gr}^j_D$.
+Thus $h(F'_b)=\sum_{j\ge1}\dim(F'_b)^j$.
+
+\begin{proposition}[Mean order on an arithmetic subquotient]
+\label{prop:mean}
+Put $\eta_0=\eta_0(\beta_+)>0$ as in
+\cite[Theorem~5.2]{Monodromy}. Under the hypotheses above, there
+are points $b_K$ in the original marking packets constructed below
+such that
+\[
+  \limsup_{K\to\infty}\frac{h(F'_{b_K})}{q}
+     \le \frac{3-2\eta_0}{\eta_0}\,a .
+\]
+It suffices to impose the fiber conditions at all embeddings in
+the packets used below, including the original one. If the
+dimensions of all steps are constant in each original packet,
+the same bound holds for any choice from these packets. If they
+are constant throughout $S_K$, the inequality holds pointwise
+on the entire sheet for all sufficiently large $K$.
+\end{proposition}
+
+\subsection{Comparison results used in the proof}
+
+We recall the parts of \cite[\S5]{Monodromy} that we use as
+inputs. A complex wire for a lattice on a band of $l$ binary digits
+uses two copies of the lattice modulo $2^l$. A digit at position
+$j$ has normalized coordinate $j\log 2/\log K$. Sizes and the order
+on states refer to the limiting calculus of
+\cite[\S5.1]{Monodromy}, along a nonprincipal ultrafilter on the
+scales. The sizes below are already normalized limits.
+
+\paragraph{Residues and rows.}
+We use the wire convention of \cite[\S5.1]{Monodromy}, in which
+$X\le Y$ means that the identity on wires is an arrow from $X$
+to $Y$. Size increases in this order. Taking the subgroup
+residue or quotient residue preserves order, and the sizes of
+graded factors add. For a map $f$ on wires, $f_!X\le Y$ exactly
+when $f$ is an arrow from $X$ to $Y$. These rules follow from
+\cite[Theorem~D.9 and \S D7]{Adelic}. In particular, taking a subquotient,
+grading by subbands and pushing forward by a row are finite
+positive primitive operations. For the last operation one takes
+the product with the cold state on the target and the quotient
+residue along $[f,1]$.
+
+We need the two inequalities \cite[(5.1)--(5.2)]{Monodromy}.
+For a bounded family of rows $f_i$ whose joint kernel has logarithmic
+order $o(\log K)$ one has
+\[
+      \operatorname{size}(X)\le
+         \sum_i\operatorname{size}\big((f_i)_!X\big).
+\]
+For an integral or dyadic integral map $f$ and a bounded
+subdivision into bands $J$, with graded states $X_J$ and reduced
+maps $f_J$, one has
+\[
+     \sum_J\operatorname{size}\big((f_J)_!X_J\big)
+                       \le\operatorname{size}(f_!X).
+\]
+The first inequality uses the simultaneous map to the product
+of the row targets and the bound on the loss of size in
+\cite[Lemma~5.1]{Monodromy}. The second follows by grading the
+arrow $X\to f_!X$.
+
+\paragraph{Flag states.}
+In a fixed grid, \cite[Theorem~5.2]{Monodromy} assigns a state
+$L(V,D;G)$ to a lattice with increasing weight filtration,
+descending active flag $D$ and descending dormant flag $G$.
+The flags may be arbitrary within fixed ranges. On a sufficiently
+large band $[-R,R]$ the size is
+\begin{equation}\label{eq:cmp-size}
+ \operatorname{size}L(V,D;G)=
+  2R\dim V-\operatorname{wt}(V)+2\eta h(D)+2(1-\eta)h(G),
+\end{equation}
+where $\operatorname{wt}(V)=\sum_m m\dim\operatorname{gr}^W_m V$
+and $\eta_0\le\eta\le1$. The active length $\eta$ is common to
+constructions in a given grid. The lower bound $\eta_0$ is
+independent of ranks and index ranges. Integral filtered maps
+of subpower size that respect both flags give arrows. We use the
+stability and residue clauses of the theorem below.
+
+\paragraph{Transport.}
+For $U$ the active flag is $F_b$ and the dormant flag is the Hodge
+filtration $G_b$. Theorem~5.5 of \cite{Monodromy} compares any
+prescribed finite list of sizes obtained by the preceding finite
+operations on the actual states $L(U_B,F_b;G_b)$. The points
+must be conjugates with the packet conditions of that theorem.
+The instructions on both real copies must agree under arithmetic
+transport. Their number and the normalized band endpoints are
+bounded independently of $K$. The theorem selects one embedding
+in each packet, grids for those embeddings, and common exponents
+$\beta\in[\beta_-,\beta_+]$ converging to a generic exponent.
+Each listed measurement then has the same limiting size in every
+packet. The thresholds on $R$ can be fixed before choosing the
+embeddings and grids \cite[\S5.3, Common choices]{Monodromy}.
+
+\subsection{Proof of Proposition~\ref{prop:mean}}
+
+\begin{proof}
+We first specify the packets at scale $K$. Choose translates
+$e_i=e g_i$, $1\le i\le q$, forming a $\Z_2$-basis of the orbit
+module. This is possible by selecting a basis modulo twice that
+module from its generators and applying Nakayama's lemma. Choose
+$\epsilon>0$ with $\epsilon r_0^2<\alpha-\alpha_0$ and set
+$m=\lfloor\epsilon\log_2 K\rfloor$. Mark a basis of $\Lambda$
+modulo $2^m$. Its orbit gives a connected finite \'etale cover
+of $D_K$ of degree $D\le 2^{m r_0^2}$. Take the original packet, indexed
+by $\ast$, and packets indexed by $i$ for the markings translated
+by $g_i$. Repeated markings can use the same packet.
+
+By \cite[Lemma~4.2 and the subsequent transport construction]{Monodromy}
+these are packets of embeddings of the residue field of one
+closed point on this cover. With the notation of
+Section~\ref{sec:inputs} we obtain
+\[
+ (1+H+\log K)/\delta
+       \le D K^{\alpha_0}
+       \le K^{\alpha_0+\epsilon r_0^2}<K^\alpha .
+\]
+Their images on the fine sheet converge uniformly to the chosen
+lift of $x$. Adjoining the remaining finite data and taking all
+extensions of each embedding preserves the masses. This verifies
+the packet requirements of \cite[Theorem~5.5]{Monodromy}.
+
+To prove the stated limsup bound, suppose that on a subsequence
+the minimum ratio in each original packet exceeds the asserted
+bound by a fixed positive amount. Pass to a subsequence with
+$q$ constant and take the limiting calculus there.
+
+\smallskip
+\noindent\emph{The measurements.}
+Choose the grid ranges to include the flags below, and $R$ large
+enough for all size and residue formulas. On the full band
+$[-R,R]$, take the residue of $L(U_B,F_b;G_b)$ by first restricting
+to $P$ and then quotienting by $P_0$. Denote it by $X_Q$.
+Subdivide the band into a fixed number greater than $2R/\epsilon$
+of nearly equal subbands $J$. Each has $l\le m$ digits for large
+$K$. Write $X_{Q,J}$ for the resulting grades. In the original
+packet prescribe the sizes of all $(e_i)_!X_{Q,J}$, where the rows
+are reduced on both real copies and the target wire has trivial
+arithmetic action. Use the transported instructions in every packet.
+
+Indeed, arithmetic transport preserves the two subspaces at full
+precision, and saturation makes the subquotient compatible with
+reduction at every depth. On a block of $l$ digits, multiplication
+by $2^u$ identifies $L_Q/2^l L_Q$ with
+$2^u L_Q/2^{u+l}L_Q$. Thus every dyadic integral matrix acts there by
+reduction modulo $2^l$, independently of the block offset $u$.
+From the original marking to marking $i$ the transport is
+$g_i$ modulo $2^m$, hence also on this block modulo $2^l$.
+The transported row is $e_i g_i^{-1}=e$ at this precision.
+Transports within the original packet fix all prescribed rows
+on their blocks. This explains the order of the two operations
+\cite[proof of Proposition~7.1]{Monodromy}.
+
+Apply \cite[Theorem~5.5]{Monodromy} once to the entire list. Subscripts in
+parentheses denote the selected embeddings and their grids. We get
+\begin{equation}\label{eq:cmp-transport}
+ \operatorname{size}\big((e_i)_!X_{Q,(\ast),J}\big)
+    =\operatorname{size}\big(e_!X_{Q,(i),J}\big).
+\end{equation}
+In particular the source embedding is common to the rows.
+If $2^{v_1},\ldots,2^{v_q}$ are the elementary divisors of their
+matrix, the joint kernel on both copies of a block has order
+\[
+  2^{2\sum_{j=1}^q\min(l,v_j)}\le s_K^2 ,
+\]
+whose logarithm is $o(\log K)$. Apply the first row inequality on
+the source blocks, use \eqref{eq:cmp-transport}, and then apply
+the second at each destination. This gives
+\begin{equation}\label{eq:cmp-transfer}
+\begin{aligned}
+ \operatorname{size}(X_{Q,(\ast)})
+   &=\sum_J\operatorname{size}(X_{Q,(\ast),J})\\
+   &\le \sum_{i,J}\operatorname{size}\big((e_i)_!X_{Q,(\ast),J}\big)\\
+   &=\sum_{i,J}\operatorname{size}\big(e_!X_{Q,(i),J}\big)\\
+   &\le \sum_i\operatorname{size}\big(e_!X_{Q,(i)}\big).
+\end{aligned}
+\end{equation}
+
+\smallskip
+\noindent\emph{Comparison in each grid.}
+At a selected embedding, replace $F_b$ by $\widetilde F_b$ in
+the ambient state using \cite[Theorem~5.2(2)]{Monodromy}.
+The error is smaller than $e^{-C_0K}$ for the fixed threshold
+of that theorem. On the same lattice and in this same grid take
+two auxiliary states with active flag $\widetilde F_b$ and the
+following single-step filtrations.
+\[
+\begin{array}{crr}
+\toprule
+ &\text{weight}&\text{dormant index}\\ \midrule
+ Y^- & a &-a\\
+ Y^+ &-a & a\\
+\bottomrule
+\end{array}
+\]
+The identity maps from $Y^-$ to the ambient state and from there to
+$Y^+$ preserve the increasing weight and the descending dormant
+filtration, since the ambient weights and Hodge indices lie in
+$[-a,a]$. They preserve the common active flag. By
+\cite[Theorem~5.2(3)]{Monodromy} these maps give arrows. Taking
+the same two residues preserves their order, hence
+\[
+                Y^-_Q\le X_Q\le Y^+_Q .
+\]
+
+We identify the two outer residues by
+\cite[Theorem~5.2(4)]{Monodromy}. For the active flag the given
+simultaneous frame and its inverse are bounded by
+$t^{-O(1)}$, where $t=\exp(-K^\beta)$, since $\gamma<\beta_-$.
+For each auxiliary state the weight filtration has a single jump
+at $m=\pm a$. The moving lattice frame rescales every reference
+column by the same $2^{d_m}\asymp K^{-m/2}$. Rescale every column
+of a low-height chain basis by that same factor. Its matrix in
+moving coordinates is then unchanged, so its norm and inverse norm
+are $K^{o(1)}$. It respects the single dormant step.
+
+To apply the residue rule twice, use the low-height lattice basis
+adapted to $P_0\subset P\subseteq U_B$ as reference. For either
+frame, ordering its columns by this chain gives
+\[
+ B=\begin{pmatrix} B_0&*&*\\0&B_1&*\\0&0&B_2\end{pmatrix},
+ \qquad
+ B^{-1}=\begin{pmatrix}
+     B_0^{-1}&*&*\\0&B_1^{-1}&*\\0&0&B_2^{-1}
+ \end{pmatrix}.
+\]
+Restriction to $P$ uses the leading two-by-two blocks of both
+matrices. Passage to $Q=P/P_0$ uses $B_1$ and $B_1^{-1}$.
+Thus the bounds on the frames and their inverses hold at each step
+\cite[\S9.2d, Successive residues]{Monodromy}. The two outer
+residues $Y^\pm_Q$ are the flag states on $L_Q$ with active flag
+$F'_b$ and the indicated single steps. This avoids any identification
+of $X_Q$ with a flag state on $Q$. Neither auxiliary state enters
+the list transported between embeddings.
+
+\smallskip
+\noindent\emph{The two size bounds.}
+Write $\eta_\ast$ for the source active length and $\eta_i$ for
+the receiving ones. At the source, with $h_\ast$ the ultralimit of
+$h(F'_b)$ at the selected embeddings, \eqref{eq:cmp-size} gives
+\[
+ \operatorname{size}(X_{Q,(\ast)})
+    \ge 2Rq+2\eta_\ast h_\ast-(3-2\eta_\ast)aq .
+\]
+At destination $i$, map $Y^+_Q$ by $e$ to a single complex wire
+of weight $-a$, active index $0$ and dormant index $a$.
+The row has subpower entries, and it preserves the active flag
+because $e((F'_b)^1)=0$. It also preserves the weight and dormant
+filtrations. The arrow rule, order preservation and
+\eqref{eq:cmp-size} therefore give
+\[
+ \operatorname{size}(e_!X_{Q,(i)})
+   \le \operatorname{size}(e_!Y^+_{Q,(i)})
+   \le 2R+(3-2\eta_i)a .
+\]
+Insert both bounds in \eqref{eq:cmp-transfer}. Since $h_\ast\ge0$
+and all active lengths are at least $\eta_0$, we obtain
+\[
+          2\eta_0 h_\ast\le 2(3-2\eta_0)aq .
+\]
+This contradicts the assumed excess. Choosing a minimizing
+embedding at each scale proves the limsup assertion. Constancy
+of the step dimensions gives the packet assertion. For a fixed
+system and flag range, $q$ and the dimensions of the steps are
+bounded integers, so the ratio takes only finitely many values.
+The limsup bound then gives the eventual pointwise bound whenever
+the dimensions are constant throughout each sheet.
+\end{proof}

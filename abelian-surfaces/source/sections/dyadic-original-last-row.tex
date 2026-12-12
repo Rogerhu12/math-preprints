@@ -1,0 +1,561 @@
+\section{The last period row for a surface defined over the ground field}
+\label{dor:section}
+
+Let \(K/\mathbf Q_2\) be finite Galois with ramification index
+\(e\), residue degree \(f\), maximal unramified subfield \(K_0\),
+and \(q=2^f\). Let \(A/\mathbf Q_2\) be a polarized abelian
+surface which becomes semistable over \(K\). Use the cohomological
+convention \(V=H^1_{\mathrm{\acute et}}(A_{\overline{\mathbf Q}_2},
+\mathbf Q_2)\). The pairing takes values in
+\(\mathbf Q_2(-1)\); its labelled filtration degree is one and
+its linear Frobenius return is \(q\). No integrality of the
+polarization degree at two is needed for this rational pairing.
+
+Choose a finite coefficient field \(E\) containing the images
+of \(K\) and the roots under consideration. In
+\(D=D_{\rm st,K}(V)\otimes_{\mathbf Q_2}E\) take the linear
+return \(\Phi=\varphi^f\) on a reference \(K_0\)-factor.
+Transport subspaces from it to the remaining factors by
+successive Frobenii. The extension around the entire cycle
+agrees with the starting subspace for every \(\Phi\)-stable
+subspace. At a label \(\tau:K\hookrightarrow E\) write \(H_\tau\)
+for the degree-one Hodge plane in the corresponding factor of
+\(D_K\); it is Lagrangian. The labelled filtration degrees of
+\(D\) are \(0,0,1,1\).
+
+\begin{proposition}\label{dor:line}
+Let \(S\ne0\) be a return eigenvalue with
+\(s=v_2(S)/f<1\). In the reference factor put
+\[
+              U=\ker(\Phi-S)\cap\ker N .
+\]
+Suppose \(U\ne0\). For a crystalline point this just requires
+that \(S\) be a root of the return polynomial. The lines in
+\(U\) whose Frobenius transports have zero intersection with
+\(H_\tau\) at every label form a nonempty Zariski open subset
+of \(\mathbf P(U)\). If \(\dim U=1\), its unique point has this
+property. If \(s=0\), every line in \(U\) has this property.
+
+For any line \(\ell\) in this open set the symplectic row
+\[
+          D\longrightarrow \ell^\vee\otimes D_{\rm st,K}
+                                       (\mathbf Q_2(-1))
+\]
+is a surjective morphism of filtered \((\varphi,N)\)-modules,
+strict at every label, where \(\ell\) denotes the transported
+line system with its induced filtration. The target has
+filtration degree one and return \(q/S\).
+\end{proposition}
+
+Descent from the ground field transports the return eigenspace
+and its Hodge planes between the labels. If the entire eigenspace
+lay in one high plane, weak admissibility would contradict the
+bound on its normalized slope. A line avoiding all the high
+planes therefore exists, and its symplectic perpendicular gives a
+strict fourth quotient.
+
+\begin{proof}
+The semistable periods carry the semilinear action of
+\(\operatorname{Gal}(K/\mathbf Q_2)\) obtained by acting on
+periods and on \(V\) before taking \(G_K\)-invariants. This
+action fixes the coefficient field \(E\). It commutes with
+\(\varphi,N\) and, after passing to \(D_K\), preserves the
+filtration. These statements follow directly from the period
+definitions and the descent action on
+\((B_{\rm st}\otimes V)^{G_K}\) and
+\((B_{\rm dR}\otimes V)^{G_K}\). In particular it permutes
+the transported subspaces \(U\): the equations
+\(\varphi^f=S\) and \(N=0\) define them on each \(K_0\)-factor,
+and \(S\) is an element of the fixed coefficient field. It also
+permutes the labels of \(K\) transitively.
+
+For each label identify its transported \(U\) with the reference
+one by Frobenius as above. If the entire \(U\) were contained
+in \(H_\tau\) at one label, the preceding action would imply the
+same containment at every label. With \(r=\dim_E U\), the average
+labelled Hodge number of this \((\varphi,N)\)-subobject would
+then be \(r\), while its Newton number is \(rs\). This contradicts
+the weak admissibility inequality \(t_H\le t_N\).
+Here the coefficient convention is
+\[
+ t_H(U)=[K:\mathbf Q_2]^{-1}
+           \sum_\tau\sum_j j\dim_E\operatorname{gr}_\tau^j U,\qquad
+ t_N(U)=f^{-1}v_2\det(\Phi|U).
+\]
+The semistable module of an actual representation is weakly
+admissible as in the filtered-module comparison of
+Proposition~\ref{cs:membership}; the same inequality for an
+\(E\)-coefficient subobject also follows by forgetting coefficients
+and dividing both numbers by the coefficient degree. Thus, at
+each label, the bad lines lie in a proper linear subspace of the
+reference \(U\). There are finitely many such subspaces. Their
+union is proper over the infinite field \(E\), giving the first
+two assertions. For \(s=0\), apply the weak admissibility
+inequality directly to \emph{each chosen line}. Its Newton number
+is zero, whereas even one bad label would contribute the positive
+amount \(1/[K:\mathbf Q_2]\) to its Hodge number.
+
+The pairing identifies the kernel of the stated row with
+\(\ell^\perp\). This subspace is stable under Frobenius, and
+skew-adjointness of \(N\) with \(N\ell=0\) shows that the
+row intertwines monodromy with zero on the target.
+The line itself has filtration degree zero at every label.
+Because \(H_\tau=H_\tau^\perp\), the row is zero on \(H_\tau\)
+exactly when \(\ell_\tau\subset H_\tau\). Thus it maps every
+\(H_\tau\) onto the target, which proves strictness. The
+Frobenius multiplier gives its return \(q/S\).
+\end{proof}
+
+For the semistable return of an abelian variety the Newton
+slopes in the cohomological normalization lie in \([0,1]\).
+For the present use, if these bounds are supplied, the relation
+\(N\Phi=q\Phi N\) gives \(U=\ker(\Phi-S)\) for every \(s<1\):
+a nonzero image under \(N\) would have slope \(s-1\).
+Alternatively Proposition~\ref{dor:line} can be applied directly
+to the displayed kernel without a global slope assertion.
+
+\begin{proposition}\label{dor:family}
+Use a local finite-coefficient analytic or formal graph carrying
+the actual family \(\mathcal D\) of rank-four Robba modules,
+a perfect alternating pairing to \(\omega\), the first
+parameter \(\eta_1\), and a projectively marked first period.
+Thus, locally on a projective chart with its tautological
+line \(\mathcal L\), there is a morphism
+\[
+    \mathcal R(\eta_1)\otimes\mathcal L\longrightarrow\mathcal D
+\]
+whose residue at \(x\) is the nonzero period for a specified line
+\(\ell\) in Proposition~\ref{dor:line}. Assume all these maps
+are defined on the graph and on its coefficient changes. Suppose
+\(\eta_1\) is unramified with return \(S\) at \(x\), and the
+external ordered datum has fourth parameter
+\(\eta_4=\omega\eta_1^{-1}\), including compact characters.
+If \(\ell\) is in the open of Proposition~\ref{dor:line},
+the dual period gives a split surjective row on the fourth
+labelled Sen parameter at every embedding on the local
+completion of this graph. It remains split on all its Artin
+quotients. A projective marking at a multiple root is allowed.
+\end{proposition}
+
+Pairing with the marked first period gives a fourth-row morphism
+varying over the same coefficient algebra. At the specified
+transversal point the strict filtered quotient makes its
+reduction nonzero at every label. Evaluating on a common
+cyclotomic annulus retains these nonzero entries on a
+neighbourhood and its Artin thickenings.
+
+\begin{proof}
+Pairing with the first period defines an actual morphism
+\(\mathcal D\to\mathcal R(\eta_4)\otimes\mathcal L^\vee\).
+Take a trivialization of \(\mathcal L\); changing it rescales
+the row by a unit. At the specified field point the character
+conventions are
+\[
+ \eta_1=\operatorname{unr}(S),\qquad
+ \eta_4=\varepsilon^{-1}\operatorname{unr}(S^{-1})
+       =\operatorname{Alg}(-1)\operatorname{unr}(q/S).
+\]
+The second equality uses geometric reciprocity
+\(\varepsilon=\operatorname{Alg}(1)|\,\cdot\,|_K\);
+\(\operatorname{unr}(x)\) takes a uniformizer to \(x\).
+Thus this is the \emph{last quotient} paired with the first
+line in spin order. No choice of a middle Frobenius root enters
+this identity. Multiplying the whole cohomological spin factor
+by \(\varepsilon^{-2}\) changes the labelled filtration numbers
+to \(2,2,3,3\) and the fourth quotient number to three.
+The lower horizontal action then has eigenvalue \(-3\) with
+the convention of Theorem~\ref{thm:asm-lower-wall}.
+
+Berger's exact tensor equivalence for filtered
+\((\varphi,N)\)-modules and its identification with
+\(D_{\rm rig}(V)\), used in Proposition~\ref{cs:membership},
+carry the strict filtered row of Proposition~\ref{dor:line}
+to a surjective row on the corresponding \(B_{\rm dR}^+\)
+lattice. Concretely in a splitting of the filtration a
+preimage in \(H_\tau\) of the target generator produces the
+same filtration power of \(t\) on source and target in the
+Rees lattice. Reducing this map modulo \(t\) therefore gives
+a nonzero row at every label. This also proves that the
+paired first period at the field point has no positive
+\(t\)-power at those labels.
+
+On an analytic coefficient chart choose a common annulus and
+a sufficiently large cyclotomic level on which the finitely
+many module idempotents, morphisms and a small cyclotomic
+generator are defined. On a formal tower make this choice
+separately on each Artin quotient. Evaluation
+by \(\iota_j\) and subsequent reduction modulo \(t\) commute
+with coefficient change: they apply ring maps to the finite
+projective idempotents and the matrices of the morphism.
+Compatibility with the semilinear action gives compatibility
+with the labelled Sen operators by differentiating on a small
+cyclotomic subgroup. This is the construction in
+Proposition~\ref{prop:asmp-last-sen-lift}. In comparing two
+successive formal orders, raise both evaluations to the larger
+cyclotomic level. The transition is the linearized Frobenius
+isomorphism after scalar extension, since
+\(\iota_{j+1}\circ\varphi=\iota_j\). It intertwines the rows
+by Frobenius equivariance. Replacing a small generator by a
+positive power leaves its logarithm divided by the logarithm of
+its cyclotomic character unchanged. Thus on the common geometric
+coefficient field these are compatible maps of the actual
+labelled Sen modules at all orders. No uniform radius on the
+formal tower is required.
+At each label choose a residue basis with one row entry nonzero
+and lift it successively through the free modules at the finite
+orders. A lifted basis remains a basis by the determinant test.
+The same entry is a unit at every order, and its inverses are
+compatible. Multiplying the corresponding basis vector by those
+inverses gives a section on the inverse limit, hence over the
+completed coefficient algebra.
+Reduction preserves these finitely many unit entries and the
+intertwining identities. This proves the assertions on
+nilpotent coefficient thickenings as well.
+\end{proof}
+
+\subsection{A proper parameter space at all the Taylor characters}
+
+Let \(B\) be a reduced affinoid coefficient algebra finite over
+a weight and Taylor polydisc. It is the actual finite commuting
+image on the retained original window, with its full ordered
+translations. Suppose a set of finite-extension characters is
+determining for \(B\): an element of \(B\) vanishing at all of
+them is zero. At each dyadic place \(v\) let \(\mathcal D_v\)
+be the Robba module of the actual local spin family, with its
+perfect alternating pairing to \(\omega_v\). Fix four rank-one
+parameter modules \(\mathcal L_{vi}=\mathcal R(\delta_{vi})\)
+on the full coefficient algebra. The fourth character includes
+its smooth value on a uniformizer and its finite compact part;
+the same convention applies to the third character. Suppose
+\(\mathcal L_{v1}\mathcal L_{v4}=
+  \mathcal L_{v2}\mathcal L_{v3}=\omega_v\).
+Products of rank-one modules denote tensor products.
+
+Assume that at every point in the determining set and at every
+\(v\) there is an actual stable flag by direct summands of the
+Robba module, with isotropic first line, Lagrangian second step
+and ordered last two quotients \(\mathcal L_{v3},\mathcal L_{v4}\).
+For example the determining points can lie in different small
+Taylor neighbourhoods at different regular weights. No density
+of these points in the ordinary analytic topology at a chosen
+Taylor point is required.
+
+\begin{theorem}\label{dor:compact}
+There is a proper analytic incidence over \(B\), surjective
+on rigid points after finite residue extension, which records
+at every \(v\) a projective nonzero row
+\[
+   l_v:\mathcal D_v\to\mathcal L_{v4}
+\]
+and a projective nonzero alternating two-form \(m_v\) with
+values in \(\mathcal L_{v3}\mathcal L_{v4}\).
+The two-form is primitive for the symplectic pairing and
+satisfies \(l_v\wedge m_v=0\) and \(m_v\wedge m_v=0\).
+
+In particular take a character \(y\) of this same algebra at
+which the fourth morphism space is one-dimensional for every
+\(v\) and its nonzero maps are surjective on the Robba module.
+At \(y\) the fourth row exists on the unmodified coefficient
+algebra near \(y\), up to an invertible line factor, and
+its formation commutes with all affinoid and Artin coefficient
+changes there. If, at \(y\), the fourth row is onto the
+labelled Sen line, it is a split Sen row on the completed
+local ring for all those labels. Moreover at \(y\) there
+is a nonzero third row on the rank-two symplectic middle
+quotient. All assertions hold on a retained finite factor
+if the determining hypothesis is imposed on that factor.
+\end{theorem}
+
+The last covector and its adjacent alternating form are
+projective kernels of finite Herr complexes. Exterior-product
+equations impose compatibility, so the resulting incidence is
+proper over the Hecke algebra. Dense ordered flags give
+surjectivity, and saturation of the last row at a specified point
+permits passage to the middle quotient there.
+
+\begin{proof}
+Fix \(v\) and suppress its subscript. Work with two internal
+Hom modules,
+\[
+  \mathcal D^\vee\otimes\mathcal L_4,\qquad
+  (\wedge^2\mathcal D)^\vee\otimes\mathcal L_3\mathcal L_4 .
+\]
+By \cite[Theorems~4.4.3--4.4.5]{ASMKPX14} their Herr
+complexes are perfect, have fibre cohomology in degrees
+\([0,2]\), and satisfy derived coefficient change. On an
+affinoid cover realize each by a finite projective complex
+beginning \(C^0\xrightarrow{d}C^1\) in degree zero:
+a term of negative degree can be removed using a unit minor
+whenever its fibre differential is injective, followed by
+induction on the number of the remaining negative terms.
+Set \(U=\operatorname{coker}((C^1)^\vee\to(C^0)^\vee)\).
+For any affinoid base change \(B'\), the kernel of \(d_{B'}\)
+is \(\operatorname{Hom}_{B'}(U\otimes_B B',B')\).
+The same formula with an invertible coefficient line in place
+of \(B'\) follows by local trivialization. It is independent
+of the presentation since it represents the degree-zero
+morphism functor. Thus the projective space of invertible
+quotients of \(U\) represents a morphism with a line factor
+that is nonzero on every residue fibre. It is a closed
+subspace of the projective bundle for \((C^0)^\vee\).
+These constructions glue by their functorial description.
+Use their product for the two internal Homs.
+
+Impose three equations on the universal rows. The two exterior
+products in the statement take values in the expected
+degree-zero Herr groups for \(\wedge^3\mathcal D^\vee\) and
+\(\wedge^4\mathcal D^\vee\) with the respective parameter twists.
+The third equation evaluates \(m\) on the inverse symplectic
+bivector (with its multiplier line), and sets this value to
+zero. These are actual analytic closed conditions. On any
+affinoid chart trivialize the universal line factors and use
+a finite projective complex in degrees \([0,2]\) for each
+target. The exterior product or contraction gives a member
+of its degree-zero kernel, hence a vector of its degree-zero
+finite projective term. Its entries in a projective summand
+of a free module generate the defining ideal, and evaluation
+under a scalar change is evaluation of these same entries by
+the Herr base-change formula. Changing a trivialization
+multiplies the relevant vector by a unit. The vanishing
+subfunctor therefore glues even on nonreduced coefficient
+charts. Taking the product over \(v\) yields the stated
+proper analytic space \(Z\).
+
+Its image in \(\operatorname{Sp}(B)\) is closed analytic.
+For example the proper direct-image theorem of Kiehl
+\cite[Satz~2.6]{dorKiehl} makes \(g_*\mathcal O_Z\)
+coherent for the projection \(g\). Its support equals the
+image: the unit has nonzero germ wherever the fibre is
+nonempty, and properness excludes the source from a
+neighbourhood of a point outside the image. Equivalently one
+can use relative rigid GAGA for this closed subspace of the
+product of projective bundles. At a determining point take
+for \(l\) the actual last row and for \(m\) the determinant
+row of the quotient by the Lagrangian. It is decomposable
+and nonzero; its two covectors span a Lagrangian in the
+dual module, so it kills the inverse symplectic bivector.
+The span contains \(l\), giving \(l\wedge m=0\). Consequently
+the full determining set lies in the image. Its defining
+ideal vanishes since \(B\) is reduced and that set is
+determining. A nonempty rigid fibre over a finite-extension
+point has a finite-extension point, by applying the affinoid
+Nullstellensatz on a nonempty affinoid in the fibre. This
+proves the simultaneous existence over every such point.
+
+At \(y\) trivialize the projectives in the first Herr complex.
+If \(C^0\) has rank \(r\), a minor of size \(r-1\) of \(d\)
+is a unit. On its unit neighbourhood elementary elimination
+leaves a single column. At every rigid point of this
+neighbourhood that column vanishes, since a fourth morphism
+exists by proper surjectivity. A reduced affinoid is
+Jacobson, so all of its entries vanish identically.
+There is consequently a free kernel of rank one with the
+asserted coefficient-change property, before making any
+projective alteration of this neighbourhood. The labelled
+Sen statement follows from the unit-entry argument of
+Proposition~\ref{dor:family}.
+
+It remains to extract the middle row from the compact incidence.
+At \(y\) the unique fourth row is surjective, so its kernel
+is a locally split direct summand. The pairing identifies this
+kernel with \(L_1^\perp\) for the paired first line \(L_1\).
+Locally trivialize its target and split \(l\). In the resulting
+basis \(l\wedge m=0\) means \(m=a\wedge l\) for a covector
+\(a\) with values in \(\mathcal L_3\), determined modulo
+multiples of \(l\). Thus \(a|_{\ker l}\) is independent of
+the splitting. Intrinsically it evaluates \(m(v,w)\) for
+\(v\in\ker l\) using \(l(w)=1\), with the corresponding
+line twist when the trivialization changes. This construction
+commutes with the semilinear Frobenius and Galois actions
+because \(l,m\) are morphisms. Primitivity of \(m\) says
+that \(a\) vanishes on \(L_1\): in a symplectic basis the
+contraction of \(a\wedge l\) with the inverse bivector is
+the value of \(a\) on the vector paired with \(l\), up to
+the fixed invertible multiplier. The resulting map
+\(L_1^\perp/L_1\to\mathcal L_3\) is nonzero since \(m\ne0\).
+This computation requires saturation only at \(y\). No
+hypothesis of saturation on the exceptional fibre at the
+central point of the Taylor disc has entered the argument.
+\end{proof}
+
+\subsection{The same last row on the completed geometric quotient}
+
+Use a polydisc of independent weights and Taylor coordinates,
+with parameter ring \(R\) after geometric scalar extension, and
+the actual finite projective character window \(V_R\). Restrict
+to a connected polydisc on which it is free. Let \(\Theta_i\)
+be its commuting geometrically compared horizontal operators
+and let \(h_{ij}\) be the four labelled Sen weights, with
+\(h_{i4}\) the last. Suppose their within-label differences
+are nonzero functions in \(R\). Work with the full finite
+coefficient algebra on this window. The geometric assertion
+needed at the center is the following one. On every joint
+Artin jet the edge to its geometric image is the base change
+of a common quotient
+\[
+     \widehat q:\widehat V_R\twoheadrightarrow\widehat P,
+    \qquad
+     \widehat q\Theta_i=h_{i4}\widehat q,
+    \qquad
+     \widehat P\ \text{free of rank } \operatorname{rk}_R(V_R)/4^d .
+\]
+It is an assertion on the actual compatible source, support
+restriction, and positive and tame operators. For the original
+Borel diagrams the top surjection of Proposition~\ref{bcr:top}
+persists under the diagrammatic Artin base changes specified
+there. The joint formal rank and full geometric comparison
+are those in Proposition~\ref{prop:formal-canonical-closed-image}.
+In particular this use of the geometric image makes no
+assumption of local classical density at a nonzero Taylor
+coordinate.
+
+\begin{proposition}\label{dor:quotient}
+Assume this geometric assertion and the whole mixed tensor
+comparison of Theorem~\ref{dtj:tensor}. Suppose that off the
+weight collision divisors each rank-four Sen factor has
+characteristic polynomial \(\prod_{j=1}^4(X-h_{ij})\).
+The actual geometric quotient on the joint jets is represented
+on a smaller analytic disc by
+\[
+      V_R\longrightarrow Q_R =
+        V_R\big/\operatorname{sat}_R
+                    \sum_i(\Theta_i-h_{i4})V_R .
+\]
+Here the saturation is intersection with the fraction span
+inside \(V_R\). Near any character \(y\) of
+Theorem~\ref{dor:compact} having the stated split fourth Sen
+rows, this analytic arrow is, on the whole finite coefficient
+factor through \(y\), the tensor of the fourth rows, followed
+by the identity of the multiplicity module. In particular it
+has a section linear for that coefficient algebra. If the
+local Sen matrices at \(y\) are semisimple in the residue
+field, the entire finite primary at this parameter specialization
+contains a literal common character and horizontal eigenvector
+with a nonzero image under the arrow.
+\end{proposition}
+
+Inverting the differences of the labelled Sen roots identifies
+the kernel of the minimal quotient with the sum of the three
+unwanted eigenspaces in each factor. Saturating over the
+parameter domain extends this description through collisions.
+Where the fourth rows split, their tensor product gives the same
+quotient and has a nonzero value on a vector in the Hecke socle.
+
+\begin{proof}
+Write \(J=\sum_i(\Theta_i-h_{i4})V_R\), and let \(K_R\) be
+its saturation. Invert the product of the root differences
+in the parameter domain. The Lagrange polynomials split the
+commuting operators, and the tensor comparison makes the joint
+fourth projector have rank \(\operatorname{rk}_R(V_R)/4^d\).
+Indeed, after locally trivializing the four eigensummands in
+each rank-four coefficient module, each tensor of selected
+eigensummands is an invertible coefficient module. Its tensor
+with the common multiplicity module has the same parameter
+rank at each of the \(4^d\) vertices. The assertion follows also from the
+old regular separating fibre where these ranks are read from
+the entire classical tensor. Thus \(Q_R=V_R/K_R\) has the
+rank displayed in the geometric assertion.
+
+The module \(Q_R\) is finite torsion-free and embeds in a finite
+free module over \(R\), by clearing denominators from fraction
+coordinates. Completion preserves this injection by flatness,
+and \(\widehat R\) is a power series domain. The formal quotient
+kills \(J\), hence kills \(K_R\), since \(\widehat P\) is
+torsion-free over \(\widehat R\). It consequently receives a
+surjection from \(\widehat Q_R\). These modules have equal
+rank. Its torsion kernel vanishes because \(\widehat Q_R\)
+is torsion-free. Thus the analytic module \(Q_R\) has a free
+completion at the center and is locally free there by faithful
+flatness. It is free and the quotient splits as a parameter
+module after shrinking. This identifies every formal jet of
+the stated arrow and supplies its Hecke actions directly from
+the source: every commuting test preserves \(J\) and its
+saturation. Equivalently, a finite graph of fraction-coordinate
+columns has the convergent description of
+Lemma~\ref{lem:asmp-analytic-fourth}.
+
+Take the finite algebra factor through \(y\) over a sufficiently
+small base neighbourhood, splitting the finite residue fibre
+after coefficient extension. The idempotents of its distinct
+points lift over a smaller affinoid: equivalently separate the
+finite points by a linear combination of generators and lift
+the relatively prime residue factors by the analytic Hensel
+factorization, keeping their entire primary factors. Finiteness
+allows the factor through \(y\) to be taken inside the
+neighbourhoods of its fourth rows: the image of the complement
+of any such neighbourhood is avoided after shrinking around the
+chosen point of the separated factor. Restrict a parameter
+splitting of the original quotient by the corresponding
+idempotents. The restricted image and kernel are parameter
+projective, and the restricted generic kernel is still the
+span of the indicated columns. Indeed the nonzero minors and
+nonzero denominators in the fraction calculation remain nonzero
+on every smaller open subdisc of the original connected
+polydisc, by analytic uniqueness.
+
+On this factor form the tensor \(p\) of the rank-one quotient
+maps of Theorem~\ref{dor:compact}, with the identity of the
+multiplicity module. Each row splits as a coefficient-module
+map, so their tensor splits even if the multiplicity module
+is not flat over the coefficient algebra. Its target is
+therefore parameter torsion-free. Off the weight collision
+divisors the fourth projector in each rank-four slot maps
+isomorphically to its invertible quotient, since a surjection
+between invertible modules is an isomorphism. All other
+projectors are killed. The fraction kernels of \(p\) and the
+analytic quotient agree. Both kernels are saturated over the
+smaller parameter domain by torsion-freeness of the two
+targets. Hence they agree integrally on the full factor,
+including every nonreduced fibre. This proves the claimed
+identification and its coefficient-linear section.
+
+On the parameter residue fibre choose a nonzero multiplicity
+vector killed by the maximal ideal of the finite local
+coefficient algebra. It exists by taking the final nonzero
+radical power acting on the nonzero multiplicity module.
+A semisimple residue Sen matrix admits an eigenvector for its
+fourth root mapping to one under the surjective row, since
+the other eigenspaces are in the kernel. Tensor these residue
+vectors with the chosen multiplicity vector. The vector is
+well defined independently of choices of lifts, is a literal
+eigenvector for the coefficient algebra and the horizontal
+operators, and has nonzero tensor-row output. The equality
+just proved gives the same conclusion for the analytic
+quotient.
+\end{proof}
+
+Consider a crystalline arithmetic point of the incidence in
+Theorem~\ref{dor:compact}, in the normalization of
+Proposition~\ref{dor:line}. Suppose that the return roots are
+simple and that, at every label, all two-row minors of the
+actual high plane in a transported return eigenbasis are
+nonzero. Assume that the fourth target is crystalline of
+filtration degree one at every label. The comparison with
+filtered modules in Corollary~\ref{cor:asmp-singleton-monodromy}
+identifies a fourth morphism with a filtered return row.
+It is determined by the eigenrow on a single residue factor.
+Simplicity gives dimension at most one, and the incidence
+gives a nonzero row. If it vanished on one high plane, the
+corresponding coordinate would vanish identically on that
+plane, killing all minors involving that coordinate.
+The row is therefore onto on the degree-one step at every
+label, hence strict. These hypotheses concern the given
+fibre over \(K\). Rescaling eigenvectors cannot change the
+vanishing of a minor. No descent to \(\mathbf Q_2\) is needed.
+
+Under the slope and nonzero-kernel
+hypotheses of Proposition~\ref{dor:line}, that proposition
+applies directly at the original point when the actual
+ordered root is simple, or at a genuinely marked transverse
+line in a repeated eigenspace. The existence of a transverse
+line in a repeated eigenspace alone supplies no identification
+with a preassigned projective marking.
+
+The analytic quotient above has its geometric interpretation
+on the original compatible jets. To pass from eigenvectors at
+other Taylor points to a class on the original proper space
+one must transport an actual geometric arrow on the original
+diagram, as in Proposition~\ref{prop:old-first-face-geometric-square}.
+The quotient comparison itself neither extends that proper
+space to a nonzero Taylor parameter nor identifies a nonzero
+Taylor character with a classical automorphic representation.

@@ -1,0 +1,171 @@
+\subsection{A sufficient congruence of one prescribed precision}
+\label{sec:asmp-conductor-precision}
+
+The finite tests admit a version using only congruences in the
+original characteristic-zero spaces. The precision below can be
+specified before knowing a single good trace of the surface. It
+also applies to a finite system of linear equations on forms of
+higher weights, without first solving the division equations over
+the rationals.
+
+Fix the set of excluded primes, a candidate level \(N\), and the
+finite set \(I\) of first Hecke operators in the preceding test.
+Let \(q\) denote the prime used for the two coefficients of the
+spin polynomial. Fix one Fricke sign, or work on the sum of the
+two sign spaces. In a rational basis of the weight-two space put
+\[
+ D_p=T(p)-a_p\,1\quad(p\in I),\qquad
+ D'_q=B(q^2)-b_q\,1 .
+\]
+Include \(D_q\) even if the chosen bound for \(I\) has been
+decreased by a separate argument. In the earlier notation \(T(p)=H_p\) and
+\(B(q^2)=qL_q+(q+q^{-1})1\). The second operator occurs
+in Brumer--Pacetti--Poor--Tornar\'ia--Voight--Yuen,
+(4.2.15)--(4.2.18). Its matrix is rational by their (4.2.13)
+and (4.2.15). In particular no integrality assertion for
+\(T_1(q^2)\) at weight two is required.
+
+The following statement permits several choices of integral
+coordinates for these equations. Let \(n>0\) be the number of
+unknown coordinates. Let \(M(a,b)\) be an integer matrix with
+\(n\) columns of the form
+\[
+ M_0+\sum_{p\in I\cup\{q\}} a_p M_p + b_q M'_q
+\]
+with fixed integer matrices. Require that its rational kernel
+be identified by a rational linear isomorphism with the solution
+space of the displayed Hecke equations. Stacking the matrices of
+the equations and clearing common denominators gives such a
+presentation. The case of dimension zero with no unknowns is
+discarded as a failed test. Define
+\begin{align*}
+ R_{ij}&=|(M_0)_{ij}|+
+  \sum_{p\in I\cup\{q\}}4\lceil\sqrt p\rceil |(M_p)_{ij}|
+                      +6q |(M'_q)_{ij}|,\\
+ B&=\max\left(1,\max_i\sum_{j=1}^{n}R_{ij}\right)^{n},
+\end{align*}
+where an empty maximum over rows is taken to be zero. For any
+prime \(r\) let \(m\) be the least positive integer with \(r^m>B\).
+
+\begin{proposition}\label{prop:asmp-precision}
+The following conditions are equivalent for this presentation.
+\begin{enumerate}
+\item The Hecke equations have a nonzero complex solution.
+\item There is a solution of \(M(a,b)x=0\bmod r^m\) over
+\(\mathbf Z/r^m\mathbf Z\) with at least one unit coordinate.
+\item For some finite extension \(E/\mathbf Q_r\) of ramification
+index \(e\), uniformizer \(\varpi\), and ring of integers
+\(\mathcal O_E\), there is a vector \(x\) over \(\mathcal O_E\)
+with a unit coordinate satisfying
+\[
+ M(a,b)x\equiv 0\pmod{\varpi^{e(m-1)+1}} .
+\]
+\end{enumerate}
+More generally, suppose \(x\) has at least one unit coordinate
+over a commutative unital ring \(R\) of positive characteristic
+\(d>B\) and satisfies \(M(a,b)x=0\) in \(R\). This too implies
+the first condition.
+\end{proposition}
+
+\begin{proof}
+The rank of a rational matrix is unchanged on extension to
+\(\mathbf C\), by the minor criterion. A nonzero rational solution
+can be scaled to have coprime integer coordinates. Its reduction
+gives the second condition, which gives the third with
+\(E=\mathbf Q_r\). Conversely let \(\Delta\) be any minor of
+order \(n\), with corresponding square matrix \(U\). Applying
+\(\operatorname{adj}(U)\) to the selected equations gives
+\(\Delta x=0\) in the quotient ring in question. A unit coordinate
+then implies that \(\Delta\) is zero in that ring. In the third
+condition this gives \(e v_r(\Delta)\ge e(m-1)+1\) for every
+nonzero minor. Since \(\Delta\) is an integer, \(r^m\mid\Delta\).
+In the general ring case it gives \(d\mid\Delta\).
+
+For the given surface the four Frobenius eigenvalues at a good prime
+\(p\) have absolute value \(\sqrt p\). Thus
+\(|a_p|\le4\sqrt p\) and \(|b_q|\le6q\), by the first and second
+elementary symmetric functions. Each entry is bounded in absolute
+value by the corresponding \(R_{ij}\). The sum of absolute
+products in the determinant expansion of \(U\) is at most the
+product of its row sums of absolute values, which is at most \(B\).
+All the minors must therefore vanish in \(\mathbf Z\). If there
+are fewer than \(n\) equations the rank is already less than
+\(n\). This proves the first condition in all cases.
+\end{proof}
+
+There is a useful variant with no preferred residual prime.
+Take a finite set of distinct primes \(r_i\) with product \(>B\).
+For each \(r_i\) it suffices to have a nonzero solution over any
+field of characteristic \(r_i\), with no compatibility among the
+vectors. Indeed each minor above is divisible by every \(r_i\),
+so the product divides it. In particular one prime \(r>B\)
+suffices. These statements concern one fixed presentation.
+If the two Fricke signs are allowed to vary with the prime, take
+their direct sum before forming the bound. Several candidate
+levels can be handled by the direct sum as well: stack the
+equations separately in diagonal blocks, using the common good
+primes and the union of the required trace tests. Each block
+passing the enlarged test passes its own test. A form with the
+matching system passes the enlarged test at its conductor.
+
+\subsubsection{Using only higher weights}
+
+Here is a presentation for which even the unknowns are in
+weights at least \(18\). Take \(u=4\) in
+Theorem~\ref{thm:asmp-lower-paramodular}, and use the full
+space of tuples of higher-weight cusp forms \(G_i\) in that
+theorem. Take the realisation on both signs together. Choose
+rational Fourier bases for the \(G_i\) and for all the targets of
+the equations \(B_iG_j=B_jG_i\). The coefficients of the multipliers
+in these equations can belong to a number field. Restriction of scalars avoids any
+assumption that the tuple map is rational.
+
+In the upper triangular cusp expansions of the theta functions,
+the exponents of the constant phases have bounded denominator:
+they are values of finitely many rational polynomials of degree
+at most two on integral vectors. The normalizing determinants
+are fixed rational numbers. Thus a single cyclotomic field
+\(E_0\) contains the Fourier coefficients of all multipliers. Use coordinates
+over \(E_0\) for all tuples, then expand \emph{both} the
+coordinates and the equations over \(\mathbf Q\) in a basis of
+\(E_0\). The finite coefficient tests in
+Theorem~\ref{thm:asmp-lower-paramodular} impose all product
+identities. Choose a multiplier \(B_j\) with nonzero constant
+coefficient at infinity. On the entire space of tuples define,
+to any desired finite order, the coefficients of the formal
+quotient \(G_j/B_j\) by the same recursion as there. This is a
+linear operation over \(E_0\), even before imposing the product
+identities. On the solution space it gives the true weight-two
+coefficients.
+
+Choose finitely many separating coefficients in the genuine
+weight-two space. These can also be found without computing a
+weight-two basis: append quotient coefficient rows in increasing
+trace to the product equations until the combined matrix has
+zero kernel. Termination follows by injectivity of the quotient
+on the product kernel and uniqueness of the Fourier expansion.
+For each separating coefficient impose its vanishing on each
+\(D_p F\) and \(D'_q F\), using the formal quotient in the finite
+Hecke formulas. Over the product kernel these are equations on
+actual cusp forms and imply all the Hecke equations. Conversely
+a simultaneous kernel vector \(F\) gives the tuple \((B_iF)_i\).
+All the matrices so obtained are affine linear in the indicated
+good coefficients. Clearing denominators gives integral rows.
+
+Under restriction of scalars the rational kernel is the
+underlying rational space of the solution space over \(E_0\).
+Equivalently, in the formulation of the proposition replace
+the original Hecke system by \([E_0:\mathbf Q]\) copies of it:
+the weight-two Fourier basis and the Hecke equations are rational.
+The existence of a nonzero solution is unchanged. Consequently
+one primitive solution of the \emph{finite} higher-weight rows
+to the prescribed precision suffices. There is no requirement
+that the given vector itself lift to any higher precision.
+
+It is important here to use the indicated integral rows, with
+denominators cleared before reduction, and to keep the
+primitivity condition. For example the one-by-one matrix
+\((r)\) has a nonzero kernel element \(r^{s-1}\) modulo
+\(r^s\) for every \(s\ge1\), but has zero rational kernel.
+The proposition gives no construction of a primitive vector
+for an arbitrary surface.

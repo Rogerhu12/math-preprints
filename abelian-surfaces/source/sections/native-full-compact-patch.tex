@@ -1,0 +1,259 @@
+\subsection{The same auxiliary levels on the full three-adic group}
+\label{sec:asm-full-compact}
+
+Write $G_3=\prod_{v\mid3}\GSp_4(F_v)$ and put
+$G_a=\prod_{v\mid3}\operatorname{PGSp}_4(F_v)$. Remove the fixed
+central twist of Proposition~\ref{prop:native-regular-betti-sources}
+when writing actions of $G_a$. Use the same convention for the
+coefficient lattices. Let
+\[
+ S_c=\mathcal O[[f_1,\ldots,f_b,Y_1,\ldots,Y_{2q}]],\qquad
+ S_{c,n}=\mathcal O[[f_1,\ldots,f_b]][\Delta_n].
+\]
+The variables are those of Section~\ref{sec:native-simultaneous-patch},
+and $\mathfrak a$ is their augmentation ideal. Fix the old
+Iwahori level, that is, take the trivial $H_R$ quotient.
+Let $C_0$ be the corresponding original compact dual and let
+$P_1$ be $P$ with the trivial old-character equations imposed
+at $R$ but with unrestricted framed local matrices at three.
+The factors at $l$ are the smooth factors of
+Lemma~\ref{lem:asm-neat-tame}. In all statements about group
+actions on duals use the contragredient action. A commuting
+operator with a prescribed label acts by transpose with that
+same label.
+
+\begin{proposition}\label{prop:asm-full-compact}
+The patches in Theorem~\ref{thm:asm-prepared-patch} can be
+formed together with a compact $P_1$-module $C_\infty$, finite
+free over $S_c[[K]]$ for a sufficiently small uniform open
+subgroup $K$ of $G_a$, with a continuous action of the full
+$G_3$ after restoring the central twist. The structural map
+$S_c\to P_1$ uses the same lifts as the ordinary patches.
+There is an equivariant isomorphism
+\[
+             C_\infty/\mathfrak a C_\infty\simeq C_0
+\]
+for the full group and the unrestricted global specialization
+with the old equations. The good Hecke lifts are common to
+these patches.
+
+At every fixed dominant integral moment weight defined on the
+central quotient after removal of the twist, with its own
+finite torsion labels, the entire ordinary patch specialized
+at this weight identifies, after inverting three, with the
+ordinary part of the algebraic Iwahori capture of $C_\infty$,
+over $S_c[1/3]$. This comparison preserves the presentation
+action and all the normalized positive translations. The
+hyperspecial captures and their spherical operators are likewise
+obtained from the true algebraic captures at finite Taylor
+levels. All comparisons here use the original algebraic
+coefficient and the full smooth center.
+\end{proposition}
+
+At fixed precision the finite compact modules retain both the
+Taylor deck translations and the maps to ordinary algebraic
+captures. Patching these finite systems preserves their
+identities before augmentation. The action of the full local
+group is recovered by extending the compatible action of a
+countable dense subgroup on the compact tower.
+
+\begin{proof}
+Use the $C_n$ of Theorem~\ref{thm:asm-prepared-patch}, take
+their trivial old quotients and adjoin the $b$ frame variables,
+writing $C'_n$ for the result. The group action comes from
+the tower with all compact subgroups at three. More explicitly,
+at any finite coefficient precision take the direct limit of
+cohomology by pullback and let a group element transport the
+level to its conjugate. The pullback and conjugation maps
+commute on refinement of levels. The good primary, central
+quotient and away-from-three projectors commute with them.
+Taking continuous duals gives the compact action, continuous
+because every vector in the discrete direct limit is fixed by
+an open compact. For the central quotient use the actual
+adjoint covers in Proposition~\ref{prop:native-regular-betti-sources};
+the surjectivity onto $G_a$ follows from Hilbert 90. The
+original action is restored by the unit-valued character there.
+
+Take $K$ to be a deep normal principal subgroup of the
+hyperspecial in $G_a$, contained in the image of the derived
+group. The square map on sufficiently small scalar units is
+invertible, so a representative can be normalized to multiplier
+one and the lift near the identity is unique. In the derived
+group one can take matrices congruent to one modulo $3^m$
+with $m\ge2$. The logarithm and exponential identify these
+with $3^m$ times the integral symplectic Lie lattice: transposed
+adjunction with respect to the pairing takes a symplectic
+matrix to its inverse, hence its logarithm to its negative.
+Cubing is bijective onto the next level, and commutators
+are in level $2m$. The successive quotients are the fixed
+additive lattice modulo three. Lifting a basis of the first
+quotient and using successive cubes gives topological
+generators. These groups are torsion-free by logarithm, powerful
+by the commutator inclusion and uniform by the constant indices.
+
+The compact freeness and strict augmentation in
+Theorem~\ref{thm:asm-prepared-patch} and
+Proposition~\ref{prop:native-taylor-augmentation} give
+\[
+ C'_n\simeq S_{c,n}[[K]]^u,\qquad
+ C'_n/\mathfrak a C'_n\simeq C_0
+\]
+with $u$ independent of $n$, as one sees by reducing further
+at the augmentation of $K$ and the coefficient uniformizer.
+Changing to a smaller fixed $K$ multiplies the rank by the
+finite index. The full-group action commutes with $P_1$:
+before adding frames the matrices are over the closed good
+image. The frame changes and formal variables only use that
+image and scalar coefficients. The old equations hold by
+Corollary~\ref{cor:native-old-character-comparison}.
+
+For the passage to the limit choose a decreasing normal
+neighborhood basis $K_i$ in $K$, and write $\mathfrak m_c$
+for the maximal ideal of $S_c$. At fixed $i,h$ use
+\[
+                 (C'_n)_{K_i}/\mathfrak m_c^h .
+\]
+For $n\ge h$ these are free of rank $u$ over
+$(S_c/\mathfrak m_c^h)[K/K_i]$ by the diamond relations in
+Theorem~\ref{thm:native-simultaneous-patch}. Use bases of
+$C'_n$ throughout. Along with the lists in that theorem
+retain the $P_1$ matrices, augmentation maps and inverses
+at the augmented level, all quotient maps, and the good
+lifts of Lemma~\ref{lem:augmented-global-hecke}. The same
+finite-image nilpotence bound in that theorem applies to
+each $P_1$ action. Use the very same lifts from $P$ on the
+ordinary and full sides.
+
+Choose a countable dense subgroup $\Gamma$ of $G_a$ by
+generating from a countable dense subset. For each
+$\gamma\in\Gamma$ and $i$ choose $j$ with
+$\gamma K_j\gamma^{-1}\subset K_i$. Retain the maps
+\[
+ (C'_n)_{K_j}/\mathfrak m_c^h\longrightarrow
+ (C'_n)_{K_i}/\mathfrak m_c^h,\qquad [x]\longmapsto[\gamma x].
+\]
+Retain these maps for deeper $j$ as well. All entries take
+only finitely many values at fixed indices. Include the
+comparisons described below in the same countable list.
+The diagonal extraction of the simultaneous patch theorem
+then gives $C_\infty=S_c[[K]]^u$ with all the indicated
+actions. The group law on $\Gamma$ holds because any
+specified pair of maps can be computed with sufficiently
+deep common source level. The action agrees on $\Gamma\cap K$
+with the continuous action of $K$. Extend to $G_a=\Gamma K$
+by $(\gamma k)x=\gamma(kx)$. This is well-defined by agreement
+on the intersection and jointly continuous on every open
+coset times the module. The group law follows by continuity
+from the dense subgroup. The augmentation comparison, retained
+at each precision, intertwines this action by the same
+argument. Restoring the twist gives the assertion for $G_3$.
+
+Here are details of the additional comparison data. Use a fixed
+integral algebraic cohomology coefficient $V$ with the twist
+removed, and a fixed compact level $J$ equal to the Iwahori
+or the hyperspecial. Shrink $K$ inside $J$ as above. First
+capture on $K$ by
+\[
+ L_n(V)=
+ \Hom^{\rm cont}_{S_{c,n}[[K]]}
+          (C'_n,S_{c,n}\otimes_{\mathcal O} V).
+\]
+This relative Hom is finite free with one copy of the target
+for each basis vector. It gives the genuine cohomological
+capture before adding frames. In fact if $a$ is an ordinary
+$\mathcal O$-valued coefficient map to $V$ on the unframed
+module, its corresponding relative map is
+\[
+       x\longmapsto\sum_{\delta\in\Delta_n}
+                           [\delta]\otimes a(\delta^{-1}x).
+\]
+The inverse takes the coefficient of the identity. The
+formula is $\Delta_n$-linear by reindexing, and multiplication
+by a group element on the target corresponds to precomposition
+with that same element, as required for transposed deck
+labels. Augmenting the group ring gives the geometric
+trace $\sum_\delta a(\delta^{-1}x)$. For a three-adic group
+translation the action is instead
+$(g\cdot a)(x)=g_V a(g_C^{-1}x)$ in the coefficient model.
+The displayed isomorphism uses the finite group trace pairing with no
+division by $\#\Delta_n$. The cellular capture description is
+Corollary~\ref{cor:native-three-compact-projectivity}. Extending
+the resulting finite free modules by the frame variables gives
+the displayed formula. It is this relative module which is
+then reduced at $\mathfrak m_c^h$. No perfect trace pairing on
+the truncated power series rings is required.
+
+At fixed precision the action on $V$ modulo $\varpi^h$ factors
+through $K/K_i$ for sufficiently large $i$. Thus the basis
+description of relative Hom and its commuting actions is
+computed on the finite quotients just retained. More generally
+for a subgroup of finite index in $K$ use the basis obtained
+by a fixed set of coset representatives. Restriction and trace
+are respectively passage to that basis and a finite sum over
+the same cosets, with the coefficient action. To pass from $K$
+to $J$, write $m_J=[J:K]$. The restriction and trace maps
+satisfy
+\[
+  {\rm tr}\,{\rm res}=m_J,\qquad
+  {\rm res}\,{\rm tr}=\sum_{\gamma\in J/K}\gamma
+\]
+on the indicated levels, by lifting cells. These identities
+also hold for the localized algebraic cohomology, computed
+in its sole degree. Hence the rational $J$ capture is the
+image of the latter sum divided by $m_J$. Transport of any
+fixed double coset uses restriction to an intersection,
+translation and trace. For its integral comparison clear
+the fixed $m_J$ and any fixed denominator of the rational
+coefficient translation. Each map is computed by the same
+finite sums at every $n$. A translating element outside
+$\Gamma$ is a product of an element of $\Gamma$ and a member
+of $K$, so its maps are also the ones computed above. This
+proves the assertion about the full spherical action, retaining
+the normalized spin coefficients, at every fixed weight.
+
+For the ordinary part let $A_n(V)$ denote the actual integral
+Iwahori capture at this weight, extended by frames. Moment
+control gives an isomorphism from the specified weight
+specialization of the ordinary module to $e_n A_n(V)$, with
+$e_n$ the ordinary projector. The normalized controlling
+operator is integral there. At every finite precision its
+factorial powers eventually equal the projector, and every
+coefficient reduction preserves it. To pass these assertions
+to the patch one may retain $A_n(V)$ itself: after trivializing
+the coefficient modulo $\varpi$ on a normal cover, the deck
+argument of Theorem~\ref{thm:asm-prepared-patch} and the
+one-degree free-complex argument of
+Proposition~\ref{prop:effective-integral-compact-tower} show
+that $A_n(V)$ is free over $S_{c,n}$. In detail, the lifted
+cell complex at $J$ before frames is bounded finite free over
+$\mathcal O[\Delta_n]$, by choosing the fiber of the lattice
+at each lifted base cell. Its localized ordered summand is
+perfect, and its derived residual specialization has cohomology
+only in degree $3d$ by the finite-coefficient calculation.
+Lifting the residual cancellation of pairs leaves one free
+term. Its rank is independent of $n$ by strict Taylor
+augmentation with these coefficients.
+
+Retain the maps between $A_n(V)$ and $L_n(V)$, the positive
+operators on $A_n(V)$, the projector, the moment isomorphism
+and its inverse on the summand, at all the finite precisions.
+There are only countably many integral weights in the grid.
+At any fixed precision factorial powers stabilize uniformly
+since the finite endomorphism monoids have bounded cardinality.
+The specialization of the universal ordinary module also
+uses finite data at each precision: the compact weight
+variables have values in the maximal ideal on their fixed
+branch, so sufficiently high powers vanish. In the limit
+the restriction and trace identities identify the patched
+$A_n(V)$ after inverting three with the $J$-capture of
+$C_\infty$ over $S_c[1/3]$. Their double coset identities give
+the same positive actions there. The projector is the ordinary
+projector: on its complement the controlling operator is
+nilpotent modulo $\mathfrak m_c$, hence its powers tend to
+zero $\mathfrak m_c$-adically, while on its image the operator
+is invertible over $S_c$. At every continuous point of the
+open patch ball this gives precisely the unit and positive
+slope parts. The two retained moment maps are inverse on the
+ordinary part and intertwine every retained operator. These
+identities hold before setting any patch variable to zero.
+\end{proof}

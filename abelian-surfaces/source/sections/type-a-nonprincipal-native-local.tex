@@ -1,0 +1,91 @@
+\begin{lemma}[Local prime-to-three Jacobian models for a polarized full-image donor]
+\label{lem:native-nonprincipal-local}
+Let $B$ be an abelian surface over a number field $J$, with
+$J$-rational polarization $\lambda$. Suppose that the image on
+$B[3]$ contains $\operatorname{Sp}_4(\mathbf F_3)$ in a symplectic
+marking with cyclotomic multiplier. There is a $J$-rational
+polarization $\lambda_0$ of degree prime to three obtained by removing
+a scalar power of three from $\lambda$. For each place $v\mid3$
+there is a finite solvable Galois extension of $J_v$ over which
+$(B,\lambda_0)$ admits an isogeny to a principally polarized genus-two
+Jacobian with pullback polarization $\lambda_0$. The isogeny induces
+an isometry of integral three-adic Tate modules and respects the
+given Galois actions. If $\lambda_0$ has type $(1,2)$, the isogeny
+has degree two. In a finite list of such local constructions all
+the defining data may be placed in one finite solvable Galois
+extension of $\mathbf Q_3$ after choosing embeddings of the
+completions. The Jacobians at different places may be different.
+\end{lemma}
+
+The residual image restricts which parts of the polarization
+kernel can meet the three-torsion. After treating the
+prime-to-three quotient, the local Jacobian comparison and its
+field of definition can be chosen at each prescribed place.
+
+\begin{proof}
+If $\ker\lambda$ meets $B[3]$ nontrivially, its intersection is a
+nonzero Galois-stable subspace. Irreducibility of the standard
+symplectic module makes the intersection all of $B[3]$. The
+universal property of the quotient by $B[3]$ gives
+$\lambda=\lambda_1\circ[3]$ for a unique $J$-homomorphism
+$\lambda_1:B\to B^\vee$. It is symmetric, and is a polarization:
+over $\mathbf C$ its integral Riemann form is one third of the
+positive Riemann form of $\lambda$. This criterion is geometric.
+The degree has fallen by $3^4$, so iteration terminates. At
+termination the kernel has order prime to three and the integral
+polarization pairing on $T_3B$ is perfect. Modulo three its
+alternating form is a nonzero scalar multiple of the initially
+marked form by Schur's lemma, since the standard symplectic
+representation is absolutely irreducible and the multipliers agree.
+Consequently the original residual symplectic subgroup is the
+symplectic group for the new perfect integral pairing as well.
+
+Write $H$ for the image in the group of symplectic similitudes of
+$T_3B$ and take the closure of its commutator subgroup. This lies
+in $\operatorname{Sp}_4(\mathbf Z_3)$ and maps onto
+$\operatorname{Sp}_4(\mathbf F_3)$, because the latter finite group
+is perfect. For this small case, the short-root subgroups are
+commutators with diagonal elements acting on them as $-1$, and
+commutators of the short roots $e_1-e_2$ and $e_1+e_2$ give the
+long-root subgroup $2e_1$ with coefficient $\pm2$, invertible
+in $\mathbf F_3$. Conjugation gives all long roots; elementary
+symplectic root groups generate the group. By Landesman,
+Swaminathan, Tao and Xu, \emph{Lifting subgroups of symplectic
+groups over $\mathbf Z/\ell\mathbf Z$}, Theorem~1, the closed
+subgroup is all of $\operatorname{Sp}_4(\mathbf Z_3)$: here
+$g=2$ and the theorem includes $\ell=3$.
+Over a finite extension defining all geometric endomorphisms the
+Galois image meets this symplectic group in finite index; this intersection contains a principal
+congruence subgroup and is Zariski dense in $\operatorname{Sp}_{4,\mathbf Q_3}$.
+Its commutant on the standard four-space consists of scalars. By
+Milne, \emph{Abelian Varieties}, Theorem~12.5, endomorphisms act
+faithfully on rational Tate modules even after extending scalars from
+$\mathbf Q$ to $\mathbf Q_3$. Hence the geometric endomorphism algebra
+is $\mathbf Q$. In particular $B$ is geometrically simple.
+
+Over a finite extension of $J_v$, split the finite kernel of
+$\lambda_0$ and choose a maximal isotropic subgroup $C$ for its
+perfect theta pairing. In polarization type $(d_1,d_2)$ this group
+has order $d_1d_2$, the square root of $\deg\lambda_0$; take one
+member from each symplectic pair of cyclic factors. For the quotient
+$f:B\to B/C$, Milne, \emph{Abelian Varieties}, Proposition~16.8,
+applies since the characteristic is zero and the pairing on $C$
+is trivial. It gives $\lambda_0=f^\vee\lambda'f$ with
+$\deg\lambda'=\deg\lambda_0/|C|^2=1$. Geometric simplicity excludes
+a product of elliptic curves. Thus the quotient is geometrically a
+genus-two Jacobian by Voight, \emph{Quaternion Algebras},
+Theorem~43.5.1. One may apply the complex statement after embedding
+a finitely generated field of definition in $\mathbf C$; the
+finite-type space of curves and marked polarized isomorphisms
+has a geometric point already over the algebraic closure of the
+field of definition. The curve and isomorphism over
+$\overline{J_v}$ are defined over a finite extension. The degree of
+$f$ is prime to three, so $T_3f$ is an integral isomorphism and
+$f^\vee\lambda'f=\lambda_0$ identifies the two pairings. Transport
+any residual or integral frame along this isomorphism. For type
+$(1,2)$ the order is $|C|=2$. Finally take the local normal closures
+and their compositum. Every finite Galois group over a finite
+extension of $\mathbf Q_3$ is solvable, since its wild inertia is
+a three-group and its tame inertia and residue quotients are cyclic.
+The same applies to the common normal closure over $\mathbf Q_3$.
+\end{proof}

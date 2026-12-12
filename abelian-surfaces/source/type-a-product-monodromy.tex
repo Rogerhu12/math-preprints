@@ -1,0 +1,60 @@
+\begin{lemma}[Independent symplectic monodromy at a separating weight]
+\label{lem:separating-weight-monodromy}
+Let $r_i:G_K\to\operatorname{GSp}_4(\overline{\mathbf Q}_p)$, for
+$1\le i\le d$, be continuous representations over a common finite
+coefficient extension. Suppose each connected derived monodromy group
+is $\operatorname{Sp}_4$. Suppose at one embedding of a fixed
+completion $K_w$ above $p$ that the $r_i$ are Hodge--Tate with four
+distinct labelled weights $h_{i,1},\ldots,h_{i,4}$. Assume all the
+$4^d$ numbers $\sum_i h_{i,j_i}$ are distinct. Then the connected
+derived algebraic monodromy of the tuple is the full product
+$\prod_i\operatorname{Sp}_4$.
+\end{lemma}
+
+A proper connected subdirect product would identify two simple
+adjoint factors. The absence of a nontrivial diagram automorphism
+makes this identification visible on the specified tuples,
+contradicting their separation.
+
+\begin{proof}
+Project to the product of adjoint groups. The connected image $H$
+surjects on each $\operatorname{PSp}_4$. Its solvable radical maps
+trivially to every factor, since its image is a connected solvable
+normal subgroup of a simple adjoint group. Thus $H$ is semisimple.
+For each factor exactly one simple summand of $\operatorname{Lie}H$
+maps isomorphically to $\mathfrak{sp}_4$: each summand has ideal
+image in that factor, and images of distinct summands commute. If
+each index uses a different simple summand, the Lie algebra is the
+whole product and the assertion follows, also after lifting from the
+adjoint quotient by a finite central kernel.
+
+Suppose indices $i\ne j$ use the same summand. The two-factor image
+of $H$ is then the graph of an automorphism of
+$\operatorname{PSp}_4$. Indeed it is connected, the projection to
+either component has finite normal kernel and that kernel maps
+centrally in the other adjoint component. Centers there are trivial.
+The automorphism is inner: the automorphism group of a split simple
+adjoint group modulo inner automorphisms is the automorphism group
+of its based root datum, which for $C_2$ is trivial because its two
+simple roots have different lengths. Equivalently, after conjugating
+to preserve a Borel and maximal torus, the two simple roots must each
+be fixed. With no diagram permutation an automorphism scales the two
+simple root vectors, and conjugation by the adjoint torus realizes
+these two scalars. It then fixes the opposite root vectors by the
+rank-one brackets, hence every root subgroup, which generate the
+group. Consequently, on the preimage of $H$ in $G_K$, an open
+finite-index subgroup, the two four-dimensional representations
+differ up to conjugacy by a scalar character $\chi$.
+The character is continuous by the matrix entries. Locally it occurs
+in $r_i\otimes r_j^\vee$ on the invariant line spanned by the
+intertwining matrix. It is Hodge--Tate there. To see this last point,
+after tensoring with $\mathbf C_p$ the tensor product decomposes as
+a direct sum of Tate twists. Projecting the invariant line to a
+nonzero summand exhibits its $\mathbf C_p$-extension as a Tate line.
+Hodge--Tate weights are preserved under finite local restriction as
+labelled by an extending embedding. Hence the two original multisets
+differ by addition of an integer $a$. Choose two distinct weights
+$h,h'$ of the $j$th representation. The contributions
+$(h+a)+h'$ and $(h'+a)+h$ coincide; keep all other indices fixed.
+This contradicts the tuple-separation hypothesis.
+\end{proof}

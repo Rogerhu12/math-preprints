@@ -1,0 +1,292 @@
+\subsection{Regular tame localization with bounded torsion}
+\label{sec:asm-tame-localization}
+
+There is a distinction between selecting a chamber on a
+finite coefficient image and doing so on all the integral
+cochains. The following argument allows the integral
+cohomology of a spectral complex to have infinitely
+generated torsion.
+
+Use the levels of Proposition~\ref{prop:native-taylor-augmentation}.
+At one auxiliary place let $\mathcal H$ be the integral
+Iwahori Hecke algebra, $D=\mathcal O[X_*(T)]$ its
+Bernstein subalgebra, $W$ the finite Weyl group and
+$Z=D^W$. Enlarge the residue field once to contain
+the fifth roots of unity and to have more than eight
+elements. Let $\mathfrak a$ be the maximal ideal in $D$
+of the chosen residual ordering, and
+$\mathfrak b=\mathfrak a\cap Z$. Denote localization
+at $\mathfrak b$ by a subscript $\mathfrak b$ even
+on a $D$-module, so this operation retains the entire
+orbit. Put
+\[
+        e=[K_v^0:I]^{-1}\sum_{w\in W}T_w .
+\]
+
+\begin{lemma}\label{lem:asm-tame-chamber}
+For every left $\mathcal H$-module $N$, multiplication
+induces isomorphisms
+\[
+     D_{\mathfrak b}\otimes_{Z_{\mathfrak b}}
+       (eN)_{\mathfrak b}\simeq N_{\mathfrak b},
+ \qquad D_{\mathfrak a}\otimes_{Z_{\mathfrak b}}
+       (eN)_{\mathfrak b}\simeq N_{\mathfrak a}.
+\]
+Here $Z_{\mathfrak b}$ acts on the corner by $z\mapsto ze$.
+The latter scalar extension is flat. For a
+$Z_{\mathfrak b}$-module $L$ finite over $\mathcal O$,
+the map $x\mapsto 1\otimes x$ is an isomorphism from $L$
+to $D_{\mathfrak a}\otimes_{Z_{\mathfrak b}}L$.
+\end{lemma}
+
+At a regular residual tuple the eight signed permutations give
+distinct orderings, and the spherical idempotent has integral
+denominator at three. Multiplication from the spherical corner
+becomes an isomorphism after central localization. Passing to one
+ordered chamber then selects the specified factor on every finite
+integral module.
+
+\begin{proof}
+The residue characteristic is three, $q_v\equiv1\bmod 3$
+and $|W|=8$. The index is a unit by the finite Bruhat
+decomposition. The unnormalized sum defining $e$ before
+division is integration over $K_v^0$ with $I$ of volume
+one, hence $e^2=e$. By the Bernstein presentation
+\cite[(2.4.32), Lemma~2.4.33]{BCGP21} the algebra is
+free over $D$ on the $T_w$, and $Z$ is central. For
+the latter assertion the correction term in (2.4.32)
+is zero on each simple-reflection invariant. Modulo
+$\varpi$ the algebra is the crossed product with $W$.
+Also $\mathcal H e=D e\simeq D$ since
+$T_we=q_v^{\ell(w)}e$ and the coefficient of the
+identity in $e$ is a unit.
+
+The four spin values are distinct and paired with
+fixed product. The signed permutations of the two
+pairs act freely on their eight orderings, as in
+Proposition~\ref{prop:native-taylor-augmentation}.
+Choose $f\in D$ taking eight distinct residue values
+on this orbit. Such an element exists by the Chinese
+remainder theorem for the distinct evaluation ideals.
+The discriminant of
+$P(X)=\prod_{w\in W}(X-wf)$ is a unit at $\mathfrak b$.
+Over $D_{\mathfrak b}$ interpolate the values $wg$ at
+$wf$ for any $g\in D_{\mathfrak b}$ by a polynomial
+of degree less than eight. The Vandermonde determinant
+is invertible, and permutation of the equations shows
+that all coefficients are invariant, hence in
+$Z_{\mathfrak b}$ since the denominators are invariant.
+Evaluating at $f$ gives $g$. Independence of the
+first eight powers follows by applying all $w$ to a
+relation and using the same determinant. Thus
+$D_{\mathfrak b}=Z_{\mathfrak b}[X]/P(X)$ is finite
+free and remains flat on further localization.
+
+Consider multiplication
+\[
+ D_{\mathfrak b}\otimes_{Z_{\mathfrak b}}
+                    e\mathcal H_{\mathfrak b}
+              \longrightarrow\mathcal H_{\mathfrak b}
+\]
+as a map of right modules. Both sides are finite
+projective over the local ring $Z_{\mathfrak b}$
+since $e\mathcal H_{\mathfrak b}$ is a summand.
+In the residual algebra $k^W\rtimes W$, functions
+act diagonally on $k^W$ and the group by regular
+permutations. These give the full matrix algebra:
+a diagonal coordinate projector followed by a
+permutation and a second such projector gives each
+matrix unit. The dimensions are equal. The average
+$e$ projects onto the constant column. Accordingly
+$e\mathcal H$ in that fiber consists of matrices
+with all rows equal. Multiplying by coordinate
+projectors places the common row in any one position,
+proving that the displayed map is an isomorphism
+on the fiber. The determinant is therefore a unit.
+Tensoring on the right with $N$ gives the first
+assertion, and localization the second.
+
+Finally take the finite $\mathcal O$-algebra of the
+action of $Z_{\mathfrak b}$ on $L$, including the
+scalars. If nonzero, it is local with residual
+character $\mathfrak b$, being a quotient of a
+local ring. It is complete for its maximal ideal
+since the radical modulo $\varpi$ is nilpotent.
+Over it the eight simple residual roots of $P$
+lift uniquely: corrections by the inverse derivative
+square the error, and differences between different
+lifts of the same root would be killed by a unit
+by the divided difference identity. The eight
+root differences are units, giving a product of
+eight copies of that algebra. Localization at
+$\mathfrak a$ keeps just the specified copy. This
+proves the assertion for $L$, including its
+canonical map. If $L=0$ the conclusion is immediate.
+\end{proof}
+
+\begin{lemma}\label{lem:asm-graph-torsion}
+Let $C$ be a bounded complex of $\varpi$-adically
+completed free $\mathcal O$-modules whose rationalization
+has finite-dimensional cohomology as vector spaces.
+Then for one fixed $c$, all integral cohomology groups
+are extensions of finite free modules by modules killed
+by $\varpi^c$. If an algebra of correspondences acts
+integrally, both the torsion and the resulting lattices
+are stable under that action.
+\end{lemma}
+\begin{proof}
+The rational terms with the unit ball norms are Banach
+spaces. In each group of rational cycles choose finitely
+many representatives of a basis modulo boundaries.
+They give a continuous surjection from the preceding
+term plus a finite-dimensional space onto the cycles.
+It is open. To see the needed estimate, the target is
+a countable union of multiples of the closure of the
+image of the unit ball. By completeness some such
+closed additive subgroup contains an open ball:
+otherwise successively choose closed balls of radii
+tending to zero, each inside its predecessor and
+disjoint from the next closed subgroup, contradicting
+the covering. Thus the closure of the unit-ball image
+contains a ball of radius $|\varpi|^c$. For any point
+in that ball take a unit-ball preimage up to error
+$|\varpi|^{c+1}$. Repeat with the error divided by
+$\varpi$ and sum the successive preimages with
+coefficients $\varpi^j$. This gives an exact preimage
+in the unit ball. In particular the coordinates in
+the chosen basis are bounded functions of the cycles,
+since they are independent of the preimage. This also
+proves that the rational boundaries are closed.
+
+The coordinates of integral cycles therefore form a
+bounded spanning $\mathcal O$-module in a finite-dimensional
+space, hence a finite free lattice. For an integral
+cycle with zero coordinates the preceding estimate
+supplies an integral preimage of its $\varpi^c$ multiple
+with zero finite-dimensional component. This proves the
+torsion bound after taking the maximum over the degrees.
+The two modules are defined by torsion and quotient, so
+are preserved by every integral cohomology action.
+\end{proof}
+
+\begin{proposition}\label{prop:asm-integral-labels}
+Suppose that, after trivial diamonds and the original
+weight specialization, the integral complexes have
+the following properties.
+\begin{enumerate}
+\item At hyperspecial level the complex is a single
+fixed $C$ as in Lemma~\ref{lem:asm-graph-torsion}.
+At the Iwahori levels the integral cohomology carries
+the commuting algebras $\mathcal H$ above, and the
+product of the spherical corners identifies it with
+the cohomology at hyperspecial level, including the
+spherical center actions.
+\item The ordered upper system descends at trivial
+diamonds to localization of these Iwahori complexes
+at their specified torus ideals and at the residual
+good characters. The spherical labels at the auxiliary
+places, together with the retained good characters,
+are the same residual conditions on $C$ for every
+auxiliary set. The localization can be followed by
+derived $\varpi$-adic completion.
+\end{enumerate}
+Then the augmented complexes satisfy the cohomological
+bounds of Lemma~\ref{lem:asm-bounded-centre} with a
+single exponent. Their torsion-free cohomology quotients
+are identified by pullback and chamber localization
+with the fixed residual summands of the hyperspecial
+lattices. These identifications respect all commuting
+coefficient maps on the fixed diagram.
+\end{proposition}
+
+Localizing the integral Hecke action at an ordered tame chamber
+reduces it to its spherical corner one place at a time.
+Telescopes perform the same localization on the complex and its
+arrows. Bounded torsion permits derived completion without
+introducing an extra cohomological degree.
+
+\begin{proof}
+Localization of the commutative actions is flat.
+For the torus operations apply
+Lemma~\ref{lem:asm-tame-chamber} one place at a time.
+Taking the spherical corner at any remaining place
+commutes with the preceding operations because it
+is a commuting idempotent. Thus the result is obtained
+from the fixed hyperspecial cohomology by commutative
+localization and the indicated flat scalar extensions.
+In particular the torsion submodule of
+Lemma~\ref{lem:asm-graph-torsion} remains killed by
+the same scalar. On its finite free quotient the
+commuting integral spherical algebra has finite
+$\mathcal O$-image as a submodule of the finite
+endomorphism module, even for infinitely many
+generators. The image splits into its residual
+local factors: modulo $\varpi$ this follows by
+the Chinese remainder theorem for the powers of
+its finitely many maximal ideals, and the idempotents
+lift by iteration of $x\mapsto3x^2-2x^3$ in the
+complete finite algebra. Localization selects a
+direct summand. The last assertion of
+Lemma~\ref{lem:asm-tame-chamber} removes each chamber
+extension on this summand by its canonical map.
+This gives the claimed finite free quotient, so
+the transformed torsion is the entire torsion.
+
+Here are details on the derived operations in this
+argument. For an actual integral diagram with commuting
+correspondences the localization is computed by a
+telescope. Choose polynomial lifts of the elements
+outside the residual ideal modulo $\varpi$, repeating
+each infinitely often. The list is countable for
+countably many operators and finite residue field.
+For a sequence $s_j$ of these lifts take the cone of
+one minus the forward shift with entries $s_j$ on
+the direct sum of the complexes. On the sum of the
+cohomology groups that difference is injective by
+the first nonzero coordinate test. Its cokernel
+is the direct limit, namely the algebraic localization
+at the chosen lifts. This calculation requires
+commutation on cohomology and the maps on the actual
+diagram. At each finite precision the omitted lifts
+are automatically invertible by a finite geometric
+series in the difference divisible by $\varpi$.
+The following verification explains why this
+precision convention matters for integral localization.
+
+For a module $M$ killed by $\varpi^c$, derived
+completion is $M$ in its original degree. Indeed
+the two-term complexes for $\varpi^j$ have eventual
+degree-zero quotient $M$ and negative cohomology
+with transition multiplication by $\varpi$, whose
+$c$-step transitions vanish. The inverse system with
+such transitions has vanishing limit and derived
+limit: on products one minus shift has a finite
+geometric inverse. For the finite integral image
+before taking the telescope, decompose the lattice
+by its residual idempotents. On the selected factor
+every chosen lift is invertible. On another factor
+some lift is nilpotent modulo $\varpi$ and is
+inverted by the telescope. Therefore $\varpi$
+acts invertibly on that localized factor, whose
+derived completion vanishes. The finite torus algebra over the selected finite central
+image has eight copies given by the eight lifted roots
+before chamber localization. In each of the seven unwanted
+copies a chosen element is nilpotent modulo $\varpi$,
+so inverting it makes $\varpi$ invertible there.
+Completion thus retains exactly the selected copy. To pass from the center to the
+torus in this account one may first perform full
+ordinary localization. The natural map from the
+telescope of lifts to that localization becomes a
+quasi-isomorphism modulo every $\varpi^j$, since
+all denominators are then invertible. Its derived
+completion is consequently an equivalence.
+For the full localization the cohomology already
+has the torsion bound and finite free quotient
+proved above. A finite free module equals its
+derived completion by surjectivity of the reduction
+maps. The cohomology extensions and then the bounded
+truncation triangles prove that the full localized
+complex is derived complete. These arguments
+also prove the compatibility with the other arrows,
+which use the same pullback and scalar extension maps.
+\end{proof}

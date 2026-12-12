@@ -1,0 +1,649 @@
+\section{Ordinary exclusion of the nonclassical coefficients}
+\label{cv:section}
+
+Let \(F\) be totally real of degree \(d\), \(D=3d\), and
+\(I=\operatorname{Hom}(F,E)\), where the finite extension
+\(E/\Q_2\) contains the images of all the dyadic embeddings.
+Use the Hilbert--Siegel datum with group
+\[
+ G_*=(\Res_{F/\Q}\GSp_4)\times_{\Res_{F/\Q}\mathbf G_m}\mathbf G_m .
+\]
+All correspondences below are on its tower. Fix the original tame
+level, a character of its good Hecke algebra and a nonzero original
+finite-slope Jacquet character \(\delta\) in the sum normalization.
+The identity component of the center of $G_*$ is the common scalar
+$\mathbf G_m$: a central tuple satisfies $z_\tau^2=\nu$ at every
+label, and the other sign choices form a finite group. The center
+therefore has no positive-dimensional $\Q$-anisotropic torus split
+over $\mathbf R$. Thus the torus $T^c$ of \cite{mctHigherColeman} is $T$ itself.
+The compact restriction of $\delta$ is \(\lambda\chi\), where
+\(\lambda_\tau=(1,1;2)\) and \(\chi\) has finite order.
+The last coordinate on the common scalar is \(2d\).
+Use the generalized primary at these characters on the finite
+slope part of each Hecke-equivariant complex. In particular the
+character tested on an auxiliary coefficient is obtained from this
+same \(\delta\) by the explicit twist below. This convention makes
+restriction, connecting maps and finite filtrations functorial.
+A support complex defined on a different tower requires a comparison
+identifying these actions and characters before the results apply.
+
+Write \(B=TN\) for the Borel of
+\cite[\S1.8.8]{BCGP25}, and choose a standard compact open
+\(N_0\subset N(\Q_2)\). The monoid \(T^+\) consists of the
+elements \(t\) that contract \(N_0\). The action after taking
+\(N_0\)-invariants is
+\[
+ U_t=\sum_{u\in N_0/tN_0t^{-1}}ut,\qquad
+ \delta_{\rm av}(t)=\Delta_B(t)\delta(t),\qquad
+ \Delta_B(t)=|\det(\operatorname{Ad}(t)|_{\operatorname{Lie}N})|_2 .
+\]
+Here \(\delta_{\rm av}\) denotes the character for the averaged
+action. Put \(z_v=\operatorname{diag}(2^{-1},2^{-2},2^2,2)\)
+and \(z=(z_v)_{v\mid2}\). Assume \(v_2(\delta(z))=0\) on the
+original character, realized in a unitary completed-cohomology
+representation. Then
+\begin{equation}\label{cv:units}
+ v_2(\delta(t))=0\qquad (t\in T^+).
+\end{equation}
+Indeed \(U_t\) preserves the unitary lattice on \(N_0\)-invariants,
+as it is a sum of isometries. Apply
+\cite[Proposition~3.4.9 and (3.4.8)]{aoEmertonJacquet}
+to the restriction to \(B\) of the locally analytic vectors
+of the original completed-cohomology representation. These
+are a locally analytic representation of compact type, as in
+the Jacquet construction of Section~\ref{af:section}.
+Here the Levi is \(T\), hence equals its center, and the
+locally analytic character for the normalized action is
+\(\delta_{\rm av}\). Evaluation identifies its Jacquet
+eigenspace with the corresponding eigenspace of the averaged
+positive operators on the \(N_0\)-invariants. The averaging
+denominator is \([N_0:tN_0t^{-1}]=\Delta_B(t)^{-1}\) by
+the change of Haar measure under conjugation. Thus a nonzero
+eigenvector there has eigenvalue \(\delta(t)\) for the sum
+\(U_t\).
+Consequently every such value has nonnegative valuation. Both \(t\)
+and \(z^nt^{-1}\) are positive for \(n\) sufficiently large, by
+the root inequalities. Multiplicativity and the unit value at \(z\)
+give \eqref{cv:units}. After transporting the character, this
+argument requires a lattice only on the original representation.
+
+\subsection{The normalization on higher Coleman cohomology}
+
+On a cell \(w\) let \(M_\mu\) be the Verma module for its conjugate
+Levi, of highest weight \(\mu\). Write \(w_M\) for the longest
+Levi Weyl element and put
+\begin{equation}\label{cv:twists}
+ c_w=w^{-1}w_M\rho+\rho,\qquad A=\lambda-\mu+c_w,\qquad
+ \kappa=-w_Mw\mu,\qquad \nu=(\mu-c_w)\chi .
+\end{equation}
+The positive finite-slope cohomology with analytic weight \(\nu\)
+in \cite{mctHigherColeman} is denoted \(R\Gamma^{+,\mathrm{fs}}_{w,\mathrm{an}}(\nu)\);
+the cuspidal version uses the boundary ideal. In the higher Coleman
+functor \(HC_{w,\lambda}\) of \cite{BCGP25} use the sum action on
+\(N_0\)-invariants. On the compact character \(\lambda\chi\) the
+underlying comparison with either of the corresponding analytic
+complexes identifies the operators by
+\begin{equation}\label{cv:operators}
+ U_t\ =\ A(t)\,U^{\rm BP}_t .
+\end{equation}
+
+The trace conventions matter here. In
+\cite[\S4.6.54, before Lemma~4.6.55]{BCGP25} the trace on
+invariants is divided by its index. Write
+\(I(t)=[N_0:tN_0t^{-1}]\). On those invariants this section
+multiplies the averaged operator by \(I(t)\), including on
+the support complexes. This is a twist by a smooth character:
+the indices multiply by the tower law and invariance under
+conjugation. On compact elements the index is one. The
+comparisons of \cite[Theorems~4.6.60, 4.6.61]{BCGP25} are
+used for the underlying coefficient and finite-slope
+identifications. The following calculation fixes the positive
+action under these identifications directly on finite levels.
+
+First take the external parameter \(\mu\). In the integrated
+action of \cite[Proposition~3.4.13]{BCGP25} the highest
+vector \(v\) of \(M_\mu(-\mu)\) is fixed by the torus. Thus
+on the dual the formula on ordered enveloping monomials is
+\[
+             (t\ell)(uv)=\ell(\operatorname{Ad}(t^{-1})(u)v).
+\]
+In analytic coordinates these monomials evaluate the Taylor
+derivatives at the identity. The chain rule gives pullback by
+\(g\mapsto t^{-1}gt\) with no scalar: the constant coefficient
+is fixed and each root derivative is scaled by its inverse
+root value. Equality of the Taylor coefficients gives equality
+as germs on each sufficiently small polydisc. At another frame
+the same computation applies to its translated germ.
+
+In Levi coordinates put \(s=wtw^{-1}\). In the frames
+\(x'_2=[t]x'_1s\) of
+\cite[Proposition~4.6.19, \S6.3.9, Lemma~6.3.10]{mctHigherColeman},
+let \(U_M\) denote the unipotent group divided out on the right
+in the analytic Levi torsor. The modified correspondence is
+\[
+       x'_1mU_M\longmapsto x'_2(s^{-1}ms)U_M .
+\]
+Conjugation by \(s\) preserves the algebraic group \(U_M\),
+so the displayed class is independent of a right unipotent
+factor. Use opposite unipotent and torus representatives on
+the factorization charts. Locally the analytic induction of
+\cite[\S6.2.4]{mctHigherColeman} is determined by functions
+on the opposite unipotent coordinates and the prescribed
+torus covariance. On these coordinates the map is the
+conjugation just computed: a monomial of degree \(j\) in the
+negative root direction for a positive Levi root \(r\) picks
+up \(r(s)^j\). Lemma~6.3.10 gives the required domain on the
+quotient and the change of radius for strictly positive \(t\).
+This argument makes no assertion that an entire Levi
+neighborhood is stable under conjugation.
+The equality descends because the transition functions of the
+associated sheaves act on both sides by the same changes of
+Levi frame. The finite marking is transported on both sides.
+
+At \(K'=N_0T_0\bar N_n\), Iwahori decomposition gives representatives
+\(ut\) of \(K'tK'/K'\) for \(u\in N_0/tN_0t^{-1}\). Indeed the
+torus and the opposite factor of \(K'\) lie in \(tK't^{-1}\);
+on \(N_0\) the intersection is \(tN_0t^{-1}\). Pullback,
+restriction and the ordinary finite trace therefore give the
+sum on invariants. By
+\cite[\S6.3.9, formula following Lemma~6.3.10]{mctHigherColeman}
+the analytic operator includes the additional factor \(c_w(t)^{-1}\)
+on this modified pullback and trace. Thus the sum at parameter
+\(\mu\) is \(c_w(t)U_t^{\rm BP}\). Changing the parameter to
+\(\lambda\) multiplies this by \((\lambda-\mu)(t)\) by
+\cite[Proposition~3.4.18]{BCGP25}: the difference is an algebraic
+character and the given Verma is in the corresponding algebraic
+block. This gives \eqref{cv:operators}. The averaged operator in
+the same coordinates is \(I(t)^{-1}A(t)U_t^{\rm BP}\).
+In particular, at external parameter \(\mu-c_w\) the
+factor \(A(t)\) is one. Under this finite-level evaluation
+the averaged action of \cite[\S4.6.54]{BCGP25} differs from
+the analytic action with ordinary trace by \(I(t)^{-1}\).
+Thus the equivariance in Theorem~4.6.61 there cannot be
+used to identify these two operator conventions without
+the index change. The same index change applies to the
+untwisted classical comparison in Theorem~4.6.60.
+
+Choose $n$ deep enough for $\chi$ to be trivial on $T_n$; the
+finite torus quotient on the actual marking cover retains its
+$\chi$-line by \cite[Proposition~6.3.7]{mctHigherColeman} (with $m'>n$).
+The analytic highest-weight formula
+\(-w_Mw(\mu-c_w)-(w_Mw\rho+\rho)=\kappa\) gives the weight
+in \eqref{cv:twists}. On the compact torus the common twist
+\(A\) carries \((\mu-c_w)\chi\) to \(\lambda\chi\).
+For a classical algebraic coefficient the untwisted comparison
+in \cite[Theorem~4.6.60]{BCGP25} has external parameter zero.
+The same double-coset trace on the automorphic bundle gives
+the classical sum action there. Hence a classical assertion on
+the specified primary means \(\delta\) for the coefficient with
+external parameter \(\lambda\), or equivalently
+\(\delta_{\rm cl}=\delta\lambda^{-1}\) for the untwisted classical
+action. Its compact restriction is \(\chi\). At \(z\) the two
+diagonal coordinates have valuations \(-1,-2\) per label and
+the multiplier is one, so \(v_2(\delta_{\rm cl}(z))=3d\).
+For the algebraic inclusion this twist also follows from
+\cite[\S6.5.4 and Theorem~6.5.5]{mctHigherColeman}. Here
+\(\nu\) is locally algebraic and the algebraic coefficient in
+question has dominant Levi weight. The positive classical map
+on this support, also with the boundary ideal, takes values in
+the analytic module twisted by \(-\nu_{\rm alg}\). Thus
+multiplying the analytic action by \(A\) carries the classical
+action to its twist by \(A+\nu_{\rm alg}=\lambda\).
+
+The finite-level support and radius maps in the proof of
+\cite[Theorems~4.6.60, 4.6.61]{BCGP25} are pullback,
+restriction and trace for these correspondences. Scaling the
+operator by a nonzero constant scales each of its two-step
+factorizations by the same constant and preserves the finite-slope
+comparisons. Thus the calculation applies to the actual cohomology
+of the cell for an arbitrary Levi Verma, including nondominant
+\(\kappa\). A primary factor defined by a polynomial in \(U_t\)
+uses that polynomial in \(A(t)U_t^{\rm BP}\), including its
+multiplicities.
+
+Let \(2\rho_{\rm nc}\) be the sum of positive roots outside
+the Siegel Levi. For a weight \(q\) write
+\([q]_t=v_2(q(t))\). By \cite[Theorem~6.8.3(1)]{mctHigherColeman}
+and \eqref{cv:operators}, a character occurring in either
+the full or cuspidal standard coefficient satisfies both inequalities
+\begin{equation}\label{cv:bounds}
+ v_2(\delta(t))\ \ge [A-c_w]_t,\qquad
+ v_2(\delta(t))\ \ge [A-c_w+w^{-1}2\rho_{\rm nc}]_t
+ \qquad(t\in T^+).
+\end{equation}
+For interior cohomology in degree \(\ell(w)\),
+\cite[Theorem~6.10.1(1)]{mctHigherColeman} gives the stronger bound
+\begin{equation}\label{cv:interior}
+ v_2(\delta(t))\ge [A]_t.
+\end{equation}
+The interior space here is the image of the cuspidal group in
+the full group of this very cell and coefficient.
+\subsection{The sixteen single-embedding possibilities}
+
+Use the simple roots \(\alpha=(1,-1)\), \(\beta=(-2,0)\), and put
+\(\gamma=\alpha+\beta=(-1,-1)\), \(\Delta=2\alpha+\beta=(0,-2)\).
+All four have scalar coordinate zero. In these coordinates
+\(\rho=(-1,-2)\), \(2\rho_{\rm nc}=(-3,-3)\), \(w_M=s_\alpha\),
+where \(s_\alpha(x,y)=(y,x)\) and \(s_\beta(x,y)=(-x,y)\).
+The four cells of respective lengths \(i=0,1,2,3\) correspond to
+\[
+ u_0=1,\quad u_1=s_\beta,\quad u_2=s_\beta s_\alpha,\quad
+ u_3=s_\beta s_\alpha s_\beta .
+\]
+The dot orbit of \(\lambda\) has four elements: the signed
+permutations of \(\lambda+\rho=(0,-1)\) are
+\((0,-1),(-1,0),(1,0),(0,1)\). Thus
+\(b=\lambda-v\cdot\lambda\) belongs to
+\(\{0,\alpha,\gamma,\Delta\}\).
+For \(i=0,1,2,3\) in this order direct substitution gives
+\begin{align}
+ c_i&=(3\gamma,\ 3\alpha+\beta,\ \beta,\ 0)_i,\nonumber\\
+ u_i^{-1}2\rho_{\rm nc}&=(3\gamma,\ 3\alpha,\ -3\alpha,\
+                                    -3\gamma)_i. \label{cv:shifts}
+\end{align}
+
+For clarity the table lists the Levi highest weight \(\mu\),
+coherent label \(\kappa\), and the horizontal scalar \(h\).
+Scalar coordinates \(2\) on \(\mu\) and \(-2\) on \(\kappa\)
+are suppressed. 
+\[
+\begin{array}{ccccc@{\qquad}ccccc}
+ w&b&\mu&\kappa&h &w&b&\mu&\kappa&h\\ \hline
+u_0&0&(-2,-2)&(2,2)&-3&u_2&0&(-1,1)&(1,1)&-2\\
+&\alpha&(-3,-1)&(1,3)&-3&&\alpha&(-2,2)&(2,2)&-3\\
+&\gamma&(-1,-1)&(1,1)&-2&&\gamma&(0,2)&(0,2)&-2\\
+&\Delta&(-2,0)&(0,2)&-2&&\Delta&(-1,3)&(1,3)&-3\\[2pt]
+u_1&0&(2,-2)&(2,2)&-3&u_3&0&(1,1)&(1,1)&-2\\
+&\alpha&(1,-1)&(1,1)&-2&&\alpha&(0,2)&(0,2)&-2\\
+&\gamma&(3,-1)&(1,3)&-3&&\gamma&(2,2)&(2,2)&-3\\
+&\Delta&(2,0)&(0,2)&-2&&\Delta&(1,3)&(1,3)&-3\\
+\end{array}
+\]
+Indeed the highest standard quotient comes from \(b=0\).
+For the kernel of that quotient and the lower localization
+cohomology, \cite[Theorem~2.3.19 and Corollary~3.5.20]{BCGP25}
+give a finite filtration with simple coefficients of highest weight
+\[
+ \mu=w^{-1}(w'\cdot\lambda+2\rho_{\rm nc})
+       =v(\lambda+\rho)+w^{-1}w_M\rho
+       =\lambda+c_w-b,\qquad w'=wv .
+\]
+Here \(-\rho+2\rho_{\rm nc}=w_M\rho\).
+The relevant Weyl elements are among those of the full Weyl group.
+The signed permutations above therefore give an exhaustive list of
+possibilities without requiring that each occur. The cohomological
+quotient orientation follows from contravariance of the higher
+Coleman sheaf functor. The Siegel unipotent radical is abelian, and the weight is integral, so its non-Liouville
+hypothesis for the localization formula holds.
+The coefficient \(\kappa=-w_Mw\mu\) evaluates on the Siegel
+Hodge cocharacter as \(h=(-2-\kappa_1-\kappa_2)/2\).
+In \(\operatorname{diag}(t_1,t_2,\nu/t_2,\nu/t_1)\) the
+character \((x,y;c)\) is \(t_1^x t_2^y\nu^{(c-x-y)/2}\),
+and the cocharacter here is \((1,1;t)\).
+For the labeled horizontal operator change from the positive
+holomorphic tangent basis to the Borel basis used here. The two
+planes are exchanged, carrying $\operatorname{diag}(t,t,1,1)$ to
+$\operatorname{diag}(1,1,t,t)$. At a flag $x$ transport the resulting
+Levi Lie element to $Z_x$. In the horizontal action $*_{1,3}$ of
+\cite[\S3.2.37, Definition~3.2.41]{BCGP25}, $Z_x$ fixes the flag,
+so its $*_3$ derivative there is zero. The $*_1$ derivative of
+$F(g,x)$ is the derivative of $F(\exp(-sZ_x)g,x)$ at $s=0$.
+At $g=1$ the orbit map $F(g,x)=f(\widetilde xg)$ gives precisely
+$-dR(Z_x)$. This identifies the negative horizontal operator
+label by label before evaluating its scalar on the contravariant
+coefficient \cite[Proposition~3.4.19, Remarks~4.6.7, 4.6.10]{BCGP25}. For \(G_*\) a single-label
+cocharacter on the full product is read on its Lie algebra by
+taking its derived part and \(1/d\) of its central part on the
+common scalar. Indeed, let $J_\tau$ be the identity in one factor
+and $J=\sum_\tau J_\tau$. The differential $\mu_\tau$ of the
+displayed single-factor similitude has derived part
+$\mu_\tau-J_\tau/2$. The projection that preserves the sum of the
+scalar coefficients and has common scalar part thus gives
+$\mu_\tau-J_\tau/2+J/(2d)$. It preserves the action on any
+coefficient of parallel scalar differential, since $J_\tau-J/d$
+acts there by zero. Here the labels have equal scalar coordinates.
+The comparison on a larger tower requires the corresponding
+condition on the exact scalar action, as in
+Lemma~\ref{mct:partial-horizontal}. On products all root shifts
+add labelwise, \(A=\sum_{\tau}b_\tau\), while the horizontal
+scalars are kept separately.
+
+For a simple coefficient of label \(\kappa=(1,3)\) or \((0,2)\)
+the Levi coroot pairing on the highest line is \(-2\).
+Its rank-one Verma module is simple: a nonzero submodule would
+have a highest vector \(f^jv\) of lower weight, whereas
+\(ef^jv=j(m-j+1)f^{j-1}v\) for highest pairing \(m=-2\).
+For \(\kappa=(2,2)\) or \((1,1)\) the pairing is zero. The
+same formula gives the exact sequence
+\begin{equation}\label{cv:bgg}
+ 0\longrightarrow M_{\mu-r_i}\longrightarrow M_\mu
+           \longrightarrow L_\mu\longrightarrow 0,\qquad
+ r_0=r_3=\alpha,\qquad r_1=r_2=\gamma .
+\end{equation}
+Here \(r_i=u_i^{-1}\alpha\); the table also verifies the shift
+by subtraction of the two Levi weights. The arrow identifies its
+generator with \(fv\), and the monomials \(f^{j+1}v\) prove
+injectivity and describe the quotient. The central Hodge
+evaluation is the same on both Verma terms for this fixed cell.
+Over \(E\) the absolute Levi is a product of these rank-one
+derived factors with a central torus. Tensoring the two-term
+sequences gives exact resolutions of all the listed simple
+coefficients by actual Verma terms. Exactness follows by
+tensoring split vector-space complexes over the field. It does
+not require a Verma resolution for an arbitrary category
+\(\mathcal O\) module.
+
+\subsection{The top cells}
+
+For \(S\subset I\) put \(w(S)_\tau=u_2\) for \(\tau\in S\),
+and \(u_3\) otherwise. Their common retained coherent label is
+\((1,1;-2)\) at every embedding. Write
+\[
+ \eta_S=\lambda+\sum_{\tau\in S}\beta_\tau,\qquad
+ B_{S,T}=\sum_{\tau\in T\setminus S}\alpha_\tau+
+          \sum_{\tau\in T\cap S}\gamma_\tau
+                 \quad(T\subset I).
+\]
+The tensor resolution of the simple quotient of \(M_{\eta_S}\)
+has terms \(M_{\eta_S-B_{S,T}}\) with the standard alternating
+tensor signs. In particular \(c_{w(S)}=\sum_{\tau\in S}\beta_\tau\)
+and \(A=B_{S,T}\).
+
+\begin{proposition}\label{cv:vertices}
+For every \(S\) the map from the algebraic coefficient of highest
+weight \(\eta_S\) to the Verma coefficient on \(w(S)\) induces a
+quasi-isomorphism on the specified ordinary primary, for both the
+cuspidal and full complexes. It commutes with the cuspidal-to-full
+map. No boundary-vanishing hypothesis is needed for this assertion.
+\end{proposition}
+
+\begin{proof}
+At every \(v\mid2\) take \(t_{\alpha,v}=\operatorname{diag}
+(1,2^{-1},2,1)\), and form their product \(t_\alpha\).
+It belongs to the actual derived group over \(\Q_2\), and
+\[
+ ([\alpha]_{t_{\alpha,v}},[\beta]_{t_{\alpha,v}},
+    [\gamma]_{t_{\alpha,v}},[\Delta]_{t_{\alpha,v}})
+ =(1,0,1,2)
+\]
+at every label over \(v\), independently of ramification.
+For \(T\ne\varnothing\), the first inequality in \eqref{cv:bounds}
+forces \(v_2(\delta(t_\alpha))\ge |T|\), contrary to
+\eqref{cv:units}. Equivalently one may use the strictly positive
+element \(t_\alpha^nz\) and let \(n\) increase. Any nonzero
+cohomology group in the finite generalized primary would have
+a simple subquotient with the excluded character. Thus each
+\(T\ne\varnothing\) term vanishes with all its multiplicities.
+Contravariant higher Coleman coefficients are exact on these
+sequences \cite[Definition~3.4.17 and Proposition~3.4.18]{BCGP25}, and the
+finite-slope functor on the support complexes is exact as in
+\cite[proof of Theorem~4.6.62]{BCGP25}. Applying the projected
+functors to the finite resolution proves the assertion. It applies
+to cusp and full with the same coefficient maps. On germs in a
+Levi frame the first-order map is differentiation in its unique
+Levi root coordinate, dual to \(v\mapsto fv\); it operates only
+in the coefficient variable. Thus it respects the boundary ideal
+and the correspondence pullbacks, or equivalently these
+compatibilities follow from functoriality of the associated sheaf
+in the module map.
+\end{proof}
+\subsection{The remaining cells and a source-wise interior condition}
+
+Call \(w\) outside if some \(w_\tau\) is \(u_0\) or \(u_1\).
+Consider the simultaneous generalized eigensummand on which
+all labelled horizontal eigenvalues are \(-2\). These actions
+come from the Levi center on the actual supported complexes.
+For a product of simple coefficients in the support filtration
+the table leaves the following costs at an outside label:
+\[
+ \begin{array}{c|cc}
+  &\kappa=(1,1;-2)&\kappa=(0,2;-2)\\ \hline
+  u_0&\gamma&\Delta\\
+  u_1&\alpha&\Delta
+ \end{array}
+\]
+For \(u_2,u_3\) the possibilities are \(0,\gamma\) and
+\(0,\alpha\), respectively. A standard term introduced by
+\eqref{cv:bgg} has the same scalar \(h\), and its new cost is
+\(b+r_i\). Thus in the \(-2\) rows the full list of standard
+terms is already in these pairs. The highest standard quotient
+on an outside cell has scalar \(-3\) in at least one label.
+
+\begin{proposition}\label{cv:outside}
+For an outside cell \(w\), suppose that there is \(v\mid2\)
+all of whose labels have \(w_\tau\in\{u_0,u_1\}\).
+Then the all-\((-2)\) summand of its supported localization
+cohomology on the indicated ordinary primary vanishes in every
+degree for both cuspidal and full coefficients. The same holds
+for its classical supported cohomology of weight
+\((1,1;-2)\) at every label. In particular this applies to
+every outside cell if \(2\) splits completely in \(F\).
+
+For general \(F\), both conclusions hold on all outside cells
+under the following additional hypothesis. For every product
+standard coefficient resolving an all-\((-2)\) simple in these
+cells, the supported cuspidal-to-full map on the stated ordinary
+primary is an isomorphism in every degree.
+\end{proposition}
+
+The ordinary character has unit eigenvalues, so a strictly positive
+lower bound on the valuation of any one of them excludes the
+corresponding standard coefficient. The first case uses a test
+element at a single place, and the second uses concentration of the
+common cuspidal and full primary in the interior degree. Finite
+resolutions and the localization filtration pass these exclusions to
+the supported cohomology of the cell.
+
+\begin{proof}
+In the first assertion take the element \(t_{\alpha,v}\) of the
+previous proof at \(v\) and the identity at the other places.
+At each label over \(v\) the term
+\([-c_i+u_i^{-1}2\rho_{\rm nc}]_{t_{\alpha,v}}\) is zero by
+\eqref{cv:shifts}; it is respectively the evaluation of \(0\)
+or \(-\beta\). The second inequality in \eqref{cv:bounds}
+then bounds \(v_2(\delta(t_{\alpha,v}))\) below by the sum
+of the strictly positive evaluations of the displayed costs
+at those labels. This contradicts \eqref{cv:units}.
+
+For the second assertion the full source has cohomology in
+\([\ell(w),D]\), and the cuspidal source in \([0,\ell(w)]\)
+by \cite[Theorem~4.6.62]{BCGP25}. On the specified primary
+the hypothesis identifies them, so each is concentrated in degree
+\(\ell(w)\) and equals the interior image there. Projecting to the
+primary commutes with taking that image by the exactness of
+a direct-summand projector on finite slope cohomology. Apply
+\eqref{cv:interior} to this common space and take \(t=z\).
+At each label \(([\alpha]_z,[\beta]_z,[\gamma]_z,[\Delta]_z)
+=(1,2,3,4)\). Hence every possible standard source has
+\([A]_z>0\): at least one outside term contributes positively
+and every other term is nonnegative. Equation \eqref{cv:units}
+again rules out the entire primary.
+
+In both arguments, finite resolutions \eqref{cv:bgg} and the
+finite filtrations of the localization cohomology give the
+claim on each cell. More explicitly, primary projection for
+a finite-dimensional commuting family is exact by the coprime
+primary decomposition. Every subquotient with another horizontal
+scalar has zero projection. Every remaining simple is resolved
+by the excluded standards just checked. The long exact sequences
+for the supported cohomology, followed by the bounded Postnikov
+filtration of the localized coefficient, prove vanishing in all
+degrees. For the classical weight the simple has \(\kappa=(1,1;-2)\)
+at each label; its highest weights are the corresponding entries
+of the table. Its two-term resolutions use exactly the same
+standard sources and the same common character, so the argument
+applies to the classical supported cohomology as well.
+\end{proof}
+
+Filter the outside locus by its finitely many Bruhat cells.
+For each cell use the applicable hypothesis of
+Proposition~\ref{cv:outside}. The restriction and connecting
+maps respect the labelled horizontal actions. Taking the
+all-\((-2)\) primary on the specified ordinary part is exact
+on the finite primary spaces, so the localization exact
+sequences give vanishing of this summand on the union by
+induction. For the classical coefficient of weight
+\((1,1;-2)\) at every label, the same induction uses the
+classical assertion on each cell, on the specified ordinary
+primary. No vanishing for other horizontal characters follows
+from this argument.
+
+On each remaining \(w(S)\), Proposition~\ref{cv:vertices}
+identifies the primary for the highest Verma with that for
+its classical coefficient. If its own supported cuspidal-to-full
+map on this primary is an isomorphism, the two amplitude ranges
+give concentration in degree \(\ell(w(S))=3d-|S|\) for these
+unshifted coefficients. The identification of the entire
+restriction of the localized complex, including its shift
+by \(-|S|\), is a separate assertion proved in
+Lemma~\ref{uc:localization}.
+
+The two inequalities in \eqref{cv:bounds} can also be tested
+without any geometric hypothesis at a mixed dyadic place.
+Write \(n_i=\#\{\tau\mid v:w_\tau=u_i\}\) and
+\(\sum_{\tau\mid v} b_\tau=P\alpha+Q\beta\) on the rational
+torus. For a surviving standard, \eqref{cv:units} implies
+\begin{align}
+ P&\le \min\{3(n_0+n_1),3(n_2+n_3)\},\nonumber\\
+ Q&\le \min\{3n_0+n_1+n_2,\ n_1+n_2+3n_3\}.
+ \label{cv:mixed}
+\end{align}
+Indeed, \eqref{cv:bounds} says that both
+\(A-c_w\) and \(A-c_w+w^{-1}2\rho_{\rm nc}\)
+take nonpositive valuations throughout the rational positive
+chamber. Its two walls detect the \(\alpha\)- and
+\(\beta\)-coefficients separately: use \(t_{\alpha,v}\) and
+\(\operatorname{diag}(2^{-1},2^{-1},2,2)\) at \(v\).
+Substitution of \eqref{cv:shifts} gives \eqref{cv:mixed}.
+For example, at a quadratic dyadic place take \((u_0,u_3)\)
+with costs \((\gamma,0)\). Both lower bounds on the original
+torus are \(-2\gamma\), compatible with slope zero. Every
+embedding of \(F_v\) in \(E\) preserves the normalized
+valuation. The actual Weyl labels therefore remain distinct in
+the coefficient table while the valuations of a given rational
+torus element add over them. In the proof of
+\cite[Theorems~5.9.6, 6.8.3]{mctHigherColeman} the second bound comes
+from duality for the entire support complex and the determinant
+of its cotangent bundle. An estimate using that determinant
+separately at selected embeddings would require an additional
+comparison on the supported complex.
+
+\subsection{Which boundary strata require a comparison}
+
+The following refinement uses one geometric input about the
+boundary Hodge--Tate map. At a boundary point of toric \(F\)-rank
+\(s>0\), assume that the Lagrangian at each \(\tau\mid v\)
+contains the scalar extension of a common isotropic
+\(F_v\)-subspace \(W_v\subset F_v^4\) of dimension \(s\).
+This assumption concerns the actual extended period map on every
+boundary chart. It is invariant under changing the rational
+dyadic level frame.
+
+Choose the full self-dual flag defining the Borel, in the order
+in which \(u_0\) is the closed cell. The pivot sets of the four
+Schubert planes are
+\[
+ P_0=\{1,2\},\quad P_1=\{1,3\},\quad
+ P_2=\{2,4\},\quad P_3=\{3,4\}.
+\]
+Indeed the diagonal fixed planes choose one vector in each
+symplectic pair \((1,4),(2,3)\); their echelon cells in the
+Lagrangian Grassmannian have respective dimensions \(0,1,2,3\).
+For a plane in such a cell, the pivot of any line in it lies in
+its pivot set: the nonzero quotient of the induced flag on the
+line occurs at a nonzero quotient of the induced flag on the plane.
+
+This test works on the actual finite-level tubes. Take a primitive
+vector in \(W_v\cap\mathcal O_{F_v}^4\). After every embedding its
+reduction is nonzero, with the same vanishing pattern of coordinates.
+The usual flag can be defined integrally in the split symplectic
+basis. Reduction of an incident line and plane preserves incidence
+by the projective flag equations. Thus the pivot of the reduced
+line belongs to the intersection of all \(P_{w_\tau}\) over \(v\).
+For a two-dimensional \(W_v\) the entire plane equals its base
+change. Taking primitive Pl\"ucker coordinates shows that every
+reduced plane has the same pivot pair over \(v\). An element of
+\(G_*(\Q_2)\) transports the common rational subspace at each \(v\),
+so these tests apply also to rational level translates of the tubes.
+More precisely, \cite[Corollaries~3.3.7, 3.3.17, Definition~6.4.7 and Theorem~6.4.8]{mctHigherColeman}
+compute each analytic finite-slope group using a support pair
+\((U,Z)\) whose intersection is in the inverse image of the
+\(K_p\)-translate of \(]C_{w,k}[_{n,n}\), contained before
+translation in the reduction tube of the cell for $n>0$. The split reductive model over the coefficient integers in
+\cite[\S3.1]{mctHigherColeman}, with its standard self-dual lattice, gives
+this reduction plane in each embedding. Consequently a
+failed test gives empty intersection of this support with the
+specified rank stratum. If both ranks are excluded, the two
+coefficients with and without the boundary ideal agree in
+supported cohomology, by the localization sequence for their
+quotient supported on the divisor.
+
+For an outside cell with some \(v\) all of whose labels are
+outside, Proposition~\ref{cv:outside} already gives vanishing.
+Otherwise, the simultaneous presence at any \(v\) of \(u_0,u_3\)
+or of \(u_1,u_2\) gives empty pivot intersection, hence
+supported cuspidal-to-full comparison and vanishing by the second
+part of that proposition. After these exclusions, every \(v\)
+involving an outside label has precisely the pair of cell types
+\((u_0,u_2)\) or \((u_1,u_3)\). In particular the two-dimensional
+toric subspace is impossible on such a support. Every remaining
+outside comparison concerns only the boundary of toric rank one.
+
+The residual numerical tests further restrict the standard
+coefficients on those supports. In the first case put
+\(a=n_0,\ b=n_2\), let \(x\) count labels \(u_0\) of cost
+\(\Delta\) and \(y\) labels \(u_2\) of cost \(\gamma\).
+Then \(P=a+x+y,\ Q=a+y\). Substitution in \eqref{cv:mixed}
+gives \(P\le 3a,3b\) and \(Q\le 3a+b,b\). Since \(a,b>0\)
+and \(0\le x\le a,\ 0\le y\le b\), the condition \(Q\le b\)
+implies \(a\le b\) and \(P\le b+a<3b\). The exact range is
+\[
+ b\ge a,\qquad 0\le x\le a,\qquad
+ 0\le y\le\min(b-a,2a-x).
+\]
+For \(Q=b\) take \(y=b-a\) and
+\(0\le x\le\min(a,3a-b)\). For \(P=3a\) take \(y=2a-x\)
+and \(\max(0,3a-b)\le x\le a\). Both equalities occur together
+exactly at \(x=3a-b,\ y=b-a\) for \(2a\le b\le3a\).
+The first interval is nonempty for \(a\le b\le3a\), and
+the second for \(b\ge 2a\), as follows by comparing their
+lower and upper endpoints.
+When \(a=b\) the test requires \(y=0\) and permits every \(x\).
+
+In the second case put \(a=n_1,\ b=n_3\);
+let \(x\) count labels \(u_1\) of cost \(\Delta\), and \(y\)
+labels \(u_3\) of cost \(\alpha\). Now \(P=a+x+y,\ Q=x\).
+The inequalities are \(P\le3a,3b\) and \(Q\le a,a+3b\).
+Thus for \(0\le x\le a,\ 0\le y\le b\) they require exactly
+\[
+ x+y\le m,\qquad m=\min(2a,3b-a).
+\]
+There is a solution if and only if \(a\le 3b\).
+Equality at \(P=3a\) requires \(a\le b\) and at \(P=3b\)
+requires \(b\le a\); in either case all solutions are given by
+\(y=m-x\) with \(\max(0,m-b)\le x\le\min(a,m)\).
+Both hold only for \(a=b=x=y\). The wall \(Q=a\) is attained
+with \(x=a,\ 0\le y\le\min(b,m-a)\) precisely when \(2a\le3b\).
+On this wall \(P=3a\) forces \(y=a\), feasible exactly for
+\(a\le b\). The equality \(P=3b\) forces \(y=3b-2a\),
+feasible exactly for \(b\le a\) and \(2a\le3b\).
+At \(a=b\) these intersections coincide. At \(2a=3b\) the
+second intersection has \(y=0\).
+The endpoint \(y=b\) is feasible precisely when \(m\ge b\),
+that is, \(b\le2a\) and \(a\le2b\).
+When \(a=b\) every permissible \(x,y\) satisfies this test;
+when \(a=3b\) it requires \(x=y=0\). At a place involving
+only \(u_2,u_3\), \eqref{cv:mixed} forces \(P=0\), so only
+the highest standard term can survive there. These are tests
+for compatibility with the bounds; they imply no occurrence
+assertion for the surviving candidates.
+
+For a retained vertex \(w(S)\), the nonempty terms of its BGG
+resolution have already vanished by Proposition~\ref{cv:vertices}.
+The principal term can meet the rank-two boundary only if \(S\)
+is a union of whole fibers \(\{\tau:\tau\mid v\}\).
+In particular the principal terms at \(S=\varnothing\) and
+\(S=I\) still require both boundary ranks for an unrestricted
+cuspidal-to-full comparison. At a vertex having both \(u_2\)
+and \(u_3\) at some \(v\), only the rank-one boundary requires
+that comparison.

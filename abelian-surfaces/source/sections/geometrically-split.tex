@@ -1,0 +1,323 @@
+\section{Products of two geometrically nonisogenous non-CM elliptic curves}
+\label{sec:geometrically-split}
+
+Suppose that the geometric endomorphism algebra of an abelian surface
+$A/\mathbb Q$ is $\mathbb Q\times\mathbb Q$. Its two primitive idempotents
+determine two elliptic subvarieties. The Galois action on this pair determines
+whether the automorphic description over $\mathbb Q$ consists of two
+weight-two forms or a single cuspidal automorphic induction. The isogenies
+constructed below identify the cohomology of $A$ itself in either case.
+
+For a number field $k$ inside $\overline{\mathbb Q}$, put
+$G_k=\operatorname{Gal}(\overline{\mathbb Q}/k)$ and, for an abelian
+variety $X/k$, write
+$H_\ell(X)=H^1_{\mathrm{\acute et}}(X_{\overline{\mathbb Q}},
+\overline{\mathbb Q}_\ell)$. Write
+$\operatorname{End}^0_k(X)=\operatorname{End}_k(X)\otimes_{\mathbb Z}\mathbb Q$.
+For a finite place $v$ of $k$, let $\operatorname{rec}_{k_v}$ be local
+Langlands reciprocity with uniformizers corresponding to geometric Frobenius.
+The notation $\operatorname{WD}_v(H_\ell(X))^{\mathrm{F\text{-}ss}}$ means
+Frobenius semisimplification of the Weil--Deligne representation, with its
+monodromy operator. At $v\mid\ell$ the Weil--Deligne representation is
+formed from potentially semistable periods.
+
+\begin{proposition}\label{prop:split-idempotents}
+Let $A/\mathbb Q$ be an abelian surface with
+$\operatorname{End}^0_{\overline{\mathbb Q}}(A)\simeq\mathbb Q\times\mathbb Q$.
+Let $F$ be the fixed field of the kernel of the action of $G_{\mathbb Q}$ on
+the two primitive idempotents. Then $F$ is the smallest field of definition
+of all geometric endomorphisms, and precisely one of the following holds.
+\begin{enumerate}
+\item $F=\mathbb Q$, and $A$ is $\mathbb Q$-isogenous to $E_1\times E_2$
+for two geometrically nonisogenous non-CM elliptic curves over $\mathbb Q$.
+\item $[F:\mathbb Q]=2$, and $A$ is $\mathbb Q$-isogenous to
+$\operatorname{Res}_{F/\mathbb Q} E$ for an elliptic curve $E/F$.
+The curves $E$ and $E^\sigma$ are non-CM and geometrically nonisogenous,
+where $\sigma$ generates $\operatorname{Gal}(F/\mathbb Q)$.
+\end{enumerate}
+\end{proposition}
+
+Multiples of the idempotents give integral maps from the surface to its
+two subvarieties. Their sum and the two inclusions give isogenies in
+opposite directions. Keeping both maps makes the descent in the quadratic
+case explicit.
+
+\begin{proof}
+Let $e_1,e_2$ denote the idempotents corresponding to $(1,0),(0,1)$.
+Each Galois element either fixes both or interchanges them. The action is
+continuous because an integral multiple of each $e_i$ is a morphism defined
+over a finite extension. Since $e_1,e_2$ are a basis of the endomorphism
+algebra, fixing both is equivalent to acting trivially on the algebra.
+This is also equivalent to fixing the integral endomorphisms, which span
+the algebra and embed in it. Indeed an endomorphism killed by a nonzero
+integer has connected image in a finite subgroup, so is zero. An integral
+endomorphism fixed by $G_F$ descends to $F$ by descent of morphisms
+\cite[Theorem~4.3.5(i)]{Poonen17}, applied to a finite Galois field of
+definition over $F$. This proves the assertion about the field.
+
+Choose $m>0$ such that $u_i=me_i$ are integral. Regard $u_i$ as
+endomorphisms of $A_F$. Their images $E_i$ are connected proper
+subgroups, hence abelian subvarieties with their reduced structures in
+characteristic zero. Write $j_i:E_i\hookrightarrow A_F$ for inclusion
+and $p_i:A_F\to E_i$ for $u_i$ with its codomain restricted to its image.
+The identities $u_i^2=mu_i$ and $u_iu_j=0$ for $i\ne j$ give
+$p_ij_i=[m]$ and $p_ij_j=0$ for $i\ne j$, by surjectivity of $p_i,p_j$.
+Put $a(x,y)=j_1(x)+j_2(y)$ and $b=(p_1,p_2)$. Then
+\[
+    a b=u_1+u_2=[m]_{A_F},\qquad
+    b a=[m]_{E_1\times E_2}.
+\]
+Multiplication by $m$ on an abelian variety is surjective with finite
+kernel. The two identities thus make $a,b$ surjective with finite
+kernels. Each $E_i$ has positive dimension since $u_i\ne0$, and their
+dimensions sum to two. With their given origins both are elliptic curves.
+
+Conjugation by this isogeny identifies the geometric endomorphism
+algebra of $E_1\times E_2$ with that of $A$, taking the factor
+projections to $e_i$. In particular the two diagonal corners are
+$e_i(\mathbb Q\times\mathbb Q)e_i=\mathbb Qe_i$, and the two
+off-diagonal corners are zero. The first assertion gives
+$\operatorname{End}^0_{\overline{\mathbb Q}}(E_i)=\mathbb Q$, which
+excludes complex multiplication. The second gives
+$\operatorname{Hom}_{\overline{\mathbb Q}}(E_1,E_2)=0$, which excludes
+a geometric isogeny between the curves.
+
+If the action is trivial, the maps $a,b$ are already defined over
+$\mathbb Q$. Otherwise $F$ is quadratic and $E_2=E_1^\sigma$ as
+subvarieties of $A_F$, since $u_2=u_1^\sigma$. Set $E=E_1$ and
+$R=\operatorname{Res}_{F/\mathbb Q}E$. The restriction of scalars
+exists since $E$ is projective and $F/\mathbb Q$ is finite separable
+\cite[Proposition~4.6.3 and Remark~4.6.5]{Poonen17}.
+It represents $T\mapsto E(T\times_{\mathbb Q}F)$. The identity
+$F\otimes_{\mathbb Q}F\simeq F\times F$ identifies
+$R_F$ with $E\times E^\sigma$, with the two factors exchanged under
+conjugation. Thus $p_1:A_F\to E$ corresponds to a morphism $A\to R$
+whose base change is $(p_1,p_1^\sigma)=b$. Addition $a$ is invariant
+under this descent datum since conjugation exchanges the two inclusions
+and addition on $A$ is commutative. It therefore descends to $R\to A$.
+The two composites are multiplication by $m$ over $F$, hence also over
+$\mathbb Q$ by faithful base change. This gives the required rational
+isogeny.
+\end{proof}
+
+\begin{lemma}\label{lem:split-elliptic-sources}
+Let $k=\mathbb Q$ or let $k$ be quadratic. For a non-CM elliptic curve
+$E/k$ there is a unitary cuspidal representation $\tau_E$ of
+$\mathrm{GL}_2(\mathbb A_k)$ with trivial central character, of classical
+weight two at each real place and cohomological weight zero at each complex
+place. For every $\ell$ and every $\iota:\overline{\mathbb Q}_\ell
+\simeq\mathbb C$ its cohomologically normalized Galois representation
+$r_\iota(\tau_E)$ is isomorphic to $H_\ell(E)$. At every finite $w$ of $k$,
+\begin{equation}\label{eq:split-elliptic-local}
+  \iota\operatorname{WD}_w(H_\ell(E))^{\mathrm{F\text{-}ss}}
+   \simeq \operatorname{rec}_{k_w}
+           (\tau_{E,w}\otimes|\det|_w^{-1/2}).
+\end{equation}
+\end{lemma}
+
+Over totally real fields the weight-two eigenform determines all the Galois
+representations through its good Frobenius polynomials. Over an imaginary
+quadratic field the modularity theorem gives the corresponding representation
+and its local parameters directly.
+
+\begin{proof}
+Over $\mathbb Q$, apply the modularity theorem of
+Breuil--Conrad--Diamond--Taylor \cite[Theorem~A]{BCDT01}. Over a real
+quadratic field apply Freitas--Le Hung--Siksek \cite[Theorem~1]{FLHS15}.
+In each case $E$ is an elliptic curve over the field in that theorem.
+The resulting cuspidal eigenform $f$ has parallel weight two and rational
+good Hecke eigenvalues. In the classical normalization its polynomial
+at almost every place $w$ of good reduction is
+\[
+ X^2-a_w(E)X+q_w,\qquad a_w(E)=q_w+1-\#E(\mathbb F_{q_w}),
+\]
+where $q_w$ is the residue cardinality. Take the unitary normalization
+$\tau_E$ of the representation of $f$. Comparing the constant coefficient
+gives $\omega_{\tau_E,w}(\varpi_w)=1$ at almost all $w$, since the
+unitary Satake roots are the classical roots divided by $q_w^{1/2}$.
+The central character $\omega_{\tau_E}$ has finite order (the nebentypus).
+The Frobenius classes at these places are dense in its finite Galois
+quotient by class field theory and Chebotarev. Hence $\omega_{\tau_E}=1$.
+
+The Hilbert modular Galois representation in
+\cite[\S1, (1)]{Skinner09} uses geometric Frobenius and the twist
+$|\det|_w^{-1/2}$. Its hypotheses hold since $k$ is totally real, every
+real component is discrete series of weight $2$, and the central
+character at infinity has exponent $0$, congruent to $2$ modulo $2$.
+It gives a semisimple $r_\iota(\tau_E)$ for each $\iota$, with the
+displayed local parameter away from $\ell$. At almost every good $w$ the
+twist multiplies the unitary Satake roots by $q_w^{1/2}$, so its Frobenius
+polynomial equals the displayed polynomial of $H_\ell(E)$. The latter
+representation is semisimple by \cite[\S5, Satz~3]{Faltings83}, applied
+to the Tate module of $E/k$ and then dualized. Chebotarev density makes
+the two continuous traces equal on $G_k$, and semisimple representations
+in characteristic zero with equal characters are isomorphic. This proves
+the global comparison for every $\iota$ with the same $f$.
+
+If $k$ is imaginary quadratic, \cite[Theorem~1.1]{OpenAIImag26}
+gives the indicated $\tau_E$, the global comparison for every $\iota$,
+and \eqref{eq:split-elliptic-local} at $w\nmid\ell$. Its field and
+curve hypotheses hold by construction, and its cuspidality clause
+applies because $E$ is non-CM. Its unitary complex parameter on
+$\mathbb C^\times$ is the sum of $z\mapsto z/|z|$ and its inverse.
+
+Finally, for any of these fields, $E/k$ is an abelian variety over a
+number field. By \cite[Proposition~2.8.1]{BCGP21} its $H^1$ is strictly
+compatible over $\mathbb Q$, including the parameters obtained from
+potentially semistable periods at the coefficient prime. For a fixed
+$w\mid\ell$ choose an auxiliary prime different from the residue
+characteristic of $w$. The equality at that auxiliary prime identifies
+the common parameter with the right side of
+\eqref{eq:split-elliptic-local}, proving the displayed equality also
+at $w\mid\ell$.
+\end{proof}
+
+\begin{theorem}\label{thm:split-automorphy}
+Let $A/\mathbb Q$ and $F$ be as in
+Proposition~\ref{prop:split-idempotents}. In its first case the
+automorphic sources over $\mathbb Q$ are the distinct cuspidal
+representations $\tau_{E_1}$ and $\tau_{E_2}$, each with multiplicity
+one. For every $\ell$ and $\iota$ one has
+\[
+ H_\ell(A)\simeq r_\iota(\tau_{E_1})\oplus r_\iota(\tau_{E_2}).
+\]
+In the quadratic case the representation
+$\Pi^u=\operatorname{AI}_{F/\mathbb Q}(\tau_E)$ of
+$\mathrm{GL}_4(\mathbb A_{\mathbb Q})$ is unitary and cuspidal.
+For every $\ell$ and $\iota$ the Galois realization over $\mathbb Q$
+and its local parameters satisfy
+\begin{align}
+ H_\ell(A)&\simeq\operatorname{Ind}_{G_F}^{G_{\mathbb Q}}
+                      r_\iota(\tau_E), \label{eq:split-induction}\\
+ \iota\operatorname{WD}_p(H_\ell(A))^{\mathrm{F\text{-}ss}}
+     &\simeq \operatorname{rec}_{\mathbb Q_p}
+           (\Pi^u_p\otimes|\det|_p^{-1/2})
+          \qquad(p\text{ finite}). \label{eq:split-induced-local}
+\end{align}
+In the rank-four normalization of \cite[Definition~1.8.25]{BCGP25}
+the cuspidal representative is $\Pi=\Pi^u\otimes|\det|$.
+\end{theorem}
+
+The maps of Proposition~\ref{prop:split-idempotents} realize the two
+elliptic summands inside the cohomology over $F$ and determine the action
+of $G_{\mathbb Q}$ on them. Their geometric nonisogeny distinguishes
+the two automorphic representations. Quadratic automorphic induction
+then identifies the local parameters on the rational surface.
+
+\begin{proof}
+An isogeny induces an isomorphism on $H_\ell$ for every $\ell$. Indeed,
+for the maps $a,b$ above, pullback by each composite is multiplication
+by $m$ on $H^1$, which is dual to the rational Tate module. The scalar
+$m$ is invertible in $\mathbb Q_\ell$ even when $\ell\mid m$.
+The Tate module of a product is the direct sum of the two Tate modules,
+so dualizing gives the corresponding direct sum on $H_\ell$. In the
+rational product case this is a $G_{\mathbb Q}$-decomposition.
+Lemma~\ref{lem:split-elliptic-sources} identifies its two summands
+and their local parameters at each prime. If $\tau_{E_1}=\tau_{E_2}$,
+their good Frobenius polynomials would agree almost everywhere.
+Faltings's isogeny criterion \cite[\S5, Korollar~2]{Faltings83}
+applies to these two elliptic curves over $\mathbb Q$ and would give
+a rational isogeny, contrary to Proposition~\ref{prop:split-idempotents}.
+
+In the quadratic case put $V=H_\ell(A)$. Via the rational isogeny and
+the product over $F$, $V|_{G_F}=U\oplus U'$ with $U=H_\ell(E)$,
+$U'=H_\ell(E^\sigma)$. Every lift of $\sigma$ interchanges the two
+summands by the descent datum of $R$. The map
+\[
+  \overline{\mathbb Q}_\ell[G_{\mathbb Q}]
+     \otimes_{\overline{\mathbb Q}_\ell[G_F]} U
+      \longrightarrow V,\qquad g\otimes u\longmapsto gu
+\]
+is $G_{\mathbb Q}$-equivariant. On the two cosets of $G_F$ it maps
+isomorphically onto $U$ and $U'$, so it is an isomorphism. Substitution
+of Lemma~\ref{lem:split-elliptic-sources} proves
+\eqref{eq:split-induction}. Both summands are absolutely irreducible.
+Faltings's semisimplicity and endomorphism theorems
+\cite[\S5, Sätze~3 and~4]{Faltings83} identify the commutant on each
+semisimple elliptic summand with the scalar field, since the geometric
+endomorphism algebra is $\mathbb Q$. The same comparison for Hom groups
+\cite[\S5, Korollar~1]{Faltings83} gives
+$\operatorname{Hom}_{G_F}(U,U')=0$. Consequently the only proper
+nonzero $G_F$-submodules of $V$ are $U,U'$. The Galois action exchanges
+these two spaces, so $V$ is irreducible over $G_{\mathbb Q}$.
+Choosing $E^\sigma$ as the first factor gives the same induced representation. Tensoring by the quadratic
+character of $F/\mathbb Q$ also preserves it, since that character is
+trivial on $G_F$.
+
+For a place $w$ of $F$ at which both curves have good reduction,
+the Frobenius polynomial of $E^\sigma$ at $w$ is that of $E$ at
+$\sigma^{-1}w$. If $\tau_E^\sigma\simeq\tau_E$, the unramified
+local comparisons for the fixed $\tau_E$ would therefore give equal
+Frobenius polynomials for the two curves at almost every $w$.
+Faltings's criterion over the number field $F$ would give an
+$F$-isogeny $E\sim E^\sigma$, whereas their geometric Hom group is
+zero. Thus $\tau_E$ is unitary cuspidal with trivial stabilizer in the
+cyclic group of order two. Henniart's automorphic induction theorem
+\cite[Théorèmes~2 and~3 and \S2.6]{Henniart12} now gives a
+unitary cuspidal $\Pi^u$ of degree $2\cdot2$. Its base change to $F$
+is the isobaric sum of the two distinct conjugates, each with
+multiplicity one.
+
+Fix a rational prime $p$ and first take $\ell\ne p$. Restriction of
+\eqref{eq:split-induction} to a decomposition group at $p$ groups the
+two cosets into orbits indexed by $w\mid p$. At a split prime each
+orbit is a singleton and contributes the representation of the
+respective completion. At an inert or ramified prime there is one
+orbit, with stabilizer $G_{F_w}\subset G_{\mathbb Q_p}$, contributing
+the local induction. The corresponding operation on Weil--Deligne
+representations retains monodromy. Indeed, in the model
+$W'_K=\mathbb G_a\rtimes W_K$, where $W_K$ is the local Weil group,
+a choice of Frobenius and tame character
+recovers an $\ell$-adic Weil representation by pulling its
+Weil--Deligne representation back along the corresponding graph
+$W_K\to W'_K$ \cite[\S4, Proposition]{Rohrlich94}.
+For $K=\mathbb Q_p$ the tame character restricts to a nonzero tame
+character on $I_{F_w}$. One may choose the Frobenius of $K$ in $W_{F_w}$
+if the quadratic extension is ramified, and take its square as the
+Frobenius of $F_w$ if it is unramified. The graphs are then compatible.
+The additive factor belongs to $W'_{F_w}$, so
+$W_K/W_{F_w}=W'_K/W'_{F_w}$. Pullback of an induced representation
+along the graph thus gives the induced pullback on the same coset
+summands. In particular the action of the additive factor, whose
+differential is the monodromy operator, is included in the induction.
+Frobenius semisimplification commutes with this formula. If a power
+\(\Phi^d\) fixes all cosets, its unipotent part acts blockwise. The
+unipotent part of \(\Phi\) is its unique unipotent \(d\)th root, given by
+\(\exp(d^{-1}\log((\Phi^d)_{\mathrm u}))\). Removing this part on the
+induced module therefore removes exactly the unipotent Frobenius parts
+on the constituent blocks. The monodromy operator is retained.
+
+The absolute-value character of $W_{\mathbb Q_p}$ restricts to that of
+each $W_{F_w}$, since residue degrees multiply. Tensoring with that
+character to the power $-1/2$ therefore commutes with local induction.
+Apply \eqref{eq:split-elliptic-local} on each orbit. Henniart's local
+comparison \cite[\S1.12 and Théorème~5]{Henniart12} identifies their sum
+with $\operatorname{rec}_{\mathbb Q_p}(\Pi_p^u\otimes|\det|_p^{-1/2})$.
+It applies to the cyclic extension $F/\mathbb Q$ and the unitary
+cuspidal input $\tau_E$, including at ramified primes. This proves
+\eqref{eq:split-induced-local} at $p\ne\ell$. Strict compatibility
+\cite[Proposition~2.8.1]{BCGP21}, now applied to the abelian surface
+$A/\mathbb Q$, gives the same parameter for $p=\ell$.
+
+At infinity write $\chi(z)=z/|z|$ and
+$D=\operatorname{Ind}_{W_{\mathbb C}}^{W_{\mathbb R}}\chi$,
+the weight-two discrete-series parameter. When $F$ is real, the two
+real places each contribute $D$. When $F$ is imaginary the complex
+parameter is $\chi\oplus\chi^{-1}$, and the two characters are
+interchanged by conjugation, so each induces $D$. The archimedean
+comparison for automorphic induction \cite[\S3.7, remarque]{Henniart12}
+therefore gives $D\oplus D$ in both cases. The infinitesimal exponents
+of $\Pi^u$ are $1/2,1/2,-1/2,-1/2$. Twisting by $|\det|$ adds $1$ to
+each exponent, giving exponents integral after subtracting the
+half-sum of the positive roots of $\mathrm{GL}_4$. Thus $\Pi$ is
+C-algebraic. At every finite prime one has
+\[
+  \Pi_p\otimes|\det|_p^{(1-4)/2}
+       =\Pi^u_p\otimes|\det|_p^{-1/2}.
+\]
+This is the rank-four normalization asserted in the theorem.
+Equation~\eqref{eq:split-induction} supplies its Galois realization
+at each prime directly from the two-dimensional source. Every isogeny
+used here was constructed from endomorphisms of $A$, so the result
+applies to every polarization type.
+\end{proof}

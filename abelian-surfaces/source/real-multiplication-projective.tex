@@ -1,0 +1,445 @@
+\section{Projective residual criteria over imaginary quadratic fields}
+\label{sec:rm-projective}
+
+Let $A/\mathbf Q$ have geometric endomorphism algebra a real quadratic
+field $M$, with minimal endomorphism field an imaginary quadratic field
+$K$. For a place $\lambda\mid p$ of $M$ write $\sigma$ for the
+covariant two-dimensional $M_\lambda$-linear Tate representation of
+$G_K$, viewed over $\overline{\mathbf Q}_p$, and write $r=\sigma^\vee$.
+Thus $\det\sigma=\epsilon_p$ and $\det r=\epsilon_p^{-1}$. At
+$v\mid p$ distinguish the following three possibilities for $r$:
+potentially crystalline and potentially ordinary of weight zero,
+potentially crystalline and not potentially ordinary of weight zero,
+and not potentially crystalline. These properties are invariant under
+finite extension of the local field.
+
+\begin{proposition}\label{prop:rm-odd-extension-bad}
+Suppose $p\geq7$, and suppose that
+$\bar\sigma|_{G_{K(\zeta_p)}}$ is absolutely irreducible.
+Assume that $\mathbf P\bar\sigma$ extends to a continuous
+representation $P:G_{\mathbf Q}\longrightarrow
+\mathrm{PGL}_2(\overline{\mathbf F}_p)$ with $P(c)\ne1$ at complex
+conjugation. An odd linear extension of $\bar\sigma$ suffices.
+If $p$ splits in $K$, assume that the two places of $K$ above $p$ have
+the same one of the three types just specified. This last hypothesis
+holds whenever $\lambda$ is the unique place of $M$ above $p$.
+Then the plane over $K$ has one weight-zero cuspidal automorphic
+source on $\mathrm{GL}_2(\mathbf A_K)$ at every coefficient prime,
+and its automorphic induction gives the four-dimensional system of
+$A$ over $\mathbf Q$. The hypotheses allow arbitrary reduction of $A$
+at $p$.
+\end{proposition}
+
+Lift the projective representation and arrange the local types of
+a two-dimensional source over a real field. Comparing twists
+after restriction to the imaginary field gives the polynomial
+data needed for induction.
+
+\begin{proof}
+Tate's lifting theorem \cite[Lemma~2.7]{AKT21} gives a
+continuous linear
+lift $S$ of $P$ over a finite residue extension. Since $p$ is odd,
+$S(c)^2=1$ and $P(c)\ne1$ imply that its eigenvalues are $1,-1$.
+After one change of basis $S|_{G_K}=\eta\otimes\bar\sigma$ for a
+finite character $\eta:G_K\to\overline{\mathbf F}_p^\times$.
+Write $\delta=\det S/\bar\epsilon_p$ and denote by a hat the
+Teichm\"uller lift of a multiplicative character. Then
+$\widehat\delta|_{G_K}=\widehat\eta^2$. In the special case of
+an odd linear extension of $\bar\sigma$ itself take $\eta=1$,
+and $\delta=1$ since $\delta$ is even and the quadratic character of
+$K$ is odd. The restriction of $S$ to $G_{K(\zeta_p)}$ is absolutely
+irreducible. Let $D$ be the normal closure over $\mathbf Q$ of the
+compositum of $K(\zeta_p)$, the field cut out by $S$, and the
+extension of $K$ cut out by $\bar\sigma$ and $\eta$.
+If $\lambda$ is unique above $p$, conjugation on $M$
+extends to an automorphism of $M_\lambda$. The rational Tate module
+then identifies the restriction of the labelled plane at the
+conjugate place with the coefficient conjugate at the original
+place. Coefficient conjugation preserves potential crystallinity,
+the monodromy rank, and the existence of an ordinary filtration
+with unramified quotient on the covariant representation after
+finite extension. This proves the assertion about the two types.
+
+Use the real quadratic field construction in the proof of
+Proposition~\ref{prop:rm-prescribed-imaginary}, with this $D$ as
+avoidance field. Explicitly, choose its positive square class to be
+that of $K$ at $p$ and to have odd valuation at a prime unramified
+in $D$. The resulting $F$ is disjoint from $D$, and its completions
+above $p$ are those of $K$ in a fixed algebraic closure of
+$\mathbf Q_p$. Put $T=FK(\zeta_p)$. Then
+$T\cap D=K(\zeta_p)$ and the images of $G_T$ and
+$G_{K(\zeta_p)}$ in $\operatorname{Gal}(D/\mathbf Q)$ are equal.
+In particular both $S|_{G_T}$ and $S|_{G_{F(\zeta_p)}}$ are
+absolutely irreducible.
+
+At $u\mid p$ of $F$ identify its completion with the corresponding
+$K_v$. The representation
+$\sigma|_{G_{K_v}}\otimes\widehat\eta|_{G_{K_v}}$ is a local
+characteristic-zero lift of the full restriction of $S$, including
+its extension data: a global stable lattice in $\sigma$ reduces to
+the actual $s=\bar\sigma$ by absolute irreducibility. This lift has
+determinant $\epsilon_p\widehat\delta$ at $u$. It has the definite
+type of the original covariant plane by
+Lemma~\ref{lem:rm-definite-local-type}, since a finite character dies
+after finite local restriction. In the split case both choices
+of place of $K$ prescribe the same type. \cite[Theorem~7.6.1]{Snowden09} applies to $S|_{G_F}$ with
+$\psi=\widehat\delta|_{G_F}$. Take $\Sigma$ to contain all
+$p$-places and all ramification of $S$ and $\widehat\delta$,
+prescribing types at the $p$-places. Condition (A1) is the
+cyclotomic absolute irreducibility verified above; (A2) is confined
+to $p=5$. The result is a finitely ramified covariant weight-two
+lift $t$ with determinant $\epsilon_p\widehat\delta$, of the
+specified definite type at every $p$-place. Definiteness also
+follows from \cite[Theorem~1.1.1 and Proposition~2.6.1]{Snowden09}.
+
+Here $S$ itself is odd, so the Serre theorem
+\cite[Theorem~9.1]{KW09} gives it a regular algebraic
+cuspidal witness over $\mathbf Q$. Its cyclic base change to $F$
+is cuspidal: character constituents would give a reducible residual
+representation on $G_F$, contrary to irreducibility on $G_T$.
+Apply the definite-quaternion weight-to-level argument in
+Proposition~\ref{prop:rm-ramified-coefficients} to its dual in
+cohomological normalization. It applies since $[F:\mathbf Q]=2$
+and $S^\vee|_{G_F}$ is irreducible; it supplies a weight-zero
+cuspidal residual witness at possibly greater level.
+\cite[Theorem~2.3]{AKT21} now applies to $t^\vee$:
+it is finitely ramified, is de Rham of labelled weights $\{0,1\}$
+everywhere above $p$, has the required cyclotomic-irreducible
+residue, and this residue has the specified weight-zero witness.
+The theorem does not require $p$ to split in $F$ or a prescribed
+central character. Let $\pi_F$ be the resulting weight-zero
+Hilbert cuspidal representation with Galois representation $t^\vee$.
+
+The cyclic base change of $\pi_F$ to $T$ remains cuspidal at each
+step by the same residual irreducibility on $G_T$. Twist this base
+change by the finite order Hecke character corresponding to
+$\widehat\eta|_{G_T}$ in the convention where its Galois
+representation is $t^\vee|_{G_T}\otimes\widehat\eta|_{G_T}$;
+the identification follows at good places by local base change
+and compatibility with twisting, then everywhere on Galois
+representations by Chebotarev. Denote the twist by $\pi_T$. Its
+residual representation is $\bar\sigma^\vee|_{G_T}$, and its
+determinant is $\epsilon_p^{-1}$ by
+$\widehat\delta|_{G_K}=\widehat\eta^2$. Thus it has weight
+zero and trivial central character. This construction never
+requires the global field of $\eta$ to be CM.
+
+The final twist need not preserve conjugate self-duality.
+To verify its local properties apply \cite[Theorem~1]{Skinner09} over $F$ before base change
+and twisting. Finite-place cyclic base change restricts the full
+Weil--Deligne parameter, and local twisting multiplies it by the
+same character. Hence, at every $p$-place, the parameter of
+$\pi_T$ matches the Frobenius-semisimplified Weil--Deligne
+representation of $t^\vee\widehat\eta$, including monodromy.
+Types $A$ and $B$ give zero monodromy, and potential ordinarity
+is invariant under the finite twist, giving exactly the ordinary
+and nonordinary alternatives of the target. In definite type $C$
+the monodromy is nonzero: a potentially crystalline extension
+of $1$ by $\epsilon_p$ would also have type $A$. Its parameter
+remains special after restriction and twisting. Since $\pi_T$ has
+trivial central character its local representation is a quadratic
+twist of Steinberg. The local calculation in the proof of
+Caraiani--Newton, Lemma~6.1.3(4), citing the proof of
+Geraghty, Lemma~5.6, gives ordinarity of weight zero for such
+a twist, including a ramified quadratic twist. The associated
+Galois representation is not potentially crystalline there.
+This verifies both parts (6b) and (6c) of Caraiani--Newton,
+Theorem~5.2, for the corrected donor.
+
+To check decomposed genericity choose an element in the projective
+image of $S(G_T)$ of nontrivial order prime to $p$. Such an element
+exists by Cauchy's theorem: a finite $p$-subgroup of
+$\mathrm{PGL}_2(\overline{\mathbf F}_p)$ fixes a line, whereas
+$S|_{G_T}$ is absolutely irreducible. Lift it to an element of
+$G_T$. Apply Chebotarev to its image in
+$\operatorname{Gal}(DT/\mathbf Q)$, excluding ramified primes.
+The resulting rational prime splits completely in $T$ and is
+$1$ modulo $p$. At every place of $T$ above it the eigenvalues
+of $S$, and also of its dual, are distinct, since the different
+Frobenius representatives are conjugate in the single extension
+$S$ over $\mathbf Q$. The additional character multiplying
+$\bar\sigma^\vee$ preserves all ratios. Thus their ratio is never the residue
+cardinality modulo $p$. The residual determinant on $G_T$ is
+trivial, so condition~(5) of Caraiani--Newton does not intervene.
+Condition~(4) only concerns five. Conditions~(1),(2) follow
+from $H^1(A)$; (3) has just been checked, and (6a),(6d) follow
+from the construction of $\pi_T$. Their theorem produces the
+actual automorphy of $r|_{G_T}$.
+
+The abelian extension $T/K$ and strong irreducibility in
+Proposition~\ref{prop:rm-blocks} allow solvable descent of the
+actual $r$, by \cite[Proposition~6.5.13(2)]{ACC+}. Denote the resulting fixed
+weight-zero cuspidal source by $\Pi$. Its determinant gives trivial
+central character. Proposition~\ref{prop:rm-frobenius} and
+Chebotarev give every coefficient-prime realization; the two planes
+in Proposition~\ref{prop:rm-blocks} are nonisomorphic, so
+$\Pi^c\not\simeq\Pi$ and its quadratic automorphic induction is
+cuspidal. Corollary~\ref{cor:rm-finite-parameters} gives the finite
+Weil--Deligne comparison including monodromy at every coefficient
+prime, the induced parameter $D_2\oplus D_2$ at infinity, and the
+cohomological normalization $\operatorname{AI}_{K/\mathbf Q}
+(\Pi)|\det|$.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-odd-extension-dihedral}
+Suppose $p\ge7$ ramifies in $M$ and
+$\bar\sigma|_{G_{K(\zeta_p)}}$ is absolutely irreducible. The
+projective odd-extension hypothesis of
+Proposition~\ref{prop:rm-odd-extension-bad} holds exactly when
+$p\mid D_A$ or the projective image of $\bar\sigma$
+is dihedral (including a Klein four group), where $(1,D_A)$ is the
+polarization type on the maximal-order model of
+Proposition~\ref{prop:rm-maximal-polarization}. In either case the
+proposition supplies the original automorphic source.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{prop:rm-residual-parity} gives a linear extension
+which is odd if and only if $p\mid D_A$ and hence a projective
+extension $P_0$. If $P_0(c)\ne1$ use it directly. Otherwise
+$P_0(G_{\mathbf Q})=P_0(G_K)$. Suppose the image is dihedral.
+An irreducible dihedral subgroup in
+characteristic $p$ has diagonal rotation subgroup of order prime to
+$p$: a nontrivial unipotent normal rotation subgroup would have a
+unique fixed line, preserved by its normalizer. Choose coordinates
+in the two rotation eigenlines (choose any rotation of order two
+for the Klein four group). Then rotations are diagonal and the
+remaining elements interchange the lines. The projective class $z$
+of $\operatorname{diag}(-1,1)$ commutes with the diagonal and
+antidiagonal classes and has order two. Multiplying $P_0(g)$ by
+$z$ precisely for $g\notin G_K$ defines a second projective
+extension with $P(c)=z$. The coefficient place is unique, hence
+the local type hypothesis has already been verified.
+Conversely, suppose the distinguished linear extension is even.
+Then $P_0(c)=1$ and $c$ acts trivially on the projective image.
+The image of $c$ in any odd projective extension would therefore
+be a nontrivial projective involution centralizing that image.
+In odd characteristic its two eigenlines form an invariant
+unordered pair. Irreducibility requires an element interchanging
+them, and the subgroup fixing them individually is cyclic inside
+the diagonal torus. The resulting projective group is dihedral.
+\end{proof}
+
+\begin{proposition}\label{prop:rm-even-solvable-image}
+Suppose $p\ge7$ and the projective image of $\bar\sigma$ is $A_4$
+or $S_4$. Assume that its projective kernel is normal over
+$\mathbf Q$ and that the local types of the plane agree at
+conjugate places above $p$. Both conditions hold if $p$ is
+inert or ramified in $M$. Then the original compatible system
+has the same automorphic source over $K$ and induced source over
+$\mathbf Q$, also when the projective action of complex
+conjugation on the residual image is trivial.
+\end{proposition}
+
+Conjugation preserves the projective kernel, so the problem can
+be studied in a single finite Galois group. A suitable fixed
+field gives the required complex multiplication extension, where
+the prescribed-type construction and solvable descent apply.
+
+\begin{proof}
+At a unique coefficient place the semilinear action of $G_{\mathbf Q}$
+preserves the projective kernel: field automorphisms and linear
+conjugation preserve scalar matrices. The local types agree by
+Proposition~\ref{prop:rm-prescribed-imaginary}. Under the stated
+normality hypothesis, conjugation by $c$ gives an automorphism of
+$G=\mathbf P\bar\sigma(G_K)$. This automorphism is induced
+by projective conjugation. Write $V$ for the characteristic normal
+Klein four group of $G$. Over $\overline{\mathbf F}_p$ change
+coordinates to write its nonidentity elements as
+$x\mapsto-x,1/x,-1/x$: diagonalize one involution and rescale
+to normalize a second, which exchanges its eigenlines.
+The centralizer of $V$ is $V$ itself by these two formulas.
+The group $V$ has no common fixed point; since $[G,G]\supseteq V$
+and $K(\zeta_p)/K$ is abelian, this also proves absolute
+irreducibility over $K(\zeta_p)$.
+Its normalizer maps onto $\operatorname{Aut}(V)=S_3$:
+$x\mapsto ix$, where $i^2=-1$, and
+$x\mapsto(x+1)/(x-1)$ interchange respectively the last two and
+the first two involutions. Thus its normalizer has order $24$.
+The three-cycle in $G$ permutes all three nonidentity elements
+of $V$, so the centralizer of $G$ is trivial. For $G=A_4$,
+$G$ is the inverse image of the subgroup of order three in $S_3$,
+hence is normalized by the full group of order $24$. This realizes
+all automorphisms of $A_4$ since $\operatorname{Aut}(A_4)=S_4$:
+permute its four Sylow three subgroups, on which $A_4$ itself acts
+faithfully, so an automorphism fixing the four subgroups induces
+the identity on $A_4$. For $G=S_4$ every automorphism is inner.
+Indeed it preserves transpositions by their class size and order,
+and permutes the four point stabilizers, which are exactly the
+normalizers of the four order-three subgroups; their permutation
+action identifies $S_4$ with the full symmetric group.
+Consequently some $n\in\mathrm{PGL}_2$ realizes $c$ on $G$.
+Its square centralizes $G$ and is therefore one. Sending $c$ to
+$n$ gives a projective extension $P_0$ on
+$G_{\mathbf Q}=G_K\rtimes\langle c\rangle$. If $n\ne1$,
+Proposition~\ref{prop:rm-odd-extension-bad} applies. In the
+remaining case $P_0(c)=1$, so its field $L$ is totally real and
+$P_0(G_{\mathbf Q})=P_0(G_K)=G$.
+Put $F'=L^V$. Since $[G,G]\supseteq V$ and $K(\zeta_p)/\mathbf Q$
+is abelian, $L\cap K(\zeta_p)\subseteq F'$. Hence
+$P_0(G_{F'K(\zeta_p)})=V$. Choose the real quadratic field $J$
+as in the proof of Proposition~\ref{prop:rm-prescribed-imaginary},
+approximating $K$ at $p$ and disjoint from $LK(\zeta_p)$; set
+$F=F'J$ and $T=FK(\zeta_p)$. Then $F/\mathbf Q$ is totally real,
+solvable and Galois, its completions at $p$ contain the respective
+completions of $K$, and $P_0(G_T)=V$. The field $T$ is CM,
+Galois over $\mathbf Q$, and solvable over $K$. A projective
+Klein four subgroup in odd characteristic fixes no common line:
+one involution has two eigenlines and a second, independent
+involution exchanges them (the diagonal torus has only one
+nonidentity involution). Thus the restricted plane is still
+absolutely irreducible.
+
+Fix $1\ne z\in V$. On $G_F$ multiply $P_0$ by $z$ exactly on
+the nontrivial coset of $G_{FK}$. This defines a homomorphism
+$P':G_F\to V$, equal to $P_0$ on $G_{FK}$, because $V$ is
+abelian. At every real place it sends complex conjugation to $z$.
+Tate's lifting theorem (Allen--Khare--Thorne, Lemma~2.7) gives
+a linear lift $S'$ over a finite residue field. Its restriction
+to $G_{FK}$ differs from $\bar\sigma|_{G_{FK}}$ by a finite
+character $\eta$. With $\delta=\det S'/\bar\epsilon_p$ on $G_F$,
+one has $\widehat\delta|_{G_{FK}}=\widehat\eta^2$.
+
+There is a weight-zero residual witness over $F$ itself.
+Take $u\in V$ of order two different from $z$ and put
+$N=\overline{\mathbf Q}^{(P')^{-1}\langle u\rangle}$. This
+quadratic extension of $F$ is totally imaginary since no real
+complex conjugation maps into $\langle u\rangle$, so $N$ is CM.
+Above $G_N$ the lift $S'$ splits in the two eigenlines of $u$.
+Elements in the other coset exchange these lines. Consequently
+$S'=\operatorname{Ind}_{G_N}^{G_F}\theta$ for a finite residual
+character $\theta$ of $G_N$.
+Choose one complex embedding above each real embedding of $F$,
+giving a CM type $\Phi$ for $N$. There is an algebraic Hecke
+character with labelled covariant weights one on $\Phi$ and zero
+on its complement. Indeed the product $\prod_{\tau\in\Phi}\tau(x)$
+on $x\in N^\times$ takes units to roots of unity: it and each
+of its algebraic conjugates have complex absolute value one since
+their squared absolute values are the norm of the unit.
+All values on units are in the finite roots-of-unity group of a
+normal closure. Choose a rational prime large enough to separate
+these roots upon reduction; the product is then one on units
+congruent to one at that prime. It defines an ideal character
+on the principal ray subgroup and extends to all ideals coprime
+to the modulus by extracting finitely many roots in
+$\overline{\mathbf Q}^{\times}$ along a cyclic filtration of the
+finite ray class quotient. Use the inverse product if dictated by
+the Artin convention. Take its $p$-adic avatar $\alpha$ and
+replace it by $\alpha\,\widehat{\theta/\bar\alpha}$.
+The correction is a finite order Hecke character, leaving its
+infinity type unchanged and making the reduction $\theta$.
+Write $\alpha'$ for the corrected covariant avatar and $\chi$ for
+its Hecke character with $\operatorname{rec}_N(\chi)$ the
+Weil parameter of $\alpha'$. In cohomological normalization take
+$\pi_0=\operatorname{AI}_{N/F}(\chi^{-1})|\det|^{1/2}$.
+The two infinity characters above every real place differ; thus
+induction is cuspidal and the normalized infinity parameter is the
+weight-two $D_2$. At unramified places
+$\operatorname{rec}(\pi_0|\det|^{-1/2})$ is the induction of
+$\operatorname{rec}_N(\chi^{-1})$, giving the Galois
+representation $(\operatorname{Ind}\alpha')^\vee$.
+In particular $\pi_0$ is a weight-zero witness for $(S')^\vee$.
+
+The changes of base field in the lifting argument are as follows.
+The $p$-adic completions of $F$ contain $K_v$, so the actual
+local Tate planes twisted by $\widehat\eta$ are lifts of $S'$
+locally, with the definite type of Lemma~\ref{lem:rm-definite-local-type}.
+Here the $p$-adic embedding of $FK$ giving a chosen $K_v$ induces
+the identity completion $F_w=(FK)_{w'}$. The target types agree
+at conjugate places by hypothesis. Snowden,
+Theorem~7.6.1, applies to the totally odd lift problem for $S'$
+over $F$, with determinant $\epsilon_p\widehat\delta$, those
+prescribed types, and ramification set as above. Its (A1) follows
+from absolute irreducibility on $G_T$, and $p\ge7$ gives (A2).
+Allen--Khare--Thorne, Theorem~2.3, with the theta witness just
+proved, makes the dual of that lift a weight-zero Hilbert cusp
+form over $F$. Solvable base change to $T$ remains cuspidal by
+residual irreducibility on $G_T$. Twisting there by
+$\widehat\eta|_{G_T}$ gives the correct full residual
+representation and trivial central character. Skinner's Theorem~1
+over $F$ and the local Steinberg calculation check (6b),(6c)
+of Caraiani--Newton, Theorem~5.2, exactly as in
+Proposition~\ref{prop:rm-odd-extension-bad}.
+For decomposed genericity use the original $P_0$ over $\mathbf Q$:
+any nonidentity $h\in V=P_0(G_T)$ has distinct projective
+eigenvalues, and Chebotarev in $LT/\mathbf Q$ gives a rational
+prime splitting completely in $T$ where this holds at all
+conjugate places. The ratio differs from $1$, which is the
+residue cardinality modulo $p$ since $\zeta_p\in T$.
+The remaining hypotheses, the actual lift over $T$, solvable
+descent to $K$, and the all-place comparison now follow as in
+that proposition.
+\end{proof}
+
+\subsection{The cyclotomic-reducible, absolutely irreducible
+nine-element residue}
+
+\begin{lemma}\label{lem:rm-nine-dihedral-boundary}
+Suppose $K$ is imaginary quadratic, three is inert in $M$, the
+covariant residual plane $s:G_K\longrightarrow
+\mathrm{GL}_2(\mathbf F_9)$ is absolutely irreducible, and
+$s|_{G_{K(\zeta_3)}}$ is reducible over $\overline{\mathbf F}_3$.
+Then the linear image is dihedral of order $8$ or $16$, and its
+projective image is respectively a Klein four group or a dihedral
+group of order $8$. The projective representation admits a continuous
+extension to $G_{\mathbf Q}$ with nontrivial image of complex
+conjugation. Its restriction to the three-cyclotomic subgroup of
+every finite extension of $K$ is still reducible.
+\end{lemma}
+
+The quadratic restriction has two invariant lines. Comparing
+coefficient Frobenius with the element that exchanges them
+controls their character orders and specifies the obstruction to
+cyclotomic irreducibility.
+
+\begin{proof}
+Set $H=G_{K(\zeta_3)}$. It has index two in $G_K$: otherwise
+reducibility on $H$ contradicts absolute irreducibility on $G_K$.
+An $H$-stable line and its translate by an element of $G_K$ outside
+$H$ must be distinct. They give characters $\theta,\theta^{-1}$
+by the determinant condition. If these were equal then $H$ would
+be scalar, and a lift of the generator of $G_K/H$ would have a line
+stable under the whole group. Thus the characters are distinct
+and every element in the other coset exchanges their eigenlines.
+Such an element has trace zero and determinant $-1$, hence square
+one. Consequently the linear image is the dihedral group of order
+$2m$, where $m=|\theta(H)|>2$ is prime to three.
+
+Choose actual complex conjugation $c$, so $c^2=1$ and $c\notin G_K$.
+The action on $M_\lambda$ induces the nontrivial automorphism
+of its residue field, and a stable lattice is obtained by
+summing the finite orbit of any lattice under the compact semilinear image. Thus $s^c$ is isomorphic to the
+representation obtained by cubing its coefficients. The normal
+subgroup $H$ is preserved by $c$. Comparing its two characters
+gives $\theta^c=\theta^{3e}$ as characters of $H$ for one fixed
+$e\in\{1,-1\}$. Applying conjugation again gives
+$\theta=(\theta^c)^c=\theta^9$. Hence $m\mid8$ and the only
+possibilities are $4$ and $8$. Projectivizing divides the rotation
+order by two in either case.
+
+The extension can be given explicitly. The two rotation eigenlines
+are now defined over $\mathbf F_9$ since their character values
+have order dividing $8$. In an eigenbasis, taking its second vector
+to be the image of the first under a reflection, the linear image
+is generated by $R=\operatorname{diag}(a,a^{-1})$ and
+$J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$,
+where $a$ has order $m$. Entrywise cubing fixes $J$ and sends the
+class of $R$ to its inverse since $a^8=1$. It therefore acts on
+the projective image as conjugation by $[J]$. In this
+$\mathbf F_9$-basis write the actual semilinear action of $c$ as
+$B\Phi$, where $\Phi(x)=x^3$ on $\mathbf F_9$ and $B\Phi(B)=1$.
+The matrix $B$ permutes the two rotation eigenlines since $H$ is
+normal and these lines are distinct. The class $n=[BJ]$ implements
+the action of $c$ on the projective image.
+If $B$ is diagonal then $BJ$ is antidiagonal and $n$ has order
+two. If $B$ is antidiagonal, write
+$[B]=[\operatorname{diag}(b,1) J]$; the relation $B\Phi(B)=1$
+gives $b/b^3=1$. Thus $n=[\operatorname{diag}(b,1)]$ has order at
+most two. If it is trivial, replace it by
+$[\operatorname{diag}(-1,1)]$, which centralizes both $[R]$ and
+$[J]$. Since $G_{\mathbf Q}=G_K\rtimes\langle c\rangle$, sending
+$c$ to this nontrivial involution defines the asserted extension.
+Finally if $T/K$ is finite, $G_{T(\zeta_3)}\subseteq H$ preserves
+both original eigenlines. In particular this odd projective
+extension does not supply the cyclotomic irreducibility hypothesis
+of Caraiani--Newton, Theorem~5.2, at three.
+\end{proof}

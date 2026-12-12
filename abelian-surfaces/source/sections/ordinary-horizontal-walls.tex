@@ -1,0 +1,274 @@
+\section{Individual horizontal operators on the two upper strata}
+\label{ohw:section}
+
+Use the finite ordinary primary, its original exact compact
+character and its positive operators as in
+Sections~\ref{ov:section} and \ref{uc:section}. Put $D=3d$.
+First identify a morphism of sheaves, then apply
+global cohomology. This order fixes a single nonzero scalar
+in each embedding.
+
+\begin{lemma}\label{ohw:ghost}
+Let $K$ be an object of a derived category with its standard
+$t$-structure and with cohomology sheaves
+$A$ in degree zero and $B$ in degree one only. Write
+$i:A\to K$ and $r:K\to B[-1]$ for the truncation maps.
+An endomorphism $n$ zero on both cohomology sheaves has a unique
+expression $i\delta r$ for $\delta:B[-1]\to A$. Up to the
+single sign convention for the connecting map of a fiber
+triangle, $\delta$ is the Yoneda class of
+\[
+ 0\longrightarrow A\longrightarrow
+ \mathcal H^1\!\operatorname{fib}(n:K\to K)
+ \longrightarrow B\longrightarrow0 .
+\]
+\end{lemma}
+\begin{proof}
+By naturality of truncation $ni=0$ and $rn=0$. In the triangle
+$A\to K\to B[-1]\to A[1]$ apply $\operatorname{Hom}(-,K)$.
+Since $\operatorname{Hom}(A[1],K)=0$, there is a unique
+$g:B[-1]\to K$ with $n=gr$. The map from
+$\operatorname{End}(B[-1])$ to $\operatorname{Hom}(K,B[-1])$
+is injective since $\operatorname{Hom}(A[1],B[-1])=0$.
+Hence $rgr=0$ gives $rg=0$. Apply
+$\operatorname{Hom}(B[-1],-)$ to the triangle. The vanishing of
+$\operatorname{Hom}(B[-1],B[-2])$ gives a unique $\delta$ with
+$g=i\delta$. For the class of the extension take the maps
+\[
+ \operatorname{fib}(n)\longrightarrow\operatorname{fib}(i\delta)
+                  \longleftarrow\operatorname{fib}(\delta).
+\]
+The first uses $r$ on the source, the second $i$ on the target.
+Both induce isomorphisms of the degree-one short exact sequences
+with the identity on $A$ and $B$, by the long cohomology
+sequences. But $\operatorname{fib}(\delta)[1]$ is the ordinary
+extension with connecting morphism $\delta[1]:B\to A[1]$.
+This also fixes the Yoneda class when the representatives of the
+fiber squares were chosen only up to homotopy.
+\end{proof}
+
+For one label $\tau$ write $U_\tau=C_{3,\tau}\cup C_{2,\tau}$
+with its dagger structure, and abbreviate the two HCS sheaves
+in the triangle of Lemma~\ref{uc:localization} by $A_\tau$
+(extension by zero of the open one) and $B_\tau$ (closed one).
+Let $Y_\tau$ denote the actual localized Verma object there.
+Let $e_\tau:B_\tau\to A_\tau[1]$ denote the connecting map of
+the following unshifted sequence. At
+$\lambda_\tau=(1,1;2)$ use $\eta=(0,-1;1)$ and the $Q$-Verma
+sequence of \cite[(3.6.5)]{BCGP25}, restricted to $B$ and
+twisted by $\lambda_\tau-\eta$ on its $B$-action. Its restrictions
+are exactly $A_\tau,B_\tau$ by the same work's Proposition~3.6.3
+and construction (3.6.4)--(3.6.8). In particular the closed
+cell with Verma highest weight $s_\beta\lambda_\tau$ still has
+external character $\lambda_\tau$, as in
+Lemma~\ref{uc:localization}. This notation uses the authors'
+241-page revision.
+
+\begin{proposition}\label{ohw:local}
+On $Y_\tau$ the excess of the horizontal Hodge cocharacter
+over its scalar on the two strata is
+\[
+ n_\tau=i_\tau\, b_\tau e_\tau[-1]\,r_\tau
+ \qquad (b_\tau\in E^\times).
+\]
+Here $i_\tau:A_\tau\to Y_\tau$ and
+$r_\tau:Y_\tau\to B_\tau[-1]$ are the original
+open-closed maps. The identity is one of equivariant
+morphisms of the whole two-stratum localization.
+\end{proposition}
+\begin{proof}
+Use the natural $t$-structure in the ambient category of solid
+modules over the analytic differential operators with the equivariant
+structure of \cite[\S3.5.1]{BCGP25}. In this category the
+truncations and negative Ext vanishings of Lemma~\ref{ohw:ghost}
+apply. The actual integrable coefficient representatives and their
+arrows are those of Proposition~3.6.6, (3.6.8), and Theorem~3.6.9, so those representatives
+can be used on the two-cell chart for the coefficient functor.
+The triangle is \cite[Proposition~3.6.6]{BCGP25}. Its open
+and closed terms have the same scalar
+$\mu_0=\langle-w_0\lambda_\tau,\mu\rangle$ on the horizontal
+cocharacter; see the paragraph after that proposition, or
+Proposition~3.4.19 and Remark~4.6.10 there. In the present
+Hodge and Borel conventions the two untwisted vertices have
+$\kappa=(1,1;-2)$, and the Hodge scalar is
+$(-2-\kappa_1-\kappa_2)/2=-2$, as in
+Section~\ref{cv:section}. Taking the derived invariants of the
+excess operator $n_\tau$ is its fiber: resolve the trivial
+module for the one-dimensional Lie algebra by its two-term
+Koszul resolution for $\mu-\mu_0$. This is exactly the extra
+derived invariant used in \cite[(3.6.7)]{BCGP25}. Its first
+cohomology is the extension (3.6.8) with the stated endpoints.
+Their Theorem~3.6.9 identifies its class, up to multiplication
+by a nonzero scalar, with the specified twist of (3.6.5).
+Lemma~\ref{ohw:ghost} now gives the formula. Any common
+choice of fiber-triangle sign is included in $b_\tau$. No
+identification of the degree-two attachment
+$B_\tau[-1]\to A_\tau[1]$ with a degree-one extension is used.
+\end{proof}
+
+\begin{lemma}\label{ohw:scalar}
+In the ordered tensor of the local analytic complexes of
+Lemma~\ref{uc:localization}, with the parallel character
+of Lemma~\ref{mct:partial-horizontal}, the infinitesimal
+action of $J_\tau/2-J/(2d)$ on the additional scalar
+directions is null homotopic. The homotopy is compatible
+with restriction to a wall and with all spectator
+restrictions. In particular the horizontal excess for
+the common-multiplier group can be represented on the
+single labelled factor in this diagram.
+\end{lemma}
+
+\begin{proof}
+Use the ordered tensor product of the one-label analytic
+Chevalley--Eilenberg complexes in the proof of
+Lemma~\ref{uc:localization}. On a product of two-stratum
+charts that proof identifies the germs, the separate moving
+unipotent equations, the right Borel action and the horizontal
+Levi actions before taking cohomology. Thus it works on the
+whole product of the $U_\tau$, on the object of a single wall
+with spectator strata fixed, and on their restriction arrows.
+The common-similitude restriction contracts the additional
+central de Rham germ complexes there. For an individual Hodge
+cocharacter the correction to make it a common-similitude
+Lie element is $\mu_\tau-J_\tau/2+J/(2d)$. The discarded
+trace-zero scalar acts by zero on the exact parallel central
+character by Lemma~\ref{mct:partial-horizontal}. Equivalently,
+in the product computation the discarded analytic directions
+carry the chosen scalar twist; the evaluation at the identity
+of their degree-zero horizontal sections has just that scalar
+differential. More explicitly, untwist that germ complex
+by its integrating character. The remaining Lie derivative
+in the central direction $Z$ is, up to the translation sign,
+$d\iota_Z+\iota_Zd$. Indeed on
+$f\,dx_{i_1}\wedge\cdots\wedge dx_{i_r}$ in logarithmic
+coordinates the two terms with $df\wedge\iota_Z$ cancel
+and the remaining term differentiates $f$ in direction $Z$.
+Contraction is continuous on germs, is invariant under the
+central translations, and commutes in the graded sense with
+the spectator differentials. It respects all their restriction
+maps. For $Z=J_\tau/2-J/(2d)$ the scalar restored by the twist
+is zero by parallelism, giving the null homotopy for the whole
+comparison. Thus the corrected action
+agrees in this diagram with the one at the individual
+label.
+\end{proof}
+
+\begin{theorem}\label{ohw:edges}
+On the simultaneous horizontal primary of the ordinary
+localized Verma construction of Theorem~\ref{uc:strict},
+give the degree-$D$ space its filtration $F_j$ from all order
+ideals of labels of size at most $j$. Let $N_\tau$ be the
+partial horizontal operator in the right-frame convention
+of Lemma~\ref{mct:partial-horizontal}, shifted by $+2$.
+It takes $F_j$ into $F_{j-1}$. On the graded vertex $W_S$ its
+component to $W_T$, $|T|=|S|-1$, is zero except when
+$T=S\setminus\{\tau\}$. There its component is $b_\tau$
+times the unsigned connecting map of the single-wall
+$Q$-Verma coefficient, with the spectator strata fixed.
+The scalar is independent of $S$ and of the ordinary and
+good Hecke multiplicities. Under the morphism of the classical
+and Verma row sequences identifying their vertex primaries,
+the same assertion holds for the unsigned classical Cousin map.
+\end{theorem}
+
+Order the local Chevalley--Eilenberg
+complexes. In their tensor product a horizontal operator changes only the chosen
+embedding. The one-wall extension therefore provides its first
+filtration term independently of the spectator strata. Collecting
+the shifted lines with a consistent Koszul sign identifies these
+local terms with the unsigned Cousin arrows.
+
+\begin{proof}
+Apply Lemma~\ref{ohw:scalar} to the local analytic
+complexes with their spectator restrictions. The exchange of the
+two symplectic planes in the right-frame convention and the
+common central character are precisely those used for the
+Hodge scalar in Section~\ref{cv:section}. The operator
+comparison on the original global complex is
+Theorem~\ref{olo:complex}. Any simultaneous reversal of the
+excess convention changes its scalar by a sign and adds no
+operator in another label.
+
+The sheaf maps respect every open order ideal and its
+incidence maps. Apply period pullback, reduced derived
+coefficient descent, the genuine support functors, the
+original finite-slope functor and its specified primary,
+as in Theorem~\ref{uc:strict}. These are the same natural
+maps on the diagrams with all their component labels. Each
+diagonal graded action of $N_\tau$ vanishes since it already
+vanishes on the sheaf for that stratum. Strictness and
+concentration in degree $D$ therefore give $N_\tau F_j
+\subset F_{j-1}$. For a fixed $S$ restrict first to its
+principal order ideal. The image on the next graded degree
+is supported on subsets of $S$. For an immediate predecessor
+$T=S\setminus\{\sigma\}$ take the quotient of this ideal
+by the order ideal obtained by deleting $S,T$. By the
+intersection and sum assertion of Theorem~\ref{uc:strict}
+its two graded spaces and their maps are the corresponding
+pieces of the original filtration. If $\sigma\ne\tau$ the
+$\tau$ factor is already restricted to a single stratum, on
+which the excess is zero. If $\sigma=\tau$, the two-stratum
+complex is $Y_\tau$ with the fixed spectator factors, shifted
+by the closed spectator degrees. Proposition~\ref{ohw:local}
+expresses the map on the quotient and subobject as the
+application of these same functors to $b_\tau e_\tau[-1]$,
+with identity on the spectators. This description uses no
+global K\"unneth formula for coherent or completed cohomology.
+
+To normalize the signs simultaneously on
+the cube, set $s_j=1$ at a closed spectator and at the closed
+source of the wall, and $s_j=0$ otherwise. Model $[-s_j]$ by
+the suspension line of degree $s_j$ on the left of that factor.
+On a homogeneous tensor with ordinary coefficient degrees $r_j$,
+moving all suspension lines left in label order contributes
+\[
+                        (-1)^{\sum_{j<k} r_j s_k}.
+\]
+Apply the degree-zero map $e_\tau[-1]$ in the $\tau$ factor.
+It removes its suspension line and raises $r_\tau$ by one.
+The change of the exponent displayed above, modulo two, is
+$\sum_{j<\tau}r_j+\sum_{k>\tau}s_k$. The first sum is the
+Koszul sign of the external degree-one morphism $e_\tau$ on
+the unshifted coefficients themselves. Hence the extra sign
+in comparison with the ordinary connecting map is
+$(-1)^{\#\{k\in S:k>\tau\}}$. Identify the size-$j$ graded
+vertices with their unshifted cohomologies using in addition
+the scalar $(-1)^{\binom j2}$. Since
+$\binom j2-\binom{j-1}2=j-1$, the extra sign is then
+$(-1)^{\#\{k\in S:k<\tau\}}$. This one rescaling of each
+graded degree is compatible with every wall. With the
+orientation convention in the classical calculation~\ref{cc:edge},
+\[
+ u_{S,\tau}=
+ (-1)^{\#\{k\in S:k<\tau\}}
+        \partial^{\,Q}_{S,\tau},
+\]
+where $\partial^{\,Q}_{S,\tau}$ is the ordinary connecting
+map on unshifted cohomology, the component of $N_\tau$ is
+$b_\tau u_{S,\tau}$. In particular its scalar was fixed on
+the single factor before taking any spectator restrictions,
+spectral projections or cohomology.
+
+For the last assertion use the map of unshifted $Q$-coefficient
+extensions in \cite[\S4.10.4, (4.10.5) and the following row
+diagram]{BCGP25}. It is induced contravariantly by the
+Verma-to-simple map on conjugate-Levi modules. On the $B$
+restriction it uses the same $\lambda_\tau-\eta$ twist on both
+rows. Tensor the map with the corresponding spectator maps.
+Naturality of the short-exact-sequence boundary, followed by
+the same oriented normalization above, identifies the
+connecting maps wherever the vertices are identified on the
+given primary. The endpoint maps are isomorphisms by
+Proposition~\ref{cv:vertices}, and Proposition~\ref{uc:vertex}
+identifies the unshifted graded vertex. Proposition~\ref{cc:wall}
+identifies the boundary
+morphism of each adjacent pair, with the orientation used in
+\eqref{cc:edge}. Theorem~\ref{cc:cousin} computes the classical
+abutment of these arrows. On the Verma side the endomorphism on
+the original localized coefficient, including its nilpotent part, is
+the one compared before evaluation in Theorem~\ref{olo:complex}.
+By Proposition~\ref{oc:partial-sen} the excess $N_\tau$ on the
+Jacquet primary is therefore $\Theta_\tau+2$. Only the commuting
+horizontal operators need to pass through the support maps for
+this identification.
+\end{proof}

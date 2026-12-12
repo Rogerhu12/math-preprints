@@ -1,0 +1,232 @@
+\section{Relative integral comparison with induced logarithmic structures}
+\label{plc:section}
+
+Let $C=\mathbf C_2$. On a rigid space $Z$ over $C$
+write $B_Z=\mathcal O_Z^+/2$, with the topology indicated
+by a subscript when necessary. Write $\Lambda=\mathbf F_2$.
+All tensor products in this section are over $\Lambda$.
+Use the maximal ideal of $C^+$ as almost ideal. No
+logarithmic smoothness assumption is imposed on a closed
+intersection.
+
+\begin{lemma}\label{plc:ordinary}
+Let $g:Z\to W$ be proper of finite type between rigid spaces
+over $C$. For any bounded complex $H$ with Zariski constructible
+\'etale $\Lambda$-cohomology sheaves, the natural map
+\[
+ (Rg_*H)\otimes B_W\longrightarrow Rg_*(H\otimes B_Z)
+\]
+on the ordinary \'etale site is an almost isomorphism.
+\end{lemma}
+
+The counit constructs a natural comparison morphism. Its validity
+can be checked on generators using the local geometry of the
+fibres, then extended by the exact operations that generate the
+coefficient category.
+
+\begin{proof}
+The map is adjoint to the counit tensored with the structure
+map. It is a transformation of exact functors of $H$ since
+$\Lambda$ is a field. The assertion is local on $W$; restrict
+to an affinoid open so that $Z$ is quasi-compact. For a
+finite constant sheaf the assertion is
+\cite[Theorem~4.3, case~4]{plcHeuer}. Indeed $W$ is analytic
+locally noetherian over $\mathbf Z_2$, the locally topologically
+nilpotent unit is $2$, the morphism is proper of finite type
+in the strong sense of \cite[Remark~4.4]{plcHeuer}, and the
+coefficient is a finite direct sum of the constant
+$\mathbf F_2$-local system. Here the almost error is killed
+by the maximal ideal of $C^+$: each scalar in this ideal is
+divisible by $2^{1/m}$ for some $m$.
+
+If $h:Z'\to Z$ is finite, it and $gh$ are again proper of
+finite type. For a finite constant sheaf $L$ on $Z'$ one
+has $Rh_*L=h_*L$. In fact by
+\cite[Theorems~3.10 and 3.15]{plcBH} the cohomology sheaves
+are Zariski constructible and their stalks at classical
+points are computed on finite fibers: the morphism is proper,
+the Cartesian square is one of ordinary rigid spaces over
+$C$ and $L$ is constructible with $\mathbf Z/2$ coefficients.
+A finite fiber is a finite union of points over the algebraically
+closed field with possible nilpotents, which do not affect its
+\'etale site: a finite local Artin $C$-algebra is strictly
+henselian, so an \'etale neighborhood of its closed point
+admits a section by the defining lifting property. Thus there
+is no higher cohomology. Classical stalks detect vanishing
+for a Zariski constructible sheaf: on a stratum where it is
+locally constant each nonempty trivializing \'etale open
+contains a classical point, by taking a maximal ideal of
+a nonzero affinoid algebra over $C$.
+
+Now apply the constant comparison to $gh$ and to $h$.
+The composite
+\[
+ (Rg_*Rh_*L)\otimes B_W
+ \longrightarrow Rg_*((Rh_*L)\otimes B_Z)
+ \longrightarrow Rg_*Rh_*(L\otimes B_{Z'})
+\]
+is the comparison for $gh$ by transitivity of the counit.
+To see that the last arrow is an almost isomorphism, let
+$D$ be the cone of the comparison for $h$. It is bounded
+below, and every $\mathcal H^j(D)$ is killed by the maximal
+ideal $\mathfrak m$ of $C^+$. Each $R^i g_*\mathcal H^j(D)$
+is killed by $\mathfrak m$ by functoriality. The spectral
+sequence for $Rg_*D$ gives a finite filtration in each
+total degree, since $i\geq 0$ and $j$ is bounded below.
+An extension of $a$ such subquotients is killed by
+$\mathfrak m^a=\mathfrak m$ for $a\geq 1$, since every
+element of $\mathfrak m$ has an $a$th root in $\mathfrak m$.
+Thus the last arrow, and hence also the first, is an almost
+isomorphism. The property is closed under
+finite cones, shifts and direct summands. Since $Z$ is
+quasi-compact over a characteristic zero nonarchimedean
+field, \cite[Proposition~3.6]{plcBH} with coefficient ring
+$\Lambda$ says that the $h_*L$ just treated generate the
+required thick subcategory. This proves the lemma.
+\end{proof}
+
+\begin{theorem}\label{plc:relative}
+Let $f:X\to Y$ be a morphism of locally noetherian fine
+saturated log rigid spaces over $C$, proper of finite type
+on underlying spaces. On the Kummer-\'etale site and on
+the pro-Kummer-\'etale site there is a natural almost
+isomorphism
+\[
+ (Rf_*\Lambda)\otimes B_Y\longrightarrow Rf_* B_X.
+\]
+In the second assertion the integral structure sheaf may
+equivalently be completed before reduction. The comparison
+is compatible with composition and with the maps induced
+by the structural pullbacks in a diagram over a fixed base.
+\end{theorem}
+
+Work on a Kummer chart and stratify according to the
+characteristic group. The resulting constructibility statement
+permits the relative comparison, which then descends from the
+chart.
+
+\begin{proof}
+First work on the Kummer-\'etale site. Fix an affinoid
+Kummer-\'etale object $U$ of $Y$ and set
+$Z=X\times_Y^{\mathrm{fs}} U$. Let $g$ denote the underlying
+map $|Z|\to |U|$, where bars denote forgetting the log
+structure, not passage to a topological space.
+It is proper of finite type. Indeed the ordinary fiber
+product exists for the rigid spaces here, and the coherent
+log structure on it is obtained in charts by the pushout
+of finitely generated monoids. Passing to the integral
+and then to the saturated product gives a closed immersion
+followed, in the construction, by a finite map by
+\cite[Propositions~2.3.23 and 2.3.27]{ibDLLZ}. Thus the
+map from the final product to the ordinary product is
+finite. The latter product is proper of finite type over
+$|U|$ by base change. In particular $|Z|$ is quasi-compact.
+
+Let $\epsilon:Z_{\mathrm{k\acute et}}\to |Z|_{\mathrm{\acute et}}$
+forget the log structure. Two properties of this map are
+needed. First, the canonical map
+\[
+ (R\epsilon_*\Lambda)\otimes B_{|Z|}
+               \longrightarrow R\epsilon_* B_Z
+\]
+is an isomorphism by \cite[Lemma~4.5.8]{ibDLLZ}.
+Indeed the underlying map is the identity over
+$\operatorname{Spa}(\mathbf Q_2,\mathbf Z_2)$, and the
+inclusion of units in the log monoid splits at geometric
+stalks. To see the latter, the groupification of the sharp
+characteristic monoid is finitely generated and torsion
+free: a torsion class and its negative would belong to the
+monoid by saturation and thus be units. Choose lifts of a
+free basis to the groupification of the log monoid. The
+resulting section sends the characteristic monoid into
+the log monoid, since it differs from any chosen lift of
+an element of that monoid by a unit. Projection to the
+unit factor gives the required retraction. Both spaces
+are locally noetherian and fine saturated; on the target
+the trivial log Kummer-\'etale site is the ordinary
+\'etale site.
+
+Second, $R\epsilon_*\Lambda$ belongs to the category of
+Lemma~\ref{plc:ordinary}. In fact two is invertible in the
+analytic structure sheaf, and $\mu_2=\Lambda$ via $-1$.
+The Kummer map and cup products in
+\cite[(4.4.28) and Lemma~4.4.29]{ibDLLZ} identify
+\[
+ R^b\epsilon_*\Lambda=
+ \bigwedge\nolimits^b_\Lambda
+      (\overline{\mathcal M}_Z^{\mathrm{gp}}/2).
+\]
+Here $\overline{\mathcal M}_Z$ is the characteristic sheaf;
+units disappear modulo squares \'etale locally. In a fine
+chart stratify by the sets of generators whose values are
+units in the local ring. These sets are specified by vanishing
+and nonvanishing of finitely many analytic functions. The
+characteristic group is the chart group modulo the subgroup
+generated by the invertible face, hence constant on each
+such stratum. This gives Zariski constructibility on the
+charts and then on $|Z|$ by \cite[Theorem~3.5]{plcBH},
+which permits \'etale-local verification over the given characteristic
+zero field. Finitely many chart images cover $|Z|$, so the
+ranks are bounded and all higher exterior powers vanish
+above one bound. A normal log generator whose defining
+function vanishes identically on a closed intersection is
+included in this computation.
+
+Apply Lemma~\ref{plc:ordinary} to $R\epsilon_*\Lambda$
+and compose with the first comparison. This gives
+\[
+ R(g\epsilon)_*\Lambda\otimes B_{|U|}
+          \longrightarrow R(g\epsilon)_* B_Z
+\]
+as an almost isomorphism on $|U|_{\mathrm{\acute et}}$.
+
+To pass back to the Kummer-\'etale topology consider the
+presheaf map, for each $i$,
+\[
+ H^i(Z_{\mathrm{k\acute et}},\Lambda)
+      \otimes(\mathcal O^+(U)/2)
+       \longrightarrow H^i(Z_{\mathrm{k\acute et}},B_Z).
+\]
+On strict \'etale objects over $U$ its \'etale sheafification
+is precisely the degree $i$ map just proved: a strict base
+change gives the ordinary fiber product with the induced
+log structure, and tensor product of sheaves is computed
+by sheafifying the presheaf tensor product. Thus for each
+affinoid $U$ the kernel and cokernel of this presheaf map,
+after multiplication by any fixed scalar in the almost
+ideal, vanish locally for strict \'etale covers. For the
+cokernel this means local lifting of the multiplied section;
+for the kernel it means local vanishing of the multiplied
+section. Both conclusions persist under Kummer-\'etale
+sheafification, since the strict \'etale covers are covers
+there. The resulting map is the claimed comparison on
+cohomology sheaves, by the definition of higher direct
+image using the slice over $U$. This does not use ordinary
+proper base change for a square that is Cartesian only in
+fine saturated log spaces.
+
+For the pro-Kummer-\'etale assertion let $v$ denote projection
+to the Kummer-\'etale site. The morphism $f$ is quasi-compact
+and quasi-separated by properness. Apply
+\cite[Proposition~5.2.1 and Definition~5.4.1(1)]{ibDLLZ}
+to both $\Lambda$ and $B_X$: inverse image by $v$ is exact,
+commutes with the indicated derived direct image, and carries
+the integral structure sheaf to the uncompleted integral
+structure sheaf. Write $A$ for this uncompleted sheaf.
+Multiplication by two on $A$ is injective, since it is so
+on the integral subsheaf of the analytic structure sheaf
+before exact inverse image. By \cite[Definition~5.4.1(2)]{ibDLLZ}
+the completion is $\widehat A=\varprojlim_n A/2^nA$.
+The projection $\widehat A\to A/2A$ is an epimorphism of
+sheaves since its composite with $A\to\widehat A$ is one.
+For each $n\geq 1$ multiplication by two identifies $A/2^nA$
+with the kernel of $A/2^{n+1}A\to A/2A$. Taking inverse
+limits preserves kernels, so multiplication by two identifies
+$\widehat A$ with the kernel of the projection. Hence the
+natural map $A/2A\to\widehat A/2\widehat A$ is an isomorphism
+even before passing to almost modules. All maps used for comparison are
+induced by the unit, counit and structural maps; the
+composition rule for adjunction proves the claimed
+naturality. The choice of splitting of the characteristic
+group was used only to verify a hypothesis.
+\end{proof}

@@ -1,0 +1,457 @@
+\subsection{Pullback of the local period condition to a projective parameter space}
+\label{sec:projective-local-periods}
+
+Let $\mathcal O$ be the integers of a finite extension $E/\mathbf Q_p$
+with finite residue field $k$. Let $R$ be a complete Noetherian local
+$\mathcal O$-algebra with residue field $k$. Let $X$ be projective over
+$R$, and write $\widehat X$ for its completion along
+$\mathfrak m_R\mathcal O_X$. Suppose a rank-$d$ vector bundle
+$\mathcal V$ on $\widehat X$ carries continuous actions of
+$G_{K_v}$ for finitely many $p$-adic fields $K_v$. This means that
+in each local trivialization on a formal affine $\operatorname{Spf} B$
+the action is continuous for the adic topology of $B$. Suppose its
+determinant law modulo $\mathfrak m_R$ is the extension of scalars
+of a specified continuous degree-$d$ determinant $\bar D_v$ over
+$k$, even on the possibly nonreduced special fibre. Enlarge $E$
+at the outset to contain the embeddings used to specify Hodge type
+and the embeddings of the maximal unramified subfields $K_{v,0}$.
+Fix integral Tate shifts or duals, if needed, before specifying
+the period convention below.
+
+\begin{proposition}\label{prop:projective-local-periods}
+At each $v$ fix either semistability or crystallinity, with a
+specified labelled Hodge type in a fixed interval. There is a closed
+subscheme $X_{\mathrm{Hdg}}\subset X$, projective over $R$, with
+the following test. Let $R\to\mathcal O_{E'}$ be a continuous
+local map for a finite extension $E'/E$. For
+$x\in X(E')$ over it, the representations furnished by the extension
+of $x$ to $\mathcal O_{E'}$ have the prescribed conditions at
+every $v$ if and only if $x\in X_{\mathrm{Hdg}}(E')$.
+
+The coefficients of the characteristic polynomial of
+$\varphi^{[K_{v,0}:\mathbf Q_p]}$ on the chosen factor of the
+contravariant semistable period module are global functions on
+$X_{\mathrm{Hdg}}[1/p]$ with their period values at all these
+points. They have a common denominator $p^a$ on $X_{\mathrm{Hdg}}$.
+The same holds for any fixed finite list of symmetric polynomials
+in the roots with coefficients in $E$, since these are polynomials
+in the characteristic coefficients. The denominator can be enlarged
+for a fixed normalization.
+\end{proposition}
+
+The local period condition is first imposed on the universal
+framed representation over each local determinant ring. Pullback
+to charts of a projective space of Cayley--Hamilton quotients
+makes the condition independent of the choice of frame, including
+at repeated residual constituents. Projective existence
+algebraizes the resulting closed formal locus and its period
+coefficients.
+
+\begin{proof}
+The local input is Wang--Erickson, \emph{Algebraic families of Galois
+representations and potentially semi-stable pseudodeformation rings},
+\href{https://doi.org/10.1007/s00208-017-1557-8}{Math. Ann. 371
+(2018), 1615--1681}, with theorem numbers as in the
+\href{https://arxiv.org/pdf/1501.05629}{author's version}.
+For each $v$ let $R_v$ be the universal local pseudodeformation ring
+of $\bar D_v$, with the chosen coefficient extension. The finiteness
+of $H^1(G_{K_v},\operatorname{ad}\bar\rho_v^{\rm ss})$ follows
+by restriction to a finite extension trivializing the module,
+local class field theory and inflation--restriction.
+Proposition~3.6 and Theorem~3.8 give the formal scheme of
+\emph{framed} continuous representations with this residual
+determinant. Write $\operatorname{Spf}U_v$ for it. Its coordinate
+ring is formally finitely generated over $R_v$: it is a quotient
+of a restricted power series algebra for the $\mathfrak m_{R_v}$-adic
+topology. Framing specifies a basis, while the residual matrices may
+vary with fixed residual determinant. Thus the scheme applies also
+at residual representations with repeated constituents.
+
+In \S4.4 of the cited work the base of the period construction
+is formally finitely generated over this \emph{local} $R_v$.
+Section~5.1 divides out $p$-power torsion from the integral model,
+and \S6 retains that convention. Apply the period construction
+on $U_v^{\mathrm{tf}}=U_v/U_v[p^\infty]$, with the shifted
+Hodge interval $[0,h]$ and the residual determinant of the
+shifted representation. Theorem~6.1(1),(2) gives the bounded
+semistable quotient and its projective period module. Theorem~6.4
+over $K_v$ cuts out the specified labelled Hodge type on the
+semistable locus for $G_{K_v}$. For crystallinity impose in
+addition $N=0$ on this module; its vanishing is a closed condition
+on an endomorphism of a finite projective module. This is the
+construction in the proof of Theorem~6.6(2) with trivial inertial
+type and extension $K_v/K_v$. On a finite coefficient algebra the
+comparison identifies $N$ with the period monodromy, whose kernel
+is the crystalline period module since $(B_{\rm st}^{+})^{N=0}
+=B_{\rm cris}^{+}$. Thus the resulting quotient of
+$U_v^{\mathrm{tf}}[1/p]$ imposes crystallinity over $K_v$.
+The operator $\varphi^{[K_{v,0}:\mathbf Q_p]}$ is linear on
+each chosen residue embedding. Its characteristic coefficients
+are elements of this quotient. The comparison of Theorem~6.1(2)
+is with $\operatorname{Hom}_{B'[G_{K_v}]}(V_{B'},
+B_{\rm st}^{+}\otimes_{\mathbf Q_p}B')$ for finite
+characteristic-zero coefficient algebras $B'$, in the shifted
+weight convention of that theorem.
+
+Contract the ideal of this quotient to $U_v$, obtaining
+$I_v$. Then $U_{v,C}=U_v/I_v$ is $p$-torsion free.
+The description preceding Theorem~6.7 identifies
+$\operatorname{Spf}U_{v,C}$ as a closed formal subscheme
+invariant under changes of basis. Indeed on the universal change
+of basis chart $\widehat{\mathrm{GL}}_{d,R_v}\times
+\operatorname{Spf}U_v$ the original and conjugated families give
+the same condition on every finite $E$-algebra. The chart is
+formally finitely generated over $R_v$, so Lemma~4.17(3)
+identifies the ideals after inverting $p$. The contracted
+ideals agree integrally. For the projection the quotient
+is the completed group chart over $U_{v,C}$ and is $p$-torsion
+free. Indeed the polynomial ring with the group determinant inverted
+is flat over $U_{v,C}$, and its adic completion is flat over this
+Noetherian ring of group coordinates. Completion commutes here
+with quotient by the finitely generated ideal of the condition.
+For the action map the same assertion follows by
+the conjugation isomorphism of the product chart.
+On the corresponding chart over $U_{v,C}$ the two pullbacks of
+each period coefficient agree after inverting $p$, by the
+functorial period comparison of Theorem~6.1(2) on every finite
+$E$-algebra. These evaluations detect equality, including on
+nilpotents, by Lemma~4.17(3) applied to the equalizer equation.
+Concretely a nonzero class survives a quotient by a power of
+some maximal ideal; such quotients are finite $E$-algebras
+by parts (1),(2) of that lemma.
+
+Now restrict $\mathcal V$ to an affine formal chart of $\widehat X$
+and choose a basis. Its coordinate ring $B$ is an admissible
+$\mathbf Z_p$-algebra: the affine charts and their principal opens
+are completions of finite type $R$-algebras and are Noetherian
+and complete for $\mathfrak m_RB$. The determinant defines a
+continuous $R_v\to B$ carrying $\mathfrak m_{R_v}$ into
+$\mathfrak m_RB$ by the prescribed residual equality. Corollary~3.10(1)
+of Wang--Erickson gives continuity of the action also for the
+possibly stronger $\mathfrak m_{R_v}B$-adic topology, and part~(2)
+gives a model over a formally finitely generated $R_v$-subalgebra.
+The framed family with the chosen basis gives a morphism to
+$\operatorname{Spf}U_v$ by Theorem~3.8. In particular the two adic
+topologies on $B$ need not coincide. This morphism pulls back the universal ideal
+$I_v$ and its coefficients on the quotient after inverting $p$.
+It imposes no finite generation assumption on $B$ over $R_v$. In
+particular $R$ may be the pseudodeformation ring of a larger
+group containing arbitrarily chosen additional letters. Already in dimension
+one, fixing the local character and allowing a free letter to have
+value $1+T$ leaves the formal parameter $\mathcal O[[T]]$ with
+its $(\varpi,T)$-adic topology. Its special fibre $k[[T]]$ is
+not a finite type $k$-algebra, so the resulting ring is not
+formally finitely generated over $\mathcal O$ in the restricted
+series sense of Theorem~3.8. A change of
+basis gives a morphism into the preceding universal change of basis
+chart, so the pulled-back ideals agree on overlaps. Sum the finitely
+many ideals and saturate the sum by $p$. Saturation is coherent:
+locally the ascending chain of colons by $p^n$ stabilizes in a
+Noetherian ring, and colons with a single element commute with flat
+restriction to formal affine opens. This also removes all
+$p$-power torsion in the resulting quotient of
+$\mathcal O_{\widehat X}$ and preserves its generic fibre. Denote
+the closed formal subscheme by $\mathfrak X_C$.
+
+For each of the finitely many universal coefficients take a
+lift after clearing a power of $p$ to $U_{v,C}$. One common power
+works for all of them and all $v$. The scaled sections pulled back
+to $\mathfrak X_C$ agree integrally on overlaps since they agree
+after inversion and its structure sheaf is $p$-torsion free. These
+are global formal sections with a denominator independent of the
+terminal point, coefficient field or local frame.
+
+Projective Grothendieck existence (Stacks Project,
+\href{https://stacks.math.columbia.edu/tag/0885}{Lemma 30.24.3})
+algebraizes the coherent quotient of $\mathcal O_{\widehat X}$
+and its structure map to a closed subscheme $X_{\mathrm{Hdg}}$
+of $X$. Exactness and full faithfulness preserve surjectivity
+and the algebra operations. Full faithfulness applied to maps
+from the structure sheaf algebraizes the scaled global sections.
+After inverting $p$ these give the asserted functions. Properness
+extends every indicated $x$ uniquely to $\mathcal O_{E'}$. Choose
+a formal chart containing its special point. The resulting family
+gives a map $U_v\to\mathcal O_{E'}$; the specified period condition
+is equivalent by their criterion over finite extensions of $E$
+to vanishing of $I_v$ in $E'$. As $\mathcal O_{E'}$ embeds in $E'$,
+this is equivalent to vanishing in $\mathcal O_{E'}$ itself and is
+unchanged under saturation by $p$. The same comparison evaluates
+the Frobenius coefficients. All algebraization here is on the
+projective $X$ over the complete ring $R$.
+\end{proof}
+
+\paragraph{Joint elimination on the cyclic quotient.}
+Let $R$ now be the universal determinant ring of the free profinite
+product of the finitely many $G_{K_v}$ and the free profinite group
+on $d^2$ letters, for one specified joint residual law. The
+continuous $H^1$ with coefficients in the finite residual adjoint
+module is finite: a crossed homomorphism is determined by its
+restrictions to the finitely many local factors and its $d^2$
+values on the free generators. The local crossed homomorphism
+sets are finite by the preceding local calculation. Proposition~3.6
+of the cited work gives a universal Cayley--Hamilton algebra
+$\mathcal E$ finite over $R$. In the projective Grassmannian of
+rank-$d$ locally free quotients of $\mathcal E$, impose that
+the kernel is a left ideal and that the induced action has the
+universal determinant. Explicitly, start with a finite free
+presentation of $\mathcal E$ and use the Grassmannian of the free
+generators, cutting out the vanishing of their defining relations
+in the universal quotient. Left-ideal stability is the vanishing of
+the composite of multiplication on the kernel with the quotient
+for a finite module generating set of $\mathcal E$. The determinant
+equality is the equality of coefficients on a generic linear
+combination of the same generators. This gives a projective $X$
+with the required quotient bundle and continuous actions on
+$\widehat X$. The residual determinant hypothesis in the proposition
+holds by these defining equations.
+
+For terminal recovery, fix a continuous local $R\to\mathcal O_{E'}$
+and a single continuous $d$-dimensional representation $\rho$ over
+$E'$ of the whole profinite product which induces this joint
+determinant. Its local restrictions and the matrices of the auxiliary
+letters must come from this common representation. Equivalently,
+given continuous local restrictions and the finite list of matrices
+preserving one lattice, the universal property of the free profinite
+product gives the common representation into the profinite
+automorphism group of that lattice. In either description the joint
+determinant is required to be the specified one.
+
+Suppose the trace Gram matrix of the $d^2$ letters is invertible
+at the terminal. Their matrices then form a basis of $M_d(E')$.
+The representation factors through $\mathcal E[1/p]$ after the
+coefficient specialization: a continuous representation of a profinite
+group over $E'$ has a stable lattice, since its compact image bounds
+the orbit of a basis and the $\mathcal O_{E'}$-span of this orbit
+is a lattice. The universal Cayley--Hamilton property applies to
+this lattice. Acting on any nonzero vector therefore gives a
+surjection onto $E'^d$ and a cyclic quotient point of $X$.
+Conversely let a cyclic quotient in the same determinant fibre be
+defined over a finite extension $E''/E'$. The trace Gram matrix in
+this quotient is the same matrix, so its letters also give a basis
+of $M_d(E'')$. For a group element $g$, its coordinates in the
+letter basis are obtained by applying the inverse Gram matrix to
+the vector of joint traces of $g$ times the letters. This also
+recovers the multiplication table by taking $g$ to be the product
+of any two letters. Thus the basis identification between the two
+matrix algebras over $E''$ is a unital algebra isomorphism matching
+the images of every group element. It is inner: the images of the
+diagonal matrix units project onto independent lines, and applying
+the images of the $i1$ units to a vector in the first line gives
+a basis in which all the units are the original ones. Consequently
+the entire quotient representation is isomorphic to $\rho_{E''}$,
+including the extensions in its local restrictions.
+
+Suppose a fixed regular-weight comparison gives polynomial equations
+in finitely many Hecke readings $U_1,\ldots,U_a$ and the actual
+normalized period coefficients, simultaneously at the places in
+question. Impose these equations on
+$X_{\mathrm{Hdg}}[1/p]\times\mathbb A^a$. The projection of this
+closed locus to $\mathbb A^a_{R[1/p]}$ is proper, and its image is
+closed. Noetherianity gives finitely many defining polynomials,
+which can be taken in $R[U_1,\ldots,U_a]$ after one fixed
+denominator is cleared. For a terminal with the common $\rho$ and
+invertible Gram as above, membership in this closed image gives a
+nonempty finite type fibre over $E'$, hence a point over a finite
+extension $E''/E'$ by the field Nullstellensatz. The cyclic
+quotient argument and Proposition~\ref{prop:projective-local-periods}
+give the specified conditions and polynomials for $\rho_{E''}$.
+They descend to $\rho$: using an $E'$-basis of $E''$ in the Hom
+description of the period space shows that its periods, filtration
+and Frobenius commute with this scalar extension. Ranks and equality
+of coefficients are detected by the field extension. Conversely the
+conditions and polynomials for $\rho$ furnish a point of this
+image through its cyclic quotient. The polynomial
+equations from the regular-weight comparison and their Hecke
+normalizations are inputs to this elimination.
+
+\begin{corollary}\label{cor:proper-period-formal-coefficients}
+Fix one Hodge type and one regular weight. Let
+$f\in R[U_1,\ldots,U_a]$ be one of the integral equations of the
+proper image. Assume the following properties of a degree-zero
+positive window as in Proposition~\ref{prop:fourier-patched-window}.
+\begin{enumerate}
+\item At each level the characteristic-zero packets on all diamond
+characters carry joint continuous integral determinants of the
+specified residual law and satisfy the equation $f=0$ with their
+actual Hecke values. All these values $U_j$ are integral in a fixed
+normalization; a fixed scaling is also allowed.
+\item For a fixed finite list of full characteristic coefficients
+on words, specified in the proof, and for the $U_j$, there are
+integral good expressions on the proper positive complexes. Their
+values are congruent to the actual packet readings modulo
+$\varpi^{L_n}$ for every packet, with $v(\varpi)=1$ and
+$L_n-v(|\Delta_n|)\to+\infty$. Their products act with the uniform
+integral bounds and derived commutation used in the Fourier
+construction. The chosen $U_j$ specialize on the window to the
+construction's patched good readings.
+\item On the chosen reduced residual neighborhood there are
+compatible integral joint determinants at the geometric points.
+Their full characteristic coefficients on the selected words are
+the patched good values. After subtracting fixed lifts of their
+residues, these finitely many functions have norm at most
+$\theta<1$ on this neighborhood.
+\end{enumerate}
+Then $f$ evaluates to zero on the reduced positive Hecke image of
+this neighborhood, with its coefficients evaluated at the whole
+joint determinant. This conclusion applies simultaneously to the
+finitely many equations of the chosen proper image. If the
+finite-packet criterion for $f$ has been verified only where the
+chosen trace Gram determinant $\Gamma$ is nonzero, the same
+conclusion holds on the part of the neighborhood where
+$\Gamma$ is invertible.
+\end{corollary}
+
+Finitely many characteristic coefficients give integral
+coordinates on the local determinant ring. Truncating their power
+series turns an equation for the period image into a polynomial
+identity testable on true spectral constituents. On a strict
+neighborhood the omitted terms tend uniformly to zero, so the
+identity passes to the reduced analytic family.
+
+\begin{proof}
+Write $G$ for the profinite product used above and
+$D^{\rm univ}$ for its universal continuous determinant. Write
+$c_j(g)$ for the $j$-th elementary characteristic coefficient of
+$g$, with $1\le j\le d$. These coefficients suffice integrally.
+Indeed, in $R/\mathfrak m_R^2$ form the subalgebra $B$ over
+$\mathcal O$ generated by their images for all $g\in G$. The
+Amitsur formula, in the form of
+\href{https://arxiv.org/abs/0809.0415}{Chenevier,
+\emph{The $p$-adic analytic space of pseudocharacters of a profinite
+group}, Corollary~1.14}, factors the determinant over $B$.
+Continuity is preserved since the coefficient functions already
+take values in this finite subring with the discrete topology.
+The ring $B$ is local Artinian with residue $k$: the kernel of its
+map to $k$ consists of square-zero elements and its image contains
+the constants. Universality applied to this $B$-valued law gives
+$R\to B$, whose composite with $B\hookrightarrow R/\mathfrak m_R^2$
+is the original reduction. Consequently $B=R/\mathfrak m_R^2$.
+Finitely many $c_j(g)$ suffice there. They may be chosen on finite
+words in the local factors and the free letters and their inverses.
+These words are dense in the profinite product and the coefficients
+modulo $\mathfrak m_R^2$ are continuous with finite image. For each
+selected coefficient subtract a fixed $\mathcal O$-lift of its
+residue to obtain parameters $x_1,\ldots,x_s$. Reduction modulo
+$\mathfrak m_R^2$ and Nakayama give
+$\mathfrak m_R=(\varpi,x_1,\ldots,x_s)$. Hence there is a continuous
+surjection
+\[
+          \mathcal O[[Y_1,\ldots,Y_s]]\longrightarrow R,\qquad
+                         Y_i\longmapsto x_i .
+\]
+In fact one lifts the residue of an element to $\mathcal O$, then
+its errors of each successive adic order by homogeneous polynomials
+in $\varpi,x_1,\ldots,x_s$, and takes their adically convergent sum.
+
+In the moving-word application the formal map with which the
+evaluation must agree is supplied by the marked-matrix realization
+and the finite-quotient result under their hypotheses. The former
+gives all matrices in one complete Noetherian local $\mathcal O$-ring
+$C$ with finite residue, and the latter gives continuity on each
+fixed local factor at every finite precision. Since $C$ is complete
+and $\mathrm{GL}_d(C)=\varprojlim_j\mathrm{GL}_d(C/\mathfrak m_C^j)$,
+the local maps are continuous over $C$. They and the selected
+letter matrices induce a continuous homomorphism from $G$ to
+$\mathrm{GL}_d(C)$ by the free profinite universal property. Its
+whole residual determinant must be the specified joint one. The
+resulting continuous local $R\to C$ evaluates the full characteristic
+coefficients in that joint representation. Only the fixed local
+groups and added letters enter this construction.
+
+The analytic compatibility in the third hypothesis can be verified
+from agreement of trace readings with the marked matrices and the
+integral full-coefficient lifts in the second hypothesis. For each
+fixed $j$, Newton's identities express $j!\,c_j(g)$ as an integral
+polynomial in the traces of $g,\ldots,g^j$. On actual packets this
+identity is exact. On the proper finite-level expressions it has
+valuation at least $L_n$ if the corresponding trace readings have
+the same precision. The finite Fourier result consequently gives
+the identity on the reduced degree-zero window. In characteristic
+zero $j!$ is invertible, so the full coefficient there is the one
+of the marked matrices. Integral expressions throughout the
+finite-level construction are needed for the selected coefficients;
+dividing a cochain operator by $j!$ at residue characteristic two
+does not by itself supply such an expression. At a joint integral
+point with the prescribed residue each $x_i$ has norm less than
+one. There are finitely many $x_i$, so a single sufficiently small
+neighborhood works whenever the indicated marked family and its
+analytic good readings are present. On the strict disk all integral
+formal series in the $x_i$ converge uniformly. Their values agree
+at each geometric point with its continuous determinant evaluation,
+by truncating at degree $J$ with error at most $\theta^J$. Thus
+different choices of lifts to the power series algebra give the
+same reduced analytic functions.
+
+Write $f=\sum_\eta a_\eta U^\eta$ with finitely many $\eta$,
+lift all $a_\eta$ to $\mathcal O[[Y_1,\ldots,Y_s]]$, and let $P_J$
+be the resulting polynomial truncated at total $Y$-degree $<J$.
+In a true packet at fixed $n$ all the $x_i$ have positive valuation,
+since the residual law is the one defining $R$. There are finitely
+many packets at that level. Hence there is $\epsilon_n>0$ such that
+all their $x_i$ have valuation at least $\epsilon_n$, allowing
+valuation $+\infty$ for zero. Take $J_n\ge n$ with
+$J_n\epsilon_n\ge L_n$. At every such packet replacing $f$ by
+$P_{J_n}$ changes its value by an element of valuation at least
+$L_n$. Replacing in this polynomial the true coordinates by the
+integral good lifts changes its value by an element of valuation
+at least $L_n$ again: the difference of each monomial is a sum of
+products with one congruent difference and all remaining factors
+integral. This bound is independent of degree and number of terms.
+Thus $b_n=P_{J_n}(x_{1,n},\ldots,x_{s,n},U_{1,n},\ldots,U_{a,n})$
+is an integral good expression satisfying the packet estimate of
+Lemma~\ref{lem:fourier-positive-level}. Here $x_{i,n}$ denotes
+the chosen full-coefficient lift minus the same residual constant.
+The noncommuting cochain representatives can be multiplied in
+fixed monomial order; their actions commute on cohomology. By
+Corollary~\ref{cor:fourier-positive-reduced} the patched $b^\star$
+is zero on every reduced Hecke character of the degree-zero window.
+
+It remains to identify that patched value with $f$. For fixed $J$,
+on the indices where $J_n\ge J$, use the monomial order to write
+\[
+        P_{J_n}-P_J
+           =\sum_{|\alpha|=J}Y^\alpha Q_{\alpha,n}(Y,U),
+                   \qquad Q_{\alpha,n}\in\mathcal O[Y,U].
+\]
+Assign each monomial to its first $J$ factors among the $Y_i$;
+the displayed expression then holds in ordered cochain products as
+well. For each $\alpha$ the evaluated $Q_{\alpha,n}$ are integral
+cochain operators of norm at most one uniformly in $n,J,\alpha$.
+Their commutation homotopies with the fixed spectral operator can
+be formed by expanding a commutator of a product, using one
+homotopy for a generator in each term. The integral factors have
+norm at most one and the finitely many generators have a common
+homotopy bound, which also bounds every such sum ultrametrically.
+For commutation with a fixed good operator, expand the
+commutator by the product rule. Each term uses one
+generator homotopy for that operator and integral factors
+on either side. The largest of the finitely many bounds
+therefore suffices for products of every length. Thus these
+sequences and all their powers act on the finite window. In a
+finite geometric fibre the norm of the cohomological action of
+any of these powers is bounded by a single constant from the fixed
+projection, inclusion and finite-complex splitting. This follows by
+compressing the raw integral power, which represents the power of
+the compressed action by the derived commutation. Any eigenvalue
+$\gamma$ of a $Q_{\alpha,n}$-sequence consequently satisfies
+$|\gamma|^l\le C$ for all $l\ge1$, hence $|\gamma|\le1$.
+
+At a geometric point simultaneously triangularize the commuting
+actions, including the finitely many extra sequences for this $J$.
+Every occurring character of the original readings extends to one
+on its nonzero simultaneous generalized eigenspace. There
+$|x_i|\le\theta$, $b^\star=0$, and all the additional eigenvalues
+just considered have norm at most one. The preceding identity
+therefore gives $|P_J(x,U)|\le\theta^J$. Letting $J\to\infty$
+gives $f(x,U)=0$ on every such character, and hence on the
+reduced image. The Fourier estimate used $J_n$ selected at each
+finite level before passage to the limit. The final strict radius
+is used only to identify the formal coefficients on the positive
+family. In the variant with the Gram condition apply the same
+argument to $\Gamma f\in R[U]$. The Gram determinant is polynomial
+in the joint traces of the products of the letters. On any packet
+where it vanishes the product vanishes identically, and on the
+other packets $f=0$ by hypothesis. Division by $\Gamma$ on its
+invertibility locus gives the assertion. The strict radius and
+all hypotheses here concern this one fixed Hodge type and weight.
+\end{proof}

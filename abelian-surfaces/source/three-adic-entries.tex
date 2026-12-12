@@ -1,0 +1,384 @@
+\section{Three-adic entries for the geometric auxiliary surface}
+\label{tae:section}
+
+Write \(B/L\) for the geometric auxiliary surface, where \(L/\mathbf Q\)
+is totally real, solvable and Galois. The paired three-torsion of \(B\)
+has image containing \(\operatorname{Sp}_4(\mathbf F_3)\).
+Use its dual as the residual marking and
+\(V=H^1_{\mathrm{\acute et}}(B_{\overline L},\mathbf Q_3)\), with
+multiplier \(\varepsilon_3^{-1}\). At a finite place over three,
+\emph{potential toric rank} means the rank of the torus after
+semistable reduction. The abelian quotient refers to the
+good-reduction abelian variety in Raynaud uniformization there.
+
+\begin{proposition}\label{tae:ordinary}
+Suppose that at each \(v\mid3\) one of the following holds after
+finite local extension:
+\begin{enumerate}
+\item \(B\) has toric rank two;
+\item \(B\) has toric rank one and its good elliptic quotient
+      has ordinary reduction;
+\item \(B\) has good ordinary reduction.
+\end{enumerate}
+The choices can vary with \(v\). Given the comparison field \(M\)
+of Theorem~\ref{thm:asm-prepared-source}, containing \(L\) and the
+conjugate three-torsion fields, there is a prepared totally real
+solvable Galois \(F/\mathbf Q\) with \(F\cap M=L\) on which \(V\)
+occurs through its good Frobenius coefficients in the original
+ordinary Betti module of Theorem~\ref{thm:asm-prepared-patch}.
+In addition, Corollary~\ref{cr3:unit} gives an actual holomorphic
+cuspidal source of parallel weight \((2,2)\) over \(L\) with
+cuspidal degree-four transfer and the full coefficient system
+\(H^1(B)\). The ordinary characters on the first two lines can both be taken
+unramified. In the toric-rank-two case they can both be taken
+trivial.
+\end{proposition}
+
+\begin{proof}
+Use the field preparation in the proof of
+Theorem~\ref{thm:asm-prepared-source}, following the two stages
+in the proof of Corollary~\ref{cor:asm-potentially-good-three}.
+In the first local prescriptions include the normal closures at three of the
+fields giving semistable reduction, splitting the torus and
+trivializing the period lattice. The torus and the lattice have
+finite splitting fields, since their actions on the integral
+character group and on the lattice are continuous with discrete
+target. Finite local Galois groups are solvable by the wild inertia,
+tame inertia and residue sequence. Corollary~\ref{sp:relative}
+therefore makes these prescriptions with the stated intersection.
+In the second preparation include all rational primes below bad
+places of \(B\) away from three in the old set, as in
+Corollary~\ref{cor:asm-potentially-good-three}.
+Lemma~\ref{lem:native-nonprincipal-local} supplies the perfect
+three-adic pairing on the lattice for the given full symplectic
+residual image. The local argument below uses this pairing
+rationally, so it applies to arbitrary polarization type under
+this image hypothesis.
+
+Fix \(K=F_v\). In the split Raynaud uniformization write \(Y\)
+for the period lattice, \(T\) for the torus, \(G\) for the
+semiabelian extension and \(C\) for its abelian quotient.
+The uniformization and its dual are described by Coleman and Iovita,
+\emph{The Frobenius and monodromy operators for curves and abelian
+varieties}, \href{https://arxiv.org/abs/math/9701229}{Part~I,
+\S\S2--3}. The sequences \(0\to Y\to G^{\rm an}\to B^{\rm an}\to0\)
+and \(0\to T\to G\to C\to0\) give
+\[
+ 0\to T_3G\to T_3B\to Y\otimes\mathbf Z_3\to0,\qquad
+ 0\to T_3T\to T_3G\to T_3C\to0.
+\]
+Indeed a \(3^n\)-torsion point of the quotient lifts to a point
+whose \(3^n\)-multiple is a period, giving the map to \(Y/3^nY\).
+Multiplication by \(3^n\) on the semiabelian group and on the
+torus is surjective on geometric points. This proves the two
+sequences at finite level and the transition maps on their kernels
+are surjective.
+
+For toric rank two the dual sequence gives
+\[
+       0\longrightarrow U=\mathbf Q_3^2
+       \longrightarrow V\longrightarrow\mathbf Q_3(-1)^2
+       \longrightarrow0 .
+\]
+The pairing on \(U\) is zero: a nonzero restriction would identify
+the trivial \(\bigwedge^2 U\) with the ramified character
+\(\mathbf Q_3(-1)\). Choose any line \(D\subset U\). The flag
+\(D\subset U\subset D^\perp\) then has characters
+\(1,1,\varepsilon_3^{-1},\varepsilon_3^{-1}\).
+
+For toric rank one, \(D=\operatorname{Hom}(Y,\mathbf Q_3)\) is a
+trivial line in \(V\). The annihilator in \(V\) of \(T_3T\) has
+quotient by \(D\) equal to \(H^1(C_{\overline K},\mathbf Q_3)\).
+The connected--\'etale sequence of the ordinary elliptic
+\(3\)-divisible group provides an unramified line of character
+\(\eta\) in this dual Tate module: its \'etale quotient has height
+one and extends \'etale over \(\mathcal O_K\). Let \(P\) be the
+inverse image of that line in the annihilator. Its determinant is
+\(\eta\), so its alternating pairing with values in the ramified
+\(\mathbf Q_3(-1)\) vanishes. Hence \(P\) is Lagrangian and
+\(D\subset P\subset D^\perp\) gives the four characters
+\(1,\eta,\varepsilon_3^{-1}/\eta,\varepsilon_3^{-1}\).
+This proof puts no condition on the extension classes of the
+uniformization. For good ordinary reduction the dual of the
+height-two \'etale quotient gives an unramified plane \(P\) in
+\(V\). Its determinant is unramified, proving the same isotropy.
+An eigenline of its arithmetic Frobenius gives \(D\) after
+finite coefficient extension. The unramified quotient of the
+local Galois group is procyclic, so the full plane flag is stable.
+
+Intersect each subspace with the given lattice after coefficient
+extension. These intersections are saturated, hence are direct
+summands as modules over the coefficient DVR, and rational
+orthogonality gives the same orthogonal submodules integrally.
+They define points of the projective stable-flag incidence scheme
+in Theorem~\ref{thm:native-ordinary-integral} and hence points of
+its scheme image with the recorded diagonal characters. Both
+inertial characters on the first two lines are trivial. The
+residual representation at three is trivial by preparation.
+At the old places away from three the residual action is trivial.
+Every inertia matrix has eigenvalues in \(1+3\mathcal O_{\overline
+{\mathbf Q}_3}\); they are roots of unity by quasi-unipotence,
+hence equal to one by the three-adic logarithm. At every remaining
+place away from three \(V\) is unramified by good reduction.
+Thus the actual global representation with the selected
+character coordinates gives a point of the original global ring
+on the trivial-old-character side. The strict augmentation in
+Theorem~\ref{thm:asm-prepared-patch} gives the assertion for
+the original module. For the classical assertion the first two
+reduction types have positive toric rank and the third has a unit
+root. These are the hypotheses of Corollary~\ref{cr3:unit}.
+That result uses Theorem~\ref{cr3:extension} and the
+parabolic comparison to pass to the classical source.
+\end{proof}
+
+\begin{corollary}\label{tae:old-type}
+Suppose that the local choices in the geometric donor construction
+preserve the potential toric rank and the Newton polygon of the
+good quotient of \(A/\mathbf Q\) at three. This is the last local
+assertion of Theorem~\ref{thm:rm-even-geometric-donor}. In the
+odd case one can shrink the original neighbourhood in
+Theorem~\ref{thm:odd-geometric-donor} by the same comparison.
+If the common toric rank is
+two, or is one with ordinary elliptic quotient, then the original
+ordinary conclusion of Proposition~\ref{tae:ordinary} holds. If
+the common rank is zero, Corollary~\ref{cor:asm-potentially-good-three}
+gives at the original level the Jacquet eigenvector of
+Theorem~\ref{thm:asm-original-jacquet} for each independently
+chosen stable self-dual flag of crystalline return Frobenius.
+If \(A\) has geometric real multiplication by a quadratic field,
+the ranks zero and two exhaust its possibilities. In every
+positive-rank case, including rank one with a supersingular
+elliptic quotient, Corollary~\ref{cr3:unit} supplies the
+weight-two source of \(B/L\) provided the other places satisfy
+that corollary as well. At a good place at least one unit return
+root suffices for its local hypothesis.
+\end{corollary}
+
+\begin{proof}
+For the odd case choose a fixed local extension giving the original
+quotient split semistable reduction and splitting its torsion at an
+auxiliary prime \(\ell\ge5\). A sufficiently deep paired
+\(\ell\)-power comparison on that extension makes the donor
+semistable there and fixes the Frobenius polynomial: there are
+finitely many possible integral polynomials at the fixed residue
+cardinality. The factors of Weil weights zero, one and two
+separate the rank and the good quotient's polynomial, exactly
+as in the last paragraph of the proof of
+Theorem~\ref{thm:rm-even-geometric-donor}. The original
+odd-degree isogeny preserves the rational data. The local
+assertions now follow after the respective preparations.
+For the last assertion pass locally to a finite extension defining
+the real multiplication and giving semistable reduction. Every
+endomorphism extends to the N\'eron model and preserves the
+maximal torus of the connected special fibre. Its rational
+character group is therefore a module over the real quadratic
+field (contravariance has no effect for a commutative field).
+For a nonzero torus the identity acts as the identity and its
+dimension over \(\mathbf Q\) is divisible by two. Passage to a
+further finite extension preserves the split semistable toric
+rank. The auxiliary surface needs no real multiplication for this
+argument.
+\end{proof}
+
+\begin{proposition}\label{tae:finite-template}
+Fix the inputs and the precision \(N\ge2\) of
+Theorem~\ref{thm:asmp-simultaneous-geometric-pair}, including
+\(a=0\) or \(1\). Allow its prescribed local completion at three
+to be enlarged before constructing its fields. Keep the original
+neighbourhoods away from three, the real data, and at three the
+required paired comparison to \(A\) modulo \(2^{N+a}\) with
+its markings. Take the three-adic neighbourhood instead around
+the good ordinary template constructed below. Then all
+conclusions of the finite interpolation theorem hold, with the
+same prescribed precision, and its \(B\) has good ordinary
+reduction at every place over three with four return roots
+remaining distinct after every finite extension. For this \(B\),
+on a field prepared as in Theorem~\ref{thm:asm-prepared-source},
+both Proposition~\ref{tae:ordinary} and
+Corollary~\ref{cor:asm-potentially-good-three} apply. Over both
+the geometric donor field and the finite interpolation field the
+surface \(B\) has the classical source of Corollary~\ref{cr3:unit}
+with simultaneous hyperspecial vectors above three. If \(A\)
+has potentially good reduction at three, the two local
+two-adic representations can also be required to belong to the
+single ten-dimensional unramified polydisc of
+Lemma~\ref{nd3:unramified}, as in Theorem~\ref{nd3:pair}.
+\end{proposition}
+
+\begin{proof}
+Let \(J'_3/\mathbf Q_3\) be the principally polarized Jacobian in
+Corollary~\ref{cor:native-simple-three-seed}. Use \(J'_3\) when
+\(a=0\). When \(a=1\), split \(J'_3[2]\) locally and choose an
+order-two subgroup. It is isotropic in the kernel of twice the
+principal polarization. The quotient has a polarization whose
+pullback is twice the principal polarization. Its degree is
+\(16/2^2=4\), giving type \((1,2)\). The kernel is finite
+\'etale of order two over the local valuation ring after the
+indicated extension. The quotient is an abelian scheme isogenous
+to the original one, and their rational Frobenius polynomials
+coincide. In both cases the initial polynomial, before raising
+roots to the residue degree, is
+\[
+             (X^2+X+3)(X^2-2X+3).
+\]
+Ordinarity and permanent distinctness follow from
+Corollary~\ref{cor:native-simple-three-seed}.
+
+Fix the finite local fields giving the original odd isotropic
+quotient of the polarization and all earlier prescriptions.
+Enlarge \(H_3\) by taking the normal closure of their compositum
+with the fields of the full \(2^{N+a}\)-torsion of that local
+quotient and of the selected template, including its field of
+definition. For the further polydisc assertion take the
+\(2^{N+8}\)-torsion fields of both endpoints, prescribe this
+deeper comparison to the template, and include a good-reduction
+field of \(A\). Include the template's \(\ell\)-torsion field for
+one auxiliary prime \(\ell\ge5\). These finite extensions of
+\(\mathbf Q_3\) are
+solvable. Both two-adic alternating lattices have the same
+elementary divisors \(1,2^a\) over \(\mathbf Z_2\).
+An isometry in elementary-divisor bases, with a common generator
+of the Tate twist, reduces to a Galois-equivariant isometry at
+this precision since both finite actions are trivial. Transport
+the original six labels for \(a=0\), or the two ordered triples
+for \(a=1\), through this isometry. For \(a=1\) it preserves the
+radical and its quotient. In the odd case the split labels give
+an actual marked branch configuration for the smooth local
+curve used above.
+
+The local conditions can all be imposed on an open neighbourhood.
+Over this fixed \(H_3\) also prescribe comparison to the template
+at a sufficiently deep \(\ell\)-power level. The mod-\(\ell\)
+comparison makes inertia unipotent and the donor semistable, by
+\cite[Expos\'e~IX, Proposition~3.5, Theorem~3.6 and
+Corollary~3.8]{SGA7I}. At the fixed residue cardinality use the
+finite list of semistable Frobenius polynomials in the proof of
+Corollary~\ref{tae:old-type}. The deeper comparison forces the
+polynomial of the template. Its roots all have Weil weight one,
+so the semistable donor has toric rank zero and hence good
+reduction over \(H_3\) itself. Its roots with multiplicities
+are precisely those of the template over \(H_3\).
+The finite paired isomorphism covers for these two torsion
+comparisons have a joint rational point at the template, so
+their image on local points contains a neighbourhood by
+\cite[Example~2.8 and Proposition~2.9(a)]{CesnaviciusRM15}.
+Take the intersection. In odd type one can equivalently use
+a neighbourhood of the hyperelliptic equation with the same
+smooth reduction. In even type the smooth local deformation
+chart meets the dense open used for the projective matrix
+description in Lemma~\ref{lem:rm-paramodular-matrices}: a
+proper closed locus has empty interior in this smooth chart.
+Forgetting the auxiliary level on the general locus supplies
+the required local open of actual marked objects, as in the
+proof of Theorem~\ref{thm:rm-even-geometric-donor}.
+
+In the proofs of Theorems~\ref{thm:odd-geometric-donor}
+and~\ref{thm:rm-even-geometric-donor} the local input to weak
+approximation at three is a nonempty marked open in the
+corresponding chart. The preceding construction supplies it
+for the same global twisting of the labels. The Hilbert
+specialization and its witnesses, the splitting of the descent
+obstruction, the local twists realizing the chosen actual
+objects, and the two-adic joint-image argument use this open
+exactly as for the original one. The extra field operations in
+those proofs preserve the prescribed finite completions.
+The full three-torsion image and the other local conclusions
+therefore still hold, with the asserted good reduction and
+Frobenius polynomial at three. The proof of
+Theorem~\ref{thm:asmp-simultaneous-geometric-pair} uses at
+each finite old place precisely the paired identification at
+\(2^{N+a}\). In the even case its order coordinates require the
+division by \(2^a\) in the upper-right block, leaving precision
+\(N\). Thus the same framed polynomial, endpoint conditions
+and prescribed joint readings exist over the field of that
+theorem. Apply the two entry results to this \(B\) with their stated
+field preparation. Since \(B\) retains full three-torsion over
+both construction fields, Corollary~\ref{cr3:unit} applies over
+each field separately. Corollary~\ref{dhs:spherical} gives the
+hyperspecial vectors. In the potentially good case the
+\(2^{N+8}\) comparison and good reduction verify all hypotheses
+of Lemma~\ref{nd3:unramified}; this is the polydisc used in
+Theorem~\ref{nd3:pair}. In the positive-rank case that theorem
+also allows the original local type to be retained and still
+gives a classical \(B\) on the two construction fields.
+\end{proof}
+
+\begin{corollary}\label{tae:joint-preparation}
+Let \(F_1\) be the finite interpolation field in
+Proposition~\ref{tae:finite-template} and write \(\mathcal P\) for
+the radical extension in Proposition~\ref{prop:asmp-paired-radical}.
+The subsequent three-adic preparation can be made over \(F_1\)
+while retaining the joint image of both complete two-adic endpoint
+representations, the polynomial at the specified precision, and
+the restriction to \(\mathcal P\). Consequently all the prescribed
+endpoint and polynomial readings still have witnesses in
+\(G_F\cap G_{\mathcal P}\) on the same field \(F\) on which the
+three-adic conclusions hold. Further prescribed finite readings and
+finite disjointness conditions compatible with \(F_1\) can also be
+retained.
+\end{corollary}
+
+\begin{proof}
+The polynomial representation has finite image, since its source
+is compact and its coefficient polynomial ring at the given
+precision is discrete in Proposition~\ref{prop:asmp-paired-path}.
+The field \(\mathcal P=\mathbf Q(\mu_{2^\infty},
+2^{1/2^j}:j\ge1)\) has Galois group embedded in
+\(\mathbf Z_2\rtimes\mathbf Z_2^\times\): fixing compatible roots
+of \(2\) records the Kummer coordinate, and the roots of unity
+record the cyclotomic coordinate. Both coordinates together act
+faithfully, by the definition of the field. This affine group is
+a closed subgroup of \(\operatorname{GL}_2(\mathbf Z_2)\).
+Thus the compact joint image \(J\) of \(G_{F_1}\) in the two
+endpoint groups, the radical group and the finite groups embeds
+as a closed subgroup of \(\operatorname{GL}_m(\mathbf Z_2)\) for
+some \(m\), using permutation matrices for the finite coordinates.
+
+For completeness let \(U=J\cap(1+4M_m(\mathbf Z_2))\).
+It is open, normal and pro-two. It is topologically finitely
+generated by the congruence-layer argument in the proof of
+Theorem~\ref{thm:rm-even-geometric-donor}: for \(k\ge2\) take
+the leading terms in \(M_m(\mathbf F_2)\) of
+\(J\cap(1+2^kM_m(\mathbf Z_2))\). Squaring includes the
+\(k\)-th space in the next one, since
+\((1+2^k X)^2\equiv1+2^{k+1}X\bmod 2^{k+2}\).
+The spaces stabilize. Lifts of a basis in a stable layer
+generate its full congruence group by repeated squaring and
+successive approximation; the earlier quotient is finite.
+The Frattini subgroup \(\Phi(U)\) is consequently open and
+characteristic in \(U\). A closed subgroup of \(J\) surjecting
+onto \(J/\Phi(U)\) meets \(U\) in a subgroup surjecting onto
+\(U/\Phi(U)\), hence contains \(U\) and equals \(J\).
+
+Include in the comparison field \(M\) the rational normal
+closure of the finite field over \(F_1\) defined by this
+quotient, the required conjugate three-torsion fields, and any
+further prescribed finite comparison field. Apply
+Theorem~\ref{thm:asm-prepared-source} with initial field \(F_1\)
+and with the local prescriptions in
+Proposition~\ref{tae:ordinary}. Since \(F\cap M=F_1\), the image
+of \(G_F\) surjects onto \(J/\Phi(U)\) and is closed by
+compactness. It equals \(J\). For each former witness \(h_i\)
+in the radical kernel, lift its full tuple to \(G_F\). Its
+radical coordinate is the identity and all its recorded values
+are unchanged. Local comparisons at old places remain true upon
+restriction to the new completions. This argument controls the
+joint image even when those completions increase in the
+three-adic preparation.
+\end{proof}
+
+The finite comparison in Proposition~\ref{tae:finite-template}
+depends on \(N\); its fields and its auxiliary surface may
+depend on \(N\) as well. If the original \(A\) has positive
+potential toric rank, its split semistable monodromy has that
+positive rank, whereas the good template has monodromy zero.
+This follows also from the perfect rational monodromy pairing on
+the toric lattices in \cite[Expos\'e~IX, Theorem~10.4]{SGA7I}.
+Consequently a later argument requiring the old rank, the
+actual monodromy operator, or membership on a specified
+characteristic-zero local deformation component must check
+that requirement separately. Theorem~\ref{nd3:pair} keeps the
+original neighbourhood in the positive-rank case when that
+information is needed. Its characteristic-zero conclusion for
+the auxiliary \(B\) uses Corollary~\ref{cr3:unit}; transferring
+that conclusion to the original \(A\) is a separate comparison.

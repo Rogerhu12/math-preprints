@@ -1,0 +1,97 @@
+\begin{corollary}[Fixed old tame characters on one integral Betti module]
+\label{cor:native-old-character-comparison}
+In Proposition~\ref{prop:native-regular-betti-sources} retain at a
+finite set $R$ of old places $w\nmid3$ the residue-torus quotient
+$H_w=D_w^2$ of the Iwahori, where $D_w$ is the three-primary
+quotient of the residue units. Use the two coordinates
+$a/b,ab/c$ on $\operatorname{diag}(a,b,c/b,c/a)$. Assume
+$\bar r|_{G_{F_w}}=1$ and $q_w\equiv1\pmod9$ at these places.
+Work with the unrestricted Taylor-level Betti module at a fixed
+residual Taylor chamber as in
+Corollary~\ref{cor:native-ordered-taylor-action}. Set
+$H_R=\prod_{w\in R}H_w$. After a finite coefficient extension let
+$\chi$ be any character of $H_R$, including the trivial one.
+On the actual $\chi$-specialization $M^\chi$ the good representation
+satisfies the old inertial characteristic-polynomial condition
+of \cite[\S7.4.5]{BCGP21}. For all $\chi$ the reductions
+$M^\chi/\varpi$ are naturally identified with the good operators,
+Taylor labels and all entries of the same global Galois action.
+If one $M^\chi$ is nonzero, all of them are nonzero.
+\end{corollary}
+
+The two scalar-trivial residue characters give independent
+coordinates on the three-primary old deck group. Constructing a
+single representation over the good Hecke algebra before
+specializing these coordinates identifies the reductions of the
+two character summands. Regular classical captures determine
+their inertial characters in the original ordered coordinates.
+
+\begin{proof}
+The two coordinates are scalar-trivial and their restriction
+to the derived residue torus has exponent determinant two.
+It is therefore onto the two three-primary factors. Take the
+joint old and Taylor covers with deck group
+$H_R\times\prod_{v\in Q}D_v^2$ before any old character
+specialization. Their independence follows from their separate
+local factors at disjoint primes. The proof of
+Proposition~\ref{prop:native-regular-betti-sources} for this
+finite three-group gives a finite free integral module over its
+group algebra with the derived compact group $K$ as the remaining
+completed factor. The Taylor chamber projector commutes with
+this action. Its direct summand $M$ is finite projective, thus
+free since $\mathcal O[[K\times H_R\times\prod D_v^2]]$ is local.
+One may use the transposes of the labeled cohomological diamond
+operators on the compact dual, so taking the character quotient
+tests that same character in finite-dimensional cohomology. In
+the convention with inverse deck actions on the dual one takes
+the inverse character on that dual.
+The formulas for free lifted cells identify the character
+specialization with the actual finite-level chain complex for its
+character local system. This is derived base change and commutes
+with reduction since the localized complex has just one free
+term. In particular the common free rank proves the asserted
+simultaneous nonvanishing, allowing rank zero.
+
+Construct the representation $r_{\mathrm{big}}$ over the good
+Hecke image on $M$ itself by
+Proposition~\ref{prop:native-regular-betti-sources} and
+Lemma~\ref{lem:captured-good-hecke-realization}, when $M\ne0$.
+This uses all its old characters together. The Hecke image on
+$M^\chi=M\otimes_{\mathcal O[H_R],\chi}\mathcal O$ is the image
+of the compact good algebra on $M$: its image is closed and the
+same good operators generate it topologically. Specialize
+$r_{\mathrm{big}}$ through that map in the same residual frame.
+The free module identifies $M^\chi/\varpi$ canonically with
+the trivial $H_R$-quotient of $M/\varpi$, since the characters
+of this three-group all reduce to one. Every entry of
+$r_{\mathrm{big}}(g)$ acts through this common quotient. Thus
+the two residual actions as operators agree before comparing
+annihilator ideals in the separate Hecke rings.
+
+To check the old local equations write
+$\chi_w=(h_1,h_2)$, so that the residue torus acts by
+$h_1(a/b)h_2(ab/c)$. Each deep characteristic-zero capture on
+$M^\chi$ is genuine and gives the same good representation after
+specialization. Its local factor has a vector of the indicated
+character fixed by the pro-unipotent Iwahori. Its Jacquet characters
+are Weyl conjugates of the character of a tame principal series
+by \cite[Propositions~2.4.3--2.4.4]{BCGP21}. In one such
+ordering the character on $(a,b,c)$ has unit restrictions
+$h_1h_2, h_1^{-1}h_2, h_2^{-1}$ on the three coordinates.
+Proposition~2.4.6(2) of the same reference then gives the multiset
+$h_1,h_2,h_2^{-1},h_1^{-1}$ of spin inertial characters.
+It is Weyl invariant, and the common norm normalization is
+trivial on inertia. This calculates the restriction to inertia
+of the character in \cite[\S2.4.27 and Proposition~2.4.28]{BCGP21}.
+For an element of inertia the finite Weil part commutes with
+monodromy, and multiplication by the resulting unipotent
+exponential preserves the characteristic polynomial on each
+eigenspace. Hence this calculation is valid for the original
+three-adic Galois representation even when monodromy is nonzero.
+For each inertial element its four coefficient equations hold
+on all the separating captures and hence in the integral Hecke
+image on $M^\chi$. They are precisely the defining equations of
+the stated old local deformation condition. When $\chi$ is
+trivial these equations allow multiple monodromy components;
+the argument proves the assertion for their union.
+\end{proof}

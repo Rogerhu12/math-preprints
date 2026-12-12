@@ -1,0 +1,78 @@
+\subsection{The reducible ordinary summand at three}
+
+\begin{proposition}\label{prop:rm-three-ordinary-reducible}
+Let $K$ be real quadratic and unramified at $3$. Suppose that the
+cohomological summand $r$ at $\lambda\mid3$ is ordinary of weight
+zero at every place above $3$ and that its residual
+semisimplification is reducible over $\overline{\mathbf F}_3$.
+A single cuspidal Hilbert eigenform of parallel weight two over $K$
+realizes the summand at every coefficient prime.
+\end{proposition}
+
+Reducing the determinant relates the two residual characters.
+Twisting the lift puts its ordinary data in the required form,
+and the good traces allow the twist to be removed simultaneously
+throughout the compatible system.
+
+\begin{proof}
+Put $\omega=\bar\epsilon_3$ and write
+$\bar r^{\mathrm{ss}}=\alpha\oplus\beta$.
+Proposition~\ref{prop:rm-blocks} gives absolute irreducibility
+in characteristic zero and determinant $\epsilon_3^{-1}$.
+There is ramification at only finitely many places.
+If $\alpha/\beta$ is nontrivial on $G_{K(\zeta_3)}$, apply
+\cite[Theorem~1.2.1]{DT26} to $r$ with weight zero.
+
+Otherwise $\alpha/\beta$ factors through the order-two group
+$\operatorname{Gal}(K(\zeta_3)/K)$. At a complex conjugation $c$
+the two character values are $1$ and $-1$ since their product
+is $-1$. The ratio is therefore $\omega$.
+Since $\alpha\beta=\omega^{-1}=\omega$, it follows that
+$\beta^2=1$. Let $\widetilde\beta$ be its Teichm\"uller lift,
+of order dividing two. The twist $r'=r\otimes\widetilde\beta$
+has residual trace $1+\omega$ and determinant $\epsilon_3^{-1}$.
+
+Apply the ordinary theorem of Pan, \cite[\S5.1, Theorem~5.1.2(2)
+in the cited arXiv version]{PanRM22}. The field $K$ is abelian
+and totally real. Its completions above $3$ are unramified, so
+$\omega$ is nontrivial on their inertia groups. This residual
+determinant extends to $G_{\mathbf Q}$ and the characteristic-zero
+determinant is totally odd and de Rham. Take the finite ramification
+set to contain the places above $3$ and every ramified place of
+$r'$. The trace of an invariant integral lattice in $r'$ defines
+a characteristic-zero point of the ordinary pseudodeformation
+ring in that theorem. Indeed the triangular filtration at each
+$v\mid3$ makes its local trace a sum of characters. Its stable
+line has Hodge--Tate number $0$ and the quotient has number $1$
+at every embedding. Both are de Rham as subquotients of $r'$.
+Pan allows the stable line to lift a different residual constituent
+at different places. The point is globally irreducible, so the
+theorem realizes $r'$ by a twist of a cuspidal Hilbert eigenform.
+The twisting Galois character is de Rham, since it occurs as a
+one-dimensional subrepresentation of the tensor product of the
+two de Rham representations with one dual. Hence it is a locally algebraic
+Galois character, and global class field theory identifies it
+with the $3$-adic avatar of an algebraic Hecke character.
+Twisting back realizes $r$ automorphically over $K$.
+Its weights $\{0,1\}$ fix the parallel weight two normalization.
+Proposition~\ref{prop:rm-frobenius} and the Frobenius comparison
+of Proposition~\ref{prop:rm-small-residue} give the assertion at
+every other prime.
+\end{proof}
+
+\begin{corollary}\label{cor:rm-three-semistable-reducible}
+Suppose $K$ is real quadratic, $A$ has semistable reduction at
+$3$, and the residual summand at a prime above $3$ is reducible.
+A single parallel-weight-two eigenform over $K$ realizes the
+summand if the reduction is toric, if the residual summand admits an
+$\mathbf F_3$-model, or if $3$ splits in $K$.
+\end{corollary}
+
+\begin{proof}
+Semistability makes $3$ unramified in $K$ as in the proof of
+Corollary~\ref{cor:rm-real-toric}. In the toric case
+Lemma~\ref{lem:rm-toric-inertia} proves ordinarity at every
+place above $3$. In the good case the two remaining conditions
+each give ordinarity by Lemma~\ref{lem:rm-reducible-good-ordinary}.
+Apply Proposition~\ref{prop:rm-three-ordinary-reducible}.
+\end{proof}

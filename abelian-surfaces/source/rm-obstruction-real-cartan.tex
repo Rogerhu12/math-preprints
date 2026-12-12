@@ -1,0 +1,69 @@
+\begin{corollary}\label{cor:rm-obstruction-real-cartan}
+Suppose $K$ is real in
+Proposition~\ref{prop:rm-obstruction-class-group}. For
+$p\equiv3\pmod4$, its conclusion holds under the weaker
+condition $\gcd(h(\mathbf Q(\sqrt{-p})),p+1)=1$.
+\end{corollary}
+
+In the exceptional reducible restriction the character ratio and
+the cyclotomic character have to be compared on their common
+domain. Their joint image supplies the group condition for the
+lifting theorem over the real field.
+
+\begin{proof}
+Consider the case where the restriction to
+$H=G_{K(\zeta_p)}$ is reducible. The proof of
+Proposition~\ref{prop:rm-obstruction-class-group} gives a
+dihedral projective field $P/\mathbf Q$, its rotation field
+$M=\mathbf Q(\sqrt{-p})$, and a cyclic extension $P/M$ of
+degree $n>1$ unramified at all finite places. Thus
+$n\mid h(M)$ and $n\mid p^2-1$. Hence $n$ is odd, and
+$n\mid(p-1)/2$ under the new hypothesis.
+
+Put $C=\mathbf Q(\zeta_p)$. The intersection $P\cap C$
+equals $M$, since $C/M$ is totally ramified at $p$ and
+$P/M$ is unramified there. The compositum $PC$ is unramified
+outside $p$; its only quadratic subfield is therefore $M$ by
+the quadratic discriminant formula. As $K$ is real,
+$K\cap PC=\mathbf Q$. The restriction to $G_K$ of the
+projective image is consequently the same dihedral group. The
+two rotation eigenspaces are distinct and a reflection
+interchanges them, so the cohomological residue $\bar r$
+is absolutely irreducible over $G_K$. Indeed it is the dual
+of $S|_{G_K}$, which has the same projective kernel. The
+cyclotomic restriction is a sum of two distinct characters:
+the image of $H$ in $\operatorname{Gal}(P/M)$ still has order
+$n$, since $P\cap KC=M$ by the same disjointness statements.
+
+On $G_{KM}$ let $\gamma$ be the ratio of the two diagonal
+characters of $\bar r$, with coefficients enlarged to contain
+their values, and put $\omega=\bar\epsilon_p$. The field
+$KM$ is the unique quadratic subextension of $KC/K$.
+The map $(\gamma,\omega)$ on $G_{KM}$ has image
+$\mu_n\times(\mathbf F_p^\times)^2$: its factors cut out
+$KP/KM$ and $KC/KM$, and these extensions are linearly
+disjoint by $P\cap C=M$ and $K\cap PC=\mathbf Q$. Choose
+$z\ne1$ in $\mu_n\subset (\mathbf F_p^\times)^2$ and
+$g\in G_{KM}$ with $(\gamma(g),\omega(g))=(z,z)$. The
+element $g$ fixes $KM(\gamma\omega^{-1})$ but does not fix
+$KC$. Thus $KC$ is not contained in the intersection of the
+two fields $KM(\gamma\omega^{\pm1})$. Equivalently,
+Chebotarev gives an unramified prime of $K$ split in $KM$
+whose unordered pair of eigenvalue ratios contains its
+residue cardinality modulo $p$, different from one. With
+geometric Frobenius this cardinality is $\omega(g)^{-1}$,
+so one takes the inverse ordering of the two eigenvalues.
+
+The cohomological $r$ is continuous, unramified outside
+finitely many places, and de Rham of weights $\{0,1\}$ at
+each embedding. Its determinant is $\epsilon_p^{-1}$, hence
+it is totally odd. These facts, absolute residual
+irreducibility, the distinct cyclotomic characters, and the
+field noncontainment just proved are precisely the hypotheses
+of \cite[Theorem~1.1, pp.~1285--1286]{KalyanswamyRM18}.
+That theorem gives a cuspidal weight-two source over $K$.
+Its convention gives $\epsilon_p$ Hodge--Tate number $-1$
+\cite[\S2]{KalyanswamyRM18}, as in the present cohomological
+normalization. Proposition~\ref{prop:rm-frobenius} gives the
+full compatible system.
+\end{proof}
