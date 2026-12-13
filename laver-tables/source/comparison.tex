@@ -1,0 +1,73 @@
+\section{三种比较及其界限}\label{sec:comparison}
+
+\begin{theorem}\label{comparison:all}
+令 $\THuge$ 为定义 \ref{huge:def} 的逐阶巨大基数方案，令 $S,T$ 各取下列任一理论，
+\[
+ \Wzero,\qquad W^{\rm cof},\qquad\TE,\qquad
+ \Wplus,\qquad W^{+,\rm cof},\qquad\TE^+,\qquad\THuge .
+\]
+则有以下三种比较。
+\begin{enumerate}
+\item 全部算术后果的比较为
+\begin{equation}\label{comparison:pr}
+ \PA\vdash\forall a\in\mathrm{ArSent}\
+ \bigl(\prov_S(\widehat a)\longleftrightarrow\prov_T(\widehat a)\bigr).
+\end{equation}
+\item 普通等一致性为 $\PA\vdash\Con(S)\longleftrightarrow\Con(T)$。
+\item 统一反射的比较为
+\begin{equation}\label{comparison:rfn}
+ \PA\vdash
+ \LT\ \longleftrightarrow\ \RFN^{\rm arith}_{\Sigma^0_1}(S)
+ \ \longleftrightarrow\ \RFN^{\rm arith}_{\Pi^0_2}(S).
+\end{equation}
+其中任一反射亦可换为在 $S$ 上加入背景真算术 $\Pi^0_1$ 句的一致性。
+\end{enumerate}
+各项均无须另设一致性或可靠性假设。
+\end{theorem}
+
+\begin{proof}
+先在 $\PA$ 内比较可证谓词。定理 \ref{thm:transfer} 和命题 \ref{choice:plus} 在选择公理的两侧各自比较 Wholeness、共尾版和纯秩层方案。推论 \ref{lift:proof} 跨过选择公理，命题 \ref{prop:huge} 将 $\TE^+$ 换成 $\THuge$。各步都保留相同的算术译句，故由传递性得到 \eqref{comparison:pr}。
+
+在 \eqref{comparison:pr} 中取 $0=1$，将矛盾证明与这个译句的证明相互转换便得第二项。第三项重新使用第一项。对任意给定的 $\Sigma^0_1$ 公式码和数参数表，将闭数码实例代入 \eqref{comparison:pr}。存在证明这一前件可直接替换，而结论的部分真值谓词不变。由 \eqref{main} 得到 $\Sigma^0_1$ 的结论。$\Pi^0_2$ 的结论同样成立。背景真句版用命题 \ref{lower:variants}，或直接合并一份证明所用的有限条真全称句，以它们的合取的否定作待反射的存在句。
+\end{proof}
+
+这给出 Jeon \cite{jeon} 问题 7.3 中关于 $\Wzero$ 与 $\Wplus$ 等一致性的肯定答案。结论限于该问题的这一部分。我们没有在一个给定的 $\Wzero$ 模型上把整个 $j$ 提升到满足选择的扩张。每份证明只要求一个有限长度，因此取不同的秩段及强迫即已足够。任意纯集合论句在强迫下未必保持真值。特别地，\eqref{comparison:pr} 对算术闭句的限制有实际作用。
+
+\subsection{逐阶方案和一条全称公理}
+若改用
+\[
+ T_{\rm H}^{\forall}=\ZFC+\forall n\in\omega\ (n\ge1\to H(n)),
+\]
+则由 \eqref{huge:bounds} 的第二行，$T_{\rm H}^{\forall}$ 证明所有内部阶的 $E(m)$ 同时成立。于是由 \eqref{upper:uniform}，它证明 $\LT$。反过来，$\ZFC$ 上内部全称的 $E$ 由 \eqref{huge:bounds} 第一行推出内部全称的 $H$。因此这两个有选择的单句版本在纯语言中互证。
+
+设 $A=\PA+\LT$。按第 \ref{sec:strength} 节，$\PA$ 证明
+$\Con(T_{\rm H}^{\forall})\to\Con(A)$。若 $A$ 一致，则 $A$ 不能证明 $\Con(T_{\rm H}^{\forall})$，更不能证明它的统一算术存在反射。同一元假设下，因普通一致性在定理 \ref{comparison:all} 的各理论间等价，由 \eqref{strength:2} 所给的严格性，$\PA+\Con(\THuge)$ 不能证明 $\LT$。可见在 $\PA$ 上刻画原题时，逐阶方案和反射层次两者都要保留。
+
+\subsection{能否在各阶固定同一个基数}
+将定义 \ref{huge:def} 中的起点写出，以 $H(n,\kappa)$ 表示该定义中 $\kappa_0=\kappa$ 的存在断言。类似地记 $E(m,\kappa)$。比较下列两个理论，
+\[
+ U_1=T_{\rm H}^{\forall},\qquad
+ U_2=\ZFC+\exists\kappa\,\forall n\in\omega\ (n\ge1\to H(n,\kappa)).
+\]
+$U_2$ 仍允许各阶使用不同的超滤子。直接限制得到的两条蕴涵 \eqref{huge:bounds} 都保留首动点，故在各理论的附加公理中可以把 $H$ 换为 $E$ 并让阶数从零开始。这里使用多取两阶的直接论证，避免沿超幂反射时改变起点。
+
+\begin{prop}\label{comparison:three}
+对 $(T,T')=(\THuge,U_1)$ 或 $(U_1,U_2)$，$T'$ 证明
+\begin{equation}\label{comparison:truth}
+ \forall a\in\omega\ \bigl(\mathrm{ArSent}(a)\land
+ \prov_T(\widehat a)\to \operatorname{Sat}(\mathcal N,a)\bigr),
+\end{equation}
+其中 $\mathcal N$ 为通常的自然数集合结构。这是一条集合论句。若 $T'$ 一致，则 $\PA$ 不能证明 $\Con(T)\to\Con(T')$，也不能证明从 $T$ 的统一算术存在反射到 $T'$ 的同种反射。两项反向蕴涵均在 $\PA$ 可证。
+\end{prop}
+
+\begin{proof}
+在 $U_1$ 中，给定 $\THuge$ 的一份内部证明，按命题 \ref{prop:huge} 先换成 $\TE^+$ 的证明。令 $b$ 为所用最大阶数，无附加公理时取零。由全称公理有 $H(b+1)$。命题 \ref{huge:one} 在单一强不可达层中给出 $\ZFC+E(b)$，故在该层中所有用到的公理均成立。按内部证明逐行作集合满足检验。这个秩层与背景有相同的 $\omega$ 和算术满足计算，故得 \eqref{comparison:truth}。这里对每份证明可以使用不同的层。
+
+在 $U_2$ 中取同一个 $\kappa$。对每个 $b\in\omega$ 取 $E(b+3,\kappa)$，写 $\kappa_i=e^i(\kappa)$。所有这些点至 $\kappa_{b+3}$ 都强不可达，见命题 \ref{huge:one} 后半的证明。由引理 \ref{upper:layers} 有
+\[
+ V_\kappa\prec V_{\kappa_1}\prec\cdots\prec V_{\kappa_{b+3}} .
+\]
+末层含有 $e\upharpoonright V_{\kappa_{b+1}}:V_{\kappa_{b+1}}\to V_{\kappa_{b+2}}$ 及其初等性的满足计算，因此认为 $E(b)$。只用 $b$ 作参数，将这个存在断言沿包含初等性拉回 $V_\kappa$。不要求把 $\kappa$ 自身当作 $V_\kappa$ 的参数。无论 $b$ 如何变化，第一层总是同一个 $V_\kappa$，故它满足 $\ZFC+\forall b\in\omega\,E(b)$，也就满足 $U_1$。再用这个模型得 \eqref{comparison:truth}。
+
+每个 $T'$ 都统一验证 $T$ 的公理，因而 $\PA$ 可把 $T$ 的证明改写成 $T'$ 的证明。反过来，\eqref{comparison:truth} 使 $T'$ 证明 $\Con(T)$ 和 $T$ 的统一算术存在反射，后者用有界部分真值与集合满足的一致性。若 $\PA$ 证明所列任一正向蕴涵，解释到 $T'$ 后就使 $T'$ 证明自身一致性，与第二不完全性定理矛盾。
+\end{proof}

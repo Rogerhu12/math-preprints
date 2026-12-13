@@ -1,0 +1,132 @@
+\section{纯成员初段与有界的精确编码}\label{sec:cuts}
+在标签上引入纯成员关系
+\begin{equation}\label{member}
+ E(x,X)\iff P(X,x)\ \lor\
+ \exists l,m\,[\Num(x,l)\land\Num(X,m)\land l<m].
+\end{equation}
+底副本恰以所有编号较小的副本为成员。正格容器的成员仍由 $P$ 给出。置
+\[
+ c_i=h^i\cc,\qquad B_i=\{x:\Cell(x)<c_i\},\qquad
+ D=\{x:\exists i\ (x\in B_i)\}.
+\]
+从本节起 $B_i$ 表示标签初段，有限列的记号不再使用。$h^i$ 用 $i$ 步迭代表定义。$c_i<c_{i+1}$，各 $B_i$ 含底标签，且对 $E$ 传递，即一个点在其中，它的每个 $E$ 成员也在其中。记 $x^\circ=\{y:E(y,x)\}$，称为 $x$ 的成员行。在格 $\cc$ 理解恒真公式，得 $U\in B_1$，使 $U^\circ=B_0$。于是 $U_i=h^iU$ 满足 $U_i^\circ=B_i$。
+
+\begin{lemma}\label{chain}
+在只有等号和 $E$ 的语言中，$B_i\prec B_{i+1}\prec D$，$h$ 限制为 $D$ 的初等自嵌入。各层和并的满足关系都有固定的算术定义。
+\end{lemma}
+\begin{proof}
+给 $\varphi$ 及格 $u$，记 $\varphi^{<u}$ 为把量词限制到低于 $u$ 的标签并按 \eqref{member} 翻译 $E$ 的公式。用 $\Sat_{\HH}$ 读它就是相应初段的真值。$B_0$ 中参数被 $h$ 固定，所以在这些参数上 $\varphi^{<c_0}$ 和 $\varphi^{<c_1}$ 同真。为处理不在 $h^i$ 的像中的参数，构造整个公式
+\[
+ \theta_\varphi(u,v)=
+ \forall\vec x\Bigl(
+ \bigwedge_{j<r}\Cell(x_j)<u\ \longrightarrow\
+  \bigl(\varphi^{<u}(\vec x)\leftrightarrow\varphi^{<v}(\vec x)\bigr)\Bigr).
+\]
+其中 $r$ 为参数个数。由全称闭包的语法事实，$\HH\models\theta_\varphi(c_0,c_1)$。沿 $h^i$ 搬运整式得 $\theta_\varphi(c_i,c_{i+1})$，从而有相邻初等性。
+
+任给 $D$ 上的赋值，取含其全部参数的最小 $B_i$，以该层的真值定义 $\Sat_D$。存在共同层由有限取最大值得到。层间初等性保证改用更高层不变。存在式若在某层有见证，则在并中有见证。反过来把并中的见证和参数一起放到较高层，再用初等性拉回存在式。其余 Tarski 方程直接成立。故各 $B_i\prec D$。相对化还给出 $h:B_i\to B_{i+1}$ 初等，故在并上也初等。
+\end{proof}
+
+\begin{prop}\label{sep}
+若一个子类包含在某个 $B_i$ 中，且由 $D$ 中带参的纯成员公式定义，则它有精确行码，即恰是某个 $y\in D$ 的 $y^\circ$。
+\end{prop}
+\begin{proof}
+取 $j\ge i$ 使参数都在 $B_j$。把定义式的量词限制到低于 $c_j$ 的标签，成员用 \eqref{member} 展开。由引理 \ref{chain}，相对化后在 $B_i$ 的判定仍与 $D$ 相同。在正格 $c_i$ 对这个公式作理解 \eqref{comprehension}，容许高参数。所得标签在 $B_{i+1}$ 中，且因为它在正格，其成员全部按一元读数给出。这也处理了以底标签为参数的情形。没有使用全域 $D$ 的辅助可定义性。
+\end{proof}
+
+\section{内部良基性与双模拟商}\label{sec:quotient}
+称包含在某个 $B_i$ 中为有界，二元关系有界指两坐标均在同一 $B_i$ 中。以下构造只使用纯成员公式，不假定 $D$ 外延，也不对真实的 $E$ 关系做良基递归。
+
+\subsection{二元关系与坏见证}
+由命题 \ref{sep} 可给空行、单点行和二点行取精确码。用纯公式 $\operatorname{Pair}(a,b,p)$ 表示存在 $u,v$ 使
+\[
+ u^\circ=\{a\},\qquad v^\circ=\{a,b\},\qquad p^\circ=\{u,v\}.
+\]
+码本身可能不唯一，但由 $p$ 可唯一解出 $a,b$。它各成员行的交为 $\{a\}$，并为 $\{a,b\}$，若并也是单点则 $b=a$。对 $a,b\in B_i$，由初等性在 $B_i$ 内就有这样的码。对任意有界可定义二元关系，分离 $B_i$ 中所有表示该关系中一对的码，所得 $q$ 用
+\[
+ R_q(a,b)\ \Longleftrightarrow\ \exists p\,(E(p,q)\land\operatorname{Pair}(a,b,p))
+\]
+解出原关系。反向，取含 $q$ 的某个传递 $B_i$ 可知解出的关系有界。
+
+定义内部条件
+\begin{equation}\label{well}
+ W(x)\ \Longleftrightarrow\
+ \neg\exists s\,\bigl(x\in s^\circ\land
+             \forall v\in s^\circ\ \exists u\in s^\circ\ E(u,v)\bigr).
+\end{equation}
+右侧排除的 $s$ 称坏见证。若某个成员有坏见证，将 $x$ 添入该有界行重新编码，即得 $x$ 的坏见证。若 $x$ 有坏见证，其中某个成员也以同一码为坏见证。故 $W(x)$ 当且仅当 $x^\circ$ 的所有点均满足 $W$。每个非空可定义的 $W$ 子类都有 $E$ 极小点。否则，截到包含其中一点的传递 $B_i$ 后，每点仍有属于这个截段的同类成员。由命题 \ref{sep} 编码便得到坏见证。
+
+\subsection{双模拟及解释}
+称 $R_q$ 为双模拟，若对每个 $R_q(x,y)$，每个 $u\in x^\circ$ 均有 $v\in y^\circ$ 使 $R_q(u,v)$，反向每个 $v$ 也有这样的 $u$。令 $x\sim y$ 表示某个编码的双模拟含 $(x,y)$。这是固定的纯公式。传递初段上的对角线、逆关系和两个关系的复合都可编码。对复合中的中间点先在第一个关系中匹配成员，再在第二个关系中匹配，反向同理。因此 $\sim$ 是等价关系。还有
+\begin{equation}\label{bisim}
+ x\sim y\quad\Longleftrightarrow\quad
+ \{[u]:u\in x^\circ\}=\{[v]:v\in y^\circ\}.
+\end{equation}
+正向由定义。若右侧成立，取包含 $x,y$ 的 $B_i$，把 $\sim$ 限于 $B_i^2$ 再添上 $(x,y)$。旧对因初段传递仍可匹配，新对由假设可匹配。此有界可定义关系有精确码，故反向也成立。
+
+取 $N=W/{\sim}$，以 $[u]\in^N[x]$ 表示 $\exists v\in x^\circ\ (v\sim u)$。式 \eqref{bisim} 使它良定义且外延。量词限于 $W$，等号译为 $\sim$，成员译为刚给出的公式，记译式为 $\varphi^I$。用 $\Sat_D$ 读译式即得 $\Sat_N$。按公式归纳，真值与所选 $W$ 代表无关。外层可取自然数最小代表编号，在 $D$ 中编码时须保留所有合适代表，最小编号未必属于所选的初段。
+
+\section{集合论公理与临界点}\label{sec:power}
+\subsection{先验证除幂集以外的公理}
+\begin{prop}\label{zfminus}
+$N$ 满足除幂集外的 $\ZF$ 公理，包括对所有外层公式码的分离和替代。
+\end{prop}
+\begin{proof}
+空行满足 $W$，二点行的两个点若满足 $W$，其码也满足 $W$。它们的类给出空集和配对。对 $x\in W$，所有二步成员构成有界可定义类，因任一包含 $x$ 的 $B_i$ 传递。其精确码满足 $W$，在商中给并集。用 $\varphi^I$ 限制 $x^\circ$ 便得分离，翻译的同余性保证所得各类恰好是所需子集。
+
+对基础公理，若 $[x]$ 非空，在可定义非空类
+\[
+ \{v:W(v)\land\exists u\in x^\circ\ (v\sim u)\}
+\]
+中取 $E$ 极小点 $a$。若 $[a]$ 与 $[x]$ 有公共成员，则 $a$ 有一个成员仍在上类中，矛盾。
+
+对函数式替代，设 $N$ 判定 $\psi$ 在 $[x]$ 上逐点有唯一的值。取 $B_i$ 容纳 $x$ 及所有参数代表。对每个 $u\in x^\circ$，在 $D$ 中成立
+$\exists v\,(W(v)\land\psi^I(u,v,\vec p))$。因 $u\in B_i\prec D$，可取一个 $v\in B_i$，且回到 $D$ 仍满足同一矩阵。于是只须在 $U_i$ 上分离
+\[
+ \{v\in B_i: W(v)\land\exists u\in x^\circ\ \psi^I(u,v,\vec p)\}.
+\]
+每个输入都有值代表在此，且同一输入的所有值代表在商中相等。这个行码的类就是所需的像。共同界来自输入和参数所在的初段，不必先收集一族输出。
+
+最后，由空集、配对及并集，对每个 $W$ 点都有代表其后继的 $W$ 点。存在空集代表及存在后继代表都是纯公式的翻译，故对 $B_0$ 中的参数可在 $B_0$ 中取见证。取 $W\cap B_0$ 的精确码，其类含空集且对后继封闭，给出无穷公理。
+\end{proof}
+
+\subsection{将子集的迹反射到同一初段}
+\begin{prop}\label{powerset}
+$N$ 满足幂集公理。
+\end{prop}
+\begin{proof}
+先设 $x\in W\cap B_0$。给定 $[z]\subseteq[x]$，取 $z\in W$，在 $x^\circ$ 上定义迹
+\[
+ A_z=\{u\in x^\circ:\exists v\in z^\circ\ (u\sim v)\}.
+\]
+命题 \ref{sep} 给一个精确码 $b$，选 $m$ 使 $b\in B_m$。由于 $x$ 及 $x^\circ$ 的每个点都在 $B_0$，它们被 $h^m$ 逐点固定。对每个 $u\in x^\circ$，将有参数 $u,z$ 的存在式沿 $h^m$ 转移，得 $A_{h^m z}=A_z$。
+
+为了说明反射的参数，写出纯公式
+\[
+ \Psi(V,x,z)\ \equiv\
+ \exists b\,\Bigl(E(b,V)\land
+ \forall u\bigl(E(u,b)\leftrightarrow
+ (E(u,x)\land\exists v\,(E(v,z)\land u\sim v))\bigr)\Bigr).
+\]
+原来的 $b$ 见证 $D\models\Psi(h^mU,h^mx,h^mz)$，因为 $h^mx=x$ 且 $b\in U_m^\circ$。由 $h^m$ 初等，$D\models\Psi(U,x,z)$。故 $A_z$ 有一个 $B_0$ 中的码 $b'$。它的成员都满足 $W$，且 $[b']=[z]$，后者用到了 $[z]\subseteq[x]$ 及 \eqref{bisim}。
+
+现在精确编码 $\{b\in B_0:b^\circ\subseteq x^\circ\}$。每个这样的 $b$ 满足 $W$ 且只给出 $[x]$ 的子集。反过来刚证明每个子集都有这样的代表。故此码的类是幂集。记“若 $W(x)$ 则 $[x]$ 有幂集”的固定纯翻译为 $\chi(x)$。对每个 $x\in B_0$，已有 $D\models\chi(x)$，所以 $B_0\models\forall x\,\chi(x)$。再由 $B_0\prec D$ 得 $D\models\forall x\,\chi(x)$。
+\end{proof}
+
+\subsection{商上的初等嵌入}
+由两命题和外延性，$\Sat_N$ 对每个 $\ZF$ 公理码成立。因 $W$、$\sim$ 和商成员均用纯公式定义，$h$ 诱导算术可定义的初等自嵌入
+\[
+ j:N\longrightarrow N,\qquad j([x])=[hx].
+\]
+以下 $N$ 内的集合、序数、秩及大小一律依据 $\Sat_N$ 解读。凡使用固定的 $\ZF$ 定理，可在其证明上作行归纳，用赋值代换及全称推广验证各行对所有赋值成立。这里只用已验证的 $\ZF$ 公理，不用选择。
+
+\begin{lemma}\label{crit}
+$N$ 中有传递集 $Y$，它的成员恰为 $j$ 的不动点。置 $\kappa=Y\cap\Ord^N$，则 $\kappa$ 是大于 $\omega^N$ 的极限序数，$j\kappa>\kappa$，且 $Y=V_\kappa^N$。
+\end{lemma}
+\begin{proof}
+取 $Y$ 为 $W\cap B_0$ 的精确码的类。由 $B_0$ 传递及 \eqref{well}，$Y$ 传递，其成员被逐点固定。将行码的定义带着参数 $U$ 沿 $h^i$ 转移，$j^iY$ 的成员恰是有 $W\cap B_i$ 代表的类。故每个 $x\in N$ 都属于某个 $j^iY$。若 $jx=x$，则 $j^ix=x\in^N j^iY$，由初等性 $x\in^N Y$。
+
+$Y$ 的序数部分传递，故是序数 $\kappa$。若 $\kappa\in^N Y$ 就有 $\kappa\in^N\kappa$，所以它不固定。其下每个序数均固定，故 $j\kappa>\kappa$。$\omega^N$ 无参可定义而固定，固定序数的后继也固定，故 $\kappa>\omega^N$ 且为极限。若 $x\in^N Y$，其秩由它唯一定义而固定，故小于 $\kappa$。反向对每个 $\alpha<\kappa$，$V_\alpha^N$ 由固定参数唯一定义，故属于 $Y$，由传递性及 $\kappa$ 为极限得反向包含。
+\end{proof}
+
+这里用到的秩运算是 $\ZF$ 内对集合的通常递归。具体地，局部计算的域取包含当前点 $x$ 的最小传递集 $\operatorname{TC}(\{x\})$。对该域中各点取其所有成员秩的后继的上确界。基础保证两份局部计算在公共部分一致，否则取极小分歧点。若有不能计算的点，取极小者，用替代收集其成员的唯一局部计算，合并后添该点，矛盾。同一论证给序数上的层递归，极限取并。这样使用的良基性完全在 $N$ 中。

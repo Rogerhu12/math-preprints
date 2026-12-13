@@ -1,0 +1,61 @@
+\section{原题与比较原则}\label{sec:statement}
+\subsection{有限表及问题的由来}
+$A_n$ 的底集是 $\{1,\ldots,2^n\}$，约定 $2^n+1$ 循环回到 $1$。运算由
+\[
+ x*_n1=x+1,\qquad x*_n(y*_nz)=(x*_ny)*_n(x*_nz)
+\]
+确定。把首行 $1*_ny$ 按长度 $2^n$ 循环延拓到所有正整数，定义 $p_n$ 为使全部 $y$ 满足 $1*_n(y+p_n)=1*_ny$ 的最小正整数。例子是 $A_1$ 的首行恒为 $2$，$A_2$ 的首行为 $2,4,2,4$。每一阶的表都能用有限运算构造，问题在于最小正周期能否越过每个给定的二幂。把这条全称存在句记为 $\LT$，如 \eqref{main} 所用。
+
+Laver 的嵌入代数工作 \cite{laver} 给出从秩层自嵌入产生左自分配运算的方法。Dougherty 与 Jech \cite{dj} 在有限表与嵌入代数之间建立了具体联系，并在第九节说明逐个有限阶的大基数已经足以给出相应的非零性。下文直接在无选择的纯集合论中证明所需的有限阶版本。相反方向采用列与命令的办法，这一办法在 \cite{atlas} 中用于有限阶算术和 Zermelo 集合论。本文将每份实现限制在一张有限表内。我们需要使这些试验产生包含有界限制图的模型，而且要把模型内的算术存在见证送回背景算术。
+
+\subsection{有界 Wholeness 公理}
+本文采用经典一阶逻辑。$\ZF$ 的语言只有等号和成员关系。公理为外延、空集、配对、并集、幂集、无穷、基础以及纯公式的分离和函数式替代，允许任意有限列参数。$\ZFC$ 再加每个集合可良序化。考虑增加一元函数 $j$ 后的理论
+\[
+ \Wzero=\ZF+\WA_0,\qquad \Wplus=\ZFC+\WA_0 .
+\]
+附加公理恰为下列三类。
+\begin{enumerate}
+\item $\exists x\, (j(x)\ne x)$。
+\item 对每个纯公式 $\phi$，有
+$\forall\vec x\,(\phi(\vec x)\leftrightarrow\phi(j\vec x))$。这里 $j\vec x$ 表示逐个参数取像。
+\item 允许含 $j$ 的有界公式分离。项由变量及 $j$ 递归构成，量词为 $\forall x\in t$ 或 $\exists x\in t$，界项 $t$ 不含所绑定的 $x$。允许参数。
+\end{enumerate}
+替代和初等性都只对纯公式采用。$\Wzero$ 中对选择公理本身不作断定。Wholeness 公理与有界版本分别见 Corazza \cite{corazza} 与 Hamkins \cite{hamkins}，无选择的版本见 Jeon \cite{jeon}。特别要区分对每个集合取得一张限制图和对任意数长收集迭代。这一区别在第 \ref{sec:strength} 节有严格的证明论后果。
+
+\subsection{只用纯集合论的方案}
+对 $m\in\omega$，令 $E(m)$ 为以下一个纯公式。有极限序数 $\omega<\lambda<\mu$，以及集合函数 $e:V_\lambda\to V_\mu$，满足
+\begin{enumerate}
+\item $e$ 为两个成员结构之间的初等嵌入。初等性通过集合结构的满足关系定义，量化其全部公式码和适长的参数列。
+\item $e$ 有最小移动序数 $u_0$，并有长 $m+1$ 的函数 $u$ 从该点起算，使
+$u_{i+1}=e(u_i)$（$i<m$）且 $u_i<\lambda$（$i\le m$）。
+\end{enumerate}
+用 $\nm_0(v)$ 表示 $v$ 没有成员，用
+\[
+ \nm_{m+1}(v)\equiv
+ \exists w\bigl(\nm_m(w)\land
+       \forall z\,(z\in v\leftrightarrow z\in w\lor z=w)\bigr)
+\]
+递归写出数码，替换时避开变量捕获。$E(\bar m)$ 缩写为存在一个满足 $\nm_m$ 与 $E$ 的值。取递归理论
+\begin{equation}\label{scheme}
+ \TE=\ZF+\{E(\bar m):m\in\NN\}.
+\end{equation}
+各条公理的秩层与见证可以不同。我们没有把它们合为内部的一条 $\forall m\in\omega\,E(m)$。
+
+\input{syntax}
+
+\subsection{反射所用的句类}
+$\PA$ 允许把指数作为保守的定义扩张。算术式 $\phi$ 的翻译 $\widehat\phi$ 把变量限制到 $\omega$，数按有限序数解释，运算用有限递归的函数图，术语逐层引入取值变量。$\ZF$ 证明这些图总且单值，并验证 $\PA$ 的每条公理。对归纳实例，用纯分离取 $\omega$ 中满足公式的子集。由此逐行翻译任何算术推导的操作在 $\PA$ 内可验证。以下 $\prov_T(q)$ 表示 $\exists d\,\Prf_T(d,q)$。
+
+有界算术式的真值按语法树求值，项的值和每个有界量词的整个有限区间均写入计算记录。对给定式码、赋值，$\PA$ 证明存在唯一计算结果。项用树归纳。量词步先求界，再按该区间长度归纳拼接子式计算，故对任意内部式码都有分解方程。$\Sigma^0_1$ 取一块存在量词接有界矩阵，$\Pi^0_2$ 取一块全称量词后接此形式，允许空块。定义 $\Tr_\Gamma(b,\vec a)$ 为依次用元组码解释这些块以及用上面的有界求值解释矩阵。规定
+\begin{equation}\label{reflection}
+\begin{aligned}
+ \RFN^{\rm arith}_{\Gamma}(T)\ \equiv\
+ \forall b,\vec a,d\ \big[&
+ \operatorname{Form}_\Gamma(b,|\vec a|)
+ \land\Prf_T(d,\cp{\widehat{b(\overline{\vec a})}})\\
+ &{}\longrightarrow\Tr_\Gamma(b,\vec a)\big].
+\end{aligned}
+\end{equation}
+式中 $b$ 在引号内指按码操作，$\operatorname{Form}$ 检验自由变量表与赋值长度。对闭句取空赋值。全称量词包括所有内部公式和证明码。在这些约定下，主定理说的是两个算术句间的归约。它没有给出实际集合宇宙中的大基数存在断言。
+
+把 $\sigma(k)$ 写成“有 $n\ge1$ 使 $p_n\ge 2^k$”的存在式。见证附上表长、所有表项及幂的有限计算。表可按基数 $2^n+1$ 存为一数，投影验算、表规则以及每个较小候选周期有一处不符都只有有界量词，故这是固定的 $\Sigma^0_1$ 公式。引理 \ref{table} 在 $\PA$ 中保证它与原表述一致。

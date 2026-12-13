@@ -1,0 +1,174 @@
+\section{有限秩层塔上的局部选择强迫}\label{sec:self-choice}
+
+为把无选择一侧的算术证明移到有选择一侧并能移回，我们需要同时安排若干相邻的秩层。迭代的偏函数坐标和直逆极限规则取材于 Woodin 的选择强迫 \cite{woodin}，参见 \cite{abl} 定理 6.6 证明开头及 \cite{spoerl} 定义 36、43。这里从 $\omega$ 起步，逆极限的后继基数在当时的扩张中计算。有限秩层塔给出每一级上的两种初等映射，足以从头证明所需性质。只用 $\ZF$ 中集合强迫的基本定理，所有关于泛型的断言均可改写成强制关系。
+
+\subsection{所需局部性质}
+
+在 $\ZF$ 中任取 $m\in\omega$，固定 $E(m+8)$ 的见证 $e:V_\lambda\to V_\mu$。沿用 $\kappa_i=e^i(\operatorname{crit}(e))$ 的记号，置
+\[
+ U=V_{\kappa_{m+4}},\qquad U'=V_{\kappa_{m+5}},\qquad
+ \Lambda=\kappa_{m+3}.
+\]
+记 $j=e\upharpoonright U:U\to U'$。对每个 $i\le m+3$ 和 $\delta=\kappa_i$，有
+\begin{equation}\label{self:tower}
+ \begin{gathered}
+ D=\kappa_{i+1},\quad D'=\kappa_{i+2},\qquad B=V_D\prec C=V_{D'},\\
+ h:B\longrightarrow C,\qquad \operatorname{crit}(h)=\delta,\quad h(\delta)=D.
+ \end{gathered}
+\end{equation}
+这里 $h=h_i$ 初等，$\delta,D,D'$ 强不可达，$B\preccurlyeq U$。强不可达指不可数基数，且从任一较低的 $V_a$ 到该基数都没有无界映射。用 $\preccurlyeq$ 允许相等。由引理 \ref{upper:layers} 各 $\kappa_i$ 皆为不可数正则基数。现验证上述性质。从 $h_0=e\upharpoonright V_{\kappa_1}$ 出发，按 $h_{i+1}=e(h_i)$ 计算至 $i=m+5$。$h_i$ 的图和说明其初等性的集合满足表的秩均小于 $\kappa_{i+3}$，故每步计算都在给定嵌入的高度以内。每个 $h_i$ 固定 $V_{\kappa_i}$ 的各元素，且将此集合送到 $V_{\kappa_{i+1}}$，故 $V_{\kappa_i}\prec V_{\kappa_{i+1}}$。若 $a<\kappa_i$ 且有 $V_a$ 到 $\kappa_i$ 的无界映射，它属于 $V_{\kappa_{i+1}}$，其 $h_i$ 像逐值不变却须共尾于 $\kappa_{i+1}$，矛盾。下面把 $\kappa_i$（$i\le m+3$）称为指定点。
+
+\begin{prop}\label{self:main}
+在 $U$ 中有由同一无参数递归给出的集合强迫迭代 $\langle Q_\xi:\xi\le\Lambda\rangle$，具有下列性质。
+\begin{enumerate}
+\item 前缀为完整子序，投影取限制。每个直极限点 $\rho$ 都在地面强不可达。指定点 $\delta$ 都是直极限点，$Q_\delta\subseteq V_\delta$，且 $\xi<\delta$ 时 $Q_\xi\in V_\delta$。
+\item 对 $Q_\Lambda$ 泛型 $G$，写 $G_\xi=G\cap Q_\xi$。在每个指定点有
+\[
+ (V[G_\delta])_\delta=(V[G])_\delta,\qquad
+ (V[G])_\delta\models\ZFC .
+\]
+\item 在时刻 $\xi<\Lambda$ 的前缀扩张中，第 $\xi$ 坐标为偏函数塌缩，定义域大小小于当时的无限正则基数 $d_\xi\ge\xi$。因此当 $\delta\le\xi$ 时，任意按小于 $\delta$ 的序数列举的相容条件族的并仍为条件。
+\item 对 $i\le m+1$ 有 $j(Q_{\kappa_i})=Q_{\kappa_{i+1}}$，并保持迭代的投影和坐标表示。
+\end{enumerate}
+\end{prop}
+
+这四项即足以使用正文的有限共同条件证明。特别地，第 3 项可以直接用于逐坐标取并。以下先处理单步，再构造迭代，最后证明极限处的保持。
+
+\subsection{依赖选择与单步塌缩}
+
+以 $\mathrm{DC}_\eta$ 表示长度 $\eta$ 的依赖选择。给非空集合 $X$，对每个 $s\in{}^{<\eta}X$ 指定一个非空的允许后继集 $F(s)\subseteq X$，要求有长 $\eta$ 的序列，每个位置的值属于其前段所允许的后继集。写 $\mathrm{DC}_{<\lambda}$ 表示对所有 $\eta<\lambda$ 都成立。若存在失败长度，最小者是无限正则基数。事实上后继步只需在已有序列上再选一次。若极限长度 $\eta$ 的共尾数小于 $\eta$，取从零开始的连续递增共尾列。对每个合格的前段，按较短长度的依赖选择总能延长到下一个指定长度。以合格前段为值域，使用共尾数长度的依赖选择逐段延长，极限时取并，即得所求。对不符合连续延长要求的历史可约定任意固定的非空后继集。特别地，在奇异基数 $\gamma$ 处，$\mathrm{DC}_{<\gamma}$ 推出 $\mathrm{DC}_{<\gamma^+}$。
+
+若 $\theta$ 是无限正则基数，且有 $\mathrm{DC}_{<\theta}$，则 $<\theta$ 闭的强迫不添加长度小于 $\theta$ 的地面元素序列，并保持 $\mathrm{DC}_{<\theta}$。这里的闭性指每个按小于 $\theta$ 的序数排列的下降序列都有下界。对长度 $\eta<\theta$，第一项用 $\mathrm{DC}_\eta$ 递降地逐值决定一个名字，最后取共同下界。第二项给定一个条件强制的 $\dot X,\dot F$，每步先加强到此前诸条件的下方，再选一个更强条件和 $\dom(\dot X)$ 中的名字，使该条件强制该名字为允许的下一项。这样的对存在，因为可在稠密地加强后用 $\dot X$ 中出现的名字表示成员。以条件和名字的对为值域使用 $\mathrm{DC}_\eta$，最后取共同下界，便强制得到所求序列。这也证明了正则性与基数性在 $\theta$ 处保持。这里没有给所有的存在断言同时选名。
+
+若 $\chi$ 强不可达且 $P\in V_\chi$，则 $P$ 保持 $\chi$ 的强不可达性，且 $V_\chi[H]=(V[H])_\chi$。为看出这一点，按秩令 $N_0=\varnothing$，$N_{a+1}=\mathcal P(N_a\times P)$，极限取并。$a<\chi$ 时 $N_a\in V_\chi$，且 $V[H]_a$ 的每个值都有 $N_a$ 中的名字。后一句可在后继步收取全部被某条件强制属于给定值的低秩名字和条件的对，在极限步稠密地先取较小秩界。若有条件强制某函数 $V_a\to\chi$ 无界，地面考察 $P\times N_a$ 中各对决定的函数值，未决定时取零，即违反强不可达性。低秩名字的表示也给出上面的秩层相等。
+
+对无限正则 $d<\nu$，记 $P_d^\nu$ 为全部偏函数
+\begin{equation}\label{self:collapse}
+ t:d\times\nu\rightharpoonup V_\nu,\qquad
+ |\dom(t)|<d,\qquad t(u,v)\in V_{1+v}
+\end{equation}
+按延拓排序，较强者在下。这里 $\nu$ 为强不可达。该偏序 $<d$ 闭，因为定义域都可按同一良序排列，长度小于 $d$ 的域列的各个序型均小于 $d$，由正则性它们有共同的小于 $d$ 的界。故这些域的并仍小于 $d$，这里仅用良序无限基数的平方律。在扩张中，每个原有的 $V_a$（$a<\nu$）可注入 $d$，只要看一个固定的 $v$ 使 $a<1+v<\nu$。每个指定值都可放入这一列的一个空位，故泛型并函数在该列取遍 $V_{1+v}$。用最早出现的位置作注射即可。
+
+\begin{lemma}[单步]\label{self:jump}
+在 \eqref{self:tower} 的情形，设 $P,\dot d\in V_\delta$，$P$ 在 $B$ 中强制 $\dot d$ 是小于 $\delta$ 的无限正则基数且 $\mathrm{DC}_{<d}$ 成立。则在 $B$ 中，$P*P_d^\delta$ 强制 $\delta$ 仍为正则基数并且 $\mathrm{DC}_{<\delta}$ 成立。这里 $d=\dot d^H$，第二步的塌缩在第一步扩张中计算。
+\end{lemma}
+\begin{proof}
+取 $P$ 泛型 $H$。因 $h$ 逐点固定 $P$，它提升到 $h_H:B[H]\to C[H]$，且 $B[H]\prec C[H]$。这两项分别由 $h$ 和包含映射保持强制关系得到。$h_H$ 固定 $\delta$ 以下的全体对象，可用上面的低秩名字表示。$B[H]$ 为 $C[H]$ 的高 $D$ 秩层。这里及下文的提升只需固定的有限组公式。也可在外层对任意公式码递归构造强制公式码。原子步对名字的秩递归，否定步检验没有加强强制被否定式，存在步检验能以名字作见证的加强稠密。对所给码在外层归纳验证真值引理，用两地面模型中相应公式的分离得到要遇到的稠密集。将强制公式沿两张初等映射转移，就得到相应的初等性。涉及扩张内部某个集合结构对所有公式码的满足时，只需提升该结构的固定满足公式。这里不把 $B[H]$ 当作它自身的集合参数。
+
+写 $R=P_d^\delta$，$R^+=h_H(R)=P_d^D$。每个 $R$ 条件都有秩小于 $\delta$，因为其定义域小于 $d$，涉及的列号在 $\delta$ 下有界。由此 $h_H$ 逐点固定 $R$ 的条件。$C[H]$ 中的 $R^+$ 按列分解为 $R$ 与只用 $[\delta,D)$ 中列号的偏序 $T$ 的直积，两个小域的并仍小。取 $R^+$ 泛型 $g^+=g\times k$，得到
+\begin{equation}\label{self:lift}
+ h^*:B[H][g]\longrightarrow C[H][g^+] .
+\end{equation}
+确实，每个 $p\in g$ 的像都是同一条件，在 $g^+$ 中。故把 $\tau^g$ 送到 $h_H(\tau)^{g^+}$ 良定义且初等。任意先给定的 $g$ 都可经此乘积继续强迫。若左端有从 $\eta<\delta$ 到 $\delta$ 的共尾映射，右端的像应在 $D$ 中共尾，却逐值不变。这证明左端的 $\delta$ 仍是正则基数。
+
+设左端有最早的依赖选择失败点 $\mu<\delta$。由闭性保持，$\mu\ge d$，且它在左端是正则基数。事实上 $\mu=d$，因为坍缩已使每个 $\eta<\delta$ 的大小至多为 $d$。取失败实例，令 $\mathcal T$ 为全部长度小于 $\mu$ 的合格序列组成的树。树中每个节点均能延长到任一较高的层，因各较短长度的依赖选择成立。长度小于 $\mu$ 的递增链的并仍为节点，但无长 $\mu$ 的分枝。
+
+在右端，$\mathcal T$ 和 $\mu$ 均可注入 $d$。事实上 $\mathcal T$ 的一个 $R$ 名字属于 $B[H]$，其名字域包含在 $C[H]$ 的某个 $V_a$ 中，$a<D$。由 $R^+$ 的塌缩，此名字域在右端可注入 $d$，而树中每个节点都由其中某名字给出。取最早的代表即可。序数 $\mu$ 同理。
+
+还需核实右端不会添加左端树中节点的长小于 $d$ 的序列。在 $C[H]$ 中 $R,T$ 都 $<d$ 闭且有 $\mathrm{DC}_{<d}$。在 $C[H][g]$ 中 $T$ 仍 $<d$ 闭，因为 $g$ 不添加这种长度的旧条件序列。因此 $k$ 也不添加这种长度的 $C[H][g]$ 元素序列。又 $R$ 的秩小于 $D$，故 $B[H][g]=(C[H][g])_D$。一列给定树的节点有共同秩界，若长度小于 $d$，这列本身的秩也小于 $D$。于是所需序列均已在左端。
+
+现在在右端固定 $\mathcal T$ 的良序及从 $d$ 到 $\mu$ 的满射。递归 $d$ 步，每步取良序中首个延长此前节点之并且高度超过本步指定序数的节点。此前长度小于 $d$，故该段序列属于左端，左端的 $\mu$ 正则且树闭，所需节点总存在。所得节点链在 $\mathcal T$ 中高度共尾于 $\mu$。
+
+最后将整条链逐项送到 $h^*(\mathcal T)$。这里确实可以在右端用 $h^*\upharpoonright\mathcal T$ 作集合参数。先对任意 $a<D$，$h\upharpoonright V_a$ 的秩小于 $D'$，故属于 $C$。对 $\mathcal T$ 的一个 $R$ 名字 $\tau\in B[H]$，在 $B$ 内取一个 $\dom(\tau)$ 的 $P$ 名字。它的全部候选成员名都在某个 $V_a$ 内，$a<D$。在 $C[H]$ 中用这个限制图同时算出 $h_H\upharpoonright\dom(\tau)$。再在右端对 $\sigma^g\in\mathcal T$（$\sigma\in\dom(\tau)$）取 $h_H(\sigma)^{g^+}$，由 \eqref{self:lift} 的良定义性得到所需集合图。各节点的长度小于 $\mu<\delta$，逐项取像保长度及延长关系。像链的并就是 $h^*(\mathcal T)$ 的长 $\mu$ 分枝，与初等性矛盾。整个论证只把一个个节点送入目标，未假设所构造的整条链属于源模型。
+\end{proof}
+
+\subsection{统一递归及极限上的尾强迫}
+
+在 $U$ 中递归给出 $Q_\xi$、地面序数 $\gamma_\xi$ 和 $Q_\xi$ 名字 $\dot d_\xi$。用 $d_\xi$ 表示其在前缀扩张中的值。$Q_0$ 平凡，$\gamma_0=d_0=\omega$。第 $\xi$ 坐标是
+\begin{equation}\label{self:next}
+ Q_{\xi+1}=Q_\xi*P_{d_\xi}^{\gamma_{\xi+1}},\qquad
+ d_{\xi+1}=\gamma_{\xi+1}.
+\end{equation}
+取 $\gamma_{\xi+1}$ 为最小的满足下列要求的地面强不可达 $\nu>\gamma_\xi$。要求 $Q_\xi,\dot d_\xi\in V_\nu$，从而 $Q_\xi$ 强制 $d_\xi<\nu$ 且 $\nu$ 强不可达。还要求 $Q_\xi*P_{d_\xi}^{\nu}$ 强制 $\nu$ 仍为正则基数且 $\mathrm{DC}_{<\nu}$ 成立。
+
+在极限 $\rho$ 处令 $\gamma_\rho=\sup_{\xi<\rho}\gamma_\xi$。若它在地面强不可达，取直极限并令 $d_\rho=\gamma_\rho$。此时 $\gamma_\rho=\rho$，因为 $\gamma_\rho\ge\rho$ 且共尾数至多为 $\rho$。其余情形取逆极限，令
+\begin{equation}\label{self:inverse}
+ d_\rho=(\gamma_\rho^+)^{U[G_\rho]} .
+\end{equation}
+所用的名字按唯一确定的序数取出，即收取各条件强制属于该序数的序数的标准名与对应条件的对。可能的序数值有界，因为决定值的条件各给出唯一值。取上确界和收取强制关系均可在 $\ZF$ 中完成。下面将同时证明每一步有定义且
+\begin{equation}\label{self:req}
+ Q_\xi\Vdash
+ \text{$d_\xi\ge\gamma_\xi$ 是无限正则基数，且 $\mathrm{DC}_{<d_\xi}$ 成立}.
+\end{equation}
+
+每个坐标用全部有界名字表示，要求由顶条件强制合法。具体地，偏函数的秩有一个由 $\gamma_{\xi+1}$ 决定的统一后继序数上界，例如取 $a=\gamma_{\xi+1}+\omega+1$，使用 $N_a(Q_\xi)$ 即可。两步条件的有序对表示与给序列接上一个坐标的表示按自然同构识别。在一个前缀条件以下给定的值，可在此前缀条件不入泛型时取空。对任一由公式唯一指定的有界秩值，按被强制的成员关系收取低秩名字即给出统一名字。这样也可在一个条件的所有坐标上同时规范化，无须作多次任意选择。条件存有支撑的坐标和名字，其余坐标视为空函数。支撑在每个直极限点以下须有界，在逆极限处无额外限制。规定 $p\le q$ 当且仅当对各坐标 $\xi$，$p\upharpoonright\xi$ 强制 $p(\xi)$ 延拓 $q(\xi)$。于是补空给出前缀的完整嵌入，限制为投影。若 $s\le p\upharpoonright\alpha$，将此前缀换为 $s$，后面各名字不动，所得加强记作 $p[s]$。有限次合并支撑不破坏直极限要求。
+
+\begin{lemma}[尾强迫的闭性]\label{self:tail}
+考虑已构造到 $\eta$ 的迭代，假定 \eqref{self:req} 对 $\xi<\eta$ 成立，且对每个直极限点 $\rho\le\eta$ 都有 $Q_\alpha\in V_\rho$（$\alpha<\rho$）。设 $\alpha<\eta$。在 $Q_\alpha$ 泛型 $H$ 的扩张中，从 $\alpha$ 到 $\eta$ 的商强迫有一个 $<d_\alpha$ 闭的等价预序。因此它保持 $\mathrm{DC}_{<d_\alpha}$，不添加长小于 $d_\alpha$ 的旧元素序列。
+\end{lemma}
+\begin{proof}
+取所有满足 $p\upharpoonright\alpha\in H$ 的地面条件 $p\in Q_\eta$，规定
+\begin{equation}\label{self:quot}
+ p\le_H q\quad\Longleftrightarrow\quad
+ \exists s\in H\ \bigl(
+ s\le p\upharpoonright\alpha\ \land\ s\le q\upharpoonright\alpha
+ \ \land\ p[s]\le q\bigr).
+\end{equation}
+$H$ 的有限定向性给出传递性。此预序与保留地面序的商强迫等价。确实，若 $p\le_H q$，上式的 $p[s]$ 是原商中两者的共同加强，且与 $p$ 在新序下等价。更一般地，可以同时为有限多个这样的比较加强底段。因此两序有相同的不相容关系及相同的分离商。原商的因子分解也可直接由投影看出，把 $p$ 送至 $(p\upharpoonright\alpha,\check p)$，在任意给定的两步条件下先决定第二项，再加强第一项至第二项的投影以下并作拼接，即得稠密性。
+
+在 $U[H]$ 中给定按 $\le_H$ 下降的 $\langle p_i:i<\mu\rangle$，$\mu<d_\alpha$。取一个 $Q_\alpha$ 名字 $\dot f$ 和 $r\in H$，使 $r$ 强制 $\dot f$ 是这样一列，且在 $H$ 中取给定值。我们在地面构造一个 $q\in Q_\eta$，前缀为 $r$。
+
+\lead{地面支撑}
+在 $\alpha$ 及以后，取一切可能的 $p_i$ 的支撑之并，即取 $s\le r$ 和 $i<\mu$ 使 $s\Vdash\dot f(i)=\check p$ 的所有 $p$。对直极限 $\alpha<\rho\le\eta$，有 $\mu<\gamma_{\alpha+1}\le\rho$。对每对 $(s,i)$，若有这样的 $p$，它唯一，便记下其支撑在 $\rho$ 以下的界，否则记零。因 $Q_\alpha\in V_\rho$，地面强不可达性给出共同的小于 $\rho$ 的界。因此上述支撑是地面允许的支撑。
+
+\lead{坐标}
+在该支撑的 $\xi\ge\alpha$ 处，取 $Q_\xi$ 名字，表示把 $\dot f$ 在底段泛型中给出的各 $p_i$ 的第 $\xi$ 个名字在 $G_\xi$ 下求值后取并。若输入不是所需的一列，或并不是合法条件，约定取空。该值由一个公式唯一指定，取名如上。这就给出地面的 $q$。
+
+\lead{比较}
+对 $\alpha\le\xi\le\eta$ 归纳证明，若 $s\le r$，$s\Vdash\dot f(i)=\check p$ 且 $s\le p\upharpoonright\alpha$，则
+\begin{equation}\label{self:glue}
+ q[s]\upharpoonright\xi\le p\upharpoonright\xi .
+\end{equation}
+基步由 $s$ 的条件给出，极限步是逐坐标序的定义。设已至 $\xi<\eta$，取含 $q\upharpoonright\xi$ 的 $G_\xi$。在其底段泛型中对每个 $i$ 可分别取到如上的 $s$，因为 $\dot f(i)$ 的投影属于底段泛型。$G_\xi$ 内同时加强 $s$ 和 $q\upharpoonright\xi$ 的条件自动加强 $q[s]\upharpoonright\xi$。故由 \eqref{self:glue}，每个 $p_i\upharpoonright\xi$ 都属于 $G_\xi$。当 $i<k<\mu$ 时，取 \eqref{self:quot} 见证 $p_k\le_{G_\alpha}p_i$ 的底段条件 $t$，同理 $p_k[t]\upharpoonright\xi\in G_\xi$。所以 $p_k(\xi)^{G_\xi}$ 延拓 $p_i(\xi)^{G_\xi}$。这些推理逐个使用存在量词，没有要求一次选出一列底段条件。
+
+当 $\xi=\alpha$ 时 $\mu<d_\xi$，当 $\xi>\alpha$ 时 $\mu<\gamma_{\alpha+1}\le\gamma_\xi\le d_\xi$。由 \eqref{self:req} 的正则性，所取的并是合法偏函数。故 $q\upharpoonright\xi$ 已强制该坐标是所需的并，在 $q[s]\upharpoonright\xi$ 以下特别延拓给定 $p$ 的相应坐标，得后继步。最终在 $H$ 中对每个 $i$ 各取一次决定值的 $s$，便由 \eqref{self:glue} 得 $q\le_H p_i$。这证明了闭性。保持性由本节开头的依赖选择论证给出。
+\end{proof}
+
+\subsection{逐步验证递归}
+
+\begin{proof}[命题 \ref{self:main} 的证明]
+关于递归能否进行的归纳在背景 $\ZF$ 中作。递归规则本身是 $U$ 中的纯公式，输入为前缀长度。若已对每个 $\xi<\eta$ 证明 $U$ 中有唯一相应记录，由 $U$ 传递且 $\eta\in U$，这就给出 $U$ 中对 $\xi<\eta$ 的全称断言，可用纯替代收集前段。证明下一候选存在时所用的 $B,C,h$ 取自背景，均不进入递归公式。即使在最高一级 $B=U$，反射回 $B$ 的也只是含已知前段参数的存在句。
+
+对长度作归纳，同时验证 \eqref{self:req}，并对每个指定点 $\delta$ 维护
+\begin{equation}\label{self:small}
+ \xi<\delta\quad\Longrightarrow\quad
+ \gamma_\xi<\delta,\qquad Q_\xi,\dot d_\xi\in V_\delta .
+\end{equation}
+初始步成立。
+
+\lead{后继步}
+设 $\xi<\Lambda$，取任一 $\delta>\xi$ 的指定点。取 \eqref{self:tower} 的 $B,C,h$。由于 $B\preccurlyeq U$，\eqref{self:req} 在 $B$ 中对 $Q_\xi,\dot d_\xi$ 成立，且 $d_\xi<\delta$ 由 \eqref{self:small} 得到。引理 \ref{self:jump} 表明在 $B$ 中 $\delta$ 本身满足 \eqref{self:next} 的候选要求。由 $B\prec C$，在 $C$ 中仍是如此。因 $\delta<h(\delta)$，$C$ 中有小于 $h(\delta)$ 的候选。$h$ 固定 $Q_\xi,\dot d_\xi,\gamma_\xi$，故由 $h$ 的初等性，$B$ 中有小于 $\delta$ 的候选。再由 $B\preccurlyeq U$，$U$ 也如此。故最小候选 $\gamma_{\xi+1}$ 存在，且小于任意这样的 $\delta$，\eqref{self:req} 由选取成立。坐标名字仅用 $\gamma_{\xi+1}$ 以上一个固定可数增量的后继秩界及 $Q_\xi$ 的名字递归，故所得 $Q_{\xi+1}$ 与 $\dot d_{\xi+1}$ 仍在 $V_\delta$ 内。
+
+\lead{极限步的预备}
+令 $\eta\le\Lambda$ 为极限，$\gamma=\gamma_\eta$。先确定取直极限还是逆极限，从而得到 $Q_\eta$。对任何直极限点 $\rho\le\eta$，若 $\alpha<\rho$ 则 $\gamma_{\alpha+1}<\gamma_\rho=\rho$。在 $\alpha+1$ 时选取候选的条件已包含 $Q_\alpha,\dot d_\alpha\in V_{\gamma_{\alpha+1}}$，故 $Q_\alpha\in V_\rho$。这验证了引理 \ref{self:tail} 的地面秩界，不依赖于尚待证明的 \eqref{self:req} 在 $\eta$ 处的情形。
+
+因此，在 $U[G_\eta]$ 中，对于每个后继序数 $\alpha<\eta$，$\gamma_\alpha=d_\alpha$ 仍是正则基数，且 $\mathrm{DC}_{<\gamma_\alpha}$ 仍成立。这些基数共尾于 $\gamma$，故 $\gamma$ 仍是基数且有 $\mathrm{DC}_{<\gamma}$。
+
+\lead{直极限}
+此时 $\gamma=\eta$。任取 $\mu<\eta$，取后继 $\alpha<\eta$ 使 $\mu<\gamma_\alpha$。$Q_\alpha\in V_\eta$，故 $U[G_\alpha]$ 中 $\eta$ 正则。引理 \ref{self:tail} 保证此后不添加长度 $\mu$ 的序数列。于是 $U[G_\eta]$ 中 $\eta$ 仍正则，\eqref{self:req} 成立。
+
+\lead{逆极限}
+$\gamma$ 在地面必为奇异基数。否则，它作为强不可达基数的正则极限也是强不可达。确实，从某个较低 $V_a$ 到正则 $\gamma$ 的无界映射的值域序型为 $\gamma$，故可改成到 $\gamma$ 的满射，再改成到任一居间的强不可达基数的满射，矛盾。地面的短共尾列仍在，且 $\gamma$ 仍是基数。因此可在 $U[G_\eta]$ 中由分段依赖选择得到 $\mathrm{DC}_{<\gamma^+}$。该处的 $\gamma^+$ 正则。若不然，取长度至多 $\gamma$ 的共尾列，用 $\mathrm{DC}_\gamma$ 同时给各非零项取从 $\gamma$ 到它的满射，合成从 $\gamma\times\gamma$ 到 $\gamma^+$ 的满射，矛盾。于是 \eqref{self:inverse} 给出 \eqref{self:req}。
+
+\lead{极限处的小秩界}
+若 $\eta<\delta$ 且 $\delta$ 为指定点，地面正则性使 $\gamma_\eta<\delta$，且由此前的秩界 $Q_\eta\in V_\delta$。对 \eqref{self:inverse}，$Q_\eta$ 保持 $\delta$ 强不可达，故扩张中 $\gamma_\eta^+<\delta$。后一句也可用 $\gamma_\eta$ 的子集上的良序编码验证。若 $\gamma_\eta^+=\delta$，则这些良序的序型可遍及全部小于 $\delta$ 的序数，与强不可达性冲突。地面从每个决定了 $\dot d_\eta$ 的条件取其决定值，未决定时取零，因 $Q_\eta\in V_\delta$ 得到所有可能值的共同小于 $\delta$ 的界。由此 $\dot d_\eta\in V_\delta$。直极限的名字界直接成立。至此归纳完成。
+
+\lead{指定点及其秩层}
+对指定点 $\delta$，由 \eqref{self:small} 和严格递增性，$\gamma_\delta=\delta$，故该点取直极限，$Q_\delta\subseteq V_\delta$。固定总泛型 $G$。先在 $U[G]$ 中验证
+\begin{equation}\label{self:bounded-rank}
+ \forall a<\delta\ \exists\alpha<\delta\quad
+ \begin{gathered}
+ \alpha\text{ 为后继序数},\qquad
+ (U[G])_a=(U[G_\alpha])_a,\\
+ U[G_\alpha]\models
+ \text{$V_a$ 可注入某个小于 $\gamma_\alpha$ 的序数}.
+ \end{gathered}
+\end{equation}
+$\delta$ 在 $U[G_\delta]$ 中正则。若 $\delta<\Lambda$，引理 \ref{self:tail} 用 $\alpha=\delta$ 还给出它在总扩张中正则。式 \eqref{self:bounded-rank} 内关于前缀扩张的检验可用有界秩名字层表示，例如将秩小于 $a$ 的值写成 $N_a(Q_\alpha)$ 的各名字在 $G_\alpha$ 下的值。至于其中的注射图，取高于 $a$ 和 $\gamma_\alpha$ 的固定有限量的名字界即可。所需的名字层表是地面集合。
+
+按 $a$ 归纳，零步直接成立。若在 $a$ 有见证 $\alpha$，则此后不添加长度小于 $\gamma_\alpha$ 的旧元素序列。因此不会添加 $V_a$ 的子集，秩至 $a+1$ 在 $G_\alpha$ 时已确定。在下一步的塌缩中，此前的 $V_{a+1}$ 可注入 $d_\alpha<\gamma_{\alpha+1}$，只需事先使 $\gamma_{\alpha+1}>a+2$。若有必要，可先把前缀延至更晚的后继点再做这一次塌缩，已得到的秩相等一直保留。极限 $a$ 时，对每个 $b<a$ 取最早见证。由 $\delta$ 正则，这些见证在 $\delta$ 下有界。故某个共同的前缀中，以下各秩都已与最终扩张一致，取并得秩 $a$ 也一致。再用一次足够高的后继塌缩即得所需枚举。
+
+由 \eqref{self:bounded-rank}，$U[G_\delta]$ 与 $U[G]$ 在 $\delta$ 以下的秩层完全一致，且每个较低的秩层可以良序化并有大小小于 $\delta$ 的枚举。结合正则性，$\delta$ 在总扩张中强不可达，且其秩层满足选择。对集合满足关系的各个公式码，分离按满足谓词直接取子集，替代则由定义域大小小于 $\delta$ 和正则性给出像集的秩界。因此这里得到统一公理谓词意义的 $\ZFC$。
+
+最后，$Q_\Lambda\in U$，所有前缀、其稠密集以及每个前缀的 $N_{\Lambda+\omega}$ 均属于 $U$。有界名字层的计算表明 $U[G_\xi]$ 与外层 $V[G_\xi]$ 在所有所需的高度至 $\Lambda$ 一致。各个前缀由与总长度无关的同一公式递归，故由 $j:U\to U'$ 的初等性及 $U\prec U'$，得到命题第 4 项。第 3 项来自 \eqref{self:req} 及 \eqref{self:collapse} 的良序域并计算。这里 $d_\xi<\gamma_{\xi+1}<\Lambda$，所需的正则性、域列和偏函数均由上述低秩范围决定。这样四项均已证明。
+\end{proof}

@@ -1,0 +1,55 @@
+\section{普通一致性和内部全称化}\label{sec:strength}
+令 $W=\mathsf{ZF}+\mathrm{WA}_0$，以第 \ref{sec:statement} 节的纯算术解释和证明谓词为准。以下 $\Box_T$ 作用于算术句时一律先取其在 $T$ 中的纯集合论翻译。令 $T_E$ 和 $E(m)$ 如 \eqref{scheme}，另取
+\[
+ U=\mathsf{ZF}+\forall m\in\omega\ E(m).
+\]
+所有下面使用的句法运算均在 $\PA$ 中进行。特别是 ZF 对 PA 的通常解释可统一翻译任意 PA 证明。算术归纳实例用对 $\omega$ 的纯分离构造归纳子集。固定算术谓词的证明与真值在解释后取 $\omega$ 内的相同谓词。
+\subsection{加上周期无界性的否定}
+令 $T$ 取 $W$ 或 $T_E$。有
+\begin{equation}\label{strength:1}
+ \mathsf{PA}\vdash\forall b\in\mathrm{Sent}_{\Pi^0_2}
+ \quad(\Box_{T+\neg\mathrm{LT}}b\ \longleftrightarrow\ \Box_T b).
+\end{equation}
+这里 $\Box_T b$ 表示以句码 $b$ 为输入的可证谓词。结论也覆盖 $\Sigma^0_1$ 句和带数码参数的闭实例。
+事实上，给左边证明，由演绎定理构造 $T$ 对 $\mathrm{LT}\lor b$ 的证明。式 \eqref{lower:equivalence} 和命题 \ref{lower:variants} 给出固定的 PA 证明
+\[
+ \mathrm{LT}\ \to\ \operatorname{RFN}_{\Pi^0_2}^{\rm arith}(T).
+\]
+在 $T$ 中先解释此证明，再用 $b$ 的数码实例化。对有界矩阵按码生成部分真值的消去证明，原子用项求值等式，布尔和有界量词用部分真值递归式，前面的全称和存在块按长度逐个消去。这给 $T$ 对
+$\mathrm{LT}\to(\Box_T\ulcorner b\urcorner\to b)$ 的证明，此处及下文在公式位置用 $b$ 指相应句。因 $T$ 已证 $\mathrm{LT}\lor b$，得到
+\[
+        T\vdash \Box_T\ulcorner b\urcorner\to b .
+\]
+现用 \latinword{Löb} 定理的证明构造。为说明证明转换的统一性，记 $[a]=\Box_T\ulcorner a\urcorner$。取对角句 $d\leftrightarrow([d]\to b)$。对该等价的前向蕴涵作证明编码，利用 $[d]\to[[d]]$ 和盒内分离规则得 $[d]\to[b]$。与已得的 $[b]\to b$ 合得 $[d]\to b$，再由反向等价得 $d$，取其可证性即得 $[d]$，于是有 $b$。这些都是证明构造。对角句通过代入函数的图得到，盒内分离用两份证明的拼接，$[d]\to[[d]]$ 对存在的证明码生成该码通过检查的证明再作存在引入。PA 可按输入语法码归纳验证每个构造的正确性。故这里从左边的证明码获得右边证明码，对所有内部句码统一成立。逆向为理论包含。
+由 \eqref{strength:1} 立得
+\[
+ \mathsf{PA}\vdash
+ \operatorname{RFN}_{\Pi^0_2}^{\rm arith}(T+\neg\mathrm{LT})
+ \ \longleftrightarrow\ \mathrm{LT}.
+\]
+特别地 $\mathsf{PA}+\mathrm{LT}$ 证明 $T+\neg\mathrm{LT}$ 的一致性，甚至可以加背景真 $\Pi^0_1$ 句。若 $T$ 一致，$T$ 自身不证明 LT。这也可直接从 $T$ 证明 $\mathrm{LT}\to\operatorname{Con}(T)$ 及第二不完全性定理看出。
+\subsection{普通一致性不能代替反射}
+固定 $S=\mathsf{PA}+\operatorname{Con}(T)$。已有
+\begin{equation}\label{strength:2}
+ \mathsf{PA}\vdash
+ \mathrm{LT}\longrightarrow \operatorname{Con}(T)
+ \ \land\ \operatorname{Con}(T+\operatorname{Con}(T)).
+\end{equation}
+第一项用矛盾句反射。这里把一致性写成不存在任何接受矛盾证明的有限计算记录，以有界矩阵表示核验，$\PA$ 可证它与原证明谓词的相应表达等价。第二项因第一项恰是一条背景真 $\Pi^0_1$ 句，故可用命题 \ref{lower:variants}。通常 $\omega$ 解释把 $S$ 的每个证明变换为 $T+\operatorname{Con}(T)$ 的证明，PA 验证该变换。因此若 $S$ 证明 $\LT$，便证明 $\operatorname{Con}(S)$。在元假设 $\operatorname{Con}(S)$ 下这不可能。较强的元假设 $\operatorname{Con}(\mathsf{PA}+\mathrm{LT})$ 也够用，因为 \eqref{strength:2} 使后者理论包含 $S$ 的全部定理。
+\subsection{内部全称公理的严格加强}
+式 \eqref{upper:uniform}直接给 $U\vdash\mathrm{LT}$。设 $A=\mathsf{PA}+\mathrm{LT}$。利用这份固定证明翻译 $A$ 的附加公理，有
+\[
+ \mathsf{PA}\vdash \operatorname{Con}(U)\to\operatorname{Con}(A).
+\]
+故在元假设 $\operatorname{Con}(A)$ 下，$A$ 甚至不能证明 $\operatorname{Con}(U)$。另一方面 $\operatorname{RFN}_{\Sigma^0_1}^{\rm arith}(U)$ 在 $\PA$ 中蕴涵 LT，可用理论包含和 \eqref{lower:equivalence}，或直接对固定的 $\Pi^0_2$ 定理 LT 作反射。于是对内部全称版的统一反射，所给方向严格不可逆。
+同一分离适用于在 $W$ 中增加下述存在公式的单个归纳实例。取首动点 $\kappa$ 为参数，$F(n,\kappa)$ 说存在一个定义域为 $n+1$ 的序数列 $s$，首项为 $\kappa$ 且 $s(i+1)=j(s(i))$ 对 $i<n$ 成立。这是 $\Sigma_1(j)$ 公式，序列及所需辅助集合置于存在块中，值可用组成序对的元素有界读取。空起步及延长一步由配对和并集给出。若有此归纳，即得每个内部 $n$ 都有轨道。给定 $m$，取至 $m+2$ 的轨道，限制 $j$ 到 $V_{s(m+1)}$，由引理 \ref{upper:translate} 中的固定集合满足论证得到 $V_{s(m+2)}$ 的初等嵌入。轨道严格递增可沿已给定的集合列作纯归纳，因为任意相邻两项的严格不等关系由 $j$ 保序传至下一对。极限性同样如此。于是 $E(m)$ 对所有内部 $m$ 都成立。特别是允许 $\Sigma_1(j)$ 分离也已足够，取出 $\omega$ 内满足 $F$ 的子集再作纯归纳即可。
+总结起来，在 $\operatorname{Con}(A)$ 的元假设下，以 PA 上蕴涵为序，左到右严格变强，
+\[
+ \operatorname{Con}(W)
+ \quad < \quad
+ \mathrm{LT}\ \equiv\ \operatorname{RFN}^{\rm arith}_{\Sigma^0_1}(T_E)
+ \ \equiv\ \operatorname{RFN}^{\rm arith}_{\Sigma^0_1}(W)
+ \quad <\quad
+ \operatorname{RFN}^{\rm arith}_{\Sigma^0_1}(U).
+\]
+每个严格号只断言左项不推出右项且右项推出左项。

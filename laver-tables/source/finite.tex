@@ -1,0 +1,347 @@
+\section{列与同步作用}\label{sec:col}
+下面把数的轨道变成一系列有限的测试位置。列和命令的原型见 \cite{atlas}。一个测试只会查看一列的前若干项。边的定义为这种短前缀保留了一项额外的控制。
+
+\begin{defn}
+固定 $H\ge11$ 和 \eqref{cl} 的一份数据 $s,a$，其中 $\gamma_H<s$。高 $H$ 的列是 $0\le T_0<\cdots<T_H<s$。写 $S\to T$，若 $S_H<T_0$，且对每个 $1\le r\le H$，存在作用 $Q$ 使
+\begin{equation}\label{edge}
+ \Fix(Q,S_0),\qquad QS_i=T_i\ (i<r),\qquad QT_{r-1}\le T_r .
+\end{equation}
+称 $Q$ 为该边的 $r$ 位见证。不同的 $r$ 可取不同的见证。
+\end{defn}
+
+设 $S\to T$。若 $KT_H<s$，则 $KS\to KT$，见证取 $K\bat Q$，用 \eqref{acteq} 即得。边还具有传递性。设 $T\to V$ 在同一位置的见证为 $D$。$D$ 固定整列 $S$，所以 $D\bat Q$ 固定 $S_0$ 以下且将 $S_i$ 送到 $V_i$（$i<r$）。又
+\[
+ (D\bat Q)V_{r-1}=DQT_{r-1}\le DT_r<DV_{r-1}\le V_r<s .
+\]
+严格不等式来自 $T_r<V_0$ 及 $DV_{r-1}<s$。下文搬运完整链时只要检验末列顶坐标的像小于 $s$。
+
+令 $B=(\gamma_0,\ldots,\gamma_H)$，称 $B\to T$ 的列为可用列。取
+\[
+ \act=\{K:\ K\text{ 为本表的行作用且 }\Fix(K,B_H+1)\}.
+\]
+它含恒等，对复合和 $\bat$ 封闭。可用列间的边见证自动在 $\act$ 中。因 $KB=B$，$K\in\act$ 保持未饱和的可用列。除构造初始链时另有说明，以下量化作用都指 $\act$。
+
+\begin{lemma}\label{long}
+在 $\PA+\CL$ 中，对每个 $H\ge11,\ell\ge1$，可选一张表、一行及可用链 $T^0\to\cdots\to T^\ell$，有同一 $P\in\act$ 满足 $PT^i=T^{i+1}$（$i<\ell$）。还可在 $T^0$ 前留出下述指定的列。
+\end{lemma}
+\begin{proof}
+先在全部行作用中计算。记 $J=J_a$，令
+\[
+ R_i=J^i\bat J,\; u_0=H+1,\quad
+ u_r=\sum_{i<r}u_i-1\quad(1\le r\le H),\quad
+ L_r=R_0^{u_0}\cdots R_{r-1}^{u_{r-1}},\quad L=L_{H+1}.
+\]
+由 \eqref{acteq}，$R_i$ 固定 $\gamma_i$ 以下，且 $R_i\gamma_k=\gamma_{k+1}$（$k\ge i$）。写 $\delta=\sum_{i\le H}u_i$，由部分和满足 $s_{r+1}=2s_r-1$ 得 $\delta=1+H2^H$。为使下述迭代均未饱和，先用 \eqref{cl} 取
+\[
+ n=H+\bigl(1+4(2+\ell)\bigr)\delta,\qquad \gamma_n<s.
+\]
+$LB$ 的首项为 $\gamma_{H+1}$，且 $L_r$ 在 $B$ 的前 $r$ 项上与 $L$ 相同。因右侧因子先作用，
+\[
+ (LB)_{r-1}=\gamma_{r-1+\sum_{i<r}u_i}
+ =\gamma_{r+u_r}=R_r^{u_r}\gamma_r,\qquad
+ L_r(LB)_{r-1}=(LB)_r .
+\]
+于是 $L_r$ 见证 $B\to LB$。逐段搬运得到 $B\to LB\to\cdots\to L^{1+4(2+\ell)}B$，其第 $b$ 次像的顶坐标恰为 $\gamma_{H+b\delta}$。
+
+置 $O=LB$，$P=L\bat(L^4)$。因 $L^4$ 固定 $\gamma_0$ 以下，$P$ 固定 $O_0$ 以下，故 $P\in\act$。由 $PL=L^5$ 有
+\begin{equation}\label{start}
+ T^i=P^{2+i}O=L^{1+4(2+i)}B\qquad(0\le i\le\ell).
+\end{equation}
+传递性给所需链，$L^bB$（$1\le b\le8$）都在首列之前。
+\end{proof}
+
+\section{前缀上的命令与有限推理}\label{sec:infer}
+\subsection{时刻、参数与类型}
+称首坐标 $t$ 为时刻。在时刻 $t$ 的参数 $X$，对每个 $Jt\le v<s$ 有一个时刻 $v$ 的值 $X_{v,J}$。下标 $(v,J)$ 称为槽。写 $JX=X_{Jt,J}$，$\res Xv=X_{v,\id}$，后者称为延展。要求
+\begin{equation}\label{slots}
+ X_{t,\id}=X,\qquad (X_{v,J})_{w,K}=X_{w,KJ},\qquad
+ \Fix(J,t)\ \Longrightarrow\ X_{v,J}=\res Xv .
+\end{equation}
+中间的合成等式限于 $Kv\le w<s$。槽以行号为指标，复合也按行号计算，故 \eqref{acteq} 的行号等式在这里可以直接使用。参数组逐项运算。
+
+秩 $r$ 的类型 $A$ 是对严格递增前缀 $T_0,\ldots,T_r<s$ 和首时刻参数的测试。它有两项要求。第一，若 $A$ 成立且 $JT_r<s$，则它在同时作用后的前缀和参数上成立，称为协变。第二，末位上调到 $s$ 以下仍成立，称为上闭。秩零时改用参数延展。前缀本身无须能补成可用列。对较长的列，测试只读所需前缀。
+
+对前提表 $\Delta(x)$，设 $r=2+\max_{A\in\Delta}\operatorname{rk}(A)$，空表时最大值取零。定义秩 $r$ 的命令 $[x;\Delta(x)]$ 在 $T$ 和旧参数 $\vec p$ 上成立，当且仅当
+\begin{equation}\label{cmd}
+ \forall J\in\act\ \bigl(JT_r<s\ \Longrightarrow\
+ \neg\exists x\text{ 在 }JT_0\text{ 可用}\
+             \bigwedge_{A\in\Delta} A(J\vec p,x;JT)\bigr).
+\end{equation}
+输入资格若有，列入前提。无绑定命令 $[\Delta]$ 省去取 $x$ 这一步，写 $KA=[A]$，读作“拒绝 $A$”。此处字母 $K$ 作一元逻辑符号，作用映射另按上下文指明。拒绝比本处不成立要求更多，须同时检验后续作用。命令确为类型。上调末位只减少必须检验的作用，且不改变前提。协变时把新测试作用与已施作用复合，槽由 \eqref{slots} 对齐，无须给新的输入找原像。
+
+\subsection{推理的边数}
+写 $\Gamma\fa A$，意为存在边数 $m$ 及最低高度 $H_0$，对每份允许的数据、每条高度 $H\ge H_0$ 的可用 $m$ 边链，若 $\Gamma$ 在首列成立，则在末列用旧参数的延展有 $A$。结论写作 $\bot$ 称为闭合，即不存在这样的首列赋值。最低高度要覆盖所用秩。以下三条规则将这一简记还原为有限链的断言。
+
+\begin{lemma}\label{rules}
+类型可沿边传递。命令与其全部前提的一个实例在同列即闭合。若 $\Gamma,\Delta(x)\fa\bot$ 用 $m$ 边，$x$ 不在 $\Gamma$ 中出现，且对 $x$ 的全部要求都已列在 $\Delta$ 内，则 $\Gamma\fa[x;\Delta(x)]$ 用 $m+1$ 边。无绑定也成立。
+\end{lemma}
+\begin{proof}
+\textbf{传递。} 对 $S\to T$，秩零用延展。若秩 $r>0$，允许把源前缀末位放宽到 $w\in[S_r,T_0)$。取 $r$ 位见证 $Q$，则
+\[
+ Qw<QT_0\le QT_{r-1}\le T_r<s .
+\]
+参数经 $Q$ 恰为延展，前 $r$ 项正确，故协变及上闭给结论。这里没有使用 $QS_H<s$。
+
+\textbf{应用。} 在 \eqref{cmd} 取恒等作用和给定输入。
+
+\textbf{抽象。} 取可用链 $T^0\to\cdots\to T^{m+1}$，令 $Q$ 见证首末两列之间的第 $r$ 位，$r$ 为新命令的秩。若末列命令在 $J$ 处失败，令 $A_*=JQ$。因为
+\begin{equation}\label{compression}
+ A_*T^m_H<A_*T^{m+1}_0\le JT^{m+1}_r<s ,
+\end{equation}
+整段 $A_*T^0\to\cdots\to A_*T^m$ 可用。其首列前 $r$ 项与 $JT^{m+1}$ 的相应项一致。$Q$ 固定 $T^0_0$ 以下，故旧参数的 $A_*$ 像等于先延展到 $T^{m+1}_0$ 再施 $J$ 的值。失败的输入就在新首时刻，所有前提只查看前 $r$ 项。旧前提由协变成立，这与 $m$ 边闭合矛盾。压缩只搬到第 $m$ 列。
+\end{proof}
+
+先后推理可将边数相加，并列结论可取最大值，余下的边靠传递补齐。若 $KA,KA'$ 在 $w$ 边闭合，而各添 $A$ 或 $A'$ 的两支分别在 $u,v$ 边闭合，则原前提在 $\max(u,v)+1+w$ 边闭合。事实上先分别抽象得到两拒绝，再用它们闭合。这就是下文的分支规则。若参数另有沿延展、同时作用保持的侧条件，且抽象时只涉及旧参数，则同一证明适用。特别要将依赖新输入的条件明列在绑定中。
+
+\Needspace{7\baselineskip}
+
+\input{support}
+\section{格、标签与原始有限域}\label{sec:raw}
+\subsection{格与两种资格}
+格给出一个标签可以读取哪些输入的范围。底格 $\bd$ 总可用，其余称正格。时刻 $t$ 的正格 $c$ 是严格递增的数组
+\[
+ B_H<p_c<a_c=A^c_0<A^c_1<\cdots<A^c_9<t .
+\]
+$p_c$ 是被动界，$A^c$ 是十个标记。约定 $\bd<c$ 对所有正格成立，正格间
+\begin{equation}\label{cellord}
+ b<c\quad\Longleftrightarrow\quad A^b_9<p_c .
+\end{equation}
+这是严格偏序。格逐坐标作用，延展保留原值，故格等号与格序的正反两种真值均保持。这里将 $p_c$ 和 $a_c$ 分开至关重要。固定 $a_c$ 以下的作用可移动第一个标记，但保留被动界，从而保留同一比较时刻的全部低格。
+
+格的资格 $E_c$ 秩十。底格恒合格，对正格定义为
+\begin{equation}\label{elig}
+ \exists Q\in\act\quad
+ \Fix(Q,a_c),\qquad QA^c_j=T_j\ (0\le j\le9),\qquad QT_9\le T_{10}.
+\end{equation}
+协变用 $J\bat Q$，上闭直接成立。给定可用链 $O\to U\to T$，取 $p_c=O_0$、$A^c_j=U_j$，由 $U\to T$ 的十位见证知 $c$ 在 $T$ 合格。$O$ 上任何格都严格低于它。
+
+记标签 $X$ 所在格为 $\Cell(X)$，简写 $x<c$ 表示 $\Cell(x)<c$。标签的两个位 $S_1,S_2$ 是秩零测试，两种读数 $P^+(X,x),P^-(X,x)$ 都是秩三测试。称第一参数为容器。域外，即 $\Cell(x)\not<\Cell(X)$ 时，读数恒为假、真。令
+\[
+ H_X=(KS_1(X),S_2(X)),\qquad G_X=(E_{\Cell(X)},KS_1(X),S_2(X)).
+\]
+分别称为低资格、完整资格，括号表示前提表。低资格最高秩为二。格名自身的完整资格只要求 $E_c$。在底格上放入每个当前可用数 $n$ 的互异副本 $\beta(n)$。两位为假、真，故低资格和完整资格恒真。槽取后时刻的同一副本，同格预序就是相等。
+
+还要给每个容器一对秩三的读数 $R^\pm(X,x,y)$，只在两个输入都严格低格时可变，否则恒为假、真。底容器的两套读数都恒为假、真。以下两套读数共用一对位及相同的资格。普通理解只造 $P$ 读数，将 $R$ 置为假、真。第 \ref{sec:graph} 节构造图记录时反过来。
+
+\subsection{枚举全部合法记录}
+在计算公式以前，先对给定的 $s,a,H$ 构造每个时刻、每个格的原始域。按 $t=s-1,\ldots,0$ 递减，在同一时刻按格顶 $A^c_9$ 递增，底格在先，同顶按字典序。对正格 $c$ 枚举如下全部候选。
+
+\lead{当前字段}
+记录时刻、格、两位以及两套正负读数的比特表。读数表的自变量为已建低格的标签 $x$ 和 $t<t_1<t_2<t_3<s$。二输入表将低标签换成一对低标签。域外按约定取常值。
+
+\lead{未来槽}
+每个 $Jt\le v<s$ 且 $v>t$ 的槽存已建域中格为 $Jc$ 的记录编号。若 $Jt=t$，则 $J$ 固定 $[0,t]$，规定 $(t,J)$ 槽即本记录。自槽不以自身为严格子码。
+
+\lead{合法性}
+保留下列全部测试均通过的候选。
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item 槽满足 \eqref{slots}，两位和读数满足类型的协变和上闭。读数还对同格输入的预序单调，该预序在更低的格上已定义。
+\item 若 $\Fix(h,a_c)$ 且 $ht\le v<s$，在时刻 $v$ 的任一相同前缀、相同输入上要求
+\begin{equation}\label{rollback}
+ P^\eps(X_{v,h},x)\ \Longrightarrow\ P^\eps(X_{v,\id},x)
+                  \qquad(\eps=+,-).
+\end{equation}
+称为回退。两边低输入域相同，因为 $p_{hc}=p_c$。
+\item 对首时刻为 $t$ 的每个可用列 $T$，若 $G_X,G_x$ 都成立，则要求
+\begin{equation}\label{conf}
+\begin{aligned}
+ &T\text{ 有可用后继时，}\quad P^+(X,x),P^-(X,x)\text{ 不能同时为真},\\
+ &\text{对任意可用列，}\quad KP^+(X,x),KP^-(X,x)\text{ 不能同时为真}.
+\end{aligned}
+\end{equation}
+第二项对所有可用列成立。域外及底容器由常值自动满足，故只检验已知的低输入。
+\end{enumerate}
+上述用 $P$ 写出的检验对 $R$ 也分别实施，输入预序取逐分量比较，冲突检验要求容器和两个输入都完整合格。未使用的常值对自动满足各项要求。收齐同格记录，去除重复，定义 $X\preceq X'$ 当且仅当对每个槽（包括本身）、每个输入、每个允许前缀，两套的两号读数均从前者蕴涵后者。它是预序，不比较资格位。槽合成说明预序沿作用和延展保持。
+
+上述次序确实给出有限计算。当前资格和读数的拒绝只检验该候选及低输入的字段或未来槽。若作用不改时刻，自槽只读取现有字段。若改变时刻，测试进入已完成的表。因而没有测试要先知道当前格全部合法标签。各步由有限积、比特表和在已有表中有界搜索组成，空定义域只有空表，非空定义域到空值域没有候选。用数列逐项存下已经完成的表，按剩余时刻数及同刻格次序作归纳，$\PA$ 即证其全性。此时允许某些原始域为空。
+
+\begin{lemma}\label{pre}
+若 $h$ 固定 $c=\Cell(X)$ 的各坐标，$ht<s$，则
+\[
+ hX\preceq\res X{ht}.
+\]
+\end{lemma}
+\begin{proof}
+底格直接成立。正格情形，任取再作用 $J$、比较时刻 $Jht\le v<s$。因 $Jt\le Jht$，$JX$ 可用。$h$ 固定 $a_c$ 以下，故 $J\bat h$ 固定 $Ja_c$ 以下。对 $JX$ 用 \eqref{rollback} 再延至 $v$，由 $(J\bat h)J=Jh$ 及 \eqref{slots}，正得两相应槽的逐号蕴涵。
+\end{proof}
+
+\section{双号公式与低资格输入}\label{sec:sign}
+\subsection{翻译与冲突}
+辅助语言有格、标签、数三个类，含格常元 $\bd$、格的等号和序、格函数 $\Cell$ 及原子 $P(X,x), R(X,x,y)$。另取数的等号、零、序、后继、加、乘、幂的关系图和第 \ref{sec:numbers} 节的数原子。用 $\Num(x,n)$ 表示 $x$ 是底格的 $n$ 号副本。数原子按实际赋值计算，两号取真值及其否定。副本关系在正格恒假，在底格用数相等检验。它们秩零，随作用与延展保持，在标签上同格单调。数绑定只要求在该时刻可用。暂时不用标签等号。对否定规范形 $\varphi$ 定义两个类型 $D_\varphi^+,D_\varphi^-$。格原子取通常真值及其相反真值，秩零。$P,R$ 分别取相应的两个读数。否定原子交换两号。下表 $a,a'$ 表示第一子式的正负号，$b,b'$ 类似。含 $x$ 的绑定均附该类的完整资格 $G_x$。
+\begin{equation}\label{signs}
+\begin{array}{c|cc}
+ \varphi &D_\varphi^+&D_\varphi^-\\ \hline
+ A\land B &K[a,b]&[Ka',Kb']\\
+ A\lor B &[Ka,Kb]&K[a',b']\\
+ \forall x\,A &[x;G_x,Ka(x)]&K[x;G_x,a'(x)]\\
+ \exists x\,A &K[x;G_x,a(x)]&[x;G_x,Ka'(x)]
+\end{array}
+\end{equation}
+对每个自由标签，两号都在固定格内按 $\preceq$ 单调。对容器位置用预序定义，对输入位置用合法性，同时出现则逐次更换各位置。每加一层逻辑运算，原来的自由参数在内外两层命令中各逆转一次，绑定的资格与被比较者无关。槽保持预序，故这个归纳在全部前缀上成立。
+
+\begin{lemma}\label{two}
+若自由参数均完整合格，记 $D^\pm=D_\varphi^\pm$。则
+\begin{equation}\label{dual}
+ D^+,D^-\fa\bot,\qquad KD^+,KD^-\fa\bot .
+\end{equation}
+若原子深度为零，深度 $e$ 的共同边数可取 $z_e=4\cdot2^e-3$。
+\end{lemma}
+\begin{proof}
+原子用 \eqref{conf}，一边足够。普通格原子取确定真值，拒绝真号在恒等测试即失败。设子式共同边数为 $z$。以下重复使用一个事实：若前提含有同一命令的全部实例前提，则一边可推出该命令的拒绝，因为暂加命令后立即闭合，再作无绑定抽象。
+
+\lead{合取}
+记 $p=K[a,b],q=[Ka',Kb']$。若 $p,q$ 同真，暂加 $a,b$。由子式冲突及抽象，$z+1$ 边得 $Ka',Kb'$，代入 $q$ 闭合。抽象去 $a,b$ 得 $[a,b]$，与 $p$ 闭合，共 $z+2$ 边。若 $Kp,Kq$ 同真，按 $a,a'$ 和 $b,b'$ 依次分支。当有 $a,b$，一边得 $p$。有 $a'$ 时暂加 $Ka',Kb'$ 即与 $a'$ 冲突，故一边得 $q$，有 $b'$ 同理。两次分支合计至多 $1+2(1+z)$ 边。
+
+\lead{全称}
+记 $p=[x;G_x,Ka(x)],q=K[x;G_x,a'(x)]$。在 $p,q$ 下暂加合格 $x$ 和 $a'(x)$，$z+1$ 边得 $Ka(x)$，与 $p$ 冲突。抽象后与 $q$ 冲突。在 $Kp,Kq$ 下暂加合格 $x$ 和 $Ka(x)$。若再加 $a'(x)$，一边得 $q$，故两边得 $Ka'(x)$，再用子式的两拒绝冲突。抽象得 $p$，与 $Kp$ 闭合，共至多 $z+3$ 边。
+
+析取及存在交换两号，分别同上。递推 $z_0=1,\ z_{e+1}=2z_e+3$ 给出所称界。最低高度取推理中所有秩及 $11$ 的最大值即可。
+\end{proof}
+
+\subsection{只检查低资格的守卫}
+固定 $\varphi(\vec p,x)$，$\vec p$ 包括目标正格 $c$，参数完整合格。构造理解标签时，低输入 $x<c$ 有时仅能保证 $H_x$，没有 $E=E_{\Cell(x)}$。用以下两个带守卫的类型处理这种输入，
+\begin{equation}\label{guard}
+ B^+(\vec p,x)=K[E,D^+],\qquad
+ B^-(\vec p,x)=[KKE,KD^-].
+\end{equation}
+它们在同格内仍单调。
+\begin{lemma}\label{guardlem}
+在 $x<c,H_x$ 下，两种 $B$ 号同真、两种 $B$ 号的拒绝同真分别一致闭合。若再有 $E$，则 $B^\eps,D^{-\eps}$ 一致闭合。若 $x,y$ 同格、同有低资格，且 $y\preceq x$，有
+\begin{equation}\label{mono}
+ B^\eps(\vec p,x),\ KB^\eps(\vec p,y)\ \fa\ \bot .
+\end{equation}
+\end{lemma}
+\begin{proof}
+按 $E,KE$ 分支，两者及其两拒绝各自因应用而闭合。在 $E$ 支，$x$ 完整合格，把 $E,KE$ 当作第一对号，按引理 \ref{two} 的合取推理即可。此时 $D^-$ 推出 $KD^+$，继而给 $[E,D^+]$，排除 $B^+$。$E,D^+$ 推出 $KKE,KD^-$，排除 $B^-$。在 $KE$ 支，暂加 $E,D^+$ 立即冲突，得 $[E,D^+]$。暂加 $KKE,KD^-$ 也立即冲突，得 $B^-$。这就排除两号或两拒绝同真。由分支边数，两种冲突可统一取 $g=2z_e+4$。
+
+由 $B^\eps(\vec p,x)$ 经抽象在 $g+1$ 边得 $KB^{-\eps}(\vec p,x)$。拒绝逆单调，故得 $KB^{-\eps}(\vec p,y)$。与原有的 $KB^\eps(\vec p,y)$ 再用 $g$ 边闭合。侧条件同格、低于目标格及预序均沿延展和共同作用保持。
+\end{proof}
+
+以后固定
+\begin{equation}\label{budget}
+ N=2g+1,\qquad
+ d=\max(10,\operatorname{rk}D^+,\operatorname{rk}D^-)+8 .
+\end{equation}
+$N$ 覆盖 \eqref{mono} 的两个方向，$d$ 覆盖守卫、资格和相应拒绝的秩。取 $H\ge d+2$，足以容纳下文的比较命令。至此没有假定任何一个理解标签已经存在。
+
+\section{理解标签的构造与合法性}\label{sec:make}
+我们要在格 $c$ 找到标签 $Z$，使未来任何完整合格的低输入都按 $\varphi$ 读出。困难在于，若事后把 $Z$ 添入量词域，则 $\varphi$ 的旧计算可能失效。下面在预先枚举好的域中定位一个记录。顺序是先指定所有读数，再填两位，最后核对它已在原始域中。
+
+\subsection{来源只保留有限前缀}
+取可用列 $O$ 和其上的完整合格参数 $\vec p$，包括正格 $c$。对 $J\in\act$ 和 $JO_d<v<s$，在时刻 $v$ 使用来源资料
+\[
+ \lambda=(JO_0,\ldots,JO_d,J\vec p,Jc).
+\]
+参数像取在 $JO_0$。以这份实际资料为指标，记待定位的记录为 $Z(\lambda,v)$，格为 $Jc$。若 $Kv\le w<s$，指定 $(w,K)$ 槽取 $Z(K\lambda,w)$。因 $KJO_d<Kv\le w$，新来源可用。若 $\Fix(K,v)$，整份资料不动，包括参数在原首时刻的值。以后再作用的资料也相同。这里允许 $JO_H=s$。以下把当前来源改记为 $(O_{\le d},\vec p,c)$，不使用此前缀以外的原型坐标。
+
+对 $x<c$ 和 $v=t_0<t_1<t_2<t_3<s$，规定 $P^\eps(Z,x;t)$ 成立，当且仅当存在 $W\in\act$ 和一条完整可用链满足
+\begin{equation}\label{read}
+\begin{gathered}
+ \Fix(W,a_c),\qquad S^0\to S^1\to\cdots\to S^N,\qquad S^N_H<t_3,\\
+ S^0_j=WO_j\quad (j\le d),\qquad S^0_j=t_j\quad(j\le2),\\
+ B^\eps(W\vec p,x;S^0).
+\end{gathered}
+\end{equation}
+$W\vec p$ 在 $WO_0=v$ 取值。守卫在所有已经枚举的原始域上计算，输入在定义读数时不必合格。域外保持假、真。
+
+末位上闭和输入单调性显然。若 $ht_3<s$，把整链施 $h$，因 $hS^N_H<ht_3$ 仍合法。取 $h\bat W$，由 \eqref{acteq} 得变换后的各式及固定要求，故协变。若 $\Fix(h,a_c)$，在比较时刻，新来源 $h\lambda$ 的读数见证 $W$ 可换为原来源的 $Wh$。因为 $ha_c\ge a_c$，$W$ 也固定 $a_c$ 以下，原来的链、输入和守卫值均可沿用。由此得到 \eqref{rollback}，包括延到更晚时刻的情形。
+
+\subsection{两个位如何保存测试结果}
+以下 $[y<c;\ldots]$ 表示将 $\Cell(y)<c$ 和 $H_y$ 列入绑定前提，省去高资格。对指定来源定义
+\begin{equation}\label{storetests}
+ L_0=[y<c;P^+(Z,y),P^-(Z,y)],\quad
+ D_1=KL_0,\quad D_2=[y<c;KP^+(Z,y),KP^-(Z,y)] .
+\end{equation}
+这里 $D_1,D_2$ 是临时测试，区别于公式的两号 $D^\pm$。$L_0$ 秩五，两个测试秩七，其拒绝秩九。它们只用容器的格与各槽读数，低输入的资格由既有域提供。
+
+对 $\Fix(h,a_c)$，把变换前后的来源延至同一允许时刻，记为 $Z,hZ$，有
+\begin{equation}\label{backD}
+ D_i(hZ;T)\ \Longrightarrow\ D_i(Z;T)\qquad(i=1,2).
+\end{equation}
+事实上在任何再作用 $J$ 后，$Jhc,Jc$ 的被动界相同。将 $J\bat h$ 用于 $J$ 作用后的原来源，因 $(J\bat h)J=Jh$，回退给前者读数蕴涵后者读数。若还需延展，比较时刻 $w\ge Jhv$ 保证 $Jv\le Jhv\le w<s$。各次绑定的低输入域和资格都相同。对 $D_1$，读数蕴涵在 $L_0$ 中逆转一次，在最外层 $K$ 再逆转一次。对 $D_2$ 先由 $K$ 逆转，再由绑定逆转。两者即得 \eqref{backD}。
+
+在所有读数确定后，规定
+\begin{equation}\label{store}
+ S_i(Z;v)\ \Longleftrightarrow\
+ \exists W\in\act\ \bigl(\Fix(W,a_c)\land O_d<WA^c_0
+           \land WA^c_9<v\land D_i(Z;WA^c)\bigr).
+\end{equation}
+右端在同一来源的时刻 $WA^c_0$ 读取测试。此时刻比 $v$ 早，但所需读数已全部确定。两位延展上闭。若 $hv<s$，见证改为 $h\bat W$，有 $hO_d<hWA^c_0$ 及 $hWA^c_9<hv$，测试由协变保持。位和读数都只依赖实际来源，故固定 $v$ 以下的作用满足所需的固定约定。
+
+\begin{lemma}\label{extract}
+设来源在 $T_0$ 可用，$Q$ 见证 $E_c(T)$。若 $D_i(Z;T)$ 且 $T\to V$，则 $S_i(Z;V_0)$。若 $S_i(Z;T_0)$，则 $KD_i(Z;T)$ 不能成立。
+\end{lemma}
+\begin{proof}
+前一断言用 $W=Q$，因为 $O_d<T_0=QA^c_0$，$QA^c_9=T_9<V_0$。后一断言取 \eqref{store} 的见证 $W$，有
+\[
+ QWA^c_9<QT_0\le QT_9\le T_{10}<s .
+\]
+故所存测试可搬到 $QWA^c$。先得 $D_i(QZ;QWA^c)$，再用 \eqref{backD} 得 $D_i(Z;QWA^c)$。原来源在此时刻仍可用，因为 $QWA^c_0\ge WA^c_0>O_d$。令 $I=Q\bat W$，则 $Qa_c=T_0$ 且 $\Fix(I,T_0)$ 成立，并且 $IT_j=QWA^c_j$（$j\le9$）。于是 $IZ$ 是原记录的延展，$IT_9<s$。在 $I$ 处检验 $KD_i$ 就被刚得到的测试否定。
+\end{proof}
+
+\begin{prop}\label{legal}
+上述字段给出原始域中的合法记录，槽取指定来源的记录。
+\end{prop}
+\begin{proof}
+检验 \eqref{conf}。完整资格下，若两读数同真，则在 $KL_0$ 的每个有效测试作用 $J$ 下，$JT_7<s$，可将输入的像及两读数代入 $L_0$，使 $L_0$ 失败。因此 $D_1$ 成立。若有后继 $V$，由引理 \ref{extract} 存成 $S_1$，与传到 $V$ 的 $KS_1$ 冲突。若两个拒绝读数同真，则在每个 $JT_9<s$ 的测试中，输入像使 $D_2$ 失败，故 $KD_2$ 成立。这与 $S_2$ 及引理 \ref{extract} 冲突。
+
+最后按 $v$ 递减归纳。严格未来槽已匹配到合法记录。相同来源的全部字段和未来槽相同，故在无重复枚举中有同一编号。自槽对应固定 $v$ 以下的作用，其来源不变。槽复合按来源复合，固定要求亦已检验。这样本记录通过第 \ref{sec:raw} 节全部测试，必在原枚举中。在此证明以前使用的槽等式只涉及显式来源、字段和已建的输入。整个过程未增大量词域。
+\end{proof}
+
+\section{比较命令与有界理解}\label{sec:compare}
+接下来把记录的读数与原公式联系起来。固定第 \ref{sec:make} 节的来源。用 $P^\eps$ 简记 $P^\eps(Z,x)$，$B^\eps$ 简记 $B^\eps(\vec p,x)$。所需的两个方向对每个号分别为
+\begin{equation}\label{compare}
+ [x<c;B^\eps,KP^\eps],\qquad [x<c;P^\eps,KB^\eps].
+\end{equation}
+两式仅要求低资格。它们将成为以后一直保留的语法要求，而来源资料只在证明这些要求可实现时使用。
+
+\begin{lemma}\label{commands}
+对链 $O\to T=T^0\to\cdots\to T^N\to V\to F$，在 $F$ 有 \eqref{compare}。
+\end{lemma}
+\begin{proof}
+先在 $T$ 将各命令的末位放宽到 $V_H$。测试任意 $J$ 满足 $JV_H<s$。这使 $O$ 至 $V$ 的链可整体搬运，来源和参数相应搬运，输入则是测试时刻的任意低资格输入。重命名后仍用原字母。此步不用搬运 $F$。取 $O\to T$ 的 $d+1$ 位见证 $Q$，则
+\begin{equation}\label{qbound}
+ QO_j=T_j\ (j\le d),\qquad QT_3\le QT_d\le T_{d+1}<s,\qquad
+ Q\vec p=\res{\vec p}{T_0}.
+\end{equation}
+
+\lead{从守卫到读数}
+设 $B^\eps,KP^\eps$ 同真，取 $T\to V$ 的三位见证 $h$。因
+\[
+ hT^N_H<hV_0\le hV_2\le V_3<s ,
+\]
+整段 $hT^0,\ldots,hT^N$ 合法。用 $W=hQ$ 见证 \eqref{read}。它固定 $a_c$ 以下，$hQO_j=hT_j$ 对 $j\le d$ 成立，且 $hT_j=V_j$ 对 $j\le2$ 成立。守卫由协变得到，其中 $h$ 固定 $T_0$ 以下，故输入和 $Z$ 都只是延展。于是 $V$ 有读数，与沿边传来的拒绝冲突。整链顶端的界来自 $T^N_H<V_0$。
+
+\lead{从读数到守卫}
+设 $P^\eps,KB^\eps$ 同真，取 \eqref{read} 的见证 $W,S^i$。置
+\[
+ I=Q\bat W,\qquad R=Q\bat Q,\qquad Y^i=QS^i .
+\]
+由 \eqref{acteq}、\eqref{read}、\eqref{qbound} 得
+\begin{equation}\label{compress2}
+\begin{aligned}
+ Y^N_H&<QT_3\le T_{d+1}<s,\\
+ Y^0_j&=QWO_j=IQO_j=IT_j &&(j\le d),\\
+ Y^0_j&=QT_j=QQO_j=RT_j &&(j\le2).
+\end{aligned}
+\end{equation}
+第一行保证新链完整可用。第二行使 $I$ 可搬运 $\vec p$ 的完整资格、$x$ 的低资格及 $KB^\eps$，于是在 $Y^0$ 有 $KB^\eps(I\vec p,Ix)$。第三行加上 $\Fix(R,T_0)$，使 $x$ 本身的延展也有低资格，因为只用到第二位。
+
+记 $b=\Cell(x)$。若 $b$ 为正，则 $A^b_9<p_c<a_c<O_0$。$Q$ 固定 $O_0$ 以下，$I$ 固定 $Qa_c=a_c$ 以下，二者都固定 $b$。底格也固定。由引理 \ref{pre}，在同一时刻 $Y^0_0$ 有
+\[
+ Ix\preceq\res x{Y^0_0},\qquad Qx\preceq\res x{Y^0_0}.
+\]
+把 \eqref{read} 中的守卫施 $Q$，由 $QW\vec p=IQ\vec p$ 及槽合成，得到 $B^\eps(I\vec p,Qx)$，这里右式中 $\vec p$ 先延至 $T_0$。由单调性得 $B^\eps(I\vec p,\res x{Y^0_0})$。此步不要求 $Qx$ 合格。现在 $b=Ib<Ic$，以 $Ic$ 为共同上格，用 \eqref{mono} 于 $Ix\preceq\res x{Y^0_0}$，在 $Y^0,\ldots,Y^N$ 上闭合。没有用到 $Ic=c$，也没有用到 $IT_H,QT_H<s$。
+
+两个方向的宽末位测试均已通过。回到原链，因 $V_H<F_0$ 且 $T\to F$，由传递规则得普通命令。
+\end{proof}
+
+\begin{prop}\label{compfinite}
+在充分高、充分长的可用链首列给定完整合格的参数组（包括正格 $c$），则可在固定条数的边之后得到格为 $c$ 的完整合格标签 $Z$ 及全部 \eqref{compare}。对完整合格低输入，$P^\eps(Z,x),D^{-\eps}_\varphi(\vec p,x)$ 一致闭合。所需边数及最低高度均可从公式码统一算出。
+\end{prop}
+\begin{proof}
+先用 $N+3$ 边取得引理 \ref{commands}。设某个低资格输入使两读数同真。暂加 $B^+$，由守卫两号冲突抽象得 $KB^-$，与负号的第二命令冲突。撤去临时前提，抽象得 $KB^+$，再与正号的第二命令冲突。抽象去输入得 $L_0$。若两个读数的拒绝同真，由第一对命令分别抽象得 $KB^+,KB^-$，由引理 \ref{guardlem} 闭合，抽象去输入得 $D_2$。这些推理至多再费 $g+3$ 边。
+
+$E_c$ 由传递保持。由 $D_2$ 存出 $S_2$，由 $L_0$ 先得 $KKL_0=KD_1$，暂加 $S_1$ 用引理 \ref{extract} 闭合，抽象后得 $KS_1$。这两项共再用两边足够。这里涉及取出的推理只对指定来源族使用。该侧条件在压缩时仍保持，因为来源对共同作用和延展封闭。故完整资格及比较命令可取总边数 $N+g+8$。此后对完整低输入，$D^{-\eps}$ 由引理 \ref{guardlem} 推出 $KB^\eps$，与 $P^\eps$ 及第二命令冲突。最后一步只用普通类型，已与来源无关。
+\end{proof}

@@ -1,0 +1,3746 @@
+% !TeX program = xelatex
+% Compile this standalone file three times with XeLaTeX.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=16pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,booktabs,array,xcolor,fancyhdr,titlesec,needspace}
+\IfFontExistsTF{Noto Serif CJK SC}
+  {\setmainfont{Noto Serif CJK SC}[BoldFont={Noto Serif CJK SC Bold}]}
+  {\setmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf]}
+\IfFontExistsTF{Noto Sans CJK SC}
+  {\setsansfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]}
+  {\setsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]}
+\setmonofont{lmmono10-regular.otf}
+\IfFontExistsTF{Noto Serif CJK SC}
+  {\newcommand{\latinword}[1]{#1}}
+  {\newfontfamily\latinface{lmroman10-regular.otf}
+   \newcommand{\latinword}[1]{{\latinface #1}}}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1.15pt
+\definecolor{ink}{HTML}{163954}
+\definecolor{greenblue}{HTML}{12665F}
+\usepackage[unicode,colorlinks,linkcolor=ink,urlcolor=greenblue,citecolor=greenblue,
+  bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=1,
+  pdftitle={经典 Laver 表与有界 Wholeness 公理},
+  pdfsubject={首行周期无界性与统一算术反射的双向归约}]{hyperref}
+\usepackage{bookmark}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2pt plus 0.4pt}
+\linespread{1.23}
+\raggedbottom
+\emergencystretch=2em
+\clubpenalty=7500 \widowpenalty=7500 \displaywidowpenalty=7500
+\allowdisplaybreaks[1]
+\setcounter{secnumdepth}{2}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{\thesection}{.8em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{greenblue}}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus .4ex}{.6ex}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{}}
+\fancyhead[L]{\small\sffamily\color{ink}经典 Laver 表与有界 Wholeness 公理}
+\fancyhead[R]{\small\sffamily\color{ink}\leftmark}
+\fancyfoot[C]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newtheoremstyle{zh}{6pt}{5pt}{\normalfont}{}{\sffamily\bfseries\color{ink}}{．}{.4em}{}
+\theoremstyle{zh}
+\newtheorem{lemma}{引理}[section]
+\newtheorem{prop}[lemma]{命题}
+\newtheorem{defn}[lemma]{定义}
+\newtheorem*{mainthm}{主定理}
+\renewenvironment{proof}[1][证明]{\par\pushQED{\qed}\normalfont
+  \noindent{\sffamily\bfseries\color{ink}#1}\quad\ignorespaces}
+  {\popQED\par\smallskip}
+\renewcommand{\refname}{参考文献}
+\newcommand{\lead}[1]{\par\noindent{\color{ink}\sffamily\bfseries #1}\quad}
+\newcommand{\PA}{\mathsf{PA}}
+\newcommand{\ZF}{\mathsf{ZF}}
+\newcommand{\ZFC}{\mathsf{ZFC}}
+\newcommand{\LT}{\mathrm{LT}}
+\newcommand{\CL}{\mathrm{CL}}
+
+\newcommand{\Con}{\operatorname{Con}}
+\newcommand{\Prf}{\operatorname{Prf}}
+\newcommand{\Sat}{\operatorname{Sat}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\Ord}{\operatorname{Ord}}
+\newcommand{\Def}{\operatorname{Def}}
+\newcommand{\num}[1]{\overline{#1}}
+\newcommand{\cc}{\mathfrak c}
+\newcommand{\ddc}{\mathfrak d}
+\newcommand{\Cell}{\operatorname{cell}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\act}{\mathcal M}
+\newcommand{\fa}{\Rightarrow_{\mathrm{fin}}}
+\newcommand{\res}[2]{#1|_{#2}}
+\newcommand{\bd}{\mathbf 0}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\pair}[1]{\langle #1\rangle}
+\newcommand{\cp}[1]{\ulcorner #1\urcorner}
+\newcommand{\ax}{\operatorname{Ax}}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\opn}{\operatorname{Open}}
+
+\newcommand{\Seq}{\operatorname{Seq}}
+\newcommand{\satset}{\operatorname{Sat}_{\rm set}}
+\newcommand{\nm}{\operatorname{Num}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\UU}{\mathcal U}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\bat}{\mathrel{\triangleright}}
+\newcommand{\tru}{\mathsf t}
+\newcommand{\fls}{\mathsf f}
+\newcommand{\linkref}[2]{\hyperref[#1]{#2}}
+
+\newtheorem{theorem}[lemma]{定理}
+\newtheorem{cor}[lemma]{推论}
+\newtheorem{remark}[lemma]{注}
+\newcommand{\Wzero}{W^-}
+\newcommand{\Wplus}{W^+}
+\newcommand{\THuge}{T_{\rm H}}
+\newcommand{\TE}{T_E}
+\newcommand{\RFN}{\operatorname{RFN}}
+\newcommand{\prov}{\operatorname{Pr}}
+\newcommand{\WA}{\mathrm{WA}}
+\newcommand{\Th}{\operatorname{Th}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\providecommand{\upharpoonright}{\restriction}
+\newcommand{\Num}{\operatorname{Num}}
+\renewcommand{\contentsname}{目录}
+\setcounter{tocdepth}{1}
+\setlength{\hfuzz}{0pt}
+\begin{document}
+\thispagestyle{plain}
+\pdfbookmark[1]{摘要与读法}{start}
+\noindent{\color{greenblue}\sffamily 数理逻辑\quad / \quad 证明论与集合论\hfill 2026 年 12 月 13 日}\par
+\vspace{3pt}\noindent{\color{ink}\rule{\linewidth}{.8pt}}\par
+\begin{center}
+\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{21}{29}\selectfont 经典 Laver 表与有界 Wholeness 公理}\par
+\vspace{9pt}
+{\large 首行周期无界性、统一算术反射与逐阶巨大基数}
+\end{center}
+\medskip
+\lead{摘要}
+记 $p_n$ 为 $2^n$ 阶经典 Laver 表首行的最小正周期。我们在一阶皮亚诺算术内把 $p_n$ 的无界性与 $\ZF+\WA_0$ 的统一算术存在反射相互归约。在这个集合论中，非平凡初等自嵌入 $j$ 对纯成员公式初等，允许有界的含 $j$ 分离，不使用选择公理或含 $j$ 的替代。上界通过成员迹的最小实现高度下降，将有限长临界列转成一张经典有限表。下界在每次有限试验中用同一张表安排当次所需的参数名和像名，用保存来源的记录判断以后才出现的输入。由此在外延商中取得每个集合上的限制图。再用纯秩层方案和有限临界列上的强迫提升，证明加上选择后全部算术后果不变，并给出标准大基数刻画。若首行周期无界，对逐阶巨大基数方案的每个可证全函数 $g$，在所有充分大的 $k$ 上，首行周期首次达到 $2^k$ 的表级都严格大于 $g(k)$。
+
+\begin{mainthm}
+写 $\LT$ 为 $\forall k\in\NN\,\exists n\ge1\ (p_n\ge 2^k)$，$\Wzero=\ZF+\WA_0$。按第 \ref{sec:statement} 节的编码，
+\begin{equation}\label{main}
+\PA\vdash
+\LT\ \longleftrightarrow\
+\RFN^{\rm arith}_{\Sigma^0_1}(\Wzero)\
+\longleftrightarrow\
+\RFN^{\rm arith}_{\Pi^0_2}(\Wzero).
+\end{equation}
+另设 $\THuge$ 为 $\ZFC$ 加上对每个正整数 $n$ 各一条“存在 $n$-巨大基数”的递归方案。$\PA$ 证明 $\Wzero$、$\Wplus=\ZFC+\WA_0$ 与 $\THuge$ 的算术可证谓词对所有算术闭句码一致。故它们等一致，且 \eqref{main} 中的理论也可换为 $\THuge$。
+令 $q(k)=\min\{n\ge1:p_n\ge2^k\}$。在 $\PA+\LT$ 中，每个有 $\THuge$ 全性证明的确定型递归程序 $g$ 都满足 $\exists k_0\,\forall k\ge k_0\ (g(k)<q(k)-1)$。
+\end{mainthm}
+
+\lead{证明的两条路线}
+要得到一个指定的周期门槛，只要在对象理论中写出有限多个 $j$ 项。逐个产生这些证明的算法在 $\PA$ 中验证。将它们合成关于所有门槛的一条定理，所用的是反射。反向的困难在于取得同一个嵌入在每个集合上的整张图。给已列出的有限多个点各取像还不够。第 \ref{sec:graph} 节的定理 \ref{thm:graph} 先确定一个记录，再对任意迟到的点读出它的像。
+
+\lead{读法}
+第 \ref{sec:upper} 节独立完成上界。下界从第 \ref{sec:col} 节起。只读纯语言版本，可在得到命题 \ref{prop:amenable} 后先看推论 \ref{lower:puresound} 和算术见证的返回。第 \ref{sec:transfer} 节给出不使用 $\LT$ 的可证谓词比较。第 \ref{sec:strength}、\ref{sec:choice} 节分别讨论全称化与选择公理。第 \ref{sec:huge} 节给出有选择时的测度刻画。第 \ref{sec:self-choice}、\ref{sec:lift} 节证明选择转移，定理 \ref{comparison:all} 汇合各项比较。第 \ref{sec:growth} 节先限制一次实现中的见证，再构造容纳原输入的同步链，给出定理 \ref{growth:main} 和推论 \ref{growth:program} 的增长界。
+\clearpage
+\begingroup
+\linespread{0.96}\small
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\clearpage
+\section{原题与比较原则}\label{sec:statement}
+\subsection{有限表及问题的由来}
+$A_n$ 的底集是 $\{1,\ldots,2^n\}$，约定 $2^n+1$ 循环回到 $1$。运算由
+\[
+ x*_n1=x+1,\qquad x*_n(y*_nz)=(x*_ny)*_n(x*_nz)
+\]
+确定。把首行 $1*_ny$ 按长度 $2^n$ 循环延拓到所有正整数，定义 $p_n$ 为使全部 $y$ 满足 $1*_n(y+p_n)=1*_ny$ 的最小正整数。例子是 $A_1$ 的首行恒为 $2$，$A_2$ 的首行为 $2,4,2,4$。每一阶的表都能用有限运算构造，问题在于最小正周期能否越过每个给定的二幂。把这条全称存在句记为 $\LT$，如 \eqref{main} 所用。
+
+Laver 的嵌入代数工作 \cite{laver} 给出从秩层自嵌入产生左自分配运算的方法。Dougherty 与 Jech \cite{dj} 在有限表与嵌入代数之间建立了具体联系，并在第九节说明逐个有限阶的大基数已经足以给出相应的非零性。下文直接在无选择的纯集合论中证明所需的有限阶版本。相反方向采用列与命令的办法，这一办法在 \cite{atlas} 中用于有限阶算术和 Zermelo 集合论。本文将每份实现限制在一张有限表内。我们需要使这些试验产生包含有界限制图的模型，而且要把模型内的算术存在见证送回背景算术。
+
+\subsection{有界 Wholeness 公理}
+本文采用经典一阶逻辑。$\ZF$ 的语言只有等号和成员关系。公理为外延、空集、配对、并集、幂集、无穷、基础以及纯公式的分离和函数式替代，允许任意有限列参数。$\ZFC$ 再加每个集合可良序化。考虑增加一元函数 $j$ 后的理论
+\[
+ \Wzero=\ZF+\WA_0,\qquad \Wplus=\ZFC+\WA_0 .
+\]
+附加公理恰为下列三类。
+\begin{enumerate}
+\item $\exists x\, (j(x)\ne x)$。
+\item 对每个纯公式 $\phi$，有
+$\forall\vec x\,(\phi(\vec x)\leftrightarrow\phi(j\vec x))$。这里 $j\vec x$ 表示逐个参数取像。
+\item 允许含 $j$ 的有界公式分离。项由变量及 $j$ 递归构成，量词为 $\forall x\in t$ 或 $\exists x\in t$，界项 $t$ 不含所绑定的 $x$。允许参数。
+\end{enumerate}
+替代和初等性都只对纯公式采用。$\Wzero$ 中对选择公理本身不作断定。Wholeness 公理与有界版本分别见 Corazza \cite{corazza} 与 Hamkins \cite{hamkins}，无选择的版本见 Jeon \cite{jeon}。特别要区分对每个集合取得一张限制图和对任意数长收集迭代。这一区别在第 \ref{sec:strength} 节有严格的证明论后果。
+
+\subsection{只用纯集合论的方案}
+对 $m\in\omega$，令 $E(m)$ 为以下一个纯公式。有极限序数 $\omega<\lambda<\mu$，以及集合函数 $e:V_\lambda\to V_\mu$，满足
+\begin{enumerate}
+\item $e$ 为两个成员结构之间的初等嵌入。初等性通过集合结构的满足关系定义，量化其全部公式码和适长的参数列。
+\item $e$ 有最小移动序数 $u_0$，并有长 $m+1$ 的函数 $u$ 从该点起算，使
+$u_{i+1}=e(u_i)$（$i<m$）且 $u_i<\lambda$（$i\le m$）。
+\end{enumerate}
+用 $\nm_0(v)$ 表示 $v$ 没有成员，用
+\[
+ \nm_{m+1}(v)\equiv
+ \exists w\bigl(\nm_m(w)\land
+       \forall z\,(z\in v\leftrightarrow z\in w\lor z=w)\bigr)
+\]
+递归写出数码，替换时避开变量捕获。$E(\bar m)$ 缩写为存在一个满足 $\nm_m$ 与 $E$ 的值。取递归理论
+\begin{equation}\label{scheme}
+ \TE=\ZF+\{E(\bar m):m\in\NN\}.
+\end{equation}
+各条公理的秩层与见证可以不同。我们没有把它们合为内部的一条 $\forall m\in\omega\,E(m)$。
+
+\subsection{有限码与证明谓词}
+为固定细节，可用 $\pair{x,y}=2^x(2y+1)$ 和空表 $0$ 作首尾表编码。非空表的首项为二进赋值，尾表为奇部减一后除二。两个分量都小于原码。树以“构造子编号、子码表”成对，变量以编号表示。于是取子式、改名、替换、取对偶、相对化、判定自由出现及核对推理的操作都可按码作有界回溯或原始递归。对公式采用固定次序的自由变量表。赋值也可扩充为覆盖最大变量编号的整段序列，未使用的位置不影响值。两种做法的互换由取子序列和补默认元给出。
+
+取经典 Hilbert 演算，基本联结词用 $\neg,\to,\forall$。命题部分用 $A\to(B\to A)$、蕴涵的分配公理及 $(\neg B\to\neg A)\to(A\to B)$。量词公理为全称实例化和
+\[
+ \forall x(A\to B)\ \to\ (A\to\forall x B)\qquad (x\text{ 不在 } A\text{ 中自由出现}) .
+\]
+用等号自反及可代换公理，代入均要求可自由代入。规则为分离规则与全称推广，非逻辑公理取全称闭包。证明是标注公理来源或较早行号的公式表。对方案记录生成公式或 $m$，按模板重建核对。也可从式码解析标注，因 $\nm_m$ 嵌套 $m$ 次，候选 $m$ 不超过式长。规定
+\[
+ \bot=\neg\forall v\,(v=v),\qquad
+ \Con(T)\equiv\forall d\,\neg\Prf_{T}(d,\cp{\bot}).
+\]
+这是通常的原始递归证明检查。下文对双号使用否定规范形，先消去蕴涵，再以正、负两个递归分支将否定推到原子。按语法归纳，两个分支对应原式和否定。
+
+\lead{归纳约定}
+给定一个固定算术关系 $R(i,x)$，若对 $i<n$ 均有见证，则 $\PA$ 对 $k\le n$ 归纳可得长 $k$ 的见证表。空表开始，向末尾接上一项即可。可先取最小见证，亦可让下一步依赖已有前缀。由此可以取有限最大值、拼接有限证明、对任意长的参数表逐项取代表。这条观察对含无界数量词的算术关系也适用。它不提供对所有 $n$ 同时作选择的集合。
+
+\subsection{反射所用的句类}
+$\PA$ 允许把指数作为保守的定义扩张。算术式 $\phi$ 的翻译 $\widehat\phi$ 把变量限制到 $\omega$，数按有限序数解释，运算用有限递归的函数图，术语逐层引入取值变量。$\ZF$ 证明这些图总且单值，并验证 $\PA$ 的每条公理。对归纳实例，用纯分离取 $\omega$ 中满足公式的子集。由此逐行翻译任何算术推导的操作在 $\PA$ 内可验证。以下 $\prov_T(q)$ 表示 $\exists d\,\Prf_T(d,q)$。
+
+有界算术式的真值按语法树求值，项的值和每个有界量词的整个有限区间均写入计算记录。对给定式码、赋值，$\PA$ 证明存在唯一计算结果。项用树归纳。量词步先求界，再按该区间长度归纳拼接子式计算，故对任意内部式码都有分解方程。$\Sigma^0_1$ 取一块存在量词接有界矩阵，$\Pi^0_2$ 取一块全称量词后接此形式，允许空块。定义 $\Tr_\Gamma(b,\vec a)$ 为依次用元组码解释这些块以及用上面的有界求值解释矩阵。规定
+\begin{equation}\label{reflection}
+\begin{aligned}
+ \RFN^{\rm arith}_{\Gamma}(T)\ \equiv\
+ \forall b,\vec a,d\ \big[&
+ \operatorname{Form}_\Gamma(b,|\vec a|)
+ \land\Prf_T(d,\cp{\widehat{b(\overline{\vec a})}})\\
+ &{}\longrightarrow\Tr_\Gamma(b,\vec a)\big].
+\end{aligned}
+\end{equation}
+式中 $b$ 在引号内指按码操作，$\operatorname{Form}$ 检验自由变量表与赋值长度。对闭句取空赋值。全称量词包括所有内部公式和证明码。在这些约定下，主定理说的是两个算术句间的归约。它没有给出实际集合宇宙中的大基数存在断言。
+
+把 $\sigma(k)$ 写成“有 $n\ge1$ 使 $p_n\ge 2^k$”的存在式。见证附上表长、所有表项及幂的有限计算。表可按基数 $2^n+1$ 存为一数，投影验算、表规则以及每个较小候选周期有一处不符都只有有界量词，故这是固定的 $\Sigma^0_1$ 公式。引理 \ref{table} 在 $\PA$ 中保证它与原表述一致。
+\section{有限表与截断作用}\label{sec:tables}
+\subsection{从递推得到经典表}
+在 $A_s$ 中以 $0$ 表示末项 $2^s$，其余项照常。所有关于行号的加减均模 $2^s$。允许 $A_0$ 为单点表。经典规定是
+\[
+ a*1=a+1,\qquad a*(b*c)=(a*b)*(a*c).
+\]
+由此 $a*(b+1)=(a*b)*(a+1)$。下述证明也固定首行周期的算法，参见 \cite{dj}。
+
+\begin{lemma}\label{table}
+各阶表存在且唯一。零行为恒等，$a*0=0$。非零行在首次正回零前严格递增，非零值都大于行号。首次正回零位置为最小正周期，整除表长。降阶余数映射保运算，升一阶时同余行的周期保持或加倍。
+\end{lemma}
+\begin{proof}
+先证唯一性。由 $0*1=1$ 和递推沿列得零行为恒等。按非零行号从大到小归纳。首值若非零就大于行号。只要当前值非零，下一值由已知的更大行给出，或为零或更大。零后从首值重启。第 $2^s$ 项必为零，否则再走一步不可能得到首值。首值为零的末个非零行恒零。这也说明首次回零后各段完全重复，回零恰在周期的倍数处。
+
+反过来由大小 $d$ 的表构造大小 $2d$ 的表。置零行为恒等，逐行降序从第零项零起按递推生成。增长性由已构造的行保证。投影到大小 $d$ 后初值及每次递推都与旧表相同，包括投影行号为零的情形。设旧行周期为 $p$。新行前 $p-1$ 个正项不能回零，第 $p$ 项是 $0$ 或 $d$。后一情形在 $2p$ 前不能回零，第 $2p$ 项投影为零且不能再为 $d$，故为零。因 $2p\mid2d$，循环相容。新零行的周期也恰为旧零行周期的两倍。
+
+最后验证左自分配律。任一变量为零时直接代入。对 $a$ 降序、再对 $b$ 降序、最后从 $c=0$ 逐步前进。由 $b*c$ 为零或大于 $b$ 可作第一步，由 $a*b$ 为零或大于 $a$ 可作第三步，
+\[
+\begin{aligned}
+ a*(b*(c+1))
+ &= (a*(b*c))*(a*(b+1))\\
+ &= ((a*b)*(a*c))*((a*b)*(a+1))\\
+ &= (a*b)*((a*c)*(a+1))=(a*b)*(a*(c+1)).
+\end{aligned}
+\]
+第二步用了 $c$ 处的归纳假设和递推。这就完成了倍增构造。
+\end{proof}
+
+\subsection{有限作用的两种乘法}
+记 $v_s(0)=s$，其余取二进赋值，令
+\[
+ J_b(t)=v_s(b*2^t)\quad(0\le t\le s),\qquad
+ \Fix(J,u)\iff(\forall i<u)\ Ji=i .
+\]
+$s$ 是饱和点。映射复合从右向左，$JK(t)=J(K(t))$。
+
+\begin{lemma}\label{acts}
+有 $v_s(b*y)=J_b(v_s(y))$。各 $J=J_b$ 满足 $Js=s$、$Jt\ge t$，且若 $u<v$、$Ju<s$，则 $Ju<Jv$。非零行的首动点为 $v_s(b)$。全体行作用含恒等、对复合封闭，并对任意 $J,K$ 按行乘法定义作用 $J\bat K$ 使
+\begin{equation}\label{acteq}
+ (J\bat K)J=JK,\qquad
+ \Fix(K,u)\ \Longrightarrow\ \Fix(J\bat K,Ju).
+\end{equation}
+\end{lemma}
+\begin{proof}
+投影至第 $r$ 阶是否为零只问该阶行周期是否整除 $y$。周期是二幂，故只依赖 $v_s(y)$。投至第 $t$ 阶，输入 $2^t$ 为零。若 $Ju=r<s$，第 $r$ 阶周期整除 $2^u$，故第 $r+1$ 阶周期整除 $2^{u+1}$。这给出全部增长断言。
+
+若 $v_s(b)=r<s$，投至第 $r$ 阶得到恒等行，故固定 $r$ 以下。投至第 $r+1$ 阶得到行 $2^r$，增长性给其周期至多 $2^r$，故 $r$ 被移动。于是 $Jt=t<s$ 蕴涵逐点固定 $[0,t]$。
+
+左平移都是同态，且 $1$ 生成全表。左平移 $b,c$ 的复合与行 $b*(c+1)-1$ 的左平移在 $1$ 上相同，因而相同。取赋值得复合封闭。若 $J=J_b,K=J_c$，取 $J\bat K=J_{b*c}$。左自分配律作用于 $b,c,2^t$ 后取赋值得第一式，第二式用 $v_s(b*c)=Jv_s(c)$ 和首动点，零行按固定全段处理。这里及下文保留行号作作用的名字。即使两个行号诱导相同坐标映射，也不把它们的槽混用。由 $b*1=b+1$，左平移表示对行号忠实，故复合结合，恒等行是末行。第一式在行号上也成立，且
+\begin{equation}\label{rowid}
+ (JK)\bat P=J\bat(K\bat P),\qquad
+ (J\bat K)\bat(J\bat P)=J\bat(K\bat P).
+\end{equation}
+前一等式用左平移复合，后一等式就是左自分配律。
+\end{proof}
+
+\subsection{由无界性取得长轨道}
+令 $p_s$ 为行 $1$ 的最小正周期，对一张表中的 $a\ne0$，记
+\[
+ \gamma_0=v_s(a),\qquad \gamma_{i+1}=J_a(\gamma_i).
+\]
+我们只用以下算术输入
+\begin{equation}\label{cl}
+ \CL\equiv\forall n\ \exists s\ge1\ \exists a\in A_s\setminus\{0\}\quad \gamma_n<s .
+\end{equation}
+在 $\PA+\LT$ 中，对每个 $t$ 取一层 $r$ 使 $p_r\ge2^{t+1}$，故 $1*_r2^t\ne0$。置
+\[
+ j_*(t)=\min\{r\ge1:1*_r2^t\ne0\}-1 .
+\]
+由投影，首次非零时的赋值恰为 $j_*(t)$，且以后不变，所以第 $s$ 阶的 $J_1(t)=\min(s,j_*(t))$（$t\le s$）。从 $0$ 开始，按 $n$ 归纳形成 $n$ 步迭代表，取 $s$ 超过其全部项即可在该层用 $a=1$ 见证 \eqref{cl}。后文每次实现可重新选 $s,a$，无需相容行的无限序列。
+\section{从秩层嵌入到首行周期}\label{sec:upper}
+
+\begin{prop}[反射上界]\label{prop:upper}
+在 $\PA$ 中有
+\begin{align*}
+ \RFN^{\rm arith}_{\Sigma^0_1}(\Wzero)&\ \longrightarrow\ \RFN^{\rm arith}_{\Sigma^0_1}(\TE),\\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\TE)&\ \longrightarrow\ \LT .
+\end{align*}
+两个反射谓词都量化全部规定句类的公式码、适长的数参数表和证明码。
+\end{prop}
+
+证明分两层进行。在纯 $\ZF$ 中，我们从一段有限临界列造出一个有左单位的有限左自分配系统。
+其中左结合幂何时到达单位，决定系统有多大。右结合幂在给定步数内仍未到达单位，给出首行周期的下界。
+最后回到 $\PA$，逐码把秩层嵌入方案的公理行换成 $\Wzero$ 中的证明，并对周期见证使用算术反射。
+这里使用有限阶嵌入的思路可与 \cite{dj} 第~9~节比较。下文将把所用的嵌入限制在两个集合层之间，给出不依赖选择公理的证明。
+
+\subsection{有限单生成系统的左单位判据}
+
+在仅有一个二元运算 $*$ 的系统中，记 $L_a(b)=a*b$。左自分配律正说每个 $L_a$ 都是自同态。
+给定一个元素 $g$，定义
+\[
+ x_1=g,\qquad x_{i+1}=x_i*g,\qquad
+ R_0(g)=g,\qquad R_{j+1}(g)=g*R_j(g).
+\]
+前两式给左结合幂，后两式给右结合幂。
+先证明有限单生成左自分配系统分类中所需的情形，参见 \latinword{Drápal} \cite{drapal}。
+
+\begin{lemma}\label{upper:classification}
+若有限左自分配系统 $Y$ 由 $g$ 生成，且有左单位 $e$，则对某个 $n\ge0$，
+$(Y,g)$ 同构于 $(A_n,1)$，$e$ 对应末项 $0$。在 $A_0$ 中 $1$ 也指唯一的元素。
+\end{lemma}
+\begin{proof}
+一元项的高度规定为 $h(x)=0$，
+$h(U*V)=1+\max\{h(U),h(V)\}$。对每个一元项 $T$ 有
+\begin{equation}\label{upper:absorb}
+ T(g)*R_j(g)=R_{j+1}(g)\qquad(j\ge h(T)).
+\end{equation}
+变量情形即定义。若 $T=U*V$，省去取值参数 $g$，用 $j-1\ge h(U),h(V)$ 得
+\[
+ (U*V)*R_j=(U*V)*(U*R_{j-1})
+            =U*(V*R_{j-1})=U*R_j=R_{j+1}.
+\]
+从 $\{g\}$ 开始，每轮保留已有元素并添入它们的所有乘积，至多 $|Y|$ 轮即稳定。
+故 $j\ge |Y|$ 时 \eqref{upper:absorb} 对一切左因子成立。取左因子 $e$，
+知 $R_j(g)$ 从此恒为某个 $z$，且所有 $L_y$ 都固定 $z$。
+每个 $y\in Y$ 都能写成 $W(g)$，其中 $W$ 是有限个左平移的复合。
+确实，对表示项 $U*V$ 可先对 $V$ 作此表示，再复合 $L_{U(g)}$。
+于是充分大的 $j$ 满足
+\[
+ R_j(y)=W(R_j(g))=z.
+\]
+代入 $y=e$ 得 $z=e$。特别地，$y*e=e$，每个非空子代数都含 $e$。
+若 $L_y$ 满射，则它是有限集上的置换，而 $L_y^j(y)$ 最终等于不动点 $e$，故 $y=e$。
+
+对 $|Y|$ 归纳，单点情形已知。设 $|Y|>1$。对 $y\ne e$，像 $L_yY$ 是真子代数，
+有左单位 $e$，且由 $y*g$ 生成。由归纳假设它是带指定生成元的经典表。
+记 $d_y=|L_yY|$，这是二幂。$L_y$ 把 $x_j$ 送到该表中生成元的第 $j$ 个左结合幂，
+所以
+\begin{equation}\label{upper:leftimage}
+ y*x_j=e\quad\Longleftrightarrow\quad d_y\mid j
+ \qquad (y\ne e,\ j\ge1).
+\end{equation}
+令 $q=\max_{y\ne e}d_y$，$t=x_q$。所有 $d_y$ 都整除 $q$，故 $y*t=e$ 对 $y\ne e$ 成立。
+若 $t\ne e$，则
+\[
+ x_{q+j}=t*x_j\qquad (1\le j\le d_t).
+\]
+首项相等。若 $j<d_t$，令 $b=t*x_j$，由 \eqref{upper:leftimage} 知 $b\ne e$，故
+\[
+ t*x_{j+1}=b*(t*g)=(b*t)*(b*g)=e*(b*g)=b*g .
+\]
+这给出归纳步，特别 $x_{q+d_t}=e$。若 $t=e$，则第 $q$ 步已经到达 $e$。
+
+令 $m$ 是 $x_m=e$ 的最小正下标。则 $x_{m+1}=g$，而 $x_1,\ldots,x_m$ 两两不同，
+否则将一次重复同时向后推至第二个下标到达 $m$，就会更早遇到 $e$。
+按 $i=m-1,\ldots,1$ 降序证明 $x_i*x_j$ 总为某个 $x_c$，$i<c\le m$。
+第一个值是 $x_{i+1}$。若当前为 $x_c$，则
+\begin{equation}\label{upper:row}
+ x_i*x_{j+1}=(x_i*x_j)*(x_i*g)=x_c*x_{i+1}.
+\end{equation}
+在 $c<m$ 时，已算的第 $c$ 行给出严格更大的下标。在 $c=m$ 时又回到 $x_{i+1}$。
+第 $m$ 行为恒等，故这 $m$ 个点封闭，包含 $g$，遂穷尽 $Y$。
+对 $i<m$，由 \eqref{upper:leftimage} 和 $x_i*x_m=e$ 得 $d_{x_i}\mid m$。
+此外 $x_i*x_j$ 随 $j$ 以 $d_{x_i}$ 为周期，因为它是该像表中生成元的左结合幂。
+
+令 $B$ 为整除 $m$ 的最大二幂。若 $B<m$，则 $m\ge3B$。置 $a=m-2B\ge1$。
+每个 $a<c<m$ 都有 $d_{x_c}\mid B$，而 $B\mid a$，故 $x_c*x_{a+1}=x_c*x_1=x_{c+1}$。
+于是由 \eqref{upper:row}，第 $a$ 行恰逐项列出 $x_{a+1},\ldots,x_m$，
+首次到达 $e$ 要 $2B$ 步。这与 $d_{x_a}\mid B$ 及 \eqref{upper:leftimage} 矛盾。
+所以 $m=2^n$。在上述编号下右乘 $x_1$ 循环加一，由引理~\ref{table} 的唯一性即得所求。
+\end{proof}
+
+\begin{lemma}\label{upper:period}
+置 $p_0=1$，$f(n)=\log_2 p_n$。则 $f(0)=0$，$n>0$ 时 $f(n)<n$，且对 $k,n\ge0$，
+\begin{equation}\label{upper:iterate}
+ R_k(1)\ne0\text{ 在 }A_n\text{ 中成立}
+ \quad\Longleftrightarrow\quad f^k(n)>0 ,
+\end{equation}
+其中 $f^0$ 为恒等函数。若左侧成立，则 $n\ge1$ 且 $p_n\ge2^k$。
+\end{lemma}
+\begin{proof}
+由引理~\ref{table}，首行在一个最小周期中没有重复值，周期整除 $2^n$。
+$n>0$ 时首行不取 $1$，故 $p_n<2^n$。$L_1 A_n$ 有 $p_n$ 个元素，含 $0$，
+由 $1*1$ 生成。引理~\ref{upper:classification} 将它识别为以 $1*1$ 对应首元、
+以 $0$ 对应末项的 $A_{f(n)}$。因为 $R_{k+1}(1)=L_1(R_k(1))=R_k(1*1)$，
+右结合幂每多一步，判定非末项的问题就从第 $n$ 阶转到第 $f(n)$ 阶。
+$R_0(1)\ne0$ 恰当 $n>0$，归纳得到 \eqref{upper:iterate}。
+若 $k\ge1$ 且 $f^k(n)>0$，则 $f(n),\ldots,f^k(n)$ 是 $k$ 个严格递减的正数，
+故 $f(n)\ge k$。$k=0$ 时只用 $p_n\ge1$。
+\end{proof}
+
+\subsection{临界列上的初等秩层}
+
+以下直至得到周期见证都在纯 $\ZF$ 中进行。记 $E(m)$ 所给的嵌入为
+\[
+ e:V_\lambda\longrightarrow V_\mu,\qquad
+ \omega<\lambda<\mu,\qquad
+ u_0=\min\{\xi<\lambda:e(\xi)\ne\xi\},\qquad
+ u_{i+1}=e(u_i)\quad(i<m).
+\]
+这里 $\lambda,\mu$ 为极限序数，$u_i<\lambda$ 对 $i\le m$ 成立。
+$e(A)$ 表示集合 $A$ 在嵌入下的值，通常只知 $e\mathbin{\prime\prime}A\subseteq e(A)$。
+
+\lead{公式码与相对化}
+对集合 $A$，结构总取 $(A,\in\upharpoonright A^2)$。其满足关系用一个固定的纯集合论公式表示。
+具体地，对给定公式的子式及赋值，按子式高度计算满足的赋值集。
+原子查等号与成员，布尔步取补和交，存在步取有某个 $A$ 中分量作见证的投影。
+赋值可统一取覆盖本公式全部变量编号的有限元组。
+对子式高度的归纳给唯一性及逐式真值方程。
+若 $M$ 为传递 $\ZF$ 模型且 $A\in M$，则这一计算在 $M$ 内外一致。
+两边的自然数、公式码、来自 $A$ 的各适长有限元组相同，存在步遍历同一集合。
+故对 $M$ 中的两个集合结构，包含映射初等或某个给定集合函数初等，均可由 $M$ 正确判定。
+
+还要对未必满足 $\ZF$ 的 $V_\lambda,V_\mu$ 作转移。把公式 $\varphi$ 的所有量词限制到集合参数 $A$，
+记为 $\varphi^A$。任意传递集 $X$ 含有 $A$ 作元素时，对 $\vec a$ 取自 $A$ 有
+\[
+ X\models\varphi^A(\vec a)\quad\Longleftrightarrow\quad A\models\varphi(\vec a).
+\]
+这是背景中两个集合结构的满足关系之间的等价，按公式码归纳即可。
+若 $F:X\to Y$ 在传递集合结构间初等，此式给出
+$F\upharpoonright A:A\to F(A)$ 初等。若又有 $A\prec X$，则 $F(A)\prec Y$。
+为此对每个 $\varphi$ 转移
+\begin{equation}\label{upper:rel}
+ X\models\forall\vec v\in A\,
+       \bigl(\varphi^A(\vec v)\leftrightarrow\varphi(\vec v)\bigr).
+\end{equation}
+全称量词须包括整组参数。转移后的断言因而适用于取自 $F(A)$ 的任意元组。
+对变长的公式，限制量词、加上与自由变量表等长的全称块、避开新参数变量的改名都是语法递归。
+按块长归纳，块的真值等价于对所有适长元组检验矩阵。
+这样使用的是 $F$ 对每一个加工后的公式码的初等性。
+
+\begin{lemma}\label{upper:layers}
+若 $e$ 见证 $E(m)$，则 $u_0<\cdots<u_m$，每个 $u_i$ 都是大于 $\omega$ 的极限序数，
+$\operatorname{cf}(u_i)=u_i$。对每个 $i<m$ 有
+\begin{equation}\label{upper:layerpair}
+ V_{u_i}\prec V_{u_{i+1}},\qquad
+ e\upharpoonright V_{u_i}:V_{u_i}\longrightarrow V_{u_{i+1}}\ \text{初等},
+ \qquad V_{u_i}\models\ZF .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$e$ 在序数上严格递增，因而 $e(\alpha)\ge\alpha$。它固定各有限序数及 $\omega$，保持后继。
+所以 $u_0$ 是大于 $\omega$ 的极限序数，$e(u_0)>u_0$。顺次转移即得严格增长及极限性。
+
+对 $\alpha<\lambda$ 有 $e(V_\alpha)=V_{e(\alpha)}$。
+事实上，给出 $V_\alpha$ 的累积层序列截至 $\alpha$ 的部分，其秩至多为 $\alpha$ 加一固定有限数，
+故在 $V_\lambda$ 中。序列的后继步用到的幂集也在那里计算正确。目标层同理。
+于是 $e$ 逐点固定 $V_{u_0}$。若 $x$ 的秩为 $\xi<u_0$，
+则 $e(x)$ 和 $x$ 均为 $V_\xi$ 的子集。按秩归纳，$V_\xi$ 中的点已逐点固定，
+故两集合有相同成员。若 $\beta<u_0$ 上有共尾于 $u_0$ 的函数 $a$，
+则 $a\in V_\lambda$，而 $e(a)$ 同域逐值不变，却共尾于 $e(u_0)>u_0$，矛盾。
+由此 $\operatorname{cf}(u_0)=u_0$。每个 $u_i$ 的共尾数等于自身这一性质可逐次转移，
+因为域为较小序数、值在所涉序数内的函数图均在相应极限秩层中。
+
+限制嵌入初等由相对化给出。对 $i=0$，限制映射逐点恒等，因而 $V_{u_0}\prec V_{e(u_0)}$。
+即使 $m=0$，目标层也有定义，因为 $e(u_0)<\mu$。当 $m\ge1$ 时 $e(u_0)=u_1$。
+若 $i+2\le m$ 且已得 $V_{u_i}\prec V_{u_{i+1}}$，
+则对任意公式 $\varphi$，在 $V_\lambda$ 中有
+\[
+ \forall\vec v\in V_{u_i}\,
+ \bigl(\varphi^{V_{u_i}}(\vec v)\leftrightarrow
+       \varphi^{V_{u_{i+1}}}(\vec v)\bigr).
+\]
+如 \eqref{upper:rel} 转移整个量词块，得 $V_{u_{i+1}}\prec V_{u_{i+2}}$。
+
+最后，凡 $\omega<\xi<\zeta$ 是极限序数且 $V_\xi\prec V_\zeta$，均有 $V_\xi\models\ZF$。
+固定公理由传递性、极限高度及幂集的正确性得到。分离对任意公式码使用背景中的集合满足关系，
+所得子集仍在 $V_\xi$ 中。对替换，设 $a,\vec p$ 在 $V_\xi$ 中，且在该层
+$\varphi(x,y,\vec p)$ 对每个 $x\in a$ 有唯一的 $y$。
+以 $V_\xi$ 的满足关系作定义，在背景中用替换收取所有这些 $y$，得到 $b\subseteq V_\xi$，
+故 $b\in V_\zeta$。初等性对每个 $x$ 保留该见证及其唯一性，
+所以 $V_\zeta$ 满足
+\[
+ \exists b\,\forall y\,
+    \bigl(y\in b\leftrightarrow\exists x\in a\ \varphi(x,y,\vec p)\bigr).
+\]
+这个句子只带参数 $a,\vec p$，可反射回 $V_\xi$。
+这里由 $\varphi$ 的码构造替换实例的码，背景替换只对同一条带码参数的满足公式使用。
+故证明的是对全部公理码的断言，特别适用于 $V_{u_0}$ 以及每个 $i<m$ 的 $V_{u_i}$。
+\end{proof}
+
+\begin{lemma}\label{upper:cuts}
+设 $\gamma$ 为极限序数，$\operatorname{cf}(\gamma)>\omega$，$D=V_\gamma\models\ZF$。
+则对任意 $\alpha<\gamma$ 都有极限序数 $\delta$ 满足
+$\alpha<\delta<\gamma$ 及 $V_\delta\prec D$。
+\end{lemma}
+\begin{proof}
+给定 $\xi<\gamma$ 及一个存在公式 $\exists y\,\varphi(y,\vec x)$，
+$D$ 中的收集给出 $\beta<\gamma$，使得对取自 $V_\xi$ 的每个适长参数组，
+只要在 $D$ 中有见证，就在 $V_\beta$ 中有一个使 $\varphi$ 在 $D$ 中成立的见证。
+具体地，先在 $D$ 中分离有见证的元组，再用替换收取各元组的最小见证秩，
+取这些秩的后继的上确界。这个推理只用由 $\varphi$ 的码生成的分离、替换实例，
+所以对所有公式码都成立。
+
+在背景中按码枚举存在公式。从 $\alpha$ 以上的某个 $\xi_0<\gamma$ 起，
+令 $\xi_{m+1}$ 为严格大于 $\xi_m$、对前 $m+1$ 个公式和来自 $V_{\xi_m}$ 的参数同时适用的最小界。
+这是以 $D$ 的集合满足关系定义的唯一递归，不需要选择各组参数的见证。
+$\delta=\sup_m\xi_m<\gamma$，且来自 $V_\delta$ 的每个有限参数组均落在某个 $V_{\xi_m}$ 中。
+因此任一这样的存在式在 $D$ 中成立时有见证在 $V_\delta$ 中。
+按公式归纳，存在步用这一性质，得到 $V_\delta\prec D$。
+\end{proof}
+
+\subsection{从有界成员关系恢复较小的嵌入}
+
+固定 $k\in\omega$，假设 $E(k+2)$，取上述见证 $e$。以下记
+\begin{equation}\label{upper:params}
+ \gamma=u_{k+1},\qquad \eta=u_{k+2},\qquad
+ D=V_\gamma,\quad N=V_\eta,\quad J=e\upharpoonright D .
+\end{equation}
+引理~\ref{upper:layers} 给出 $D\in N$，$D\prec N$，$J:D\to N$ 初等，
+$D\models\ZF$，$\operatorname{cf}(\gamma)>\omega$。因而 $N\models\ZF$。
+对任意 $\delta<\gamma$ 有
+\begin{equation}\label{upper:amenable}
+ J\upharpoonright V_\delta\in N .
+\end{equation}
+事实上图包含在 $V_\delta\times V_{J(\delta)}$ 中，
+两个下标都小于极限序数 $\eta$。
+若 $u_0\le\alpha<\gamma$，取 $i\le k$ 使 $u_i\le\alpha<u_{i+1}$，
+就有 $J(\alpha)\ge u_{i+1}>\alpha$。
+
+嵌入的值可能越出 $D$。为能在 $D$ 内处理它们，保留所有低秩点对的成员关系。
+这样，即使 $F(x)\notin D$，仍可以读出哪些 $y\in D$ 属于 $F(x)$。
+
+\begin{defn}\label{upper:realization}
+称 $(F,M)$ 为一个实现，若 $M$ 是传递集合，$D\prec M$，$F:D\to M$ 初等，并满足以下两项。
+\begin{enumerate}
+ \item 令 $c(F)$ 为首个被 $F$ 移动的序数，无此序数时置 $c(F)=\gamma$。
+ 对所有 $c(F)\le\alpha<\gamma$ 都有 $F(\alpha)>\alpha$。
+ \item $(F,M)=(J,N)$，或 $F,M\in N$。
+\end{enumerate}
+定义成员迹、恒等迹及关系的截断为
+\[
+ T_F=\{(x,y)\in D^2:y\in F(x)\},\qquad I=T_{\id_D},
+ \qquad R|_\alpha=R\cap V_\alpha^2\quad(\alpha\le\gamma).
+\]
+记所有实现的迹组成的集合为 $\mathcal A$。
+\end{defn}
+
+$(J,N)$ 和 $(\id_D,D)$ 都是实现。第二项条件把所有候选对限制在一个集合中。
+每个 $M$ 均满足 $\ZF$，故其秩计算正确。特别地，对 $\alpha<\gamma$ 有
+\begin{equation}\label{upper:levelimage}
+ F(V_\alpha)=V_{F(\alpha)}^M\supseteq V_\alpha .
+\end{equation}
+这是因为 $F(\alpha)\ge\alpha$ 且 $V_\gamma\subseteq M$。
+从 $T_F$ 读出的 $\{\xi<\gamma:(\alpha,\xi)\in T_F\}$ 恰是 $\min(F(\alpha),\gamma)$，
+所以可写 $c(T_F)=c(F)$。若 $c(F)=\gamma$，则 \eqref{upper:levelimage} 对每个 $\alpha<\gamma$
+都是等号，逐秩归纳得 $F=\id_D$。因此 $c(T)=\gamma$ 当且仅当 $T=I$。
+给每个迹赋予序数
+\begin{equation}\label{upper:height}
+ r(T)=\min\{\Ord\cap M:(F,M)\text{ 是实现且 }T_F=T\}.
+\end{equation}
+每次对指定的 $T$ 取一个达到该最小值的实现即可。
+
+\begin{lemma}\label{upper:escape}
+若 $T_F\ne I$，则有任意大的极限序数 $\delta<\gamma$ 同时满足
+\begin{equation}\label{upper:cut}
+ F(\delta)\ge\gamma,\qquad V_\delta\prec D .
+\end{equation}
+\end{lemma}
+\begin{proof}
+若 $F$ 把 $\gamma$ 以下的每个序数都送到 $\gamma$ 以下，在背景中递归
+$\xi_0=c(F)$，$\xi_{i+1}=F(\xi_i)$。这列严格递增，且 $\rho=\sup_{i<\omega}\xi_i<\gamma$。
+列的图秩至多为 $\rho$ 加一固定有限数，故列属于 $D$。
+$F$ 固定 $\omega$ 及其每个元素，于是把整列送到右移一项的列。
+由上确界的保持性，$F(\rho)=\sup_i\xi_{i+1}=\rho$，与定义~\ref{upper:realization} 的第一项矛盾。
+故第一不等式在某个序数起一直成立。再用引理~\ref{upper:cuts}。
+\end{proof}
+
+\begin{lemma}\label{upper:reflect}
+给定实现 $(G,Q)$ 和满足 $V_\delta\prec D$ 的极限序数 $\delta<\gamma$，
+存在 $G_\delta,Q_\delta\in D$，使 $Q_\delta$ 传递，且
+\begin{equation}\label{upper:small}
+ \begin{gathered}
+ V_\delta\prec Q_\delta,\qquad G_\delta:V_\delta\longrightarrow Q_\delta\ \text{初等},\\
+ \{(x,y)\in V_\delta^2:y\in G_\delta(x)\}=T_G|_\delta .
+ \end{gathered}
+\end{equation}
+此外，$G_\delta$ 自首动序数起严格抬高其定义域中的所有更大序数。
+无首动时这个条件为空。
+\end{lemma}
+\begin{proof}
+令 $A=T_G|_\delta$。它是 $V_\delta^2$ 的子集，故属于 $D$。
+先在 $N$ 中验证以 $A,V_\delta,\delta$ 为参数的存在断言。
+
+若 $G,Q\in N$，取 $G\upharpoonright V_\delta$ 和 $Q$。
+$V_\delta\prec D\prec Q$ 给出包含初等性，而 $V_\delta\prec D$ 与 $G$ 的初等性给出限制映射的初等性。
+若 $(G,Q)=(J,N)$，则取 $J\upharpoonright V_\delta$ 和 $J(V_\delta)$，
+二者均在 $N$ 中，见 \eqref{upper:amenable}。
+由 \eqref{upper:rel} 得 $J(V_\delta)\prec N$，且限制映射到 $J(V_\delta)$ 初等。
+又 $V_\delta\prec N$ 且 $V_\delta\subseteq J(V_\delta)$，
+故 $V_\delta\prec J(V_\delta)$。两种取法都保留要求的迹和首动以后的不等式。
+
+这里 $V_\delta\prec N$ 只在背景中使用。放入 $N$ 判定的初等性，两端结构均是 $N$ 的元素，
+所以按集合满足的绝对性，$N$ 确认以上见证。
+由 $D\prec N$ 把存在断言反射回 $D$，再用同一绝对性，得所求的 $G_\delta,Q_\delta$。
+\end{proof}
+
+引理中没有选择一族 Skolem 函数。它给出的 $G_\delta$ 的值可以与 $G$ 不同，
+但将有两项精确的读数。以 $\delta$ 作为 $G_\delta$ 不动时的首动下标，有
+\begin{equation}\label{upper:read}
+ \begin{aligned}
+ c(G_\delta)&=\min(c(G),\delta),\\
+ G_\delta(B)\cap V_\alpha^2&=G(B)\cap V_\alpha^2
+                 &&(B\in V_\delta,\ \alpha<\delta).
+ \end{aligned}
+\end{equation}
+第一式检验 $(\xi,\xi)$ 是否在迹中。
+第二式检验 $(B,(x,y))$，其中 $(x,y)\in V_\alpha^2$ 作为有序对属于 $V_\delta$，
+因为 $\delta$ 为极限序数。
+
+\subsection{迹的乘法与目标高度的下降}
+
+对任意 $R\subseteq D^2$，用所有真初段的读数定义 $\Phi_F(R)\subseteq D^2$，
+\begin{equation}\label{upper:product}
+ \Phi_F(R)|_\alpha=F(R|_\alpha)\cap V_\alpha^2\quad(\alpha<\gamma),
+ \qquad T_F*T_G=\Phi_F(T_G).
+\end{equation}
+这里 $R|_\alpha\in D$。若 $\alpha<\beta<\gamma$，
+把 $R|_\alpha=(R|_\beta)\cap V_\alpha^2$ 施以 $F$，
+再用 \eqref{upper:levelimage}，即得两项读数相容。
+由于这些初段覆盖 $D^2$，它们的并就是唯一满足定义的关系。
+右端查询的是 $(R|_\alpha,(x,y))\in T_F$，所以 $\Phi_F$ 只依赖于迹。
+特别地 $I*T=T$。
+
+\begin{lemma}\label{upper:descent}
+$\mathcal A$ 对 $*$ 封闭，且
+\begin{equation}\label{upper:drop}
+ r(T*U)<r(T)\qquad (T\ne I,\ U\in\mathcal A).
+\end{equation}
+此外 $T*I=I$。若 $c(T_G)<\gamma$，则
+\begin{equation}\label{upper:critical}
+ c(T_F*T_G)=\min\{F(c(T_G)),\gamma\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+恒等左因子的结论已经成立。设 $T_F\ne I$，取满足 \eqref{upper:cut} 的 $\delta$，
+对右因子用引理~\ref{upper:reflect}，置
+\[
+ P=F(Q_\delta),\qquad K=F(G_\delta),\qquad H=K\upharpoonright D .
+\]
+由 $F(\delta)\ge\gamma$ 及 $M$ 传递，有 $\gamma\in M$，
+又 $V_\gamma\subseteq M$，故 $D=V_\gamma^M\in M$。于是 $P,K,H\in M$。
+不论 $M=N$ 或 $M\in N$，都有 $P,H\in N$。
+
+由 \eqref{upper:small} 经 $F$ 转移，$P$ 传递，$F(V_\delta)\prec P$，
+$K:F(V_\delta)\to P$ 初等。又 $F(V_\delta)\prec M$，由 \eqref{upper:rel} 得到。
+$D\subseteq F(V_\delta)$，且 $D\prec M$，所以 $D\prec F(V_\delta)$。
+这给出 $D\prec P$，$H:D\to P$ 初等。对 $G_\delta$ 的首动条件转移后限制到 $D$ 即得
+$H$ 的首动条件。故 $(H,P)$ 是实现。
+
+转移 \eqref{upper:small} 的迹等式，得 $T_H=F(T_G|_\delta)\cap D^2$。
+为和 \eqref{upper:product} 比较，若 $\alpha\le\delta$，从 $\delta$ 截至 $\alpha$ 即可。
+若 $\delta<\alpha<\gamma$，则
+\[
+ F(T_G|_\delta)=F(T_G|_\alpha)\cap F(V_\delta)^2,
+ \qquad D\subseteq F(V_\delta),
+\]
+所以两边截到 $V_\alpha^2$ 仍相同。因此 $T_H=T_F*T_G$。
+取 $(F,M)$ 达到 \eqref{upper:height} 的最小值。由 $P\in M$，在 $M$ 中分离出 $\Ord\cap P$，
+得到一个属于 $M$ 的序数。于是
+\[
+ r(T_F*T_G)\le\Ord\cap P<\Ord\cap M=r(T_F).
+\]
+若 $c(G)<\delta$，由 \eqref{upper:read} 转移首动点得 $c(K)=F(c(G))$，
+再限制到 $D$ 得 \eqref{upper:critical}。若 $c(G)\ge\delta$，则 $K$ 固定
+$F(\delta)$ 以下的所有序数，故 $T_H=I$。在 $c(G)<\gamma$ 时这与
+$F(c(G))\ge F(\delta)\ge\gamma$ 一致，在 $c(G)=\gamma$ 时即为 $T_F*I=I$。
+\end{proof}
+
+\begin{lemma}\label{upper:ld}
+$\mathcal A$ 上的乘法满足左自分配律。
+\end{lemma}
+\begin{proof}
+对 $T_H=T_F*T_G$，证明每个 $R\subseteq D^2$ 都满足
+\begin{equation}\label{upper:phi}
+ \Phi_F(\Phi_G(R))=\Phi_H(\Phi_F(R)).
+\end{equation}
+$T_F=I$ 时直接成立。否则固定 $\alpha<\gamma$，在上一引理的构造中把 $\delta$ 取得足够大，
+使 $\alpha<\delta$ 且 $B=R|_\alpha\in V_\delta$。
+可以逐次重选 $H$，因为 $\Phi_H$ 只依赖于已确定的乘积迹。
+由 \eqref{upper:read} 和 $K(F(B))=F(G_\delta(B))$ 得
+\[
+ \begin{aligned}
+ \Phi_F(\Phi_G(R))|_\alpha
+ &= F\bigl(G_\delta(B)\cap V_\alpha^2\bigr)\cap V_\alpha^2\\
+ &= K(F(B))\cap V_\alpha^2\\
+ &= K\bigl(F(B)\cap V_\alpha^2\bigr)\cap V_\alpha^2\\
+ &= \Phi_H(\Phi_F(R))|_\alpha .
+ \end{aligned}
+\]
+第二行使用 $F(V_\alpha)\supseteq V_\alpha$。
+第三行中即使 $F(B)\notin D$，它仍在 $K$ 的定义域 $F(V_\delta)$ 中。
+这个定义域是传递 $\ZF$ 模型，含 $V_\alpha$，且 $K(V_\alpha)=H(V_\alpha)\supseteq V_\alpha$，
+所以在施 $K$ 之前先截断不改变最后的读数。截断后的集合在 $D$ 中，
+其像由 $H$ 给出。对所有 $\alpha$ 合并得 \eqref{upper:phi}，
+取 $R$ 为任意第三个迹即得左自分配律。
+\end{proof}
+
+\begin{prop}\label{upper:zf}
+纯 $\ZF$ 证明
+\begin{equation}\label{upper:uniform}
+ \forall k\in\omega\ \bigl(E(k+2)\longrightarrow
+                  \exists n\in\omega\ (n\ge1\land p_n\ge2^k)\bigr).
+\end{equation}
+\end{prop}
+\begin{proof}
+按 \eqref{upper:params} 及以上构造，令 $g=T_J$，$x_1=g$，$x_{i+1}=x_i*g$。
+因为 $c(g)=u_0<\gamma$，$g\ne I$。若左结合幂永不到达 $I$，
+\eqref{upper:drop} 将给出一个严格递减的序数序列。
+这不可能，取所有项组成的集合的最小元即可。
+故有最小的 $t\ge2$ 满足 $x_t=I$，此前的严格下降也保证 $x_1,\ldots,x_t$ 两两不同。
+
+要用有限分类，先须证明这段幂对乘法封闭。末行是恒等行。对 $i=t-1,\ldots,1$，
+从 $x_i*x_1=x_{i+1}$ 起，若 $x_i*x_j=x_c$ 且 $i<c\le t$，
+则由引理~\ref{upper:ld} 仍有 \eqref{upper:row}。
+在 $c<t$ 时下一项的下标由已知行给出且严格大于 $c$，在 $c=t$ 时回到 $x_{i+1}$。
+这就按行降序、按列升序验证了封闭性。
+由引理~\ref{upper:classification}，所得系统带生成元 $g$ 同构于 $(A_n,1)$，且 $I$ 对应 $0$。
+另一方面，按 \eqref{upper:critical} 以 $J$ 作为每一步的左因子代表，得
+\[
+ c(R_i(g))=u_i<\gamma\qquad(0\le i\le k).
+\]
+因此 $R_k(1)$ 在 $A_n$ 中非零，引理~\ref{upper:period} 给出 $n\ge1$ 和 $p_n\ge2^k$。
+\end{proof}
+
+\subsection{从有界分离到逐码反射}
+
+现在区分 $\Wzero$ 中的有限推导和 $\PA$ 中关于推导码的归纳。
+用 $j$ 表示 $\Wzero$ 的一元函数符号。初等性只对纯成员语言的公式给出，
+允许对这些公理实例化时把任意项代入参数位置。
+
+\begin{lemma}\label{upper:translate}
+存在原始递归的证明转换，把 $\TE$ 对任意纯集合论句的证明变成 $\Wzero$ 对同一句的证明。
+$\PA$ 可验证这个转换。特别地，对任意算术闭句码 $a$，在 $\PA$ 中有
+\begin{equation}\label{upper:prov}
+ \prov_{\TE}(\widehat a)\longrightarrow\prov_{\Wzero}(\widehat a).
+\end{equation}
+\end{lemma}
+\begin{proof}
+先给出 $\Wzero$ 中几个与阶数无关的推导。
+对集合 $X$，由初等性，$x\in X$ 蕴涵 $j(x)\in j(X)$。
+在 $X\times j(X)$ 上用 $\Delta_0(j)$ 分离，得到图
+\[
+ g_X=\{\pair{x,y}\in X\times j(X):j(x)=y\}.
+\]
+展开有序对时，两个分量分别用 $X$ 和 $j(X)$ 限定，故分离公式确实有界。
+以下对这样一个图作归纳时，可用它作纯语言中的集合参数。
+
+取 $j(x)\ne x$，令 $\theta$ 为 $x$ 的秩。
+若直到 $\theta$ 的序数全固定，则 $j(V_{\theta+1})=V_{\theta+1}$。
+以 $g_{V_{\theta+1}}$ 为参数按秩归纳，每一秩的像均有相同的低秩成员，故 $x$ 固定，矛盾。
+因此在 $\theta+1$ 上作有界分离即可取首动序数 $\kappa$。由严格递增性有 $j(\kappa)>\kappa$。
+$j$ 固定 $\omega$，用 $g_\omega$ 作通常归纳可知它固定每个自然数。
+又 $j$ 保持后继，故 $\kappa$ 为大于 $\omega$ 的极限序数。
+同理用 $g_{V_\kappa}$ 作秩归纳，得 $j$ 逐点固定 $V_\kappa$。
+
+对任意极限序数 $\lambda>\omega$，$j(V_\lambda)=V_{j(\lambda)}$。
+为证明 $g_{V_\lambda}$ 是两层间的初等映射，只须对定义集合满足关系的那条固定纯公式使用初等性。
+对公式码 $b$ 和适长的参数元组 $s$，得到
+\[
+ \satset(V_\lambda,b,s)
+ \ \longleftrightarrow\
+ \satset(V_{j(\lambda)},j(b),j(s)).
+\]
+$j(b)=b$。设 $s$ 长为 $l$，则 $j(s)$ 的定义域仍为 $l$，且每个 $i<l$ 都有
+$j(s)(i)=j(s(i))=g_{V_\lambda}(s(i))$。
+所以 $j(s)$ 正是由该集合图逐项作用的结果。这一论证同时涵盖所有公式码和元组长度。
+特别地，取 $\lambda=\kappa$，便有 $V_\kappa\prec V_{j(\kappa)}$。
+引理~\ref{upper:layers} 末段关于两个极限层的证明也给出 $V_\kappa\models\ZF$。
+
+给定外层输入 $m$，以有限串项
+\[
+ \kappa_0=\kappa,\qquad \kappa_{i+1}=j(\kappa_i)\quad(0\le i\le m+1)
+\]
+展开证明。从 $\kappa<j(\kappa)$ 出发，逐次用 $j$ 保持序数严格序及极限性，
+得到 $m+3$ 个严格递增的极限序数。
+取 $\lambda=\kappa_{m+1}$，$\mu=\kappa_{m+2}$。
+则 $\omega<\lambda<\mu$，而 $g_{V_\lambda}:V_\lambda\to V_\mu$ 初等，
+首动序数为 $\kappa$，所需的 $\kappa_0,\ldots,\kappa_m$ 全在 $\lambda$ 以下。
+用配对和并依次把 $\pair{i,\kappa_i}$ 添入空图，可写出定义域为 $\num{m}+1$ 的序列。
+每一步用已证的集合及新项作参数，证明在旧下标上取值不变，在新下标上取指定值。
+由此得到 $E(\num m)$ 的证明。
+
+这里的展开对 $m$ 是原始递归的。具体说，生成第 $i+1$ 个项时，在第 $i$ 个项外添一个函数符号，
+对固定的纯公式初等性公理作项代入，附上推得下一对不等式及极限性的证明行。
+编码有限序列时，空图、插入一对及定义域加一的推导也都由固定模板作变量改名和代入得到。
+最后对图的取值，用所列的 $m+1$ 个位置和数码的有限分类验证递推条件。
+所有临时参数均可用新变量引入并以存在消去的推导展开。
+$\PA$ 对步骤数归纳，核验这些行及其引用的前行，得到对所有 $m$ 的证明码断言。
+这个归纳在外层进行，未在 $\Wzero$ 中对含 $j$ 的无界公式作归纳或替换。
+
+给一份 $\TE$ 证明，保留纯 $\ZF$ 的公理行和逻辑推理。
+每遇到一行 $E(\num m)$，就接入刚构造的证明。在原行号表中记录每段末行的位置，
+按此表修改以后的推理引用。$\PA$ 对原证明长度归纳验证结果，得到所述转换及 \eqref{upper:prov}。
+\end{proof}
+
+\begin{proof}[命题~\ref{prop:upper} 的证明]
+给定任意 $\Sigma^0_1$ 公式码及数参数表，代入数码后取闭句码 $a$。
+若 $\TE$ 证明其译句，由 \eqref{upper:prov} 得到 $\Wzero$ 对同一译句的证明。
+对后者使用反射，结论就是原公式在该参数表下的部分真值。这证明第一项。
+
+为证第二项，沿用第~\ref{sec:statement}~节给出的算术 $\Sigma^0_1$ 公式 $\sigma(k)$。
+为说明 \eqref{upper:uniform} 所给的见证可用于这个固定公式，令 $d=2^n$，
+把表的 $d^2$ 个正代表逐项写入以 $d+1$ 为底的表码。
+对所有 $1\le i\le d$ 比较第 $i$ 项与循环平移后的项，就能以有界量词检验任一候选周期。
+引理~\ref{table} 保证首行首次回零的下标通过这一检验，每个更小的正下标都不能通过。
+指数、取位和表项检验的有限计算均可逐项附上。
+这些事实在 $\PA$ 及 $\ZF$ 的自然数上都由有限归纳验证。
+
+取 \eqref{upper:uniform} 的一份固定 $\ZF$ 证明，结论中的周期条件按上述判据展开。
+对输入 $k$，将其全称量词实例化到数码 $\num k$，
+接上 $E(\num{k+2})$ 的方案公理行、数码加二的计算及分离规则。
+这给出原始递归的证明生成器 $d$。若 $a(k)$ 是 $\sigma(\num k)$ 的闭句码，则
+\[
+ \PA\vdash\forall k\ \Prf_{\TE}\bigl(d(k),\widehat{a(k)}\bigr).
+\]
+这里验证的只是固定证明的代入、数码换算和逐行拼接。
+现在施 $\RFN^{\rm arith}_{\Sigma^0_1}(\TE)$，再用 $\PA$ 对固定公式 $\sigma$ 的部分真值方程，
+得 $\forall k\,\sigma(k)$，即 $\LT$。
+此处没有把逐项公理合为 $\TE$ 内的一条全称公理。
+\end{proof}
+\section{列与同步作用}\label{sec:col}
+下面把数的轨道变成一系列有限的测试位置。列和命令的原型见 \cite{atlas}。一个测试只会查看一列的前若干项。边的定义为这种短前缀保留了一项额外的控制。
+
+\begin{defn}
+固定 $H\ge11$ 和 \eqref{cl} 的一份数据 $s,a$，其中 $\gamma_H<s$。高 $H$ 的列是 $0\le T_0<\cdots<T_H<s$。写 $S\to T$，若 $S_H<T_0$，且对每个 $1\le r\le H$，存在作用 $Q$ 使
+\begin{equation}\label{edge}
+ \Fix(Q,S_0),\qquad QS_i=T_i\ (i<r),\qquad QT_{r-1}\le T_r .
+\end{equation}
+称 $Q$ 为该边的 $r$ 位见证。不同的 $r$ 可取不同的见证。
+\end{defn}
+
+设 $S\to T$。若 $KT_H<s$，则 $KS\to KT$，见证取 $K\bat Q$，用 \eqref{acteq} 即得。边还具有传递性。设 $T\to V$ 在同一位置的见证为 $D$。$D$ 固定整列 $S$，所以 $D\bat Q$ 固定 $S_0$ 以下且将 $S_i$ 送到 $V_i$（$i<r$）。又
+\[
+ (D\bat Q)V_{r-1}=DQT_{r-1}\le DT_r<DV_{r-1}\le V_r<s .
+\]
+严格不等式来自 $T_r<V_0$ 及 $DV_{r-1}<s$。下文搬运完整链时只要检验末列顶坐标的像小于 $s$。
+
+令 $B=(\gamma_0,\ldots,\gamma_H)$，称 $B\to T$ 的列为可用列。取
+\[
+ \act=\{K:\ K\text{ 为本表的行作用且 }\Fix(K,B_H+1)\}.
+\]
+它含恒等，对复合和 $\bat$ 封闭。可用列间的边见证自动在 $\act$ 中。因 $KB=B$，$K\in\act$ 保持未饱和的可用列。除构造初始链时另有说明，以下量化作用都指 $\act$。
+
+\begin{lemma}\label{long}
+在 $\PA+\CL$ 中，对每个 $H\ge11,\ell\ge1$，可选一张表、一行及可用链 $T^0\to\cdots\to T^\ell$，有同一 $P\in\act$ 满足 $PT^i=T^{i+1}$（$i<\ell$）。还可在 $T^0$ 前留出下述指定的列。
+\end{lemma}
+\begin{proof}
+先在全部行作用中计算。记 $J=J_a$，令
+\[
+ R_i=J^i\bat J,\; u_0=H+1,\quad
+ u_r=\sum_{i<r}u_i-1\quad(1\le r\le H),\quad
+ L_r=R_0^{u_0}\cdots R_{r-1}^{u_{r-1}},\quad L=L_{H+1}.
+\]
+由 \eqref{acteq}，$R_i$ 固定 $\gamma_i$ 以下，且 $R_i\gamma_k=\gamma_{k+1}$（$k\ge i$）。写 $\delta=\sum_{i\le H}u_i$，由部分和满足 $s_{r+1}=2s_r-1$ 得 $\delta=1+H2^H$。为使下述迭代均未饱和，先用 \eqref{cl} 取
+\[
+ n=H+\bigl(1+4(2+\ell)\bigr)\delta,\qquad \gamma_n<s.
+\]
+$LB$ 的首项为 $\gamma_{H+1}$，且 $L_r$ 在 $B$ 的前 $r$ 项上与 $L$ 相同。因右侧因子先作用，
+\[
+ (LB)_{r-1}=\gamma_{r-1+\sum_{i<r}u_i}
+ =\gamma_{r+u_r}=R_r^{u_r}\gamma_r,\qquad
+ L_r(LB)_{r-1}=(LB)_r .
+\]
+于是 $L_r$ 见证 $B\to LB$。逐段搬运得到 $B\to LB\to\cdots\to L^{1+4(2+\ell)}B$，其第 $b$ 次像的顶坐标恰为 $\gamma_{H+b\delta}$。
+
+置 $O=LB$，$P=L\bat(L^4)$。因 $L^4$ 固定 $\gamma_0$ 以下，$P$ 固定 $O_0$ 以下，故 $P\in\act$。由 $PL=L^5$ 有
+\begin{equation}\label{start}
+ T^i=P^{2+i}O=L^{1+4(2+i)}B\qquad(0\le i\le\ell).
+\end{equation}
+传递性给所需链，$L^bB$（$1\le b\le8$）都在首列之前。
+\end{proof}
+
+\section{前缀上的命令与有限推理}\label{sec:infer}
+\subsection{时刻、参数与类型}
+称首坐标 $t$ 为时刻。在时刻 $t$ 的参数 $X$，对每个 $Jt\le v<s$ 有一个时刻 $v$ 的值 $X_{v,J}$。下标 $(v,J)$ 称为槽。写 $JX=X_{Jt,J}$，$\res Xv=X_{v,\id}$，后者称为延展。要求
+\begin{equation}\label{slots}
+ X_{t,\id}=X,\qquad (X_{v,J})_{w,K}=X_{w,KJ},\qquad
+ \Fix(J,t)\ \Longrightarrow\ X_{v,J}=\res Xv .
+\end{equation}
+中间的合成等式限于 $Kv\le w<s$。槽以行号为指标，复合也按行号计算，故 \eqref{acteq} 的行号等式在这里可以直接使用。参数组逐项运算。
+
+秩 $r$ 的类型 $A$ 是对严格递增前缀 $T_0,\ldots,T_r<s$ 和首时刻参数的测试。它有两项要求。第一，若 $A$ 成立且 $JT_r<s$，则它在同时作用后的前缀和参数上成立，称为协变。第二，末位上调到 $s$ 以下仍成立，称为上闭。秩零时改用参数延展。前缀本身无须能补成可用列。对较长的列，测试只读所需前缀。
+
+对前提表 $\Delta(x)$，设 $r=2+\max_{A\in\Delta}\operatorname{rk}(A)$，空表时最大值取零。定义秩 $r$ 的命令 $[x;\Delta(x)]$ 在 $T$ 和旧参数 $\vec p$ 上成立，当且仅当
+\begin{equation}\label{cmd}
+ \forall J\in\act\ \bigl(JT_r<s\ \Longrightarrow\
+ \neg\exists x\text{ 在 }JT_0\text{ 可用}\
+             \bigwedge_{A\in\Delta} A(J\vec p,x;JT)\bigr).
+\end{equation}
+输入资格若有，列入前提。无绑定命令 $[\Delta]$ 省去取 $x$ 这一步，写 $KA=[A]$，读作“拒绝 $A$”。此处字母 $K$ 作一元逻辑符号，作用映射另按上下文指明。拒绝比本处不成立要求更多，须同时检验后续作用。命令确为类型。上调末位只减少必须检验的作用，且不改变前提。协变时把新测试作用与已施作用复合，槽由 \eqref{slots} 对齐，无须给新的输入找原像。
+
+\subsection{推理的边数}
+写 $\Gamma\fa A$，意为存在边数 $m$ 及最低高度 $H_0$，对每份允许的数据、每条高度 $H\ge H_0$ 的可用 $m$ 边链，若 $\Gamma$ 在首列成立，则在末列用旧参数的延展有 $A$。结论写作 $\bot$ 称为闭合，即不存在这样的首列赋值。最低高度要覆盖所用秩。以下三条规则将这一简记还原为有限链的断言。
+
+\begin{lemma}\label{rules}
+类型可沿边传递。命令与其全部前提的一个实例在同列即闭合。若 $\Gamma,\Delta(x)\fa\bot$ 用 $m$ 边，$x$ 不在 $\Gamma$ 中出现，且对 $x$ 的全部要求都已列在 $\Delta$ 内，则 $\Gamma\fa[x;\Delta(x)]$ 用 $m+1$ 边。无绑定也成立。
+\end{lemma}
+\begin{proof}
+\textbf{传递。} 对 $S\to T$，秩零用延展。若秩 $r>0$，允许把源前缀末位放宽到 $w\in[S_r,T_0)$。取 $r$ 位见证 $Q$，则
+\[
+ Qw<QT_0\le QT_{r-1}\le T_r<s .
+\]
+参数经 $Q$ 恰为延展，前 $r$ 项正确，故协变及上闭给结论。这里没有使用 $QS_H<s$。
+
+\textbf{应用。} 在 \eqref{cmd} 取恒等作用和给定输入。
+
+\textbf{抽象。} 取可用链 $T^0\to\cdots\to T^{m+1}$，令 $Q$ 见证首末两列之间的第 $r$ 位，$r$ 为新命令的秩。若末列命令在 $J$ 处失败，令 $A_*=JQ$。因为
+\begin{equation}\label{compression}
+ A_*T^m_H<A_*T^{m+1}_0\le JT^{m+1}_r<s ,
+\end{equation}
+整段 $A_*T^0\to\cdots\to A_*T^m$ 可用。其首列前 $r$ 项与 $JT^{m+1}$ 的相应项一致。$Q$ 固定 $T^0_0$ 以下，故旧参数的 $A_*$ 像等于先延展到 $T^{m+1}_0$ 再施 $J$ 的值。失败的输入就在新首时刻，所有前提只查看前 $r$ 项。旧前提由协变成立，这与 $m$ 边闭合矛盾。压缩只搬到第 $m$ 列。
+\end{proof}
+
+先后推理可将边数相加，并列结论可取最大值，余下的边靠传递补齐。若 $KA,KA'$ 在 $w$ 边闭合，而各添 $A$ 或 $A'$ 的两支分别在 $u,v$ 边闭合，则原前提在 $\max(u,v)+1+w$ 边闭合。事实上先分别抽象得到两拒绝，再用它们闭合。这就是下文的分支规则。若参数另有沿延展、同时作用保持的侧条件，且抽象时只涉及旧参数，则同一证明适用。特别要将依赖新输入的条件明列在绑定中。
+
+\Needspace{7\baselineskip}
+
+\subsection{哪些自然数可用}\label{sec:support}
+为使最后得到的模型能反映算术存在句，我们在试验中也准许数参数。它们的值取自背景算术。在不同试验中，同一名字可以取不同的值。下面的界保证从一个反例数倒推至零时有足够长的一串位置。
+
+令 $h_0=H-1$，以 $T^-$ 表示列 $T$ 删去末项的短列。定义 $e(n)$ 为从 $B^-$ 经 $n$ 条高 $h_0$ 的边可到达的最小末坐标，若无此链则取 $s$。这里边按 \eqref{edge} 定义，用本层\textbf{全部}行作见证。无须中间各列具有高 $H$ 的延拓。规定 $n$ 在 $t$ 可用当且仅当 $e(n)<t$。若 $e(n)<s$，由截去末边知 $n\le e(n)$，并且 $e$ 到此为止严格递增。因此可用数形成有限初段，随时刻后移而扩大。数的作用及延展都保留原值。
+
+\begin{lemma}\label{num:available}
+零在每个可用列处可用。若 $n$ 在可用列 $T$ 的首时刻可用，就有
+\[
+ T^-=Z^0\longrightarrow Z^1\longrightarrow\cdots\longrightarrow Z^n,
+ \qquad Z^n_{h_0}<T_H,\qquad e(n+1)<T_H.
+\]
+每个 $Z^i$ 间的边见证均在 $\act$ 中。因此 $n+1$ 在 $T$ 的任一后继列可用。
+\end{lemma}
+\begin{proof}
+有 $e(0)=B_{H-1}<T_0$。取 $B\to T$ 的 $H$ 位见证 $Q$，则 $QB^-=T^-$ 且
+$Qe(n)<QT_0\le QT_{H-1}\le T_H$。把达到 $e(n)$ 的短链施 $Q$，用 \eqref{acteq} 同时搬运见证，得所需短链。各边的源首项至少为 $T_0>B_H$，故其见证固定 $[0,B_H]$。在所得链前接 $B^-\to T^-$，就有 $e(n+1)<T_H$。前接的边仅用于计算 $e$，其见证无须在 $\act$ 中。
+\end{proof}
+
+数的资格恒真。命令可以同时绑定若干个同一时刻的对象，只须在 \eqref{cmd} 中令 $x$ 为元组。秩仍由前提最大秩加二，压缩首列时整组输入原样代入，故有限推理的证明不变。
+\section{格、标签与原始有限域}\label{sec:raw}
+\subsection{格与两种资格}
+格给出一个标签可以读取哪些输入的范围。底格 $\bd$ 总可用，其余称正格。时刻 $t$ 的正格 $c$ 是严格递增的数组
+\[
+ B_H<p_c<a_c=A^c_0<A^c_1<\cdots<A^c_9<t .
+\]
+$p_c$ 是被动界，$A^c$ 是十个标记。约定 $\bd<c$ 对所有正格成立，正格间
+\begin{equation}\label{cellord}
+ b<c\quad\Longleftrightarrow\quad A^b_9<p_c .
+\end{equation}
+这是严格偏序。格逐坐标作用，延展保留原值，故格等号与格序的正反两种真值均保持。这里将 $p_c$ 和 $a_c$ 分开至关重要。固定 $a_c$ 以下的作用可移动第一个标记，但保留被动界，从而保留同一比较时刻的全部低格。
+
+格的资格 $E_c$ 秩十。底格恒合格，对正格定义为
+\begin{equation}\label{elig}
+ \exists Q\in\act\quad
+ \Fix(Q,a_c),\qquad QA^c_j=T_j\ (0\le j\le9),\qquad QT_9\le T_{10}.
+\end{equation}
+协变用 $J\bat Q$，上闭直接成立。给定可用链 $O\to U\to T$，取 $p_c=O_0$、$A^c_j=U_j$，由 $U\to T$ 的十位见证知 $c$ 在 $T$ 合格。$O$ 上任何格都严格低于它。
+
+记标签 $X$ 所在格为 $\Cell(X)$，简写 $x<c$ 表示 $\Cell(x)<c$。标签的两个位 $S_1,S_2$ 是秩零测试，两种读数 $P^+(X,x),P^-(X,x)$ 都是秩三测试。称第一参数为容器。域外，即 $\Cell(x)\not<\Cell(X)$ 时，读数恒为假、真。令
+\[
+ H_X=(KS_1(X),S_2(X)),\qquad G_X=(E_{\Cell(X)},KS_1(X),S_2(X)).
+\]
+分别称为低资格、完整资格，括号表示前提表。低资格最高秩为二。格名自身的完整资格只要求 $E_c$。在底格上放入每个当前可用数 $n$ 的互异副本 $\beta(n)$。两位为假、真，故低资格和完整资格恒真。槽取后时刻的同一副本，同格预序就是相等。
+
+还要给每个容器一对秩三的读数 $R^\pm(X,x,y)$，只在两个输入都严格低格时可变，否则恒为假、真。底容器的两套读数都恒为假、真。以下两套读数共用一对位及相同的资格。普通理解只造 $P$ 读数，将 $R$ 置为假、真。第 \ref{sec:graph} 节构造图记录时反过来。
+
+\subsection{枚举全部合法记录}
+在计算公式以前，先对给定的 $s,a,H$ 构造每个时刻、每个格的原始域。按 $t=s-1,\ldots,0$ 递减，在同一时刻按格顶 $A^c_9$ 递增，底格在先，同顶按字典序。对正格 $c$ 枚举如下全部候选。
+
+\lead{当前字段}
+记录时刻、格、两位以及两套正负读数的比特表。读数表的自变量为已建低格的标签 $x$ 和 $t<t_1<t_2<t_3<s$。二输入表将低标签换成一对低标签。域外按约定取常值。
+
+\lead{未来槽}
+每个 $Jt\le v<s$ 且 $v>t$ 的槽存已建域中格为 $Jc$ 的记录编号。若 $Jt=t$，则 $J$ 固定 $[0,t]$，规定 $(t,J)$ 槽即本记录。自槽不以自身为严格子码。
+
+\lead{合法性}
+保留下列全部测试均通过的候选。
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item 槽满足 \eqref{slots}，两位和读数满足类型的协变和上闭。读数还对同格输入的预序单调，该预序在更低的格上已定义。
+\item 若 $\Fix(h,a_c)$ 且 $ht\le v<s$，在时刻 $v$ 的任一相同前缀、相同输入上要求
+\begin{equation}\label{rollback}
+ P^\eps(X_{v,h},x)\ \Longrightarrow\ P^\eps(X_{v,\id},x)
+                  \qquad(\eps=+,-).
+\end{equation}
+称为回退。两边低输入域相同，因为 $p_{hc}=p_c$。
+\item 对首时刻为 $t$ 的每个可用列 $T$，若 $G_X,G_x$ 都成立，则要求
+\begin{equation}\label{conf}
+\begin{aligned}
+ &T\text{ 有可用后继时，}\quad P^+(X,x),P^-(X,x)\text{ 不能同时为真},\\
+ &\text{对任意可用列，}\quad KP^+(X,x),KP^-(X,x)\text{ 不能同时为真}.
+\end{aligned}
+\end{equation}
+第二项对所有可用列成立。域外及底容器由常值自动满足，故只检验已知的低输入。
+\end{enumerate}
+上述用 $P$ 写出的检验对 $R$ 也分别实施，输入预序取逐分量比较，冲突检验要求容器和两个输入都完整合格。未使用的常值对自动满足各项要求。收齐同格记录，去除重复，定义 $X\preceq X'$ 当且仅当对每个槽（包括本身）、每个输入、每个允许前缀，两套的两号读数均从前者蕴涵后者。它是预序，不比较资格位。槽合成说明预序沿作用和延展保持。
+
+上述次序确实给出有限计算。当前资格和读数的拒绝只检验该候选及低输入的字段或未来槽。若作用不改时刻，自槽只读取现有字段。若改变时刻，测试进入已完成的表。因而没有测试要先知道当前格全部合法标签。各步由有限积、比特表和在已有表中有界搜索组成，空定义域只有空表，非空定义域到空值域没有候选。用数列逐项存下已经完成的表，按剩余时刻数及同刻格次序作归纳，$\PA$ 即证其全性。此时允许某些原始域为空。
+
+\begin{lemma}\label{pre}
+若 $h$ 固定 $c=\Cell(X)$ 的各坐标，$ht<s$，则
+\[
+ hX\preceq\res X{ht}.
+\]
+\end{lemma}
+\begin{proof}
+底格直接成立。正格情形，任取再作用 $J$、比较时刻 $Jht\le v<s$。因 $Jt\le Jht$，$JX$ 可用。$h$ 固定 $a_c$ 以下，故 $J\bat h$ 固定 $Ja_c$ 以下。对 $JX$ 用 \eqref{rollback} 再延至 $v$，由 $(J\bat h)J=Jh$ 及 \eqref{slots}，正得两相应槽的逐号蕴涵。
+\end{proof}
+
+\section{双号公式与低资格输入}\label{sec:sign}
+\subsection{翻译与冲突}
+辅助语言有格、标签、数三个类，含格常元 $\bd$、格的等号和序、格函数 $\Cell$ 及原子 $P(X,x), R(X,x,y)$。另取数的等号、零、序、后继、加、乘、幂的关系图和第 \ref{sec:numbers} 节的数原子。用 $\Num(x,n)$ 表示 $x$ 是底格的 $n$ 号副本。数原子按实际赋值计算，两号取真值及其否定。副本关系在正格恒假，在底格用数相等检验。它们秩零，随作用与延展保持，在标签上同格单调。数绑定只要求在该时刻可用。暂时不用标签等号。对否定规范形 $\varphi$ 定义两个类型 $D_\varphi^+,D_\varphi^-$。格原子取通常真值及其相反真值，秩零。$P,R$ 分别取相应的两个读数。否定原子交换两号。下表 $a,a'$ 表示第一子式的正负号，$b,b'$ 类似。含 $x$ 的绑定均附该类的完整资格 $G_x$。
+\begin{equation}\label{signs}
+\begin{array}{c|cc}
+ \varphi &D_\varphi^+&D_\varphi^-\\ \hline
+ A\land B &K[a,b]&[Ka',Kb']\\
+ A\lor B &[Ka,Kb]&K[a',b']\\
+ \forall x\,A &[x;G_x,Ka(x)]&K[x;G_x,a'(x)]\\
+ \exists x\,A &K[x;G_x,a(x)]&[x;G_x,Ka'(x)]
+\end{array}
+\end{equation}
+对每个自由标签，两号都在固定格内按 $\preceq$ 单调。对容器位置用预序定义，对输入位置用合法性，同时出现则逐次更换各位置。每加一层逻辑运算，原来的自由参数在内外两层命令中各逆转一次，绑定的资格与被比较者无关。槽保持预序，故这个归纳在全部前缀上成立。
+
+\begin{lemma}\label{two}
+若自由参数均完整合格，记 $D^\pm=D_\varphi^\pm$。则
+\begin{equation}\label{dual}
+ D^+,D^-\fa\bot,\qquad KD^+,KD^-\fa\bot .
+\end{equation}
+若原子深度为零，深度 $e$ 的共同边数可取 $z_e=4\cdot2^e-3$。
+\end{lemma}
+\begin{proof}
+原子用 \eqref{conf}，一边足够。普通格原子取确定真值，拒绝真号在恒等测试即失败。设子式共同边数为 $z$。以下重复使用一个事实：若前提含有同一命令的全部实例前提，则一边可推出该命令的拒绝，因为暂加命令后立即闭合，再作无绑定抽象。
+
+\lead{合取}
+记 $p=K[a,b],q=[Ka',Kb']$。若 $p,q$ 同真，暂加 $a,b$。由子式冲突及抽象，$z+1$ 边得 $Ka',Kb'$，代入 $q$ 闭合。抽象去 $a,b$ 得 $[a,b]$，与 $p$ 闭合，共 $z+2$ 边。若 $Kp,Kq$ 同真，按 $a,a'$ 和 $b,b'$ 依次分支。当有 $a,b$，一边得 $p$。有 $a'$ 时暂加 $Ka',Kb'$ 即与 $a'$ 冲突，故一边得 $q$，有 $b'$ 同理。两次分支合计至多 $1+2(1+z)$ 边。
+
+\lead{全称}
+记 $p=[x;G_x,Ka(x)],q=K[x;G_x,a'(x)]$。在 $p,q$ 下暂加合格 $x$ 和 $a'(x)$，$z+1$ 边得 $Ka(x)$，与 $p$ 冲突。抽象后与 $q$ 冲突。在 $Kp,Kq$ 下暂加合格 $x$ 和 $Ka(x)$。若再加 $a'(x)$，一边得 $q$，故两边得 $Ka'(x)$，再用子式的两拒绝冲突。抽象得 $p$，与 $Kp$ 闭合，共至多 $z+3$ 边。
+
+析取及存在交换两号，分别同上。递推 $z_0=1,\ z_{e+1}=2z_e+3$ 给出所称界。最低高度取推理中所有秩及 $11$ 的最大值即可。
+\end{proof}
+
+\subsection{只检查低资格的守卫}
+固定 $\varphi(\vec p,x)$，$\vec p$ 包括目标正格 $c$，参数完整合格。构造理解标签时，低输入 $x<c$ 有时仅能保证 $H_x$，没有 $E=E_{\Cell(x)}$。用以下两个带守卫的类型处理这种输入，
+\begin{equation}\label{guard}
+ B^+(\vec p,x)=K[E,D^+],\qquad
+ B^-(\vec p,x)=[KKE,KD^-].
+\end{equation}
+它们在同格内仍单调。
+\begin{lemma}\label{guardlem}
+在 $x<c,H_x$ 下，两种 $B$ 号同真、两种 $B$ 号的拒绝同真分别一致闭合。若再有 $E$，则 $B^\eps,D^{-\eps}$ 一致闭合。若 $x,y$ 同格、同有低资格，且 $y\preceq x$，有
+\begin{equation}\label{mono}
+ B^\eps(\vec p,x),\ KB^\eps(\vec p,y)\ \fa\ \bot .
+\end{equation}
+\end{lemma}
+\begin{proof}
+按 $E,KE$ 分支，两者及其两拒绝各自因应用而闭合。在 $E$ 支，$x$ 完整合格，把 $E,KE$ 当作第一对号，按引理 \ref{two} 的合取推理即可。此时 $D^-$ 推出 $KD^+$，继而给 $[E,D^+]$，排除 $B^+$。$E,D^+$ 推出 $KKE,KD^-$，排除 $B^-$。在 $KE$ 支，暂加 $E,D^+$ 立即冲突，得 $[E,D^+]$。暂加 $KKE,KD^-$ 也立即冲突，得 $B^-$。这就排除两号或两拒绝同真。由分支边数，两种冲突可统一取 $g=2z_e+4$。
+
+由 $B^\eps(\vec p,x)$ 经抽象在 $g+1$ 边得 $KB^{-\eps}(\vec p,x)$。拒绝逆单调，故得 $KB^{-\eps}(\vec p,y)$。与原有的 $KB^\eps(\vec p,y)$ 再用 $g$ 边闭合。侧条件同格、低于目标格及预序均沿延展和共同作用保持。
+\end{proof}
+
+以后固定
+\begin{equation}\label{budget}
+ N=2g+1,\qquad
+ d=\max(10,\operatorname{rk}D^+,\operatorname{rk}D^-)+8 .
+\end{equation}
+$N$ 覆盖 \eqref{mono} 的两个方向，$d$ 覆盖守卫、资格和相应拒绝的秩。取 $H\ge d+2$，足以容纳下文的比较命令。至此没有假定任何一个理解标签已经存在。
+
+\section{理解标签的构造与合法性}\label{sec:make}
+我们要在格 $c$ 找到标签 $Z$，使未来任何完整合格的低输入都按 $\varphi$ 读出。困难在于，若事后把 $Z$ 添入量词域，则 $\varphi$ 的旧计算可能失效。下面在预先枚举好的域中定位一个记录。顺序是先指定所有读数，再填两位，最后核对它已在原始域中。
+
+\subsection{来源只保留有限前缀}
+取可用列 $O$ 和其上的完整合格参数 $\vec p$，包括正格 $c$。对 $J\in\act$ 和 $JO_d<v<s$，在时刻 $v$ 使用来源资料
+\[
+ \lambda=(JO_0,\ldots,JO_d,J\vec p,Jc).
+\]
+参数像取在 $JO_0$。以这份实际资料为指标，记待定位的记录为 $Z(\lambda,v)$，格为 $Jc$。若 $Kv\le w<s$，指定 $(w,K)$ 槽取 $Z(K\lambda,w)$。因 $KJO_d<Kv\le w$，新来源可用。若 $\Fix(K,v)$，整份资料不动，包括参数在原首时刻的值。以后再作用的资料也相同。这里允许 $JO_H=s$。以下把当前来源改记为 $(O_{\le d},\vec p,c)$，不使用此前缀以外的原型坐标。
+
+对 $x<c$ 和 $v=t_0<t_1<t_2<t_3<s$，规定 $P^\eps(Z,x;t)$ 成立，当且仅当存在 $W\in\act$ 和一条完整可用链满足
+\begin{equation}\label{read}
+\begin{gathered}
+ \Fix(W,a_c),\qquad S^0\to S^1\to\cdots\to S^N,\qquad S^N_H<t_3,\\
+ S^0_j=WO_j\quad (j\le d),\qquad S^0_j=t_j\quad(j\le2),\\
+ B^\eps(W\vec p,x;S^0).
+\end{gathered}
+\end{equation}
+$W\vec p$ 在 $WO_0=v$ 取值。守卫在所有已经枚举的原始域上计算，输入在定义读数时不必合格。域外保持假、真。
+
+末位上闭和输入单调性显然。若 $ht_3<s$，把整链施 $h$，因 $hS^N_H<ht_3$ 仍合法。取 $h\bat W$，由 \eqref{acteq} 得变换后的各式及固定要求，故协变。若 $\Fix(h,a_c)$，在比较时刻，新来源 $h\lambda$ 的读数见证 $W$ 可换为原来源的 $Wh$。因为 $ha_c\ge a_c$，$W$ 也固定 $a_c$ 以下，原来的链、输入和守卫值均可沿用。由此得到 \eqref{rollback}，包括延到更晚时刻的情形。
+
+\subsection{两个位如何保存测试结果}
+以下 $[y<c;\ldots]$ 表示将 $\Cell(y)<c$ 和 $H_y$ 列入绑定前提，省去高资格。对指定来源定义
+\begin{equation}\label{storetests}
+ L_0=[y<c;P^+(Z,y),P^-(Z,y)],\quad
+ D_1=KL_0,\quad D_2=[y<c;KP^+(Z,y),KP^-(Z,y)] .
+\end{equation}
+这里 $D_1,D_2$ 是临时测试，区别于公式的两号 $D^\pm$。$L_0$ 秩五，两个测试秩七，其拒绝秩九。它们只用容器的格与各槽读数，低输入的资格由既有域提供。
+
+对 $\Fix(h,a_c)$，把变换前后的来源延至同一允许时刻，记为 $Z,hZ$，有
+\begin{equation}\label{backD}
+ D_i(hZ;T)\ \Longrightarrow\ D_i(Z;T)\qquad(i=1,2).
+\end{equation}
+事实上在任何再作用 $J$ 后，$Jhc,Jc$ 的被动界相同。将 $J\bat h$ 用于 $J$ 作用后的原来源，因 $(J\bat h)J=Jh$，回退给前者读数蕴涵后者读数。若还需延展，比较时刻 $w\ge Jhv$ 保证 $Jv\le Jhv\le w<s$。各次绑定的低输入域和资格都相同。对 $D_1$，读数蕴涵在 $L_0$ 中逆转一次，在最外层 $K$ 再逆转一次。对 $D_2$ 先由 $K$ 逆转，再由绑定逆转。两者即得 \eqref{backD}。
+
+在所有读数确定后，规定
+\begin{equation}\label{store}
+ S_i(Z;v)\ \Longleftrightarrow\
+ \exists W\in\act\ \bigl(\Fix(W,a_c)\land O_d<WA^c_0
+           \land WA^c_9<v\land D_i(Z;WA^c)\bigr).
+\end{equation}
+右端在同一来源的时刻 $WA^c_0$ 读取测试。此时刻比 $v$ 早，但所需读数已全部确定。两位延展上闭。若 $hv<s$，见证改为 $h\bat W$，有 $hO_d<hWA^c_0$ 及 $hWA^c_9<hv$，测试由协变保持。位和读数都只依赖实际来源，故固定 $v$ 以下的作用满足所需的固定约定。
+
+\begin{lemma}\label{extract}
+设来源在 $T_0$ 可用，$Q$ 见证 $E_c(T)$。若 $D_i(Z;T)$ 且 $T\to V$，则 $S_i(Z;V_0)$。若 $S_i(Z;T_0)$，则 $KD_i(Z;T)$ 不能成立。
+\end{lemma}
+\begin{proof}
+前一断言用 $W=Q$，因为 $O_d<T_0=QA^c_0$，$QA^c_9=T_9<V_0$。后一断言取 \eqref{store} 的见证 $W$，有
+\[
+ QWA^c_9<QT_0\le QT_9\le T_{10}<s .
+\]
+故所存测试可搬到 $QWA^c$。先得 $D_i(QZ;QWA^c)$，再用 \eqref{backD} 得 $D_i(Z;QWA^c)$。原来源在此时刻仍可用，因为 $QWA^c_0\ge WA^c_0>O_d$。令 $I=Q\bat W$，则 $Qa_c=T_0$ 且 $\Fix(I,T_0)$ 成立，并且 $IT_j=QWA^c_j$（$j\le9$）。于是 $IZ$ 是原记录的延展，$IT_9<s$。在 $I$ 处检验 $KD_i$ 就被刚得到的测试否定。
+\end{proof}
+
+\begin{prop}\label{legal}
+上述字段给出原始域中的合法记录，槽取指定来源的记录。
+\end{prop}
+\begin{proof}
+检验 \eqref{conf}。完整资格下，若两读数同真，则在 $KL_0$ 的每个有效测试作用 $J$ 下，$JT_7<s$，可将输入的像及两读数代入 $L_0$，使 $L_0$ 失败。因此 $D_1$ 成立。若有后继 $V$，由引理 \ref{extract} 存成 $S_1$，与传到 $V$ 的 $KS_1$ 冲突。若两个拒绝读数同真，则在每个 $JT_9<s$ 的测试中，输入像使 $D_2$ 失败，故 $KD_2$ 成立。这与 $S_2$ 及引理 \ref{extract} 冲突。
+
+最后按 $v$ 递减归纳。严格未来槽已匹配到合法记录。相同来源的全部字段和未来槽相同，故在无重复枚举中有同一编号。自槽对应固定 $v$ 以下的作用，其来源不变。槽复合按来源复合，固定要求亦已检验。这样本记录通过第 \ref{sec:raw} 节全部测试，必在原枚举中。在此证明以前使用的槽等式只涉及显式来源、字段和已建的输入。整个过程未增大量词域。
+\end{proof}
+
+\section{比较命令与有界理解}\label{sec:compare}
+接下来把记录的读数与原公式联系起来。固定第 \ref{sec:make} 节的来源。用 $P^\eps$ 简记 $P^\eps(Z,x)$，$B^\eps$ 简记 $B^\eps(\vec p,x)$。所需的两个方向对每个号分别为
+\begin{equation}\label{compare}
+ [x<c;B^\eps,KP^\eps],\qquad [x<c;P^\eps,KB^\eps].
+\end{equation}
+两式仅要求低资格。它们将成为以后一直保留的语法要求，而来源资料只在证明这些要求可实现时使用。
+
+\begin{lemma}\label{commands}
+对链 $O\to T=T^0\to\cdots\to T^N\to V\to F$，在 $F$ 有 \eqref{compare}。
+\end{lemma}
+\begin{proof}
+先在 $T$ 将各命令的末位放宽到 $V_H$。测试任意 $J$ 满足 $JV_H<s$。这使 $O$ 至 $V$ 的链可整体搬运，来源和参数相应搬运，输入则是测试时刻的任意低资格输入。重命名后仍用原字母。此步不用搬运 $F$。取 $O\to T$ 的 $d+1$ 位见证 $Q$，则
+\begin{equation}\label{qbound}
+ QO_j=T_j\ (j\le d),\qquad QT_3\le QT_d\le T_{d+1}<s,\qquad
+ Q\vec p=\res{\vec p}{T_0}.
+\end{equation}
+
+\lead{从守卫到读数}
+设 $B^\eps,KP^\eps$ 同真，取 $T\to V$ 的三位见证 $h$。因
+\[
+ hT^N_H<hV_0\le hV_2\le V_3<s ,
+\]
+整段 $hT^0,\ldots,hT^N$ 合法。用 $W=hQ$ 见证 \eqref{read}。它固定 $a_c$ 以下，$hQO_j=hT_j$ 对 $j\le d$ 成立，且 $hT_j=V_j$ 对 $j\le2$ 成立。守卫由协变得到，其中 $h$ 固定 $T_0$ 以下，故输入和 $Z$ 都只是延展。于是 $V$ 有读数，与沿边传来的拒绝冲突。整链顶端的界来自 $T^N_H<V_0$。
+
+\lead{从读数到守卫}
+设 $P^\eps,KB^\eps$ 同真，取 \eqref{read} 的见证 $W,S^i$。置
+\[
+ I=Q\bat W,\qquad R=Q\bat Q,\qquad Y^i=QS^i .
+\]
+由 \eqref{acteq}、\eqref{read}、\eqref{qbound} 得
+\begin{equation}\label{compress2}
+\begin{aligned}
+ Y^N_H&<QT_3\le T_{d+1}<s,\\
+ Y^0_j&=QWO_j=IQO_j=IT_j &&(j\le d),\\
+ Y^0_j&=QT_j=QQO_j=RT_j &&(j\le2).
+\end{aligned}
+\end{equation}
+第一行保证新链完整可用。第二行使 $I$ 可搬运 $\vec p$ 的完整资格、$x$ 的低资格及 $KB^\eps$，于是在 $Y^0$ 有 $KB^\eps(I\vec p,Ix)$。第三行加上 $\Fix(R,T_0)$，使 $x$ 本身的延展也有低资格，因为只用到第二位。
+
+记 $b=\Cell(x)$。若 $b$ 为正，则 $A^b_9<p_c<a_c<O_0$。$Q$ 固定 $O_0$ 以下，$I$ 固定 $Qa_c=a_c$ 以下，二者都固定 $b$。底格也固定。由引理 \ref{pre}，在同一时刻 $Y^0_0$ 有
+\[
+ Ix\preceq\res x{Y^0_0},\qquad Qx\preceq\res x{Y^0_0}.
+\]
+把 \eqref{read} 中的守卫施 $Q$，由 $QW\vec p=IQ\vec p$ 及槽合成，得到 $B^\eps(I\vec p,Qx)$，这里右式中 $\vec p$ 先延至 $T_0$。由单调性得 $B^\eps(I\vec p,\res x{Y^0_0})$。此步不要求 $Qx$ 合格。现在 $b=Ib<Ic$，以 $Ic$ 为共同上格，用 \eqref{mono} 于 $Ix\preceq\res x{Y^0_0}$，在 $Y^0,\ldots,Y^N$ 上闭合。没有用到 $Ic=c$，也没有用到 $IT_H,QT_H<s$。
+
+两个方向的宽末位测试均已通过。回到原链，因 $V_H<F_0$ 且 $T\to F$，由传递规则得普通命令。
+\end{proof}
+
+\begin{prop}\label{compfinite}
+在充分高、充分长的可用链首列给定完整合格的参数组（包括正格 $c$），则可在固定条数的边之后得到格为 $c$ 的完整合格标签 $Z$ 及全部 \eqref{compare}。对完整合格低输入，$P^\eps(Z,x),D^{-\eps}_\varphi(\vec p,x)$ 一致闭合。所需边数及最低高度均可从公式码统一算出。
+\end{prop}
+\begin{proof}
+先用 $N+3$ 边取得引理 \ref{commands}。设某个低资格输入使两读数同真。暂加 $B^+$，由守卫两号冲突抽象得 $KB^-$，与负号的第二命令冲突。撤去临时前提，抽象得 $KB^+$，再与正号的第二命令冲突。抽象去输入得 $L_0$。若两个读数的拒绝同真，由第一对命令分别抽象得 $KB^+,KB^-$，由引理 \ref{guardlem} 闭合，抽象去输入得 $D_2$。这些推理至多再费 $g+3$ 边。
+
+$E_c$ 由传递保持。由 $D_2$ 存出 $S_2$，由 $L_0$ 先得 $KKL_0=KD_1$，暂加 $S_1$ 用引理 \ref{extract} 闭合，抽象后得 $KS_1$。这两项共再用两边足够。这里涉及取出的推理只对指定来源族使用。该侧条件在压缩时仍保持，因为来源对共同作用和延展封闭。故完整资格及比较命令可取总边数 $N+g+8$。此后对完整低输入，$D^{-\eps}$ 由引理 \ref{guardlem} 推出 $KB^\eps$，与 $P^\eps$ 及第二命令冲突。最后一步只用普通类型，已与来源无关。
+\end{proof}
+\section{同步开放条件与名字的配对}\label{sec:open}
+\subsection{开放性的量词次序}
+条件 $C$ 由有限多个分好类的名字、关于它们的有限类型表及同类名字的有序配对表组成。每个名字都要求完整资格。固定两个正格名 $\cc<\ddc$ 及配对 $(\cc,\ddc)$。使用不同字体以区别任意理解的目标格 $c$。
+
+$\RR(C,\ell,w)$ 表示 $w$ 编码一份实现。它给出 $s,a,H$，其中 $a\ne0,\gamma_H<s$，$H$ 至少为 $\ell,11$ 和全部所用秩的最大值。它还给出可用链 $T^0\to\cdots\to T^\ell$、在首列实现全部要求的指派，以及同一个 $P\in\act$。记 $t_i=T^i_0$，在等式中以名字代其值，要求
+\begin{equation}\label{sync}
+ \Fix(P,p_{\cc}),\qquad P\cc=\ddc,\qquad
+ PT^i=T^{i+1}\ (i<\ell),\qquad
+ PF=\res{F'}{t_1}\ \bigl((F,F')\text{ 为所列配对}\bigr).
+\end{equation}
+最后一式在时刻 $t_1$ 比较。规定
+\begin{equation}\label{open}
+ \opn(C)\ \Longleftrightarrow\
+ \forall\ell\ge1\ \exists w\ \RR(C,\ell,w).
+\end{equation}
+各个长度可有不同的表、链和名字值。给定实现，表、有限映射、前缀、作用槽和记录枚举都按第 \ref{sec:tables}--\ref{sec:raw} 节计算。对类型树自下而上列出各个有限赋值和前缀上的真值，命令只搜索已有域。枚举子集可用二进位置，函数表用值域大小作进制。各层枚举随已给出的表长递归，全部中间结果均可保存在数码中。因此 $\RR$ 有统一的原始递归检查，\eqref{open} 是固定算术公式。
+
+\begin{lemma}\label{initial}
+只含指定正格、配对及底格、零与其底标签的初始条件开放。
+\end{lemma}
+\begin{proof}
+用引理 \ref{long}，$O=LB$。令 $p_{\cc}=O_0$，标记为 $L^2B$ 的前十项。令 $\ddc=P\cc$。因 $PL=L^5$，$\ddc$ 的被动界、标记分别来自 $L^5B,L^6B$。由 $T^0=L^9B$ 之前的各边得 $\cc<\ddc$ 且两格均满足 \eqref{elig}。$P$ 固定 $O_0$ 以下，满足 \eqref{sync}。零在每一可用列都可用，底格和零的副本按约定取值。
+\end{proof}
+
+\subsection{保留配对的三种操作}
+\lead{截尾与增加像名}
+只要余下至少一边，可截去前面任意多条边。普通要求沿边传递，且
+\begin{equation}\label{tail}
+ P(\res F{t_i})=\res{(PF)}{t_{i+1}}=\res{F'}{t_{i+1}}\qquad(i<\ell).
+\end{equation}
+故旧配对保留。若要给名字 $G$ 增加像名 $G'$，先在 $T^1$ 取 $G'=PG$。其资格由整列同步及协变得到。再截去首边，$P(\res G{t_1})=\res{G'}{t_2}$。这只用一条边，无须在 $t_0$ 给 $G'$ 找原像。
+
+\lead{共同作用}
+给 $1\le m\le\ell$，若 $AT^m_H<s$，将前 $m$ 边及其指派同时施 $A\in\act$。同步作用改为 $A\bat P$，由 \eqref{acteq} 固定 $Ap_{\cc}$ 以下、送 $A\cc$ 到 $A\ddc$，且
+\begin{equation}\label{conj}
+ (A\bat P)(AT^i)=AT^{i+1},\qquad
+ (A\bat P)(AF)=A(PF)=A(\res{F'}{t_1})=\res{(AF')}{At_1}.
+\end{equation}
+一切槽有定义，因为 $At_1<s$。旧类型由协变得到。
+
+\begin{lemma}[失败时的抽象]\label{fails}
+设 $C$ 开放。若给 $C$ 添一个新名字 $x$ 和要求 $\Delta(x)$ 后不开放，其中 $\Delta$ 已含完整资格，且未给 $x$ 规定配对，则 $C$ 可添加 $[x;\Delta(x)]$ 并保持开放。无绑定版本同样成立。
+\end{lemma}
+\begin{proof}
+取失败长度 $m\ge1$，即在一切合乎新增高度要求的实现中，都不能用 $m$ 边实现新增条件。要留出 $\ell$ 条边，先取旧链长度至少 $m+1+\ell$ 且至少为新旧全部高度门槛。若命令在 $T^{m+1}$ 处失败，像引理 \ref{rules} 那样取 $A=JQ$。由 \eqref{compression} 可以压缩前 $m$ 边。用 \eqref{conj} 得旧条件的同步实现，旧参数正是失败测试中的值。新输入直接放到压缩后的首列，前提只读重合的前缀，且它还没有配对义务。这给出新增条件在失败长度上的实现，矛盾。因此命令在原链第 $m+1$ 列成立。截去前段并按需截短末段，得所求 $\ell$ 边实现。
+\end{proof}
+
+\subsection{可以保持开放的扩张}
+对已命名参数的类型 $A$，若加 $A$ 不开放，就能加 $KA$。对一个公式实例，若加正号失败，就先加正号的拒绝。此时若加负号也失败，则可再加负号的拒绝，违反 \eqref{dual}。所以至少一号可加，而两号不能共存。这里没有要求原先任取的实现已经显示某一号。
+
+若条件含 $K[a,b]$，则可同添 $a,b$，否则失败抽象给 $[a,b]$。若含 $K[x;\Delta(x)]$ 且绑定附完整资格，则可用一个固定鲜名加 $\Delta$，否则同样矛盾。给每个标签命名其格只须取当次实现中的格，并添格等式。给两格加共同严格上格，用第 \ref{sec:raw} 节的两边构造。给正格加理解标签时，要求格正确、完整资格和 \eqref{compare}。命题 \ref{compfinite} 给统一有限边数。每次都先在旧实现中预留下所需边数及高度，再保留任意指定的尾长。所有新名字在以后的任务中另用 \eqref{tail} 配对。扩张写下的是固定名字及语法要求，原始标签编号由各次实现自行给出。
+
+\lead{为什么要先扩张再判号}
+一个有限实现的首列甚至可能两号都缺。取初始链，设首时刻为 $t$，在 $\cc$ 上造 $X$。对所有 $v\ge t$ 和由 $\cc$ 作用得到的可用格，令两位恒为假、真，低输入的负读数恒假，正读数恰在 $v>t$ 时为真，未来槽取相应时刻及格的同类记录。域外照常。协变、上闭、回退、单调和槽等式直接成立。若 $v=t$ 且容器格合格，取见证 $Q$，则 $Q$ 将首标记送到 $t$，故 $t<Qt$，且 $QT_5\le QT_9\le T_{10}<s$。在 $Q$ 处正读数为真，所以其拒绝失败。若 $v>t$ 则用恒等作用即可。两项冲突测试因而都通过。这些记录按时刻递减可在原域中找到。$X$ 在首列完整合格，对底标签却没有一个真读数。故直接在一批任取的实现中寻找反复出现的符号，不能替代引理 \ref{fails}。
+
+\section{一个算术满足谓词与初等自嵌入}\label{sec:truth}
+\subsection{从任务到唯一的有限历史}
+给三类名字分别预留自然数编号。条件中附公式实例的标记 $(q,\vec u,\eps)$，其含义是把相应类型 $D_q^\eps(\vec u)$ 列入条件。标记仅记录语法，不宣称已知公式真值。开始时用引理 \ref{initial} 的条件，加上指定底格、数零与零的副本的要求。列出下列可由自然数编码的任务。
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item 数名与底格副本名双向补入，给每一数名加后继名。副本与下标同时可用，后继用引理 \ref{num:available} 花一边即可。要求加入相应的正原子。数和底副本的像名可取自身。
+\item 给标签命名其格，给任意两格加共同严格上格，给每个名字指定一次像名。
+\item 对任一公式码和已有适类名字元组决定一号。若已标记正合取或负析取，标记相应两分量。若已标记正存在或负全称，取完整合格见证，并标记相应实例。
+\item 对每个已确定为正的格和每个带名字参数的公式，安排理解标签及两号的比较命令。格的正性由决定 $\bd<c$ 的任务处理。
+\end{enumerate}
+第 $b$ 轮按次序扫描编号不超过 $b$ 的任务。尚缺名字或前提标记的任务本次跳过。已完成者有记录，故无需重复引入名字。其余按上一节扩张，鲜名总用本类最小未用编号，多个允许选项取满足任务、保留旧条件并且开放的最小候选码。若新分量已有相反标记，相关扩张将不开放，这与上一节的存在性相矛盾。
+
+把轮次展开成单步，记转移为 $R_*(i,C,C')$。它由固定的有限检查和 \eqref{open} 定义。它是算术关系，未假设开放性可判定。令
+\begin{equation}\label{history}
+ \begin{aligned}
+ \operatorname{St}(b,C)\ \Longleftrightarrow\ \exists u\ \bigl(&|u|=b+1\land u_0=C_0\land u_b=C\\[-2pt]
+ &{}\land\forall i<b\ R_*(i,u_i,u_{i+1})\bigr).
+ \end{aligned}
+\end{equation}
+$\PA+\CL$ 对 $b$ 归纳证每步有唯一状态且开放。归纳步向历史追加唯一的最小扩张或原状态，唯一性由逐位比较得出。称某项 $e$ 被选中，若
+\[
+ \operatorname{Sel}(e)\ \Longleftrightarrow\
+ \exists b,C\ (\operatorname{St}(b,C)\land e\in C).
+\]
+右端的成员记号只表示在有限表里出现。每个任务在全部前提出现后终会处理。对任意外层有限的已选项表，逐个取出现阶段再取最大值，得含全部项的同一状态。由第 \ref{sec:statement} 节的归纳约定，这也适用于长度为任意内部数的表。因此任何一致闭合的有限前提表都不能被全部选中，只须在共同状态取一条足够长、足够高的实现。
+
+\subsection{真值引理与同余}
+先在名字上读公式。各类原子都由相应正号赋值，格函数的值取命名的格。底格和格序满足规定，格等号是同余，格函数值按格等号唯一。这些结论均可将涉及的有限多个格等式及其判号放入一次共同实现来验证。特别是对同格的不同名字，普通原子中的格参数可互换。定义
+\begin{equation}\label{satsel}
+ \Sat_0(q,\vec u)\quad\Longleftrightarrow\quad
+ \operatorname{Sel}\bigl((q,\vec u,+)\bigr)
+\end{equation}
+用于否定规范形，普通公式先作规范化。
+
+\begin{lemma}\label{truthlem}
+式 \eqref{satsel} 在名字上满足 Tarski 递归式。对于任意正格 $c$ 和任意带参公式 $\varphi$，有 $\Cell(Z)=c$ 的标签名满足
+\begin{equation}\label{comprehension}
+ P(Z,x)\quad\Longleftrightarrow\quad \Cell(x)<c\ \land\ \varphi(\vec p,x)
+ \qquad\text{对全部标签名 }x .
+\end{equation}
+\end{lemma}
+\begin{proof}
+每个实例恰有一号，由决定任务和 \eqref{dual} 得出。否定原子的标记按交换两号解释。若同一原子写成不同的等价参数形式，取共同实现，格值相同，成员读数则在同一容器和相同的逐项输入上由双号冲突排除相反选择。
+
+正合取的两个正分量由任务得到。反向，若两分量选正号却合取选负号，则由两子式的相反号冲突及抽象，推出 $Ka',Kb'$，与 $[Ka',Kb']$ 冲突。正存在的见证由任务给出。若任一名字使子式选正号，则可推出相应负号的拒绝，故负存在的绑定命令不能成立。这涵盖后来才引入的名字。负析取与负全称分别作同样论证，取对偶便得析取与全称方程。这些均是对任意语法码的推理。由树归纳还得到对偶式与原式相反，规范化与逻辑运算相容。
+
+理解任务给 $Z$ 及 \eqref{compare}。将任何已命名的低输入和所选两式的号放进共同状态，命题 \ref{compfinite} 排除读数与公式异号。域外读数恒负，故有 \eqref{comprehension}。
+\end{proof}
+
+为引入标签等号，先使用原语言中的公式
+\begin{equation}\label{equiv}
+ x\simeq y\quad\Longleftrightarrow\quad
+ \begin{aligned}[t]
+ &\Cell(x)=\Cell(y)\land\forall z\,\bigl(P(z,x)\leftrightarrow P(z,y)\bigr)\\
+ &{}\land\forall n\,\bigl(\Num(x,n)\leftrightarrow\Num(y,n)\bigr).
+ \end{aligned}
+\end{equation}
+这是等价关系，已保输入位置。给任意 $u$，在高于两者的格上对变量 $v$ 理解 $P(v,u)$，得容器 $Z$。由 $P(Z,x)\leftrightarrow P(Z,y)$ 立刻得 $P(x,u)\leftrightarrow P(y,u)$。故容器位置也保持。对 $R$ 的三个位置，分别固定其余两项在共同高格作同一理解，便得代换。数等号与全部数原子及副本关系相容，因为有限批原子同在一次实现中。
+
+数和格按各自所选等号、标签按 $\simeq$ 取商，各取本类最小名字为代表。记所得结构为 $\HH$。把标签等号替成 \eqref{equiv}，再使用 \eqref{satsel}，得到 $\Sat_{\HH}$。对公式码归纳，原子由同余保持，布尔运算直接，存在式把名字见证换成本类代表，反向代表本身即名字。于是满足谓词与代表选择无关，\eqref{comprehension} 对商上含等号公式仍成立。
+
+\lead{后文反复使用的语法事实}
+对一个已有固定算术满足谓词的域，按公式树归纳可证，改动未自由出现的变量不改变真值，避捕获代入的真值等于更新相应赋值后的真值。量词步先改名为大于原式全部变量编号的新变量，两侧都在同一域遍历其值。按量词块长度归纳，全称闭包为真恰指所有适长赋值码都使矩阵为真。归纳步把首项接到余项前，反向将赋值表拆开。域相对化和同余取商也都可用原子翻译、量词限制和上述见证替换逐节点验证。这些归纳只对具体给出的算术谓词进行。
+
+\subsection{配对诱导的映射}
+\begin{prop}\label{embed}
+存在算术可定义的初等自嵌入 $h:\HH\to\HH$，满足 $h\cc=\ddc>\cc$。所有低于 $\cc$ 的格及其上的标签都被 $h$ 逐点固定。
+\end{prop}
+\begin{proof}
+先在名字上取指定像名。若一个公式在名字元组及其像名元组上取异号，把全部配对和两个标记置于同一状态。取足够长的实现。第一号以同步作用 $P$ 从 $T^0$ 搬到 $T^1$，第二号沿边传到 $T^1$。由 \eqref{sync} 两组参数相同，故两号在后续链上闭合，矛盾。对数与格的等号及 \eqref{equiv} 使用此结论，得到商上良定义和单射性，再对所有翻译公式使用即得初等性。任意长的像名表可逐项取出，故此证明对公式码统一。
+
+由 \eqref{sync} 知 $h\cc=\ddc$。低格的全部坐标小于 $p_{\cc}$，在实现中由 $P$ 固定，故格的像与自身相等。若 $x$ 为低标签名，像名为 $x'$，在含这些条件的共同实现中，由引理 \ref{pre}，
+\[
+ \res{x'}{t_1}=Px\preceq \res{x}{t_1}.
+\]
+若 $\varphi(v,\vec u)$ 在 $x'$ 与 $x$ 取异号，将两号和资格都沿边传到 $T^1$，其余参数均照旧延展。由同格单调性，把 $x'$ 处取得的那一号提升到 $x$，与另一号冲突。取 $\varphi(v,x)$ 为 $v\simeq x$，即证低标签逐点固定。
+\end{proof}
+\section{辅助结构中的数归纳与有界算术}\label{sec:numbers}
+我们补全前文所用的数原子和调度。这些工作与后文为图标签增加的要求在同一次调度中进行。所有扩张只须把前面已经选中的有限要求保留下来。
+
+\subsection{值域与步进}
+数语言只含等号、$0$、后继、加、乘、幂及 $<$。在辅助语言中用它们的关系图，并为每个\textbf{这个数语言}的有界公式 $\delta$ 加一个数原子 $B_\delta$，按其自由变量表取输入。在有限试验中按通常数运算直接求值，包括所有可能超过 $s$ 的中间数。另准许对有限个这样的公式取固定的布尔组合及代入数项，按同一算法求值。这一族由一个固定的算术算法判定。绝不在加入这些符号后又对扩充语言引入全真值。具体地，对代入展开后的语法树，取初值为参数及 $2$ 的最大值，按树长迭代 $B\mapsto(B+2)^{B+2}$。沿任一求值路径，先算各外层量词的界，再算本项，一次路径所需的相异节点数至多为树长。故各中间值和逐层搜索的分支数有原始递归界，深度也有此界，全树遍历可作有界计算。计算的全性由第 \ref{sec:statement} 节给出。
+
+每个数名与其副本同时可用，每个底标签恰为一副本。要求反向补名时，对已判在底格的标签，在实现中直接取下标。有限共现以及数等号的同余给出从数域 $M$ 到底标签的双射 $i\mapsto\beta(i)$。在辅助公式中用 $\Num$ 展开此写法。数名均由 $h$ 固定。
+
+对每个带已命名参数的辅助公式 $\varphi(i)$，令 $A_i=D_\varphi^+(i)$。除通常任务外，调度命令
+\begin{equation}\label{step:cmd}
+ D'=[i,j;\operatorname{Succ}(i,j),A_i,KA_j]
+\end{equation}
+或一对数名及其三个前提。两数必须同时可用。这一选择总能保持开放。确实，若添一对鲜名和三个前提不能开放，由失败抽象引理 \ref{fails} 得命令。只需一对固定鲜名，因为每个实现可赋不同的值。这样无需对尚不能命名的后继读标签值。
+
+\begin{lemma}\label{num:ind}
+在 $\HH$ 中，数类对所有辅助语言公式满足带任意参数的归纳，统一于公式码。
+\end{lemma}
+\begin{proof}
+若基步和全部后继步成立，反例任务不能实现。否则真值引理给出 $A_i$ 为正及其后继处也取正号，与 $KA_j$ 在共同实现上冲突。故已选 $D'$。若还有某数名 $n$ 使公式为假，由负号及双号冲突的抽象可在一个统一的后列取得 $KA_n$。此时 $A_0,D'$ 仍成立，$n$ 表示该名字在这一次试验中的值。
+
+取 $r=\operatorname{rk}(A_i)+2$，事先要求 $H-1\ge r+2$。在上述后列 $T$ 用引理 \ref{num:available} 得 $n$ 条短边。从 $KA_n$ 倒推。当前已有 $KA_{i+1}$，把 $KA_i$ 的答位从第 $r$ 位放宽到第 $r+2$ 位。任何在该位未饱和的共同作用均同时搬运 $D'$、$KA_{i+1}$。若像前缀出现 $A_i$，以恒等作用把 $i,i+1$ 代入所搬的 $D'$ 即得矛盾，两数都不超过 $n$ 故可用。于是宽答位的 $KA_i$ 成立。该位在下一短列首项之前，沿一边传递即可恢复普通的 $KA_i$。同时传递 $A_0,D'$。最后 $KA_0$ 与 $A_0$ 冲突，$n=0$ 时直接冲突。短链上用到的只是前缀传递和命令代入，双号冲突与抽象均已在完整列上完成。所需完整列的数目不依赖 $n$。
+\end{proof}
+
+\subsection{有界见证}
+在同一调度中，对每个带数名的有界存在式 $\exists i<t\,\psi(i)$，并对每个另给的数名 $w$，添一名 $i\le w$ 及下述数值条件的正号
+\begin{equation}\label{num:witness}
+  (w=t\land B_{\exists i<t\,\psi})\ \longrightarrow\
+                 (i<w\land B_\psi).
+\end{equation}
+这整个布尔式是一个按数值求值的原子，界项不含 $i$。前件为假取零，为真则在 $w$ 以下选见证。每份试验都能添名，因为可用数成初段。不同试验无需对前件作相同判定。对有界选择的其他实例同理，用含端点的条件时在 $i\le w$ 内取值。新名以后按普通任务配对。所有这些任务连同 \eqref{step:cmd} 编入原来的公平枚举。
+
+\begin{prop}\label{num:truth}
+$M$ 的算术运算均为全函数。对所有背景有界算术式码 $\delta$ 及适长的数名赋值，$B_\delta$ 在 $\HH$ 的真值恰是矩阵在 $M$ 中的真值。每一背景有限批已决定正负号的数原子，在背景自然数上有共同实现。
+\end{prop}
+\begin{proof}
+最后一项由 \eqref{history} 的共同阶段及一次实现立得，因秩零的正负读数就是实际数值。因此所有背景普遍成立的无量词关系约束都传到 $M$。次序是离散线序，后继按取名任务为全函数，所有运算图均单值。非零数有前驱可用有界选择。固定 $a$，对 $b$ 归纳证明 $a+b$ 有值。基步取 $a$，归纳步取旧值的后继，图的递推由前述关系约束给出。乘法和幂依次以加法和乘法作步进。故也可传递有数项的关系约束，先将各项值命名即可。
+
+按背景语法树归纳。原子和布尔运算由有限共同实现给出真值方程。若存在式原子为真，先命名界项的实际值 $w$，由 \eqref{num:witness} 给见证。若某个名使矩阵和界条件为真，一次共同实现排除存在式原子为假。全称式用有界对偶。归纳所得即有界真值的 Tarski 方程，适用于所有内部语法码。这里没有调用一般数域上的外部全真值。
+\end{proof}
+\section{把有界的像关系记入辅助结构}\label{sec:graph}
+
+一个名字的像可以等名字出现后再指定。要把嵌入限制到一个给定的域上，还需先选定一个标签，将来才出现的名字都能向它查询自己的像。这里使用二元读数 $R^\eps(Z,x,y)$，两个输入分别是原像和候选像。仍以 $P$ 表示一次实现中的同步行。
+
+\begin{theorem}[有界图]\label{thm:graph}
+在 $\PA+\LT$ 中，可以在保留前述辅助结构 $\HH$、算术满足谓词及初等自嵌入 $h$ 的各项结论的同时，使每一正格 $d$ 都有一个正格 $c$ 和一个标签 $Z$，满足
+\begin{equation}\label{graph:result}
+ \begin{gathered}
+ d<c,\qquad hd<c,\qquad \Cell(Z)=c,\\
+ \HH\models R(Z,x,y)
+ \quad\Longleftrightarrow\quad \Cell(x)<d\ \land\ y=hx
+ \qquad\text{对一切标签 }x,y .
+ \end{gathered}
+\end{equation}
+一元理解的公式允许使用 $R$，包括参数 $Z$。右端的 $h$ 从外部给出，辅助语言中没有这个函数符号。
+\end{theorem}
+
+我们将重新作一次开放调度，给条件增加一张表。先说明表中一行在有限实现里的含义。所用的记录有两个来源前缀，来自一条同步边 $O\to PO$。若一个作用 $W$ 把第一列的首项送到查询时刻，行 $W\bat P$ 就把这个时刻送到第二列首项的 $W$ 像。这给出了可以使用的两个时刻。在其间对新输入取像，再用辅助等号的两号检验。下文先证这项规定给出合法记录，再证它与实际配对相符，最后才要求记录本身完整合格。
+
+\subsection{两输入的守卫与比较路径}
+
+对公式 $u\simeq v$ 取两号 $D^\pm(u,v)$。这里展开辅助等号的定义，保留底格副本所对应的数相同这一要求。令 $E(u,v)$ 为 $E_{\Cell(u)},E_{\Cell(v)}$ 同时成立的测试。它只看格，秩十。置
+\begin{equation}\label{graph:guard}
+ B^+(u,v)=K[E,D^+],\qquad B^-(u,v)=[KKE,KD^-].
+\end{equation}
+给输入对写 $\preceq$ 时要求逐项同格，逐项满足原预序。低资格也逐项要求。以下比较都在同一时刻进行，遇到较早的标签先把它恒等延展到该时刻。
+
+\begin{lemma}\label{graph:path}
+在两输入有低资格时，$B^+,B^-$ 一致闭合，$KB^+,KB^-$ 也一致闭合。若都有完整资格，$B^\eps,D^{-\eps}$ 一致闭合。另设 $z_0,\ldots,z_k$ 是有低资格的输入对，$k\le8$，相邻两对按 $\preceq$ 可比，方向任意，则
+\begin{equation}\label{graph:pathclose}
+ B^\eps(z_0),\ KB^\eps(z_k)\ \fa\ \bot .
+\end{equation}
+\end{lemma}
+\begin{proof}
+引理 \ref{guardlem} 的分支推理可用于这里的 $E$。在 $E$ 支两个输入都完整合格，故引理 \ref{two} 给出 $D^\pm$ 的两种冲突。在 $KE$ 支，$E$ 和 $KKE$ 各与 $KE$ 冲突，由抽象得到 $[E,D^+]$ 及 $B^-$。这就给出前三个断言。若等号展开的深度为 $e$，仍可取共同边数 $g=2z_e+4$。
+
+两种 $B$ 号沿 $\preceq$ 单调，因为 $E$ 在同格上不变。若 $u\preceq v$ 是两个有低资格的输入对，由 $B^\eps(v)$ 在 $g+1$ 边得到 $KB^{-\eps}(v)$，逆单调给 $KB^{-\eps}(u)$。再用 $g$ 边即与 $KB^\eps(u)$ 闭合。因此由 $KB^\eps(u)$ 作一次抽象，至多 $2g+2$ 边可得 $KB^\eps(v)$。从 $KB^\eps(v)$ 回到 $KB^\eps(u)$ 则直接用逆单调。预序侧条件随共同作用和延展保持，低资格作为普通前提。沿路径从末端逐步传回拒绝，在始端应用，得 \eqref{graph:pathclose}。
+\end{proof}
+
+本节固定
+\begin{equation}\label{graph:cost}
+ N=8(2g+2),\qquad b=\max(10,\operatorname{rk}D^+,\operatorname{rk}D^-)+8 .
+\end{equation}
+$N$ 覆盖路径闭合的边数，$b$ 覆盖 $B^\eps,KB^\eps$、各资格、读数及读数拒绝的秩。列高 $H$ 取到至少 $b+2$，并覆盖引理 \ref{graph:path} 中各推理的最低高度。以下使用的列均为完整可用列，除非明确只取前缀。
+
+\subsection{一条同步边给出的记录}
+
+取同步边 $O\to PO$ 及在 $O_0$ 已可用的正格 $d,c$，满足 $d,Pd<c$。记
+\[
+ \lambda=(O_{\le b},(PO)_{\le b},P,d,c),\qquad r(\lambda)=(PO)_b .
+\]
+只用这两个前缀。对 $r(\lambda)<v<s$ 规定时刻 $v$、格 $c$ 的记录 $Z(\lambda,v)$。同时使用所有变换得到的来源
+\begin{equation}\label{graph:source}
+ L\lambda=((LO)_{\le b},(LPO)_{\le b},L\bat P,Ld,Lc)
+ \qquad\bigl(Lr(\lambda)<s\bigr).
+\end{equation}
+由 \eqref{acteq}，两个前缀之间仍按新行对应，且 $Ld,(L\bat P)Ld<Lc$。此处允许 $LPO_H=s$。以下仍以 $\lambda,O,PO,P,d,c$ 记当前资料。若 $Lv\le w<s$，指定 $(w,L)$ 槽为 $Z(L\lambda,w)$。因为 $Lr(\lambda)<Lv$，时刻合适。
+
+这里的等式均按行号使用。特别地
+\begin{equation}\label{graph:row}
+ (JL)\bat P=J\bat(L\bat P)=(J\bat L)\bat(J\bat P),\qquad
+ (J\bat L)J=JL .
+\end{equation}
+第一式的前半来自左平移的复合，后半是左自分配律。末式由左平移在生成元上的值唯一确定行号。故 $J(L\lambda)=(JL)\lambda$。两行在时刻上诱导同一映射时，仍使用各自的行号。
+
+令一元读数常为假、真。在 $t_0=v<t_1<t_2<t_3<s$，若 $x,y<c$ 且 $x<d$，规定 $R^\eps(Z,x,y;t)$ 成立当且仅当存在行 $W\in\act$ 及完整可用链满足
+\begin{equation}\label{graph:read}
+ \begin{gathered}
+ \Fix(W,a_c),\qquad
+ A\to C\to S^1\to\cdots\to S^{N+1},\qquad S^{N+1}_H<t_3,\\
+ A_i=WO_i,\quad C_i=WPO_i\quad(i\le b),\qquad
+ A_i=t_i\quad(i\le2),\\
+ B^\eps\bigl((W\bat P)x,y;S^1\bigr).
+ \end{gathered}
+\end{equation}
+若格限制不满足，取常假、真。这里 $x<d$ 是 $\Cell(x)<d$ 的简记。$W\bat P$ 从 $A_0$ 作用到 $C_0$，随后把输出与 $y$ 延展到 $S^1_0$。$W$ 固定 $\Cell(x)$ 和 $P\Cell(x)$，因为后者低于 $Pd<c$。故输出的格正是 $P\Cell(x)$。测试无需假定输入合格，在已枚举的原始域中计算 \eqref{graph:guard}，没有把新的容器添入量词域。
+
+\begin{lemma}\label{graph:slots}
+上述读数有协变、上闭、输入单调性和回退性质。若 $\Fix(L,v)$ 且 $r(\lambda)<v<s$，则 $\lambda$ 和 $L\lambda$ 的读数相同。更精确地，对任意 $J$，在
+\begin{equation}\label{graph:window}
+ Jr(\lambda)<w<s
+\end{equation}
+时，来源 $J\lambda$ 和 $J(L\lambda)$ 在时刻 $w$ 的读数相同。
+\end{lemma}
+\begin{proof}
+末位上调保留见证。输入单调性由槽保持预序及两种守卫号的单调性给出。若 $Lt_3<s$，把整链施 $L$，见证取 $L\bat W$。它固定 $La_c$ 以下，且
+\[
+ ((L\bat W)\bat(L\bat P))L=L(W\bat P)
+\]
+由 \eqref{graph:row} 成立。这就把守卫的第一个参数送到所需的槽，第二个参数由延展与作用的相容性对齐。故读数协变。
+
+若只要求 $\Fix(L,a_c)$，则 $p_c,d$ 不动，两种来源在同一时刻所用的输入范围相同。新来源的见证 $W$ 可换成原来源的 $WL$，它仍固定 $a_c$ 以下。列链不动，守卫也不动，因为 $W\bat(L\bat P)=(WL)\bat P$。这给出 \eqref{rollback} 对二元读数的断言。
+
+现在假定 $\Fix(L,v)$。两个前缀与两格逐项不动，但行号 $L\bat P$ 可能改变。对于任一候选见证，在检验守卫之前已有
+\[
+ A_0=WO_0<C_0=WPO_0<Wv\le s .
+\]
+最后一个严格不等式用 $PO_0<v$ 和 $C_0<s$，故也允许 $Wv=s$。取 $U=W\bat L$，则 $\Fix(U,Wv)$。由 \eqref{slots}，$U$ 逐点固定时刻 $A_0,C_0$ 的已有标签，所以
+\begin{equation}\label{graph:fixed}
+ (W\bat(L\bat P))x
+   =(U\bat(W\bat P))(Ux)
+   =U((W\bat P)x)=(W\bat P)x .
+\end{equation}
+等式在 $C_0$ 即已成立，其后的延展相同。每个见证因而对两个来源同时有效或同时无效。这里只用了来源坐标低于 $v$，没有要求查询时刻大于等于 $v$。
+
+再施 $J$ 时，$J(L\lambda)=(J\bat L)(J\lambda)$，且 $\Fix(J\bat L,Jv)$。若 $Jv<s$，对 $J\lambda$ 和 $J\bat L$ 重作上面的论证即可，范围为 \eqref{graph:window}。若 $Jv=s$，则 $J\bat L$ 固定 $s$ 以下，由首动点公式知其行号为零。此时两份来源完全相同。
+\end{proof}
+
+\subsection{存位与合法性}
+
+对每个来源，上面的读数一经确定，就可计算
+\begin{equation}\label{graph:storetests}
+ L_0=[x,y<c;R^+,R^-],\qquad D_1=KL_0,\qquad
+ D_2=[x,y<c;KR^+,KR^-].
+\end{equation}
+其中 $R^\eps$ 省略了 $(Z,x,y)$。绑定在同一首时刻一次选取两个输入，前提包括 $x,y<c$ 和 $H_x,H_y$。这里不加 $x<d$。秩仍按前提最大秩加二计算，$L_0$ 秩五，$D_i$ 秩七，$KD_i$ 秩九。引理 \ref{rules} 的抽象对一次绑定两个输入成立，压缩时两者都直接放在新的首时刻。测试只读容器的格与各槽的读数，故此时不需要容器的资格或编号。
+
+\begin{lemma}\label{graph:legal}
+对 $i=1,2$ 规定
+\begin{equation}\label{graph:store}
+ \begin{aligned}
+ S_i(Z(\lambda,v))\quad\Longleftrightarrow\quad
+ \exists W\in\act\ \bigl(&\Fix(W,a_c)\land r(\lambda)<WA^c_0\\
+                       &{}\land WA^c_9<v\land D_i(Z;WA^c)\bigr),
+ \end{aligned}
+\end{equation}
+其中右端的 $Z$ 取同一来源在 $WA^c_0$ 的记录。这样得到的记录已在原始域中，且槽等于 \eqref{graph:source} 指定的记录。
+\end{lemma}
+\begin{proof}
+先在显式来源上作检验。若 $\Fix(L,a_c)$，在同一允许时刻比较，得
+\begin{equation}\label{graph:back}
+ D_i(Z(L\lambda,\cdot);T)\ \Longrightarrow\
+ D_i(Z(\lambda,\cdot);T)\qquad(i=1,2).
+\end{equation}
+确实，在任一再作用 $J$ 下可用 $J\bat L$ 作回退。它固定 $Ja_c$ 以下，故被动界相同，低输入范围及资格要求一致。由 $Jr(\lambda)\le JLr(\lambda)$ 知旧来源也可用。对 $D_1$，读数蕴涵在绑定和外层拒绝中各逆转一次。对 $D_2$，它在拒绝和绑定中各逆转一次。由此得 \eqref{graph:back}。
+
+两位沿延展保持。对 $Lv<s$，把 \eqref{graph:store} 的见证换成 $L\bat W$，因 $Lr(\lambda)<LWA^c_0$、$LWA^c_9<Lv$ 及测试协变，得到两位的协变。若 $\Fix(L,v)$，两个来源有相同的格及下界，存位测试可能在早于 $v$ 的时刻读取。引理 \ref{graph:slots} 的 \eqref{graph:window} 覆盖这些时刻及测试所访问的全部后续槽，故两位也相同。在每个严格未来槽上同理，改用 $J\bat L$ 固定 $Jv$ 以下。于是若 $Lv\le w<s$，固定条件给出 $Z(L\lambda,w)$ 与 $Z(\lambda,w)$ 的全部字段及未来槽相同。
+
+下面重作引理 \ref{extract} 的存取，以核对来源下界。设 $r(\lambda)<T_0$，且 $Q$ 见证 $E_c(T)$。若 $D_i(Z;T)$ 且 $T\to V$，用 $W=Q$ 即将 $S_i$ 存入 $V_0$，因为 $QA^c_0=T_0$ 和 $QA^c_9=T_9<V_0$。反之，若 $S_i(Z;T_0)$，取其见证 $W$，则
+\[
+ QWA^c_9<QT_0\le QT_9\le T_{10}<s .
+\]
+把所存测试施 $Q$，得到来源 $Q\lambda$ 在 $QWA^c$ 的 $D_i$。因 $\Fix(Q,a_c)$，由 \eqref{graph:back} 回到来源 $\lambda$，仍有 $D_i$。取 $I=Q\bat W$，则 $\Fix(I,T_0)$ 且 $IT_j=QWA^c_j$ 对 $j\le9$ 成立。由固定条件，$IZ$ 恰为原记录的延展。因此在 $I$ 处 $KD_i(Z;T)$ 的要求失败。我们得到
+\begin{equation}\label{graph:extract}
+ \begin{aligned}
+ &D_i(Z;T),\quad T\to V &&\Longrightarrow\quad S_i(Z;V_0),\\
+ &S_i(Z;T_0) &&\Longrightarrow\quad \neg KD_i(Z;T).
+ \end{aligned}
+\end{equation}
+
+在容器及两输入完整合格时检验 \eqref{conf}。域外由常值即可。在域内，若两读数同真，则在每个 $JT_7<s$ 的测试中，两个输入的像及读数使 $L_0$ 失败，故 $D_1$ 成立。有后继时存出 $S_1$，与传来的 $KS_1$ 冲突。若两读数的拒绝同真，则在每个 $JT_9<s$ 的测试中，两个输入的像使 $D_2$ 失败，故 $KD_2$ 成立。这与 $S_2$ 及 \eqref{graph:extract} 冲突。一元读数常假、真，自动通过检验。
+
+最后按时刻递减归纳。严格未来槽已有合法编号，槽合成由 \eqref{graph:row} 得到。若 $Lv=v$，$L$ 固定 $v$ 以下，刚证得的字段和严格未来槽相同，故自槽可取记录本身。对 $Lv\le w<s$ 的固定要求也由同一论证及去重枚举成立。至此各项检验齐备，原始域必含所需的记录。
+\end{proof}
+
+还有一项以后才用的推论。在一条带来源的链上若已有 $E_c,L_0,D_2$，则再用两边便可取得 $G_Z$。确实，$D_2$ 在下一列存出 $S_2$，$L_0$ 排除 $D_1$，抽象得 $KD_1$。由 \eqref{graph:extract}，暂加 $S_1$ 即闭合，再抽象得 $KS_1$。这里的侧条件是使用指定来源的记录，且 $r(\lambda)$ 低于当前首时刻。它随延展及共同作用保持，故引理 \ref{rules} 的压缩适用。
+
+\subsection{读数与同步像的两个方向}
+
+\begin{lemma}\label{graph:compare}
+取一段可用链
+\begin{equation}\label{graph:chain}
+ O\to PO\to U\to T=T^0\to\cdots\to T^N\to F\to V\to F',
+ \qquad T=PU .
+\end{equation}
+允许 $PO\to U$ 是若干条边的合成。用首两列及 $d,Pd<c$ 作来源，$Z$ 在 $U_0$ 取上述记录。设 $x,y$ 在 $U$ 有低资格，且 $x<d,\ y<c$。取 $x'=Px$ 在 $T_0$ 的值。则在 $F'$ 有四个无绑定命令
+\begin{equation}\label{graph:commands}
+ [B^\eps(x',y),KR^\eps(Z,x,y)],\qquad
+ [R^\eps(Z,x,y),KB^\eps(x',y)]\qquad(\eps=+,-).
+\end{equation}
+这里无需 $Z$ 合格。若 $x'$ 已在 $U_0$ 命名，只需它延展到 $T_0$ 后与 $Px$ 的原始记录相同。
+\end{lemma}
+\begin{proof}
+先在 $T$ 把命令的末位放宽到 $V_H$。任一测试作用若将 $V_H$ 送到 $s$ 以下，就能搬运从 $O$ 到 $V$ 的整段。来源按 \eqref{graph:source} 变换，同步行改为其相应的行乘像，$x'=Px$ 仍成立。故可重用原字母，分别在 $T$ 排除两组前提。$x'$ 有低资格且 $x'<Pd<c$，由 $T=PU$ 及协变得到。$x,y$ 由传递也在 $T$ 有低资格。以下省略到比较时刻的恒等延展。
+
+\lead{从实际像的守卫到读数}
+设 $B^\eps(x',y)$ 与 $KR^\eps(Z,x,y)$ 在 $T$ 成立。取 $O\to F$ 的 $b+1$ 位见证 $Q$，故 $QO_i=F_i$ 对 $i\le b$ 成立。置 $J=Q\bat P$。再取 $F\to V$ 的三位见证 $l$。所需的两个界是
+\begin{equation}\label{graph:upper}
+ QT^N_H<QF_0\le QF_b\le F_{b+1}<V_0,\qquad
+ lQT^N_H<lV_0\le lV_2\le V_3<s .
+\end{equation}
+于是从 $O$ 至 $T^N$ 的整段都可施 $Q$ 和 $lQ$。
+
+对 $T$ 的守卫施 $Q$，在 $QT$ 得 $B^\eps(Qx',Qy)$。从 $U_0$ 对 $x$ 作用得到 $Qx$，因 $Q$ 固定 $O_0$ 以下，特别固定 $x$ 的格，由引理 \ref{pre} 在 $QU_0$ 有 $Qx\preceq x$。又 $QU_0>QO_0=F_0$，故
+\[
+ Qx'=J(Qx)\preceq Jx\qquad\text{在 }JQU_0=QT_0 .
+\]
+右端的 $Jx$ 可从 $F_0$ 的延展输入开始计算，先到 $JF_0=QPO_0$ 再延至 $QT_0$，这由槽合成保证。同样 $Qy\preceq y$。守卫单调性给出 $B^\eps(Jx,y)$。
+
+再施 $l$。它固定 $F_0$ 以下，故 $F_0$ 的输入 $x$ 在 $lF_0=V_0$ 只是延展，$y$ 也只是延展。因 $l\bat J=(lQ)\bat P$，取
+\[
+ W=lQ,\qquad A=lQO,\qquad C=lQPO,\qquad
+ S^i=lQT^{i-1}\quad(1\le i\le N+1).
+\]
+由边的传递性有 $C\to S^1$，由 \eqref{graph:upper} 有 $S^{N+1}_H<V_3$。$W$ 固定 $a_c$ 以下，且 $A_i=lF_i=V_i$ 对 $i\le2$ 成立。于是 \eqref{graph:read} 的各项齐备，$V$ 有读数，与沿边传到 $V$ 的拒绝矛盾。
+
+\lead{从读数到实际像的守卫}
+设 $R^\eps(Z,x,y)$ 与 $KB^\eps(x',y)$ 在 $T$ 成立。取 \eqref{graph:read} 的 $W,A,C,S^i$。这次取 $O\to T$ 的 $b+1$ 位见证 $Q$，置
+\begin{equation}\label{graph:IJ}
+ I=Q\bat W,\qquad J=Q\bat P,\qquad L=Q\bat Q,\qquad
+ M=I\bat J=Q\bat(W\bat P).
+\end{equation}
+有
+\[
+ QS^{N+1}_H<QT_3\le QT_b\le T_{b+1}<s .
+\]
+因此 $QA\to QC\to QS^1\to\cdots\to QS^{N+1}$ 是完整链。$QO,QPO,QU$ 也都完整，因为这三列的原顶坐标都小于 $T_0$。对 $QT$ 则只使用以下前缀等式
+\begin{equation}\label{graph:prefix}
+ \begin{aligned}
+ IT_i&=QA_i,& JT_i&=QPO_i,& IJT_i&=QC_i &&(i\le b),\\
+ QT_i&=LT_i=QA_i,& M(QA_i)&=QC_i && &&(i\le2).
+ \end{aligned}
+\end{equation}
+第一行分别用 $T_i=QO_i$、$A_i=WO_i$、$C_i=WPO_i$ 和 \eqref{acteq}。第二行用 $T_i=A_i$ 及 $MI=IJ$。$Q$ 固定 $O_0$ 以下，$I$ 固定 $Qa_c=a_c$ 以下，$L$ 固定 $QO_0=T_0$ 以下。因而这三行都固定 $x,y,x'$ 的格。
+
+将 \eqref{graph:read} 的守卫施 $Q$，用 $MQ=Q(W\bat P)$，在 $QS^1$ 得到
+\begin{equation}\label{graph:first}
+ B^\eps(M(Qx),Qy).
+\end{equation}
+这里 $Qx$ 从 $T_0=A_0$ 算到 $QA_0$，再由 $M$ 送到 $QC_0$。另一方面，$KB^\eps(x',y)$ 的秩至多为 $b$，由 \eqref{graph:prefix} 第一行可用 $I$ 将它从 $T$ 搬到 $QA$，沿两边传到 $QS^1$，得到
+\begin{equation}\label{graph:last}
+ KB^\eps(Ix',Iy).
+\end{equation}
+
+\lead{同格比较}
+要应用引理 \ref{graph:path}，先把两端的第一分量在 $QS^1_0$ 接起来，
+\begin{equation}\label{graph:walk}
+ M(Qx)\preceq Mx\succeq M(Ix)=I(Jx)
+ \preceq Jx\succeq Qx'\preceq x'\succeq Ix' .
+\end{equation}
+这里 $Mx$ 从 $QA_0$ 的延展输入起算，$Jx$ 从 $T_0$ 起算。前两步在 $QA_0$ 用 $Qx,Ix\preceq x$ 再施 $M$。中间的等号由 $MI=IJ$ 给出。因 $Q$ 固定 $\Cell(x)$ 和 $P\Cell(x)$，有 $J\Cell(x)=P\Cell(x)$，故 $I$ 也固定 $Jx$ 的格，给出第三步。第四步 $Qx'\preceq Jx$ 须从 $U_0$ 对 $x$ 施 $Q$。此时
+\[
+ T_0=QO_0<QU_0,\qquad JQU_0=QT_0=QA_0 .
+\]
+在 $QU_0$ 用 $Qx\preceq x$，施 $J$ 即得 $Qx'=J(Qx)\preceq Jx$。右端先把 $x$ 从 $T_0$ 延至 $QU_0$ 再施 $J$，与从 $T_0$ 施 $J$ 再延展相同。末两步用 $Q,I$ 固定 $x'$ 的格。这样第一分量始终在格 $P\Cell(x)$。第二分量由
+\[
+ Qy\preceq y\succeq Iy
+\]
+连接。先固定第二分量为 $Qy$，再固定第一分量为 $Ix'$，总共八步。
+
+\lead{路径上的低资格}
+逐项核查至关重要。$Qx,Qy,Qx'$ 由 $Q$ 从 $T$ 搬到 $QA$，$Ix,Iy,Ix'$ 由 $I$ 搬到 $QA$。延展的 $x,y,x'$ 则由 $L$ 搬到 $QA$。这里仅用到 \eqref{graph:prefix} 中下标至二的等式，因为 $H_x$ 等低资格的最高秩为二。再由 $M$ 将 $QA$ 的低资格搬到 $QC$，便得 \eqref{graph:walk} 前三个标签的低资格。
+
+对 $Jx$，先由 $J$ 搬到 $QPO$。设 $D$ 是 $PO\to T$ 的二位见证，则 $Q\bat D$ 固定 $QPO_0$ 以下，将 $QPO$ 的头两项送到 $QA$ 的头两项，且
+\[
+ (Q\bat D)(QA_1)=QDT_1\le QT_2=QA_2<s .
+\]
+这就足以由协变和末位上闭将 $KS_1$ 传到 $QA$。$S_2$ 只需延展。最后沿完整边传到 $QS^1$。整个论证没有要求 $QT_H<s$，也没有把高秩的拒绝沿 $Q$ 从 $T$ 搬到 $QA$。
+
+现在由引理 \ref{graph:path} 在 $QS^1$ 至 $QS^{N+1}$ 的 $N$ 条边上用 \eqref{graph:first} 和 \eqref{graph:last} 闭合。由此两个方向的宽末位测试均通过。回到原来的链，因 $T\to F'$ 且 $V_H<F'_0$，传递规则给出 \eqref{graph:commands}。
+\end{proof}
+
+\subsection{任意新输入与记录的资格}
+
+\begin{prop}\label{graph:qual}
+若格 $d,c$ 在 $O$ 已完整合格，$d,Pd<c$，则从 $O$ 起的同步链至多再用 $N+g+11$ 条边，可以在 $c$ 上取得指定来源的完整合格标签 $Z$。此界与将来输入的名字无关。
+\end{prop}
+\begin{proof}
+在 \eqref{graph:chain} 中取 $U$ 为 $PO$ 的紧接后继，$T=PU$。因 $r(\lambda)<U_0$，引理 \ref{graph:legal} 已给出 $U_0$ 的原始记录 $Z$，此时尚未要求它有资格。在 $F'$ 后接 $g+2$ 边至 $G$，再接一边至 $G'$。
+
+在 $U$ 以 $G_H$ 作宽末位验证 $L_0,D_2$。先任取一个将 $G_H$ 送到 $s$ 以下的作用。搬运从 $O$ 到 $G$ 的整段，将来源、同步行和名字值分别换成它们的像。仍用原字母。此时才在新的 $U_0$ 取任意两个有低资格的输入 $x,y<c$。若 $x\not<d$，两读数常假、真，两个命令的前提分别已冲突。若 $x<d$，用下一列 $T=PU$ 暂取 $x'=Px$。这里无须为 $x,y$ 找原像，也无须预先登记配对。引理 \ref{graph:compare} 给出 $F'$ 上的四个普通命令。
+
+若 $L_0$ 的两读数前提同真，将它们传至 $F'$。暂加 $B^+(x',y)$，由守卫冲突抽象得 $KB^-(x',y)$，用 $g+1$ 边，与负号的第二个命令冲突。抽象去临时前提，得 $KB^+(x',y)$，与正号的第二个命令冲突，共 $g+2$ 边。若 $D_2$ 的两拒绝前提同真，由两个第一命令分别在一边内抽象得 $KB^+(x',y),KB^-(x',y)$，再用 $g$ 边闭合。这两段都是以现有标签为参数的普通推理，抽象时没有附加同步条件。
+
+故宽末位测试成立。因 $G_H<G'_0$，用 $U\to G'$ 将两命令传成普通的 $L_0,D_2$，$E_c$ 也由 $O$ 传来。再用引理 \ref{graph:legal} 后的推论，费两边得到完整资格。由 $O$ 至 $T$ 三边，由 $T$ 至 $F'$ 有 $N+3$ 边，其后为 $(g+2)+1+2$ 边，合计如述。
+\end{proof}
+
+\subsection{保留来源的开放调度}
+
+给条件增加一张有限表，每行是三个名字 $(d,c,Z)$，称为图标记。写入前已给 $d$ 指定像名 $d'$，普通要求包括 $d,d'$ 为正、$d,d'<c$、$\Cell(Z)=c$ 及各名字的完整资格。每份实现另带一段有限前史，和当前的链连成同一行 $P$ 同步的一条可用链。前史不计入 \eqref{open} 所要求的剩余长度。每个标记在前史中指定一条相邻边 $O\to PO$，其第二列严格早于当前首列。要求 $d,c$ 的格坐标在 $O_0$ 已可用，$d,Pd<c$，而 $Z$ 在当前首时刻的值恰为这条边给出的原始记录。格的恒等延展保留坐标，且当前配对保证 $Pd=d'$。不要求后加的名字在前史上已有指派。前史的长度和指定边的位置只属于当次实现。
+
+\begin{lemma}\label{graph:schedule}
+采用以上实现要求后，原来的各项开放扩张仍成立，而且每个已确定为正的格名都可添加一个图标记并保持开放。
+\end{lemma}
+\begin{proof}
+初始条件用空表和空前史。对保留旧条件的操作逐一检验。
+
+\lead{截尾及命名}
+截下的前段移入前史，旧同步边位置保留。旧配对由 \eqref{tail} 保持，$Z$ 的恒等延展仍为同一来源的记录。增加像名仍只用下一列，此前的列不要求含新名字。
+
+\lead{共同作用}
+若保留的当前段末顶经 $A$ 作用后未饱和，前史的坐标更低，故可一并施 $A$。同步行换成 $A\bat P$，由 \eqref{conj}，全部标记边仍同步，旧配对仍成立。引理 \ref{graph:legal} 及 \eqref{graph:source} 保证每个 $Z$ 的像正好是变换后来源的记录。
+
+\lead{失败抽象}
+在引理 \ref{fails} 中，若失败长度为 $m$，压缩所用的 $A=JQ$ 将旧链的前 $m$ 边及全部前史同时搬运，\eqref{compression} 给出的界足够。$Q$ 固定原首时刻以下，故每个旧名字的压缩像与先延展到测试列再施 $J$ 的值相同。对 $Z$，这里要用引理 \ref{graph:slots} 和引理 \ref{graph:legal} 给出的原始记录相等，只有两号在当前前缀相同并不足够。新绑定输入在压缩首时刻直接取值，未附加标记或配对要求。于是同一矛盾证明给出失败抽象。原有选号、取见证、一元理解和数域任务都只用上述操作及普通类型推理。数归纳中在短列上只传递普通类型，无须将短列另作带前史的实现。
+
+\lead{添加标记}
+先给 $d$ 指定像 $d'$，再给 $d,d'$ 取共同严格上格 $c$。在所得实现当前的首列 $O$，由配对得 $Pd=d'$。在足够高、足够长的旧实现中用命题 \ref{graph:qual}，给所得完整合格记录取鲜名 $Z$。把用过的前段移入前史，指定它的前两列为这条标记的来源。余下的链长可任意指定，故带此标记的条件开放。以后由通常的任务给 $Z$ 本身指定像。
+\end{proof}
+
+图标记、前史和来源前缀都用有限表编码。验证一个标记时，在原始域上先算 \eqref{graph:read}，再算 \eqref{graph:store}，最后按时刻递减核对编号。所有见证搜索以给定的表和列高为界。前史本身作为实现码的一部分给出，检查时只需按其长度检验。于是 \eqref{open} 仍由固定的算术公式表示。给每个正格名增加一次图任务，照 \eqref{history} 按轮次处理。引理 \ref{graph:schedule} 使存在性、唯一性和共同阶段的归纳逐项成立。
+
+\begin{proof}[定理 \ref{thm:graph} 的证明]
+按加强的调度作选号并取商。引理 \ref{truthlem} 的真值推理及命题 \ref{embed} 的配对推理均保留。特别地，固定 $R$ 任意两个位置，在高于待比较标签的格上一元理解余下位置，便知 $\simeq$ 在该位置保持 $R$。这适用于全部三个位置，包括容器。底标签的同格预序就是相等，数副本及其对应关系也仍固定。
+
+固定正格 $d$ 的标记 $(d,c,Z)$。任取两个标签名 $x,y$，无论它们先于还是后于标记出现。若 $x\not<d$ 或 $y\not<c$，由格限制知读数为负，且在 $x<d$ 时 $hx<hd<c$，故 \eqref{graph:result} 在这些情形成立。
+
+其余情形取 $x$ 的像名 $x'$。把标记、配对 $(x,x')$、有关格序、$R(Z,x,y)$ 的号及 $x'\simeq y$ 的号放进同一阶段，取充分长、充分高的实现。当前首列记作 $U$，下一列 $T=PU$。来源 $O,PO$ 在前史中，$\res{x'}{T_0}=Px$。于是引理 \ref{graph:compare} 的假设齐备。若读数为 $\eps$ 而等号为 $-\eps$，将两号及完整资格传至 $F'$。由引理 \ref{graph:path} 的完整资格断言及抽象得 $KB^\eps(x',y)$，与读数和 \eqref{graph:commands} 的第二个命令冲突。故两号相同。取商后 $x'$ 代表 $hx$，得 \eqref{graph:result}。
+
+这里先由一个标记固定 $Z$，再对每一对名字取共同实现。证明无需在一次有限实现中容纳所有将来的输入。
+\end{proof}
+\section{纯成员初段与有界的精确编码}\label{sec:cuts}
+在标签上引入纯成员关系
+\begin{equation}\label{member}
+ E(x,X)\iff P(X,x)\ \lor\
+ \exists l,m\,[\Num(x,l)\land\Num(X,m)\land l<m].
+\end{equation}
+底副本恰以所有编号较小的副本为成员。正格容器的成员仍由 $P$ 给出。置
+\[
+ c_i=h^i\cc,\qquad B_i=\{x:\Cell(x)<c_i\},\qquad
+ D=\{x:\exists i\ (x\in B_i)\}.
+\]
+从本节起 $B_i$ 表示标签初段，有限列的记号不再使用。$h^i$ 用 $i$ 步迭代表定义。$c_i<c_{i+1}$，各 $B_i$ 含底标签，且对 $E$ 传递，即一个点在其中，它的每个 $E$ 成员也在其中。记 $x^\circ=\{y:E(y,x)\}$，称为 $x$ 的成员行。在格 $\cc$ 理解恒真公式，得 $U\in B_1$，使 $U^\circ=B_0$。于是 $U_i=h^iU$ 满足 $U_i^\circ=B_i$。
+
+\begin{lemma}\label{chain}
+在只有等号和 $E$ 的语言中，$B_i\prec B_{i+1}\prec D$，$h$ 限制为 $D$ 的初等自嵌入。各层和并的满足关系都有固定的算术定义。
+\end{lemma}
+\begin{proof}
+给 $\varphi$ 及格 $u$，记 $\varphi^{<u}$ 为把量词限制到低于 $u$ 的标签并按 \eqref{member} 翻译 $E$ 的公式。用 $\Sat_{\HH}$ 读它就是相应初段的真值。$B_0$ 中参数被 $h$ 固定，所以在这些参数上 $\varphi^{<c_0}$ 和 $\varphi^{<c_1}$ 同真。为处理不在 $h^i$ 的像中的参数，构造整个公式
+\[
+ \theta_\varphi(u,v)=
+ \forall\vec x\Bigl(
+ \bigwedge_{j<r}\Cell(x_j)<u\ \longrightarrow\
+  \bigl(\varphi^{<u}(\vec x)\leftrightarrow\varphi^{<v}(\vec x)\bigr)\Bigr).
+\]
+其中 $r$ 为参数个数。由全称闭包的语法事实，$\HH\models\theta_\varphi(c_0,c_1)$。沿 $h^i$ 搬运整式得 $\theta_\varphi(c_i,c_{i+1})$，从而有相邻初等性。
+
+任给 $D$ 上的赋值，取含其全部参数的最小 $B_i$，以该层的真值定义 $\Sat_D$。存在共同层由有限取最大值得到。层间初等性保证改用更高层不变。存在式若在某层有见证，则在并中有见证。反过来把并中的见证和参数一起放到较高层，再用初等性拉回存在式。其余 Tarski 方程直接成立。故各 $B_i\prec D$。相对化还给出 $h:B_i\to B_{i+1}$ 初等，故在并上也初等。
+\end{proof}
+
+\begin{prop}\label{sep}
+若一个子类包含在某个 $B_i$ 中，且由 $D$ 中带参的纯成员公式定义，则它有精确行码，即恰是某个 $y\in D$ 的 $y^\circ$。
+\end{prop}
+\begin{proof}
+取 $j\ge i$ 使参数都在 $B_j$。把定义式的量词限制到低于 $c_j$ 的标签，成员用 \eqref{member} 展开。由引理 \ref{chain}，相对化后在 $B_i$ 的判定仍与 $D$ 相同。在正格 $c_i$ 对这个公式作理解 \eqref{comprehension}，容许高参数。所得标签在 $B_{i+1}$ 中，且因为它在正格，其成员全部按一元读数给出。这也处理了以底标签为参数的情形。没有使用全域 $D$ 的辅助可定义性。
+\end{proof}
+
+\section{内部良基性与双模拟商}\label{sec:quotient}
+称包含在某个 $B_i$ 中为有界，二元关系有界指两坐标均在同一 $B_i$ 中。以下构造只使用纯成员公式，不假定 $D$ 外延，也不对真实的 $E$ 关系做良基递归。
+
+\subsection{二元关系与坏见证}
+由命题 \ref{sep} 可给空行、单点行和二点行取精确码。用纯公式 $\operatorname{Pair}(a,b,p)$ 表示存在 $u,v$ 使
+\[
+ u^\circ=\{a\},\qquad v^\circ=\{a,b\},\qquad p^\circ=\{u,v\}.
+\]
+码本身可能不唯一，但由 $p$ 可唯一解出 $a,b$。它各成员行的交为 $\{a\}$，并为 $\{a,b\}$，若并也是单点则 $b=a$。对 $a,b\in B_i$，由初等性在 $B_i$ 内就有这样的码。对任意有界可定义二元关系，分离 $B_i$ 中所有表示该关系中一对的码，所得 $q$ 用
+\[
+ R_q(a,b)\ \Longleftrightarrow\ \exists p\,(E(p,q)\land\operatorname{Pair}(a,b,p))
+\]
+解出原关系。反向，取含 $q$ 的某个传递 $B_i$ 可知解出的关系有界。
+
+定义内部条件
+\begin{equation}\label{well}
+ W(x)\ \Longleftrightarrow\
+ \neg\exists s\,\bigl(x\in s^\circ\land
+             \forall v\in s^\circ\ \exists u\in s^\circ\ E(u,v)\bigr).
+\end{equation}
+右侧排除的 $s$ 称坏见证。若某个成员有坏见证，将 $x$ 添入该有界行重新编码，即得 $x$ 的坏见证。若 $x$ 有坏见证，其中某个成员也以同一码为坏见证。故 $W(x)$ 当且仅当 $x^\circ$ 的所有点均满足 $W$。每个非空可定义的 $W$ 子类都有 $E$ 极小点。否则，截到包含其中一点的传递 $B_i$ 后，每点仍有属于这个截段的同类成员。由命题 \ref{sep} 编码便得到坏见证。
+
+\subsection{双模拟及解释}
+称 $R_q$ 为双模拟，若对每个 $R_q(x,y)$，每个 $u\in x^\circ$ 均有 $v\in y^\circ$ 使 $R_q(u,v)$，反向每个 $v$ 也有这样的 $u$。令 $x\sim y$ 表示某个编码的双模拟含 $(x,y)$。这是固定的纯公式。传递初段上的对角线、逆关系和两个关系的复合都可编码。对复合中的中间点先在第一个关系中匹配成员，再在第二个关系中匹配，反向同理。因此 $\sim$ 是等价关系。还有
+\begin{equation}\label{bisim}
+ x\sim y\quad\Longleftrightarrow\quad
+ \{[u]:u\in x^\circ\}=\{[v]:v\in y^\circ\}.
+\end{equation}
+正向由定义。若右侧成立，取包含 $x,y$ 的 $B_i$，把 $\sim$ 限于 $B_i^2$ 再添上 $(x,y)$。旧对因初段传递仍可匹配，新对由假设可匹配。此有界可定义关系有精确码，故反向也成立。
+
+取 $N=W/{\sim}$，以 $[u]\in^N[x]$ 表示 $\exists v\in x^\circ\ (v\sim u)$。式 \eqref{bisim} 使它良定义且外延。量词限于 $W$，等号译为 $\sim$，成员译为刚给出的公式，记译式为 $\varphi^I$。用 $\Sat_D$ 读译式即得 $\Sat_N$。按公式归纳，真值与所选 $W$ 代表无关。外层可取自然数最小代表编号，在 $D$ 中编码时须保留所有合适代表，最小编号未必属于所选的初段。
+
+\section{集合论公理与临界点}\label{sec:power}
+\subsection{先验证除幂集以外的公理}
+\begin{prop}\label{zfminus}
+$N$ 满足除幂集外的 $\ZF$ 公理，包括对所有外层公式码的分离和替代。
+\end{prop}
+\begin{proof}
+空行满足 $W$，二点行的两个点若满足 $W$，其码也满足 $W$。它们的类给出空集和配对。对 $x\in W$，所有二步成员构成有界可定义类，因任一包含 $x$ 的 $B_i$ 传递。其精确码满足 $W$，在商中给并集。用 $\varphi^I$ 限制 $x^\circ$ 便得分离，翻译的同余性保证所得各类恰好是所需子集。
+
+对基础公理，若 $[x]$ 非空，在可定义非空类
+\[
+ \{v:W(v)\land\exists u\in x^\circ\ (v\sim u)\}
+\]
+中取 $E$ 极小点 $a$。若 $[a]$ 与 $[x]$ 有公共成员，则 $a$ 有一个成员仍在上类中，矛盾。
+
+对函数式替代，设 $N$ 判定 $\psi$ 在 $[x]$ 上逐点有唯一的值。取 $B_i$ 容纳 $x$ 及所有参数代表。对每个 $u\in x^\circ$，在 $D$ 中成立
+$\exists v\,(W(v)\land\psi^I(u,v,\vec p))$。因 $u\in B_i\prec D$，可取一个 $v\in B_i$，且回到 $D$ 仍满足同一矩阵。于是只须在 $U_i$ 上分离
+\[
+ \{v\in B_i: W(v)\land\exists u\in x^\circ\ \psi^I(u,v,\vec p)\}.
+\]
+每个输入都有值代表在此，且同一输入的所有值代表在商中相等。这个行码的类就是所需的像。共同界来自输入和参数所在的初段，不必先收集一族输出。
+
+最后，由空集、配对及并集，对每个 $W$ 点都有代表其后继的 $W$ 点。存在空集代表及存在后继代表都是纯公式的翻译，故对 $B_0$ 中的参数可在 $B_0$ 中取见证。取 $W\cap B_0$ 的精确码，其类含空集且对后继封闭，给出无穷公理。
+\end{proof}
+
+\subsection{将子集的迹反射到同一初段}
+\begin{prop}\label{powerset}
+$N$ 满足幂集公理。
+\end{prop}
+\begin{proof}
+先设 $x\in W\cap B_0$。给定 $[z]\subseteq[x]$，取 $z\in W$，在 $x^\circ$ 上定义迹
+\[
+ A_z=\{u\in x^\circ:\exists v\in z^\circ\ (u\sim v)\}.
+\]
+命题 \ref{sep} 给一个精确码 $b$，选 $m$ 使 $b\in B_m$。由于 $x$ 及 $x^\circ$ 的每个点都在 $B_0$，它们被 $h^m$ 逐点固定。对每个 $u\in x^\circ$，将有参数 $u,z$ 的存在式沿 $h^m$ 转移，得 $A_{h^m z}=A_z$。
+
+为了说明反射的参数，写出纯公式
+\[
+ \Psi(V,x,z)\ \equiv\
+ \exists b\,\Bigl(E(b,V)\land
+ \forall u\bigl(E(u,b)\leftrightarrow
+ (E(u,x)\land\exists v\,(E(v,z)\land u\sim v))\bigr)\Bigr).
+\]
+原来的 $b$ 见证 $D\models\Psi(h^mU,h^mx,h^mz)$，因为 $h^mx=x$ 且 $b\in U_m^\circ$。由 $h^m$ 初等，$D\models\Psi(U,x,z)$。故 $A_z$ 有一个 $B_0$ 中的码 $b'$。它的成员都满足 $W$，且 $[b']=[z]$，后者用到了 $[z]\subseteq[x]$ 及 \eqref{bisim}。
+
+现在精确编码 $\{b\in B_0:b^\circ\subseteq x^\circ\}$。每个这样的 $b$ 满足 $W$ 且只给出 $[x]$ 的子集。反过来刚证明每个子集都有这样的代表。故此码的类是幂集。记“若 $W(x)$ 则 $[x]$ 有幂集”的固定纯翻译为 $\chi(x)$。对每个 $x\in B_0$，已有 $D\models\chi(x)$，所以 $B_0\models\forall x\,\chi(x)$。再由 $B_0\prec D$ 得 $D\models\forall x\,\chi(x)$。
+\end{proof}
+
+\subsection{商上的初等嵌入}
+由两命题和外延性，$\Sat_N$ 对每个 $\ZF$ 公理码成立。因 $W$、$\sim$ 和商成员均用纯公式定义，$h$ 诱导算术可定义的初等自嵌入
+\[
+ j:N\longrightarrow N,\qquad j([x])=[hx].
+\]
+以下 $N$ 内的集合、序数、秩及大小一律依据 $\Sat_N$ 解读。凡使用固定的 $\ZF$ 定理，可在其证明上作行归纳，用赋值代换及全称推广验证各行对所有赋值成立。这里只用已验证的 $\ZF$ 公理，不用选择。
+
+\begin{lemma}\label{crit}
+$N$ 中有传递集 $Y$，它的成员恰为 $j$ 的不动点。置 $\kappa=Y\cap\Ord^N$，则 $\kappa$ 是大于 $\omega^N$ 的极限序数，$j\kappa>\kappa$，且 $Y=V_\kappa^N$。
+\end{lemma}
+\begin{proof}
+取 $Y$ 为 $W\cap B_0$ 的精确码的类。由 $B_0$ 传递及 \eqref{well}，$Y$ 传递，其成员被逐点固定。将行码的定义带着参数 $U$ 沿 $h^i$ 转移，$j^iY$ 的成员恰是有 $W\cap B_i$ 代表的类。故每个 $x\in N$ 都属于某个 $j^iY$。若 $jx=x$，则 $j^ix=x\in^N j^iY$，由初等性 $x\in^N Y$。
+
+$Y$ 的序数部分传递，故是序数 $\kappa$。若 $\kappa\in^N Y$ 就有 $\kappa\in^N\kappa$，所以它不固定。其下每个序数均固定，故 $j\kappa>\kappa$。$\omega^N$ 无参可定义而固定，固定序数的后继也固定，故 $\kappa>\omega^N$ 且为极限。若 $x\in^N Y$，其秩由它唯一定义而固定，故小于 $\kappa$。反向对每个 $\alpha<\kappa$，$V_\alpha^N$ 由固定参数唯一定义，故属于 $Y$，由传递性及 $\kappa$ 为极限得反向包含。
+\end{proof}
+
+这里用到的秩运算是 $\ZF$ 内对集合的通常递归。具体地，局部计算的域取包含当前点 $x$ 的最小传递集 $\operatorname{TC}(\{x\})$。对该域中各点取其所有成员秩的后继的上确界。基础保证两份局部计算在公共部分一致，否则取极小分歧点。若有不能计算的点，取极小者，用替代收集其成员的唯一局部计算，合并后添该点，矛盾。同一论证给序数上的层递归，极限取并。这样使用的良基性完全在 $N$ 中。
+\subsection{商的自然数和有限实现}\label{sec:omega}
+\begin{prop}\label{omega:ident}
+所有底标签都满足 $W$，映射 $i\mapsto[\beta(i)]$ 把 $M$ 及其算术运算同构地送到 $\omega^N$。有界公式码的真值与命题 \ref{num:truth} 的原子真值相符。
+\end{prop}
+\begin{proof}
+带有固定参数的纯 $D$ 公式在底副本上作归纳时，将全部参数放在一个 $B_j$ 内。所有底副本都在该层，故由引理 \ref{chain} 可以先将公式相对化至 $B_j$，再用引理 \ref{num:ind}。商中的公式先作纯翻译，所得结论同样适用。
+
+$\beta(i)$ 的成员恰为 $\beta(l)$（$l<i$）。对数作强归纳，用 \eqref{well} 的孩子判据得 $W(\beta(i))$。强归纳由对“所有较小数均满足”的通常归纳给出。零副本的类是空集，后继副本的类由 \eqref{member} 正好给出集合论后继。对 $i<k$，有 $[\beta(i)]\in^N[\beta(k)]$，基础排除两类相等。在正格 $\cc$ 上理解“该输入在底格”，取到行恰为全部副本且自身满足 $W$ 的标签。其类在 $N$ 中是归纳集。任给 $N$ 的归纳集，用首段解释的带参归纳知它含全部 $[\beta(i)]$，故该类就是 $\omega^N$。
+
+次序由前述严格包含和线序确定。加法、乘法、幂依次按第二个参数归纳，用两边相同的起值和递推得一致。对有界矩阵按码归纳，逐项运算和值域量化因此一致。该结论将用来把模型内的一列数见证交给一次有限实现。它不要求 $\omega^N$ 的每一点都由某个背景数码命名。
+\end{proof}
+\section{限制图与纯语言的逐阶公理}\label{sec:lower}
+
+以下在 $\PA+\LT$ 中工作。记 $\Sat_N(q,s)$ 为商 $N=W/{\sim}$ 上纯成员语言的算术满足谓词。写 $N\models\varphi(\vec a)$ 时，指用这个谓词读公式码和赋值码。模型内的序对、函数、秩层均依此解读。外层已有算术可定义的映射
+\[
+ j:N\longrightarrow N,\qquad j([x])=[h(x)].
+\]
+先要在 $N$ 内取得代表 $j$ 的各个限制的集合。这一步将给出两种证明所需的共同见证。纯语言的理论 $\TE$ 可以直接用 $\Sat_N$ 验证。对于 $\Wzero$，还要处理证明中含 $j$ 的中间公式。
+
+\subsection{从标签的二元读数到集合函数}
+
+\begin{prop}\label{prop:amenable}
+对每个 $A\in N$ 都有 $G_A\in N$，使 $N$ 认为 $G_A$ 是定义域为 $A$ 的函数，且对每个 $u\in^N A$ 都有 $G_A(u)=j(u)$。
+\end{prop}
+\begin{proof}
+取 $A=[a]$，选 $i$ 使 $a\in W\cap B_i$。这里 $B_i$ 由 $\Cell(x)<c_i$ 给出，$c_i=h^i\cc$。由于 $B_i$ 对 $E$ 传递，$a^\circ$ 中每个点 $x$ 都在 $B_i$，又由 $W$ 的成员判据有 $W(x)$。在定理 \ref{thm:graph} 中取 $d=c_i$，取得一个标签 $Z$ 使
+\begin{equation}\label{lower:read}
+ \HH\models R(Z,x,y)
+ \quad\Longleftrightarrow\quad
+ \Cell(x)<c_i\ \land\ h(x)=y .
+\end{equation}
+特别地，对每个 $x\in a^\circ$，右端指定的 $y=h(x)$ 在 $W\cap B_{i+1}$，因为 $h$ 保持格序和纯公式 $W$。
+
+回忆纯 $E$ 公式 $\operatorname{Pair}(x,y,p)$ 的含义。存在 $u,v$ 满足
+\[
+ u^\circ=\{x\},\qquad v^\circ=\{x,y\},\qquad p^\circ=\{u,v\}.
+\]
+由命题 \ref{sep} 的精确行码，$D$ 中有这样的 $p$。若 $x,y\in B_{i+1}$，由 $B_{i+1}\prec D$ 可取 $p\in B_{i+1}$。若还满足 $W(x),W(y)$，则两次应用成员判据得 $W(p)$，并有 $[p]=\pair{[x],[y]}^N$。
+
+在正格 $c_{i+1}$ 上对输入 $p$ 作一元理解，所用公式为
+\begin{equation}\label{lower:pairs}
+ \begin{aligned}
+ \exists x\in B_i\ \exists y\in B_{i+1}\ \bigl(
+   &E(x,a)\land W(x)\land W(y)\\
+   &{}\land R(Z,x,y)\land\operatorname{Pair}(x,y,p)\bigr).
+ \end{aligned}
+\end{equation}
+具体地，把 $B_i,B_{i+1}$ 的界写成格比较，将 $W$ 和 $\operatorname{Pair}$ 的量词限制到 $B_{i+1}$，再将 $E$ 和等号用辅助公式展开。对这些参数，限制后的真值由 $B_{i+1}\prec D$ 保证。读数 $R$ 直接用辅助语言，理解允许带参数 $Z$，无须 $Z\in D$。这样既不量化全域 $D$，也不在理解公式中出现外部映射 $h$。
+
+所得标签 $g$ 属于 $B_{i+2}$。它在正格，故底副本之间的次序不为它添加成员，$g^\circ$ 恰是 $B_{i+1}$ 中满足 \eqref{lower:pairs} 的全部点。这些点都满足 $W$，于是 $W(g)$。每个 $p\in g^\circ$ 的类都形如 $\pair{[x],j([x])}^N$，其中 $[x]\in^N A$。反之，对每个 $u\in^N A$，按商成员的定义可取 $x\in a^\circ$ 使 $[x]=u$。用 \eqref{lower:read} 得 $y=h(x)$，在 $B_{i+1}$ 内为 $x,y$ 配对，便得一个 $p\in g^\circ$ 使 $[p]=\pair{u,j(u)}^N$。若换用另一代表 $x'\sim x$，纯初等性给 $h(x')\sim h(x)$。因此 $G_A=[g]$ 恰为所需函数图。
+\end{proof}
+
+在 \eqref{lower:pairs} 中收取的是该层内所有合格的序对码。即使在算术中给商类取了最小编号，那个编号也未必代表本层内的点。另一个要点是 $R$ 可用于理解。若仅知 $h$ 的图在外层有算术定义，就不能据此在 $N$ 中对它作分离。
+
+\subsection{一个集合嵌入所满足的内部公式码}
+
+对外层自然数 $m$，记 $\iota(m)$ 为 $N$ 中从空集开始取 $m$ 次后继得到的有限序数。它的代表由外层有限表给出。按 $m$ 归纳，数码 $\num m$ 在 $N$ 中表示 $\iota(m)$，并且
+\begin{equation}\label{lower:num}
+ t\in^N\iota(m)
+ \quad\Longleftrightarrow\quad
+ \exists r<m\ \bigl(t=\iota(r)\bigr).
+\end{equation}
+零步用空集，后继步恰添上一项 $\iota(m)$。有限序数不属于自身，故 $\iota$ 单射。下文还要用到更广的固定性
+\begin{equation}\label{lower:fixomega}
+ \forall t\in^N\omega^N\qquad j(t)=t .
+\end{equation}
+事实上，全部底副本都在 $B_0$ 中且被 $h$ 固定，由命题 \ref{omega:ident}，它们的类给出 $\omega^N$ 的全部成员。也可用 $Y=V_\kappa^N$ 及 $\kappa>\omega^N$。这里不要求 $\iota$ 满射到 $\omega^N$。
+
+\begin{lemma}\label{lower:scheme}
+$\Sat_N$ 验证 $\TE$ 的所有公理码。具体地，在 $\PA+\LT$ 中有
+\[
+ \forall m\quad \Sat_N\bigl(\cp{E(\num m)},\varnothing\bigr).
+\]
+\end{lemma}
+\begin{proof}
+纯 $\ZF$ 公理已经验证。给定外层 $m$，在 $\PA$ 中对长度归纳，逐次取像代表直到 $\kappa_{m+2}$，其中 $\kappa_0=\kappa$，$\kappa_{i+1}=j(\kappa_i)$。初等性把 $\kappa<j(\kappa)$ 以及“大于 $\omega$ 的极限序数”逐步传下去，故各项在 $N$ 中严格递增且均为大于 $\omega^N$ 的极限序数。置
+\[
+ \lambda=\kappa_{m+1},\qquad \mu=\kappa_{m+2},\qquad
+ A=V_\lambda^N,\qquad B=V_\mu^N .
+\]
+纯初等性给 $j(A)=B$。取命题 \ref{prop:amenable} 的 $e=G_A$。若 $x\in^N A$，则 $e(x)=j(x)\in^N B$，故 $N$ 认为 $e$ 是从 $A$ 到 $B$ 的映射。它在序数上的首动点是 $\kappa$。
+
+要验证 $E(\num m)$，须证明 $N$ 对两个集合结构的\textbf{内部初等性}作肯定判断。用 $\satset(X,q,v)$ 表示集合结构 $(X,\in)$ 的满足公式。它是一个固定的纯公式。在 $\ZF$ 中可按给定公式树依次形成各节点的满足赋值集，原子查坐标，布尔运算取相应的集合运算，量词改变一个坐标，所有赋值均取自 $X$ 的适长有限幂。此有限递归给出该公式及其真值方程。
+
+任取 $N$ 判定为公式码的 $q$，以及它判定为取值于 $A$ 的适长赋值 $v$。由 \eqref{lower:fixomega}，$j(q)=q$，且 $j$ 固定 $v$ 的长度及该长度中的每个下标。对函数求值的纯公式应用初等性，得
+\[
+ j(v)(t)=j(v(t))=e(v(t))\qquad (t\in^N\dom v).
+\]
+故 $N$ 中 $j(v)=e\circ v$。只对 $\satset$ 这一个固定公式应用 $j$ 的初等性，得
+\[
+ N\models\satset(A,q,v)
+ \quad\Longleftrightarrow\quad
+ N\models\satset(B,q,e\circ v).
+\]
+$q,v$ 遍历了 $N$ 所要求的全部码和赋值，这就给出 $N$ 内所需的全称句。这一步没有在外层沿 $q$ 递归，故也涵盖未写成 $\iota(r)$ 的内部公式码。
+
+最后在 $N$ 中组成从 $\kappa_0$ 到 $\kappa_m$ 的一张有限表。外层按 $r\le m+1$ 归纳，使当前函数的定义域为 $\iota(r)$，在 $\iota(i)$ 处取值 $\kappa_i$ 对 $i<r$ 成立。起始取空函数，下一步用内部配对及并集添入 $\pair{\iota(r),\kappa_r}^N$。由 \eqref{lower:num}，这些下标恰好穷尽了定义域。每个值均严格小于 $\lambda$，包括末项 $\kappa_m$，而 $i<m$ 时 $e(\kappa_i)=\kappa_{i+1}$。这正是 $E(\num m)$ 的见证。$m=0$ 时表只有首动点，递推要求为空。
+\end{proof}
+
+\begin{cor}\label{lower:puresound}
+在 $\PA+\LT$ 中，对每个纯句码 $q$ 有
+\[
+ \prov_{\TE}(q)\ \Longrightarrow\ \Sat_N(q,\varnothing).
+\]
+\end{cor}
+\begin{proof}
+任取通过检验的证明码。取覆盖证明中全部变量编号的赋值长度，按行号归纳证每一行在所有此长度的 $N$ 赋值下为真。公理由引理 \ref{lower:scheme} 及无关变量引理处理。命题公理用真值方程，量词实例化和等号代换用避捕获代入引理，量词分配用不自由出现的变量不影响真值。分离规则保真，全称推广时在前行的全体赋值中任意改变被量化的坐标。末行为闭句，遂得结论。
+\end{proof}
+
+这个证明仅用限制图及纯语言真值。引理 \ref{lower:scheme} 对外层给出的任意阶数验证一条公理，未断言 $N\models\forall m\in\omega\,E(m)$。与此相对，集合嵌入的初等性确实需要在 $N$ 中对所有内部公式码成立。
+
+\section{含嵌入的证明与纯结论的可靠性}\label{lower:proofs}
+
+$\Wzero$ 的一个证明即使末式为纯句，中间也可出现任意复杂的含 $j$ 公式。前面给出的 $\Sat_N$ 只对纯公式满足全部递归式。为处理变长的证明，我们先把 $j$ 改写为一个二元关系，再把证明所用的公理列为前提，消去逻辑证明中的割。这样，纯公式仍可任意复杂，而在含新关系的部分只需处理有固定层数上界的量词块和布尔运算。
+
+\subsection{以关系表示嵌入}
+
+在关系语言 $\{\in,=,J\}$ 中，定义理论 $W_J$。它含纯 $\ZF$，规定 $J$ 处处有唯一的值，且有 $x$ 满足 $\neg J(x,x)$。对每个纯公式 $\varphi$ 加入
+\begin{equation}\label{lower:elementary}
+ \forall\vec x\,\forall\vec y\
+ \left(\bigwedge_{\ell<r}J(x_\ell,y_\ell)
+ \ \longrightarrow\
+       \bigl(\varphi(\vec x)\leftrightarrow\varphi(\vec y)\bigr)\right),
+\end{equation}
+其中 $r$ 是参数个数，空合取按真处理。最后加入限制图公理
+\begin{equation}\label{lower:restriction}
+ \forall a\ \exists b\ \forall x\,\forall y\
+ \bigl(\pair{x,y}\in b\ \longleftrightarrow\
+                       (x\in a\land J(x,y))\bigr).
+\end{equation}
+有序对成员在这里按 Kuratowski 定义展开为纯公式。式 \eqref{lower:restriction} 只约束有序对成员。若需要精确函数图，用纯分离保留 $b$ 中形如 $\pair{x,y}$ 的元素即可。该图的定义域为 $a$，由 $J$ 的全性和单值性可知。
+
+在 $\Wzero$ 中令 $J(x,y)$ 表示 $j(x)=y$，则由成员初等性，$x\in a$ 蕴涵 $j(x)\in j(a)$。在 $a\times j(a)$ 上作有界分离便得到 \eqref{lower:restriction}。检查一个 $p$ 是否为所需的对时，只需取 $x\in a$、$y\in j(a)$，检验 $p=\pair{x,y}$ 和 $y=j(x)$。前一项可逐个检查 $p$ 的成员是 $\{x\}$ 或 $\{x,y\}$ 以及这两者确实出现，量词均有界。以下要用反向的证明变换。
+
+\begin{lemma}\label{lower:translate}
+$\PA$ 证明，对每个纯句码 $q$，若 $\prov_{\Wzero}(q)$ 则 $\prov_{W_J}(q)$。
+\end{lemma}
+\begin{proof}
+用 $V_t(u)$ 表示 $u$ 是项 $t$ 的值，递归置
+\[
+ V_x(u)\equiv u=x,\qquad
+ V_{j(t)}(u)\equiv\exists v\,\bigl(V_t(v)\land J(v,u)\bigr).
+\]
+对原子中的项引入取值变量，再对值用原关系，布尔运算和量词照旧。纯子式保留原样。记此翻译为 $F^\natural$。所有新变量均先避开原有变量。按项树归纳，由 $J$ 的全性和单值性逐项得到 $\exists!u\,V_t(u)$ 的推导。若 $t$ 可自由代入 $x$，则有
+\begin{equation}\label{lower:subst}
+ \bigl(F[t/x]\bigr)^\natural\ \longleftrightarrow\
+ \exists u\bigl(V_t(u)\land F^\natural[u/x]\bigr)
+\end{equation}
+的推导。先对项证明同一代入律，变量步用等号，$j$ 步把内层的值传给 $J$。原子步用这些值，布尔步用存在唯一性把各处的值合并为同一个 $u$，量词步改名后用 $V_t(u)$ 与本次绑定变量无关。这给出按语法树生成推导的办法，特别涵盖同一变量出现多次或未出现的情形。
+
+式 \eqref{lower:subst} 处理量词实例化和等号代换。其余逻辑公理与规则直接翻译。纯公式初等性的翻译由 \eqref{lower:elementary} 逐项引入值后得到，非平凡性由全性、单值性和 $\exists x\,\neg J(x,x)$ 得到。剩下的是每条 $\Delta_0(j)$ 分离的翻译。
+
+固定分离公式 $\theta(x,\vec p)$，待分离的集合为 $a$。记 $q_*$ 为 $\theta$ 中 $j$ 的出现总数，含每个量词界项中的出现。先用纯集合论取一个传递集 $C_0$，使 $a$ 和各参数都属于 $C_0$。依次用 \eqref{lower:restriction} 取得 $J$ 在 $C_i$ 上的精确图 $G_i$，并取
+\[
+ C_{i+1}=\operatorname{TC}\bigl(C_i\cup\operatorname{ran}G_i\bigr)
+ \qquad(i<q_*).
+\]
+这里 $\operatorname{TC}(X)$ 为包含 $X$ 的最小传递集。最后再取 $G_{q_*}$。各次仅用已经取得的集合为参数，$C_i\subseteq C_{i+1}$，且 $G_{q_*}$ 在 $C_i$ 上与 $G_i$ 一致。
+
+令 $\theta_G$ 由 $\theta^\natural$ 把 $J(v,w)$ 换为 $\pair{v,w}\in G_{q_*}$ 得到。我们验证
+\begin{equation}\label{lower:bounded}
+ \forall x\in a\qquad
+ \bigl(\theta^\natural(x,\vec p)\ \longleftrightarrow\ \theta_G(x,\vec p)\bigr).
+\end{equation}
+沿语法树从根向下，设到达当前节点时各变量的值都在 $C_l$ 中。若项 $t$ 含 $b$ 次 $j$ 且 $l+b\le q_*$，则它用两种图算出的值相同且在 $C_{l+b}$ 中。变量步立即成立，从一项到它的 $j$ 像时用相应一级的图及单值性。对有界量词 $\exists v\in t$ 或 $\forall v\in t$，先求界项的共同值。因 $C_{l+b}$ 传递，$v$ 的所有候选值已经在这一层，可在子式上继续使用同一论证。界项不含 $v$。布尔运算的各分支各自从原来的 $l$ 出发。任一路径上所经过的各界项与末端项总共至多使用 $q_*$ 次 $j$。根部的 $x\in a$ 因传递性已在 $C_0$，故得到 \eqref{lower:bounded}。对纯公式 $\theta_G$ 用带参分离，再由双条件换回即可。
+
+这里 $C_i,G_i$ 是证明中逐次引入的变量。给出公式码后，按出现次数接上相应的存在推导，按项和子式的归纳拼接 \eqref{lower:bounded}，最后消去临时变量。$q_*=0$ 时也可直接用纯分离。此过程不在 $W_J$ 内断言任意长度的含 $J$ 递归都能实施。在 $\PA$ 中，改名、代入、接附推导和调整行号都是有限码操作。按处理过的节点数和行数归纳，得到每个源证明的译证，纯末式保持不变。
+\end{proof}
+
+\subsection{纯逻辑证明的消切}
+
+为说明任意证明码上的归纳强度，下面给出所需的一阶消切论证，采用 Gentzen 消切法 \cite{gentzen}。逻辑语言只有上述关系符号，项只有变量。把等号也视为关系，加入反身、对称、传递以及 $\in,J$ 的同余公理。等号关系本身的同余由对称和传递导出。任意公式的等号代换可从这几条公理按公式树导出，原子用同余，量词步先改名再对任意新变量应用子式的代换。
+
+用否定规范形，记 $\widetilde F$ 为 $F$ 的对偶，即否定文字、交换合取与析取、交换全称与存在。序列是有限公式集合，按析取读，逗号表示并入上下文。初始序列含某个文字及其对偶。用保留主式的规则，下面各行给出由右栏的前提推出左栏结论的方式。
+\[
+\begin{array}{c|l}
+ \text{结论}&\text{前提}\\ \hline
+ \Delta,F\quad (F=B\land C)&\Delta,F,B\qquad \Delta,F,C\\
+ \Delta,F\quad (F=B\lor C)&\Delta,F,B,C\\
+ \Delta,F\quad (F=\forall x\,B)&\Delta,F,B[u/x]\\
+ \Delta,F\quad (F=\exists x\,B)&\Delta,F,B[v/x]
+\end{array}
+\]
+全称规则的特征变量 $u$ 在结论中不自由出现，存在规则的 $v$ 为可代入的变量。还允许割
+\begin{equation}\label{lower:cut}
+ \frac{\Delta,F\qquad\Theta,\widetilde F}{\Delta,\Theta}.
+\end{equation}
+割秩指 $F$ 的联结词及量词总数。按证明高归纳，添加上下文的弱化和无捕获的自由变量代入均可在不增加证明高及割秩的条件下完成。全称步先把特征变量改为不与新增上下文或代入变量冲突的鲜名。交换和收缩由集合上下文处理。
+
+从一份 $W_J$ 证明取出实际使用的非逻辑公理，加上等号公理，记这份闭句表为 $\mathcal A$。对纯末句 $\sigma$，按证明行构造上述演算中的树，末序列为
+\begin{equation}\label{lower:end}
+ \{\widetilde A:A\in\mathcal A\},\quad \sigma .
+\end{equation}
+各式在此先转为否定规范形。说明这个变换的细节。序列 $B,\widetilde B$ 可按 $B$ 的树归纳从互补文字推出，量词步用同一鲜变量作全称的特征变量和存在的见证。命题公理可按其固定命题形式分解到这样的互补对。全称实例化用 $\exists x\,\widetilde B,B[v/x]$，取 $v$ 作见证即可。对分配公理
+$\forall x(A\to B)\to(A\to\forall x B)$，
+先以鲜变量 $u$ 展开结论中的全称式，再用同一 $u$ 展开前件否定中的存在式，合取的两支分别由 $A,\widetilde A$ 及 $B[u/x],\widetilde B[u/x]$ 闭合。这里 $x$ 在 $A$ 中不自由出现。公理表中的一项用其对偶及恒等序列。分离规则从 $A$ 和 $\widetilde A\lor B$ 推出 $B$，可将二者分别同命题恒真序列 $\widetilde A,\ A\land\widetilde B,\ B$ 作割。全称推广时公理表各项均为闭句，可将被推广的自由变量改为鲜名再施全称规则。把先前各行的树复制到使用处即可，存在相应树码由 $\PA$ 对行数归纳得到。
+
+\begin{lemma}\label{lower:cutlemma}
+$\PA$ 证明，每一份上述演算的有限证明都有同末序列的无割证明。
+\end{lemma}
+\begin{proof}
+先处理 \eqref{lower:cut}，设秩为 $r$，且两个前提的证明中都只有秩严格小于 $r$ 的割。要把二者合成为一个也仅含这些低秩割的证明。按两个证明的高度之和归纳。
+
+若 $\Delta,\Theta$ 已含 $F$ 或 $\widetilde F$，只须弱化相应一侧的证明。若一侧为初始序列而末序列未保留其互补文字，则被删去的是割方的文字，另一文字已在末序列，仍归入上一情形。若一侧的末步不以相应割方为主式，先将其特征变量改新，再把该侧各个较低前提分别与对面的原证明按归纳假设合成，最后接回该末步。这个末步也可以是一个秩小于 $r$ 的割。如果这个小割两前提的上下文不同，先等高弱化为共同上下文（含待消的割方）分别加上小割式及其对偶，再作合成。此处公式按约束变元改名识别，可按绑定深度统一编号。至此原子割已处理完。
+
+设两侧都以割方为主式。因为规则保留主式，先将一侧的每个较低前提与另一侧\textbf{未变的原证明}按归纳假设合成，两侧都这样做。每次高度和严格减小，所得证明不再需要保留该侧主式。写 $\Lambda=\Delta,\Theta$。若 $F=B\land C$，现在有
+\[
+ \Lambda,B,\qquad \Lambda,C,\qquad
+ \Lambda,\widetilde B,\widetilde C .
+\]
+依次对 $B,C$ 作割，秩都较低。若 $F=\forall x\,B$，现在有
+\[
+ \Lambda,B[u/x],\qquad \Lambda,\widetilde B[v/x].
+\]
+在合成前已使 $u$ 对两边上下文和另一侧证明均新。把第一份证明中的 $u$ 换成 $v$，再对 $B[v/x]$ 作一个低秩割。析取和存在的情形交换两侧。以上各次取较低前提归纳时，若集合上下文中有重合的公式，所需的重合项可以用弱化保留。
+
+于是，若给定树中所有割的秩至多为 $r$，先按树高归纳，把每个前提的证明改为只含秩小于 $r$ 的割。末步为秩 $r$ 的割时使用刚证的合成，其他情形接回原末步。对 $r=0$ 得无割证明，对其余 $r$ 再用关于秩界的归纳。每次归纳的断言为给定符合要求的证明码，存在具有规定末序列和割界的证明码。所需拼接均为有限树操作，未对对象理论的公理或任何无穷树作消切。
+\end{proof}
+
+\subsection{在固定深度内解释混合公式}
+
+把 $J$ 在 $N$ 上解释为外层图 $J(u,v)\iff j(u)=v$。称出现 $J$ 的公式为混合公式。对否定规范形定义下列深度。纯公式整片和带符号的 $J$ 原子深度均为零。其余公式把连续的同类量词合在一块，把相邻同类的合取或析取也各合在一块，遇到纯子式即停。每块比其各子式的最大深度多一。这个定义在交换对偶时不变，在取子式或以变量代入时不增加。
+
+在 \eqref{lower:end} 中，纯公理及末句深度为零。式 \eqref{lower:elementary} 含一个全称块、一列 $J$ 原子的合取和一个纯双条件。转成两种符号的否定规范形后，图原子的表再长也只贡献一块，纯双条件内部的深度不计。其余含 $J$ 的公理连同等号同余只有固定有限多条。故可取一个固定自然数 $d$ 同时覆盖末序列的深度，与 $\mathcal A$ 的长度、参数数目、纯公式复杂度都无关。由引理 \ref{lower:cutlemma} 取无割证明。从结论到前提逐步检查上述四条规则，所增加的都是主式的子式或其变量代入。因此同一个 $d$ 适用于整棵树。
+
+对每个固定的 $l\le d$ 写一个算术谓词 $C_l(F,s)$，仅用于深度至多 $l$ 的式码及其赋值。深度零处用 $\Sat_N$ 和带符号的外层图。由 $C_l$ 写出 $C_{l+1}$ 时，深度零处照旧，其他情形处理最外一块。以连续存在块为例，若 $F=\exists x_0\cdots\exists x_{r-1}\,B$，其中该块已取到最长，则用
+\[
+ \exists w\ \bigl(
+   w\text{ 是长 }r\text{ 的 }N\text{ 赋值表}
+   \ \land\ C_l(B,s[\vec x:=w])\bigr).
+\]
+全称块用对这些表的全称量化。变量可先统一改为不同的鲜名，或在原表上按束缚次序更新。合取块对拆出的子式表逐项要求 $C_l$，析取块要求至少一项满足 $C_l$。这些是固定 $d$ 次公式构造，$r$ 及表长则可任意变化。
+
+对层数归纳，$C_l$ 与 $C_{l+1}$ 在共同范围内一致。事实上深度零处定义相同，其余各处拆开的是同一块，对各子式用前一级的一致性。对块长归纳，量词表可以拆开首项和余表，反向可把一个值添到余表之前。合取和析取的子式表可按二元联结词的左右两棵子树拆开。若一侧已经是纯公式，就直接用 $\Sat_N$ 的方程。由此 $C_d$ 满足逐个量词及二元联结词的真值方程。对偶取相反值，避捕获代入与更新赋值相符，均可按语法树归纳，量词步改名后两边遍历同一域。这里归纳只用一个已经写出的算术谓词 $C_d$。
+
+\begin{prop}\label{prop:sound}
+在 $\PA+\LT$ 中，对任意纯句码 $q$，
+\[
+ \prov_{\Wzero}(q)\ \Longrightarrow\ \Sat_N(q,\varnothing).
+\]
+\end{prop}
+\begin{proof}
+取给定的证明，依引理 \ref{lower:translate}、\ref{lower:cutlemma} 得到 \eqref{lower:end} 的无割证明。公理表中的每项在 $C_d$ 下为真。纯 $\ZF$ 用 $\Sat_N$，等号用商上的相等，全性、单值、非平凡用 $j$ 的性质，限制图用命题 \ref{prop:amenable}。对 \eqref{lower:elementary}，若赋值使每个图原子为真，则第二组是第一组的逐项像，纯矩阵的双条件由 $j$ 对全部外层纯公式码的初等性得到。这个检验适用于任意长的参数表。
+
+按无割树高归纳，在任意适长赋值下每一序列至少有一项满足 $C_d$。初始序列有互补文字。若布尔规则的结论全假，则有一个前提全假。存在规则中，若存在式假，见证变量的值也不能使实例真。全称规则中，若全称式假，改变特征变量的值使实例假，其余结论项的真值不变。这些都与前提的归纳假设矛盾。末序列中各公理的对偶均假，故纯末式真。用纯公式的真值方程消去否定规范化即得所求。
+\end{proof}
+
+\lead{可靠性证明的适用范围}
+命题 \ref{prop:sound} 中用到 $\LT$ 的地方是取得模型资料。对任一有算术域和纯满足谓词的结构，只要它验证全部纯 $\ZF$ 公理码，并有算术给出的非平凡纯初等自嵌入及每个集合上的精确限制图，同一推导就成立。还可加入已验证的纯公理，或加入固定有限多个含嵌入的句子。后一情形先把这些句子译成关系语言，将 $d$ 增至覆盖它们及其对偶，再用上述部分满足检验这几条固定句。这个论证不为深度无界的混合公式定义真值。
+
+\section{从内部见证到统一算术反射}\label{lower:reflection}
+
+\subsection{一次有限实现读出全部见证}
+
+\begin{lemma}\label{lower:witness}
+在 $\PA+\LT$ 中，给定任意算术 $\Sigma^0_1$ 公式码 $b$ 和相应长度的数参数表 $\vec a$，有
+\[
+ \Sat_N\bigl(\cp{\widehat{b(\num{\vec a})}},\varnothing\bigr)
+ \ \Longrightarrow\ \Tr_{\Sigma^0_1}(b,\vec a).
+\]
+\end{lemma}
+\begin{proof}
+写 $b(\vec x)=\exists\vec y\,\delta(\vec x,\vec y)$，其中 $\delta$ 有界。由数码解释和 $\Sat_N$ 的量词方程，对存在块长度作外层归纳，获得一张取值于 $\omega^N$ 的见证表 $\vec v$，使有界矩阵的集合论译式在 $\iota(\vec a),\vec v$ 上为真。每次从尚余的存在块中取第一个见证，连同原表接成一张更长的赋值表。所用的存在关系都由同一个 $\Sat_N$ 表示。
+
+由命题 \ref{omega:ident}，可为 $\vec v$ 的各分量取数域 $M$ 中的代表及数名，形成表 $\vec w$，满足 $v_i=[\beta(w_i)]$。这里用 $\PA$ 的最小数原理及对表长的归纳。对每个外层参数 $a_l$，从零名出发，依次取后继名直到第 $a_l$ 步，末名记作 $u_l$。于是
+\[
+ [\beta(u_l)]=\iota(a_l).
+\]
+这个等式由命题 \ref{omega:ident} 中后继的一致性按 $a_l$ 归纳得到。数名在这里也指它所表示的 $M$ 元素。对参数表长度再作一次归纳，可把这些有限链及全部零、后继原子收在同一码内。
+
+现在由命题 \ref{omega:ident} 和命题 \ref{num:truth}，原子 $B_\delta(\vec u,\vec w)$ 选中正号。若 $\delta$ 省略了某些变量，就按它的自由变量表取相应子列。矩阵的项值、布尔运算和有界量词的对应都是关于公式码的归纳结论。这里用到的 $B_\delta$ 始终是原算术语言中有界公式的读数。
+
+把这个正号、所有见证数名和前述零、后继原子放进一次共同实现。这样的实现确实存在。对这份有限表的长度归纳，逐项取它被选中的阶段，再取阶段最大值，最后用该阶段的开放性。记 $\nu$ 为这一次实现对数名的赋值。沿各后继链归纳得 $\nu(u_l)=a_l$，而 $B_\delta$ 按实际赋值求值，中间数不在表的阶数处截断。因此外层有界真值满足
+\[
+ \Tr_{\mathrm{bd}}\bigl(\delta,\vec a,\nu(\vec w)\bigr).
+\]
+这里 $\Tr_{\mathrm{bd}}$ 表示对有界矩阵按有限区间求值的谓词。故 $\nu(\vec w)$ 就是 $\Tr_{\Sigma^0_1}(b,\vec a)$ 所需的见证表。若存在块为空，取空表即可。证明中只有参数名的值预先受外层数码约束，见证名在不同实现中可以取不同的数值。
+\end{proof}
+
+\begin{prop}[反射下界]\label{prop:lower}
+在 $\PA$ 中有
+\[
+ \LT\ \longrightarrow\
+ \bigl(\RFN^{\rm arith}_{\Sigma^0_1}(\TE)\land
+       \RFN^{\rm arith}_{\Sigma^0_1}(\Wzero)\bigr).
+\]
+\end{prop}
+\begin{proof}
+在 $\PA+\LT$ 中取满足 \eqref{reflection} 前件的任意三元组 $(b,\vec a,p)$，其中 $p$ 是对 $\widehat{b(\num{\vec a})}$ 的证明。证明属于 $\TE$ 时用推论 \ref{lower:puresound}，属于 $\Wzero$ 时用命题 \ref{prop:sound}。两种情形都得到引理 \ref{lower:witness} 的前件，从而得到同一部分真值断言。对三元组全称推广，再消去假设 $\LT$ 即得所述蕴涵。
+\end{proof}
+
+与命题 \ref{prop:upper} 合并可得
+\begin{equation}\label{lower:equivalence}
+ \PA\ \vdash\quad
+ \LT\ \longleftrightarrow\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\TE)\ \longleftrightarrow\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\Wzero).
+\end{equation}
+其中 $\TE$ 的双向证明可单独读取。下界只需命题 \ref{prop:amenable}、引理 \ref{lower:scheme}、推论 \ref{lower:puresound} 及引理 \ref{lower:witness}，不经混合语言的消切。
+
+\subsection{更换反射句类与添加真全称句}
+
+以下比较本身在 $\PA$ 中进行。令 $\Gamma$ 表示外层真 $\Pi^0_1$ 算术闭句的集合论译句。写 $T+\Gamma$ 的证明时，凡使用这样的附加前提，均在证明中附原算术句码，检查其语法、译句及 $\Tr_{\Pi^0_1}$。这是一个算术证明谓词。它只检验该证明实际用到的有限批前提，无须假设 $\Gamma$ 可递归枚举。
+
+\begin{prop}\label{lower:variants}
+对于 $T=\TE$ 和 $T=\Wzero$，分别有
+\[
+ \PA\ \vdash\quad
+ \RFN^{\rm arith}_{\Pi^0_2}(T)\ \longleftrightarrow\
+ \RFN^{\rm arith}_{\Sigma^0_1}(T)\ \longleftrightarrow\
+ \Con(T+\Gamma).
+\]
+\end{prop}
+\begin{proof}
+先设 $\RFN^{\rm arith}_{\Sigma^0_1}(T)$。给定
+$\forall\vec u\,\exists\vec v\,\delta(\num{\vec a},\vec u,\vec v)$
+的译句证明，对任一外层数表 $\vec b$，逐项以其数码实例化全称块。具体地，译式中的数变量限于 $\omega$，对每个数码可从零和后继规则生成其唯一存在且属于 $\omega$ 的证明。把这些推导接在原证明后，按块长依次消去全称量词，得到 $\exists\vec v\,\delta(\num{\vec a},\num{\vec b},\vec v)$ 的译句证明。用存在反射取得见证。由于 $\vec b$ 任意，所得为全称存在部分真值。反向在存在句前加一个不自由出现的全称变量，用全称推广和量词限制得到对应译证，再用 $\Pi^0_2$ 反射并取该变量为零。
+
+再设 $\RFN^{\rm arith}_{\Sigma^0_1}(T)$，若 $T+\Gamma$ 有矛盾证明，依出现次序列出用到的附加前提。设相应原句为
+\[
+ \gamma_i=\forall\vec z_i\,\theta_i(\vec z_i)
+ \qquad(i<r).
+\]
+将各块变量改为互不重合。对闭句前提应用演绎定理，得到 $T$ 对这些译句的否定析取的证明。若 $r=0$，直接由矛盾推出假存在句 $\exists u\,(u\ne u)$ 的译句。若 $r>0$，在 $T$ 中从该析取推出下式的译句
+\begin{equation}\label{lower:merge}
+ \exists\vec z_0\cdots\exists\vec z_{r-1}\
+       \bigvee_{i<r}\neg\theta_i(\vec z_i).
+\end{equation}
+在第 $i$ 个析取支中取该支的反例元组，其他块全部填零。零属于 $\omega$，故这一步对相对化的量词也有效。每个 $\gamma_i$ 均通过了外层真值检查，所以对任意合并赋值，矩阵中的每一项都为假。由有界部分真值的布尔方程，\eqref{lower:merge} 为假，与存在反射矛盾。
+
+反之，若存在反射失败，便有一个 $T$ 可证其译句的假存在句，所有数参数均已换成数码。把它的否定写成全称块加有界矩阵，按部分真值的否定和代入律得到一条真 $\Pi^0_1$ 句。将此译句作为一个 $\Gamma$ 前提，即可与原证明合成矛盾。
+
+这些变换对给定证明码直接进行。演绎时按行数归纳，若遇全称推广，所消去的前提是闭句，量词分配的变量条件成立。合并变量表、按析取分支填零、拼接译证以及部分真值的代入律都按码长或表长在 $\PA$ 中验证。因此 $r$、各量词块长度及矩阵复杂度均无须预先给定上界。
+\end{proof}
+
+在 \eqref{lower:equivalence} 中据此替换反射原则，即得主定理 \eqref{main} 及相应的纯语言版本。这里的一致性断言带有外层真 $\Pi^0_1$ 前提，证明未由 $\Con(T)$ 单独推出 $\LT$。若在 $\Wzero$ 上加选择，理论包含立即给出其统一算术存在反射蕴涵 $\LT$。上述下界所用的限制图属于 $N$，并未证明这些图也属于 $L^N$，故由此不能把下界中的纯 $\ZF$ 直接换成 $\ZFC$。
+\section{秩层方案和共尾版本的全部算术后果}\label{sec:transfer}
+
+
+记 $W^{\rm cof}$ 为 $W^-$ 另加一条固定句，断言每个序数都低于一条从首动序数起的有限 $j$ 轨道的末项。即每个序数 $\alpha$ 都有 $n\in\omega$ 和函数 $f$，定义域为 $n+1$，满足 $f(0)$ 是首动序数、$f(i+1)=j(f(i))$ 对 $i<n$ 成立，且 $\alpha<f(n)$。这类共尾条件参见 \cite{jeon} 引理 6.11 和 \cite{jm} 引理 8.3。共尾条件不要求每个内部自然数都有以它为末下标的轨道。
+
+\begin{theorem}\label{thm:transfer}
+在 $\mathsf{PA}$ 中，对所有算术闭句码 $a$ 有
+\begin{equation}\label{transfer:1}
+ \operatorname{Pr}_{T_E}(\widehat a)\quad\longleftrightarrow\quad
+ \operatorname{Pr}_{W^-}(\widehat a)\quad\longleftrightarrow\quad
+ \operatorname{Pr}_{W^{\rm cof}}(\widehat a).
+\end{equation}
+尖帽为集合论语言中相对化到 $\omega$ 的译句码，$\operatorname{Pr}$ 表示存在证明码。没有公式复杂度限制。这一比较本身不用 $\LT$。\end{theorem}
+
+\subsection{同一个嵌入见证外层每一阶}
+
+从左到右依次用 引理 \ref{upper:translate}和理论包含。现假定 $\neg\operatorname{Pr}_{T_E}(\widehat a)$，即 $T_E+\neg\widehat a$ 一致。引入新常元 $e,\lambda,\mu$。取理论 $T'$ 为 ZF、$\neg\widehat a$，加上对每个外层 $m$ 的公理“$e,\lambda,\mu$ 见证 $E(\bar m)$”。它一致。否则给定矛盾证明，取其中实际所用阶数的最大值 $b$，若未用阶数取零。一份 $E(\bar b)$ 见证满足所需全部较低阶，只须将有限函数限制到相应初段。用这条统一 ZF 定理、数码比较、演绎、将三个新常元换成新变量并全称推广，就得到 $T_E+\neg\widehat a$ 的矛盾证明。上述是 PA 对证明码的论证，不将方案合成内部全称句。
+
+说明取得算术表示模型所需的完备性步骤。对 $T'$ 添可数多新常元，枚举扩充语言的闭句。逐步把当前闭句或其否定加入有限表，取保持与 $T'$ 合在一起一致的第一选项。若决定一个存在句为真，另取在此前的有限表和该句中均未用过的最小见证常元，加入相应实例。新常元从未用于 $T'$。若后一步破坏一致性，将新常元改成变量并推广即反驳刚选中的存在句。一致性测试是算术公式。以有限过程表表示任一给定阶段，PA 归纳证明每阶段存在唯一且保持一致。取最终加入的句子，得到完备一致且有见证的算术谓词。任何有限推导所需的有限批都在某共同阶段出现，此点由 $\PA$ 对批长归纳。故该谓词对逻辑推论封闭并包含 $T'$。以常元按等号取商、取最小编号作代表，按代入常元后被选中定义满足。等号代换、完备性及见证条件给出全部语法码的 Tarski 方程。这样得到 $M$ 及 $S_M$。其自然数不必由外层数码穷尽。
+
+\subsection{初等并}
+
+以下只在 $M$ 中取集合。对外层 $i$，令 $u_i$ 为同一 $e$ 的第 $i$ 个临界轨道点，$u_0$ 为首动点。每一个所需有限前缀都由 $T'$ 的某一条公理给出，有限递归唯一性使它们相容。令 $D_i$ 是 $M$ 的 $V_{u_i}$ 的外延。对给定的 $i$ 可多取两步。由引理 \ref{upper:layers}，在 $M$ 内有
+\begin{equation}\label{transfer:2}
+ V_{u_i}\models\mathsf{ZF},\qquad
+ V_{u_i}\prec V_{u_{i+1}},\qquad
+ e\upharpoonright V_{u_i}:V_{u_i}\longrightarrow V_{u_{i+1}}\text{ 初等}.
+\end{equation}
+第一项对任一相邻对均成立，因两高度都是极限，包含初等且较高层含所有低层子集，替代用高层中存在的像集向低层反射。这里每层都是 $M$ 中的集合，\eqref{transfer:2} 的满足关系用固定公式计算。
+
+\lead{内外数码及满足的对应} 用 $\iota(b)$ 表示在 $M$ 中从空集取 $b$ 次后继的结果，$b$ 属于外层 $\PA$。用 $b+1$ 个自然数代表组成的过程表定义它。PA 对 $b$ 归纳证明其存在唯一，以及
+\[
+   S_M(z\in\iota(b))\quad\longleftrightarrow\quad
+                  \exists r<b\ (z=\iota(r)).
+\]
+这里只论 $M$ 的自然数域中一个初段，没有断言每个 $M$ 的自然数都有这种形式。零、后继、投影、复合和原始递归各自保持这种对应，最后一种用外层 $\PA$ 对递归变量归纳，逐次使用 $M$ 中相应的递归方程。对语法中实际采用的固定原始递归过程，这给出变量下标、公式构造、代入、语法检查和公理检验在数码上的相容性。
+
+给 $A\in M$，写 $A^\circ=\{x:S_M(x\in A)\}$。每个长度 $b$ 的外层元组 $\vec v$，分量取自 $A^\circ$，都可在 $M$ 内用逐项配对和并添为一个域为 $\iota(b)$ 的函数 $v^*$，在位置 $\iota(r)$ 恰取 $v_r$。此事对 $b$ 在 $\PA$ 中归纳，反向则逐项读取，由上式没有漏位。若 $q$ 是外层纯公式码，$\vec v$ 足够长，令 $q^A$ 表示把各量词限制到 $A$ 的公式码，则
+\begin{equation}\label{transfer:3}
+ S_M( q^A,\vec v,A )\quad\longleftrightarrow\quad
+ S_M\bigl(\operatorname{Sat}_{\rm set}(A,\iota(q),v^*)\bigr).
+\end{equation}
+右侧括号内使用 $M$ 的固定集合满足公式，结构关系取 $M$ 的成员关系限制。由 $M$ 中该公式的 Tarski 递归方程及 $S_M$ 的递归方程，对外层语法树归纳。原子查上述对应位置，布尔情形逐项成立，存在量词遍历的是同一 $A^\circ$，更新元组时只更改对应变量的位置。将 \eqref{transfer:3} 用到 $A=V_{u_i}^M$ 及相邻层，得 $D_i$ 对所有外层 ZF 公理码为真，且 \eqref{transfer:2} 的两种初等性对所有外层公式码都成立。映射的元组像正是逐项施 $e$ 后的编码，也由位置对应给出。以下所有真值比较都在外层进行，不取 $M$ 中对自身宇宙的集合满足关系。
+
+取 $D=\bigcup_iD_i$，外层读作自然数代表上的算术谓词。对纯公式及参数，以含有全部参数的最小 $D_i$ 的相对化真值定义 $S_D$。任一有限元组有共同界，由 $\PA$ 对长度归纳。由 \eqref{transfer:2} 升到任何更高一级真值不变。存在见证若只在更高层，可反映到原层。故 $S_D$ 对全部外层码满足 Tarski 方程，$D_i\prec D$，且 $S_D$ 验证 ZF 的全部公理码。由 \eqref{transfer:2} 同一个 $e$ 在 $D$ 上给出初等自嵌入 $j$，且 $j(u_0)=u_1>u_0$。
+
+\subsection{限制图、共尾及算术}
+
+若 $A\in D_i$，则 $e\upharpoonright A$ 在 $M$ 中的图属于 $D_{i+2}$，因它是 $V_{u_i}\times V_{u_{i+1}}$ 的子集，而 $u_{i+2}$ 是严格更大的极限序数。各层传递，故此图在 $D$ 中恰好读出 $j\upharpoonright A$。若 $\alpha\in D_i$ 为序数，则 $\alpha<u_i$。取从 $u_0$ 到 $u_i$ 的轨道，序列也在 $D_{i+2}$ 中。其从零到 $\bar i$ 的每个位置均对应于外层数码，且 $u_0$ 仍是 $D$ 中的首动序数。因此固定的共尾句成立。
+
+现在使用 命题 \ref{prop:sound} 的证明转换和部分真值。共尾句译成关系图语言后只有一个固定公式，将混合公式块深上界提高到同时覆盖它和其否定即可。由上两节，所有纯 ZF 公理、全函数、非恒等、初等性、限制图和这条共尾句均通过真值检验。故 $W^{\rm cof}$ 的任意纯结论均被 $S_D$ 满足。此处不用对任意深度含 $j$ 的公式定义真值。
+
+$D_0$ 与 $M$ 含相同的 $\omega$ 和有限算术运算，因为 $u_0$ 是不可数极限序数，各自然数上的有限运算记录都属于 $V_{u_0}$。这里比较的是 $\omega^M$ 的整个外延，包含可能在 $\iota$ 的值域以外的元素。对译句码作语法归纳，量词均在同一 $\omega$ 上，故 $S_D(\widehat a)=S_{D_0}(\widehat a)=S_M(\widehat a)$。后者为假，遂有 $\neg\operatorname{Pr}_{W^{\rm cof}}(\widehat a)$，证毕。
+
+合并 \eqref{main}，三个理论的统一算术 $\Sigma^0_1$ 反射各自在 $\PA$ 上等价于 LT。式 \eqref{transfer:1} 只比较三个理论之间的证明谓词，没有将其中任一理论本身等同于 $\mathsf{PA}+\mathrm{LT}$。
+
+同样的三项可证谓词等价在三套理论同时加选择后仍成立。此时 $M$ 满足选择，对 $V_{u_i}^M$ 内任一非空集族，在 $M$ 中取选择函数。函数的图秩至多为该族的秩加固定有限数，故仍在该层内。初等并遂也满足选择。本推论没有跨越有选择和无选择两边的理论。
+\section{普通一致性和内部全称化}\label{sec:strength}
+令 $W=\mathsf{ZF}+\mathrm{WA}_0$，以第 \ref{sec:statement} 节的纯算术解释和证明谓词为准。以下 $\Box_T$ 作用于算术句时一律先取其在 $T$ 中的纯集合论翻译。令 $T_E$ 和 $E(m)$ 如 \eqref{scheme}，另取
+\[
+ U=\mathsf{ZF}+\forall m\in\omega\ E(m).
+\]
+所有下面使用的句法运算均在 $\PA$ 中进行。特别是 ZF 对 PA 的通常解释可统一翻译任意 PA 证明。算术归纳实例用对 $\omega$ 的纯分离构造归纳子集。固定算术谓词的证明与真值在解释后取 $\omega$ 内的相同谓词。
+\subsection{加上周期无界性的否定}
+令 $T$ 取 $W$ 或 $T_E$。有
+\begin{equation}\label{strength:1}
+ \mathsf{PA}\vdash\forall b\in\mathrm{Sent}_{\Pi^0_2}
+ \quad(\Box_{T+\neg\mathrm{LT}}b\ \longleftrightarrow\ \Box_T b).
+\end{equation}
+这里 $\Box_T b$ 表示以句码 $b$ 为输入的可证谓词。结论也覆盖 $\Sigma^0_1$ 句和带数码参数的闭实例。
+事实上，给左边证明，由演绎定理构造 $T$ 对 $\mathrm{LT}\lor b$ 的证明。式 \eqref{lower:equivalence} 和命题 \ref{lower:variants} 给出固定的 PA 证明
+\[
+ \mathrm{LT}\ \to\ \operatorname{RFN}_{\Pi^0_2}^{\rm arith}(T).
+\]
+在 $T$ 中先解释此证明，再用 $b$ 的数码实例化。对有界矩阵按码生成部分真值的消去证明，原子用项求值等式，布尔和有界量词用部分真值递归式，前面的全称和存在块按长度逐个消去。这给 $T$ 对
+$\mathrm{LT}\to(\Box_T\ulcorner b\urcorner\to b)$ 的证明，此处及下文在公式位置用 $b$ 指相应句。因 $T$ 已证 $\mathrm{LT}\lor b$，得到
+\[
+        T\vdash \Box_T\ulcorner b\urcorner\to b .
+\]
+现用 \latinword{Löb} 定理的证明构造。为说明证明转换的统一性，记 $[a]=\Box_T\ulcorner a\urcorner$。取对角句 $d\leftrightarrow([d]\to b)$。对该等价的前向蕴涵作证明编码，利用 $[d]\to[[d]]$ 和盒内分离规则得 $[d]\to[b]$。与已得的 $[b]\to b$ 合得 $[d]\to b$，再由反向等价得 $d$，取其可证性即得 $[d]$，于是有 $b$。这些都是证明构造。对角句通过代入函数的图得到，盒内分离用两份证明的拼接，$[d]\to[[d]]$ 对存在的证明码生成该码通过检查的证明再作存在引入。PA 可按输入语法码归纳验证每个构造的正确性。故这里从左边的证明码获得右边证明码，对所有内部句码统一成立。逆向为理论包含。
+由 \eqref{strength:1} 立得
+\[
+ \mathsf{PA}\vdash
+ \operatorname{RFN}_{\Pi^0_2}^{\rm arith}(T+\neg\mathrm{LT})
+ \ \longleftrightarrow\ \mathrm{LT}.
+\]
+特别地 $\mathsf{PA}+\mathrm{LT}$ 证明 $T+\neg\mathrm{LT}$ 的一致性，甚至可以加背景真 $\Pi^0_1$ 句。若 $T$ 一致，$T$ 自身不证明 LT。这也可直接从 $T$ 证明 $\mathrm{LT}\to\operatorname{Con}(T)$ 及第二不完全性定理看出。
+\subsection{普通一致性不能代替反射}
+固定 $S=\mathsf{PA}+\operatorname{Con}(T)$。已有
+\begin{equation}\label{strength:2}
+ \mathsf{PA}\vdash
+ \mathrm{LT}\longrightarrow \operatorname{Con}(T)
+ \ \land\ \operatorname{Con}(T+\operatorname{Con}(T)).
+\end{equation}
+第一项用矛盾句反射。这里把一致性写成不存在任何接受矛盾证明的有限计算记录，以有界矩阵表示核验，$\PA$ 可证它与原证明谓词的相应表达等价。第二项因第一项恰是一条背景真 $\Pi^0_1$ 句，故可用命题 \ref{lower:variants}。通常 $\omega$ 解释把 $S$ 的每个证明变换为 $T+\operatorname{Con}(T)$ 的证明，PA 验证该变换。因此若 $S$ 证明 $\LT$，便证明 $\operatorname{Con}(S)$。在元假设 $\operatorname{Con}(S)$ 下这不可能。较强的元假设 $\operatorname{Con}(\mathsf{PA}+\mathrm{LT})$ 也够用，因为 \eqref{strength:2} 使后者理论包含 $S$ 的全部定理。
+\subsection{内部全称公理的严格加强}
+式 \eqref{upper:uniform}直接给 $U\vdash\mathrm{LT}$。设 $A=\mathsf{PA}+\mathrm{LT}$。利用这份固定证明翻译 $A$ 的附加公理，有
+\[
+ \mathsf{PA}\vdash \operatorname{Con}(U)\to\operatorname{Con}(A).
+\]
+故在元假设 $\operatorname{Con}(A)$ 下，$A$ 甚至不能证明 $\operatorname{Con}(U)$。另一方面 $\operatorname{RFN}_{\Sigma^0_1}^{\rm arith}(U)$ 在 $\PA$ 中蕴涵 LT，可用理论包含和 \eqref{lower:equivalence}，或直接对固定的 $\Pi^0_2$ 定理 LT 作反射。于是对内部全称版的统一反射，所给方向严格不可逆。
+同一分离适用于在 $W$ 中增加下述存在公式的单个归纳实例。取首动点 $\kappa$ 为参数，$F(n,\kappa)$ 说存在一个定义域为 $n+1$ 的序数列 $s$，首项为 $\kappa$ 且 $s(i+1)=j(s(i))$ 对 $i<n$ 成立。这是 $\Sigma_1(j)$ 公式，序列及所需辅助集合置于存在块中，值可用组成序对的元素有界读取。空起步及延长一步由配对和并集给出。若有此归纳，即得每个内部 $n$ 都有轨道。给定 $m$，取至 $m+2$ 的轨道，限制 $j$ 到 $V_{s(m+1)}$，由引理 \ref{upper:translate} 中的固定集合满足论证得到 $V_{s(m+2)}$ 的初等嵌入。轨道严格递增可沿已给定的集合列作纯归纳，因为任意相邻两项的严格不等关系由 $j$ 保序传至下一对。极限性同样如此。于是 $E(m)$ 对所有内部 $m$ 都成立。特别是允许 $\Sigma_1(j)$ 分离也已足够，取出 $\omega$ 内满足 $F$ 的子集再作纯归纳即可。
+总结起来，在 $\operatorname{Con}(A)$ 的元假设下，以 PA 上蕴涵为序，左到右严格变强，
+\[
+ \operatorname{Con}(W)
+ \quad < \quad
+ \mathrm{LT}\ \equiv\ \operatorname{RFN}^{\rm arith}_{\Sigma^0_1}(T_E)
+ \ \equiv\ \operatorname{RFN}^{\rm arith}_{\Sigma^0_1}(W)
+ \quad <\quad
+ \operatorname{RFN}^{\rm arith}_{\Sigma^0_1}(U).
+\]
+每个严格号只断言左项不推出右项且右项推出左项。
+\section{选择公理与大基数比较}\label{sec:choice}
+令 $\TE^+=\TE+\mathrm{AC}$，令 $W^{+,\rm cof}$ 表示在 $\Wplus$ 上加第 \ref{sec:transfer} 节的共尾公理。下文把比较分成三个层次。给定两个含有算术解释的理论 $S,T$，如果在 $\PA$ 内对每个算术闭句码 $a$ 都有
+\begin{equation}\label{choice:direction}
+ \prov_S(\widehat a)\longrightarrow\prov_T(\widehat a),
+\end{equation}
+则同一元理论证明 $\RFN^{\rm arith}_{\Sigma^0_1}(T)\to\RFN^{\rm arith}_{\Sigma^0_1}(S)$，也证明 $\Con(T)\to\Con(S)$。前者把每个闭数码实例代入，后者取算术矛盾并用两个解释都验证 $0\ne1$。若只知一致性蕴涵，不能据此对带真全称前提的证明作同一转换。
+
+\begin{prop}\label{choice:plus}
+在 $\PA$ 内对全部算术闭句码有
+\[
+ \prov_{\Wzero}(\widehat a)
+ \ \longrightarrow\ \prov_{\Wplus}(\widehat a)
+ \ \longleftrightarrow\ \prov_{\TE^+}(\widehat a)
+ \ \longleftrightarrow\ \prov_{W^{+,\rm cof}}(\widehat a).
+\]
+\end{prop}
+\begin{proof}
+首项转移用公理包含。其余各项由定理 \ref{thm:transfer} 的同边加选择版本得到。具体说，从 $\TE^++\neg\widehat a$ 的一致性出发，构造的 $M$ 满足选择。$M$ 中秩层 $V_{u_i}$ 里的非空集族有选择函数，其图的秩至多为该族的秩加固定有限数，仍在 $V_{u_i}$ 中。因此各层及其初等并均满足选择，混合语言的可靠性验证只多一个纯句。
+\end{proof}
+
+\subsection{无选择一侧能传递到哪里}
+先说明有限临界列在纯理论中的作用，参照 \cite{jm} 第八节的共尾思想。这里只使用定理 \ref{thm:transfer} 证明中构造的并。术语“可扩基数”在此取如下纯公式。对每个 $\alpha>\kappa$ 都有 $\beta$ 和初等嵌入 $f:V_\alpha\to V_\beta$，其首动序数为 $\kappa$ 且 $f(\kappa)>\alpha$。
+
+\begin{prop}\label{choice:extend}
+设 $T_{\rm ext}^-$ 为 $\ZF$ 加“可扩基数在序数中无界”。在 $\PA$ 中有
+$\prov_{T_{\rm ext}^-}(\widehat a)\to\prov_{\Wzero}(\widehat a)$，对所有算术闭句码成立。
+\end{prop}
+\begin{proof}
+在定理 \ref{thm:transfer} 的记号中，若 $\Wzero$ 不证 $\widehat a$，就有 $M,e,D_i,D$ 及其纯满足谓词，且 $D$ 不满足 $\widehat a$。证明 $D$ 认为 $u_0$ 可扩。给定 $D$ 中的 $\alpha>u_0$，取外层 $r$ 使 $\alpha<u_r$。在 $M$ 中，$e$ 的临界列至少可取到 $u_{2r+2}$。于是对 $0\le l\le r$，由 $\alpha<u_r$ 得 $e^l(\alpha)<u_{r+l}$。用 $M$ 内的集合递归取 $e^r$ 在 $V_\alpha$ 上的限制 $f$。每一步限制的初等性来自相对化，复合后 $f:V_\alpha\to V_{e^r(\alpha)}$ 初等，$f(u_0)=u_r>\alpha$，且 $f$ 固定 $u_0$ 以下。这里 $r>0$。
+
+$f$、两秩层及其集合满足关系在 $M$ 中都属于更高的 $V_{u_{2r+2}}$。对传递 $\ZF$ 层，集合初等性绝对，因各层有相同语法自然数、相同有限参数列，对固定集合结构的满足关系由公式递归唯一决定。故该见证在这一层被验证，用 \eqref{transfer:3} 及初等并即得 $D$ 中所需的纯断言。由 $j$ 对这个纯公式初等，$u_i$ 逐个均可扩，且在 $D$ 中无界。对 $T_{\rm ext}^-$ 的纯证明按行验证即得结论。这里可以用 $2r+2$，原因是 $r$ 是外层下标。我们没有对一个任意模型内的全部自然数假设临界列存在。
+\end{proof}
+
+Jeon 与 Matthews \cite{jm} 在引理 8.3 之后讨论用 Woodin 强迫保持可扩基数所给的带选择一致性下界。上述命题只沿初等并验证无选择的纯后果。要把 $\ZF$ 换成 $\ZFC$，还须论证如何使相关秩层满足选择并保留所需嵌入。仅取 $L$ 或 $\mathrm{HOD}$ 不能从 $j\upharpoonright A$ 在原模型中是集合推出它在相应内模型中仍是集合。
+\section{有选择时的逐阶巨大基数}\label{sec:huge}
+
+本节在秩层嵌入方案上加选择公理，记 $\TE^+=\TE+\mathrm{AC}$。
+我们把它同逐个正整数 $n$ 要求存在 $n$-巨大基数的方案比较。
+为使对象理论只有集合量词，采用正规精细测度的刻画，见
+\latinword{Asperó} 与 Friedman \cite{aspero-friedman} 第~1~节（\href{https://www.logic.univie.ac.at/~dsyfriedman/papers/joint.aspero.pdf\#page=5}{作者稿第~5~页}）。
+下面两个方向的证明都只构造集合。
+
+\begin{defn}\label{huge:def}
+给定 $1\le n<\omega$，$H(n)$ 断言存在一列不可数基数
+$\kappa_0<\kappa_1<\cdots<\kappa_n$ 和一个超滤子 $U$，满足以下条件。
+记 $\tau=\kappa_n$，$I=\mathcal P(\tau)$。
+$U\subseteq\mathcal P(I)$ 是 $I$ 上的真滤子，且对每个 $X\subseteq I$，
+$X$ 与 $I\setminus X$ 恰有一个在 $U$ 中。要求
+\begin{enumerate}
+ \item $U$ 是 $\kappa_0$-完全的，即任意长 $\beta<\kappa_0$ 的 $U$ 中集合列之交属于 $U$。
+ \item $U$ 精细，即每个 $\alpha<\tau$ 都满足 $\{x\in I:\alpha\in x\}\in U$。
+ \item $U$ 正规，即对每一列 $\pair{X_\alpha:\alpha<\tau}$，若所有 $X_\alpha\in U$，则
+ \[
+   \{x\in I:(\forall\alpha\in x)\ x\in X_\alpha\}\in U .
+ \]
+ \item 以 $\operatorname{otp}$ 表示序型，有
+ \begin{equation}\label{huge:concentration}
+   \{x\in I:(\forall i<n)\
+            \operatorname{otp}(x\cap\kappa_{i+1})=\kappa_i\}\in U .
+ \end{equation}
+\end{enumerate}
+这时称 $\kappa_0$ 为以 $\kappa_1,\ldots,\kappa_n$ 为目标的 $n$-巨大基数。
+取
+\[
+ \THuge=\ZFC+\{H(\num n):n\ge1\}.
+\]
+\end{defn}
+
+这里超滤子的底集是 $\tau$ 的整个幂集。条件 \eqref{huge:concentration}
+中的 $i=n-1$ 一项已经规定 $U$ 集中在序型为 $\kappa_{n-1}$ 的子集上。
+$H(n)$ 用一个函数编码基数列，用一个有界量词遍历下标，因而是有一个数变量的固定纯公式。
+每条公理中的数码均按 \eqref{scheme} 的规则展开。各阶的起始基数可以不同。
+
+\begin{prop}\label{prop:huge}
+在 $\PA$ 中，对任意纯集合论闭句码 $q$ 有
+\begin{equation}\label{huge:equiv}
+ \prov_{\TE^+}(q)\quad\longleftrightarrow\quad\prov_{\THuge}(q).
+\end{equation}
+特别地，两理论的普通一致性断言在 $\PA$ 中等价，
+对全部算术闭句码 $a$ 有 $\prov_{\TE^+}(\widehat a)\leftrightarrow\prov_{\THuge}(\widehat a)$，
+统一算术 $\Sigma^0_1$ 反射也等价。
+\end{prop}
+
+关键是以下两条在 $\ZFC$ 内关于阶数的统一定理。
+\begin{equation}\label{huge:bounds}
+ \begin{aligned}
+  &\forall n\in\omega\ \bigl(n\ge1\ \longrightarrow\ (E(n)\to H(n))\bigr),\\
+  &\forall m\in\omega\ \bigl(H(m+2)\to E(m)\bigr).
+ \end{aligned}
+\end{equation}
+第一条取嵌入对最后一个基数的逐点像。第二条多取两阶，以便在最后两个基数之间限制超幂嵌入，
+同时让所需临界列的末项严格低于定义域高度。
+
+\subsection{从秩层嵌入导出测度}
+
+在 $\ZFC$ 中，设 $n\ge1$，取 $E(n)$ 的见证 $e:V_\lambda\to V_\mu$。
+用引理~\ref{upper:layers} 的记号置 $\kappa_i=u_i$（$i\le n$）。
+由该引理，这些都是不可数基数。置 $\tau=\kappa_n$，$I=\mathcal P(\tau)$，定义
+\begin{equation}\label{huge:seed}
+ s=e\mathbin{\prime\prime}\tau=\{e(\alpha):\alpha<\tau\},\qquad
+ U=\{X\subseteq I:s\in e(X)\}.
+\end{equation}
+因为 $\tau<\lambda$ 且 $\lambda$ 为极限序数，$I$、所有 $X\subseteq I$ 以及
+下文长度至多 $\tau$ 的这些集合的序列都属于 $V_\lambda$。
+同理，$s\subseteq e(\tau)<\mu$ 给出 $s\in V_\mu$，且 $s\in e(I)=\mathcal P(e(\tau))$。
+这个论证允许 $e(\tau)\ge\lambda$。
+
+把补、交和包含关系施以 $e$ 后在 $s$ 处检验，便知 $U$ 是超滤子。
+若 $\beta<\kappa_0$，则 $e$ 固定 $\beta$ 和它的每个元素。
+故把长 $\beta$ 的集合列送过去，仍是长 $\beta$ 的逐项像列。
+若每项的像含 $s$，则其交的像也含 $s$，得到 $\kappa_0$-完全性。
+对 $\alpha<\tau$ 有 $e(\alpha)\in s$，故精细性成立。
+若 $X_\alpha\in U$ 对所有 $\alpha<\tau$ 成立，令 $\vec X$ 为此列。
+要检验正规性，只须验证 $s\in e(\vec X)(\xi)$ 对所有 $\xi\in s$ 成立。
+写 $\xi=e(\alpha)$，则 $e(\vec X)(\xi)=e(X_\alpha)$，结论由定义成立。
+
+最后，$e$ 固定 $n$ 及其所有下标，基数列的像在位置 $i$ 取值 $e(\kappa_i)$。
+对每个 $i<n$ 有
+\[
+ s\cap e(\kappa_{i+1})=e\mathbin{\prime\prime}\kappa_{i+1},\qquad
+ \operatorname{otp}\bigl(s\cap e(\kappa_{i+1})\bigr)=\kappa_{i+1}=e(\kappa_i).
+\]
+序型的计算在相应两层中都正确，因为子集及其递增枚举的图的秩至多比 $\tau$
+或 $e(\tau)$ 高一固定有限数。于是 $s$ 属于 \eqref{huge:concentration} 中集合的像，
+第一条统一定理得证。
+
+\subsection{在集合上取超幂}
+
+为证 \eqref{huge:bounds} 的第二条，给定 $n=m+2$，取 $H(n)$ 的见证。
+仍记 $\tau=\kappa_n$，$I=\mathcal P(\tau)$，取
+\[
+ \theta=\tau^+,\qquad B=V_\theta .
+\]
+在 $\ZFC$ 中 $\theta$ 正则。确实，至多 $\tau$ 个小于 $\theta$ 的序数的并势至多为 $\tau$，
+因为可同时取这些序数到 $\tau$ 的单射，且 $|\tau\times\tau|=\tau$。
+后一个等式可对无限基数归纳，把序数对先按两分量的最大值、再按字典序排列。
+每一真初段都包含在某个 $\gamma\times\gamma$ 中，$\gamma<\tau$，
+由归纳假设或有限性其势小于 $\tau$，故该良序的序型至多为 $\tau$。
+特别地，对 $x\subseteq\tau$，任意从 $x$ 到 $B$ 的函数都属于 $B$。
+其至多 $\tau$ 个值的秩有小于 $\theta$ 的共同上界，图的秩只需再加一固定有限数。
+
+\begin{lemma}\label{huge:ultra}
+有传递集合 $M$ 及初等嵌入 $j:B\to M$，使得
+\[
+ \operatorname{crit}(j)=\kappa_0,\qquad
+ j(\kappa_i)=\kappa_{i+1}\quad(i<n),\qquad
+ {}^\tau M\subseteq M .
+\]
+最后一项指背景中每一个从 $\tau$ 到 $M$ 的函数均为 $M$ 的元素。
+\end{lemma}
+\begin{proof}
+在背景中组成所有函数 $f:I\to B$ 的集合。这里并不要求 $f\in B$。
+指标集 $I$ 的势可以超过 $\tau$，只须每个函数值属于 $B$。
+尤其对每个 $x\in I$，由 $x\subseteq\tau$ 可知 $x\in B$，
+故恒等函数 $x\mapsto x$ 可用作代表。以
+\[
+ f\equiv_U g\ \Longleftrightarrow\ \{x:f(x)=g(x)\}\in U,\qquad
+ f\in_U g\ \Longleftrightarrow\ \{x:f(x)\in g(x)\}\in U
+\]
+给出等价关系和商上的成员关系。滤子对有限交封闭保证定义与代表无关。
+记商结构为 $Q$，暂记函数的等价类为 $[f]_U$。
+对每个成员语言公式 $\varphi$ 和足以给其变量赋值的任意有限函数列
+$\pair{f_\ell:\ell<r}$，有
+\[
+ Q\models\varphi\bigl(([f_\ell]_U)_{\ell<r}\bigr)
+ \quad\Longleftrightarrow\quad
+ \{x\in I:B\models\varphi((f_\ell(x))_{\ell<r})\}\in U.
+\]
+任一 $Q$ 中的参数列都可取齐代表。两边的赋值与满足关系均在背景中构造。
+对公式码归纳，原子由定义，否定及合取用超滤子的补和交性质。
+存在步中，若有见证的指标集在 $U$ 中，在该集合上为每个指标选一个 $B$ 中的见证，
+其余指标一律取空集，即得代表函数。用它替换被量化变量所在的分量，应用子式的归纳假设。
+反向从商中的一个见证取代表，把使子式成立的指标集放进使存在式成立的指标集即可。
+这是两个集合结构的满足关系间的归纳，涵盖任意公式码及有限参数列。
+
+商上的成员关系因而外延。若它不良基，在无极小元的非空子集中以选择函数逐步选出一条
+$\omega$ 长的下降链，并取代表 $f_0,f_1,\ldots$。
+由于 $\kappa_0>\omega$，可数个集合 $\{x:f_{i+1}(x)\in f_i(x)\}$ 的交属于 $U$，
+取其中一点就得到真正的无穷成员下降链，矛盾。
+对商上每一点递归赋值为其全部前驱的值组成的集合。
+由良基性及外延性这是单射，其像为传递集合 $M$。
+以下 $[f]$ 表示坍缩后的点，$j(a)$ 表示常值 $a$ 的函数所给的点。
+上面的公式归纳给出 $j:B\to M$ 初等。
+
+令 $s=[x\mapsto x]$。精细性给出 $j(\alpha)\in s$ 对所有 $\alpha<\tau$ 成立。
+反过来，若 $[f]\in s$，则 $A=\{x:f(x)\in x\}\in U$。
+若对所有 $\alpha<\tau$，$X_\alpha=\{x:f(x)\ne\alpha\}\in U$，
+则其对角交与 $A$ 的交也在 $U$ 中。但对其中的点 $x$ 取 $\alpha=f(x)\in x$ 就矛盾。
+所以 $[f]=j(\alpha)$ 对某个 $\alpha<\tau$ 成立，故
+\begin{equation}\label{huge:id}
+ s=j\mathbin{\prime\prime}\tau .
+\end{equation}
+由 \eqref{huge:concentration}，对每个 $i<n$ 有
+\[
+ M\models\operatorname{otp}\bigl(s\cap j(\kappa_{i+1})\bigr)=j(\kappa_i).
+\]
+为见这一点，只须对函数 $x\mapsto x$ 和分别取值为 $\kappa_{i+1},\kappa_i$ 的两个
+常值函数使用刚证的公式归纳。三个函数都取值于 $B$，用的是同一条三参数公式。
+在 $B$ 中，$x\cap\kappa_{i+1}$ 及其递增枚举都存在。$M$ 传递，
+故它给出的枚举也在背景中正确。由 \eqref{huge:id}，该段在背景中的序型正是
+$\kappa_{i+1}$。这给出 $j(\kappa_i)=\kappa_{i+1}$。
+
+对 $\beta<\kappa_0$，若 $[f]\in j(\beta)$，则 $f(x)\in\beta$ 在 $U$ 的一个集合上成立。
+若没有一个 $\xi<\beta$ 使 $\{x:f(x)=\xi\}\in U$，取所有补集的交即与 $\kappa_0$-完全性矛盾。
+因此 $j(\beta)=j\mathbin{\prime\prime}\beta$，由序数归纳 $j(\beta)=\beta$。
+而 $j(\kappa_0)=\kappa_1>\kappa_0$，所以首动点为 $\kappa_0$。
+
+给任意 $\pair{a_\alpha:\alpha<\tau}\in{}^\tau M$。
+在背景中同时选取代表 $f_\alpha:I\to B$，$[f_\alpha]=a_\alpha$。
+定义
+\[
+ F(x)=\{\pair{\alpha,f_\alpha(x)}:\alpha\in x\}.
+\]
+每个 $F(x)$ 是从 $x$ 到 $B$ 的函数，因上面的秩界属于 $B$，故 $[F]$ 有定义。
+它在 $M$ 中是定义域为 $s$ 的函数，且
+$[F](j(\alpha))=a_\alpha$，因为 $\{x:\alpha\in x\}\in U$。
+$M$ 中有 $s$ 的递增枚举 $b$，因为 $B$ 中每个 $x\subseteq\tau$ 均有递增枚举，
+转移此断言并代入 $s\subseteq j(\tau)$ 即可。
+由传递性和 \eqref{huge:id}，$\dom b=\tau$，且 $b(\alpha)=j(\alpha)$。
+两个可复合的函数在 $B$ 中有复合函数，图的秩至多比原来两图的秩高一固定有限数。
+把这一断言转移到 $M$，得 $[F]\circ b\in M$。此函数恰为给定序列。
+\end{proof}
+
+\subsection{核对目标模型的秩层}
+
+要直接在背景宇宙中把 $j$ 限制成 $E(m)$ 的见证，须验证最后一级的目标是背景中的整个秩层。
+为此先从序列闭包恢复低秩集合。
+
+\begin{lemma}\label{huge:rank}
+在引理~\ref{huge:ultra} 的构造中，$\kappa_i$ 对 $0\le i\le n$ 都是强不可达基数，
+且
+\[
+ V_\tau\subseteq M,\qquad j(V_{\kappa_{n-1}})=V_\tau .
+\]
+\end{lemma}
+\begin{proof}
+$\tau=j(\kappa_{n-1})\in M$。任意 $\beta\le\tau$ 上取值于 $M$ 的函数，
+先用空集延长到 $\tau$，再在 $M$ 内限制到 $\beta$，故属于 $M$。
+这里用到了 $B$ 对函数限制封闭以及 $j$ 初等。
+同理，凡 $A\subseteq M$ 且 $|A|\le\tau$，都有 $A\in M$。
+非空时用一条长 $\tau$ 的序列枚举 $A$，再在 $M$ 内取值域，空集则由初等性直接得到。
+限制及取值域都只需取现有图的子集或从有序对取分量，故这些存在断言在 $B$ 中成立。
+
+先证 $\kappa_0$ 正则且为强极限。若从较小序数有共尾于 $\kappa_0$ 的函数，
+它在 $B$ 中，施 $j$ 后同域同值，却须共尾于 $\kappa_1$，矛盾。
+对 $\beta<\kappa_0$，$j$ 固定 $\beta$ 及其每个元素，故对每个 $x\subseteq\beta$，
+$j(x)\subseteq\beta$ 且 $j(x)$ 与 $x$ 逐点相同。
+于是 $j(\mathcal P(\beta))=\mathcal P(\beta)$。确实，左端的每个元素均为 $\beta$ 的子集，
+而所有这些子集均在逐点像中。
+若 $|\mathcal P(\beta)|\ge\kappa_0$，在 $B$ 中就有从 $\mathcal P(\beta)$ 到 $\kappa_0$ 的满射。
+其 $j$ 像同域逐值不变，却须满射到 $\kappa_1$，仍矛盾。
+
+现对 $i<n$ 作归纳。若 $\kappa_i$ 在背景中强不可达，
+则 $B$ 也这样判定，因为以下检验的集合与函数都在 $V_{\tau^+}$ 中。
+对于不可数基数 $\rho\le\tau$，检验正则性只需排除从 $\beta<\rho$ 到 $\rho$ 的共尾函数，
+检验强极限性只需排除从 $\rho$ 到 $\mathcal P(\beta)$ 的单射，其中 $\beta<\rho$。
+把这两条断言从 $\kappa_i$ 经 $j$ 送到 $\kappa_{i+1}$。
+若背景中有反例，第一种反例是长度小于 $\kappa_{i+1}$ 的序数列，故属于 $M$。
+第二种反例的每个值是 $\beta$ 的子集，均属于 $M$，整条序列长度至多为 $\tau$，
+故也属于 $M$。两种反例都会在 $M$ 内被识别，矛盾。
+这就证明所有 $\kappa_i$ 强不可达，包括 $\tau$。
+
+由 $\tau$ 强不可达，对 $\alpha<\tau$ 归纳有 $|V_\alpha|<\tau$。
+后继步用强极限性，极限步用正则性及选择公理。
+再归纳得 $V_\alpha\subseteq M$，因为若 $V_\alpha\subseteq M$，
+每个 $x\subseteq V_\alpha$ 都满足 $x\subseteq M$ 和 $|x|<\tau$，故 $x\in M$。
+极限处取并，得到 $V_\tau\subseteq M$。
+
+在 $B$ 中取截至 $\kappa_{n-1}$ 的累积层序列，把它施以 $j$。
+新序列在 $M$ 中截至 $j(\kappa_{n-1})=\tau$，末项为 $j(V_{\kappa_{n-1}})$。
+由 $M$ 传递和 $V_\tau\subseteq M$，每个 $\alpha<\tau$ 处所需的全部 $V_\alpha$ 的子集都在 $M$ 中。
+因此后继步的幂集计算正确，极限步的并也正确。按序数归纳，各项恰为背景中的 $V_\alpha$，
+直至 $\tau$ 为止。
+\end{proof}
+
+取 $\lambda=\kappa_{n-1}$，$\mu=\kappa_n$。
+这两个极限序数满足 $\omega<\lambda<\mu$。
+由引理~\ref{huge:rank} 和第~\ref{sec:upper}~节的公式相对化，
+\[
+ j\upharpoonright V_\lambda:V_\lambda\longrightarrow V_\mu
+ \quad\text{初等}.
+\]
+这个限制的首动点是 $\kappa_0$，因为 $n\ge2$。
+临界列从 $\kappa_0$ 到 $\kappa_{n-2}$ 均严格低于 $\lambda$。
+取函数 $i\mapsto\kappa_i$（$i\le m=n-2$）即得 $E(m)$ 中所需的列，包括 $m=0$。
+因此 \eqref{huge:bounds} 的第二条成立。
+
+\lead{阶数及公式码的统一性}
+上面选取的是结构 $V_{\tau^+}$ 的集合超幂。
+两个结构的满足关系都在背景 $\ZFC$ 中按集合计算，
+公式归纳及相对化都对任意给定的公式码和参数表进行。
+对 $i<n$ 的目标计算和强不可达性归纳只量化已有集合及序数，
+$n$ 可以取 $\ZFC$ 的任意自然数。
+因此 \eqref{huge:bounds} 的每一行都有一份固定 $\ZFC$ 证明，
+不需要量化真类嵌入，也未对某个真类模型使用全域真值谓词。
+
+\begin{proof}[命题~\ref{prop:huge} 的证明]
+在 $\PA$ 中，给一行 $H(\num n)$ 的公理码，按其阶数 $n\ge1$
+取 $E(\num n)$ 的公理行，用 \eqref{huge:bounds} 第一行的固定证明作数码代入，
+附上 $\num n\ge1$ 的数码证明及相应的逻辑步骤，得到 $\TE^+$ 中的证明。
+反过来，给一行 $E(\num m)$，取 $H(\num{m+2})$，
+用第二行的固定证明作数码代入及加二计算，得到 $\THuge$ 中的证明。
+这些操作按数码的递归定义展开。两端的纯 $\ZFC$ 公理和逻辑规则相同，
+故两个方向均可逐行替换、重新编号并保留原末式。
+转换为原始递归，$\PA$ 对输入证明的长度归纳即可验证，
+包括任意内部阶数、公理行和推理行。这给出 \eqref{huge:equiv}。
+取矛盾句及任意算术译句分别得到一致性和可证谓词的比较。
+对任意给定的 $\Sigma^0_1$ 公式码和数参数表，
+两边反射所用的译句码相同，因而统一反射等价。
+\end{proof}
+
+\subsection{固定阶数的精细比较}
+上面的直接限制多用两阶。如果先在超幂结构内作证再反射，可以省去一阶。
+
+\begin{prop}\label{huge:one}
+在 $\ZFC$ 中，$H(m+1)$ 蕴涵 $E(m)$，并蕴涵存在一个强不可达秩层满足 $\ZFC+E(m)$。对 $n\ge1$，$E(n)$ 蕴涵存在一个强不可达秩层满足 $\ZFC+H(n)$。
+\end{prop}
+\begin{proof}
+取 $n=m+1$，仍用引理 \ref{huge:ultra} 的 $j:B\to M$。引理 \ref{huge:rank} 的证明对 $n\ge1$ 适用。令 $\rho=\kappa_m+\omega$，则
+\[
+ \rho<\tau=j(\kappa_m)<j(\rho)<j(\tau).
+\]
+$\tau$ 强不可达，故 $|V_\rho|<\tau$，这是由各较低层逐层取幂集和小于 $\tau$ 长的并得到的。因 $V_\rho\subseteq M$ 且 $M$ 对有序对封闭，$d=j\upharpoonright V_\rho$ 是 $M$ 的小子集，由引理 \ref{huge:rank} 证明中的闭包得 $d\in M$。
+
+在 $M$ 中源层 $V_\rho$ 计算正确，目标层取 $j(V_\rho)$，即 $M$ 内高度为 $j(\rho)$ 的层。任意公式码 $q$ 及适长赋值 $a$ 满足
+\[
+\begin{aligned}
+ M\models\operatorname{Sat}(V_\rho,q,a)
+ &\ \Longleftrightarrow\ B\models\operatorname{Sat}(V_\rho,q,a)\\
+ &\ \Longleftrightarrow\ M\models\operatorname{Sat}(j(V_\rho),q,j(a)).
+\end{aligned}
+\]
+第一步因为两侧都有 $V_\tau$ 的全部元素，源层的有限赋值和计算表的秩只需 $\rho+\omega$ 再加固定有限数。第二步是对固定集合满足公式用初等性，且 $j(q)=q$、$j(a)=d\circ a$。无须断言 $M$ 在 $j(\rho)$ 处有背景的全部集合。临界列至 $\kappa_m$ 各项都低于 $\rho$，它的有限记录也在 $M$。故 $M$ 认为存在目标高度小于 $j(\tau)$ 的 $E(m)$ 见证。沿 $j$ 反射，$B$ 认为存在目标高度小于 $\tau$ 的见证。该见证以及两层的满足计算都属于 $V_\tau$，在背景、$B$ 和 $V_\tau$ 中一致，得到前一结论。
+
+对后一结论，按 \eqref{huge:seed} 从 $E(n)$ 取测度。$\kappa_0$ 是强不可达基数。正则性已证，若对某 $\beta<\kappa_0$ 有 $\mathcal P(\beta)$ 到 $\kappa_0$ 的满射，施以 $e$ 得到逐值不变却满射到更大基数的函数。强不可达性逐次转移到 $\kappa_n$ 及 $e(\kappa_n)$，因为两极限层对所涉基数的反例函数计算正确。所有测度数据及检验它们的集合列都属于 $V_{e(\kappa_n)}$，故这个强不可达层满足 $\ZFC+H(n)$。
+\end{proof}
+
+若 $\ZFC+H(n)$ 一致，它就不能证明 $E(n)$，否则由命题 \ref{huge:one} 证明自身一致性。类似地，若 $\ZFC+E(m)$ 一致，它不能证明 $H(m+1)$。这说明固定阶数的区别在取遍逐项方案之后消失。至此的测度比较在两端都保留选择公理。下一节转入无选择的秩层塔。
+\section{有限秩层塔上的局部选择强迫}\label{sec:self-choice}
+
+为把无选择一侧的算术证明移到有选择一侧并能移回，我们需要同时安排若干相邻的秩层。迭代的偏函数坐标和直逆极限规则取材于 Woodin 的选择强迫 \cite{woodin}，参见 \cite{abl} 定理 6.6 证明开头及 \cite{spoerl} 定义 36、43。这里从 $\omega$ 起步，逆极限的后继基数在当时的扩张中计算。有限秩层塔给出每一级上的两种初等映射，足以从头证明所需性质。只用 $\ZF$ 中集合强迫的基本定理，所有关于泛型的断言均可改写成强制关系。
+
+\subsection{所需局部性质}
+
+在 $\ZF$ 中任取 $m\in\omega$，固定 $E(m+8)$ 的见证 $e:V_\lambda\to V_\mu$。沿用 $\kappa_i=e^i(\operatorname{crit}(e))$ 的记号，置
+\[
+ U=V_{\kappa_{m+4}},\qquad U'=V_{\kappa_{m+5}},\qquad
+ \Lambda=\kappa_{m+3}.
+\]
+记 $j=e\upharpoonright U:U\to U'$。对每个 $i\le m+3$ 和 $\delta=\kappa_i$，有
+\begin{equation}\label{self:tower}
+ \begin{gathered}
+ D=\kappa_{i+1},\quad D'=\kappa_{i+2},\qquad B=V_D\prec C=V_{D'},\\
+ h:B\longrightarrow C,\qquad \operatorname{crit}(h)=\delta,\quad h(\delta)=D.
+ \end{gathered}
+\end{equation}
+这里 $h=h_i$ 初等，$\delta,D,D'$ 强不可达，$B\preccurlyeq U$。强不可达指不可数基数，且从任一较低的 $V_a$ 到该基数都没有无界映射。用 $\preccurlyeq$ 允许相等。由引理 \ref{upper:layers} 各 $\kappa_i$ 皆为不可数正则基数。现验证上述性质。从 $h_0=e\upharpoonright V_{\kappa_1}$ 出发，按 $h_{i+1}=e(h_i)$ 计算至 $i=m+5$。$h_i$ 的图和说明其初等性的集合满足表的秩均小于 $\kappa_{i+3}$，故每步计算都在给定嵌入的高度以内。每个 $h_i$ 固定 $V_{\kappa_i}$ 的各元素，且将此集合送到 $V_{\kappa_{i+1}}$，故 $V_{\kappa_i}\prec V_{\kappa_{i+1}}$。若 $a<\kappa_i$ 且有 $V_a$ 到 $\kappa_i$ 的无界映射，它属于 $V_{\kappa_{i+1}}$，其 $h_i$ 像逐值不变却须共尾于 $\kappa_{i+1}$，矛盾。下面把 $\kappa_i$（$i\le m+3$）称为指定点。
+
+\begin{prop}\label{self:main}
+在 $U$ 中有由同一无参数递归给出的集合强迫迭代 $\langle Q_\xi:\xi\le\Lambda\rangle$，具有下列性质。
+\begin{enumerate}
+\item 前缀为完整子序，投影取限制。每个直极限点 $\rho$ 都在地面强不可达。指定点 $\delta$ 都是直极限点，$Q_\delta\subseteq V_\delta$，且 $\xi<\delta$ 时 $Q_\xi\in V_\delta$。
+\item 对 $Q_\Lambda$ 泛型 $G$，写 $G_\xi=G\cap Q_\xi$。在每个指定点有
+\[
+ (V[G_\delta])_\delta=(V[G])_\delta,\qquad
+ (V[G])_\delta\models\ZFC .
+\]
+\item 在时刻 $\xi<\Lambda$ 的前缀扩张中，第 $\xi$ 坐标为偏函数塌缩，定义域大小小于当时的无限正则基数 $d_\xi\ge\xi$。因此当 $\delta\le\xi$ 时，任意按小于 $\delta$ 的序数列举的相容条件族的并仍为条件。
+\item 对 $i\le m+1$ 有 $j(Q_{\kappa_i})=Q_{\kappa_{i+1}}$，并保持迭代的投影和坐标表示。
+\end{enumerate}
+\end{prop}
+
+这四项即足以使用正文的有限共同条件证明。特别地，第 3 项可以直接用于逐坐标取并。以下先处理单步，再构造迭代，最后证明极限处的保持。
+
+\subsection{依赖选择与单步塌缩}
+
+以 $\mathrm{DC}_\eta$ 表示长度 $\eta$ 的依赖选择。给非空集合 $X$，对每个 $s\in{}^{<\eta}X$ 指定一个非空的允许后继集 $F(s)\subseteq X$，要求有长 $\eta$ 的序列，每个位置的值属于其前段所允许的后继集。写 $\mathrm{DC}_{<\lambda}$ 表示对所有 $\eta<\lambda$ 都成立。若存在失败长度，最小者是无限正则基数。事实上后继步只需在已有序列上再选一次。若极限长度 $\eta$ 的共尾数小于 $\eta$，取从零开始的连续递增共尾列。对每个合格的前段，按较短长度的依赖选择总能延长到下一个指定长度。以合格前段为值域，使用共尾数长度的依赖选择逐段延长，极限时取并，即得所求。对不符合连续延长要求的历史可约定任意固定的非空后继集。特别地，在奇异基数 $\gamma$ 处，$\mathrm{DC}_{<\gamma}$ 推出 $\mathrm{DC}_{<\gamma^+}$。
+
+若 $\theta$ 是无限正则基数，且有 $\mathrm{DC}_{<\theta}$，则 $<\theta$ 闭的强迫不添加长度小于 $\theta$ 的地面元素序列，并保持 $\mathrm{DC}_{<\theta}$。这里的闭性指每个按小于 $\theta$ 的序数排列的下降序列都有下界。对长度 $\eta<\theta$，第一项用 $\mathrm{DC}_\eta$ 递降地逐值决定一个名字，最后取共同下界。第二项给定一个条件强制的 $\dot X,\dot F$，每步先加强到此前诸条件的下方，再选一个更强条件和 $\dom(\dot X)$ 中的名字，使该条件强制该名字为允许的下一项。这样的对存在，因为可在稠密地加强后用 $\dot X$ 中出现的名字表示成员。以条件和名字的对为值域使用 $\mathrm{DC}_\eta$，最后取共同下界，便强制得到所求序列。这也证明了正则性与基数性在 $\theta$ 处保持。这里没有给所有的存在断言同时选名。
+
+若 $\chi$ 强不可达且 $P\in V_\chi$，则 $P$ 保持 $\chi$ 的强不可达性，且 $V_\chi[H]=(V[H])_\chi$。为看出这一点，按秩令 $N_0=\varnothing$，$N_{a+1}=\mathcal P(N_a\times P)$，极限取并。$a<\chi$ 时 $N_a\in V_\chi$，且 $V[H]_a$ 的每个值都有 $N_a$ 中的名字。后一句可在后继步收取全部被某条件强制属于给定值的低秩名字和条件的对，在极限步稠密地先取较小秩界。若有条件强制某函数 $V_a\to\chi$ 无界，地面考察 $P\times N_a$ 中各对决定的函数值，未决定时取零，即违反强不可达性。低秩名字的表示也给出上面的秩层相等。
+
+对无限正则 $d<\nu$，记 $P_d^\nu$ 为全部偏函数
+\begin{equation}\label{self:collapse}
+ t:d\times\nu\rightharpoonup V_\nu,\qquad
+ |\dom(t)|<d,\qquad t(u,v)\in V_{1+v}
+\end{equation}
+按延拓排序，较强者在下。这里 $\nu$ 为强不可达。该偏序 $<d$ 闭，因为定义域都可按同一良序排列，长度小于 $d$ 的域列的各个序型均小于 $d$，由正则性它们有共同的小于 $d$ 的界。故这些域的并仍小于 $d$，这里仅用良序无限基数的平方律。在扩张中，每个原有的 $V_a$（$a<\nu$）可注入 $d$，只要看一个固定的 $v$ 使 $a<1+v<\nu$。每个指定值都可放入这一列的一个空位，故泛型并函数在该列取遍 $V_{1+v}$。用最早出现的位置作注射即可。
+
+\begin{lemma}[单步]\label{self:jump}
+在 \eqref{self:tower} 的情形，设 $P,\dot d\in V_\delta$，$P$ 在 $B$ 中强制 $\dot d$ 是小于 $\delta$ 的无限正则基数且 $\mathrm{DC}_{<d}$ 成立。则在 $B$ 中，$P*P_d^\delta$ 强制 $\delta$ 仍为正则基数并且 $\mathrm{DC}_{<\delta}$ 成立。这里 $d=\dot d^H$，第二步的塌缩在第一步扩张中计算。
+\end{lemma}
+\begin{proof}
+取 $P$ 泛型 $H$。因 $h$ 逐点固定 $P$，它提升到 $h_H:B[H]\to C[H]$，且 $B[H]\prec C[H]$。这两项分别由 $h$ 和包含映射保持强制关系得到。$h_H$ 固定 $\delta$ 以下的全体对象，可用上面的低秩名字表示。$B[H]$ 为 $C[H]$ 的高 $D$ 秩层。这里及下文的提升只需固定的有限组公式。也可在外层对任意公式码递归构造强制公式码。原子步对名字的秩递归，否定步检验没有加强强制被否定式，存在步检验能以名字作见证的加强稠密。对所给码在外层归纳验证真值引理，用两地面模型中相应公式的分离得到要遇到的稠密集。将强制公式沿两张初等映射转移，就得到相应的初等性。涉及扩张内部某个集合结构对所有公式码的满足时，只需提升该结构的固定满足公式。这里不把 $B[H]$ 当作它自身的集合参数。
+
+写 $R=P_d^\delta$，$R^+=h_H(R)=P_d^D$。每个 $R$ 条件都有秩小于 $\delta$，因为其定义域小于 $d$，涉及的列号在 $\delta$ 下有界。由此 $h_H$ 逐点固定 $R$ 的条件。$C[H]$ 中的 $R^+$ 按列分解为 $R$ 与只用 $[\delta,D)$ 中列号的偏序 $T$ 的直积，两个小域的并仍小。取 $R^+$ 泛型 $g^+=g\times k$，得到
+\begin{equation}\label{self:lift}
+ h^*:B[H][g]\longrightarrow C[H][g^+] .
+\end{equation}
+确实，每个 $p\in g$ 的像都是同一条件，在 $g^+$ 中。故把 $\tau^g$ 送到 $h_H(\tau)^{g^+}$ 良定义且初等。任意先给定的 $g$ 都可经此乘积继续强迫。若左端有从 $\eta<\delta$ 到 $\delta$ 的共尾映射，右端的像应在 $D$ 中共尾，却逐值不变。这证明左端的 $\delta$ 仍是正则基数。
+
+设左端有最早的依赖选择失败点 $\mu<\delta$。由闭性保持，$\mu\ge d$，且它在左端是正则基数。事实上 $\mu=d$，因为坍缩已使每个 $\eta<\delta$ 的大小至多为 $d$。取失败实例，令 $\mathcal T$ 为全部长度小于 $\mu$ 的合格序列组成的树。树中每个节点均能延长到任一较高的层，因各较短长度的依赖选择成立。长度小于 $\mu$ 的递增链的并仍为节点，但无长 $\mu$ 的分枝。
+
+在右端，$\mathcal T$ 和 $\mu$ 均可注入 $d$。事实上 $\mathcal T$ 的一个 $R$ 名字属于 $B[H]$，其名字域包含在 $C[H]$ 的某个 $V_a$ 中，$a<D$。由 $R^+$ 的塌缩，此名字域在右端可注入 $d$，而树中每个节点都由其中某名字给出。取最早的代表即可。序数 $\mu$ 同理。
+
+还需核实右端不会添加左端树中节点的长小于 $d$ 的序列。在 $C[H]$ 中 $R,T$ 都 $<d$ 闭且有 $\mathrm{DC}_{<d}$。在 $C[H][g]$ 中 $T$ 仍 $<d$ 闭，因为 $g$ 不添加这种长度的旧条件序列。因此 $k$ 也不添加这种长度的 $C[H][g]$ 元素序列。又 $R$ 的秩小于 $D$，故 $B[H][g]=(C[H][g])_D$。一列给定树的节点有共同秩界，若长度小于 $d$，这列本身的秩也小于 $D$。于是所需序列均已在左端。
+
+现在在右端固定 $\mathcal T$ 的良序及从 $d$ 到 $\mu$ 的满射。递归 $d$ 步，每步取良序中首个延长此前节点之并且高度超过本步指定序数的节点。此前长度小于 $d$，故该段序列属于左端，左端的 $\mu$ 正则且树闭，所需节点总存在。所得节点链在 $\mathcal T$ 中高度共尾于 $\mu$。
+
+最后将整条链逐项送到 $h^*(\mathcal T)$。这里确实可以在右端用 $h^*\upharpoonright\mathcal T$ 作集合参数。先对任意 $a<D$，$h\upharpoonright V_a$ 的秩小于 $D'$，故属于 $C$。对 $\mathcal T$ 的一个 $R$ 名字 $\tau\in B[H]$，在 $B$ 内取一个 $\dom(\tau)$ 的 $P$ 名字。它的全部候选成员名都在某个 $V_a$ 内，$a<D$。在 $C[H]$ 中用这个限制图同时算出 $h_H\upharpoonright\dom(\tau)$。再在右端对 $\sigma^g\in\mathcal T$（$\sigma\in\dom(\tau)$）取 $h_H(\sigma)^{g^+}$，由 \eqref{self:lift} 的良定义性得到所需集合图。各节点的长度小于 $\mu<\delta$，逐项取像保长度及延长关系。像链的并就是 $h^*(\mathcal T)$ 的长 $\mu$ 分枝，与初等性矛盾。整个论证只把一个个节点送入目标，未假设所构造的整条链属于源模型。
+\end{proof}
+
+\subsection{统一递归及极限上的尾强迫}
+
+在 $U$ 中递归给出 $Q_\xi$、地面序数 $\gamma_\xi$ 和 $Q_\xi$ 名字 $\dot d_\xi$。用 $d_\xi$ 表示其在前缀扩张中的值。$Q_0$ 平凡，$\gamma_0=d_0=\omega$。第 $\xi$ 坐标是
+\begin{equation}\label{self:next}
+ Q_{\xi+1}=Q_\xi*P_{d_\xi}^{\gamma_{\xi+1}},\qquad
+ d_{\xi+1}=\gamma_{\xi+1}.
+\end{equation}
+取 $\gamma_{\xi+1}$ 为最小的满足下列要求的地面强不可达 $\nu>\gamma_\xi$。要求 $Q_\xi,\dot d_\xi\in V_\nu$，从而 $Q_\xi$ 强制 $d_\xi<\nu$ 且 $\nu$ 强不可达。还要求 $Q_\xi*P_{d_\xi}^{\nu}$ 强制 $\nu$ 仍为正则基数且 $\mathrm{DC}_{<\nu}$ 成立。
+
+在极限 $\rho$ 处令 $\gamma_\rho=\sup_{\xi<\rho}\gamma_\xi$。若它在地面强不可达，取直极限并令 $d_\rho=\gamma_\rho$。此时 $\gamma_\rho=\rho$，因为 $\gamma_\rho\ge\rho$ 且共尾数至多为 $\rho$。其余情形取逆极限，令
+\begin{equation}\label{self:inverse}
+ d_\rho=(\gamma_\rho^+)^{U[G_\rho]} .
+\end{equation}
+所用的名字按唯一确定的序数取出，即收取各条件强制属于该序数的序数的标准名与对应条件的对。可能的序数值有界，因为决定值的条件各给出唯一值。取上确界和收取强制关系均可在 $\ZF$ 中完成。下面将同时证明每一步有定义且
+\begin{equation}\label{self:req}
+ Q_\xi\Vdash
+ \text{$d_\xi\ge\gamma_\xi$ 是无限正则基数，且 $\mathrm{DC}_{<d_\xi}$ 成立}.
+\end{equation}
+
+每个坐标用全部有界名字表示，要求由顶条件强制合法。具体地，偏函数的秩有一个由 $\gamma_{\xi+1}$ 决定的统一后继序数上界，例如取 $a=\gamma_{\xi+1}+\omega+1$，使用 $N_a(Q_\xi)$ 即可。两步条件的有序对表示与给序列接上一个坐标的表示按自然同构识别。在一个前缀条件以下给定的值，可在此前缀条件不入泛型时取空。对任一由公式唯一指定的有界秩值，按被强制的成员关系收取低秩名字即给出统一名字。这样也可在一个条件的所有坐标上同时规范化，无须作多次任意选择。条件存有支撑的坐标和名字，其余坐标视为空函数。支撑在每个直极限点以下须有界，在逆极限处无额外限制。规定 $p\le q$ 当且仅当对各坐标 $\xi$，$p\upharpoonright\xi$ 强制 $p(\xi)$ 延拓 $q(\xi)$。于是补空给出前缀的完整嵌入，限制为投影。若 $s\le p\upharpoonright\alpha$，将此前缀换为 $s$，后面各名字不动，所得加强记作 $p[s]$。有限次合并支撑不破坏直极限要求。
+
+\begin{lemma}[尾强迫的闭性]\label{self:tail}
+考虑已构造到 $\eta$ 的迭代，假定 \eqref{self:req} 对 $\xi<\eta$ 成立，且对每个直极限点 $\rho\le\eta$ 都有 $Q_\alpha\in V_\rho$（$\alpha<\rho$）。设 $\alpha<\eta$。在 $Q_\alpha$ 泛型 $H$ 的扩张中，从 $\alpha$ 到 $\eta$ 的商强迫有一个 $<d_\alpha$ 闭的等价预序。因此它保持 $\mathrm{DC}_{<d_\alpha}$，不添加长小于 $d_\alpha$ 的旧元素序列。
+\end{lemma}
+\begin{proof}
+取所有满足 $p\upharpoonright\alpha\in H$ 的地面条件 $p\in Q_\eta$，规定
+\begin{equation}\label{self:quot}
+ p\le_H q\quad\Longleftrightarrow\quad
+ \exists s\in H\ \bigl(
+ s\le p\upharpoonright\alpha\ \land\ s\le q\upharpoonright\alpha
+ \ \land\ p[s]\le q\bigr).
+\end{equation}
+$H$ 的有限定向性给出传递性。此预序与保留地面序的商强迫等价。确实，若 $p\le_H q$，上式的 $p[s]$ 是原商中两者的共同加强，且与 $p$ 在新序下等价。更一般地，可以同时为有限多个这样的比较加强底段。因此两序有相同的不相容关系及相同的分离商。原商的因子分解也可直接由投影看出，把 $p$ 送至 $(p\upharpoonright\alpha,\check p)$，在任意给定的两步条件下先决定第二项，再加强第一项至第二项的投影以下并作拼接，即得稠密性。
+
+在 $U[H]$ 中给定按 $\le_H$ 下降的 $\langle p_i:i<\mu\rangle$，$\mu<d_\alpha$。取一个 $Q_\alpha$ 名字 $\dot f$ 和 $r\in H$，使 $r$ 强制 $\dot f$ 是这样一列，且在 $H$ 中取给定值。我们在地面构造一个 $q\in Q_\eta$，前缀为 $r$。
+
+\lead{地面支撑}
+在 $\alpha$ 及以后，取一切可能的 $p_i$ 的支撑之并，即取 $s\le r$ 和 $i<\mu$ 使 $s\Vdash\dot f(i)=\check p$ 的所有 $p$。对直极限 $\alpha<\rho\le\eta$，有 $\mu<\gamma_{\alpha+1}\le\rho$。对每对 $(s,i)$，若有这样的 $p$，它唯一，便记下其支撑在 $\rho$ 以下的界，否则记零。因 $Q_\alpha\in V_\rho$，地面强不可达性给出共同的小于 $\rho$ 的界。因此上述支撑是地面允许的支撑。
+
+\lead{坐标}
+在该支撑的 $\xi\ge\alpha$ 处，取 $Q_\xi$ 名字，表示把 $\dot f$ 在底段泛型中给出的各 $p_i$ 的第 $\xi$ 个名字在 $G_\xi$ 下求值后取并。若输入不是所需的一列，或并不是合法条件，约定取空。该值由一个公式唯一指定，取名如上。这就给出地面的 $q$。
+
+\lead{比较}
+对 $\alpha\le\xi\le\eta$ 归纳证明，若 $s\le r$，$s\Vdash\dot f(i)=\check p$ 且 $s\le p\upharpoonright\alpha$，则
+\begin{equation}\label{self:glue}
+ q[s]\upharpoonright\xi\le p\upharpoonright\xi .
+\end{equation}
+基步由 $s$ 的条件给出，极限步是逐坐标序的定义。设已至 $\xi<\eta$，取含 $q\upharpoonright\xi$ 的 $G_\xi$。在其底段泛型中对每个 $i$ 可分别取到如上的 $s$，因为 $\dot f(i)$ 的投影属于底段泛型。$G_\xi$ 内同时加强 $s$ 和 $q\upharpoonright\xi$ 的条件自动加强 $q[s]\upharpoonright\xi$。故由 \eqref{self:glue}，每个 $p_i\upharpoonright\xi$ 都属于 $G_\xi$。当 $i<k<\mu$ 时，取 \eqref{self:quot} 见证 $p_k\le_{G_\alpha}p_i$ 的底段条件 $t$，同理 $p_k[t]\upharpoonright\xi\in G_\xi$。所以 $p_k(\xi)^{G_\xi}$ 延拓 $p_i(\xi)^{G_\xi}$。这些推理逐个使用存在量词，没有要求一次选出一列底段条件。
+
+当 $\xi=\alpha$ 时 $\mu<d_\xi$，当 $\xi>\alpha$ 时 $\mu<\gamma_{\alpha+1}\le\gamma_\xi\le d_\xi$。由 \eqref{self:req} 的正则性，所取的并是合法偏函数。故 $q\upharpoonright\xi$ 已强制该坐标是所需的并，在 $q[s]\upharpoonright\xi$ 以下特别延拓给定 $p$ 的相应坐标，得后继步。最终在 $H$ 中对每个 $i$ 各取一次决定值的 $s$，便由 \eqref{self:glue} 得 $q\le_H p_i$。这证明了闭性。保持性由本节开头的依赖选择论证给出。
+\end{proof}
+
+\subsection{逐步验证递归}
+
+\begin{proof}[命题 \ref{self:main} 的证明]
+关于递归能否进行的归纳在背景 $\ZF$ 中作。递归规则本身是 $U$ 中的纯公式，输入为前缀长度。若已对每个 $\xi<\eta$ 证明 $U$ 中有唯一相应记录，由 $U$ 传递且 $\eta\in U$，这就给出 $U$ 中对 $\xi<\eta$ 的全称断言，可用纯替代收集前段。证明下一候选存在时所用的 $B,C,h$ 取自背景，均不进入递归公式。即使在最高一级 $B=U$，反射回 $B$ 的也只是含已知前段参数的存在句。
+
+对长度作归纳，同时验证 \eqref{self:req}，并对每个指定点 $\delta$ 维护
+\begin{equation}\label{self:small}
+ \xi<\delta\quad\Longrightarrow\quad
+ \gamma_\xi<\delta,\qquad Q_\xi,\dot d_\xi\in V_\delta .
+\end{equation}
+初始步成立。
+
+\lead{后继步}
+设 $\xi<\Lambda$，取任一 $\delta>\xi$ 的指定点。取 \eqref{self:tower} 的 $B,C,h$。由于 $B\preccurlyeq U$，\eqref{self:req} 在 $B$ 中对 $Q_\xi,\dot d_\xi$ 成立，且 $d_\xi<\delta$ 由 \eqref{self:small} 得到。引理 \ref{self:jump} 表明在 $B$ 中 $\delta$ 本身满足 \eqref{self:next} 的候选要求。由 $B\prec C$，在 $C$ 中仍是如此。因 $\delta<h(\delta)$，$C$ 中有小于 $h(\delta)$ 的候选。$h$ 固定 $Q_\xi,\dot d_\xi,\gamma_\xi$，故由 $h$ 的初等性，$B$ 中有小于 $\delta$ 的候选。再由 $B\preccurlyeq U$，$U$ 也如此。故最小候选 $\gamma_{\xi+1}$ 存在，且小于任意这样的 $\delta$，\eqref{self:req} 由选取成立。坐标名字仅用 $\gamma_{\xi+1}$ 以上一个固定可数增量的后继秩界及 $Q_\xi$ 的名字递归，故所得 $Q_{\xi+1}$ 与 $\dot d_{\xi+1}$ 仍在 $V_\delta$ 内。
+
+\lead{极限步的预备}
+令 $\eta\le\Lambda$ 为极限，$\gamma=\gamma_\eta$。先确定取直极限还是逆极限，从而得到 $Q_\eta$。对任何直极限点 $\rho\le\eta$，若 $\alpha<\rho$ 则 $\gamma_{\alpha+1}<\gamma_\rho=\rho$。在 $\alpha+1$ 时选取候选的条件已包含 $Q_\alpha,\dot d_\alpha\in V_{\gamma_{\alpha+1}}$，故 $Q_\alpha\in V_\rho$。这验证了引理 \ref{self:tail} 的地面秩界，不依赖于尚待证明的 \eqref{self:req} 在 $\eta$ 处的情形。
+
+因此，在 $U[G_\eta]$ 中，对于每个后继序数 $\alpha<\eta$，$\gamma_\alpha=d_\alpha$ 仍是正则基数，且 $\mathrm{DC}_{<\gamma_\alpha}$ 仍成立。这些基数共尾于 $\gamma$，故 $\gamma$ 仍是基数且有 $\mathrm{DC}_{<\gamma}$。
+
+\lead{直极限}
+此时 $\gamma=\eta$。任取 $\mu<\eta$，取后继 $\alpha<\eta$ 使 $\mu<\gamma_\alpha$。$Q_\alpha\in V_\eta$，故 $U[G_\alpha]$ 中 $\eta$ 正则。引理 \ref{self:tail} 保证此后不添加长度 $\mu$ 的序数列。于是 $U[G_\eta]$ 中 $\eta$ 仍正则，\eqref{self:req} 成立。
+
+\lead{逆极限}
+$\gamma$ 在地面必为奇异基数。否则，它作为强不可达基数的正则极限也是强不可达。确实，从某个较低 $V_a$ 到正则 $\gamma$ 的无界映射的值域序型为 $\gamma$，故可改成到 $\gamma$ 的满射，再改成到任一居间的强不可达基数的满射，矛盾。地面的短共尾列仍在，且 $\gamma$ 仍是基数。因此可在 $U[G_\eta]$ 中由分段依赖选择得到 $\mathrm{DC}_{<\gamma^+}$。该处的 $\gamma^+$ 正则。若不然，取长度至多 $\gamma$ 的共尾列，用 $\mathrm{DC}_\gamma$ 同时给各非零项取从 $\gamma$ 到它的满射，合成从 $\gamma\times\gamma$ 到 $\gamma^+$ 的满射，矛盾。于是 \eqref{self:inverse} 给出 \eqref{self:req}。
+
+\lead{极限处的小秩界}
+若 $\eta<\delta$ 且 $\delta$ 为指定点，地面正则性使 $\gamma_\eta<\delta$，且由此前的秩界 $Q_\eta\in V_\delta$。对 \eqref{self:inverse}，$Q_\eta$ 保持 $\delta$ 强不可达，故扩张中 $\gamma_\eta^+<\delta$。后一句也可用 $\gamma_\eta$ 的子集上的良序编码验证。若 $\gamma_\eta^+=\delta$，则这些良序的序型可遍及全部小于 $\delta$ 的序数，与强不可达性冲突。地面从每个决定了 $\dot d_\eta$ 的条件取其决定值，未决定时取零，因 $Q_\eta\in V_\delta$ 得到所有可能值的共同小于 $\delta$ 的界。由此 $\dot d_\eta\in V_\delta$。直极限的名字界直接成立。至此归纳完成。
+
+\lead{指定点及其秩层}
+对指定点 $\delta$，由 \eqref{self:small} 和严格递增性，$\gamma_\delta=\delta$，故该点取直极限，$Q_\delta\subseteq V_\delta$。固定总泛型 $G$。先在 $U[G]$ 中验证
+\begin{equation}\label{self:bounded-rank}
+ \forall a<\delta\ \exists\alpha<\delta\quad
+ \begin{gathered}
+ \alpha\text{ 为后继序数},\qquad
+ (U[G])_a=(U[G_\alpha])_a,\\
+ U[G_\alpha]\models
+ \text{$V_a$ 可注入某个小于 $\gamma_\alpha$ 的序数}.
+ \end{gathered}
+\end{equation}
+$\delta$ 在 $U[G_\delta]$ 中正则。若 $\delta<\Lambda$，引理 \ref{self:tail} 用 $\alpha=\delta$ 还给出它在总扩张中正则。式 \eqref{self:bounded-rank} 内关于前缀扩张的检验可用有界秩名字层表示，例如将秩小于 $a$ 的值写成 $N_a(Q_\alpha)$ 的各名字在 $G_\alpha$ 下的值。至于其中的注射图，取高于 $a$ 和 $\gamma_\alpha$ 的固定有限量的名字界即可。所需的名字层表是地面集合。
+
+按 $a$ 归纳，零步直接成立。若在 $a$ 有见证 $\alpha$，则此后不添加长度小于 $\gamma_\alpha$ 的旧元素序列。因此不会添加 $V_a$ 的子集，秩至 $a+1$ 在 $G_\alpha$ 时已确定。在下一步的塌缩中，此前的 $V_{a+1}$ 可注入 $d_\alpha<\gamma_{\alpha+1}$，只需事先使 $\gamma_{\alpha+1}>a+2$。若有必要，可先把前缀延至更晚的后继点再做这一次塌缩，已得到的秩相等一直保留。极限 $a$ 时，对每个 $b<a$ 取最早见证。由 $\delta$ 正则，这些见证在 $\delta$ 下有界。故某个共同的前缀中，以下各秩都已与最终扩张一致，取并得秩 $a$ 也一致。再用一次足够高的后继塌缩即得所需枚举。
+
+由 \eqref{self:bounded-rank}，$U[G_\delta]$ 与 $U[G]$ 在 $\delta$ 以下的秩层完全一致，且每个较低的秩层可以良序化并有大小小于 $\delta$ 的枚举。结合正则性，$\delta$ 在总扩张中强不可达，且其秩层满足选择。对集合满足关系的各个公式码，分离按满足谓词直接取子集，替代则由定义域大小小于 $\delta$ 和正则性给出像集的秩界。因此这里得到统一公理谓词意义的 $\ZFC$。
+
+最后，$Q_\Lambda\in U$，所有前缀、其稠密集以及每个前缀的 $N_{\Lambda+\omega}$ 均属于 $U$。有界名字层的计算表明 $U[G_\xi]$ 与外层 $V[G_\xi]$ 在所有所需的高度至 $\Lambda$ 一致。各个前缀由与总长度无关的同一公式递归，故由 $j:U\to U'$ 的初等性及 $U\prec U'$，得到命题第 4 项。第 3 项来自 \eqref{self:req} 及 \eqref{self:collapse} 的良序域并计算。这里 $d_\xi<\gamma_{\xi+1}<\Lambda$，所需的正则性、域列和偏函数均由上述低秩范围决定。这样四项均已证明。
+\end{proof}
+\section{在有限临界列上恢复选择}\label{sec:lift}
+
+现在证明余下的算术归约。需要在\textbf{同一个}强迫扩张内取得源、目标和二者之间的嵌入。只使若干基数分别保持某种大基数性质还不能给出这张图。
+
+\begin{theorem}\label{lift:main}
+下式有一份纯 $\ZF$ 证明，$\Vdash$ 是集合强迫关系。
+
+\begin{equation}\label{lift:forcing}
+\forall m\in\omega\bigl(E(m+8)\to
+\exists \mathbb P\,\exists p\in\mathbb P\,\exists\Lambda\,
+p\Vdash_{\mathbb P}(V_{\check\Lambda}\models\mathsf{ZFC}+E(\check m))\bigr).
+\end{equation}
+这里 $E(\check m)$ 指给固定公式赋入这个数。$\ZFC$ 的满足包括对公理方案所有内部码的检验，$E$ 中的初等性也对所有内部公式码检验。
+\end{theorem}
+
+取上一节命题 \ref{self:main} 的迭代和全部记号。由 $Q_{\kappa_0}\subseteq V_{\kappa_0}$，$j$ 逐点固定 $Q_{\kappa_0}$ 的条件。我们只需在地面取得一个条件使有限个相邻初段上的泛型相容。Jeon \cite{jeon} 在问题 7.3 之前指出，直接对极限商要求足够的闭性有困难。以下论证在地面中一次定下整个支撑，在每个坐标只合并足够小的那一族条件，不用一般的嵌入提升定理。
+
+\subsection{共同延拓与逆极限}
+\begin{lemma}\label{lift:step}
+
+设 $\alpha=\kappa_i,\ \beta=\kappa_{i+1},\ \gamma=\kappa_{i+2}$，$0\le i\le m$。给定 $p_\beta\in Q_\beta$ 强制
+\begin{equation}\label{lift:base}
+j''G_\alpha\subseteq G_\beta.
+\end{equation}
+这里 $j\upharpoonright Q_\beta$ 作为地面集合图使用。将构造 $p_\gamma\in Q_\gamma$，满足 $p_\gamma\upharpoonright\beta=p_\beta$ 且强制
+\begin{equation}\label{lift:goal}
+j''G_\beta\subseteq G_\gamma.
+\end{equation}
+
+\end{lemma}
+\begin{proof}
+先在地面取
+\[
+S=\bigcup_{r\in Q_\beta}\big(\operatorname{supp}(j(r))\setminus\beta\big).
+\]
+对每个直极限 $\rho$ 满足 $\beta<\rho\le\gamma$，每个 $j(r)$ 的支撑在 $\rho$ 下有界。把每个 $r$ 映到该界的最小值，得到从 $Q_\beta\subseteq V_\beta$ 至 $\rho$ 的函数。由 $\rho$ 在地面的强不可达性，整个像有界。所以 $S$ 同时满足各个直极限要求，连同 $p_\beta$ 的支撑亦然。这一步没有在后来的扩张中改变地面条件的支撑。
+
+在每个 $\xi\in S$，用 $Q_\xi$ 名表示下列规定。令
+\[
+B_\xi=\{j(r)(\xi)^{G_\xi}:r\in G_\beta\}
+\]
+（空位取空偏函数），若 $\bigcup B_\xi$ 是合法的第 $\xi$ 坐标条件，则取此并，否则取空偏函数。该唯一值有统一秩界，按第 \ref{sec:self-choice} 节取规范名字。事实上 $j\upharpoonright Q_\beta$ 的图本身就在 $U$ 中，因为 $Q_\beta\subseteq V_\beta$ 且 $j(Q_\beta)=Q_\gamma\subseteq V_\gamma$。在 $[\beta,\gamma)\setminus S$ 处留空。与 $p_\beta$ 拼成 $p_\gamma$。坐标强制合法，且支撑符合要求，故是地面条件。
+
+验证递归。对 $\beta\le\xi\le\gamma$，证明含 $p_\gamma\upharpoonright\xi$ 的任意前缀泛型 $G_\xi$ 都满足
+\begin{equation}\label{lift:filter}
+\forall r\in G_\beta\quad j(r)\upharpoonright\xi\in G_\xi.
+\end{equation}
+在 $\xi=\beta$ 时由 \eqref{lift:base} 和 $j(r)\upharpoonright\beta=j(r\upharpoonright\alpha)$ 成立。但在逆极限处，单凭较短初段均入泛型不能推出 \eqref{lift:filter}。以下用更强的条件比较，覆盖所有极限。
+
+固定 $r\in Q_\beta$，并考虑所有同时延拓 $p_\beta,r,j(r)\upharpoonright\beta$ 的 $s\in Q_\beta$。从 $p_\gamma$ 将前缀换为 $s$ 得 $p_\gamma[s]$。对 $\xi$ 归纳同时证明对每对这样的 $r,s$，
+\begin{equation}\label{lift:compare}
+p_\gamma[s]\upharpoonright\xi\le j(r)\upharpoonright\xi.
+\end{equation}
+基步按 $s$ 的选取，极限按迭代序的逐坐标定义。每一步 \eqref{lift:compare} 蕴涵同一步 \eqref{lift:filter}，因为在所述泛型中，对 $r\in G_\beta$，由 \eqref{lift:base} 可取 $s\in G_\beta$ 同时延拓三项。将原条件的前缀替为 $s$ 后仍在泛型中，因泛型中任一同时延拓原条件和 $s$ 的条件都延拓此拼接。
+
+现在假设 \eqref{lift:compare} 对 $\xi$ 成立。在任意含 $p_\gamma\upharpoonright\xi$ 的 $G_\xi$ 中，$B_\xi$ 中各偏函数相容。事实上 $G_\beta$ 中任意两个条件有共同的更强条件 $t\in G_\beta$，由 \eqref{lift:filter} 有 $j(t)\upharpoonright\xi\in G_\xi$，所以 $j(t)(\xi)^{G_\xi}$ 同时延拓这两个像的第 $\xi$ 个值。
+
+若 $\xi\ge\sup j''\beta$，则这一坐标对所有像条件均为空，因每个 $r\in Q_\beta$ 在某个 $\theta<\beta$ 以前已决定全部支撑。否则取 $\theta<\beta$ 使 $\xi<j(\theta)$。对每个 $r\in G_\beta$，其 $j(r)$ 在第 $\xi$ 坐标的名字完全由 $r\upharpoonright\theta$ 决定。现在 $Q_\theta\in V_\beta$，由 \eqref{self:bounded-rank} 及指定点的秩一致性，$Q_\theta$ 已有长度小于 $\beta$ 的枚举，故在 $V[G_\beta]$ 中有从某个 $\zeta<\beta$ 到 $Q_\theta$ 的满射。它在 $V[G_\xi]$ 中仍在。把该枚举限制到 $G_\beta$ 投影的成员，按原指标递增重排，得到所需枚举。因此 $B_\xi$ 可按长度小于 $\beta$ 的序数列举，每个成员定义域的大小小于 $d_\xi$。由 $\beta\le\xi\le d_\xi$ 和命题 \ref{self:main} 第 3 项，这些定义域的并仍有大小小于 $d_\xi$。故并合法，构造中选取的名字一定取此并。这说明 $p_\gamma[s]\upharpoonright\xi$ 强制下一坐标延拓 $j(r)(\xi)$，得 \eqref{lift:compare} 的后继步。至 $\gamma$ 得 \eqref{lift:goal}。
+\end{proof}
+
+\subsection{提升和返回地面}
+\begin{proof}[定理 \ref{lift:main} 的证明]
+任意 $G_{\kappa_1}$ 自动满足 $j''G_{\kappa_0}\subseteq G_{\kappa_1}$。从顶条件开始将此构造作 $m+1$ 次，在 $Q_{\kappa_{m+2}}$ 得到条件 $p$ 强制 $j''G_{\kappa_{m+1}}\subseteq G_{\kappa_{m+2}}$。此处是纯 $\ZF$ 的有限递归，也可对存在性作普通归纳。把 $p$ 补空视作 $Q_\Lambda$ 条件。
+
+在 $p$ 下用名字求值的提升法，将 $\tau^{G_{\kappa_{m+1}}}$ 送到 $j(\tau)^{G_{\kappa_{m+2}}}$，得到
+\[
+j^*:U[G_{\kappa_{m+1}}]\longrightarrow U'[G_{\kappa_{m+2}}].
+\]
+良定义及初等性由集合强迫的真值引理和 \eqref{lift:goal} 给出。具体说，对固定公式，若源端为真，取源泛型中强制它的条件。强制关系的固定纯定义由 $j$ 转移，像条件由 \eqref{lift:goal} 落在目标泛型，故像句为真。否定式亦然，等号实例还给出与代表名无关。若要求对所有内部码统一验证，可只为一个固定集合满足公式作提升，再用其数码参数逐个验证限制图。$j^*$ 在地面对象上延拓 $j$。由命题 \ref{self:main} 在指定点给出的秩一致性，限制即为
+\[
+(V[G])_{\kappa_{m+1}}\longrightarrow (V[G])_{\kappa_{m+2}}.
+\]
+首动点 $\kappa_0$ 及所需 $m$ 步临界轨道不变。整个限制图秩小于 $\Lambda$，且 $(V[G])_\Lambda\models\mathsf{ZFC}$，故得 \eqref{lift:forcing}。
+\end{proof}
+
+\begin{cor}\label{lift:proof}
+在 $\PA$ 中有
+\begin{equation}\label{lift:arith}
+ \forall a\in\mathrm{ArSent}\qquad
+ \prov_{\TE^+}(\widehat a)\ \longleftrightarrow\ \prov_{\TE}(\widehat a).
+\end{equation}
+\end{cor}
+\begin{proof}
+
+对任一算术闭句码 $a$，若给定 $\mathsf{ZFC}+\{E(\bar k):k\in\omega\}$ 关于 $\widehat a$ 的证明，取其中最大所用阶 $m$（无则取零）。截短见证的统一 $\ZF$ 定理将它改为 $\mathsf{ZFC}+E(\bar m)$ 的证明。由 \eqref{lift:forcing} 及集合结构证明的可靠性，在 $\mathsf{ZF}+E(\overline{m+8})$ 中得到某条件强制秩模型满足 $\widehat a$。后者等价于地面中的 $\widehat a$，由强迫保留地面集合 $\check\omega$ 及有限运算、对算术真值的逐式归纳可知。这里也可用固定纯公式 $\operatorname{Sat}(\mathcal N,a)$，其中 $\mathcal N$ 是集合结构 $(\omega,0,S,+,\cdot,{<},\exp)$。它的地面满足表在强迫扩张中仍满足同一递归，因为只涉及同一数集和同一有限序列集。将固定真值公式与译句之间按语法树递归生成等价证明。全部操作可在 $\PA$ 中对输入证明和公式码统一检验。
+
+更具体地，先把输入证明及其中各句的码写为对象理论中的数码，由证明检查算法产生这份有限证明通过核验的证明。在集合模型中对证明按行作可靠性归纳，只需固定的集合满足公式。算术结构和数参数列的满足表在扩张中与地面相同，所以对象理论证明存在某条件强制该算术真值，就证明它本身。最后消去该句的真值谓词。这里使用的证明检查、数码代入和逐语法节点的消去均是对有限串的递归，不要求 $\PA$ 有全算术真值谓词。反向由理论包含。
+\end{proof}
+\section{三种比较及其界限}\label{sec:comparison}
+
+\begin{theorem}\label{comparison:all}
+令 $\THuge$ 为定义 \ref{huge:def} 的逐阶巨大基数方案，令 $S,T$ 各取下列任一理论，
+\[
+ \Wzero,\qquad W^{\rm cof},\qquad\TE,\qquad
+ \Wplus,\qquad W^{+,\rm cof},\qquad\TE^+,\qquad\THuge .
+\]
+则有以下三种比较。
+\begin{enumerate}
+\item 全部算术后果的比较为
+\begin{equation}\label{comparison:pr}
+ \PA\vdash\forall a\in\mathrm{ArSent}\
+ \bigl(\prov_S(\widehat a)\longleftrightarrow\prov_T(\widehat a)\bigr).
+\end{equation}
+\item 普通等一致性为 $\PA\vdash\Con(S)\longleftrightarrow\Con(T)$。
+\item 统一反射的比较为
+\begin{equation}\label{comparison:rfn}
+ \PA\vdash
+ \LT\ \longleftrightarrow\ \RFN^{\rm arith}_{\Sigma^0_1}(S)
+ \ \longleftrightarrow\ \RFN^{\rm arith}_{\Pi^0_2}(S).
+\end{equation}
+其中任一反射亦可换为在 $S$ 上加入背景真算术 $\Pi^0_1$ 句的一致性。
+\end{enumerate}
+各项均无须另设一致性或可靠性假设。
+\end{theorem}
+
+\begin{proof}
+先在 $\PA$ 内比较可证谓词。定理 \ref{thm:transfer} 和命题 \ref{choice:plus} 在选择公理的两侧各自比较 Wholeness、共尾版和纯秩层方案。推论 \ref{lift:proof} 跨过选择公理，命题 \ref{prop:huge} 将 $\TE^+$ 换成 $\THuge$。各步都保留相同的算术译句，故由传递性得到 \eqref{comparison:pr}。
+
+在 \eqref{comparison:pr} 中取 $0=1$，将矛盾证明与这个译句的证明相互转换便得第二项。第三项重新使用第一项。对任意给定的 $\Sigma^0_1$ 公式码和数参数表，将闭数码实例代入 \eqref{comparison:pr}。存在证明这一前件可直接替换，而结论的部分真值谓词不变。由 \eqref{main} 得到 $\Sigma^0_1$ 的结论。$\Pi^0_2$ 的结论同样成立。背景真句版用命题 \ref{lower:variants}，或直接合并一份证明所用的有限条真全称句，以它们的合取的否定作待反射的存在句。
+\end{proof}
+
+这给出 Jeon \cite{jeon} 问题 7.3 中关于 $\Wzero$ 与 $\Wplus$ 等一致性的肯定答案。结论限于该问题的这一部分。我们没有在一个给定的 $\Wzero$ 模型上把整个 $j$ 提升到满足选择的扩张。每份证明只要求一个有限长度，因此取不同的秩段及强迫即已足够。任意纯集合论句在强迫下未必保持真值。特别地，\eqref{comparison:pr} 对算术闭句的限制有实际作用。
+
+\subsection{逐阶方案和一条全称公理}
+若改用
+\[
+ T_{\rm H}^{\forall}=\ZFC+\forall n\in\omega\ (n\ge1\to H(n)),
+\]
+则由 \eqref{huge:bounds} 的第二行，$T_{\rm H}^{\forall}$ 证明所有内部阶的 $E(m)$ 同时成立。于是由 \eqref{upper:uniform}，它证明 $\LT$。反过来，$\ZFC$ 上内部全称的 $E$ 由 \eqref{huge:bounds} 第一行推出内部全称的 $H$。因此这两个有选择的单句版本在纯语言中互证。
+
+设 $A=\PA+\LT$。按第 \ref{sec:strength} 节，$\PA$ 证明
+$\Con(T_{\rm H}^{\forall})\to\Con(A)$。若 $A$ 一致，则 $A$ 不能证明 $\Con(T_{\rm H}^{\forall})$，更不能证明它的统一算术存在反射。同一元假设下，因普通一致性在定理 \ref{comparison:all} 的各理论间等价，由 \eqref{strength:2} 所给的严格性，$\PA+\Con(\THuge)$ 不能证明 $\LT$。可见在 $\PA$ 上刻画原题时，逐阶方案和反射层次两者都要保留。
+
+\subsection{能否在各阶固定同一个基数}
+将定义 \ref{huge:def} 中的起点写出，以 $H(n,\kappa)$ 表示该定义中 $\kappa_0=\kappa$ 的存在断言。类似地记 $E(m,\kappa)$。比较下列两个理论，
+\[
+ U_1=T_{\rm H}^{\forall},\qquad
+ U_2=\ZFC+\exists\kappa\,\forall n\in\omega\ (n\ge1\to H(n,\kappa)).
+\]
+$U_2$ 仍允许各阶使用不同的超滤子。直接限制得到的两条蕴涵 \eqref{huge:bounds} 都保留首动点，故在各理论的附加公理中可以把 $H$ 换为 $E$ 并让阶数从零开始。这里使用多取两阶的直接论证，避免沿超幂反射时改变起点。
+
+\begin{prop}\label{comparison:three}
+对 $(T,T')=(\THuge,U_1)$ 或 $(U_1,U_2)$，$T'$ 证明
+\begin{equation}\label{comparison:truth}
+ \forall a\in\omega\ \bigl(\mathrm{ArSent}(a)\land
+ \prov_T(\widehat a)\to \operatorname{Sat}(\mathcal N,a)\bigr),
+\end{equation}
+其中 $\mathcal N$ 为通常的自然数集合结构。这是一条集合论句。若 $T'$ 一致，则 $\PA$ 不能证明 $\Con(T)\to\Con(T')$，也不能证明从 $T$ 的统一算术存在反射到 $T'$ 的同种反射。两项反向蕴涵均在 $\PA$ 可证。
+\end{prop}
+
+\begin{proof}
+在 $U_1$ 中，给定 $\THuge$ 的一份内部证明，按命题 \ref{prop:huge} 先换成 $\TE^+$ 的证明。令 $b$ 为所用最大阶数，无附加公理时取零。由全称公理有 $H(b+1)$。命题 \ref{huge:one} 在单一强不可达层中给出 $\ZFC+E(b)$，故在该层中所有用到的公理均成立。按内部证明逐行作集合满足检验。这个秩层与背景有相同的 $\omega$ 和算术满足计算，故得 \eqref{comparison:truth}。这里对每份证明可以使用不同的层。
+
+在 $U_2$ 中取同一个 $\kappa$。对每个 $b\in\omega$ 取 $E(b+3,\kappa)$，写 $\kappa_i=e^i(\kappa)$。所有这些点至 $\kappa_{b+3}$ 都强不可达，见命题 \ref{huge:one} 后半的证明。由引理 \ref{upper:layers} 有
+\[
+ V_\kappa\prec V_{\kappa_1}\prec\cdots\prec V_{\kappa_{b+3}} .
+\]
+末层含有 $e\upharpoonright V_{\kappa_{b+1}}:V_{\kappa_{b+1}}\to V_{\kappa_{b+2}}$ 及其初等性的满足计算，因此认为 $E(b)$。只用 $b$ 作参数，将这个存在断言沿包含初等性拉回 $V_\kappa$。不要求把 $\kappa$ 自身当作 $V_\kappa$ 的参数。无论 $b$ 如何变化，第一层总是同一个 $V_\kappa$，故它满足 $\ZFC+\forall b\in\omega\,E(b)$，也就满足 $U_1$。再用这个模型得 \eqref{comparison:truth}。
+
+每个 $T'$ 都统一验证 $T$ 的公理，因而 $\PA$ 可把 $T$ 的证明改写成 $T'$ 的证明。反过来，\eqref{comparison:truth} 使 $T'$ 证明 $\Con(T)$ 和 $T$ 的统一算术存在反射，后者用有界部分真值与集合满足的一致性。若 $\PA$ 证明所列任一正向蕴涵，解释到 $T'$ 后就使 $T'$ 证明自身一致性，与第二不完全性定理矛盾。
+\end{proof}
+\clearpage
+\section{单次首行周期门槛的最终支配性}\label{sec:growth}
+
+在 $\PA+\LT$ 中定义
+\[
+ q(k)=\min\{s\ge1:p_s\ge2^k\},\qquad
+ j_*(t)=q(t+1)-1,\qquad \lambda_i=j_*^{\,i}(0).
+\]
+第二个等式与第 \ref{sec:tables} 节相符，因为 $p_s$ 是二幂。
+下文对 $q$ 及迭代的使用都可展开为有限计算表的存在性和唯一性。
+$\LT$ 保证每一步能继续，对表长归纳即得任意给定长度的计算。
+
+\begin{theorem}[有界矩阵的见证界]\label{growth:main}
+令 $S$ 为定理 \ref{comparison:all} 中任一理论，特别可取定义 \ref{huge:def} 的 $\THuge$。
+在 $\PA+\LT$ 中，对任意有界算术矩阵 $\theta(\vec z,x,y)$、适长的数参数表 $\vec a$ 及证明码 $d$，有
+\begin{equation}\label{growth:bound}
+\begin{aligned}
+ &\Prf_S\!\left(d,\cp{\widehat{\forall x\,\exists y\,\theta(\overline{\vec a},x,y)}}\right)\\
+ &\qquad\Longrightarrow\quad
+ \exists k_0\ge1\ \forall x\ge k_0\ \exists y<q(x)-1\quad
+ \Tr_{\mathrm{bd}}(\theta,\vec a,x,y).
+\end{aligned}
+\end{equation}
+这里对矩阵也量化其码，允许未用的变量，求值时按自由变量表取对应子列。阈值在输入 $x$ 之前选取。
+\end{theorem}
+
+由式 \eqref{comparison:pr}，前件蕴涵存在 $\TE$ 对同一译句的证明。反射只保证存在见证。
+为得到数值界，先固定一个数名 $u$，证明某个长度的每份初始实现都能给它的值找到小于表级 $s$ 的见证。
+然后对每个充分大的 $x$ 构造这样一份实现，使 $u$ 取值 $x$ 且 $s\le q(x)-1$。
+构造分两段。前段很长，使 $x$ 进入可用数的范围。后段用同一行同步，其所需长度与 $x$ 无关。
+
+\subsection{一个长度控制所有初始实现}
+
+在引理 \ref{initial} 的条件上加一个数名 $u$ 及其底副本名 $v$，要求 $\Num(v,u)$ 的正号，
+给二者各配自身。保留零、零的底副本和原来的格及配对。不同名字允许同值。
+记此条件为 $C_*$。固定 $H_*\ge11$，使它覆盖初态各秩以及式 \eqref{graph:cost} 后规定的全部高度下界。
+以下实现均要求 $H\ge H_*$。用 $\RR_*(\ell,w)$ 表示 $C_*$ 的一份 $\ell$ 边实现，要求图标记表和前史均空。
+写 $s_w$ 为其表级，$\nu_w$ 为其赋值。
+
+\begin{lemma}\label{growth:length}
+在 $\PA+\LT$ 中，若存在 $\TE$ 对式 \eqref{growth:bound} 前件中译句的证明码，则
+\begin{equation}\label{growth:test}
+ \exists\ell\ge1\ \forall w\ \Bigl(\RR_*(\ell,w)\ \longrightarrow\
+ \exists y<s_w\ \Tr_{\mathrm{bd}}(\theta,\vec a,\nu_w(u),y)\Bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+若结论失败，则每个长度均有反例实现。对从 $C_*$ 起的每个条件保留 $u,v$，在第 \ref{sec:graph} 节带图标记和前史的实现检验上，始终附加
+\begin{equation}\label{growth:bad}
+ \forall y<s_w\quad \neg\Tr_{\mathrm{bd}}(\theta,\vec a,\nu_w(u),y).
+\end{equation}
+仍按 \eqref{open} 定义开放性。由反设，$C_*$ 在此意义下开放。空前史只用于提供初始实现，后续允许任意合法前史。
+式 \eqref{growth:bad} 只检查当次实现，$s_w$ 不充当辅助语言的数名。
+$\theta,\vec a$ 是整个调度的固定算术参数。第 \ref{sec:numbers} 节的求值算法适用于这项检查，即使中间数大于 $s_w$ 也照常计算。
+以下核实在这一限制下重作构造所用的各步。
+
+\lead{截尾和同时作用}
+在一份实现内，任何数名在更晚的时刻及所有允许的作用槽上都取原值。
+副本在相应槽上仍为该数的副本。截去首段时将它移入前史，留下至少一条边，旧配对由 \eqref{tail} 保留。
+增加像名先用下一列，旧的 $u,v$ 无须重新赋值。截短末段也不改表级或赋值。
+若 $AT^m_H<s$，其中 $1\le m\le\ell$ 且 $A\in\act$，把截至第 $m$ 列的链连同更早的前史一起搬运。
+由 \eqref{conj}，$A\bat P$ 同步整段，且全部旧名字取同一个作用的像。特别地，
+$s$、$\nu(u)$ 在这些操作中都不变，所以 \eqref{growth:bad} 保持。
+
+\lead{失败抽象、未来槽和图}
+如引理 \ref{fails}，若新增前提在长度 $m$ 无实现，为留下 $\ell$ 条边，先取链长至少 $m+1+\ell$ 且高度覆盖所有新旧秩的旧实现。
+若待加的命令在第 $m+1$ 列失败，式 \eqref{compression} 只需使 $A=JQ$ 在第 $m$ 列的顶坐标未饱和。
+此时可以作上段的同时作用。$Q$ 固定原首时刻以下，故旧参数在压缩首列的值就是先延展到测试时刻再施 $J$ 的值。
+图标记的每条来源边也同时变换，由 \eqref{graph:source}、引理 \ref{graph:slots} 和 \ref{graph:legal}，
+图标签连同全部未来槽正是新来源的记录。新绑定输入是尚无配对义务的鲜名，完整资格列在前提中，直接在压缩首列取值，\eqref{growth:bad} 只涉及旧数名，因而这确实给出被排除的 $m$ 边实现。
+图标记的新增仍按引理 \ref{graph:schedule} 从当前同步链指定来源，将已用的前段移入前史。
+以后才引入的参数只在当时的首列要求资格。
+原始域及其对所有 $Jt\le v'<s$ 的槽检验完全保留，侧条件没有删去任何候选标签或限制命令所测试的作用。
+
+\lead{调度和商}
+选号、命名见证、理解及数域任务于是仍可用上述操作保持开放。
+特别是 \eqref{step:cmd} 仍允许同时绑定两个新数，\eqref{num:witness} 仍可在旧可用数的初段内取值。
+引理 \ref{num:ind} 的短列上只传递普通类型。按 \eqref{history} 取最小的开放扩张，
+对任意内部长度的任务历史作算术归纳，仍有唯一历史及有限多项的共同阶段。
+这里始终允许不同的实现取不同的 $\nu(u)$。
+故引理 \ref{truthlem}、命题 \ref{embed}、\ref{num:truth} 和定理 \ref{thm:graph} 的证明
+在这一调度中同时成立。第 \ref{sec:cuts} 至 \ref{sec:power} 节只使用所得结构的这些性质来构造外延商 $N$。
+命题 \ref{zfminus}、\ref{powerset} 仍验证 $\ZF$，引理 \ref{crit} 仍给出临界点，
+命题 \ref{omega:ident} 和 \ref{prop:amenable} 分别给出数域的识别和限制图。
+引理 \ref{lower:scheme} 和推论 \ref{lower:puresound} 只依赖这些结论和纯语言的满足谓词，
+因而适用于这个 $N$ 及所给的 $\TE$ 证明码。
+
+\lead{取回见证}
+用 $\Sat_N$ 的全称方程将输入取为 $[\beta(u)]\in\omega^N$。
+再用存在方程取见证，由命题 \ref{omega:ident} 可将它写成 $[\beta(w')]$，其中 $w'$ 是数名。
+各参数 $a_i$ 则如引理 \ref{lower:witness} 那样由零起取 $a_i$ 次后继名，得到 $u_i$。
+由命题 \ref{num:truth}，$B_\theta(\vec u,u,w')$ 被选为正号，变量表按需取子列。
+将这个号、$u,w'$ 及全部参数的零与后继原子放入同一阶段，再取该阶段的\textbf{一份}实现。
+若商上选了不同的代表名，同时放入相应数等号的正号，使原名与代表名在本次实现取相同的值。
+沿后继链得 $\nu(\vec u)=\vec a$。于是这份实现既满足 \eqref{growth:bad}，又满足
+\[
+ \Tr_{\mathrm{bd}}(\theta,\vec a,\nu(u),\nu(w')),\qquad
+ \nu(w')\le e(\nu(w'))<T^0_0<s .
+\]
+最后的不等式来自第 \ref{sec:support} 节的可用性。矛盾。
+全程没有把 $u$ 指定成某个背景数码，也没有要求 $\omega^N$ 中每个数都由背景数码给出。
+\end{proof}
+
+同一长度还控制一份实现中的全部可用输入。事实上，取引理 \ref{initial} 的初态在这个长度、高度至少 $H_*$、前史及图标记表均空的任一实现。
+每当 $e(x)<T^0_0$，就可在原有赋值上补入 $u=x$ 和 $v=\beta(x)$ 及其自配对。
+因此同一个 $s$ 对所有这些 $x$ 都给出小于 $s$ 的见证。以下要找的是容得下给定 $x$ 而 $s$ 又足够小的实现。
+
+\subsection{反向编号和整块的二进位}
+
+本节需要一行把一段指标同时放大。下面给出有限表内的证明，参见
+\latinword{Dougherty} \cite[Corollary 4.2, Theorem 7.2]{dougherty2}。
+这一小节及随后两个小节用 $\ell$ 表示表的层数，$s$ 表示位移量。
+先记下引理 \ref{acts} 的两个推论。若 $J_a(i)=j<\ell$，则行号 $a$
+的第 $j$ 位是零，位从零起算。事实上投到第 $j+1$ 层，输出恰为
+$2^j$，行号若非零就严格小于它。又 $J_a(0)=v_\ell(a+1)$ 恰为
+最低零位，没有零位时取 $\ell$。若 $h\le\ell$，则 $J_a(i)\ge h$
+恰指投到第 $h$ 层的该行周期整除 $2^i$。
+
+在第 $\ell$ 层把编号取负，写
+\[
+ u\diamond v=-\bigl((-u)*(-v)\bigr)\pmod {2^\ell}.
+\]
+当 $0<u<2^\ell$ 时，结果在 $[0,u)$ 内，故继续升层不改变此值。
+因此对非负整数可在任一足够大的层计算 $\diamond$，零行仍为恒等。
+对正行也容许第二参数为任意整数，按同样的投影解释。置
+\[
+ T_z(i)=(z+1)\diamond i,\qquad
+ p(z)=|\langle z\rangle|\qquad(z\ge0),
+\]
+其中 $\langle z\rangle$ 是 $z$ 对 $\diamond$ 生成的子系。这一局部记号
+$p(z)$ 与原题的首行周期 $p_n$ 分开使用。由引理 \ref{table}，
+$T_z$ 在一个周期内从 $0$ 严格增加到 $z$。其像恰为
+$\langle z\rangle$，因为左平移是同态，反向编号的生成元 $-1$ 的像为
+$z$。故周期恰为 $p(z)$，是二幂，$p(0)=1$。
+写 $z^{[k]}$ 为 $k\ge1$ 个 $z$ 从左结合的乘积。由同态性和
+$(-i)\diamond(-1)=-i-1$ 在有限表中的等式，
+\begin{equation}\label{growth:invrec}
+ T_z(-k)=z^{[k]},\qquad T_z(i-1)=T_z(i)\diamond z .
+\end{equation}
+若 $z$ 的第 $j$ 位是零，模 $2^{j+1}$ 的行号 $z+1$ 介于 $1$ 和
+$2^j$ 之间，输出小于 $2^j$。故 $T_z$ 的值只能在 $z$ 中取一的位上取一。
+若这样的位共 $r$ 个，则 $p(z)\le 2^r$。投影和相邻层周期的变化还给出
+\begin{equation}\label{growth:project}
+ p(z\bmod 2^h)\mid p(z),\qquad
+ p(z)\le2p(z\bmod 2^h)\quad(z<2^{h+1}).
+\end{equation}
+这里计算 $p(z)$ 可用任一 $2^\ell>z$ 的层，$z+1=2^\ell$ 时
+该行在此层为恒等，周期正是 $2^\ell$。
+
+\begin{lemma}\label{growth:block}
+设 $b\ge1$ 为二幂，$b\mid s$，$D=2^s$，$R=2^b$。
+若 $X\ge0$、$DR\mid X$ 且 $p(X)\le R$，置 $A=X+D(R-1)$，则
+\begin{equation}\label{growth:blockeq}
+ p(A)=R p(X),\qquad T_A(Rw+j)=T_X(w)+Dj
+ \quad(w\in\mathbb Z,\ 0\le j<R).
+\end{equation}
+\end{lemma}
+\begin{proof}
+对 $A$ 作强归纳，所有满足假设的参数一并考虑。
+
+\lead{较小实例给出的两个公式}
+若 $2^t\mid Z$，有二幂 $d\mid t$ 使 $p(Z)\le2^d$，且
+$Z+2^t-1<A$，则
+\begin{equation}\label{growth:fill}
+ T_{Z+2^t-1}(2^t i+j)=T_Z(i)+j\qquad(0\le j<2^t).
+\end{equation}
+按 $t$ 归纳。$t=0$ 直接成立。否则把 $d$ 增至整除 $t$ 的最大二幂，
+在第 $t-d$ 位起添上宽 $d$ 的全一块。由 \eqref{growth:blockeq}
+对 $Z'=Z+2^{t-d}(2^d-1)\le Z+2^t-1<A$ 的实例，
+$p(Z')=2^dp(Z)\le 2^{2d}$，且已得这 $d$ 位的公式。
+因 $2d\mid t-d$，可对 $Z'$ 和 $t-d$ 用本段的归纳假设。
+把 $j$ 拆为低 $t-d$ 位与其上的 $d$ 位，合并两式即得 \eqref{growth:fill}。由于 $T_Z$ 的值都是 $2^t$ 的倍数，计数得 $p(Z+2^t-1)=2^t p(Z)$。
+
+若 $d$ 是整除 $t$ 的二幂，$0\le L\le2d$，且 $Z=2^t(2^L-1)<A$，则
+\begin{equation}\label{growth:shiftinv}
+ T_Z(i)=2^t(i\bmod 2^L),\qquad p(Z)=2^L .
+\end{equation}
+按 $L$ 归纳，零步用 $Z=0$。正步取不超过 $\min(L,d)$ 的最大二幂
+$c$。有 $c\mid t$ 和 $L-c\le c$。从第 $t+c$ 位起的高 $L-c$ 位
+可用本段归纳假设，所用二幂为 $c$，所得周期为 $2^{L-c}\le2^c$。
+再由 \eqref{growth:blockeq} 对 $Z$ 的实例添上第 $t$ 位起的 $c$ 位即得。
+在第 $t+L$ 层，逆行 $Z+1$ 对应普通行 $2^t-1$。对 $0\le i<L$，
+将 $-2^i$ 代入 \eqref{growth:shiftinv}，所得 $2^t(2^L-2^i)$
+的赋值是 $t+i$，故
+\begin{equation}\label{growth:shiftind}
+ J_{2^t-1}(i)=t+i\qquad(0\le i<L).
+\end{equation}
+这些输出均未饱和，升层仍成立。此处仍有 $Z<A$ 的限制。
+
+\lead{两个等宽区间上的周期界}
+在 $X>0$ 时有 $A\ge2^{b+1}-1$。这时证明
+\begin{equation}\label{growth:period}
+ 0\le z<2^{2b},\quad z\bmod 2^b\ne2^b-1
+ \quad\Longrightarrow\quad p(z)\le 2^b .
+\end{equation}
+在第 $2b$ 层取普通行号 $a=-z-1$，须证 $a\bmod2^b\ne0$ 时
+$J_a(b)\ge2b$。按此非零余数递降归纳。余数为 $2^b-1$ 时
+$J_a(0)\ge b$，由增长性即得，也已处理 $b=1$。否则
+$J_a(0)<b\le J_a(b-1)$，后一个不等式因第 $b$ 层非零行周期至多
+$2^{b-1}$。
+
+记 $w:\alpha\mapsto\beta\mapsto\eta$ 表示行 $w$ 的首动点为
+$\alpha$ 且 $J_w(\alpha)=\beta,\ J_w(\beta)=\eta$。把 $[0,b-1]$
+分成首尾相接的区间
+\[
+ [0,b/2],\qquad [b-2d,b-d]\quad(d=b/4,b/8,\ldots,1),
+\]
+$b=2$ 时只有第一段。每段 $[\alpha,\beta]$ 都有
+$w:\alpha\mapsto\beta\mapsto b$。第一段用 $2^{b/2}-1$，在
+\eqref{growth:shiftind} 取 $t=b/2,L=b/2+1$。其余各段先用 $2^d-1$
+得到 $0\mapsto d\mapsto2d$，再用 $2^{b-2d}-1$ 将这三点同时
+平移 $b-2d$，按引理 \ref{acts} 对行取左乘即可。后一次平移取
+整除 $b-2d$ 的二幂 $2d$ 和 $L=2d+1$。各次均有 $t>0,t+L\le b+1$，
+故所需的 $Z$ 都严格小于 $2^{b+1}-1\le A$。
+
+取满足 $J_a(\alpha)<b\le J_a(\beta)$ 的一段。因
+$v_{2b}(a*w)=J_a(\alpha)<b$，第 $b$ 层上的这个输出非零，
+余数严格大于 $a$ 的余数。由 \eqref{acteq} 和递降归纳，
+\[
+ J_a(b)=J_{a*w}(J_a(\beta))\ge J_{a*w}(b)\ge2b .
+\]
+这就证明了 \eqref{growth:period}。
+
+\lead{从一块退到前一块}
+仍设 $X>0$。令 $H$ 为不超过 $X$ 的最大二幂，
+$X_0=X\bmod H,\ A_0=X_0+D(R-1)$。因 $DR\mid H$，
+有 $A_0<H\le X$ 且 $A<2H$。由 \eqref{growth:project} 和强归纳，
+\eqref{growth:blockeq} 适用于 $A_0$。我们证明
+\begin{equation}\label{growth:carry}
+ c\diamond A=(c\diamond X)+D(R-1)\qquad(c\in\langle X\rangle).
+\end{equation}
+$c=0$ 时直接成立。否则 $DR\mid c$，因为 $c$ 中取一的位在 $X$ 中
+也取一。模 $DR$ 作投影，左边可写成 $Y+D(R-1)<c$，其中 $DR\mid Y$。
+再模 $H$ 作投影。写 $c=T_X(w)$，由 \eqref{growth:invrec} 和
+$A_0$ 的块公式，
+\[
+ (c\bmod H)\diamond A_0
+   =T_{A_0}(Rw-1)=T_{X_0}(w-1)+D(R-1).
+\]
+故 $Y\equiv c\diamond X\pmod H$。因 $c\diamond X<c\le X$，
+$\langle c\diamond X\rangle$ 是 $\langle X\rangle$ 的真子系，
+其中所有点均不超过 $c\diamond X$。由周期为二幂及
+\eqref{growth:project}，得到
+\[
+ p(Y)\le 2p(Y\bmod H)\le 2p(c\diamond X)\le p(X)\le R .
+\]
+可对 $Y+D(R-1)<A$ 用强归纳，在 $-R$ 处读出
+$(Y+D(R-1))^{[R]}=Y$。同理
+$A^{[R]}\equiv A_0^{[R]}=X_0\pmod H$。因 $0<c<2H$，
+$c-1$ 的二进展开至多有 $\log_2 H$ 个一，所以 $c$ 行周期
+$p(c-1)$ 整除 $H$。用左自分配得
+\[
+ Y=(c\diamond A)^{[R]}=c\diamond A^{[R]}=c\diamond X ,
+\]
+即 \eqref{growth:carry}。
+
+\lead{逐行验证同态}
+置 $h=R p(X)$，对 $0\le i=Rw+j<h$、$0\le j<R$ 定义
+$\Phi(i)=T_X(w)+Dj$。由于 $T_X$ 的各值均为 $DR$ 的倍数且在一周期内
+严格增加，$\Phi$ 严格增加，$\Phi(0)=0,\ \Phi(h-1)=A$。按 $i$ 归纳证
+\begin{equation}\label{growth:hom}
+ \Phi(i)\diamond\Phi(k)=\Phi(i\diamond k)\qquad(0\le k<h).
+\end{equation}
+零行直接成立。已知小于 $i$ 的各行时，$[0,i)$ 对 $\diamond$ 封闭，
+故由已证的同态性及单射性，
+$p(\Phi(i-1))=p(i-1)$。
+
+若 $j>0$，令 $Z=\Phi(i-1)$。则 $D\mid Z$ 且
+$Z+D-1=\Phi(i)-1<A$。当 $X>0$ 时，
+$i-1<h\le R^2$ 且 $i-1\not\equiv R-1\pmod R$，由
+\eqref{growth:period} 得 $p(Z)\le R$。当 $X=0$ 时由 $i<h=R$
+直接得此界。因此 \eqref{growth:fill} 给出
+\[
+ \Phi(i)\diamond A=T_Z(X/D+R-1)=Z=\Phi(i-1),
+\]
+其中 $R\mid X/D$ 且 $p(Z)\mid R$。若 $j=0,\ i>0$，必有 $X>0$，
+由 \eqref{growth:carry} 和 \eqref{growth:invrec} 得同一等式。
+
+当 $X>0$ 时，由 $A_0$ 的块公式，$p(A_0)=R p(X_0)\mid h$，因而
+\[
+ \Phi(k)\equiv T_{A_0}(k)=A_0^{[h-k]}
+          \equiv A^{[h-k]}\pmod H .
+\]
+又 $0<\Phi(i)\le A<2H$，故与上段同理，$\Phi(i)$ 的行周期整除 $H$。
+于是
+\[
+ \Phi(i)\diamond\Phi(k)
+ =\Phi(i)\diamond A^{[h-k]}
+ =\Phi(i-1)^{[h-k]}
+ =\Phi\bigl((i-1)^{[h-k]}\bigr)
+ =\Phi(i\diamond k).
+\]
+倒数第二步只用小于 $i$ 的行，末步用 \eqref{growth:invrec} 及
+$p(i-1)\mid h$。后者因 $p(i-1)$ 是二幂且 $\langle i-1\rangle\subseteq[0,i)$，而 $i<h$ 且 $h$ 为二幂。当 $X=0$ 时，$\Phi(k)=Dk$，对 $Z=D(i-1)$ 由
+\eqref{growth:fill} 直接得
+$\Phi(i)\diamond\Phi(k)=T_Z(k)=Z^{[h-k]}$，后两步相同。
+
+因此 $\Phi$ 是从大小 $h$ 的逆表出发的单同态，送生成元 $h-1$ 到 $A$，
+故其像是 $\langle A\rangle$，$p(A)=h$。在该逆表中，
+$k=(h-1)^{[h-k]}$ 对 $0\le k<h$ 成立。施 $\Phi$ 得 $T_A(k)=\Phi(k)$，
+按周期延拓便得 \eqref{growth:blockeq}，强归纳完成。
+\end{proof}
+
+\subsection{平移、第二个零位和加法}
+
+\begin{lemma}\label{growth:shift}
+若 $d$ 是整除 $t$ 的二幂，$0\le i<2d$ 且 $\ell>t+i$，则
+$J_{2^t-1}(i)=t+i$。特别地，任意 $t\ge0$ 且 $\ell>t+1$ 时，
+$J_{2^t-1}(0)=t$，$J_{2^t-1}(1)=t+1$。
+\end{lemma}
+\begin{proof}
+由引理 \ref{growth:block}，\eqref{growth:fill} 至 \eqref{growth:shiftind}
+现在都不再受归纳参数 $A$ 的限制。在 \eqref{growth:shiftind} 取 $L=i+1$
+即得，最后两个值可取 $d=1$。
+\end{proof}
+
+\begin{lemma}\label{growth:second}
+在第 $\ell\ge1$ 层，$J_a(1)$ 为 $a$ 的第二个零位，若不足两个零位就取 $\ell$。
+\end{lemma}
+\begin{proof}
+未饱和的像严格递增且落在零位上，故只需设最初两个零位是 $h<q<\ell$
+并证明 $J_a(1)\le q$。在第 $q+1$ 层，
+$a+1=2^q-2^h$，该行对应逆行 $2^q+2^h$。$T_{2^q}$ 的值只能为
+$0,2^q$ 且两者都出现，故 $p(2^q)=2$。在 \eqref{growth:fill}
+取 $Z=2^q,t=h,d=1$，可知此逆行的周期为 $2^{h+1}$。
+因此第 $q+1$ 层有 $a*2=(a+1)*(a+1)\ne0$，因为 $a+1$ 的赋值为 $h$。
+\end{proof}
+
+\begin{lemma}\label{growth:add}
+设 $N$ 为二幂，$N\mid s$，$s+N\le\ell$ 且 $2^s\mid K$。令
+$a=K+2^s-1,\ t=J_a(N)$，则
+\begin{equation}\label{growth:addeq}
+ K*y\equiv K+y\pmod {2^t}\quad(1\le y\le2^s),\qquad J_K(s+N)\ge t .
+\end{equation}
+\end{lemma}
+\begin{proof}
+因 $J_a(0)\ge s$，有 $t\ge s+N$。若 $K_0=K\bmod2^t=0$，
+第一式由恒等行得到。否则 $Z=2^t-K_0-2^s$ 是 $2^s$ 的非负倍数。
+第 $t$ 层的普通行 $a$ 对应逆行 $Z+1$，周期 $p(Z)$ 整除 $2^N$。
+普通行 $K$ 对应逆行 $Z+2^s$，在 \eqref{growth:fill} 中填上低 $s$ 位，
+把 $-y$ 写为 $2^s(-1)+(2^s-y)$，所得输出为 $Z+2^s-y$。
+换回普通编号即得第一式。
+
+取 $y=2^s$，则复合作用 $J_K J_{2^s-1}$ 的代表行
+$K*2^s-1$ 与 $a$ 模 $2^t$ 同余。由引理 \ref{growth:shift}，
+$J_{2^s-1}(N)=s+N$，当 $\ell=s+N$ 时也可从更高层投影得到。
+所以 $J_K(s+N)\ge t$。
+\end{proof}
+
+\subsection{平方尺度上的缩放行}
+
+\begin{lemma}\label{growth:scale}
+对 $m\ge0$，令 $N=2^{2^m}$。在任意 $\ell\ge N^2+1$ 层有
+\begin{equation}\label{growth:scaleeq}
+ J_{2^N-2}(i)=Ni\qquad(0\le i\le N).
+\end{equation}
+\end{lemma}
+\begin{proof}
+只需在 $\ell=N^2+1$ 层证明，各值均未饱和，升层仍成立。
+按 $m$ 归纳，同时为本级准备三点行
+\begin{equation}\label{growth:triples}
+ \frac{N}{2^{2^{j+1}}}\ \longmapsto\
+ \frac{N}{2^{2^j}}\ \longmapsto\ N\qquad (0\le j<m).
+\end{equation}
+$m=0$ 时没有要准备的行。给定本级的 \eqref{growth:triples}，先证明
+\eqref{growth:scaleeq}，再由它给出下一级的 \eqref{growth:triples}。
+
+\lead{逐个余数的下界}
+设 $0\le s\le N^2-N,\ N\mid s$，且
+\[
+ a\bmod 2^{s+N}=2^s x+2^s-1,\qquad 1\le x\le 2^N-2 .
+\]
+我们证明
+\begin{equation}\label{growth:raise}
+ \begin{aligned}
+ J_a(N)&\ge\min(\ell,s+N^2),\\
+ s=0,\quad a\bmod 2^{N^2}>2^N\quad &\Longrightarrow\quad J_a(N)=\ell .
+ \end{aligned}
+\end{equation}
+两项同时按 $x$ 递降归纳。只考虑 $J_a(N)<\ell$ 的情形。
+
+若 $x=2^N-2$，则 $J_a(0)=s,\ J_a(1)\ge s+N$。
+置 $c_i=a*(2^i-1)$，$0\le i<N$。由引理 \ref{growth:shift} 和
+\eqref{acteq}，
+\[
+ J_{c_i}(s)=J_a(i),\qquad J_{c_i}(J_a(1))=J_a(i+1).
+\]
+后一个像未饱和，所以每一相邻差至少为 $J_a(1)-s\ge N$，得第一项。
+当 $s=0$ 时若 $J_a(N)=N^2$，所有相邻差都为 $N$。于是
+$J_{c_i}$ 把 $[0,N]$ 映满 $[iN,(i+1)N]$。若 $1\le i<N$，
+则 $v_\ell(c_i)=J_a(0)=0$。对后一区间的每个 $j$，
+$c_i$ 的第 $j$ 位为零，而在第 $j+1$ 层 $c_i$ 是 $a$ 行的非零输出。
+故该层 $a$ 的余数更小，其第 $j$ 位也为零。合并这些区间得到
+$a\bmod 2^{N^2}<2^N$，证明了第二项。
+
+若 $x<2^N-2$，选一行 $w:\alpha\mapsto\beta\mapsto N$，使
+\begin{equation}\label{growth:cross}
+ s<J_a(\alpha)<s+N\le J_a(\beta).
+\end{equation}
+先设 $J_a(1)\ge s+N$。由引理 \ref{growth:second}，从第 $s$ 位起的
+$N$ 位中恰有一个零，且这个零不在第 $s$ 位，否则 $x=2^N-2$。
+故 $s<J_a(0)<s+N$。用行 $2^N-3$ 即得 $0\mapsto1\mapsto N$，
+仍由最初两个零位计算。
+
+再设 $J_a(1)<s+N$。因 $x>0$，上述 $N$ 位中至多有 $N-1$ 个零，
+故 $J_a(N-1)\ge s+N$。在 $[1,N/2]$ 上，
+\eqref{growth:triples} 的前两点按 $j=m-1,\ldots,0$ 给出首尾相接的分段。
+在 $[N/2,N-1]$ 上用 $[N-2d,N-d]$，$d=N/4,N/8,\ldots,1$，
+如 \eqref{growth:period} 证明中所作的平移，末点均为 $N$。
+退化区间无须分段。选使像跨过 $s+N$ 的一段，其左端至少为一，
+故左端像严格大于 $s$。这就给出 \eqref{growth:cross}。
+
+令 $K=a*w$。有 $s<v_\ell(K)=J_a(\alpha)<s+N$，所以第 $s+N$ 层的
+$K$ 为 $2^s x'$，其中 $x'$ 是正偶数，且 $x<x'\le2^N-2$。
+严格大于是因为 $K$ 在这一层为非零输出。
+因此可对 $a'=K+2^s-1$ 用递降归纳。若 $s=0$ 且
+$a\bmod 2^{N^2}>2^N$，第 $N^2$ 层的 $K$ 仍为非零输出且严格更大，
+故 $a'=K$ 也满足加强项的前件。由 \eqref{acteq}、
+\eqref{growth:cross} 和引理 \ref{growth:add}，
+\[
+ J_a(N)=J_K(J_a(\beta))\ge J_K(s+N)\ge J_{a'}(N).
+\]
+这就完成了 \eqref{growth:raise} 的归纳。
+
+\lead{把每一位重复 $N$ 次}
+令 $Y=2^N-1$。对 $0\le z\le Y$ 定义
+\[
+ H_N(z)=\sum_{i<N}\operatorname{bit}_i(z)\,Y\,2^{Ni}.
+\]
+若 $1\le z<Y$，记 $v=v_N(z+1),\ s=Nv,\ C=H_N(z+1-2^v)$。此时 $v<N$，且
+\[
+ 2^{s+N}\mid C,\qquad H_N(z)=C+2^s-1,\qquad H_N(z+1)=C+2^sY .
+\]
+按 $1\le u\le Y$ 归纳证
+\begin{equation}\label{growth:write}
+ H_N(z)*u=C+2^s u .
+\end{equation}
+$u=1$ 用后继。由 $u-1$ 到 $u$ 时置 $K=C+2^s(u-1)$，
+对 $a'=K+2^s-1$ 用 \eqref{growth:raise}，其中 $x=u-1$。
+若 $s>0$，得 $J_{a'}(N)=\ell$。若 $s=0$，则 $C=H_N(z)>0$
+且 $2^N\mid C$，故 $2^N<a'=C+u-1<2^{N^2}$，
+由加强项仍得 $J_{a'}(N)=\ell$。引理 \ref{growth:add} 给出
+$J_K(s+N)=\ell$ 和 $K*2^s=K+2^s$。故 $K$ 行周期整除 $2^{s+N}$，
+由递推得
+\[
+ H_N(z)*u=K*(C+2^s)=K*2^s=C+2^s u .
+\]
+这就证明了 \eqref{growth:write}。
+
+写 $X_N=2^N-2$。由 $X_N*1=Y=H_N(1)$，再用
+\eqref{growth:write} 在 $u=Y$ 处的等式，逐次得到
+$X_N*z=H_N(z)$ 对 $1\le z\le Y$ 成立。取 $z=2^i$ 即得
+\eqref{growth:scaleeq} 对 $0\le i<N$ 成立。最后
+$X_N*Y=2^{N^2}-1$，故
+\[
+ J_{X_N}(N)=J_{X_N}(J_Y(0))
+    =J_{X_N*Y}(J_{X_N}(0))=J_{X_N*Y}(0)=N^2 .
+\]
+
+在下一尺度 $N'=N^2$ 的更高表中，把本级的三点行按原行号提升，
+再用 $J_{X_N}$ 搬运。由 \eqref{growth:scaleeq}，各点均乘 $N$，
+这给出下一尺度的全部旧下标。新增的 $j=m$ 所需的
+$1\mapsto N\mapsto N^2$ 正由 $X_N$ 自身实现，其首动点为一。
+这完成了对 $m$ 的归纳。上述论证只用有限层的投影、行递推和数归纳，
+故引理对所有内部参数在 $\PA$ 中成立。
+\end{proof}
+
+
+\subsection{带共同前缀的长链}
+
+从这里起恢复 $s$ 为表级，$\ell$ 为同步边数。用大写字母表示带有代表行号的作用，乘积为从右向左的复合。
+写 $c_V$ 为首动点，恒等时取 $s$。由引理 \ref{acts}，
+\begin{equation}\label{growth:transport}
+ c_{V\bat U}=V(c_U),\qquad (V\bat U)V=VU .
+\end{equation}
+写 $U:\xi_0\mapsto\cdots\mapsto\xi_d$ 时，要求 $\xi_0=c_U$、$U\xi_i=\xi_{i+1}$（$i<d$）、各点严格增加且末点小于 $s$。
+若 $V\xi_d<s$，便能将这串点逐项施 $V$，用 $V\bat U$ 实现所得的一串箭头。
+本小节先在全部行作用中计算。
+
+\begin{lemma}\label{growth:line}
+任取 $r\ge1$，令 $b=\lambda_{r+2}$，取 $N=2^{2^m}\ge\max(4,b)$。
+在 $s=j_*(Nb)+1$ 层，有首动点为零的作用 $K$，记 $\alpha_i=K^i(0)$。
+置 $M=2^N$，则存在点和行使
+\begin{equation}\label{growth:lineeq}
+\begin{gathered}
+ 0=\alpha_0<\cdots<\alpha_r<t_0=\alpha_{r+1}
+    <t_1<\cdots<t_M=\alpha_{r+3}=s-1,\\
+ d_i:\ \alpha_0\mapsto\cdots\mapsto\alpha_r
+       \mapsto t_i\mapsto t_{i+1}\qquad (0\le i<M).
+\end{gathered}
+\end{equation}
+\end{lemma}
+\begin{proof}
+令 $J=J_1$。第 \ref{sec:tables} 节给出 $J(t)=\min(s,j_*(t))$。
+在 $A_3$ 中 $1*1=2,\ 1*2=4$，故 $j_*(0)=1,\ j_*(1)=2$，
+且 $j_*$ 严格递增，故 $j_*(i)\ge i+1$。
+
+先在任意 $s>j_*(i+1)$ 层构造
+\begin{equation}\label{growth:seed}
+ U_i:\quad 0\mapsto j_*(i)\mapsto j_*(i+1).
+\end{equation}
+取 $V=J\bat J_{2^i-1}$，$U_i=V\bat J$。
+$i=0$ 时 $V$ 为恒等，$i>0$ 时 $c_V=J(0)=1$，所以 $V0=0$。
+由引理 \ref{growth:shift} 和 \eqref{growth:transport}，
+$V1=VJ(0)=J(i)$，$V2=VJ(1)=J(i+1)$。
+将 $J$ 的前三点 $0,1,2$ 施 $V$ 即得 \eqref{growth:seed}。
+$U_i$ 在 $[0,j_*(i)]$ 上严格增加，故 $j_*(i+1)\ge2j_*(i)$，从而 $j_*(t)\ge2^t$。
+
+回到指定的 $s=j_*(Nb)+1$。由刚证的下界，$s>N^2$。
+置
+\[
+ V=J\bat J_{2^N-2},\qquad K=V\bat J .
+\]
+这次 $c_V=J(1)=2$，故 $V$ 固定 $0,1$，$c_K=0$。
+由引理 \ref{growth:scale}，当 $0\le t\le b\le N$ 时，
+\[
+ V(j_*(t))=VJ(t)=J(Nt)=j_*(Nt).
+\]
+由 $KV=VJ$，对 $1\le i\le r+3$ 得
+\begin{equation}\label{growth:alpha}
+ \alpha_i=V(\lambda_i)=j_*(N\lambda_{i-1}).
+\end{equation}
+这里 $\lambda_{i-1}\le b$，包括最后一步 $\lambda_{r+3}=j_*(b)<s$。因此
+$\alpha_1=1,\ \alpha_2=j_*(N),\ \alpha_{r+3}=s-1$。
+
+将 \eqref{growth:seed} 中 $0\le i<N$ 的各行同时用 $K^{r+1}$ 搬运。
+所得行 $w_i$ 满足
+\[
+ w_i:\ \alpha_{r+1}\mapsto v_i\mapsto v_{i+1},\qquad
+ v_i=K^{r+1}(j_*(i)),\quad v_0=\alpha_{r+2},\quad v_N=\alpha_{r+3}.
+\]
+最大像是 $v_N<s$。现在按 \cite[Lemmas 3--5]{dougherty1} 的拼接办法保留整个前缀。
+从 $K$ 开始，已有一行自 $\alpha_0$ 经 $\alpha_r$ 和 $\alpha_{r+1}$ 到 $v_0$。
+若已得到如 \eqref{growth:lineeq} 的 $2^i$ 行，起点 $\alpha_{r+1}$、终点 $v_i$，
+将它们全用 $w_i$ 搬运。$w_i$ 固定 $\alpha_0,\ldots,\alpha_r$，
+把起点送到 $v_i$，终点送到 $v_{i+1}<s$。
+把所得各行接在原有各行之后，长度加倍。做完 $N$ 次即得 \eqref{growth:lineeq}。
+\end{proof}
+
+\begin{lemma}\label{growth:products}
+给定 $H\ge11,\ f\ge1$，令 $\delta=1+H2^H$，$r=H+f\delta$。
+取引理 \ref{growth:line} 的数据，以 $K$ 为基行，$B=(\alpha_0,\ldots,\alpha_H)$。
+令 $L$ 为引理 \ref{long} 证明中由此基行构成的乘积。
+每当 $k\ge1$ 满足
+\begin{equation}\label{growth:budget}
+ k\delta(H+1)\le M ,
+\end{equation}
+就存在 $D_0=\id,D_1,\ldots,D_k$，给出高 $H$ 的边链
+\begin{equation}\label{growth:chain}
+ B\to D_1B\to\cdots\to D_kB\to D_kLB\to\cdots\to D_kL^fB ,
+ \qquad D_k\alpha_r\le s-1 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+先回顾 $R_j=K^j\bat K$，$u_0=H+1$，$u_j=\sum_{i<j}u_i-1$（$1\le j\le H$），
+$L=R_0^{u_0}\cdots R_H^{u_H}$，共 $\delta$ 个因子。
+引理 \ref{long} 中 $B\to LB$ 的见证只用到 $\alpha_{H+\delta}$。
+逐次搬运得到 $B\to LB\to\cdots\to L^fB$，末顶为 $\alpha_r<s$。
+要在这段之前添 $k$ 条边，不能假定 $L^k$ 在所需的点上未饱和。
+
+对 $0\le j\le H,\ i+j+1\le M$，置
+\[
+ V_{i,j}=d_{i+j}\cdots d_{i+1},\qquad Q_{i,j}=V_{i,j}\bat d_i ,
+\]
+其中 $V_{i,0}=\id$。当 $l+j\le r$ 时，$V_{i,j}\alpha_l=\alpha_{l+j}$。
+故 $c_{Q_{i,j}}=\alpha_j$。对 $j\le l<r$，把 $\alpha_l$ 写成
+$V_{i,j}\alpha_{l-j}$，用 \eqref{growth:transport} 得
+$Q_{i,j}\alpha_l=\alpha_{l+1}$。在更小的下标上它固定各点。因此
+\begin{equation}\label{growth:replace}
+ \begin{aligned}
+ Q_{i,j}\alpha_l&=R_j\alpha_l &&(0\le l<r),\\
+ Q_{i,j}t_i&\le Q_{i,j}(V_{i,j}t_i)
+       =V_{i,j}t_{i+1}=t_{i+j+1}.
+ \end{aligned}
+\end{equation}
+最后一步每次只对一对相邻点使用 \eqref{growth:lineeq}。
+
+写出 $k$ 份 $L$ 的乘积，从最右端起按施用次序把单个因子编号
+$p=0,\ldots,k\delta-1$。将第 $p$ 个因子 $R_j$ 换成 $Q_{p(H+1),j}$。
+把换完的各份从左到右记为 $L_1,\ldots,L_k$，令 $D_i=L_1\cdots L_i$。
+分别看一份和若干份的作用。
+\begin{enumerate}
+\item 每份单独作用于 $B$ 时，施用每一因子之前的下标至多为
+$H+\delta-1<r$。故 \eqref{growth:replace} 第一行给 $L_iB=LB$。
+\item $i>0$ 时 $D_i$ 最先施用的因子编号是 $p=(k-i)\delta$。
+从 $\alpha_r<t_0\le t_{p(H+1)}$ 开始，每施用一个因子，上界由
+$t_{p(H+1)}$ 变成 $t_{(p+1)(H+1)}$，用的是 \eqref{growth:replace} 第二行和 $j\le H$。
+由 \eqref{growth:budget}，全部指标都不超过 $M$，于是 $D_i\alpha_r\le t_M<s$。
+$i=0$ 时此界也成立。
+\end{enumerate}
+对 $0\le i<k$，以 $D_i$ 搬运 $B\to LB$，末顶的像至多为 $D_i\alpha_r$。
+由 $D_iLB=D_iL_{i+1}B=D_{i+1}B$ 得前段。再用 $D_k$ 搬运上述 $f$ 条边，
+同一个界保证整段未饱和。这给出 \eqref{growth:chain}。
+\end{proof}
+
+\subsection{容纳给定输入的同步实现}
+
+\begin{prop}\label{growth:initial}
+在 $\PA+\LT$ 中，对每个 $\ell\ge1$ 和每个 $H\ge\max(H_*,\ell)$，
+有 $x_0$ 使每个 $x\ge x_0$ 都有一份高度 $H$ 的 $\RR_*(\ell,w)$ 实现，满足
+\begin{equation}\label{growth:cost}
+ \nu_w(u)=x,\qquad s_w\le q(x)-1 .
+\end{equation}
+\end{prop}
+\begin{proof}
+置
+\[
+ f=4(2+\ell),\quad \delta=1+H2^H,\quad r=H+f\delta,\quad
+ b=\lambda_{r+2},\quad W=\max\{32,b,\delta(H+1)\}.
+\]
+这些量在给定 $x$ 前已经选好。取 $x_0=2+bW^2$。
+当 $x\ge x_0$ 时，取使 $Nb\le x-2$ 的最大尺度 $N=2^{2^m}$。
+最小尺度 $2$ 已合格，且尺度严格增加，故可作有界搜索。
+下一个尺度为 $N^2$，所以
+\[
+ bW^2\le x-2<N^2b,\qquad W<N,\qquad x-2<N^3 .
+\]
+取 $k=x+1$。由 $N\ge32$，
+\[
+ k\delta(H+1)\le (N^3+3)N\le 2N^4\le 2^N ,
+\]
+末步在 $32$ 检验后用 $(1+1/N)^4<2$ 归纳。因此可用引理 \ref{growth:products}。
+选定的表级满足
+\begin{equation}\label{growth:margin}
+ s=j_*(Nb)+1\le j_*(x-1)=q(x)-1 .
+\end{equation}
+这里用 $Nb\le x-2$ 以及 $j_*$ 的严格递增。保留这一位便得到所需的严格界。
+
+\lead{基列和数}
+本次的基行取 $K$ 的代表行号，其首动点为零，$\gamma_i=\alpha_i$（$i\le H$）。
+这是 \eqref{cl} 允许的非零行。首行仍用于定义 $q$。
+由边的传递性，\eqref{growth:chain} 除 $B$ 外的各列都是可用列。
+前 $x$ 条边各删去末坐标就给出计算 $e(x)$ 所允许的短链。
+再用第 $x+1$ 条边，得
+\begin{equation}\label{growth:etime}
+ x\le e(x)\le(D_xB)_{H-1}<(D_kB)_0 .
+\end{equation}
+计算 $e$ 时允许用全部行，第一个见证不必固定 $B$。此后的辅助结构仍只用
+$\act=\{A:\Fix(A,B_H+1)\}$。引理 \ref{num:available} 对这个基列照常适用。
+具体地，任一可用列 $T$ 的 $B\to T$ 的 $H$ 位见证 $Q$ 将 $B^-$ 送到 $T^-$。
+若 $e(n)<T_0$，则
+$Qe(n)<QT_0\le QT_{H-1}\le T_H<s$。
+取达到 $e(n)$ 的链施 $Q$ 搬运，再前接 $B^-\to T^-$，即得 $e(n+1)<T_H$。
+搬运所得各短边的源首项至少是 $T_0>B_H$，故其见证都在 $\act$ 中。
+这也保证短链数归纳所需的作用范围。
+
+\lead{同一行和两个正格}
+令 $D=D_k$，$C_j=DL^jB$（$0\le j\le f$）。取
+\[
+ P=D\bat(L^4),\qquad T^i=C_{8+4i}\quad(0\le i\le\ell).
+\]
+由 \eqref{acteq}，$P$ 固定 $D\alpha_0=(C_0)_0$ 以下，因而属于 $\act$。
+由 $PD=DL^4$ 得 $PC_j=C_{j+4}$（$j+4\le f$）。
+故 $T^0\to\cdots\to T^\ell$ 逐边由同一行同步，最后的顶坐标是 $D\alpha_r<s$。
+
+在首时刻 $T^0_0$ 给两个格名指派坐标。取
+\[
+ p_{\cc}=(C_0)_0,\quad A^\cc_j=(C_1)_j,\qquad
+ p_{\ddc}=(C_4)_0,\quad A^{\ddc}_j=(C_5)_j\qquad(0\le j\le9).
+\]
+各边的严格间隔给出
+\[
+ B_H<p_{\cc}<A^\cc_0<\cdots<A^\cc_9
+       <p_{\ddc}<A^{\ddc}_0<\cdots<A^{\ddc}_9<T^0_0 .
+\]
+由 $C_1\to T^0$ 和 $C_5\to T^0$ 的十位见证，两格在首列满足 \eqref{elig}。
+两见证均在 $\act$ 中。又 $\Fix(P,p_{\cc})$，且 $\ddc$ 延展到 $T^1_0$ 后恰等于 $P\cc$，故格配对满足 \eqref{sync}。
+
+\lead{标签与前史}
+由 \eqref{growth:etime}，在首时刻 $T^0_0$ 可取 $u=x,\ v=\beta(x)$，零及其底副本也可用。
+底格始终合格，底副本两位为假、真，域外读数恒为假、真。每个允许的未来槽
+$(v',A)$ 都有 $v'\ge AT^0_0\ge T^0_0$，故原数仍可用，该槽取同一数的副本，
+完整资格和与自身的配对均成立。这就满足 $C_*$ 的全部要求。
+只把 $T^0,\ldots,T^\ell$ 放进实现，图标记表和前史取空。
+此前用于 \eqref{growth:etime} 的长链不承担同步义务，也不计入长度 $\ell$。
+这就以 \eqref{growth:margin} 给出 \eqref{growth:cost}。
+\end{proof}
+
+\begin{proof}[定理 \ref{growth:main} 的证明]
+给定前件，按 \eqref{comparison:pr} 取 $\TE$ 对同一算术译句的证明。
+引理 \ref{growth:length} 给出 $\ell$，取 $H=\max(H_*,\ell)$。
+以命题 \ref{growth:initial} 的 $x_0$ 为 $k_0$。
+对任意 $x\ge k_0$，将 \eqref{growth:cost} 的实现代入 \eqref{growth:test}，得到
+$y<s_w\le q(x)-1$ 且 $\Tr_{\mathrm{bd}}(\theta,\vec a,x,y)$。
+各步都对内部数码作数归纳，尤其不必在元语言中逐个展开 $H,r$ 或 $\lambda_{r+2}$。
+\end{proof}
+
+
+\subsection{程序、附加前提和标准解释}
+
+\begin{cor}[单次门槛的最终支配]\label{growth:program}
+在 $\PA+\LT$ 中，若确定型递归程序 $g$ 有 $\THuge$ 中的全性证明，则 $g$ 总有定义，且
+\begin{equation}\label{growth:dom}
+ \exists k_0\ge1\ \forall k\ge k_0\qquad g(k)<q(k)-1<q(k).
+\end{equation}
+这一蕴涵对程序码和全性证明码统一成立。
+\end{cor}
+\begin{proof}
+固定确定型程序的编码。例如用带自增、判零减一分支和停机指令的寄存器程序，
+程序表头给出寄存器数 $r\ge1$，核对各寄存器编号、指令格式及跳转地址。
+从首条指令开始，以第一个寄存器作输入和输出，其余寄存器初值为零。
+令 $\operatorname{Run}(e,k,c,z)$ 检查程序 $e$ 从输入 $k$ 到输出 $z$ 的停机计算。
+计算码 $c$ 编入步数 $m$ 和依次排列的 $m+1$ 个配置，每个配置恰含指令位置及 $r$ 个寄存器值。
+给出初态，逐对核对非停机指令及其唯一下一配置，包括未写入的寄存器保持不变，最后核对停机指令和输出。
+为明确这个核验是有界的，对程序和配置都用第 \ref{sec:statement} 节的首尾表编码。
+给表码 $a$，取 $R=a+2$，用某个 $t<R^{L+1}$ 的各个 $R$ 进位存放由 $a$ 至零的尾表列，$L\le a$。
+第 $i$ 位为 $b_i$ 由 $t=dR^{i+1}+b_iR^i+r$ 检验，其中 $d\le t,\ b_i<R,\ r<R^i$。
+要求 $b_0=a,\ b_L=0$，逐个 $i<L$ 检验
+$b_i=2^{h_i}(2b_{i+1}+1)$，$h_i\le a$，这样就读出第 $i$ 项 $h_i$。
+尾表严格减小，故有此编码，且核验确定各项。对固定层数的嵌套表重复此法，
+即可有界地读取指令、配置及寄存器。每个分量小于其外层码，故核验成功蕴涵 $z<c$。
+对同一输入的两份成功记录，按两个步数的较小者归纳，解出的配置逐步相同。因非末项不能停机，二者同时结束，输出唯一。
+这些断言由 $\PA$ 对步数归纳。对其他确定型机器，可将单步计算所需的辅助记录一并编码，用同样的配置比较验证输出唯一。
+
+全性按 $\forall k\,\exists c\,\exists z\,\operatorname{Run}(\bar e,k,c,z)$ 的译句解释。
+在对象理论内将 $z$ 限制到 $z<c$，得到有界矩阵
+\[
+ \theta(e,k,c)\ \equiv\ \exists z<c\ \operatorname{Run}(e,k,c,z)
+\]
+的全性证明。添加核验式的上述推论及数码代入都是 $\PA$ 可验证的证明操作。
+由 \eqref{comparison:rfn}，每个输入都有成功记录，这也包括阈值以前的输入。
+再用定理 \ref{growth:main}，对所有充分大的 $k$ 可取 $c<q(k)-1$，
+于是 $g(k)=z<c<q(k)-1$。这里限制的是同一输入的一份完整计算记录。
+\end{proof}
+
+\begin{cor}\label{growth:extra}
+定理 \ref{growth:main} 和推论 \ref{growth:program} 还允许在相应对象理论中加入背景真算术 $\Pi^0_1$ 前提 $\Gamma$，
+并可同时加入 $\neg\LT$。$\Gamma$ 的证明检查按命题 \ref{lower:variants} 之前的约定。
+\end{cor}
+\begin{proof}
+将给定证明实际用到的附加真句写作
+$\forall\vec z_i\,\eta_i(\vec z_i)$（$i<r$）。
+在 $S+\neg\LT$ 上用演绎定理逐条消去这些真句前提，如 \eqref{lower:merge} 的证明，得到下列算术句的译证
+\[
+ \forall x\,\exists t\
+ \Bigl((\exists y<t\ \theta(\overline{\vec a},x,y))\ \lor\
+       \bigvee_{i<r}\exists\vec z_i<t\ \neg\eta_i(\vec z_i)\Bigr).
+\]
+这里元组中逐项以 $t$ 为界，各支取比所用全部见证都大的数作 $t$，
+空元组可取 $1$，空析取读作假。记此闭句为 $b$，它有一个有界矩阵。
+先由演绎定理得到 $S$ 对 $\neg\LT\to b$ 的译证，按 \eqref{comparison:pr}
+转至 $\TE$，再在 $\TE+\neg\LT$ 中推出 $b$ 的译句。
+由 \eqref{strength:1} 得 $\TE$ 对同一译句的证明。
+在背景算术中，真值检查排除了所有 $\neg\eta_i$ 分支。
+故对 $b$ 用 \eqref{comparison:rfn} 得每个输入的见证，用 \eqref{growth:bound}
+得最终可以取 $y<t<q(x)-1$。合并前提、改名、取有限最大值及排除各支都按表长归纳，
+适用于内部证明实际用到的任意长有限表。对计算记录的矩阵应用所得结论即可。
+\end{proof}
+
+\lead{量词的范围}
+在标准自然数中，只要 $\NN\models\LT$，以上内部定理就给出通常意义的最终逐点支配。
+由 \eqref{comparison:rfn}，也可假定 $\THuge$ 的算术 $\Sigma^0_1$ 反射在标准自然数中为真。
+这里没有从普通一致性推出 $\LT$。阈值允许随程序和证明改变，取任意大的常值程序就知道不能把阈值提到所有程序之前。
+
+定义 \ref{huge:def} 给每个外部固定的正整数一条公理。
+若换成第 \ref{sec:comparison} 节的 $T_{\rm H}^{\forall}$，即在理论内断言
+$\forall n\ge1\,\exists\kappa\,H(n,\kappa)$，该理论已经证明 $\LT$。
+从第一层起逐层计算首行周期，首次达到 $2^k$ 时输出该层数。
+给定层数时，引理 \ref{table} 的造表和验周期均为原始递归过程，可用计数循环实现。
+$\PA$ 对循环次数归纳，验证这个确定程序恰在存在合格层时停机且输出最小合格层。
+所以它在 $T_{\rm H}^{\forall}$ 中可证全。
+其值正是 $q(k)$，故对这个单句版本连严格小于 $q(k)$ 的结论都不能成立。
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{参考文献}
+\begin{thebibliography}{99}
+\small\raggedright
+\setlength{\itemsep}{4pt}
+\bibitem{laver} R. Laver.
+\href{https://arxiv.org/abs/math/9204204}{On the algebra of elementary embeddings of a rank into itself}.
+Advances in Mathematics \textbf{110} (1995), 334--346.
+\bibitem{dj} R. Dougherty and T. Jech.
+\href{https://doi.org/10.1006/aima.1997.1655}{Finite left-distributive algebras and embedding algebras}.
+Advances in Mathematics \textbf{130} (1997), 201--241. See also
+\href{https://arxiv.org/abs/math/9209202}{the preprint}, \S\S 3, 9.
+\bibitem{drapal} A. \latinword{Drápal}.
+\href{https://doi.org/10.1016/S0022-4049(96)00071-0}{Finite left distributive algebras with one generator}.
+Journal of Pure and Applied Algebra \textbf{121} (1997), 233--251.
+\bibitem{atlas} hzyhhzy.
+\href{https://github.com/hzyhhzy/laver-table-results/blob/1b316bdb78084d207b8644cc2f6c3eb7457d8862/finite-order/proof.md}{Classical Laver tables and arithmetic of all finite orders}, \S 1.
+\href{https://github.com/hzyhhzy/laver-table-results/blob/1b316bdb78084d207b8644cc2f6c3eb7457d8862/zermelo/proof.md}{Zermelo set theory cannot prove unboundedness of first-row periods}, \S\S 2--6, 9.
+电子稿，2026，版本 \texttt{1b316bdb}。
+\bibitem{corazza} P. Corazza.
+\href{https://doi.org/10.1016/S0168-0072(99)00052-4}{The wholeness axiom and Laver sequences}.
+Annals of Pure and Applied Logic \textbf{105} (2000), 157--260.
+\bibitem{hamkins} J. D. Hamkins.
+\href{https://doi.org/10.1007/s001530050169}{The wholeness axioms and $V=\mathrm{HOD}$}.
+Archive for Mathematical Logic \textbf{40} (2001), 1--8.
+\bibitem{jeon} H. Jeon.
+\href{https://arxiv.org/abs/2101.07455}{How strong is a Reinhardt set over extensions of CZF?}
+Preprint, 2021, arXiv:2101.07455v3 (2022). Proposition 1.1, Lemma 6.11, Question 7.3.
+\bibitem{jm} H. Jeon and R. Matthews.
+\href{https://arxiv.org/abs/2204.05831}{Very large set axioms over constructive set theories}.
+Bulletin of Symbolic Logic \textbf{30} (2024), \S 8.
+\bibitem{gentzen} G. Gentzen.
+\latinword{Untersuchungen über das logische Schließen}, I, II.
+Mathematische Zeitschrift \textbf{39} (1935), 176--210, 405--431.
+\bibitem{aspero-friedman} D. \latinword{Asperó} and S.-D. Friedman.
+\href{https://doi.org/10.1016/j.apal.2008.07.006}{Large cardinals and locally defined well-orders of the universe}.
+Annals of Pure and Applied Logic \textbf{157} (2009), 1--15.
+\bibitem{woodin} W. H. Woodin.
+\href{https://doi.org/10.1142/S021906131000095X}{Suitable extender models I}.
+Journal of Mathematical Logic \textbf{10} (2010), 101--339.
+\bibitem{abl} J. P. Aguilera, J. Bagaria and P. \latinword{Lücke}.
+\href{https://arxiv.org/abs/2411.11568}{Large cardinals, structural reflection, and the HOD Conjecture}.
+Preprint, arXiv:2411.11568, \S 6, Theorem 6.6.
+\bibitem{spoerl} J. Spoerl.
+\href{https://diposit.ub.edu/server/api/core/bitstreams/7cf6497e-0aef-4e41-bc1c-a84ef0aa63f0/content}{Cardinals Beyond Choice and the HOD-Dichotomy}.
+Master's thesis, Universitat de Barcelona, 2020, Definitions 36 and 43.
+\bibitem{dougherty1} R. Dougherty.
+\href{https://arxiv.org/abs/math/9205202}{Critical points in an algebra of elementary embeddings}.
+Preprint, 1993, \S 2, Lemmas 3--5.
+\bibitem{dougherty2} R. Dougherty.
+\href{https://arxiv.org/abs/math/9503204}{Critical points in an algebra of elementary embeddings, II}.
+Preprint, 1995, \S\S 4, 6, 7, Corollary 4.2 and Theorem 7.2.
+\end{thebibliography}
+\end{document}

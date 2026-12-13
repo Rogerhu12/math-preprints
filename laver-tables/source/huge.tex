@@ -1,0 +1,304 @@
+\section{有选择时的逐阶巨大基数}\label{sec:huge}
+
+本节在秩层嵌入方案上加选择公理，记 $\TE^+=\TE+\mathrm{AC}$。
+我们把它同逐个正整数 $n$ 要求存在 $n$-巨大基数的方案比较。
+为使对象理论只有集合量词，采用正规精细测度的刻画，见
+\latinword{Asperó} 与 Friedman \cite{aspero-friedman} 第~1~节（\href{https://www.logic.univie.ac.at/~dsyfriedman/papers/joint.aspero.pdf\#page=5}{作者稿第~5~页}）。
+下面两个方向的证明都只构造集合。
+
+\begin{defn}\label{huge:def}
+给定 $1\le n<\omega$，$H(n)$ 断言存在一列不可数基数
+$\kappa_0<\kappa_1<\cdots<\kappa_n$ 和一个超滤子 $U$，满足以下条件。
+记 $\tau=\kappa_n$，$I=\mathcal P(\tau)$。
+$U\subseteq\mathcal P(I)$ 是 $I$ 上的真滤子，且对每个 $X\subseteq I$，
+$X$ 与 $I\setminus X$ 恰有一个在 $U$ 中。要求
+\begin{enumerate}
+ \item $U$ 是 $\kappa_0$-完全的，即任意长 $\beta<\kappa_0$ 的 $U$ 中集合列之交属于 $U$。
+ \item $U$ 精细，即每个 $\alpha<\tau$ 都满足 $\{x\in I:\alpha\in x\}\in U$。
+ \item $U$ 正规，即对每一列 $\pair{X_\alpha:\alpha<\tau}$，若所有 $X_\alpha\in U$，则
+ \[
+   \{x\in I:(\forall\alpha\in x)\ x\in X_\alpha\}\in U .
+ \]
+ \item 以 $\operatorname{otp}$ 表示序型，有
+ \begin{equation}\label{huge:concentration}
+   \{x\in I:(\forall i<n)\
+            \operatorname{otp}(x\cap\kappa_{i+1})=\kappa_i\}\in U .
+ \end{equation}
+\end{enumerate}
+这时称 $\kappa_0$ 为以 $\kappa_1,\ldots,\kappa_n$ 为目标的 $n$-巨大基数。
+取
+\[
+ \THuge=\ZFC+\{H(\num n):n\ge1\}.
+\]
+\end{defn}
+
+这里超滤子的底集是 $\tau$ 的整个幂集。条件 \eqref{huge:concentration}
+中的 $i=n-1$ 一项已经规定 $U$ 集中在序型为 $\kappa_{n-1}$ 的子集上。
+$H(n)$ 用一个函数编码基数列，用一个有界量词遍历下标，因而是有一个数变量的固定纯公式。
+每条公理中的数码均按 \eqref{scheme} 的规则展开。各阶的起始基数可以不同。
+
+\begin{prop}\label{prop:huge}
+在 $\PA$ 中，对任意纯集合论闭句码 $q$ 有
+\begin{equation}\label{huge:equiv}
+ \prov_{\TE^+}(q)\quad\longleftrightarrow\quad\prov_{\THuge}(q).
+\end{equation}
+特别地，两理论的普通一致性断言在 $\PA$ 中等价，
+对全部算术闭句码 $a$ 有 $\prov_{\TE^+}(\widehat a)\leftrightarrow\prov_{\THuge}(\widehat a)$，
+统一算术 $\Sigma^0_1$ 反射也等价。
+\end{prop}
+
+关键是以下两条在 $\ZFC$ 内关于阶数的统一定理。
+\begin{equation}\label{huge:bounds}
+ \begin{aligned}
+  &\forall n\in\omega\ \bigl(n\ge1\ \longrightarrow\ (E(n)\to H(n))\bigr),\\
+  &\forall m\in\omega\ \bigl(H(m+2)\to E(m)\bigr).
+ \end{aligned}
+\end{equation}
+第一条取嵌入对最后一个基数的逐点像。第二条多取两阶，以便在最后两个基数之间限制超幂嵌入，
+同时让所需临界列的末项严格低于定义域高度。
+
+\subsection{从秩层嵌入导出测度}
+
+在 $\ZFC$ 中，设 $n\ge1$，取 $E(n)$ 的见证 $e:V_\lambda\to V_\mu$。
+用引理~\ref{upper:layers} 的记号置 $\kappa_i=u_i$（$i\le n$）。
+由该引理，这些都是不可数基数。置 $\tau=\kappa_n$，$I=\mathcal P(\tau)$，定义
+\begin{equation}\label{huge:seed}
+ s=e\mathbin{\prime\prime}\tau=\{e(\alpha):\alpha<\tau\},\qquad
+ U=\{X\subseteq I:s\in e(X)\}.
+\end{equation}
+因为 $\tau<\lambda$ 且 $\lambda$ 为极限序数，$I$、所有 $X\subseteq I$ 以及
+下文长度至多 $\tau$ 的这些集合的序列都属于 $V_\lambda$。
+同理，$s\subseteq e(\tau)<\mu$ 给出 $s\in V_\mu$，且 $s\in e(I)=\mathcal P(e(\tau))$。
+这个论证允许 $e(\tau)\ge\lambda$。
+
+把补、交和包含关系施以 $e$ 后在 $s$ 处检验，便知 $U$ 是超滤子。
+若 $\beta<\kappa_0$，则 $e$ 固定 $\beta$ 和它的每个元素。
+故把长 $\beta$ 的集合列送过去，仍是长 $\beta$ 的逐项像列。
+若每项的像含 $s$，则其交的像也含 $s$，得到 $\kappa_0$-完全性。
+对 $\alpha<\tau$ 有 $e(\alpha)\in s$，故精细性成立。
+若 $X_\alpha\in U$ 对所有 $\alpha<\tau$ 成立，令 $\vec X$ 为此列。
+要检验正规性，只须验证 $s\in e(\vec X)(\xi)$ 对所有 $\xi\in s$ 成立。
+写 $\xi=e(\alpha)$，则 $e(\vec X)(\xi)=e(X_\alpha)$，结论由定义成立。
+
+最后，$e$ 固定 $n$ 及其所有下标，基数列的像在位置 $i$ 取值 $e(\kappa_i)$。
+对每个 $i<n$ 有
+\[
+ s\cap e(\kappa_{i+1})=e\mathbin{\prime\prime}\kappa_{i+1},\qquad
+ \operatorname{otp}\bigl(s\cap e(\kappa_{i+1})\bigr)=\kappa_{i+1}=e(\kappa_i).
+\]
+序型的计算在相应两层中都正确，因为子集及其递增枚举的图的秩至多比 $\tau$
+或 $e(\tau)$ 高一固定有限数。于是 $s$ 属于 \eqref{huge:concentration} 中集合的像，
+第一条统一定理得证。
+
+\subsection{在集合上取超幂}
+
+为证 \eqref{huge:bounds} 的第二条，给定 $n=m+2$，取 $H(n)$ 的见证。
+仍记 $\tau=\kappa_n$，$I=\mathcal P(\tau)$，取
+\[
+ \theta=\tau^+,\qquad B=V_\theta .
+\]
+在 $\ZFC$ 中 $\theta$ 正则。确实，至多 $\tau$ 个小于 $\theta$ 的序数的并势至多为 $\tau$，
+因为可同时取这些序数到 $\tau$ 的单射，且 $|\tau\times\tau|=\tau$。
+后一个等式可对无限基数归纳，把序数对先按两分量的最大值、再按字典序排列。
+每一真初段都包含在某个 $\gamma\times\gamma$ 中，$\gamma<\tau$，
+由归纳假设或有限性其势小于 $\tau$，故该良序的序型至多为 $\tau$。
+特别地，对 $x\subseteq\tau$，任意从 $x$ 到 $B$ 的函数都属于 $B$。
+其至多 $\tau$ 个值的秩有小于 $\theta$ 的共同上界，图的秩只需再加一固定有限数。
+
+\begin{lemma}\label{huge:ultra}
+有传递集合 $M$ 及初等嵌入 $j:B\to M$，使得
+\[
+ \operatorname{crit}(j)=\kappa_0,\qquad
+ j(\kappa_i)=\kappa_{i+1}\quad(i<n),\qquad
+ {}^\tau M\subseteq M .
+\]
+最后一项指背景中每一个从 $\tau$ 到 $M$ 的函数均为 $M$ 的元素。
+\end{lemma}
+\begin{proof}
+在背景中组成所有函数 $f:I\to B$ 的集合。这里并不要求 $f\in B$。
+指标集 $I$ 的势可以超过 $\tau$，只须每个函数值属于 $B$。
+尤其对每个 $x\in I$，由 $x\subseteq\tau$ 可知 $x\in B$，
+故恒等函数 $x\mapsto x$ 可用作代表。以
+\[
+ f\equiv_U g\ \Longleftrightarrow\ \{x:f(x)=g(x)\}\in U,\qquad
+ f\in_U g\ \Longleftrightarrow\ \{x:f(x)\in g(x)\}\in U
+\]
+给出等价关系和商上的成员关系。滤子对有限交封闭保证定义与代表无关。
+记商结构为 $Q$，暂记函数的等价类为 $[f]_U$。
+对每个成员语言公式 $\varphi$ 和足以给其变量赋值的任意有限函数列
+$\pair{f_\ell:\ell<r}$，有
+\[
+ Q\models\varphi\bigl(([f_\ell]_U)_{\ell<r}\bigr)
+ \quad\Longleftrightarrow\quad
+ \{x\in I:B\models\varphi((f_\ell(x))_{\ell<r})\}\in U.
+\]
+任一 $Q$ 中的参数列都可取齐代表。两边的赋值与满足关系均在背景中构造。
+对公式码归纳，原子由定义，否定及合取用超滤子的补和交性质。
+存在步中，若有见证的指标集在 $U$ 中，在该集合上为每个指标选一个 $B$ 中的见证，
+其余指标一律取空集，即得代表函数。用它替换被量化变量所在的分量，应用子式的归纳假设。
+反向从商中的一个见证取代表，把使子式成立的指标集放进使存在式成立的指标集即可。
+这是两个集合结构的满足关系间的归纳，涵盖任意公式码及有限参数列。
+
+商上的成员关系因而外延。若它不良基，在无极小元的非空子集中以选择函数逐步选出一条
+$\omega$ 长的下降链，并取代表 $f_0,f_1,\ldots$。
+由于 $\kappa_0>\omega$，可数个集合 $\{x:f_{i+1}(x)\in f_i(x)\}$ 的交属于 $U$，
+取其中一点就得到真正的无穷成员下降链，矛盾。
+对商上每一点递归赋值为其全部前驱的值组成的集合。
+由良基性及外延性这是单射，其像为传递集合 $M$。
+以下 $[f]$ 表示坍缩后的点，$j(a)$ 表示常值 $a$ 的函数所给的点。
+上面的公式归纳给出 $j:B\to M$ 初等。
+
+令 $s=[x\mapsto x]$。精细性给出 $j(\alpha)\in s$ 对所有 $\alpha<\tau$ 成立。
+反过来，若 $[f]\in s$，则 $A=\{x:f(x)\in x\}\in U$。
+若对所有 $\alpha<\tau$，$X_\alpha=\{x:f(x)\ne\alpha\}\in U$，
+则其对角交与 $A$ 的交也在 $U$ 中。但对其中的点 $x$ 取 $\alpha=f(x)\in x$ 就矛盾。
+所以 $[f]=j(\alpha)$ 对某个 $\alpha<\tau$ 成立，故
+\begin{equation}\label{huge:id}
+ s=j\mathbin{\prime\prime}\tau .
+\end{equation}
+由 \eqref{huge:concentration}，对每个 $i<n$ 有
+\[
+ M\models\operatorname{otp}\bigl(s\cap j(\kappa_{i+1})\bigr)=j(\kappa_i).
+\]
+为见这一点，只须对函数 $x\mapsto x$ 和分别取值为 $\kappa_{i+1},\kappa_i$ 的两个
+常值函数使用刚证的公式归纳。三个函数都取值于 $B$，用的是同一条三参数公式。
+在 $B$ 中，$x\cap\kappa_{i+1}$ 及其递增枚举都存在。$M$ 传递，
+故它给出的枚举也在背景中正确。由 \eqref{huge:id}，该段在背景中的序型正是
+$\kappa_{i+1}$。这给出 $j(\kappa_i)=\kappa_{i+1}$。
+
+对 $\beta<\kappa_0$，若 $[f]\in j(\beta)$，则 $f(x)\in\beta$ 在 $U$ 的一个集合上成立。
+若没有一个 $\xi<\beta$ 使 $\{x:f(x)=\xi\}\in U$，取所有补集的交即与 $\kappa_0$-完全性矛盾。
+因此 $j(\beta)=j\mathbin{\prime\prime}\beta$，由序数归纳 $j(\beta)=\beta$。
+而 $j(\kappa_0)=\kappa_1>\kappa_0$，所以首动点为 $\kappa_0$。
+
+给任意 $\pair{a_\alpha:\alpha<\tau}\in{}^\tau M$。
+在背景中同时选取代表 $f_\alpha:I\to B$，$[f_\alpha]=a_\alpha$。
+定义
+\[
+ F(x)=\{\pair{\alpha,f_\alpha(x)}:\alpha\in x\}.
+\]
+每个 $F(x)$ 是从 $x$ 到 $B$ 的函数，因上面的秩界属于 $B$，故 $[F]$ 有定义。
+它在 $M$ 中是定义域为 $s$ 的函数，且
+$[F](j(\alpha))=a_\alpha$，因为 $\{x:\alpha\in x\}\in U$。
+$M$ 中有 $s$ 的递增枚举 $b$，因为 $B$ 中每个 $x\subseteq\tau$ 均有递增枚举，
+转移此断言并代入 $s\subseteq j(\tau)$ 即可。
+由传递性和 \eqref{huge:id}，$\dom b=\tau$，且 $b(\alpha)=j(\alpha)$。
+两个可复合的函数在 $B$ 中有复合函数，图的秩至多比原来两图的秩高一固定有限数。
+把这一断言转移到 $M$，得 $[F]\circ b\in M$。此函数恰为给定序列。
+\end{proof}
+
+\subsection{核对目标模型的秩层}
+
+要直接在背景宇宙中把 $j$ 限制成 $E(m)$ 的见证，须验证最后一级的目标是背景中的整个秩层。
+为此先从序列闭包恢复低秩集合。
+
+\begin{lemma}\label{huge:rank}
+在引理~\ref{huge:ultra} 的构造中，$\kappa_i$ 对 $0\le i\le n$ 都是强不可达基数，
+且
+\[
+ V_\tau\subseteq M,\qquad j(V_{\kappa_{n-1}})=V_\tau .
+\]
+\end{lemma}
+\begin{proof}
+$\tau=j(\kappa_{n-1})\in M$。任意 $\beta\le\tau$ 上取值于 $M$ 的函数，
+先用空集延长到 $\tau$，再在 $M$ 内限制到 $\beta$，故属于 $M$。
+这里用到了 $B$ 对函数限制封闭以及 $j$ 初等。
+同理，凡 $A\subseteq M$ 且 $|A|\le\tau$，都有 $A\in M$。
+非空时用一条长 $\tau$ 的序列枚举 $A$，再在 $M$ 内取值域，空集则由初等性直接得到。
+限制及取值域都只需取现有图的子集或从有序对取分量，故这些存在断言在 $B$ 中成立。
+
+先证 $\kappa_0$ 正则且为强极限。若从较小序数有共尾于 $\kappa_0$ 的函数，
+它在 $B$ 中，施 $j$ 后同域同值，却须共尾于 $\kappa_1$，矛盾。
+对 $\beta<\kappa_0$，$j$ 固定 $\beta$ 及其每个元素，故对每个 $x\subseteq\beta$，
+$j(x)\subseteq\beta$ 且 $j(x)$ 与 $x$ 逐点相同。
+于是 $j(\mathcal P(\beta))=\mathcal P(\beta)$。确实，左端的每个元素均为 $\beta$ 的子集，
+而所有这些子集均在逐点像中。
+若 $|\mathcal P(\beta)|\ge\kappa_0$，在 $B$ 中就有从 $\mathcal P(\beta)$ 到 $\kappa_0$ 的满射。
+其 $j$ 像同域逐值不变，却须满射到 $\kappa_1$，仍矛盾。
+
+现对 $i<n$ 作归纳。若 $\kappa_i$ 在背景中强不可达，
+则 $B$ 也这样判定，因为以下检验的集合与函数都在 $V_{\tau^+}$ 中。
+对于不可数基数 $\rho\le\tau$，检验正则性只需排除从 $\beta<\rho$ 到 $\rho$ 的共尾函数，
+检验强极限性只需排除从 $\rho$ 到 $\mathcal P(\beta)$ 的单射，其中 $\beta<\rho$。
+把这两条断言从 $\kappa_i$ 经 $j$ 送到 $\kappa_{i+1}$。
+若背景中有反例，第一种反例是长度小于 $\kappa_{i+1}$ 的序数列，故属于 $M$。
+第二种反例的每个值是 $\beta$ 的子集，均属于 $M$，整条序列长度至多为 $\tau$，
+故也属于 $M$。两种反例都会在 $M$ 内被识别，矛盾。
+这就证明所有 $\kappa_i$ 强不可达，包括 $\tau$。
+
+由 $\tau$ 强不可达，对 $\alpha<\tau$ 归纳有 $|V_\alpha|<\tau$。
+后继步用强极限性，极限步用正则性及选择公理。
+再归纳得 $V_\alpha\subseteq M$，因为若 $V_\alpha\subseteq M$，
+每个 $x\subseteq V_\alpha$ 都满足 $x\subseteq M$ 和 $|x|<\tau$，故 $x\in M$。
+极限处取并，得到 $V_\tau\subseteq M$。
+
+在 $B$ 中取截至 $\kappa_{n-1}$ 的累积层序列，把它施以 $j$。
+新序列在 $M$ 中截至 $j(\kappa_{n-1})=\tau$，末项为 $j(V_{\kappa_{n-1}})$。
+由 $M$ 传递和 $V_\tau\subseteq M$，每个 $\alpha<\tau$ 处所需的全部 $V_\alpha$ 的子集都在 $M$ 中。
+因此后继步的幂集计算正确，极限步的并也正确。按序数归纳，各项恰为背景中的 $V_\alpha$，
+直至 $\tau$ 为止。
+\end{proof}
+
+取 $\lambda=\kappa_{n-1}$，$\mu=\kappa_n$。
+这两个极限序数满足 $\omega<\lambda<\mu$。
+由引理~\ref{huge:rank} 和第~\ref{sec:upper}~节的公式相对化，
+\[
+ j\upharpoonright V_\lambda:V_\lambda\longrightarrow V_\mu
+ \quad\text{初等}.
+\]
+这个限制的首动点是 $\kappa_0$，因为 $n\ge2$。
+临界列从 $\kappa_0$ 到 $\kappa_{n-2}$ 均严格低于 $\lambda$。
+取函数 $i\mapsto\kappa_i$（$i\le m=n-2$）即得 $E(m)$ 中所需的列，包括 $m=0$。
+因此 \eqref{huge:bounds} 的第二条成立。
+
+\lead{阶数及公式码的统一性}
+上面选取的是结构 $V_{\tau^+}$ 的集合超幂。
+两个结构的满足关系都在背景 $\ZFC$ 中按集合计算，
+公式归纳及相对化都对任意给定的公式码和参数表进行。
+对 $i<n$ 的目标计算和强不可达性归纳只量化已有集合及序数，
+$n$ 可以取 $\ZFC$ 的任意自然数。
+因此 \eqref{huge:bounds} 的每一行都有一份固定 $\ZFC$ 证明，
+不需要量化真类嵌入，也未对某个真类模型使用全域真值谓词。
+
+\begin{proof}[命题~\ref{prop:huge} 的证明]
+在 $\PA$ 中，给一行 $H(\num n)$ 的公理码，按其阶数 $n\ge1$
+取 $E(\num n)$ 的公理行，用 \eqref{huge:bounds} 第一行的固定证明作数码代入，
+附上 $\num n\ge1$ 的数码证明及相应的逻辑步骤，得到 $\TE^+$ 中的证明。
+反过来，给一行 $E(\num m)$，取 $H(\num{m+2})$，
+用第二行的固定证明作数码代入及加二计算，得到 $\THuge$ 中的证明。
+这些操作按数码的递归定义展开。两端的纯 $\ZFC$ 公理和逻辑规则相同，
+故两个方向均可逐行替换、重新编号并保留原末式。
+转换为原始递归，$\PA$ 对输入证明的长度归纳即可验证，
+包括任意内部阶数、公理行和推理行。这给出 \eqref{huge:equiv}。
+取矛盾句及任意算术译句分别得到一致性和可证谓词的比较。
+对任意给定的 $\Sigma^0_1$ 公式码和数参数表，
+两边反射所用的译句码相同，因而统一反射等价。
+\end{proof}
+
+\subsection{固定阶数的精细比较}
+上面的直接限制多用两阶。如果先在超幂结构内作证再反射，可以省去一阶。
+
+\begin{prop}\label{huge:one}
+在 $\ZFC$ 中，$H(m+1)$ 蕴涵 $E(m)$，并蕴涵存在一个强不可达秩层满足 $\ZFC+E(m)$。对 $n\ge1$，$E(n)$ 蕴涵存在一个强不可达秩层满足 $\ZFC+H(n)$。
+\end{prop}
+\begin{proof}
+取 $n=m+1$，仍用引理 \ref{huge:ultra} 的 $j:B\to M$。引理 \ref{huge:rank} 的证明对 $n\ge1$ 适用。令 $\rho=\kappa_m+\omega$，则
+\[
+ \rho<\tau=j(\kappa_m)<j(\rho)<j(\tau).
+\]
+$\tau$ 强不可达，故 $|V_\rho|<\tau$，这是由各较低层逐层取幂集和小于 $\tau$ 长的并得到的。因 $V_\rho\subseteq M$ 且 $M$ 对有序对封闭，$d=j\upharpoonright V_\rho$ 是 $M$ 的小子集，由引理 \ref{huge:rank} 证明中的闭包得 $d\in M$。
+
+在 $M$ 中源层 $V_\rho$ 计算正确，目标层取 $j(V_\rho)$，即 $M$ 内高度为 $j(\rho)$ 的层。任意公式码 $q$ 及适长赋值 $a$ 满足
+\[
+\begin{aligned}
+ M\models\operatorname{Sat}(V_\rho,q,a)
+ &\ \Longleftrightarrow\ B\models\operatorname{Sat}(V_\rho,q,a)\\
+ &\ \Longleftrightarrow\ M\models\operatorname{Sat}(j(V_\rho),q,j(a)).
+\end{aligned}
+\]
+第一步因为两侧都有 $V_\tau$ 的全部元素，源层的有限赋值和计算表的秩只需 $\rho+\omega$ 再加固定有限数。第二步是对固定集合满足公式用初等性，且 $j(q)=q$、$j(a)=d\circ a$。无须断言 $M$ 在 $j(\rho)$ 处有背景的全部集合。临界列至 $\kappa_m$ 各项都低于 $\rho$，它的有限记录也在 $M$。故 $M$ 认为存在目标高度小于 $j(\tau)$ 的 $E(m)$ 见证。沿 $j$ 反射，$B$ 认为存在目标高度小于 $\tau$ 的见证。该见证以及两层的满足计算都属于 $V_\tau$，在背景、$B$ 和 $V_\tau$ 中一致，得到前一结论。
+
+对后一结论，按 \eqref{huge:seed} 从 $E(n)$ 取测度。$\kappa_0$ 是强不可达基数。正则性已证，若对某 $\beta<\kappa_0$ 有 $\mathcal P(\beta)$ 到 $\kappa_0$ 的满射，施以 $e$ 得到逐值不变却满射到更大基数的函数。强不可达性逐次转移到 $\kappa_n$ 及 $e(\kappa_n)$，因为两极限层对所涉基数的反例函数计算正确。所有测度数据及检验它们的集合列都属于 $V_{e(\kappa_n)}$，故这个强不可达层满足 $\ZFC+H(n)$。
+\end{proof}
+
+若 $\ZFC+H(n)$ 一致，它就不能证明 $E(n)$，否则由命题 \ref{huge:one} 证明自身一致性。类似地，若 $\ZFC+E(m)$ 一致，它不能证明 $H(m+1)$。这说明固定阶数的区别在取遍逐项方案之后消失。至此的测度比较在两端都保留选择公理。下一节转入无选择的秩层塔。

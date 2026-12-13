@@ -1,0 +1,541 @@
+\section{从秩层嵌入到首行周期}\label{sec:upper}
+
+\begin{prop}[反射上界]\label{prop:upper}
+在 $\PA$ 中有
+\begin{align*}
+ \RFN^{\rm arith}_{\Sigma^0_1}(\Wzero)&\ \longrightarrow\ \RFN^{\rm arith}_{\Sigma^0_1}(\TE),\\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\TE)&\ \longrightarrow\ \LT .
+\end{align*}
+两个反射谓词都量化全部规定句类的公式码、适长的数参数表和证明码。
+\end{prop}
+
+证明分两层进行。在纯 $\ZF$ 中，我们从一段有限临界列造出一个有左单位的有限左自分配系统。
+其中左结合幂何时到达单位，决定系统有多大。右结合幂在给定步数内仍未到达单位，给出首行周期的下界。
+最后回到 $\PA$，逐码把秩层嵌入方案的公理行换成 $\Wzero$ 中的证明，并对周期见证使用算术反射。
+这里使用有限阶嵌入的思路可与 \cite{dj} 第~9~节比较。下文将把所用的嵌入限制在两个集合层之间，给出不依赖选择公理的证明。
+
+\subsection{有限单生成系统的左单位判据}
+
+在仅有一个二元运算 $*$ 的系统中，记 $L_a(b)=a*b$。左自分配律正说每个 $L_a$ 都是自同态。
+给定一个元素 $g$，定义
+\[
+ x_1=g,\qquad x_{i+1}=x_i*g,\qquad
+ R_0(g)=g,\qquad R_{j+1}(g)=g*R_j(g).
+\]
+前两式给左结合幂，后两式给右结合幂。
+先证明有限单生成左自分配系统分类中所需的情形，参见 \latinword{Drápal} \cite{drapal}。
+
+\begin{lemma}\label{upper:classification}
+若有限左自分配系统 $Y$ 由 $g$ 生成，且有左单位 $e$，则对某个 $n\ge0$，
+$(Y,g)$ 同构于 $(A_n,1)$，$e$ 对应末项 $0$。在 $A_0$ 中 $1$ 也指唯一的元素。
+\end{lemma}
+\begin{proof}
+一元项的高度规定为 $h(x)=0$，
+$h(U*V)=1+\max\{h(U),h(V)\}$。对每个一元项 $T$ 有
+\begin{equation}\label{upper:absorb}
+ T(g)*R_j(g)=R_{j+1}(g)\qquad(j\ge h(T)).
+\end{equation}
+变量情形即定义。若 $T=U*V$，省去取值参数 $g$，用 $j-1\ge h(U),h(V)$ 得
+\[
+ (U*V)*R_j=(U*V)*(U*R_{j-1})
+            =U*(V*R_{j-1})=U*R_j=R_{j+1}.
+\]
+从 $\{g\}$ 开始，每轮保留已有元素并添入它们的所有乘积，至多 $|Y|$ 轮即稳定。
+故 $j\ge |Y|$ 时 \eqref{upper:absorb} 对一切左因子成立。取左因子 $e$，
+知 $R_j(g)$ 从此恒为某个 $z$，且所有 $L_y$ 都固定 $z$。
+每个 $y\in Y$ 都能写成 $W(g)$，其中 $W$ 是有限个左平移的复合。
+确实，对表示项 $U*V$ 可先对 $V$ 作此表示，再复合 $L_{U(g)}$。
+于是充分大的 $j$ 满足
+\[
+ R_j(y)=W(R_j(g))=z.
+\]
+代入 $y=e$ 得 $z=e$。特别地，$y*e=e$，每个非空子代数都含 $e$。
+若 $L_y$ 满射，则它是有限集上的置换，而 $L_y^j(y)$ 最终等于不动点 $e$，故 $y=e$。
+
+对 $|Y|$ 归纳，单点情形已知。设 $|Y|>1$。对 $y\ne e$，像 $L_yY$ 是真子代数，
+有左单位 $e$，且由 $y*g$ 生成。由归纳假设它是带指定生成元的经典表。
+记 $d_y=|L_yY|$，这是二幂。$L_y$ 把 $x_j$ 送到该表中生成元的第 $j$ 个左结合幂，
+所以
+\begin{equation}\label{upper:leftimage}
+ y*x_j=e\quad\Longleftrightarrow\quad d_y\mid j
+ \qquad (y\ne e,\ j\ge1).
+\end{equation}
+令 $q=\max_{y\ne e}d_y$，$t=x_q$。所有 $d_y$ 都整除 $q$，故 $y*t=e$ 对 $y\ne e$ 成立。
+若 $t\ne e$，则
+\[
+ x_{q+j}=t*x_j\qquad (1\le j\le d_t).
+\]
+首项相等。若 $j<d_t$，令 $b=t*x_j$，由 \eqref{upper:leftimage} 知 $b\ne e$，故
+\[
+ t*x_{j+1}=b*(t*g)=(b*t)*(b*g)=e*(b*g)=b*g .
+\]
+这给出归纳步，特别 $x_{q+d_t}=e$。若 $t=e$，则第 $q$ 步已经到达 $e$。
+
+令 $m$ 是 $x_m=e$ 的最小正下标。则 $x_{m+1}=g$，而 $x_1,\ldots,x_m$ 两两不同，
+否则将一次重复同时向后推至第二个下标到达 $m$，就会更早遇到 $e$。
+按 $i=m-1,\ldots,1$ 降序证明 $x_i*x_j$ 总为某个 $x_c$，$i<c\le m$。
+第一个值是 $x_{i+1}$。若当前为 $x_c$，则
+\begin{equation}\label{upper:row}
+ x_i*x_{j+1}=(x_i*x_j)*(x_i*g)=x_c*x_{i+1}.
+\end{equation}
+在 $c<m$ 时，已算的第 $c$ 行给出严格更大的下标。在 $c=m$ 时又回到 $x_{i+1}$。
+第 $m$ 行为恒等，故这 $m$ 个点封闭，包含 $g$，遂穷尽 $Y$。
+对 $i<m$，由 \eqref{upper:leftimage} 和 $x_i*x_m=e$ 得 $d_{x_i}\mid m$。
+此外 $x_i*x_j$ 随 $j$ 以 $d_{x_i}$ 为周期，因为它是该像表中生成元的左结合幂。
+
+令 $B$ 为整除 $m$ 的最大二幂。若 $B<m$，则 $m\ge3B$。置 $a=m-2B\ge1$。
+每个 $a<c<m$ 都有 $d_{x_c}\mid B$，而 $B\mid a$，故 $x_c*x_{a+1}=x_c*x_1=x_{c+1}$。
+于是由 \eqref{upper:row}，第 $a$ 行恰逐项列出 $x_{a+1},\ldots,x_m$，
+首次到达 $e$ 要 $2B$ 步。这与 $d_{x_a}\mid B$ 及 \eqref{upper:leftimage} 矛盾。
+所以 $m=2^n$。在上述编号下右乘 $x_1$ 循环加一，由引理~\ref{table} 的唯一性即得所求。
+\end{proof}
+
+\begin{lemma}\label{upper:period}
+置 $p_0=1$，$f(n)=\log_2 p_n$。则 $f(0)=0$，$n>0$ 时 $f(n)<n$，且对 $k,n\ge0$，
+\begin{equation}\label{upper:iterate}
+ R_k(1)\ne0\text{ 在 }A_n\text{ 中成立}
+ \quad\Longleftrightarrow\quad f^k(n)>0 ,
+\end{equation}
+其中 $f^0$ 为恒等函数。若左侧成立，则 $n\ge1$ 且 $p_n\ge2^k$。
+\end{lemma}
+\begin{proof}
+由引理~\ref{table}，首行在一个最小周期中没有重复值，周期整除 $2^n$。
+$n>0$ 时首行不取 $1$，故 $p_n<2^n$。$L_1 A_n$ 有 $p_n$ 个元素，含 $0$，
+由 $1*1$ 生成。引理~\ref{upper:classification} 将它识别为以 $1*1$ 对应首元、
+以 $0$ 对应末项的 $A_{f(n)}$。因为 $R_{k+1}(1)=L_1(R_k(1))=R_k(1*1)$，
+右结合幂每多一步，判定非末项的问题就从第 $n$ 阶转到第 $f(n)$ 阶。
+$R_0(1)\ne0$ 恰当 $n>0$，归纳得到 \eqref{upper:iterate}。
+若 $k\ge1$ 且 $f^k(n)>0$，则 $f(n),\ldots,f^k(n)$ 是 $k$ 个严格递减的正数，
+故 $f(n)\ge k$。$k=0$ 时只用 $p_n\ge1$。
+\end{proof}
+
+\subsection{临界列上的初等秩层}
+
+以下直至得到周期见证都在纯 $\ZF$ 中进行。记 $E(m)$ 所给的嵌入为
+\[
+ e:V_\lambda\longrightarrow V_\mu,\qquad
+ \omega<\lambda<\mu,\qquad
+ u_0=\min\{\xi<\lambda:e(\xi)\ne\xi\},\qquad
+ u_{i+1}=e(u_i)\quad(i<m).
+\]
+这里 $\lambda,\mu$ 为极限序数，$u_i<\lambda$ 对 $i\le m$ 成立。
+$e(A)$ 表示集合 $A$ 在嵌入下的值，通常只知 $e\mathbin{\prime\prime}A\subseteq e(A)$。
+
+\lead{公式码与相对化}
+对集合 $A$，结构总取 $(A,\in\upharpoonright A^2)$。其满足关系用一个固定的纯集合论公式表示。
+具体地，对给定公式的子式及赋值，按子式高度计算满足的赋值集。
+原子查等号与成员，布尔步取补和交，存在步取有某个 $A$ 中分量作见证的投影。
+赋值可统一取覆盖本公式全部变量编号的有限元组。
+对子式高度的归纳给唯一性及逐式真值方程。
+若 $M$ 为传递 $\ZF$ 模型且 $A\in M$，则这一计算在 $M$ 内外一致。
+两边的自然数、公式码、来自 $A$ 的各适长有限元组相同，存在步遍历同一集合。
+故对 $M$ 中的两个集合结构，包含映射初等或某个给定集合函数初等，均可由 $M$ 正确判定。
+
+还要对未必满足 $\ZF$ 的 $V_\lambda,V_\mu$ 作转移。把公式 $\varphi$ 的所有量词限制到集合参数 $A$，
+记为 $\varphi^A$。任意传递集 $X$ 含有 $A$ 作元素时，对 $\vec a$ 取自 $A$ 有
+\[
+ X\models\varphi^A(\vec a)\quad\Longleftrightarrow\quad A\models\varphi(\vec a).
+\]
+这是背景中两个集合结构的满足关系之间的等价，按公式码归纳即可。
+若 $F:X\to Y$ 在传递集合结构间初等，此式给出
+$F\upharpoonright A:A\to F(A)$ 初等。若又有 $A\prec X$，则 $F(A)\prec Y$。
+为此对每个 $\varphi$ 转移
+\begin{equation}\label{upper:rel}
+ X\models\forall\vec v\in A\,
+       \bigl(\varphi^A(\vec v)\leftrightarrow\varphi(\vec v)\bigr).
+\end{equation}
+全称量词须包括整组参数。转移后的断言因而适用于取自 $F(A)$ 的任意元组。
+对变长的公式，限制量词、加上与自由变量表等长的全称块、避开新参数变量的改名都是语法递归。
+按块长归纳，块的真值等价于对所有适长元组检验矩阵。
+这样使用的是 $F$ 对每一个加工后的公式码的初等性。
+
+\begin{lemma}\label{upper:layers}
+若 $e$ 见证 $E(m)$，则 $u_0<\cdots<u_m$，每个 $u_i$ 都是大于 $\omega$ 的极限序数，
+$\operatorname{cf}(u_i)=u_i$。对每个 $i<m$ 有
+\begin{equation}\label{upper:layerpair}
+ V_{u_i}\prec V_{u_{i+1}},\qquad
+ e\upharpoonright V_{u_i}:V_{u_i}\longrightarrow V_{u_{i+1}}\ \text{初等},
+ \qquad V_{u_i}\models\ZF .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$e$ 在序数上严格递增，因而 $e(\alpha)\ge\alpha$。它固定各有限序数及 $\omega$，保持后继。
+所以 $u_0$ 是大于 $\omega$ 的极限序数，$e(u_0)>u_0$。顺次转移即得严格增长及极限性。
+
+对 $\alpha<\lambda$ 有 $e(V_\alpha)=V_{e(\alpha)}$。
+事实上，给出 $V_\alpha$ 的累积层序列截至 $\alpha$ 的部分，其秩至多为 $\alpha$ 加一固定有限数，
+故在 $V_\lambda$ 中。序列的后继步用到的幂集也在那里计算正确。目标层同理。
+于是 $e$ 逐点固定 $V_{u_0}$。若 $x$ 的秩为 $\xi<u_0$，
+则 $e(x)$ 和 $x$ 均为 $V_\xi$ 的子集。按秩归纳，$V_\xi$ 中的点已逐点固定，
+故两集合有相同成员。若 $\beta<u_0$ 上有共尾于 $u_0$ 的函数 $a$，
+则 $a\in V_\lambda$，而 $e(a)$ 同域逐值不变，却共尾于 $e(u_0)>u_0$，矛盾。
+由此 $\operatorname{cf}(u_0)=u_0$。每个 $u_i$ 的共尾数等于自身这一性质可逐次转移，
+因为域为较小序数、值在所涉序数内的函数图均在相应极限秩层中。
+
+限制嵌入初等由相对化给出。对 $i=0$，限制映射逐点恒等，因而 $V_{u_0}\prec V_{e(u_0)}$。
+即使 $m=0$，目标层也有定义，因为 $e(u_0)<\mu$。当 $m\ge1$ 时 $e(u_0)=u_1$。
+若 $i+2\le m$ 且已得 $V_{u_i}\prec V_{u_{i+1}}$，
+则对任意公式 $\varphi$，在 $V_\lambda$ 中有
+\[
+ \forall\vec v\in V_{u_i}\,
+ \bigl(\varphi^{V_{u_i}}(\vec v)\leftrightarrow
+       \varphi^{V_{u_{i+1}}}(\vec v)\bigr).
+\]
+如 \eqref{upper:rel} 转移整个量词块，得 $V_{u_{i+1}}\prec V_{u_{i+2}}$。
+
+最后，凡 $\omega<\xi<\zeta$ 是极限序数且 $V_\xi\prec V_\zeta$，均有 $V_\xi\models\ZF$。
+固定公理由传递性、极限高度及幂集的正确性得到。分离对任意公式码使用背景中的集合满足关系，
+所得子集仍在 $V_\xi$ 中。对替换，设 $a,\vec p$ 在 $V_\xi$ 中，且在该层
+$\varphi(x,y,\vec p)$ 对每个 $x\in a$ 有唯一的 $y$。
+以 $V_\xi$ 的满足关系作定义，在背景中用替换收取所有这些 $y$，得到 $b\subseteq V_\xi$，
+故 $b\in V_\zeta$。初等性对每个 $x$ 保留该见证及其唯一性，
+所以 $V_\zeta$ 满足
+\[
+ \exists b\,\forall y\,
+    \bigl(y\in b\leftrightarrow\exists x\in a\ \varphi(x,y,\vec p)\bigr).
+\]
+这个句子只带参数 $a,\vec p$，可反射回 $V_\xi$。
+这里由 $\varphi$ 的码构造替换实例的码，背景替换只对同一条带码参数的满足公式使用。
+故证明的是对全部公理码的断言，特别适用于 $V_{u_0}$ 以及每个 $i<m$ 的 $V_{u_i}$。
+\end{proof}
+
+\begin{lemma}\label{upper:cuts}
+设 $\gamma$ 为极限序数，$\operatorname{cf}(\gamma)>\omega$，$D=V_\gamma\models\ZF$。
+则对任意 $\alpha<\gamma$ 都有极限序数 $\delta$ 满足
+$\alpha<\delta<\gamma$ 及 $V_\delta\prec D$。
+\end{lemma}
+\begin{proof}
+给定 $\xi<\gamma$ 及一个存在公式 $\exists y\,\varphi(y,\vec x)$，
+$D$ 中的收集给出 $\beta<\gamma$，使得对取自 $V_\xi$ 的每个适长参数组，
+只要在 $D$ 中有见证，就在 $V_\beta$ 中有一个使 $\varphi$ 在 $D$ 中成立的见证。
+具体地，先在 $D$ 中分离有见证的元组，再用替换收取各元组的最小见证秩，
+取这些秩的后继的上确界。这个推理只用由 $\varphi$ 的码生成的分离、替换实例，
+所以对所有公式码都成立。
+
+在背景中按码枚举存在公式。从 $\alpha$ 以上的某个 $\xi_0<\gamma$ 起，
+令 $\xi_{m+1}$ 为严格大于 $\xi_m$、对前 $m+1$ 个公式和来自 $V_{\xi_m}$ 的参数同时适用的最小界。
+这是以 $D$ 的集合满足关系定义的唯一递归，不需要选择各组参数的见证。
+$\delta=\sup_m\xi_m<\gamma$，且来自 $V_\delta$ 的每个有限参数组均落在某个 $V_{\xi_m}$ 中。
+因此任一这样的存在式在 $D$ 中成立时有见证在 $V_\delta$ 中。
+按公式归纳，存在步用这一性质，得到 $V_\delta\prec D$。
+\end{proof}
+
+\subsection{从有界成员关系恢复较小的嵌入}
+
+固定 $k\in\omega$，假设 $E(k+2)$，取上述见证 $e$。以下记
+\begin{equation}\label{upper:params}
+ \gamma=u_{k+1},\qquad \eta=u_{k+2},\qquad
+ D=V_\gamma,\quad N=V_\eta,\quad J=e\upharpoonright D .
+\end{equation}
+引理~\ref{upper:layers} 给出 $D\in N$，$D\prec N$，$J:D\to N$ 初等，
+$D\models\ZF$，$\operatorname{cf}(\gamma)>\omega$。因而 $N\models\ZF$。
+对任意 $\delta<\gamma$ 有
+\begin{equation}\label{upper:amenable}
+ J\upharpoonright V_\delta\in N .
+\end{equation}
+事实上图包含在 $V_\delta\times V_{J(\delta)}$ 中，
+两个下标都小于极限序数 $\eta$。
+若 $u_0\le\alpha<\gamma$，取 $i\le k$ 使 $u_i\le\alpha<u_{i+1}$，
+就有 $J(\alpha)\ge u_{i+1}>\alpha$。
+
+嵌入的值可能越出 $D$。为能在 $D$ 内处理它们，保留所有低秩点对的成员关系。
+这样，即使 $F(x)\notin D$，仍可以读出哪些 $y\in D$ 属于 $F(x)$。
+
+\begin{defn}\label{upper:realization}
+称 $(F,M)$ 为一个实现，若 $M$ 是传递集合，$D\prec M$，$F:D\to M$ 初等，并满足以下两项。
+\begin{enumerate}
+ \item 令 $c(F)$ 为首个被 $F$ 移动的序数，无此序数时置 $c(F)=\gamma$。
+ 对所有 $c(F)\le\alpha<\gamma$ 都有 $F(\alpha)>\alpha$。
+ \item $(F,M)=(J,N)$，或 $F,M\in N$。
+\end{enumerate}
+定义成员迹、恒等迹及关系的截断为
+\[
+ T_F=\{(x,y)\in D^2:y\in F(x)\},\qquad I=T_{\id_D},
+ \qquad R|_\alpha=R\cap V_\alpha^2\quad(\alpha\le\gamma).
+\]
+记所有实现的迹组成的集合为 $\mathcal A$。
+\end{defn}
+
+$(J,N)$ 和 $(\id_D,D)$ 都是实现。第二项条件把所有候选对限制在一个集合中。
+每个 $M$ 均满足 $\ZF$，故其秩计算正确。特别地，对 $\alpha<\gamma$ 有
+\begin{equation}\label{upper:levelimage}
+ F(V_\alpha)=V_{F(\alpha)}^M\supseteq V_\alpha .
+\end{equation}
+这是因为 $F(\alpha)\ge\alpha$ 且 $V_\gamma\subseteq M$。
+从 $T_F$ 读出的 $\{\xi<\gamma:(\alpha,\xi)\in T_F\}$ 恰是 $\min(F(\alpha),\gamma)$，
+所以可写 $c(T_F)=c(F)$。若 $c(F)=\gamma$，则 \eqref{upper:levelimage} 对每个 $\alpha<\gamma$
+都是等号，逐秩归纳得 $F=\id_D$。因此 $c(T)=\gamma$ 当且仅当 $T=I$。
+给每个迹赋予序数
+\begin{equation}\label{upper:height}
+ r(T)=\min\{\Ord\cap M:(F,M)\text{ 是实现且 }T_F=T\}.
+\end{equation}
+每次对指定的 $T$ 取一个达到该最小值的实现即可。
+
+\begin{lemma}\label{upper:escape}
+若 $T_F\ne I$，则有任意大的极限序数 $\delta<\gamma$ 同时满足
+\begin{equation}\label{upper:cut}
+ F(\delta)\ge\gamma,\qquad V_\delta\prec D .
+\end{equation}
+\end{lemma}
+\begin{proof}
+若 $F$ 把 $\gamma$ 以下的每个序数都送到 $\gamma$ 以下，在背景中递归
+$\xi_0=c(F)$，$\xi_{i+1}=F(\xi_i)$。这列严格递增，且 $\rho=\sup_{i<\omega}\xi_i<\gamma$。
+列的图秩至多为 $\rho$ 加一固定有限数，故列属于 $D$。
+$F$ 固定 $\omega$ 及其每个元素，于是把整列送到右移一项的列。
+由上确界的保持性，$F(\rho)=\sup_i\xi_{i+1}=\rho$，与定义~\ref{upper:realization} 的第一项矛盾。
+故第一不等式在某个序数起一直成立。再用引理~\ref{upper:cuts}。
+\end{proof}
+
+\begin{lemma}\label{upper:reflect}
+给定实现 $(G,Q)$ 和满足 $V_\delta\prec D$ 的极限序数 $\delta<\gamma$，
+存在 $G_\delta,Q_\delta\in D$，使 $Q_\delta$ 传递，且
+\begin{equation}\label{upper:small}
+ \begin{gathered}
+ V_\delta\prec Q_\delta,\qquad G_\delta:V_\delta\longrightarrow Q_\delta\ \text{初等},\\
+ \{(x,y)\in V_\delta^2:y\in G_\delta(x)\}=T_G|_\delta .
+ \end{gathered}
+\end{equation}
+此外，$G_\delta$ 自首动序数起严格抬高其定义域中的所有更大序数。
+无首动时这个条件为空。
+\end{lemma}
+\begin{proof}
+令 $A=T_G|_\delta$。它是 $V_\delta^2$ 的子集，故属于 $D$。
+先在 $N$ 中验证以 $A,V_\delta,\delta$ 为参数的存在断言。
+
+若 $G,Q\in N$，取 $G\upharpoonright V_\delta$ 和 $Q$。
+$V_\delta\prec D\prec Q$ 给出包含初等性，而 $V_\delta\prec D$ 与 $G$ 的初等性给出限制映射的初等性。
+若 $(G,Q)=(J,N)$，则取 $J\upharpoonright V_\delta$ 和 $J(V_\delta)$，
+二者均在 $N$ 中，见 \eqref{upper:amenable}。
+由 \eqref{upper:rel} 得 $J(V_\delta)\prec N$，且限制映射到 $J(V_\delta)$ 初等。
+又 $V_\delta\prec N$ 且 $V_\delta\subseteq J(V_\delta)$，
+故 $V_\delta\prec J(V_\delta)$。两种取法都保留要求的迹和首动以后的不等式。
+
+这里 $V_\delta\prec N$ 只在背景中使用。放入 $N$ 判定的初等性，两端结构均是 $N$ 的元素，
+所以按集合满足的绝对性，$N$ 确认以上见证。
+由 $D\prec N$ 把存在断言反射回 $D$，再用同一绝对性，得所求的 $G_\delta,Q_\delta$。
+\end{proof}
+
+引理中没有选择一族 Skolem 函数。它给出的 $G_\delta$ 的值可以与 $G$ 不同，
+但将有两项精确的读数。以 $\delta$ 作为 $G_\delta$ 不动时的首动下标，有
+\begin{equation}\label{upper:read}
+ \begin{aligned}
+ c(G_\delta)&=\min(c(G),\delta),\\
+ G_\delta(B)\cap V_\alpha^2&=G(B)\cap V_\alpha^2
+                 &&(B\in V_\delta,\ \alpha<\delta).
+ \end{aligned}
+\end{equation}
+第一式检验 $(\xi,\xi)$ 是否在迹中。
+第二式检验 $(B,(x,y))$，其中 $(x,y)\in V_\alpha^2$ 作为有序对属于 $V_\delta$，
+因为 $\delta$ 为极限序数。
+
+\subsection{迹的乘法与目标高度的下降}
+
+对任意 $R\subseteq D^2$，用所有真初段的读数定义 $\Phi_F(R)\subseteq D^2$，
+\begin{equation}\label{upper:product}
+ \Phi_F(R)|_\alpha=F(R|_\alpha)\cap V_\alpha^2\quad(\alpha<\gamma),
+ \qquad T_F*T_G=\Phi_F(T_G).
+\end{equation}
+这里 $R|_\alpha\in D$。若 $\alpha<\beta<\gamma$，
+把 $R|_\alpha=(R|_\beta)\cap V_\alpha^2$ 施以 $F$，
+再用 \eqref{upper:levelimage}，即得两项读数相容。
+由于这些初段覆盖 $D^2$，它们的并就是唯一满足定义的关系。
+右端查询的是 $(R|_\alpha,(x,y))\in T_F$，所以 $\Phi_F$ 只依赖于迹。
+特别地 $I*T=T$。
+
+\begin{lemma}\label{upper:descent}
+$\mathcal A$ 对 $*$ 封闭，且
+\begin{equation}\label{upper:drop}
+ r(T*U)<r(T)\qquad (T\ne I,\ U\in\mathcal A).
+\end{equation}
+此外 $T*I=I$。若 $c(T_G)<\gamma$，则
+\begin{equation}\label{upper:critical}
+ c(T_F*T_G)=\min\{F(c(T_G)),\gamma\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+恒等左因子的结论已经成立。设 $T_F\ne I$，取满足 \eqref{upper:cut} 的 $\delta$，
+对右因子用引理~\ref{upper:reflect}，置
+\[
+ P=F(Q_\delta),\qquad K=F(G_\delta),\qquad H=K\upharpoonright D .
+\]
+由 $F(\delta)\ge\gamma$ 及 $M$ 传递，有 $\gamma\in M$，
+又 $V_\gamma\subseteq M$，故 $D=V_\gamma^M\in M$。于是 $P,K,H\in M$。
+不论 $M=N$ 或 $M\in N$，都有 $P,H\in N$。
+
+由 \eqref{upper:small} 经 $F$ 转移，$P$ 传递，$F(V_\delta)\prec P$，
+$K:F(V_\delta)\to P$ 初等。又 $F(V_\delta)\prec M$，由 \eqref{upper:rel} 得到。
+$D\subseteq F(V_\delta)$，且 $D\prec M$，所以 $D\prec F(V_\delta)$。
+这给出 $D\prec P$，$H:D\to P$ 初等。对 $G_\delta$ 的首动条件转移后限制到 $D$ 即得
+$H$ 的首动条件。故 $(H,P)$ 是实现。
+
+转移 \eqref{upper:small} 的迹等式，得 $T_H=F(T_G|_\delta)\cap D^2$。
+为和 \eqref{upper:product} 比较，若 $\alpha\le\delta$，从 $\delta$ 截至 $\alpha$ 即可。
+若 $\delta<\alpha<\gamma$，则
+\[
+ F(T_G|_\delta)=F(T_G|_\alpha)\cap F(V_\delta)^2,
+ \qquad D\subseteq F(V_\delta),
+\]
+所以两边截到 $V_\alpha^2$ 仍相同。因此 $T_H=T_F*T_G$。
+取 $(F,M)$ 达到 \eqref{upper:height} 的最小值。由 $P\in M$，在 $M$ 中分离出 $\Ord\cap P$，
+得到一个属于 $M$ 的序数。于是
+\[
+ r(T_F*T_G)\le\Ord\cap P<\Ord\cap M=r(T_F).
+\]
+若 $c(G)<\delta$，由 \eqref{upper:read} 转移首动点得 $c(K)=F(c(G))$，
+再限制到 $D$ 得 \eqref{upper:critical}。若 $c(G)\ge\delta$，则 $K$ 固定
+$F(\delta)$ 以下的所有序数，故 $T_H=I$。在 $c(G)<\gamma$ 时这与
+$F(c(G))\ge F(\delta)\ge\gamma$ 一致，在 $c(G)=\gamma$ 时即为 $T_F*I=I$。
+\end{proof}
+
+\begin{lemma}\label{upper:ld}
+$\mathcal A$ 上的乘法满足左自分配律。
+\end{lemma}
+\begin{proof}
+对 $T_H=T_F*T_G$，证明每个 $R\subseteq D^2$ 都满足
+\begin{equation}\label{upper:phi}
+ \Phi_F(\Phi_G(R))=\Phi_H(\Phi_F(R)).
+\end{equation}
+$T_F=I$ 时直接成立。否则固定 $\alpha<\gamma$，在上一引理的构造中把 $\delta$ 取得足够大，
+使 $\alpha<\delta$ 且 $B=R|_\alpha\in V_\delta$。
+可以逐次重选 $H$，因为 $\Phi_H$ 只依赖于已确定的乘积迹。
+由 \eqref{upper:read} 和 $K(F(B))=F(G_\delta(B))$ 得
+\[
+ \begin{aligned}
+ \Phi_F(\Phi_G(R))|_\alpha
+ &= F\bigl(G_\delta(B)\cap V_\alpha^2\bigr)\cap V_\alpha^2\\
+ &= K(F(B))\cap V_\alpha^2\\
+ &= K\bigl(F(B)\cap V_\alpha^2\bigr)\cap V_\alpha^2\\
+ &= \Phi_H(\Phi_F(R))|_\alpha .
+ \end{aligned}
+\]
+第二行使用 $F(V_\alpha)\supseteq V_\alpha$。
+第三行中即使 $F(B)\notin D$，它仍在 $K$ 的定义域 $F(V_\delta)$ 中。
+这个定义域是传递 $\ZF$ 模型，含 $V_\alpha$，且 $K(V_\alpha)=H(V_\alpha)\supseteq V_\alpha$，
+所以在施 $K$ 之前先截断不改变最后的读数。截断后的集合在 $D$ 中，
+其像由 $H$ 给出。对所有 $\alpha$ 合并得 \eqref{upper:phi}，
+取 $R$ 为任意第三个迹即得左自分配律。
+\end{proof}
+
+\begin{prop}\label{upper:zf}
+纯 $\ZF$ 证明
+\begin{equation}\label{upper:uniform}
+ \forall k\in\omega\ \bigl(E(k+2)\longrightarrow
+                  \exists n\in\omega\ (n\ge1\land p_n\ge2^k)\bigr).
+\end{equation}
+\end{prop}
+\begin{proof}
+按 \eqref{upper:params} 及以上构造，令 $g=T_J$，$x_1=g$，$x_{i+1}=x_i*g$。
+因为 $c(g)=u_0<\gamma$，$g\ne I$。若左结合幂永不到达 $I$，
+\eqref{upper:drop} 将给出一个严格递减的序数序列。
+这不可能，取所有项组成的集合的最小元即可。
+故有最小的 $t\ge2$ 满足 $x_t=I$，此前的严格下降也保证 $x_1,\ldots,x_t$ 两两不同。
+
+要用有限分类，先须证明这段幂对乘法封闭。末行是恒等行。对 $i=t-1,\ldots,1$，
+从 $x_i*x_1=x_{i+1}$ 起，若 $x_i*x_j=x_c$ 且 $i<c\le t$，
+则由引理~\ref{upper:ld} 仍有 \eqref{upper:row}。
+在 $c<t$ 时下一项的下标由已知行给出且严格大于 $c$，在 $c=t$ 时回到 $x_{i+1}$。
+这就按行降序、按列升序验证了封闭性。
+由引理~\ref{upper:classification}，所得系统带生成元 $g$ 同构于 $(A_n,1)$，且 $I$ 对应 $0$。
+另一方面，按 \eqref{upper:critical} 以 $J$ 作为每一步的左因子代表，得
+\[
+ c(R_i(g))=u_i<\gamma\qquad(0\le i\le k).
+\]
+因此 $R_k(1)$ 在 $A_n$ 中非零，引理~\ref{upper:period} 给出 $n\ge1$ 和 $p_n\ge2^k$。
+\end{proof}
+
+\subsection{从有界分离到逐码反射}
+
+现在区分 $\Wzero$ 中的有限推导和 $\PA$ 中关于推导码的归纳。
+用 $j$ 表示 $\Wzero$ 的一元函数符号。初等性只对纯成员语言的公式给出，
+允许对这些公理实例化时把任意项代入参数位置。
+
+\begin{lemma}\label{upper:translate}
+存在原始递归的证明转换，把 $\TE$ 对任意纯集合论句的证明变成 $\Wzero$ 对同一句的证明。
+$\PA$ 可验证这个转换。特别地，对任意算术闭句码 $a$，在 $\PA$ 中有
+\begin{equation}\label{upper:prov}
+ \prov_{\TE}(\widehat a)\longrightarrow\prov_{\Wzero}(\widehat a).
+\end{equation}
+\end{lemma}
+\begin{proof}
+先给出 $\Wzero$ 中几个与阶数无关的推导。
+对集合 $X$，由初等性，$x\in X$ 蕴涵 $j(x)\in j(X)$。
+在 $X\times j(X)$ 上用 $\Delta_0(j)$ 分离，得到图
+\[
+ g_X=\{\pair{x,y}\in X\times j(X):j(x)=y\}.
+\]
+展开有序对时，两个分量分别用 $X$ 和 $j(X)$ 限定，故分离公式确实有界。
+以下对这样一个图作归纳时，可用它作纯语言中的集合参数。
+
+取 $j(x)\ne x$，令 $\theta$ 为 $x$ 的秩。
+若直到 $\theta$ 的序数全固定，则 $j(V_{\theta+1})=V_{\theta+1}$。
+以 $g_{V_{\theta+1}}$ 为参数按秩归纳，每一秩的像均有相同的低秩成员，故 $x$ 固定，矛盾。
+因此在 $\theta+1$ 上作有界分离即可取首动序数 $\kappa$。由严格递增性有 $j(\kappa)>\kappa$。
+$j$ 固定 $\omega$，用 $g_\omega$ 作通常归纳可知它固定每个自然数。
+又 $j$ 保持后继，故 $\kappa$ 为大于 $\omega$ 的极限序数。
+同理用 $g_{V_\kappa}$ 作秩归纳，得 $j$ 逐点固定 $V_\kappa$。
+
+对任意极限序数 $\lambda>\omega$，$j(V_\lambda)=V_{j(\lambda)}$。
+为证明 $g_{V_\lambda}$ 是两层间的初等映射，只须对定义集合满足关系的那条固定纯公式使用初等性。
+对公式码 $b$ 和适长的参数元组 $s$，得到
+\[
+ \satset(V_\lambda,b,s)
+ \ \longleftrightarrow\
+ \satset(V_{j(\lambda)},j(b),j(s)).
+\]
+$j(b)=b$。设 $s$ 长为 $l$，则 $j(s)$ 的定义域仍为 $l$，且每个 $i<l$ 都有
+$j(s)(i)=j(s(i))=g_{V_\lambda}(s(i))$。
+所以 $j(s)$ 正是由该集合图逐项作用的结果。这一论证同时涵盖所有公式码和元组长度。
+特别地，取 $\lambda=\kappa$，便有 $V_\kappa\prec V_{j(\kappa)}$。
+引理~\ref{upper:layers} 末段关于两个极限层的证明也给出 $V_\kappa\models\ZF$。
+
+给定外层输入 $m$，以有限串项
+\[
+ \kappa_0=\kappa,\qquad \kappa_{i+1}=j(\kappa_i)\quad(0\le i\le m+1)
+\]
+展开证明。从 $\kappa<j(\kappa)$ 出发，逐次用 $j$ 保持序数严格序及极限性，
+得到 $m+3$ 个严格递增的极限序数。
+取 $\lambda=\kappa_{m+1}$，$\mu=\kappa_{m+2}$。
+则 $\omega<\lambda<\mu$，而 $g_{V_\lambda}:V_\lambda\to V_\mu$ 初等，
+首动序数为 $\kappa$，所需的 $\kappa_0,\ldots,\kappa_m$ 全在 $\lambda$ 以下。
+用配对和并依次把 $\pair{i,\kappa_i}$ 添入空图，可写出定义域为 $\num{m}+1$ 的序列。
+每一步用已证的集合及新项作参数，证明在旧下标上取值不变，在新下标上取指定值。
+由此得到 $E(\num m)$ 的证明。
+
+这里的展开对 $m$ 是原始递归的。具体说，生成第 $i+1$ 个项时，在第 $i$ 个项外添一个函数符号，
+对固定的纯公式初等性公理作项代入，附上推得下一对不等式及极限性的证明行。
+编码有限序列时，空图、插入一对及定义域加一的推导也都由固定模板作变量改名和代入得到。
+最后对图的取值，用所列的 $m+1$ 个位置和数码的有限分类验证递推条件。
+所有临时参数均可用新变量引入并以存在消去的推导展开。
+$\PA$ 对步骤数归纳，核验这些行及其引用的前行，得到对所有 $m$ 的证明码断言。
+这个归纳在外层进行，未在 $\Wzero$ 中对含 $j$ 的无界公式作归纳或替换。
+
+给一份 $\TE$ 证明，保留纯 $\ZF$ 的公理行和逻辑推理。
+每遇到一行 $E(\num m)$，就接入刚构造的证明。在原行号表中记录每段末行的位置，
+按此表修改以后的推理引用。$\PA$ 对原证明长度归纳验证结果，得到所述转换及 \eqref{upper:prov}。
+\end{proof}
+
+\begin{proof}[命题~\ref{prop:upper} 的证明]
+给定任意 $\Sigma^0_1$ 公式码及数参数表，代入数码后取闭句码 $a$。
+若 $\TE$ 证明其译句，由 \eqref{upper:prov} 得到 $\Wzero$ 对同一译句的证明。
+对后者使用反射，结论就是原公式在该参数表下的部分真值。这证明第一项。
+
+为证第二项，沿用第~\ref{sec:statement}~节给出的算术 $\Sigma^0_1$ 公式 $\sigma(k)$。
+为说明 \eqref{upper:uniform} 所给的见证可用于这个固定公式，令 $d=2^n$，
+把表的 $d^2$ 个正代表逐项写入以 $d+1$ 为底的表码。
+对所有 $1\le i\le d$ 比较第 $i$ 项与循环平移后的项，就能以有界量词检验任一候选周期。
+引理~\ref{table} 保证首行首次回零的下标通过这一检验，每个更小的正下标都不能通过。
+指数、取位和表项检验的有限计算均可逐项附上。
+这些事实在 $\PA$ 及 $\ZF$ 的自然数上都由有限归纳验证。
+
+取 \eqref{upper:uniform} 的一份固定 $\ZF$ 证明，结论中的周期条件按上述判据展开。
+对输入 $k$，将其全称量词实例化到数码 $\num k$，
+接上 $E(\num{k+2})$ 的方案公理行、数码加二的计算及分离规则。
+这给出原始递归的证明生成器 $d$。若 $a(k)$ 是 $\sigma(\num k)$ 的闭句码，则
+\[
+ \PA\vdash\forall k\ \Prf_{\TE}\bigl(d(k),\widehat{a(k)}\bigr).
+\]
+这里验证的只是固定证明的代入、数码换算和逐行拼接。
+现在施 $\RFN^{\rm arith}_{\Sigma^0_1}(\TE)$，再用 $\PA$ 对固定公式 $\sigma$ 的部分真值方程，
+得 $\forall k\,\sigma(k)$，即 $\LT$。
+此处没有把逐项公理合为 $\TE$ 内的一条全称公理。
+\end{proof}

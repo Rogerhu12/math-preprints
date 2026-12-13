@@ -1,0 +1,325 @@
+\section{限制图与纯语言的逐阶公理}\label{sec:lower}
+
+以下在 $\PA+\LT$ 中工作。记 $\Sat_N(q,s)$ 为商 $N=W/{\sim}$ 上纯成员语言的算术满足谓词。写 $N\models\varphi(\vec a)$ 时，指用这个谓词读公式码和赋值码。模型内的序对、函数、秩层均依此解读。外层已有算术可定义的映射
+\[
+ j:N\longrightarrow N,\qquad j([x])=[h(x)].
+\]
+先要在 $N$ 内取得代表 $j$ 的各个限制的集合。这一步将给出两种证明所需的共同见证。纯语言的理论 $\TE$ 可以直接用 $\Sat_N$ 验证。对于 $\Wzero$，还要处理证明中含 $j$ 的中间公式。
+
+\subsection{从标签的二元读数到集合函数}
+
+\begin{prop}\label{prop:amenable}
+对每个 $A\in N$ 都有 $G_A\in N$，使 $N$ 认为 $G_A$ 是定义域为 $A$ 的函数，且对每个 $u\in^N A$ 都有 $G_A(u)=j(u)$。
+\end{prop}
+\begin{proof}
+取 $A=[a]$，选 $i$ 使 $a\in W\cap B_i$。这里 $B_i$ 由 $\Cell(x)<c_i$ 给出，$c_i=h^i\cc$。由于 $B_i$ 对 $E$ 传递，$a^\circ$ 中每个点 $x$ 都在 $B_i$，又由 $W$ 的成员判据有 $W(x)$。在定理 \ref{thm:graph} 中取 $d=c_i$，取得一个标签 $Z$ 使
+\begin{equation}\label{lower:read}
+ \HH\models R(Z,x,y)
+ \quad\Longleftrightarrow\quad
+ \Cell(x)<c_i\ \land\ h(x)=y .
+\end{equation}
+特别地，对每个 $x\in a^\circ$，右端指定的 $y=h(x)$ 在 $W\cap B_{i+1}$，因为 $h$ 保持格序和纯公式 $W$。
+
+回忆纯 $E$ 公式 $\operatorname{Pair}(x,y,p)$ 的含义。存在 $u,v$ 满足
+\[
+ u^\circ=\{x\},\qquad v^\circ=\{x,y\},\qquad p^\circ=\{u,v\}.
+\]
+由命题 \ref{sep} 的精确行码，$D$ 中有这样的 $p$。若 $x,y\in B_{i+1}$，由 $B_{i+1}\prec D$ 可取 $p\in B_{i+1}$。若还满足 $W(x),W(y)$，则两次应用成员判据得 $W(p)$，并有 $[p]=\pair{[x],[y]}^N$。
+
+在正格 $c_{i+1}$ 上对输入 $p$ 作一元理解，所用公式为
+\begin{equation}\label{lower:pairs}
+ \begin{aligned}
+ \exists x\in B_i\ \exists y\in B_{i+1}\ \bigl(
+   &E(x,a)\land W(x)\land W(y)\\
+   &{}\land R(Z,x,y)\land\operatorname{Pair}(x,y,p)\bigr).
+ \end{aligned}
+\end{equation}
+具体地，把 $B_i,B_{i+1}$ 的界写成格比较，将 $W$ 和 $\operatorname{Pair}$ 的量词限制到 $B_{i+1}$，再将 $E$ 和等号用辅助公式展开。对这些参数，限制后的真值由 $B_{i+1}\prec D$ 保证。读数 $R$ 直接用辅助语言，理解允许带参数 $Z$，无须 $Z\in D$。这样既不量化全域 $D$，也不在理解公式中出现外部映射 $h$。
+
+所得标签 $g$ 属于 $B_{i+2}$。它在正格，故底副本之间的次序不为它添加成员，$g^\circ$ 恰是 $B_{i+1}$ 中满足 \eqref{lower:pairs} 的全部点。这些点都满足 $W$，于是 $W(g)$。每个 $p\in g^\circ$ 的类都形如 $\pair{[x],j([x])}^N$，其中 $[x]\in^N A$。反之，对每个 $u\in^N A$，按商成员的定义可取 $x\in a^\circ$ 使 $[x]=u$。用 \eqref{lower:read} 得 $y=h(x)$，在 $B_{i+1}$ 内为 $x,y$ 配对，便得一个 $p\in g^\circ$ 使 $[p]=\pair{u,j(u)}^N$。若换用另一代表 $x'\sim x$，纯初等性给 $h(x')\sim h(x)$。因此 $G_A=[g]$ 恰为所需函数图。
+\end{proof}
+
+在 \eqref{lower:pairs} 中收取的是该层内所有合格的序对码。即使在算术中给商类取了最小编号，那个编号也未必代表本层内的点。另一个要点是 $R$ 可用于理解。若仅知 $h$ 的图在外层有算术定义，就不能据此在 $N$ 中对它作分离。
+
+\subsection{一个集合嵌入所满足的内部公式码}
+
+对外层自然数 $m$，记 $\iota(m)$ 为 $N$ 中从空集开始取 $m$ 次后继得到的有限序数。它的代表由外层有限表给出。按 $m$ 归纳，数码 $\num m$ 在 $N$ 中表示 $\iota(m)$，并且
+\begin{equation}\label{lower:num}
+ t\in^N\iota(m)
+ \quad\Longleftrightarrow\quad
+ \exists r<m\ \bigl(t=\iota(r)\bigr).
+\end{equation}
+零步用空集，后继步恰添上一项 $\iota(m)$。有限序数不属于自身，故 $\iota$ 单射。下文还要用到更广的固定性
+\begin{equation}\label{lower:fixomega}
+ \forall t\in^N\omega^N\qquad j(t)=t .
+\end{equation}
+事实上，全部底副本都在 $B_0$ 中且被 $h$ 固定，由命题 \ref{omega:ident}，它们的类给出 $\omega^N$ 的全部成员。也可用 $Y=V_\kappa^N$ 及 $\kappa>\omega^N$。这里不要求 $\iota$ 满射到 $\omega^N$。
+
+\begin{lemma}\label{lower:scheme}
+$\Sat_N$ 验证 $\TE$ 的所有公理码。具体地，在 $\PA+\LT$ 中有
+\[
+ \forall m\quad \Sat_N\bigl(\cp{E(\num m)},\varnothing\bigr).
+\]
+\end{lemma}
+\begin{proof}
+纯 $\ZF$ 公理已经验证。给定外层 $m$，在 $\PA$ 中对长度归纳，逐次取像代表直到 $\kappa_{m+2}$，其中 $\kappa_0=\kappa$，$\kappa_{i+1}=j(\kappa_i)$。初等性把 $\kappa<j(\kappa)$ 以及“大于 $\omega$ 的极限序数”逐步传下去，故各项在 $N$ 中严格递增且均为大于 $\omega^N$ 的极限序数。置
+\[
+ \lambda=\kappa_{m+1},\qquad \mu=\kappa_{m+2},\qquad
+ A=V_\lambda^N,\qquad B=V_\mu^N .
+\]
+纯初等性给 $j(A)=B$。取命题 \ref{prop:amenable} 的 $e=G_A$。若 $x\in^N A$，则 $e(x)=j(x)\in^N B$，故 $N$ 认为 $e$ 是从 $A$ 到 $B$ 的映射。它在序数上的首动点是 $\kappa$。
+
+要验证 $E(\num m)$，须证明 $N$ 对两个集合结构的\textbf{内部初等性}作肯定判断。用 $\satset(X,q,v)$ 表示集合结构 $(X,\in)$ 的满足公式。它是一个固定的纯公式。在 $\ZF$ 中可按给定公式树依次形成各节点的满足赋值集，原子查坐标，布尔运算取相应的集合运算，量词改变一个坐标，所有赋值均取自 $X$ 的适长有限幂。此有限递归给出该公式及其真值方程。
+
+任取 $N$ 判定为公式码的 $q$，以及它判定为取值于 $A$ 的适长赋值 $v$。由 \eqref{lower:fixomega}，$j(q)=q$，且 $j$ 固定 $v$ 的长度及该长度中的每个下标。对函数求值的纯公式应用初等性，得
+\[
+ j(v)(t)=j(v(t))=e(v(t))\qquad (t\in^N\dom v).
+\]
+故 $N$ 中 $j(v)=e\circ v$。只对 $\satset$ 这一个固定公式应用 $j$ 的初等性，得
+\[
+ N\models\satset(A,q,v)
+ \quad\Longleftrightarrow\quad
+ N\models\satset(B,q,e\circ v).
+\]
+$q,v$ 遍历了 $N$ 所要求的全部码和赋值，这就给出 $N$ 内所需的全称句。这一步没有在外层沿 $q$ 递归，故也涵盖未写成 $\iota(r)$ 的内部公式码。
+
+最后在 $N$ 中组成从 $\kappa_0$ 到 $\kappa_m$ 的一张有限表。外层按 $r\le m+1$ 归纳，使当前函数的定义域为 $\iota(r)$，在 $\iota(i)$ 处取值 $\kappa_i$ 对 $i<r$ 成立。起始取空函数，下一步用内部配对及并集添入 $\pair{\iota(r),\kappa_r}^N$。由 \eqref{lower:num}，这些下标恰好穷尽了定义域。每个值均严格小于 $\lambda$，包括末项 $\kappa_m$，而 $i<m$ 时 $e(\kappa_i)=\kappa_{i+1}$。这正是 $E(\num m)$ 的见证。$m=0$ 时表只有首动点，递推要求为空。
+\end{proof}
+
+\begin{cor}\label{lower:puresound}
+在 $\PA+\LT$ 中，对每个纯句码 $q$ 有
+\[
+ \prov_{\TE}(q)\ \Longrightarrow\ \Sat_N(q,\varnothing).
+\]
+\end{cor}
+\begin{proof}
+任取通过检验的证明码。取覆盖证明中全部变量编号的赋值长度，按行号归纳证每一行在所有此长度的 $N$ 赋值下为真。公理由引理 \ref{lower:scheme} 及无关变量引理处理。命题公理用真值方程，量词实例化和等号代换用避捕获代入引理，量词分配用不自由出现的变量不影响真值。分离规则保真，全称推广时在前行的全体赋值中任意改变被量化的坐标。末行为闭句，遂得结论。
+\end{proof}
+
+这个证明仅用限制图及纯语言真值。引理 \ref{lower:scheme} 对外层给出的任意阶数验证一条公理，未断言 $N\models\forall m\in\omega\,E(m)$。与此相对，集合嵌入的初等性确实需要在 $N$ 中对所有内部公式码成立。
+
+\section{含嵌入的证明与纯结论的可靠性}\label{lower:proofs}
+
+$\Wzero$ 的一个证明即使末式为纯句，中间也可出现任意复杂的含 $j$ 公式。前面给出的 $\Sat_N$ 只对纯公式满足全部递归式。为处理变长的证明，我们先把 $j$ 改写为一个二元关系，再把证明所用的公理列为前提，消去逻辑证明中的割。这样，纯公式仍可任意复杂，而在含新关系的部分只需处理有固定层数上界的量词块和布尔运算。
+
+\subsection{以关系表示嵌入}
+
+在关系语言 $\{\in,=,J\}$ 中，定义理论 $W_J$。它含纯 $\ZF$，规定 $J$ 处处有唯一的值，且有 $x$ 满足 $\neg J(x,x)$。对每个纯公式 $\varphi$ 加入
+\begin{equation}\label{lower:elementary}
+ \forall\vec x\,\forall\vec y\
+ \left(\bigwedge_{\ell<r}J(x_\ell,y_\ell)
+ \ \longrightarrow\
+       \bigl(\varphi(\vec x)\leftrightarrow\varphi(\vec y)\bigr)\right),
+\end{equation}
+其中 $r$ 是参数个数，空合取按真处理。最后加入限制图公理
+\begin{equation}\label{lower:restriction}
+ \forall a\ \exists b\ \forall x\,\forall y\
+ \bigl(\pair{x,y}\in b\ \longleftrightarrow\
+                       (x\in a\land J(x,y))\bigr).
+\end{equation}
+有序对成员在这里按 Kuratowski 定义展开为纯公式。式 \eqref{lower:restriction} 只约束有序对成员。若需要精确函数图，用纯分离保留 $b$ 中形如 $\pair{x,y}$ 的元素即可。该图的定义域为 $a$，由 $J$ 的全性和单值性可知。
+
+在 $\Wzero$ 中令 $J(x,y)$ 表示 $j(x)=y$，则由成员初等性，$x\in a$ 蕴涵 $j(x)\in j(a)$。在 $a\times j(a)$ 上作有界分离便得到 \eqref{lower:restriction}。检查一个 $p$ 是否为所需的对时，只需取 $x\in a$、$y\in j(a)$，检验 $p=\pair{x,y}$ 和 $y=j(x)$。前一项可逐个检查 $p$ 的成员是 $\{x\}$ 或 $\{x,y\}$ 以及这两者确实出现，量词均有界。以下要用反向的证明变换。
+
+\begin{lemma}\label{lower:translate}
+$\PA$ 证明，对每个纯句码 $q$，若 $\prov_{\Wzero}(q)$ 则 $\prov_{W_J}(q)$。
+\end{lemma}
+\begin{proof}
+用 $V_t(u)$ 表示 $u$ 是项 $t$ 的值，递归置
+\[
+ V_x(u)\equiv u=x,\qquad
+ V_{j(t)}(u)\equiv\exists v\,\bigl(V_t(v)\land J(v,u)\bigr).
+\]
+对原子中的项引入取值变量，再对值用原关系，布尔运算和量词照旧。纯子式保留原样。记此翻译为 $F^\natural$。所有新变量均先避开原有变量。按项树归纳，由 $J$ 的全性和单值性逐项得到 $\exists!u\,V_t(u)$ 的推导。若 $t$ 可自由代入 $x$，则有
+\begin{equation}\label{lower:subst}
+ \bigl(F[t/x]\bigr)^\natural\ \longleftrightarrow\
+ \exists u\bigl(V_t(u)\land F^\natural[u/x]\bigr)
+\end{equation}
+的推导。先对项证明同一代入律，变量步用等号，$j$ 步把内层的值传给 $J$。原子步用这些值，布尔步用存在唯一性把各处的值合并为同一个 $u$，量词步改名后用 $V_t(u)$ 与本次绑定变量无关。这给出按语法树生成推导的办法，特别涵盖同一变量出现多次或未出现的情形。
+
+式 \eqref{lower:subst} 处理量词实例化和等号代换。其余逻辑公理与规则直接翻译。纯公式初等性的翻译由 \eqref{lower:elementary} 逐项引入值后得到，非平凡性由全性、单值性和 $\exists x\,\neg J(x,x)$ 得到。剩下的是每条 $\Delta_0(j)$ 分离的翻译。
+
+固定分离公式 $\theta(x,\vec p)$，待分离的集合为 $a$。记 $q_*$ 为 $\theta$ 中 $j$ 的出现总数，含每个量词界项中的出现。先用纯集合论取一个传递集 $C_0$，使 $a$ 和各参数都属于 $C_0$。依次用 \eqref{lower:restriction} 取得 $J$ 在 $C_i$ 上的精确图 $G_i$，并取
+\[
+ C_{i+1}=\operatorname{TC}\bigl(C_i\cup\operatorname{ran}G_i\bigr)
+ \qquad(i<q_*).
+\]
+这里 $\operatorname{TC}(X)$ 为包含 $X$ 的最小传递集。最后再取 $G_{q_*}$。各次仅用已经取得的集合为参数，$C_i\subseteq C_{i+1}$，且 $G_{q_*}$ 在 $C_i$ 上与 $G_i$ 一致。
+
+令 $\theta_G$ 由 $\theta^\natural$ 把 $J(v,w)$ 换为 $\pair{v,w}\in G_{q_*}$ 得到。我们验证
+\begin{equation}\label{lower:bounded}
+ \forall x\in a\qquad
+ \bigl(\theta^\natural(x,\vec p)\ \longleftrightarrow\ \theta_G(x,\vec p)\bigr).
+\end{equation}
+沿语法树从根向下，设到达当前节点时各变量的值都在 $C_l$ 中。若项 $t$ 含 $b$ 次 $j$ 且 $l+b\le q_*$，则它用两种图算出的值相同且在 $C_{l+b}$ 中。变量步立即成立，从一项到它的 $j$ 像时用相应一级的图及单值性。对有界量词 $\exists v\in t$ 或 $\forall v\in t$，先求界项的共同值。因 $C_{l+b}$ 传递，$v$ 的所有候选值已经在这一层，可在子式上继续使用同一论证。界项不含 $v$。布尔运算的各分支各自从原来的 $l$ 出发。任一路径上所经过的各界项与末端项总共至多使用 $q_*$ 次 $j$。根部的 $x\in a$ 因传递性已在 $C_0$，故得到 \eqref{lower:bounded}。对纯公式 $\theta_G$ 用带参分离，再由双条件换回即可。
+
+这里 $C_i,G_i$ 是证明中逐次引入的变量。给出公式码后，按出现次数接上相应的存在推导，按项和子式的归纳拼接 \eqref{lower:bounded}，最后消去临时变量。$q_*=0$ 时也可直接用纯分离。此过程不在 $W_J$ 内断言任意长度的含 $J$ 递归都能实施。在 $\PA$ 中，改名、代入、接附推导和调整行号都是有限码操作。按处理过的节点数和行数归纳，得到每个源证明的译证，纯末式保持不变。
+\end{proof}
+
+\subsection{纯逻辑证明的消切}
+
+为说明任意证明码上的归纳强度，下面给出所需的一阶消切论证，采用 Gentzen 消切法 \cite{gentzen}。逻辑语言只有上述关系符号，项只有变量。把等号也视为关系，加入反身、对称、传递以及 $\in,J$ 的同余公理。等号关系本身的同余由对称和传递导出。任意公式的等号代换可从这几条公理按公式树导出，原子用同余，量词步先改名再对任意新变量应用子式的代换。
+
+用否定规范形，记 $\widetilde F$ 为 $F$ 的对偶，即否定文字、交换合取与析取、交换全称与存在。序列是有限公式集合，按析取读，逗号表示并入上下文。初始序列含某个文字及其对偶。用保留主式的规则，下面各行给出由右栏的前提推出左栏结论的方式。
+\[
+\begin{array}{c|l}
+ \text{结论}&\text{前提}\\ \hline
+ \Delta,F\quad (F=B\land C)&\Delta,F,B\qquad \Delta,F,C\\
+ \Delta,F\quad (F=B\lor C)&\Delta,F,B,C\\
+ \Delta,F\quad (F=\forall x\,B)&\Delta,F,B[u/x]\\
+ \Delta,F\quad (F=\exists x\,B)&\Delta,F,B[v/x]
+\end{array}
+\]
+全称规则的特征变量 $u$ 在结论中不自由出现，存在规则的 $v$ 为可代入的变量。还允许割
+\begin{equation}\label{lower:cut}
+ \frac{\Delta,F\qquad\Theta,\widetilde F}{\Delta,\Theta}.
+\end{equation}
+割秩指 $F$ 的联结词及量词总数。按证明高归纳，添加上下文的弱化和无捕获的自由变量代入均可在不增加证明高及割秩的条件下完成。全称步先把特征变量改为不与新增上下文或代入变量冲突的鲜名。交换和收缩由集合上下文处理。
+
+从一份 $W_J$ 证明取出实际使用的非逻辑公理，加上等号公理，记这份闭句表为 $\mathcal A$。对纯末句 $\sigma$，按证明行构造上述演算中的树，末序列为
+\begin{equation}\label{lower:end}
+ \{\widetilde A:A\in\mathcal A\},\quad \sigma .
+\end{equation}
+各式在此先转为否定规范形。说明这个变换的细节。序列 $B,\widetilde B$ 可按 $B$ 的树归纳从互补文字推出，量词步用同一鲜变量作全称的特征变量和存在的见证。命题公理可按其固定命题形式分解到这样的互补对。全称实例化用 $\exists x\,\widetilde B,B[v/x]$，取 $v$ 作见证即可。对分配公理
+$\forall x(A\to B)\to(A\to\forall x B)$，
+先以鲜变量 $u$ 展开结论中的全称式，再用同一 $u$ 展开前件否定中的存在式，合取的两支分别由 $A,\widetilde A$ 及 $B[u/x],\widetilde B[u/x]$ 闭合。这里 $x$ 在 $A$ 中不自由出现。公理表中的一项用其对偶及恒等序列。分离规则从 $A$ 和 $\widetilde A\lor B$ 推出 $B$，可将二者分别同命题恒真序列 $\widetilde A,\ A\land\widetilde B,\ B$ 作割。全称推广时公理表各项均为闭句，可将被推广的自由变量改为鲜名再施全称规则。把先前各行的树复制到使用处即可，存在相应树码由 $\PA$ 对行数归纳得到。
+
+\begin{lemma}\label{lower:cutlemma}
+$\PA$ 证明，每一份上述演算的有限证明都有同末序列的无割证明。
+\end{lemma}
+\begin{proof}
+先处理 \eqref{lower:cut}，设秩为 $r$，且两个前提的证明中都只有秩严格小于 $r$ 的割。要把二者合成为一个也仅含这些低秩割的证明。按两个证明的高度之和归纳。
+
+若 $\Delta,\Theta$ 已含 $F$ 或 $\widetilde F$，只须弱化相应一侧的证明。若一侧为初始序列而末序列未保留其互补文字，则被删去的是割方的文字，另一文字已在末序列，仍归入上一情形。若一侧的末步不以相应割方为主式，先将其特征变量改新，再把该侧各个较低前提分别与对面的原证明按归纳假设合成，最后接回该末步。这个末步也可以是一个秩小于 $r$ 的割。如果这个小割两前提的上下文不同，先等高弱化为共同上下文（含待消的割方）分别加上小割式及其对偶，再作合成。此处公式按约束变元改名识别，可按绑定深度统一编号。至此原子割已处理完。
+
+设两侧都以割方为主式。因为规则保留主式，先将一侧的每个较低前提与另一侧\textbf{未变的原证明}按归纳假设合成，两侧都这样做。每次高度和严格减小，所得证明不再需要保留该侧主式。写 $\Lambda=\Delta,\Theta$。若 $F=B\land C$，现在有
+\[
+ \Lambda,B,\qquad \Lambda,C,\qquad
+ \Lambda,\widetilde B,\widetilde C .
+\]
+依次对 $B,C$ 作割，秩都较低。若 $F=\forall x\,B$，现在有
+\[
+ \Lambda,B[u/x],\qquad \Lambda,\widetilde B[v/x].
+\]
+在合成前已使 $u$ 对两边上下文和另一侧证明均新。把第一份证明中的 $u$ 换成 $v$，再对 $B[v/x]$ 作一个低秩割。析取和存在的情形交换两侧。以上各次取较低前提归纳时，若集合上下文中有重合的公式，所需的重合项可以用弱化保留。
+
+于是，若给定树中所有割的秩至多为 $r$，先按树高归纳，把每个前提的证明改为只含秩小于 $r$ 的割。末步为秩 $r$ 的割时使用刚证的合成，其他情形接回原末步。对 $r=0$ 得无割证明，对其余 $r$ 再用关于秩界的归纳。每次归纳的断言为给定符合要求的证明码，存在具有规定末序列和割界的证明码。所需拼接均为有限树操作，未对对象理论的公理或任何无穷树作消切。
+\end{proof}
+
+\subsection{在固定深度内解释混合公式}
+
+把 $J$ 在 $N$ 上解释为外层图 $J(u,v)\iff j(u)=v$。称出现 $J$ 的公式为混合公式。对否定规范形定义下列深度。纯公式整片和带符号的 $J$ 原子深度均为零。其余公式把连续的同类量词合在一块，把相邻同类的合取或析取也各合在一块，遇到纯子式即停。每块比其各子式的最大深度多一。这个定义在交换对偶时不变，在取子式或以变量代入时不增加。
+
+在 \eqref{lower:end} 中，纯公理及末句深度为零。式 \eqref{lower:elementary} 含一个全称块、一列 $J$ 原子的合取和一个纯双条件。转成两种符号的否定规范形后，图原子的表再长也只贡献一块，纯双条件内部的深度不计。其余含 $J$ 的公理连同等号同余只有固定有限多条。故可取一个固定自然数 $d$ 同时覆盖末序列的深度，与 $\mathcal A$ 的长度、参数数目、纯公式复杂度都无关。由引理 \ref{lower:cutlemma} 取无割证明。从结论到前提逐步检查上述四条规则，所增加的都是主式的子式或其变量代入。因此同一个 $d$ 适用于整棵树。
+
+对每个固定的 $l\le d$ 写一个算术谓词 $C_l(F,s)$，仅用于深度至多 $l$ 的式码及其赋值。深度零处用 $\Sat_N$ 和带符号的外层图。由 $C_l$ 写出 $C_{l+1}$ 时，深度零处照旧，其他情形处理最外一块。以连续存在块为例，若 $F=\exists x_0\cdots\exists x_{r-1}\,B$，其中该块已取到最长，则用
+\[
+ \exists w\ \bigl(
+   w\text{ 是长 }r\text{ 的 }N\text{ 赋值表}
+   \ \land\ C_l(B,s[\vec x:=w])\bigr).
+\]
+全称块用对这些表的全称量化。变量可先统一改为不同的鲜名，或在原表上按束缚次序更新。合取块对拆出的子式表逐项要求 $C_l$，析取块要求至少一项满足 $C_l$。这些是固定 $d$ 次公式构造，$r$ 及表长则可任意变化。
+
+对层数归纳，$C_l$ 与 $C_{l+1}$ 在共同范围内一致。事实上深度零处定义相同，其余各处拆开的是同一块，对各子式用前一级的一致性。对块长归纳，量词表可以拆开首项和余表，反向可把一个值添到余表之前。合取和析取的子式表可按二元联结词的左右两棵子树拆开。若一侧已经是纯公式，就直接用 $\Sat_N$ 的方程。由此 $C_d$ 满足逐个量词及二元联结词的真值方程。对偶取相反值，避捕获代入与更新赋值相符，均可按语法树归纳，量词步改名后两边遍历同一域。这里归纳只用一个已经写出的算术谓词 $C_d$。
+
+\begin{prop}\label{prop:sound}
+在 $\PA+\LT$ 中，对任意纯句码 $q$，
+\[
+ \prov_{\Wzero}(q)\ \Longrightarrow\ \Sat_N(q,\varnothing).
+\]
+\end{prop}
+\begin{proof}
+取给定的证明，依引理 \ref{lower:translate}、\ref{lower:cutlemma} 得到 \eqref{lower:end} 的无割证明。公理表中的每项在 $C_d$ 下为真。纯 $\ZF$ 用 $\Sat_N$，等号用商上的相等，全性、单值、非平凡用 $j$ 的性质，限制图用命题 \ref{prop:amenable}。对 \eqref{lower:elementary}，若赋值使每个图原子为真，则第二组是第一组的逐项像，纯矩阵的双条件由 $j$ 对全部外层纯公式码的初等性得到。这个检验适用于任意长的参数表。
+
+按无割树高归纳，在任意适长赋值下每一序列至少有一项满足 $C_d$。初始序列有互补文字。若布尔规则的结论全假，则有一个前提全假。存在规则中，若存在式假，见证变量的值也不能使实例真。全称规则中，若全称式假，改变特征变量的值使实例假，其余结论项的真值不变。这些都与前提的归纳假设矛盾。末序列中各公理的对偶均假，故纯末式真。用纯公式的真值方程消去否定规范化即得所求。
+\end{proof}
+
+\lead{可靠性证明的适用范围}
+命题 \ref{prop:sound} 中用到 $\LT$ 的地方是取得模型资料。对任一有算术域和纯满足谓词的结构，只要它验证全部纯 $\ZF$ 公理码，并有算术给出的非平凡纯初等自嵌入及每个集合上的精确限制图，同一推导就成立。还可加入已验证的纯公理，或加入固定有限多个含嵌入的句子。后一情形先把这些句子译成关系语言，将 $d$ 增至覆盖它们及其对偶，再用上述部分满足检验这几条固定句。这个论证不为深度无界的混合公式定义真值。
+
+\section{从内部见证到统一算术反射}\label{lower:reflection}
+
+\subsection{一次有限实现读出全部见证}
+
+\begin{lemma}\label{lower:witness}
+在 $\PA+\LT$ 中，给定任意算术 $\Sigma^0_1$ 公式码 $b$ 和相应长度的数参数表 $\vec a$，有
+\[
+ \Sat_N\bigl(\cp{\widehat{b(\num{\vec a})}},\varnothing\bigr)
+ \ \Longrightarrow\ \Tr_{\Sigma^0_1}(b,\vec a).
+\]
+\end{lemma}
+\begin{proof}
+写 $b(\vec x)=\exists\vec y\,\delta(\vec x,\vec y)$，其中 $\delta$ 有界。由数码解释和 $\Sat_N$ 的量词方程，对存在块长度作外层归纳，获得一张取值于 $\omega^N$ 的见证表 $\vec v$，使有界矩阵的集合论译式在 $\iota(\vec a),\vec v$ 上为真。每次从尚余的存在块中取第一个见证，连同原表接成一张更长的赋值表。所用的存在关系都由同一个 $\Sat_N$ 表示。
+
+由命题 \ref{omega:ident}，可为 $\vec v$ 的各分量取数域 $M$ 中的代表及数名，形成表 $\vec w$，满足 $v_i=[\beta(w_i)]$。这里用 $\PA$ 的最小数原理及对表长的归纳。对每个外层参数 $a_l$，从零名出发，依次取后继名直到第 $a_l$ 步，末名记作 $u_l$。于是
+\[
+ [\beta(u_l)]=\iota(a_l).
+\]
+这个等式由命题 \ref{omega:ident} 中后继的一致性按 $a_l$ 归纳得到。数名在这里也指它所表示的 $M$ 元素。对参数表长度再作一次归纳，可把这些有限链及全部零、后继原子收在同一码内。
+
+现在由命题 \ref{omega:ident} 和命题 \ref{num:truth}，原子 $B_\delta(\vec u,\vec w)$ 选中正号。若 $\delta$ 省略了某些变量，就按它的自由变量表取相应子列。矩阵的项值、布尔运算和有界量词的对应都是关于公式码的归纳结论。这里用到的 $B_\delta$ 始终是原算术语言中有界公式的读数。
+
+把这个正号、所有见证数名和前述零、后继原子放进一次共同实现。这样的实现确实存在。对这份有限表的长度归纳，逐项取它被选中的阶段，再取阶段最大值，最后用该阶段的开放性。记 $\nu$ 为这一次实现对数名的赋值。沿各后继链归纳得 $\nu(u_l)=a_l$，而 $B_\delta$ 按实际赋值求值，中间数不在表的阶数处截断。因此外层有界真值满足
+\[
+ \Tr_{\mathrm{bd}}\bigl(\delta,\vec a,\nu(\vec w)\bigr).
+\]
+这里 $\Tr_{\mathrm{bd}}$ 表示对有界矩阵按有限区间求值的谓词。故 $\nu(\vec w)$ 就是 $\Tr_{\Sigma^0_1}(b,\vec a)$ 所需的见证表。若存在块为空，取空表即可。证明中只有参数名的值预先受外层数码约束，见证名在不同实现中可以取不同的数值。
+\end{proof}
+
+\begin{prop}[反射下界]\label{prop:lower}
+在 $\PA$ 中有
+\[
+ \LT\ \longrightarrow\
+ \bigl(\RFN^{\rm arith}_{\Sigma^0_1}(\TE)\land
+       \RFN^{\rm arith}_{\Sigma^0_1}(\Wzero)\bigr).
+\]
+\end{prop}
+\begin{proof}
+在 $\PA+\LT$ 中取满足 \eqref{reflection} 前件的任意三元组 $(b,\vec a,p)$，其中 $p$ 是对 $\widehat{b(\num{\vec a})}$ 的证明。证明属于 $\TE$ 时用推论 \ref{lower:puresound}，属于 $\Wzero$ 时用命题 \ref{prop:sound}。两种情形都得到引理 \ref{lower:witness} 的前件，从而得到同一部分真值断言。对三元组全称推广，再消去假设 $\LT$ 即得所述蕴涵。
+\end{proof}
+
+与命题 \ref{prop:upper} 合并可得
+\begin{equation}\label{lower:equivalence}
+ \PA\ \vdash\quad
+ \LT\ \longleftrightarrow\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\TE)\ \longleftrightarrow\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\Wzero).
+\end{equation}
+其中 $\TE$ 的双向证明可单独读取。下界只需命题 \ref{prop:amenable}、引理 \ref{lower:scheme}、推论 \ref{lower:puresound} 及引理 \ref{lower:witness}，不经混合语言的消切。
+
+\subsection{更换反射句类与添加真全称句}
+
+以下比较本身在 $\PA$ 中进行。令 $\Gamma$ 表示外层真 $\Pi^0_1$ 算术闭句的集合论译句。写 $T+\Gamma$ 的证明时，凡使用这样的附加前提，均在证明中附原算术句码，检查其语法、译句及 $\Tr_{\Pi^0_1}$。这是一个算术证明谓词。它只检验该证明实际用到的有限批前提，无须假设 $\Gamma$ 可递归枚举。
+
+\begin{prop}\label{lower:variants}
+对于 $T=\TE$ 和 $T=\Wzero$，分别有
+\[
+ \PA\ \vdash\quad
+ \RFN^{\rm arith}_{\Pi^0_2}(T)\ \longleftrightarrow\
+ \RFN^{\rm arith}_{\Sigma^0_1}(T)\ \longleftrightarrow\
+ \Con(T+\Gamma).
+\]
+\end{prop}
+\begin{proof}
+先设 $\RFN^{\rm arith}_{\Sigma^0_1}(T)$。给定
+$\forall\vec u\,\exists\vec v\,\delta(\num{\vec a},\vec u,\vec v)$
+的译句证明，对任一外层数表 $\vec b$，逐项以其数码实例化全称块。具体地，译式中的数变量限于 $\omega$，对每个数码可从零和后继规则生成其唯一存在且属于 $\omega$ 的证明。把这些推导接在原证明后，按块长依次消去全称量词，得到 $\exists\vec v\,\delta(\num{\vec a},\num{\vec b},\vec v)$ 的译句证明。用存在反射取得见证。由于 $\vec b$ 任意，所得为全称存在部分真值。反向在存在句前加一个不自由出现的全称变量，用全称推广和量词限制得到对应译证，再用 $\Pi^0_2$ 反射并取该变量为零。
+
+再设 $\RFN^{\rm arith}_{\Sigma^0_1}(T)$，若 $T+\Gamma$ 有矛盾证明，依出现次序列出用到的附加前提。设相应原句为
+\[
+ \gamma_i=\forall\vec z_i\,\theta_i(\vec z_i)
+ \qquad(i<r).
+\]
+将各块变量改为互不重合。对闭句前提应用演绎定理，得到 $T$ 对这些译句的否定析取的证明。若 $r=0$，直接由矛盾推出假存在句 $\exists u\,(u\ne u)$ 的译句。若 $r>0$，在 $T$ 中从该析取推出下式的译句
+\begin{equation}\label{lower:merge}
+ \exists\vec z_0\cdots\exists\vec z_{r-1}\
+       \bigvee_{i<r}\neg\theta_i(\vec z_i).
+\end{equation}
+在第 $i$ 个析取支中取该支的反例元组，其他块全部填零。零属于 $\omega$，故这一步对相对化的量词也有效。每个 $\gamma_i$ 均通过了外层真值检查，所以对任意合并赋值，矩阵中的每一项都为假。由有界部分真值的布尔方程，\eqref{lower:merge} 为假，与存在反射矛盾。
+
+反之，若存在反射失败，便有一个 $T$ 可证其译句的假存在句，所有数参数均已换成数码。把它的否定写成全称块加有界矩阵，按部分真值的否定和代入律得到一条真 $\Pi^0_1$ 句。将此译句作为一个 $\Gamma$ 前提，即可与原证明合成矛盾。
+
+这些变换对给定证明码直接进行。演绎时按行数归纳，若遇全称推广，所消去的前提是闭句，量词分配的变量条件成立。合并变量表、按析取分支填零、拼接译证以及部分真值的代入律都按码长或表长在 $\PA$ 中验证。因此 $r$、各量词块长度及矩阵复杂度均无须预先给定上界。
+\end{proof}
+
+在 \eqref{lower:equivalence} 中据此替换反射原则，即得主定理 \eqref{main} 及相应的纯语言版本。这里的一致性断言带有外层真 $\Pi^0_1$ 前提，证明未由 $\Con(T)$ 单独推出 $\LT$。若在 $\Wzero$ 上加选择，理论包含立即给出其统一算术存在反射蕴涵 $\LT$。上述下界所用的限制图属于 $N$，并未证明这些图也属于 $L^N$，故由此不能把下界中的纯 $\ZF$ 直接换成 $\ZFC$。

@@ -1,0 +1,359 @@
+\subsection{反向编号和整块的二进位}
+
+本节需要一行把一段指标同时放大。下面给出有限表内的证明，参见
+\latinword{Dougherty} \cite[Corollary 4.2, Theorem 7.2]{dougherty2}。
+这一小节及随后两个小节用 $\ell$ 表示表的层数，$s$ 表示位移量。
+先记下引理 \ref{acts} 的两个推论。若 $J_a(i)=j<\ell$，则行号 $a$
+的第 $j$ 位是零，位从零起算。事实上投到第 $j+1$ 层，输出恰为
+$2^j$，行号若非零就严格小于它。又 $J_a(0)=v_\ell(a+1)$ 恰为
+最低零位，没有零位时取 $\ell$。若 $h\le\ell$，则 $J_a(i)\ge h$
+恰指投到第 $h$ 层的该行周期整除 $2^i$。
+
+在第 $\ell$ 层把编号取负，写
+\[
+ u\diamond v=-\bigl((-u)*(-v)\bigr)\pmod {2^\ell}.
+\]
+当 $0<u<2^\ell$ 时，结果在 $[0,u)$ 内，故继续升层不改变此值。
+因此对非负整数可在任一足够大的层计算 $\diamond$，零行仍为恒等。
+对正行也容许第二参数为任意整数，按同样的投影解释。置
+\[
+ T_z(i)=(z+1)\diamond i,\qquad
+ p(z)=|\langle z\rangle|\qquad(z\ge0),
+\]
+其中 $\langle z\rangle$ 是 $z$ 对 $\diamond$ 生成的子系。这一局部记号
+$p(z)$ 与原题的首行周期 $p_n$ 分开使用。由引理 \ref{table}，
+$T_z$ 在一个周期内从 $0$ 严格增加到 $z$。其像恰为
+$\langle z\rangle$，因为左平移是同态，反向编号的生成元 $-1$ 的像为
+$z$。故周期恰为 $p(z)$，是二幂，$p(0)=1$。
+写 $z^{[k]}$ 为 $k\ge1$ 个 $z$ 从左结合的乘积。由同态性和
+$(-i)\diamond(-1)=-i-1$ 在有限表中的等式，
+\begin{equation}\label{growth:invrec}
+ T_z(-k)=z^{[k]},\qquad T_z(i-1)=T_z(i)\diamond z .
+\end{equation}
+若 $z$ 的第 $j$ 位是零，模 $2^{j+1}$ 的行号 $z+1$ 介于 $1$ 和
+$2^j$ 之间，输出小于 $2^j$。故 $T_z$ 的值只能在 $z$ 中取一的位上取一。
+若这样的位共 $r$ 个，则 $p(z)\le 2^r$。投影和相邻层周期的变化还给出
+\begin{equation}\label{growth:project}
+ p(z\bmod 2^h)\mid p(z),\qquad
+ p(z)\le2p(z\bmod 2^h)\quad(z<2^{h+1}).
+\end{equation}
+这里计算 $p(z)$ 可用任一 $2^\ell>z$ 的层，$z+1=2^\ell$ 时
+该行在此层为恒等，周期正是 $2^\ell$。
+
+\begin{lemma}\label{growth:block}
+设 $b\ge1$ 为二幂，$b\mid s$，$D=2^s$，$R=2^b$。
+若 $X\ge0$、$DR\mid X$ 且 $p(X)\le R$，置 $A=X+D(R-1)$，则
+\begin{equation}\label{growth:blockeq}
+ p(A)=R p(X),\qquad T_A(Rw+j)=T_X(w)+Dj
+ \quad(w\in\mathbb Z,\ 0\le j<R).
+\end{equation}
+\end{lemma}
+\begin{proof}
+对 $A$ 作强归纳，所有满足假设的参数一并考虑。
+
+\lead{较小实例给出的两个公式}
+若 $2^t\mid Z$，有二幂 $d\mid t$ 使 $p(Z)\le2^d$，且
+$Z+2^t-1<A$，则
+\begin{equation}\label{growth:fill}
+ T_{Z+2^t-1}(2^t i+j)=T_Z(i)+j\qquad(0\le j<2^t).
+\end{equation}
+按 $t$ 归纳。$t=0$ 直接成立。否则把 $d$ 增至整除 $t$ 的最大二幂，
+在第 $t-d$ 位起添上宽 $d$ 的全一块。由 \eqref{growth:blockeq}
+对 $Z'=Z+2^{t-d}(2^d-1)\le Z+2^t-1<A$ 的实例，
+$p(Z')=2^dp(Z)\le 2^{2d}$，且已得这 $d$ 位的公式。
+因 $2d\mid t-d$，可对 $Z'$ 和 $t-d$ 用本段的归纳假设。
+把 $j$ 拆为低 $t-d$ 位与其上的 $d$ 位，合并两式即得 \eqref{growth:fill}。由于 $T_Z$ 的值都是 $2^t$ 的倍数，计数得 $p(Z+2^t-1)=2^t p(Z)$。
+
+若 $d$ 是整除 $t$ 的二幂，$0\le L\le2d$，且 $Z=2^t(2^L-1)<A$，则
+\begin{equation}\label{growth:shiftinv}
+ T_Z(i)=2^t(i\bmod 2^L),\qquad p(Z)=2^L .
+\end{equation}
+按 $L$ 归纳，零步用 $Z=0$。正步取不超过 $\min(L,d)$ 的最大二幂
+$c$。有 $c\mid t$ 和 $L-c\le c$。从第 $t+c$ 位起的高 $L-c$ 位
+可用本段归纳假设，所用二幂为 $c$，所得周期为 $2^{L-c}\le2^c$。
+再由 \eqref{growth:blockeq} 对 $Z$ 的实例添上第 $t$ 位起的 $c$ 位即得。
+在第 $t+L$ 层，逆行 $Z+1$ 对应普通行 $2^t-1$。对 $0\le i<L$，
+将 $-2^i$ 代入 \eqref{growth:shiftinv}，所得 $2^t(2^L-2^i)$
+的赋值是 $t+i$，故
+\begin{equation}\label{growth:shiftind}
+ J_{2^t-1}(i)=t+i\qquad(0\le i<L).
+\end{equation}
+这些输出均未饱和，升层仍成立。此处仍有 $Z<A$ 的限制。
+
+\lead{两个等宽区间上的周期界}
+在 $X>0$ 时有 $A\ge2^{b+1}-1$。这时证明
+\begin{equation}\label{growth:period}
+ 0\le z<2^{2b},\quad z\bmod 2^b\ne2^b-1
+ \quad\Longrightarrow\quad p(z)\le 2^b .
+\end{equation}
+在第 $2b$ 层取普通行号 $a=-z-1$，须证 $a\bmod2^b\ne0$ 时
+$J_a(b)\ge2b$。按此非零余数递降归纳。余数为 $2^b-1$ 时
+$J_a(0)\ge b$，由增长性即得，也已处理 $b=1$。否则
+$J_a(0)<b\le J_a(b-1)$，后一个不等式因第 $b$ 层非零行周期至多
+$2^{b-1}$。
+
+记 $w:\alpha\mapsto\beta\mapsto\eta$ 表示行 $w$ 的首动点为
+$\alpha$ 且 $J_w(\alpha)=\beta,\ J_w(\beta)=\eta$。把 $[0,b-1]$
+分成首尾相接的区间
+\[
+ [0,b/2],\qquad [b-2d,b-d]\quad(d=b/4,b/8,\ldots,1),
+\]
+$b=2$ 时只有第一段。每段 $[\alpha,\beta]$ 都有
+$w:\alpha\mapsto\beta\mapsto b$。第一段用 $2^{b/2}-1$，在
+\eqref{growth:shiftind} 取 $t=b/2,L=b/2+1$。其余各段先用 $2^d-1$
+得到 $0\mapsto d\mapsto2d$，再用 $2^{b-2d}-1$ 将这三点同时
+平移 $b-2d$，按引理 \ref{acts} 对行取左乘即可。后一次平移取
+整除 $b-2d$ 的二幂 $2d$ 和 $L=2d+1$。各次均有 $t>0,t+L\le b+1$，
+故所需的 $Z$ 都严格小于 $2^{b+1}-1\le A$。
+
+取满足 $J_a(\alpha)<b\le J_a(\beta)$ 的一段。因
+$v_{2b}(a*w)=J_a(\alpha)<b$，第 $b$ 层上的这个输出非零，
+余数严格大于 $a$ 的余数。由 \eqref{acteq} 和递降归纳，
+\[
+ J_a(b)=J_{a*w}(J_a(\beta))\ge J_{a*w}(b)\ge2b .
+\]
+这就证明了 \eqref{growth:period}。
+
+\lead{从一块退到前一块}
+仍设 $X>0$。令 $H$ 为不超过 $X$ 的最大二幂，
+$X_0=X\bmod H,\ A_0=X_0+D(R-1)$。因 $DR\mid H$，
+有 $A_0<H\le X$ 且 $A<2H$。由 \eqref{growth:project} 和强归纳，
+\eqref{growth:blockeq} 适用于 $A_0$。我们证明
+\begin{equation}\label{growth:carry}
+ c\diamond A=(c\diamond X)+D(R-1)\qquad(c\in\langle X\rangle).
+\end{equation}
+$c=0$ 时直接成立。否则 $DR\mid c$，因为 $c$ 中取一的位在 $X$ 中
+也取一。模 $DR$ 作投影，左边可写成 $Y+D(R-1)<c$，其中 $DR\mid Y$。
+再模 $H$ 作投影。写 $c=T_X(w)$，由 \eqref{growth:invrec} 和
+$A_0$ 的块公式，
+\[
+ (c\bmod H)\diamond A_0
+   =T_{A_0}(Rw-1)=T_{X_0}(w-1)+D(R-1).
+\]
+故 $Y\equiv c\diamond X\pmod H$。因 $c\diamond X<c\le X$，
+$\langle c\diamond X\rangle$ 是 $\langle X\rangle$ 的真子系，
+其中所有点均不超过 $c\diamond X$。由周期为二幂及
+\eqref{growth:project}，得到
+\[
+ p(Y)\le 2p(Y\bmod H)\le 2p(c\diamond X)\le p(X)\le R .
+\]
+可对 $Y+D(R-1)<A$ 用强归纳，在 $-R$ 处读出
+$(Y+D(R-1))^{[R]}=Y$。同理
+$A^{[R]}\equiv A_0^{[R]}=X_0\pmod H$。因 $0<c<2H$，
+$c-1$ 的二进展开至多有 $\log_2 H$ 个一，所以 $c$ 行周期
+$p(c-1)$ 整除 $H$。用左自分配得
+\[
+ Y=(c\diamond A)^{[R]}=c\diamond A^{[R]}=c\diamond X ,
+\]
+即 \eqref{growth:carry}。
+
+\lead{逐行验证同态}
+置 $h=R p(X)$，对 $0\le i=Rw+j<h$、$0\le j<R$ 定义
+$\Phi(i)=T_X(w)+Dj$。由于 $T_X$ 的各值均为 $DR$ 的倍数且在一周期内
+严格增加，$\Phi$ 严格增加，$\Phi(0)=0,\ \Phi(h-1)=A$。按 $i$ 归纳证
+\begin{equation}\label{growth:hom}
+ \Phi(i)\diamond\Phi(k)=\Phi(i\diamond k)\qquad(0\le k<h).
+\end{equation}
+零行直接成立。已知小于 $i$ 的各行时，$[0,i)$ 对 $\diamond$ 封闭，
+故由已证的同态性及单射性，
+$p(\Phi(i-1))=p(i-1)$。
+
+若 $j>0$，令 $Z=\Phi(i-1)$。则 $D\mid Z$ 且
+$Z+D-1=\Phi(i)-1<A$。当 $X>0$ 时，
+$i-1<h\le R^2$ 且 $i-1\not\equiv R-1\pmod R$，由
+\eqref{growth:period} 得 $p(Z)\le R$。当 $X=0$ 时由 $i<h=R$
+直接得此界。因此 \eqref{growth:fill} 给出
+\[
+ \Phi(i)\diamond A=T_Z(X/D+R-1)=Z=\Phi(i-1),
+\]
+其中 $R\mid X/D$ 且 $p(Z)\mid R$。若 $j=0,\ i>0$，必有 $X>0$，
+由 \eqref{growth:carry} 和 \eqref{growth:invrec} 得同一等式。
+
+当 $X>0$ 时，由 $A_0$ 的块公式，$p(A_0)=R p(X_0)\mid h$，因而
+\[
+ \Phi(k)\equiv T_{A_0}(k)=A_0^{[h-k]}
+          \equiv A^{[h-k]}\pmod H .
+\]
+又 $0<\Phi(i)\le A<2H$，故与上段同理，$\Phi(i)$ 的行周期整除 $H$。
+于是
+\[
+ \Phi(i)\diamond\Phi(k)
+ =\Phi(i)\diamond A^{[h-k]}
+ =\Phi(i-1)^{[h-k]}
+ =\Phi\bigl((i-1)^{[h-k]}\bigr)
+ =\Phi(i\diamond k).
+\]
+倒数第二步只用小于 $i$ 的行，末步用 \eqref{growth:invrec} 及
+$p(i-1)\mid h$。后者因 $p(i-1)$ 是二幂且 $\langle i-1\rangle\subseteq[0,i)$，而 $i<h$ 且 $h$ 为二幂。当 $X=0$ 时，$\Phi(k)=Dk$，对 $Z=D(i-1)$ 由
+\eqref{growth:fill} 直接得
+$\Phi(i)\diamond\Phi(k)=T_Z(k)=Z^{[h-k]}$，后两步相同。
+
+因此 $\Phi$ 是从大小 $h$ 的逆表出发的单同态，送生成元 $h-1$ 到 $A$，
+故其像是 $\langle A\rangle$，$p(A)=h$。在该逆表中，
+$k=(h-1)^{[h-k]}$ 对 $0\le k<h$ 成立。施 $\Phi$ 得 $T_A(k)=\Phi(k)$，
+按周期延拓便得 \eqref{growth:blockeq}，强归纳完成。
+\end{proof}
+
+\subsection{平移、第二个零位和加法}
+
+\begin{lemma}\label{growth:shift}
+若 $d$ 是整除 $t$ 的二幂，$0\le i<2d$ 且 $\ell>t+i$，则
+$J_{2^t-1}(i)=t+i$。特别地，任意 $t\ge0$ 且 $\ell>t+1$ 时，
+$J_{2^t-1}(0)=t$，$J_{2^t-1}(1)=t+1$。
+\end{lemma}
+\begin{proof}
+由引理 \ref{growth:block}，\eqref{growth:fill} 至 \eqref{growth:shiftind}
+现在都不再受归纳参数 $A$ 的限制。在 \eqref{growth:shiftind} 取 $L=i+1$
+即得，最后两个值可取 $d=1$。
+\end{proof}
+
+\begin{lemma}\label{growth:second}
+在第 $\ell\ge1$ 层，$J_a(1)$ 为 $a$ 的第二个零位，若不足两个零位就取 $\ell$。
+\end{lemma}
+\begin{proof}
+未饱和的像严格递增且落在零位上，故只需设最初两个零位是 $h<q<\ell$
+并证明 $J_a(1)\le q$。在第 $q+1$ 层，
+$a+1=2^q-2^h$，该行对应逆行 $2^q+2^h$。$T_{2^q}$ 的值只能为
+$0,2^q$ 且两者都出现，故 $p(2^q)=2$。在 \eqref{growth:fill}
+取 $Z=2^q,t=h,d=1$，可知此逆行的周期为 $2^{h+1}$。
+因此第 $q+1$ 层有 $a*2=(a+1)*(a+1)\ne0$，因为 $a+1$ 的赋值为 $h$。
+\end{proof}
+
+\begin{lemma}\label{growth:add}
+设 $N$ 为二幂，$N\mid s$，$s+N\le\ell$ 且 $2^s\mid K$。令
+$a=K+2^s-1,\ t=J_a(N)$，则
+\begin{equation}\label{growth:addeq}
+ K*y\equiv K+y\pmod {2^t}\quad(1\le y\le2^s),\qquad J_K(s+N)\ge t .
+\end{equation}
+\end{lemma}
+\begin{proof}
+因 $J_a(0)\ge s$，有 $t\ge s+N$。若 $K_0=K\bmod2^t=0$，
+第一式由恒等行得到。否则 $Z=2^t-K_0-2^s$ 是 $2^s$ 的非负倍数。
+第 $t$ 层的普通行 $a$ 对应逆行 $Z+1$，周期 $p(Z)$ 整除 $2^N$。
+普通行 $K$ 对应逆行 $Z+2^s$，在 \eqref{growth:fill} 中填上低 $s$ 位，
+把 $-y$ 写为 $2^s(-1)+(2^s-y)$，所得输出为 $Z+2^s-y$。
+换回普通编号即得第一式。
+
+取 $y=2^s$，则复合作用 $J_K J_{2^s-1}$ 的代表行
+$K*2^s-1$ 与 $a$ 模 $2^t$ 同余。由引理 \ref{growth:shift}，
+$J_{2^s-1}(N)=s+N$，当 $\ell=s+N$ 时也可从更高层投影得到。
+所以 $J_K(s+N)\ge t$。
+\end{proof}
+
+\subsection{平方尺度上的缩放行}
+
+\begin{lemma}\label{growth:scale}
+对 $m\ge0$，令 $N=2^{2^m}$。在任意 $\ell\ge N^2+1$ 层有
+\begin{equation}\label{growth:scaleeq}
+ J_{2^N-2}(i)=Ni\qquad(0\le i\le N).
+\end{equation}
+\end{lemma}
+\begin{proof}
+只需在 $\ell=N^2+1$ 层证明，各值均未饱和，升层仍成立。
+按 $m$ 归纳，同时为本级准备三点行
+\begin{equation}\label{growth:triples}
+ \frac{N}{2^{2^{j+1}}}\ \longmapsto\
+ \frac{N}{2^{2^j}}\ \longmapsto\ N\qquad (0\le j<m).
+\end{equation}
+$m=0$ 时没有要准备的行。给定本级的 \eqref{growth:triples}，先证明
+\eqref{growth:scaleeq}，再由它给出下一级的 \eqref{growth:triples}。
+
+\lead{逐个余数的下界}
+设 $0\le s\le N^2-N,\ N\mid s$，且
+\[
+ a\bmod 2^{s+N}=2^s x+2^s-1,\qquad 1\le x\le 2^N-2 .
+\]
+我们证明
+\begin{equation}\label{growth:raise}
+ \begin{aligned}
+ J_a(N)&\ge\min(\ell,s+N^2),\\
+ s=0,\quad a\bmod 2^{N^2}>2^N\quad &\Longrightarrow\quad J_a(N)=\ell .
+ \end{aligned}
+\end{equation}
+两项同时按 $x$ 递降归纳。只考虑 $J_a(N)<\ell$ 的情形。
+
+若 $x=2^N-2$，则 $J_a(0)=s,\ J_a(1)\ge s+N$。
+置 $c_i=a*(2^i-1)$，$0\le i<N$。由引理 \ref{growth:shift} 和
+\eqref{acteq}，
+\[
+ J_{c_i}(s)=J_a(i),\qquad J_{c_i}(J_a(1))=J_a(i+1).
+\]
+后一个像未饱和，所以每一相邻差至少为 $J_a(1)-s\ge N$，得第一项。
+当 $s=0$ 时若 $J_a(N)=N^2$，所有相邻差都为 $N$。于是
+$J_{c_i}$ 把 $[0,N]$ 映满 $[iN,(i+1)N]$。若 $1\le i<N$，
+则 $v_\ell(c_i)=J_a(0)=0$。对后一区间的每个 $j$，
+$c_i$ 的第 $j$ 位为零，而在第 $j+1$ 层 $c_i$ 是 $a$ 行的非零输出。
+故该层 $a$ 的余数更小，其第 $j$ 位也为零。合并这些区间得到
+$a\bmod 2^{N^2}<2^N$，证明了第二项。
+
+若 $x<2^N-2$，选一行 $w:\alpha\mapsto\beta\mapsto N$，使
+\begin{equation}\label{growth:cross}
+ s<J_a(\alpha)<s+N\le J_a(\beta).
+\end{equation}
+先设 $J_a(1)\ge s+N$。由引理 \ref{growth:second}，从第 $s$ 位起的
+$N$ 位中恰有一个零，且这个零不在第 $s$ 位，否则 $x=2^N-2$。
+故 $s<J_a(0)<s+N$。用行 $2^N-3$ 即得 $0\mapsto1\mapsto N$，
+仍由最初两个零位计算。
+
+再设 $J_a(1)<s+N$。因 $x>0$，上述 $N$ 位中至多有 $N-1$ 个零，
+故 $J_a(N-1)\ge s+N$。在 $[1,N/2]$ 上，
+\eqref{growth:triples} 的前两点按 $j=m-1,\ldots,0$ 给出首尾相接的分段。
+在 $[N/2,N-1]$ 上用 $[N-2d,N-d]$，$d=N/4,N/8,\ldots,1$，
+如 \eqref{growth:period} 证明中所作的平移，末点均为 $N$。
+退化区间无须分段。选使像跨过 $s+N$ 的一段，其左端至少为一，
+故左端像严格大于 $s$。这就给出 \eqref{growth:cross}。
+
+令 $K=a*w$。有 $s<v_\ell(K)=J_a(\alpha)<s+N$，所以第 $s+N$ 层的
+$K$ 为 $2^s x'$，其中 $x'$ 是正偶数，且 $x<x'\le2^N-2$。
+严格大于是因为 $K$ 在这一层为非零输出。
+因此可对 $a'=K+2^s-1$ 用递降归纳。若 $s=0$ 且
+$a\bmod 2^{N^2}>2^N$，第 $N^2$ 层的 $K$ 仍为非零输出且严格更大，
+故 $a'=K$ 也满足加强项的前件。由 \eqref{acteq}、
+\eqref{growth:cross} 和引理 \ref{growth:add}，
+\[
+ J_a(N)=J_K(J_a(\beta))\ge J_K(s+N)\ge J_{a'}(N).
+\]
+这就完成了 \eqref{growth:raise} 的归纳。
+
+\lead{把每一位重复 $N$ 次}
+令 $Y=2^N-1$。对 $0\le z\le Y$ 定义
+\[
+ H_N(z)=\sum_{i<N}\operatorname{bit}_i(z)\,Y\,2^{Ni}.
+\]
+若 $1\le z<Y$，记 $v=v_N(z+1),\ s=Nv,\ C=H_N(z+1-2^v)$。此时 $v<N$，且
+\[
+ 2^{s+N}\mid C,\qquad H_N(z)=C+2^s-1,\qquad H_N(z+1)=C+2^sY .
+\]
+按 $1\le u\le Y$ 归纳证
+\begin{equation}\label{growth:write}
+ H_N(z)*u=C+2^s u .
+\end{equation}
+$u=1$ 用后继。由 $u-1$ 到 $u$ 时置 $K=C+2^s(u-1)$，
+对 $a'=K+2^s-1$ 用 \eqref{growth:raise}，其中 $x=u-1$。
+若 $s>0$，得 $J_{a'}(N)=\ell$。若 $s=0$，则 $C=H_N(z)>0$
+且 $2^N\mid C$，故 $2^N<a'=C+u-1<2^{N^2}$，
+由加强项仍得 $J_{a'}(N)=\ell$。引理 \ref{growth:add} 给出
+$J_K(s+N)=\ell$ 和 $K*2^s=K+2^s$。故 $K$ 行周期整除 $2^{s+N}$，
+由递推得
+\[
+ H_N(z)*u=K*(C+2^s)=K*2^s=C+2^s u .
+\]
+这就证明了 \eqref{growth:write}。
+
+写 $X_N=2^N-2$。由 $X_N*1=Y=H_N(1)$，再用
+\eqref{growth:write} 在 $u=Y$ 处的等式，逐次得到
+$X_N*z=H_N(z)$ 对 $1\le z\le Y$ 成立。取 $z=2^i$ 即得
+\eqref{growth:scaleeq} 对 $0\le i<N$ 成立。最后
+$X_N*Y=2^{N^2}-1$，故
+\[
+ J_{X_N}(N)=J_{X_N}(J_Y(0))
+    =J_{X_N*Y}(J_{X_N}(0))=J_{X_N*Y}(0)=N^2 .
+\]
+
+在下一尺度 $N'=N^2$ 的更高表中，把本级的三点行按原行号提升，
+再用 $J_{X_N}$ 搬运。由 \eqref{growth:scaleeq}，各点均乘 $N$，
+这给出下一尺度的全部旧下标。新增的 $j=m$ 所需的
+$1\mapsto N\mapsto N^2$ 正由 $X_N$ 自身实现，其首动点为一。
+这完成了对 $m$ 的归纳。上述论证只用有限层的投影、行递推和数归纳，
+故引理对所有内部参数在 $\PA$ 中成立。
+\end{proof}

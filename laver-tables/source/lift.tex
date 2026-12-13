@@ -1,0 +1,88 @@
+\section{在有限临界列上恢复选择}\label{sec:lift}
+
+现在证明余下的算术归约。需要在\textbf{同一个}强迫扩张内取得源、目标和二者之间的嵌入。只使若干基数分别保持某种大基数性质还不能给出这张图。
+
+\begin{theorem}\label{lift:main}
+下式有一份纯 $\ZF$ 证明，$\Vdash$ 是集合强迫关系。
+
+\begin{equation}\label{lift:forcing}
+\forall m\in\omega\bigl(E(m+8)\to
+\exists \mathbb P\,\exists p\in\mathbb P\,\exists\Lambda\,
+p\Vdash_{\mathbb P}(V_{\check\Lambda}\models\mathsf{ZFC}+E(\check m))\bigr).
+\end{equation}
+这里 $E(\check m)$ 指给固定公式赋入这个数。$\ZFC$ 的满足包括对公理方案所有内部码的检验，$E$ 中的初等性也对所有内部公式码检验。
+\end{theorem}
+
+取上一节命题 \ref{self:main} 的迭代和全部记号。由 $Q_{\kappa_0}\subseteq V_{\kappa_0}$，$j$ 逐点固定 $Q_{\kappa_0}$ 的条件。我们只需在地面取得一个条件使有限个相邻初段上的泛型相容。Jeon \cite{jeon} 在问题 7.3 之前指出，直接对极限商要求足够的闭性有困难。以下论证在地面中一次定下整个支撑，在每个坐标只合并足够小的那一族条件，不用一般的嵌入提升定理。
+
+\subsection{共同延拓与逆极限}
+\begin{lemma}\label{lift:step}
+
+设 $\alpha=\kappa_i,\ \beta=\kappa_{i+1},\ \gamma=\kappa_{i+2}$，$0\le i\le m$。给定 $p_\beta\in Q_\beta$ 强制
+\begin{equation}\label{lift:base}
+j''G_\alpha\subseteq G_\beta.
+\end{equation}
+这里 $j\upharpoonright Q_\beta$ 作为地面集合图使用。将构造 $p_\gamma\in Q_\gamma$，满足 $p_\gamma\upharpoonright\beta=p_\beta$ 且强制
+\begin{equation}\label{lift:goal}
+j''G_\beta\subseteq G_\gamma.
+\end{equation}
+
+\end{lemma}
+\begin{proof}
+先在地面取
+\[
+S=\bigcup_{r\in Q_\beta}\big(\operatorname{supp}(j(r))\setminus\beta\big).
+\]
+对每个直极限 $\rho$ 满足 $\beta<\rho\le\gamma$，每个 $j(r)$ 的支撑在 $\rho$ 下有界。把每个 $r$ 映到该界的最小值，得到从 $Q_\beta\subseteq V_\beta$ 至 $\rho$ 的函数。由 $\rho$ 在地面的强不可达性，整个像有界。所以 $S$ 同时满足各个直极限要求，连同 $p_\beta$ 的支撑亦然。这一步没有在后来的扩张中改变地面条件的支撑。
+
+在每个 $\xi\in S$，用 $Q_\xi$ 名表示下列规定。令
+\[
+B_\xi=\{j(r)(\xi)^{G_\xi}:r\in G_\beta\}
+\]
+（空位取空偏函数），若 $\bigcup B_\xi$ 是合法的第 $\xi$ 坐标条件，则取此并，否则取空偏函数。该唯一值有统一秩界，按第 \ref{sec:self-choice} 节取规范名字。事实上 $j\upharpoonright Q_\beta$ 的图本身就在 $U$ 中，因为 $Q_\beta\subseteq V_\beta$ 且 $j(Q_\beta)=Q_\gamma\subseteq V_\gamma$。在 $[\beta,\gamma)\setminus S$ 处留空。与 $p_\beta$ 拼成 $p_\gamma$。坐标强制合法，且支撑符合要求，故是地面条件。
+
+验证递归。对 $\beta\le\xi\le\gamma$，证明含 $p_\gamma\upharpoonright\xi$ 的任意前缀泛型 $G_\xi$ 都满足
+\begin{equation}\label{lift:filter}
+\forall r\in G_\beta\quad j(r)\upharpoonright\xi\in G_\xi.
+\end{equation}
+在 $\xi=\beta$ 时由 \eqref{lift:base} 和 $j(r)\upharpoonright\beta=j(r\upharpoonright\alpha)$ 成立。但在逆极限处，单凭较短初段均入泛型不能推出 \eqref{lift:filter}。以下用更强的条件比较，覆盖所有极限。
+
+固定 $r\in Q_\beta$，并考虑所有同时延拓 $p_\beta,r,j(r)\upharpoonright\beta$ 的 $s\in Q_\beta$。从 $p_\gamma$ 将前缀换为 $s$ 得 $p_\gamma[s]$。对 $\xi$ 归纳同时证明对每对这样的 $r,s$，
+\begin{equation}\label{lift:compare}
+p_\gamma[s]\upharpoonright\xi\le j(r)\upharpoonright\xi.
+\end{equation}
+基步按 $s$ 的选取，极限按迭代序的逐坐标定义。每一步 \eqref{lift:compare} 蕴涵同一步 \eqref{lift:filter}，因为在所述泛型中，对 $r\in G_\beta$，由 \eqref{lift:base} 可取 $s\in G_\beta$ 同时延拓三项。将原条件的前缀替为 $s$ 后仍在泛型中，因泛型中任一同时延拓原条件和 $s$ 的条件都延拓此拼接。
+
+现在假设 \eqref{lift:compare} 对 $\xi$ 成立。在任意含 $p_\gamma\upharpoonright\xi$ 的 $G_\xi$ 中，$B_\xi$ 中各偏函数相容。事实上 $G_\beta$ 中任意两个条件有共同的更强条件 $t\in G_\beta$，由 \eqref{lift:filter} 有 $j(t)\upharpoonright\xi\in G_\xi$，所以 $j(t)(\xi)^{G_\xi}$ 同时延拓这两个像的第 $\xi$ 个值。
+
+若 $\xi\ge\sup j''\beta$，则这一坐标对所有像条件均为空，因每个 $r\in Q_\beta$ 在某个 $\theta<\beta$ 以前已决定全部支撑。否则取 $\theta<\beta$ 使 $\xi<j(\theta)$。对每个 $r\in G_\beta$，其 $j(r)$ 在第 $\xi$ 坐标的名字完全由 $r\upharpoonright\theta$ 决定。现在 $Q_\theta\in V_\beta$，由 \eqref{self:bounded-rank} 及指定点的秩一致性，$Q_\theta$ 已有长度小于 $\beta$ 的枚举，故在 $V[G_\beta]$ 中有从某个 $\zeta<\beta$ 到 $Q_\theta$ 的满射。它在 $V[G_\xi]$ 中仍在。把该枚举限制到 $G_\beta$ 投影的成员，按原指标递增重排，得到所需枚举。因此 $B_\xi$ 可按长度小于 $\beta$ 的序数列举，每个成员定义域的大小小于 $d_\xi$。由 $\beta\le\xi\le d_\xi$ 和命题 \ref{self:main} 第 3 项，这些定义域的并仍有大小小于 $d_\xi$。故并合法，构造中选取的名字一定取此并。这说明 $p_\gamma[s]\upharpoonright\xi$ 强制下一坐标延拓 $j(r)(\xi)$，得 \eqref{lift:compare} 的后继步。至 $\gamma$ 得 \eqref{lift:goal}。
+\end{proof}
+
+\subsection{提升和返回地面}
+\begin{proof}[定理 \ref{lift:main} 的证明]
+任意 $G_{\kappa_1}$ 自动满足 $j''G_{\kappa_0}\subseteq G_{\kappa_1}$。从顶条件开始将此构造作 $m+1$ 次，在 $Q_{\kappa_{m+2}}$ 得到条件 $p$ 强制 $j''G_{\kappa_{m+1}}\subseteq G_{\kappa_{m+2}}$。此处是纯 $\ZF$ 的有限递归，也可对存在性作普通归纳。把 $p$ 补空视作 $Q_\Lambda$ 条件。
+
+在 $p$ 下用名字求值的提升法，将 $\tau^{G_{\kappa_{m+1}}}$ 送到 $j(\tau)^{G_{\kappa_{m+2}}}$，得到
+\[
+j^*:U[G_{\kappa_{m+1}}]\longrightarrow U'[G_{\kappa_{m+2}}].
+\]
+良定义及初等性由集合强迫的真值引理和 \eqref{lift:goal} 给出。具体说，对固定公式，若源端为真，取源泛型中强制它的条件。强制关系的固定纯定义由 $j$ 转移，像条件由 \eqref{lift:goal} 落在目标泛型，故像句为真。否定式亦然，等号实例还给出与代表名无关。若要求对所有内部码统一验证，可只为一个固定集合满足公式作提升，再用其数码参数逐个验证限制图。$j^*$ 在地面对象上延拓 $j$。由命题 \ref{self:main} 在指定点给出的秩一致性，限制即为
+\[
+(V[G])_{\kappa_{m+1}}\longrightarrow (V[G])_{\kappa_{m+2}}.
+\]
+首动点 $\kappa_0$ 及所需 $m$ 步临界轨道不变。整个限制图秩小于 $\Lambda$，且 $(V[G])_\Lambda\models\mathsf{ZFC}$，故得 \eqref{lift:forcing}。
+\end{proof}
+
+\begin{cor}\label{lift:proof}
+在 $\PA$ 中有
+\begin{equation}\label{lift:arith}
+ \forall a\in\mathrm{ArSent}\qquad
+ \prov_{\TE^+}(\widehat a)\ \longleftrightarrow\ \prov_{\TE}(\widehat a).
+\end{equation}
+\end{cor}
+\begin{proof}
+
+对任一算术闭句码 $a$，若给定 $\mathsf{ZFC}+\{E(\bar k):k\in\omega\}$ 关于 $\widehat a$ 的证明，取其中最大所用阶 $m$（无则取零）。截短见证的统一 $\ZF$ 定理将它改为 $\mathsf{ZFC}+E(\bar m)$ 的证明。由 \eqref{lift:forcing} 及集合结构证明的可靠性，在 $\mathsf{ZF}+E(\overline{m+8})$ 中得到某条件强制秩模型满足 $\widehat a$。后者等价于地面中的 $\widehat a$，由强迫保留地面集合 $\check\omega$ 及有限运算、对算术真值的逐式归纳可知。这里也可用固定纯公式 $\operatorname{Sat}(\mathcal N,a)$，其中 $\mathcal N$ 是集合结构 $(\omega,0,S,+,\cdot,{<},\exp)$。它的地面满足表在强迫扩张中仍满足同一递归，因为只涉及同一数集和同一有限序列集。将固定真值公式与译句之间按语法树递归生成等价证明。全部操作可在 $\PA$ 中对输入证明和公式码统一检验。
+
+更具体地，先把输入证明及其中各句的码写为对象理论中的数码，由证明检查算法产生这份有限证明通过核验的证明。在集合模型中对证明按行作可靠性归纳，只需固定的集合满足公式。算术结构和数参数列的满足表在扩张中与地面相同，所以对象理论证明存在某条件强制该算术真值，就证明它本身。最后消去该句的真值谓词。这里使用的证明检查、数码代入和逐语法节点的消去均是对有限串的递归，不要求 $\PA$ 有全算术真值谓词。反向由理论包含。
+\end{proof}

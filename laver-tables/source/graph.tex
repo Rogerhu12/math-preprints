@@ -1,0 +1,301 @@
+\section{把有界的像关系记入辅助结构}\label{sec:graph}
+
+一个名字的像可以等名字出现后再指定。要把嵌入限制到一个给定的域上，还需先选定一个标签，将来才出现的名字都能向它查询自己的像。这里使用二元读数 $R^\eps(Z,x,y)$，两个输入分别是原像和候选像。仍以 $P$ 表示一次实现中的同步行。
+
+\begin{theorem}[有界图]\label{thm:graph}
+在 $\PA+\LT$ 中，可以在保留前述辅助结构 $\HH$、算术满足谓词及初等自嵌入 $h$ 的各项结论的同时，使每一正格 $d$ 都有一个正格 $c$ 和一个标签 $Z$，满足
+\begin{equation}\label{graph:result}
+ \begin{gathered}
+ d<c,\qquad hd<c,\qquad \Cell(Z)=c,\\
+ \HH\models R(Z,x,y)
+ \quad\Longleftrightarrow\quad \Cell(x)<d\ \land\ y=hx
+ \qquad\text{对一切标签 }x,y .
+ \end{gathered}
+\end{equation}
+一元理解的公式允许使用 $R$，包括参数 $Z$。右端的 $h$ 从外部给出，辅助语言中没有这个函数符号。
+\end{theorem}
+
+我们将重新作一次开放调度，给条件增加一张表。先说明表中一行在有限实现里的含义。所用的记录有两个来源前缀，来自一条同步边 $O\to PO$。若一个作用 $W$ 把第一列的首项送到查询时刻，行 $W\bat P$ 就把这个时刻送到第二列首项的 $W$ 像。这给出了可以使用的两个时刻。在其间对新输入取像，再用辅助等号的两号检验。下文先证这项规定给出合法记录，再证它与实际配对相符，最后才要求记录本身完整合格。
+
+\subsection{两输入的守卫与比较路径}
+
+对公式 $u\simeq v$ 取两号 $D^\pm(u,v)$。这里展开辅助等号的定义，保留底格副本所对应的数相同这一要求。令 $E(u,v)$ 为 $E_{\Cell(u)},E_{\Cell(v)}$ 同时成立的测试。它只看格，秩十。置
+\begin{equation}\label{graph:guard}
+ B^+(u,v)=K[E,D^+],\qquad B^-(u,v)=[KKE,KD^-].
+\end{equation}
+给输入对写 $\preceq$ 时要求逐项同格，逐项满足原预序。低资格也逐项要求。以下比较都在同一时刻进行，遇到较早的标签先把它恒等延展到该时刻。
+
+\begin{lemma}\label{graph:path}
+在两输入有低资格时，$B^+,B^-$ 一致闭合，$KB^+,KB^-$ 也一致闭合。若都有完整资格，$B^\eps,D^{-\eps}$ 一致闭合。另设 $z_0,\ldots,z_k$ 是有低资格的输入对，$k\le8$，相邻两对按 $\preceq$ 可比，方向任意，则
+\begin{equation}\label{graph:pathclose}
+ B^\eps(z_0),\ KB^\eps(z_k)\ \fa\ \bot .
+\end{equation}
+\end{lemma}
+\begin{proof}
+引理 \ref{guardlem} 的分支推理可用于这里的 $E$。在 $E$ 支两个输入都完整合格，故引理 \ref{two} 给出 $D^\pm$ 的两种冲突。在 $KE$ 支，$E$ 和 $KKE$ 各与 $KE$ 冲突，由抽象得到 $[E,D^+]$ 及 $B^-$。这就给出前三个断言。若等号展开的深度为 $e$，仍可取共同边数 $g=2z_e+4$。
+
+两种 $B$ 号沿 $\preceq$ 单调，因为 $E$ 在同格上不变。若 $u\preceq v$ 是两个有低资格的输入对，由 $B^\eps(v)$ 在 $g+1$ 边得到 $KB^{-\eps}(v)$，逆单调给 $KB^{-\eps}(u)$。再用 $g$ 边即与 $KB^\eps(u)$ 闭合。因此由 $KB^\eps(u)$ 作一次抽象，至多 $2g+2$ 边可得 $KB^\eps(v)$。从 $KB^\eps(v)$ 回到 $KB^\eps(u)$ 则直接用逆单调。预序侧条件随共同作用和延展保持，低资格作为普通前提。沿路径从末端逐步传回拒绝，在始端应用，得 \eqref{graph:pathclose}。
+\end{proof}
+
+本节固定
+\begin{equation}\label{graph:cost}
+ N=8(2g+2),\qquad b=\max(10,\operatorname{rk}D^+,\operatorname{rk}D^-)+8 .
+\end{equation}
+$N$ 覆盖路径闭合的边数，$b$ 覆盖 $B^\eps,KB^\eps$、各资格、读数及读数拒绝的秩。列高 $H$ 取到至少 $b+2$，并覆盖引理 \ref{graph:path} 中各推理的最低高度。以下使用的列均为完整可用列，除非明确只取前缀。
+
+\subsection{一条同步边给出的记录}
+
+取同步边 $O\to PO$ 及在 $O_0$ 已可用的正格 $d,c$，满足 $d,Pd<c$。记
+\[
+ \lambda=(O_{\le b},(PO)_{\le b},P,d,c),\qquad r(\lambda)=(PO)_b .
+\]
+只用这两个前缀。对 $r(\lambda)<v<s$ 规定时刻 $v$、格 $c$ 的记录 $Z(\lambda,v)$。同时使用所有变换得到的来源
+\begin{equation}\label{graph:source}
+ L\lambda=((LO)_{\le b},(LPO)_{\le b},L\bat P,Ld,Lc)
+ \qquad\bigl(Lr(\lambda)<s\bigr).
+\end{equation}
+由 \eqref{acteq}，两个前缀之间仍按新行对应，且 $Ld,(L\bat P)Ld<Lc$。此处允许 $LPO_H=s$。以下仍以 $\lambda,O,PO,P,d,c$ 记当前资料。若 $Lv\le w<s$，指定 $(w,L)$ 槽为 $Z(L\lambda,w)$。因为 $Lr(\lambda)<Lv$，时刻合适。
+
+这里的等式均按行号使用。特别地
+\begin{equation}\label{graph:row}
+ (JL)\bat P=J\bat(L\bat P)=(J\bat L)\bat(J\bat P),\qquad
+ (J\bat L)J=JL .
+\end{equation}
+第一式的前半来自左平移的复合，后半是左自分配律。末式由左平移在生成元上的值唯一确定行号。故 $J(L\lambda)=(JL)\lambda$。两行在时刻上诱导同一映射时，仍使用各自的行号。
+
+令一元读数常为假、真。在 $t_0=v<t_1<t_2<t_3<s$，若 $x,y<c$ 且 $x<d$，规定 $R^\eps(Z,x,y;t)$ 成立当且仅当存在行 $W\in\act$ 及完整可用链满足
+\begin{equation}\label{graph:read}
+ \begin{gathered}
+ \Fix(W,a_c),\qquad
+ A\to C\to S^1\to\cdots\to S^{N+1},\qquad S^{N+1}_H<t_3,\\
+ A_i=WO_i,\quad C_i=WPO_i\quad(i\le b),\qquad
+ A_i=t_i\quad(i\le2),\\
+ B^\eps\bigl((W\bat P)x,y;S^1\bigr).
+ \end{gathered}
+\end{equation}
+若格限制不满足，取常假、真。这里 $x<d$ 是 $\Cell(x)<d$ 的简记。$W\bat P$ 从 $A_0$ 作用到 $C_0$，随后把输出与 $y$ 延展到 $S^1_0$。$W$ 固定 $\Cell(x)$ 和 $P\Cell(x)$，因为后者低于 $Pd<c$。故输出的格正是 $P\Cell(x)$。测试无需假定输入合格，在已枚举的原始域中计算 \eqref{graph:guard}，没有把新的容器添入量词域。
+
+\begin{lemma}\label{graph:slots}
+上述读数有协变、上闭、输入单调性和回退性质。若 $\Fix(L,v)$ 且 $r(\lambda)<v<s$，则 $\lambda$ 和 $L\lambda$ 的读数相同。更精确地，对任意 $J$，在
+\begin{equation}\label{graph:window}
+ Jr(\lambda)<w<s
+\end{equation}
+时，来源 $J\lambda$ 和 $J(L\lambda)$ 在时刻 $w$ 的读数相同。
+\end{lemma}
+\begin{proof}
+末位上调保留见证。输入单调性由槽保持预序及两种守卫号的单调性给出。若 $Lt_3<s$，把整链施 $L$，见证取 $L\bat W$。它固定 $La_c$ 以下，且
+\[
+ ((L\bat W)\bat(L\bat P))L=L(W\bat P)
+\]
+由 \eqref{graph:row} 成立。这就把守卫的第一个参数送到所需的槽，第二个参数由延展与作用的相容性对齐。故读数协变。
+
+若只要求 $\Fix(L,a_c)$，则 $p_c,d$ 不动，两种来源在同一时刻所用的输入范围相同。新来源的见证 $W$ 可换成原来源的 $WL$，它仍固定 $a_c$ 以下。列链不动，守卫也不动，因为 $W\bat(L\bat P)=(WL)\bat P$。这给出 \eqref{rollback} 对二元读数的断言。
+
+现在假定 $\Fix(L,v)$。两个前缀与两格逐项不动，但行号 $L\bat P$ 可能改变。对于任一候选见证，在检验守卫之前已有
+\[
+ A_0=WO_0<C_0=WPO_0<Wv\le s .
+\]
+最后一个严格不等式用 $PO_0<v$ 和 $C_0<s$，故也允许 $Wv=s$。取 $U=W\bat L$，则 $\Fix(U,Wv)$。由 \eqref{slots}，$U$ 逐点固定时刻 $A_0,C_0$ 的已有标签，所以
+\begin{equation}\label{graph:fixed}
+ (W\bat(L\bat P))x
+   =(U\bat(W\bat P))(Ux)
+   =U((W\bat P)x)=(W\bat P)x .
+\end{equation}
+等式在 $C_0$ 即已成立，其后的延展相同。每个见证因而对两个来源同时有效或同时无效。这里只用了来源坐标低于 $v$，没有要求查询时刻大于等于 $v$。
+
+再施 $J$ 时，$J(L\lambda)=(J\bat L)(J\lambda)$，且 $\Fix(J\bat L,Jv)$。若 $Jv<s$，对 $J\lambda$ 和 $J\bat L$ 重作上面的论证即可，范围为 \eqref{graph:window}。若 $Jv=s$，则 $J\bat L$ 固定 $s$ 以下，由首动点公式知其行号为零。此时两份来源完全相同。
+\end{proof}
+
+\subsection{存位与合法性}
+
+对每个来源，上面的读数一经确定，就可计算
+\begin{equation}\label{graph:storetests}
+ L_0=[x,y<c;R^+,R^-],\qquad D_1=KL_0,\qquad
+ D_2=[x,y<c;KR^+,KR^-].
+\end{equation}
+其中 $R^\eps$ 省略了 $(Z,x,y)$。绑定在同一首时刻一次选取两个输入，前提包括 $x,y<c$ 和 $H_x,H_y$。这里不加 $x<d$。秩仍按前提最大秩加二计算，$L_0$ 秩五，$D_i$ 秩七，$KD_i$ 秩九。引理 \ref{rules} 的抽象对一次绑定两个输入成立，压缩时两者都直接放在新的首时刻。测试只读容器的格与各槽的读数，故此时不需要容器的资格或编号。
+
+\begin{lemma}\label{graph:legal}
+对 $i=1,2$ 规定
+\begin{equation}\label{graph:store}
+ \begin{aligned}
+ S_i(Z(\lambda,v))\quad\Longleftrightarrow\quad
+ \exists W\in\act\ \bigl(&\Fix(W,a_c)\land r(\lambda)<WA^c_0\\
+                       &{}\land WA^c_9<v\land D_i(Z;WA^c)\bigr),
+ \end{aligned}
+\end{equation}
+其中右端的 $Z$ 取同一来源在 $WA^c_0$ 的记录。这样得到的记录已在原始域中，且槽等于 \eqref{graph:source} 指定的记录。
+\end{lemma}
+\begin{proof}
+先在显式来源上作检验。若 $\Fix(L,a_c)$，在同一允许时刻比较，得
+\begin{equation}\label{graph:back}
+ D_i(Z(L\lambda,\cdot);T)\ \Longrightarrow\
+ D_i(Z(\lambda,\cdot);T)\qquad(i=1,2).
+\end{equation}
+确实，在任一再作用 $J$ 下可用 $J\bat L$ 作回退。它固定 $Ja_c$ 以下，故被动界相同，低输入范围及资格要求一致。由 $Jr(\lambda)\le JLr(\lambda)$ 知旧来源也可用。对 $D_1$，读数蕴涵在绑定和外层拒绝中各逆转一次。对 $D_2$，它在拒绝和绑定中各逆转一次。由此得 \eqref{graph:back}。
+
+两位沿延展保持。对 $Lv<s$，把 \eqref{graph:store} 的见证换成 $L\bat W$，因 $Lr(\lambda)<LWA^c_0$、$LWA^c_9<Lv$ 及测试协变，得到两位的协变。若 $\Fix(L,v)$，两个来源有相同的格及下界，存位测试可能在早于 $v$ 的时刻读取。引理 \ref{graph:slots} 的 \eqref{graph:window} 覆盖这些时刻及测试所访问的全部后续槽，故两位也相同。在每个严格未来槽上同理，改用 $J\bat L$ 固定 $Jv$ 以下。于是若 $Lv\le w<s$，固定条件给出 $Z(L\lambda,w)$ 与 $Z(\lambda,w)$ 的全部字段及未来槽相同。
+
+下面重作引理 \ref{extract} 的存取，以核对来源下界。设 $r(\lambda)<T_0$，且 $Q$ 见证 $E_c(T)$。若 $D_i(Z;T)$ 且 $T\to V$，用 $W=Q$ 即将 $S_i$ 存入 $V_0$，因为 $QA^c_0=T_0$ 和 $QA^c_9=T_9<V_0$。反之，若 $S_i(Z;T_0)$，取其见证 $W$，则
+\[
+ QWA^c_9<QT_0\le QT_9\le T_{10}<s .
+\]
+把所存测试施 $Q$，得到来源 $Q\lambda$ 在 $QWA^c$ 的 $D_i$。因 $\Fix(Q,a_c)$，由 \eqref{graph:back} 回到来源 $\lambda$，仍有 $D_i$。取 $I=Q\bat W$，则 $\Fix(I,T_0)$ 且 $IT_j=QWA^c_j$ 对 $j\le9$ 成立。由固定条件，$IZ$ 恰为原记录的延展。因此在 $I$ 处 $KD_i(Z;T)$ 的要求失败。我们得到
+\begin{equation}\label{graph:extract}
+ \begin{aligned}
+ &D_i(Z;T),\quad T\to V &&\Longrightarrow\quad S_i(Z;V_0),\\
+ &S_i(Z;T_0) &&\Longrightarrow\quad \neg KD_i(Z;T).
+ \end{aligned}
+\end{equation}
+
+在容器及两输入完整合格时检验 \eqref{conf}。域外由常值即可。在域内，若两读数同真，则在每个 $JT_7<s$ 的测试中，两个输入的像及读数使 $L_0$ 失败，故 $D_1$ 成立。有后继时存出 $S_1$，与传来的 $KS_1$ 冲突。若两读数的拒绝同真，则在每个 $JT_9<s$ 的测试中，两个输入的像使 $D_2$ 失败，故 $KD_2$ 成立。这与 $S_2$ 及 \eqref{graph:extract} 冲突。一元读数常假、真，自动通过检验。
+
+最后按时刻递减归纳。严格未来槽已有合法编号，槽合成由 \eqref{graph:row} 得到。若 $Lv=v$，$L$ 固定 $v$ 以下，刚证得的字段和严格未来槽相同，故自槽可取记录本身。对 $Lv\le w<s$ 的固定要求也由同一论证及去重枚举成立。至此各项检验齐备，原始域必含所需的记录。
+\end{proof}
+
+还有一项以后才用的推论。在一条带来源的链上若已有 $E_c,L_0,D_2$，则再用两边便可取得 $G_Z$。确实，$D_2$ 在下一列存出 $S_2$，$L_0$ 排除 $D_1$，抽象得 $KD_1$。由 \eqref{graph:extract}，暂加 $S_1$ 即闭合，再抽象得 $KS_1$。这里的侧条件是使用指定来源的记录，且 $r(\lambda)$ 低于当前首时刻。它随延展及共同作用保持，故引理 \ref{rules} 的压缩适用。
+
+\subsection{读数与同步像的两个方向}
+
+\begin{lemma}\label{graph:compare}
+取一段可用链
+\begin{equation}\label{graph:chain}
+ O\to PO\to U\to T=T^0\to\cdots\to T^N\to F\to V\to F',
+ \qquad T=PU .
+\end{equation}
+允许 $PO\to U$ 是若干条边的合成。用首两列及 $d,Pd<c$ 作来源，$Z$ 在 $U_0$ 取上述记录。设 $x,y$ 在 $U$ 有低资格，且 $x<d,\ y<c$。取 $x'=Px$ 在 $T_0$ 的值。则在 $F'$ 有四个无绑定命令
+\begin{equation}\label{graph:commands}
+ [B^\eps(x',y),KR^\eps(Z,x,y)],\qquad
+ [R^\eps(Z,x,y),KB^\eps(x',y)]\qquad(\eps=+,-).
+\end{equation}
+这里无需 $Z$ 合格。若 $x'$ 已在 $U_0$ 命名，只需它延展到 $T_0$ 后与 $Px$ 的原始记录相同。
+\end{lemma}
+\begin{proof}
+先在 $T$ 把命令的末位放宽到 $V_H$。任一测试作用若将 $V_H$ 送到 $s$ 以下，就能搬运从 $O$ 到 $V$ 的整段。来源按 \eqref{graph:source} 变换，同步行改为其相应的行乘像，$x'=Px$ 仍成立。故可重用原字母，分别在 $T$ 排除两组前提。$x'$ 有低资格且 $x'<Pd<c$，由 $T=PU$ 及协变得到。$x,y$ 由传递也在 $T$ 有低资格。以下省略到比较时刻的恒等延展。
+
+\lead{从实际像的守卫到读数}
+设 $B^\eps(x',y)$ 与 $KR^\eps(Z,x,y)$ 在 $T$ 成立。取 $O\to F$ 的 $b+1$ 位见证 $Q$，故 $QO_i=F_i$ 对 $i\le b$ 成立。置 $J=Q\bat P$。再取 $F\to V$ 的三位见证 $l$。所需的两个界是
+\begin{equation}\label{graph:upper}
+ QT^N_H<QF_0\le QF_b\le F_{b+1}<V_0,\qquad
+ lQT^N_H<lV_0\le lV_2\le V_3<s .
+\end{equation}
+于是从 $O$ 至 $T^N$ 的整段都可施 $Q$ 和 $lQ$。
+
+对 $T$ 的守卫施 $Q$，在 $QT$ 得 $B^\eps(Qx',Qy)$。从 $U_0$ 对 $x$ 作用得到 $Qx$，因 $Q$ 固定 $O_0$ 以下，特别固定 $x$ 的格，由引理 \ref{pre} 在 $QU_0$ 有 $Qx\preceq x$。又 $QU_0>QO_0=F_0$，故
+\[
+ Qx'=J(Qx)\preceq Jx\qquad\text{在 }JQU_0=QT_0 .
+\]
+右端的 $Jx$ 可从 $F_0$ 的延展输入开始计算，先到 $JF_0=QPO_0$ 再延至 $QT_0$，这由槽合成保证。同样 $Qy\preceq y$。守卫单调性给出 $B^\eps(Jx,y)$。
+
+再施 $l$。它固定 $F_0$ 以下，故 $F_0$ 的输入 $x$ 在 $lF_0=V_0$ 只是延展，$y$ 也只是延展。因 $l\bat J=(lQ)\bat P$，取
+\[
+ W=lQ,\qquad A=lQO,\qquad C=lQPO,\qquad
+ S^i=lQT^{i-1}\quad(1\le i\le N+1).
+\]
+由边的传递性有 $C\to S^1$，由 \eqref{graph:upper} 有 $S^{N+1}_H<V_3$。$W$ 固定 $a_c$ 以下，且 $A_i=lF_i=V_i$ 对 $i\le2$ 成立。于是 \eqref{graph:read} 的各项齐备，$V$ 有读数，与沿边传到 $V$ 的拒绝矛盾。
+
+\lead{从读数到实际像的守卫}
+设 $R^\eps(Z,x,y)$ 与 $KB^\eps(x',y)$ 在 $T$ 成立。取 \eqref{graph:read} 的 $W,A,C,S^i$。这次取 $O\to T$ 的 $b+1$ 位见证 $Q$，置
+\begin{equation}\label{graph:IJ}
+ I=Q\bat W,\qquad J=Q\bat P,\qquad L=Q\bat Q,\qquad
+ M=I\bat J=Q\bat(W\bat P).
+\end{equation}
+有
+\[
+ QS^{N+1}_H<QT_3\le QT_b\le T_{b+1}<s .
+\]
+因此 $QA\to QC\to QS^1\to\cdots\to QS^{N+1}$ 是完整链。$QO,QPO,QU$ 也都完整，因为这三列的原顶坐标都小于 $T_0$。对 $QT$ 则只使用以下前缀等式
+\begin{equation}\label{graph:prefix}
+ \begin{aligned}
+ IT_i&=QA_i,& JT_i&=QPO_i,& IJT_i&=QC_i &&(i\le b),\\
+ QT_i&=LT_i=QA_i,& M(QA_i)&=QC_i && &&(i\le2).
+ \end{aligned}
+\end{equation}
+第一行分别用 $T_i=QO_i$、$A_i=WO_i$、$C_i=WPO_i$ 和 \eqref{acteq}。第二行用 $T_i=A_i$ 及 $MI=IJ$。$Q$ 固定 $O_0$ 以下，$I$ 固定 $Qa_c=a_c$ 以下，$L$ 固定 $QO_0=T_0$ 以下。因而这三行都固定 $x,y,x'$ 的格。
+
+将 \eqref{graph:read} 的守卫施 $Q$，用 $MQ=Q(W\bat P)$，在 $QS^1$ 得到
+\begin{equation}\label{graph:first}
+ B^\eps(M(Qx),Qy).
+\end{equation}
+这里 $Qx$ 从 $T_0=A_0$ 算到 $QA_0$，再由 $M$ 送到 $QC_0$。另一方面，$KB^\eps(x',y)$ 的秩至多为 $b$，由 \eqref{graph:prefix} 第一行可用 $I$ 将它从 $T$ 搬到 $QA$，沿两边传到 $QS^1$，得到
+\begin{equation}\label{graph:last}
+ KB^\eps(Ix',Iy).
+\end{equation}
+
+\lead{同格比较}
+要应用引理 \ref{graph:path}，先把两端的第一分量在 $QS^1_0$ 接起来，
+\begin{equation}\label{graph:walk}
+ M(Qx)\preceq Mx\succeq M(Ix)=I(Jx)
+ \preceq Jx\succeq Qx'\preceq x'\succeq Ix' .
+\end{equation}
+这里 $Mx$ 从 $QA_0$ 的延展输入起算，$Jx$ 从 $T_0$ 起算。前两步在 $QA_0$ 用 $Qx,Ix\preceq x$ 再施 $M$。中间的等号由 $MI=IJ$ 给出。因 $Q$ 固定 $\Cell(x)$ 和 $P\Cell(x)$，有 $J\Cell(x)=P\Cell(x)$，故 $I$ 也固定 $Jx$ 的格，给出第三步。第四步 $Qx'\preceq Jx$ 须从 $U_0$ 对 $x$ 施 $Q$。此时
+\[
+ T_0=QO_0<QU_0,\qquad JQU_0=QT_0=QA_0 .
+\]
+在 $QU_0$ 用 $Qx\preceq x$，施 $J$ 即得 $Qx'=J(Qx)\preceq Jx$。右端先把 $x$ 从 $T_0$ 延至 $QU_0$ 再施 $J$，与从 $T_0$ 施 $J$ 再延展相同。末两步用 $Q,I$ 固定 $x'$ 的格。这样第一分量始终在格 $P\Cell(x)$。第二分量由
+\[
+ Qy\preceq y\succeq Iy
+\]
+连接。先固定第二分量为 $Qy$，再固定第一分量为 $Ix'$，总共八步。
+
+\lead{路径上的低资格}
+逐项核查至关重要。$Qx,Qy,Qx'$ 由 $Q$ 从 $T$ 搬到 $QA$，$Ix,Iy,Ix'$ 由 $I$ 搬到 $QA$。延展的 $x,y,x'$ 则由 $L$ 搬到 $QA$。这里仅用到 \eqref{graph:prefix} 中下标至二的等式，因为 $H_x$ 等低资格的最高秩为二。再由 $M$ 将 $QA$ 的低资格搬到 $QC$，便得 \eqref{graph:walk} 前三个标签的低资格。
+
+对 $Jx$，先由 $J$ 搬到 $QPO$。设 $D$ 是 $PO\to T$ 的二位见证，则 $Q\bat D$ 固定 $QPO_0$ 以下，将 $QPO$ 的头两项送到 $QA$ 的头两项，且
+\[
+ (Q\bat D)(QA_1)=QDT_1\le QT_2=QA_2<s .
+\]
+这就足以由协变和末位上闭将 $KS_1$ 传到 $QA$。$S_2$ 只需延展。最后沿完整边传到 $QS^1$。整个论证没有要求 $QT_H<s$，也没有把高秩的拒绝沿 $Q$ 从 $T$ 搬到 $QA$。
+
+现在由引理 \ref{graph:path} 在 $QS^1$ 至 $QS^{N+1}$ 的 $N$ 条边上用 \eqref{graph:first} 和 \eqref{graph:last} 闭合。由此两个方向的宽末位测试均通过。回到原来的链，因 $T\to F'$ 且 $V_H<F'_0$，传递规则给出 \eqref{graph:commands}。
+\end{proof}
+
+\subsection{任意新输入与记录的资格}
+
+\begin{prop}\label{graph:qual}
+若格 $d,c$ 在 $O$ 已完整合格，$d,Pd<c$，则从 $O$ 起的同步链至多再用 $N+g+11$ 条边，可以在 $c$ 上取得指定来源的完整合格标签 $Z$。此界与将来输入的名字无关。
+\end{prop}
+\begin{proof}
+在 \eqref{graph:chain} 中取 $U$ 为 $PO$ 的紧接后继，$T=PU$。因 $r(\lambda)<U_0$，引理 \ref{graph:legal} 已给出 $U_0$ 的原始记录 $Z$，此时尚未要求它有资格。在 $F'$ 后接 $g+2$ 边至 $G$，再接一边至 $G'$。
+
+在 $U$ 以 $G_H$ 作宽末位验证 $L_0,D_2$。先任取一个将 $G_H$ 送到 $s$ 以下的作用。搬运从 $O$ 到 $G$ 的整段，将来源、同步行和名字值分别换成它们的像。仍用原字母。此时才在新的 $U_0$ 取任意两个有低资格的输入 $x,y<c$。若 $x\not<d$，两读数常假、真，两个命令的前提分别已冲突。若 $x<d$，用下一列 $T=PU$ 暂取 $x'=Px$。这里无须为 $x,y$ 找原像，也无须预先登记配对。引理 \ref{graph:compare} 给出 $F'$ 上的四个普通命令。
+
+若 $L_0$ 的两读数前提同真，将它们传至 $F'$。暂加 $B^+(x',y)$，由守卫冲突抽象得 $KB^-(x',y)$，用 $g+1$ 边，与负号的第二个命令冲突。抽象去临时前提，得 $KB^+(x',y)$，与正号的第二个命令冲突，共 $g+2$ 边。若 $D_2$ 的两拒绝前提同真，由两个第一命令分别在一边内抽象得 $KB^+(x',y),KB^-(x',y)$，再用 $g$ 边闭合。这两段都是以现有标签为参数的普通推理，抽象时没有附加同步条件。
+
+故宽末位测试成立。因 $G_H<G'_0$，用 $U\to G'$ 将两命令传成普通的 $L_0,D_2$，$E_c$ 也由 $O$ 传来。再用引理 \ref{graph:legal} 后的推论，费两边得到完整资格。由 $O$ 至 $T$ 三边，由 $T$ 至 $F'$ 有 $N+3$ 边，其后为 $(g+2)+1+2$ 边，合计如述。
+\end{proof}
+
+\subsection{保留来源的开放调度}
+
+给条件增加一张有限表，每行是三个名字 $(d,c,Z)$，称为图标记。写入前已给 $d$ 指定像名 $d'$，普通要求包括 $d,d'$ 为正、$d,d'<c$、$\Cell(Z)=c$ 及各名字的完整资格。每份实现另带一段有限前史，和当前的链连成同一行 $P$ 同步的一条可用链。前史不计入 \eqref{open} 所要求的剩余长度。每个标记在前史中指定一条相邻边 $O\to PO$，其第二列严格早于当前首列。要求 $d,c$ 的格坐标在 $O_0$ 已可用，$d,Pd<c$，而 $Z$ 在当前首时刻的值恰为这条边给出的原始记录。格的恒等延展保留坐标，且当前配对保证 $Pd=d'$。不要求后加的名字在前史上已有指派。前史的长度和指定边的位置只属于当次实现。
+
+\begin{lemma}\label{graph:schedule}
+采用以上实现要求后，原来的各项开放扩张仍成立，而且每个已确定为正的格名都可添加一个图标记并保持开放。
+\end{lemma}
+\begin{proof}
+初始条件用空表和空前史。对保留旧条件的操作逐一检验。
+
+\lead{截尾及命名}
+截下的前段移入前史，旧同步边位置保留。旧配对由 \eqref{tail} 保持，$Z$ 的恒等延展仍为同一来源的记录。增加像名仍只用下一列，此前的列不要求含新名字。
+
+\lead{共同作用}
+若保留的当前段末顶经 $A$ 作用后未饱和，前史的坐标更低，故可一并施 $A$。同步行换成 $A\bat P$，由 \eqref{conj}，全部标记边仍同步，旧配对仍成立。引理 \ref{graph:legal} 及 \eqref{graph:source} 保证每个 $Z$ 的像正好是变换后来源的记录。
+
+\lead{失败抽象}
+在引理 \ref{fails} 中，若失败长度为 $m$，压缩所用的 $A=JQ$ 将旧链的前 $m$ 边及全部前史同时搬运，\eqref{compression} 给出的界足够。$Q$ 固定原首时刻以下，故每个旧名字的压缩像与先延展到测试列再施 $J$ 的值相同。对 $Z$，这里要用引理 \ref{graph:slots} 和引理 \ref{graph:legal} 给出的原始记录相等，只有两号在当前前缀相同并不足够。新绑定输入在压缩首时刻直接取值，未附加标记或配对要求。于是同一矛盾证明给出失败抽象。原有选号、取见证、一元理解和数域任务都只用上述操作及普通类型推理。数归纳中在短列上只传递普通类型，无须将短列另作带前史的实现。
+
+\lead{添加标记}
+先给 $d$ 指定像 $d'$，再给 $d,d'$ 取共同严格上格 $c$。在所得实现当前的首列 $O$，由配对得 $Pd=d'$。在足够高、足够长的旧实现中用命题 \ref{graph:qual}，给所得完整合格记录取鲜名 $Z$。把用过的前段移入前史，指定它的前两列为这条标记的来源。余下的链长可任意指定，故带此标记的条件开放。以后由通常的任务给 $Z$ 本身指定像。
+\end{proof}
+
+图标记、前史和来源前缀都用有限表编码。验证一个标记时，在原始域上先算 \eqref{graph:read}，再算 \eqref{graph:store}，最后按时刻递减核对编号。所有见证搜索以给定的表和列高为界。前史本身作为实现码的一部分给出，检查时只需按其长度检验。于是 \eqref{open} 仍由固定的算术公式表示。给每个正格名增加一次图任务，照 \eqref{history} 按轮次处理。引理 \ref{graph:schedule} 使存在性、唯一性和共同阶段的归纳逐项成立。
+
+\begin{proof}[定理 \ref{thm:graph} 的证明]
+按加强的调度作选号并取商。引理 \ref{truthlem} 的真值推理及命题 \ref{embed} 的配对推理均保留。特别地，固定 $R$ 任意两个位置，在高于待比较标签的格上一元理解余下位置，便知 $\simeq$ 在该位置保持 $R$。这适用于全部三个位置，包括容器。底标签的同格预序就是相等，数副本及其对应关系也仍固定。
+
+固定正格 $d$ 的标记 $(d,c,Z)$。任取两个标签名 $x,y$，无论它们先于还是后于标记出现。若 $x\not<d$ 或 $y\not<c$，由格限制知读数为负，且在 $x<d$ 时 $hx<hd<c$，故 \eqref{graph:result} 在这些情形成立。
+
+其余情形取 $x$ 的像名 $x'$。把标记、配对 $(x,x')$、有关格序、$R(Z,x,y)$ 的号及 $x'\simeq y$ 的号放进同一阶段，取充分长、充分高的实现。当前首列记作 $U$，下一列 $T=PU$。来源 $O,PO$ 在前史中，$\res{x'}{T_0}=Px$。于是引理 \ref{graph:compare} 的假设齐备。若读数为 $\eps$ 而等号为 $-\eps$，将两号及完整资格传至 $F'$。由引理 \ref{graph:path} 的完整资格断言及抽象得 $KB^\eps(x',y)$，与读数和 \eqref{graph:commands} 的第二个命令冲突。故两号相同。取商后 $x'$ 代表 $hx$，得 \eqref{graph:result}。
+
+这里先由一个标记固定 $Z$，再对每一对名字取共同实现。证明无需在一次有限实现中容纳所有将来的输入。
+\end{proof}

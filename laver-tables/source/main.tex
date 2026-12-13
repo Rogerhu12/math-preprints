@@ -1,0 +1,134 @@
+% !TeX program = xelatex
+% Run latexmk -pdf main.tex with the included .latexmkrc.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=16pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,booktabs,array,xcolor,fancyhdr,titlesec,needspace}
+\IfFontExistsTF{Noto Serif CJK SC}
+  {\setmainfont{Noto Serif CJK SC}[BoldFont={Noto Serif CJK SC Bold}]}
+  {\setmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf]}
+\IfFontExistsTF{Noto Sans CJK SC}
+  {\setsansfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]}
+  {\setsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]}
+\setmonofont{lmmono10-regular.otf}
+\IfFontExistsTF{Noto Serif CJK SC}
+  {\newcommand{\latinword}[1]{#1}}
+  {\newfontfamily\latinface{lmroman10-regular.otf}
+   \newcommand{\latinword}[1]{{\latinface #1}}}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1.15pt
+\definecolor{ink}{HTML}{163954}
+\definecolor{greenblue}{HTML}{12665F}
+\usepackage[unicode,colorlinks,linkcolor=ink,urlcolor=greenblue,citecolor=greenblue,
+  bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=1,
+  pdftitle={经典 Laver 表与有界 Wholeness 公理},
+  pdfsubject={首行周期无界性与统一算术反射的双向归约}]{hyperref}
+\usepackage{bookmark}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2pt plus 0.4pt}
+\linespread{1.23}
+\raggedbottom
+\emergencystretch=2em
+\clubpenalty=7500 \widowpenalty=7500 \displaywidowpenalty=7500
+\allowdisplaybreaks[1]
+\setcounter{secnumdepth}{2}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{\thesection}{.8em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{greenblue}}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus .4ex}{.6ex}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{}}
+\fancyhead[L]{\small\sffamily\color{ink}经典 Laver 表与有界 Wholeness 公理}
+\fancyhead[R]{\small\sffamily\color{ink}\leftmark}
+\fancyfoot[C]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newtheoremstyle{zh}{6pt}{5pt}{\normalfont}{}{\sffamily\bfseries\color{ink}}{．}{.4em}{}
+\theoremstyle{zh}
+\newtheorem{lemma}{引理}[section]
+\newtheorem{prop}[lemma]{命题}
+\newtheorem{defn}[lemma]{定义}
+\newtheorem*{mainthm}{主定理}
+\renewenvironment{proof}[1][证明]{\par\pushQED{\qed}\normalfont
+  \noindent{\sffamily\bfseries\color{ink}#1}\quad\ignorespaces}
+  {\popQED\par\smallskip}
+\renewcommand{\refname}{参考文献}
+\newcommand{\lead}[1]{\par\noindent{\color{ink}\sffamily\bfseries #1}\quad}
+\newcommand{\PA}{\mathsf{PA}}
+\newcommand{\ZF}{\mathsf{ZF}}
+\newcommand{\ZFC}{\mathsf{ZFC}}
+\newcommand{\LT}{\mathrm{LT}}
+\newcommand{\CL}{\mathrm{CL}}
+
+\newcommand{\Con}{\operatorname{Con}}
+\newcommand{\Prf}{\operatorname{Prf}}
+\newcommand{\Sat}{\operatorname{Sat}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\Ord}{\operatorname{Ord}}
+\newcommand{\Def}{\operatorname{Def}}
+\newcommand{\num}[1]{\overline{#1}}
+\newcommand{\cc}{\mathfrak c}
+\newcommand{\ddc}{\mathfrak d}
+\newcommand{\Cell}{\operatorname{cell}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\act}{\mathcal M}
+\newcommand{\fa}{\Rightarrow_{\mathrm{fin}}}
+\newcommand{\res}[2]{#1|_{#2}}
+\newcommand{\bd}{\mathbf 0}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\pair}[1]{\langle #1\rangle}
+\newcommand{\cp}[1]{\ulcorner #1\urcorner}
+\newcommand{\ax}{\operatorname{Ax}}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\opn}{\operatorname{Open}}
+
+\newcommand{\Seq}{\operatorname{Seq}}
+\newcommand{\satset}{\operatorname{Sat}_{\rm set}}
+\newcommand{\nm}{\operatorname{Num}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\UU}{\mathcal U}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\bat}{\mathrel{\triangleright}}
+\newcommand{\tru}{\mathsf t}
+\newcommand{\fls}{\mathsf f}
+\newcommand{\linkref}[2]{\hyperref[#1]{#2}}
+
+\newtheorem{theorem}[lemma]{定理}
+\newtheorem{cor}[lemma]{推论}
+\newtheorem{remark}[lemma]{注}
+\newcommand{\Wzero}{W^-}
+\newcommand{\Wplus}{W^+}
+\newcommand{\THuge}{T_{\rm H}}
+\newcommand{\TE}{T_E}
+\newcommand{\RFN}{\operatorname{RFN}}
+\newcommand{\prov}{\operatorname{Pr}}
+\newcommand{\WA}{\mathrm{WA}}
+\newcommand{\Th}{\operatorname{Th}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\providecommand{\upharpoonright}{\restriction}
+\newcommand{\Num}{\operatorname{Num}}
+\renewcommand{\contentsname}{目录}
+\setcounter{tocdepth}{1}
+\setlength{\hfuzz}{0pt}
+\begin{document}
+\input{front}
+\input{setup}
+\input{tables}
+\input{upper}
+\input{finite}
+\input{names}
+\input{numbers}
+\input{graph}
+\input{sets}
+\input{omega}
+\input{lower}
+\input{transfer}
+\input{strength}
+\input{choice}
+\input{huge}
+\input{forcing}
+\input{lift}
+\input{comparison}
+\input{growth}
+\input{references}
+\end{document}

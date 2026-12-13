@@ -1,0 +1,34 @@
+\section{选择公理与大基数比较}\label{sec:choice}
+令 $\TE^+=\TE+\mathrm{AC}$，令 $W^{+,\rm cof}$ 表示在 $\Wplus$ 上加第 \ref{sec:transfer} 节的共尾公理。下文把比较分成三个层次。给定两个含有算术解释的理论 $S,T$，如果在 $\PA$ 内对每个算术闭句码 $a$ 都有
+\begin{equation}\label{choice:direction}
+ \prov_S(\widehat a)\longrightarrow\prov_T(\widehat a),
+\end{equation}
+则同一元理论证明 $\RFN^{\rm arith}_{\Sigma^0_1}(T)\to\RFN^{\rm arith}_{\Sigma^0_1}(S)$，也证明 $\Con(T)\to\Con(S)$。前者把每个闭数码实例代入，后者取算术矛盾并用两个解释都验证 $0\ne1$。若只知一致性蕴涵，不能据此对带真全称前提的证明作同一转换。
+
+\begin{prop}\label{choice:plus}
+在 $\PA$ 内对全部算术闭句码有
+\[
+ \prov_{\Wzero}(\widehat a)
+ \ \longrightarrow\ \prov_{\Wplus}(\widehat a)
+ \ \longleftrightarrow\ \prov_{\TE^+}(\widehat a)
+ \ \longleftrightarrow\ \prov_{W^{+,\rm cof}}(\widehat a).
+\]
+\end{prop}
+\begin{proof}
+首项转移用公理包含。其余各项由定理 \ref{thm:transfer} 的同边加选择版本得到。具体说，从 $\TE^++\neg\widehat a$ 的一致性出发，构造的 $M$ 满足选择。$M$ 中秩层 $V_{u_i}$ 里的非空集族有选择函数，其图的秩至多为该族的秩加固定有限数，仍在 $V_{u_i}$ 中。因此各层及其初等并均满足选择，混合语言的可靠性验证只多一个纯句。
+\end{proof}
+
+\subsection{无选择一侧能传递到哪里}
+先说明有限临界列在纯理论中的作用，参照 \cite{jm} 第八节的共尾思想。这里只使用定理 \ref{thm:transfer} 证明中构造的并。术语“可扩基数”在此取如下纯公式。对每个 $\alpha>\kappa$ 都有 $\beta$ 和初等嵌入 $f:V_\alpha\to V_\beta$，其首动序数为 $\kappa$ 且 $f(\kappa)>\alpha$。
+
+\begin{prop}\label{choice:extend}
+设 $T_{\rm ext}^-$ 为 $\ZF$ 加“可扩基数在序数中无界”。在 $\PA$ 中有
+$\prov_{T_{\rm ext}^-}(\widehat a)\to\prov_{\Wzero}(\widehat a)$，对所有算术闭句码成立。
+\end{prop}
+\begin{proof}
+在定理 \ref{thm:transfer} 的记号中，若 $\Wzero$ 不证 $\widehat a$，就有 $M,e,D_i,D$ 及其纯满足谓词，且 $D$ 不满足 $\widehat a$。证明 $D$ 认为 $u_0$ 可扩。给定 $D$ 中的 $\alpha>u_0$，取外层 $r$ 使 $\alpha<u_r$。在 $M$ 中，$e$ 的临界列至少可取到 $u_{2r+2}$。于是对 $0\le l\le r$，由 $\alpha<u_r$ 得 $e^l(\alpha)<u_{r+l}$。用 $M$ 内的集合递归取 $e^r$ 在 $V_\alpha$ 上的限制 $f$。每一步限制的初等性来自相对化，复合后 $f:V_\alpha\to V_{e^r(\alpha)}$ 初等，$f(u_0)=u_r>\alpha$，且 $f$ 固定 $u_0$ 以下。这里 $r>0$。
+
+$f$、两秩层及其集合满足关系在 $M$ 中都属于更高的 $V_{u_{2r+2}}$。对传递 $\ZF$ 层，集合初等性绝对，因各层有相同语法自然数、相同有限参数列，对固定集合结构的满足关系由公式递归唯一决定。故该见证在这一层被验证，用 \eqref{transfer:3} 及初等并即得 $D$ 中所需的纯断言。由 $j$ 对这个纯公式初等，$u_i$ 逐个均可扩，且在 $D$ 中无界。对 $T_{\rm ext}^-$ 的纯证明按行验证即得结论。这里可以用 $2r+2$，原因是 $r$ 是外层下标。我们没有对一个任意模型内的全部自然数假设临界列存在。
+\end{proof}
+
+Jeon 与 Matthews \cite{jm} 在引理 8.3 之后讨论用 Woodin 强迫保持可扩基数所给的带选择一致性下界。上述命题只沿初等并验证无选择的纯后果。要把 $\ZF$ 换成 $\ZFC$，还须论证如何使相关秩层满足选择并保留所需嵌入。仅取 $L$ 或 $\mathrm{HOD}$ 不能从 $j\upharpoonright A$ 在原模型中是集合推出它在相应内模型中仍是集合。

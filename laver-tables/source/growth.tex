@@ -1,0 +1,404 @@
+\clearpage
+\section{单次首行周期门槛的最终支配性}\label{sec:growth}
+
+在 $\PA+\LT$ 中定义
+\[
+ q(k)=\min\{s\ge1:p_s\ge2^k\},\qquad
+ j_*(t)=q(t+1)-1,\qquad \lambda_i=j_*^{\,i}(0).
+\]
+第二个等式与第 \ref{sec:tables} 节相符，因为 $p_s$ 是二幂。
+下文对 $q$ 及迭代的使用都可展开为有限计算表的存在性和唯一性。
+$\LT$ 保证每一步能继续，对表长归纳即得任意给定长度的计算。
+
+\begin{theorem}[有界矩阵的见证界]\label{growth:main}
+令 $S$ 为定理 \ref{comparison:all} 中任一理论，特别可取定义 \ref{huge:def} 的 $\THuge$。
+在 $\PA+\LT$ 中，对任意有界算术矩阵 $\theta(\vec z,x,y)$、适长的数参数表 $\vec a$ 及证明码 $d$，有
+\begin{equation}\label{growth:bound}
+\begin{aligned}
+ &\Prf_S\!\left(d,\cp{\widehat{\forall x\,\exists y\,\theta(\overline{\vec a},x,y)}}\right)\\
+ &\qquad\Longrightarrow\quad
+ \exists k_0\ge1\ \forall x\ge k_0\ \exists y<q(x)-1\quad
+ \Tr_{\mathrm{bd}}(\theta,\vec a,x,y).
+\end{aligned}
+\end{equation}
+这里对矩阵也量化其码，允许未用的变量，求值时按自由变量表取对应子列。阈值在输入 $x$ 之前选取。
+\end{theorem}
+
+由式 \eqref{comparison:pr}，前件蕴涵存在 $\TE$ 对同一译句的证明。反射只保证存在见证。
+为得到数值界，先固定一个数名 $u$，证明某个长度的每份初始实现都能给它的值找到小于表级 $s$ 的见证。
+然后对每个充分大的 $x$ 构造这样一份实现，使 $u$ 取值 $x$ 且 $s\le q(x)-1$。
+构造分两段。前段很长，使 $x$ 进入可用数的范围。后段用同一行同步，其所需长度与 $x$ 无关。
+
+\subsection{一个长度控制所有初始实现}
+
+在引理 \ref{initial} 的条件上加一个数名 $u$ 及其底副本名 $v$，要求 $\Num(v,u)$ 的正号，
+给二者各配自身。保留零、零的底副本和原来的格及配对。不同名字允许同值。
+记此条件为 $C_*$。固定 $H_*\ge11$，使它覆盖初态各秩以及式 \eqref{graph:cost} 后规定的全部高度下界。
+以下实现均要求 $H\ge H_*$。用 $\RR_*(\ell,w)$ 表示 $C_*$ 的一份 $\ell$ 边实现，要求图标记表和前史均空。
+写 $s_w$ 为其表级，$\nu_w$ 为其赋值。
+
+\begin{lemma}\label{growth:length}
+在 $\PA+\LT$ 中，若存在 $\TE$ 对式 \eqref{growth:bound} 前件中译句的证明码，则
+\begin{equation}\label{growth:test}
+ \exists\ell\ge1\ \forall w\ \Bigl(\RR_*(\ell,w)\ \longrightarrow\
+ \exists y<s_w\ \Tr_{\mathrm{bd}}(\theta,\vec a,\nu_w(u),y)\Bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+若结论失败，则每个长度均有反例实现。对从 $C_*$ 起的每个条件保留 $u,v$，在第 \ref{sec:graph} 节带图标记和前史的实现检验上，始终附加
+\begin{equation}\label{growth:bad}
+ \forall y<s_w\quad \neg\Tr_{\mathrm{bd}}(\theta,\vec a,\nu_w(u),y).
+\end{equation}
+仍按 \eqref{open} 定义开放性。由反设，$C_*$ 在此意义下开放。空前史只用于提供初始实现，后续允许任意合法前史。
+式 \eqref{growth:bad} 只检查当次实现，$s_w$ 不充当辅助语言的数名。
+$\theta,\vec a$ 是整个调度的固定算术参数。第 \ref{sec:numbers} 节的求值算法适用于这项检查，即使中间数大于 $s_w$ 也照常计算。
+以下核实在这一限制下重作构造所用的各步。
+
+\lead{截尾和同时作用}
+在一份实现内，任何数名在更晚的时刻及所有允许的作用槽上都取原值。
+副本在相应槽上仍为该数的副本。截去首段时将它移入前史，留下至少一条边，旧配对由 \eqref{tail} 保留。
+增加像名先用下一列，旧的 $u,v$ 无须重新赋值。截短末段也不改表级或赋值。
+若 $AT^m_H<s$，其中 $1\le m\le\ell$ 且 $A\in\act$，把截至第 $m$ 列的链连同更早的前史一起搬运。
+由 \eqref{conj}，$A\bat P$ 同步整段，且全部旧名字取同一个作用的像。特别地，
+$s$、$\nu(u)$ 在这些操作中都不变，所以 \eqref{growth:bad} 保持。
+
+\lead{失败抽象、未来槽和图}
+如引理 \ref{fails}，若新增前提在长度 $m$ 无实现，为留下 $\ell$ 条边，先取链长至少 $m+1+\ell$ 且高度覆盖所有新旧秩的旧实现。
+若待加的命令在第 $m+1$ 列失败，式 \eqref{compression} 只需使 $A=JQ$ 在第 $m$ 列的顶坐标未饱和。
+此时可以作上段的同时作用。$Q$ 固定原首时刻以下，故旧参数在压缩首列的值就是先延展到测试时刻再施 $J$ 的值。
+图标记的每条来源边也同时变换，由 \eqref{graph:source}、引理 \ref{graph:slots} 和 \ref{graph:legal}，
+图标签连同全部未来槽正是新来源的记录。新绑定输入是尚无配对义务的鲜名，完整资格列在前提中，直接在压缩首列取值，\eqref{growth:bad} 只涉及旧数名，因而这确实给出被排除的 $m$ 边实现。
+图标记的新增仍按引理 \ref{graph:schedule} 从当前同步链指定来源，将已用的前段移入前史。
+以后才引入的参数只在当时的首列要求资格。
+原始域及其对所有 $Jt\le v'<s$ 的槽检验完全保留，侧条件没有删去任何候选标签或限制命令所测试的作用。
+
+\lead{调度和商}
+选号、命名见证、理解及数域任务于是仍可用上述操作保持开放。
+特别是 \eqref{step:cmd} 仍允许同时绑定两个新数，\eqref{num:witness} 仍可在旧可用数的初段内取值。
+引理 \ref{num:ind} 的短列上只传递普通类型。按 \eqref{history} 取最小的开放扩张，
+对任意内部长度的任务历史作算术归纳，仍有唯一历史及有限多项的共同阶段。
+这里始终允许不同的实现取不同的 $\nu(u)$。
+故引理 \ref{truthlem}、命题 \ref{embed}、\ref{num:truth} 和定理 \ref{thm:graph} 的证明
+在这一调度中同时成立。第 \ref{sec:cuts} 至 \ref{sec:power} 节只使用所得结构的这些性质来构造外延商 $N$。
+命题 \ref{zfminus}、\ref{powerset} 仍验证 $\ZF$，引理 \ref{crit} 仍给出临界点，
+命题 \ref{omega:ident} 和 \ref{prop:amenable} 分别给出数域的识别和限制图。
+引理 \ref{lower:scheme} 和推论 \ref{lower:puresound} 只依赖这些结论和纯语言的满足谓词，
+因而适用于这个 $N$ 及所给的 $\TE$ 证明码。
+
+\lead{取回见证}
+用 $\Sat_N$ 的全称方程将输入取为 $[\beta(u)]\in\omega^N$。
+再用存在方程取见证，由命题 \ref{omega:ident} 可将它写成 $[\beta(w')]$，其中 $w'$ 是数名。
+各参数 $a_i$ 则如引理 \ref{lower:witness} 那样由零起取 $a_i$ 次后继名，得到 $u_i$。
+由命题 \ref{num:truth}，$B_\theta(\vec u,u,w')$ 被选为正号，变量表按需取子列。
+将这个号、$u,w'$ 及全部参数的零与后继原子放入同一阶段，再取该阶段的\textbf{一份}实现。
+若商上选了不同的代表名，同时放入相应数等号的正号，使原名与代表名在本次实现取相同的值。
+沿后继链得 $\nu(\vec u)=\vec a$。于是这份实现既满足 \eqref{growth:bad}，又满足
+\[
+ \Tr_{\mathrm{bd}}(\theta,\vec a,\nu(u),\nu(w')),\qquad
+ \nu(w')\le e(\nu(w'))<T^0_0<s .
+\]
+最后的不等式来自第 \ref{sec:support} 节的可用性。矛盾。
+全程没有把 $u$ 指定成某个背景数码，也没有要求 $\omega^N$ 中每个数都由背景数码给出。
+\end{proof}
+
+同一长度还控制一份实现中的全部可用输入。事实上，取引理 \ref{initial} 的初态在这个长度、高度至少 $H_*$、前史及图标记表均空的任一实现。
+每当 $e(x)<T^0_0$，就可在原有赋值上补入 $u=x$ 和 $v=\beta(x)$ 及其自配对。
+因此同一个 $s$ 对所有这些 $x$ 都给出小于 $s$ 的见证。以下要找的是容得下给定 $x$ 而 $s$ 又足够小的实现。
+
+\input{growth-scale}
+
+
+\subsection{带共同前缀的长链}
+
+从这里起恢复 $s$ 为表级，$\ell$ 为同步边数。用大写字母表示带有代表行号的作用，乘积为从右向左的复合。
+写 $c_V$ 为首动点，恒等时取 $s$。由引理 \ref{acts}，
+\begin{equation}\label{growth:transport}
+ c_{V\bat U}=V(c_U),\qquad (V\bat U)V=VU .
+\end{equation}
+写 $U:\xi_0\mapsto\cdots\mapsto\xi_d$ 时，要求 $\xi_0=c_U$、$U\xi_i=\xi_{i+1}$（$i<d$）、各点严格增加且末点小于 $s$。
+若 $V\xi_d<s$，便能将这串点逐项施 $V$，用 $V\bat U$ 实现所得的一串箭头。
+本小节先在全部行作用中计算。
+
+\begin{lemma}\label{growth:line}
+任取 $r\ge1$，令 $b=\lambda_{r+2}$，取 $N=2^{2^m}\ge\max(4,b)$。
+在 $s=j_*(Nb)+1$ 层，有首动点为零的作用 $K$，记 $\alpha_i=K^i(0)$。
+置 $M=2^N$，则存在点和行使
+\begin{equation}\label{growth:lineeq}
+\begin{gathered}
+ 0=\alpha_0<\cdots<\alpha_r<t_0=\alpha_{r+1}
+    <t_1<\cdots<t_M=\alpha_{r+3}=s-1,\\
+ d_i:\ \alpha_0\mapsto\cdots\mapsto\alpha_r
+       \mapsto t_i\mapsto t_{i+1}\qquad (0\le i<M).
+\end{gathered}
+\end{equation}
+\end{lemma}
+\begin{proof}
+令 $J=J_1$。第 \ref{sec:tables} 节给出 $J(t)=\min(s,j_*(t))$。
+在 $A_3$ 中 $1*1=2,\ 1*2=4$，故 $j_*(0)=1,\ j_*(1)=2$，
+且 $j_*$ 严格递增，故 $j_*(i)\ge i+1$。
+
+先在任意 $s>j_*(i+1)$ 层构造
+\begin{equation}\label{growth:seed}
+ U_i:\quad 0\mapsto j_*(i)\mapsto j_*(i+1).
+\end{equation}
+取 $V=J\bat J_{2^i-1}$，$U_i=V\bat J$。
+$i=0$ 时 $V$ 为恒等，$i>0$ 时 $c_V=J(0)=1$，所以 $V0=0$。
+由引理 \ref{growth:shift} 和 \eqref{growth:transport}，
+$V1=VJ(0)=J(i)$，$V2=VJ(1)=J(i+1)$。
+将 $J$ 的前三点 $0,1,2$ 施 $V$ 即得 \eqref{growth:seed}。
+$U_i$ 在 $[0,j_*(i)]$ 上严格增加，故 $j_*(i+1)\ge2j_*(i)$，从而 $j_*(t)\ge2^t$。
+
+回到指定的 $s=j_*(Nb)+1$。由刚证的下界，$s>N^2$。
+置
+\[
+ V=J\bat J_{2^N-2},\qquad K=V\bat J .
+\]
+这次 $c_V=J(1)=2$，故 $V$ 固定 $0,1$，$c_K=0$。
+由引理 \ref{growth:scale}，当 $0\le t\le b\le N$ 时，
+\[
+ V(j_*(t))=VJ(t)=J(Nt)=j_*(Nt).
+\]
+由 $KV=VJ$，对 $1\le i\le r+3$ 得
+\begin{equation}\label{growth:alpha}
+ \alpha_i=V(\lambda_i)=j_*(N\lambda_{i-1}).
+\end{equation}
+这里 $\lambda_{i-1}\le b$，包括最后一步 $\lambda_{r+3}=j_*(b)<s$。因此
+$\alpha_1=1,\ \alpha_2=j_*(N),\ \alpha_{r+3}=s-1$。
+
+将 \eqref{growth:seed} 中 $0\le i<N$ 的各行同时用 $K^{r+1}$ 搬运。
+所得行 $w_i$ 满足
+\[
+ w_i:\ \alpha_{r+1}\mapsto v_i\mapsto v_{i+1},\qquad
+ v_i=K^{r+1}(j_*(i)),\quad v_0=\alpha_{r+2},\quad v_N=\alpha_{r+3}.
+\]
+最大像是 $v_N<s$。现在按 \cite[Lemmas 3--5]{dougherty1} 的拼接办法保留整个前缀。
+从 $K$ 开始，已有一行自 $\alpha_0$ 经 $\alpha_r$ 和 $\alpha_{r+1}$ 到 $v_0$。
+若已得到如 \eqref{growth:lineeq} 的 $2^i$ 行，起点 $\alpha_{r+1}$、终点 $v_i$，
+将它们全用 $w_i$ 搬运。$w_i$ 固定 $\alpha_0,\ldots,\alpha_r$，
+把起点送到 $v_i$，终点送到 $v_{i+1}<s$。
+把所得各行接在原有各行之后，长度加倍。做完 $N$ 次即得 \eqref{growth:lineeq}。
+\end{proof}
+
+\begin{lemma}\label{growth:products}
+给定 $H\ge11,\ f\ge1$，令 $\delta=1+H2^H$，$r=H+f\delta$。
+取引理 \ref{growth:line} 的数据，以 $K$ 为基行，$B=(\alpha_0,\ldots,\alpha_H)$。
+令 $L$ 为引理 \ref{long} 证明中由此基行构成的乘积。
+每当 $k\ge1$ 满足
+\begin{equation}\label{growth:budget}
+ k\delta(H+1)\le M ,
+\end{equation}
+就存在 $D_0=\id,D_1,\ldots,D_k$，给出高 $H$ 的边链
+\begin{equation}\label{growth:chain}
+ B\to D_1B\to\cdots\to D_kB\to D_kLB\to\cdots\to D_kL^fB ,
+ \qquad D_k\alpha_r\le s-1 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+先回顾 $R_j=K^j\bat K$，$u_0=H+1$，$u_j=\sum_{i<j}u_i-1$（$1\le j\le H$），
+$L=R_0^{u_0}\cdots R_H^{u_H}$，共 $\delta$ 个因子。
+引理 \ref{long} 中 $B\to LB$ 的见证只用到 $\alpha_{H+\delta}$。
+逐次搬运得到 $B\to LB\to\cdots\to L^fB$，末顶为 $\alpha_r<s$。
+要在这段之前添 $k$ 条边，不能假定 $L^k$ 在所需的点上未饱和。
+
+对 $0\le j\le H,\ i+j+1\le M$，置
+\[
+ V_{i,j}=d_{i+j}\cdots d_{i+1},\qquad Q_{i,j}=V_{i,j}\bat d_i ,
+\]
+其中 $V_{i,0}=\id$。当 $l+j\le r$ 时，$V_{i,j}\alpha_l=\alpha_{l+j}$。
+故 $c_{Q_{i,j}}=\alpha_j$。对 $j\le l<r$，把 $\alpha_l$ 写成
+$V_{i,j}\alpha_{l-j}$，用 \eqref{growth:transport} 得
+$Q_{i,j}\alpha_l=\alpha_{l+1}$。在更小的下标上它固定各点。因此
+\begin{equation}\label{growth:replace}
+ \begin{aligned}
+ Q_{i,j}\alpha_l&=R_j\alpha_l &&(0\le l<r),\\
+ Q_{i,j}t_i&\le Q_{i,j}(V_{i,j}t_i)
+       =V_{i,j}t_{i+1}=t_{i+j+1}.
+ \end{aligned}
+\end{equation}
+最后一步每次只对一对相邻点使用 \eqref{growth:lineeq}。
+
+写出 $k$ 份 $L$ 的乘积，从最右端起按施用次序把单个因子编号
+$p=0,\ldots,k\delta-1$。将第 $p$ 个因子 $R_j$ 换成 $Q_{p(H+1),j}$。
+把换完的各份从左到右记为 $L_1,\ldots,L_k$，令 $D_i=L_1\cdots L_i$。
+分别看一份和若干份的作用。
+\begin{enumerate}
+\item 每份单独作用于 $B$ 时，施用每一因子之前的下标至多为
+$H+\delta-1<r$。故 \eqref{growth:replace} 第一行给 $L_iB=LB$。
+\item $i>0$ 时 $D_i$ 最先施用的因子编号是 $p=(k-i)\delta$。
+从 $\alpha_r<t_0\le t_{p(H+1)}$ 开始，每施用一个因子，上界由
+$t_{p(H+1)}$ 变成 $t_{(p+1)(H+1)}$，用的是 \eqref{growth:replace} 第二行和 $j\le H$。
+由 \eqref{growth:budget}，全部指标都不超过 $M$，于是 $D_i\alpha_r\le t_M<s$。
+$i=0$ 时此界也成立。
+\end{enumerate}
+对 $0\le i<k$，以 $D_i$ 搬运 $B\to LB$，末顶的像至多为 $D_i\alpha_r$。
+由 $D_iLB=D_iL_{i+1}B=D_{i+1}B$ 得前段。再用 $D_k$ 搬运上述 $f$ 条边，
+同一个界保证整段未饱和。这给出 \eqref{growth:chain}。
+\end{proof}
+
+\subsection{容纳给定输入的同步实现}
+
+\begin{prop}\label{growth:initial}
+在 $\PA+\LT$ 中，对每个 $\ell\ge1$ 和每个 $H\ge\max(H_*,\ell)$，
+有 $x_0$ 使每个 $x\ge x_0$ 都有一份高度 $H$ 的 $\RR_*(\ell,w)$ 实现，满足
+\begin{equation}\label{growth:cost}
+ \nu_w(u)=x,\qquad s_w\le q(x)-1 .
+\end{equation}
+\end{prop}
+\begin{proof}
+置
+\[
+ f=4(2+\ell),\quad \delta=1+H2^H,\quad r=H+f\delta,\quad
+ b=\lambda_{r+2},\quad W=\max\{32,b,\delta(H+1)\}.
+\]
+这些量在给定 $x$ 前已经选好。取 $x_0=2+bW^2$。
+当 $x\ge x_0$ 时，取使 $Nb\le x-2$ 的最大尺度 $N=2^{2^m}$。
+最小尺度 $2$ 已合格，且尺度严格增加，故可作有界搜索。
+下一个尺度为 $N^2$，所以
+\[
+ bW^2\le x-2<N^2b,\qquad W<N,\qquad x-2<N^3 .
+\]
+取 $k=x+1$。由 $N\ge32$，
+\[
+ k\delta(H+1)\le (N^3+3)N\le 2N^4\le 2^N ,
+\]
+末步在 $32$ 检验后用 $(1+1/N)^4<2$ 归纳。因此可用引理 \ref{growth:products}。
+选定的表级满足
+\begin{equation}\label{growth:margin}
+ s=j_*(Nb)+1\le j_*(x-1)=q(x)-1 .
+\end{equation}
+这里用 $Nb\le x-2$ 以及 $j_*$ 的严格递增。保留这一位便得到所需的严格界。
+
+\lead{基列和数}
+本次的基行取 $K$ 的代表行号，其首动点为零，$\gamma_i=\alpha_i$（$i\le H$）。
+这是 \eqref{cl} 允许的非零行。首行仍用于定义 $q$。
+由边的传递性，\eqref{growth:chain} 除 $B$ 外的各列都是可用列。
+前 $x$ 条边各删去末坐标就给出计算 $e(x)$ 所允许的短链。
+再用第 $x+1$ 条边，得
+\begin{equation}\label{growth:etime}
+ x\le e(x)\le(D_xB)_{H-1}<(D_kB)_0 .
+\end{equation}
+计算 $e$ 时允许用全部行，第一个见证不必固定 $B$。此后的辅助结构仍只用
+$\act=\{A:\Fix(A,B_H+1)\}$。引理 \ref{num:available} 对这个基列照常适用。
+具体地，任一可用列 $T$ 的 $B\to T$ 的 $H$ 位见证 $Q$ 将 $B^-$ 送到 $T^-$。
+若 $e(n)<T_0$，则
+$Qe(n)<QT_0\le QT_{H-1}\le T_H<s$。
+取达到 $e(n)$ 的链施 $Q$ 搬运，再前接 $B^-\to T^-$，即得 $e(n+1)<T_H$。
+搬运所得各短边的源首项至少是 $T_0>B_H$，故其见证都在 $\act$ 中。
+这也保证短链数归纳所需的作用范围。
+
+\lead{同一行和两个正格}
+令 $D=D_k$，$C_j=DL^jB$（$0\le j\le f$）。取
+\[
+ P=D\bat(L^4),\qquad T^i=C_{8+4i}\quad(0\le i\le\ell).
+\]
+由 \eqref{acteq}，$P$ 固定 $D\alpha_0=(C_0)_0$ 以下，因而属于 $\act$。
+由 $PD=DL^4$ 得 $PC_j=C_{j+4}$（$j+4\le f$）。
+故 $T^0\to\cdots\to T^\ell$ 逐边由同一行同步，最后的顶坐标是 $D\alpha_r<s$。
+
+在首时刻 $T^0_0$ 给两个格名指派坐标。取
+\[
+ p_{\cc}=(C_0)_0,\quad A^\cc_j=(C_1)_j,\qquad
+ p_{\ddc}=(C_4)_0,\quad A^{\ddc}_j=(C_5)_j\qquad(0\le j\le9).
+\]
+各边的严格间隔给出
+\[
+ B_H<p_{\cc}<A^\cc_0<\cdots<A^\cc_9
+       <p_{\ddc}<A^{\ddc}_0<\cdots<A^{\ddc}_9<T^0_0 .
+\]
+由 $C_1\to T^0$ 和 $C_5\to T^0$ 的十位见证，两格在首列满足 \eqref{elig}。
+两见证均在 $\act$ 中。又 $\Fix(P,p_{\cc})$，且 $\ddc$ 延展到 $T^1_0$ 后恰等于 $P\cc$，故格配对满足 \eqref{sync}。
+
+\lead{标签与前史}
+由 \eqref{growth:etime}，在首时刻 $T^0_0$ 可取 $u=x,\ v=\beta(x)$，零及其底副本也可用。
+底格始终合格，底副本两位为假、真，域外读数恒为假、真。每个允许的未来槽
+$(v',A)$ 都有 $v'\ge AT^0_0\ge T^0_0$，故原数仍可用，该槽取同一数的副本，
+完整资格和与自身的配对均成立。这就满足 $C_*$ 的全部要求。
+只把 $T^0,\ldots,T^\ell$ 放进实现，图标记表和前史取空。
+此前用于 \eqref{growth:etime} 的长链不承担同步义务，也不计入长度 $\ell$。
+这就以 \eqref{growth:margin} 给出 \eqref{growth:cost}。
+\end{proof}
+
+\begin{proof}[定理 \ref{growth:main} 的证明]
+给定前件，按 \eqref{comparison:pr} 取 $\TE$ 对同一算术译句的证明。
+引理 \ref{growth:length} 给出 $\ell$，取 $H=\max(H_*,\ell)$。
+以命题 \ref{growth:initial} 的 $x_0$ 为 $k_0$。
+对任意 $x\ge k_0$，将 \eqref{growth:cost} 的实现代入 \eqref{growth:test}，得到
+$y<s_w\le q(x)-1$ 且 $\Tr_{\mathrm{bd}}(\theta,\vec a,x,y)$。
+各步都对内部数码作数归纳，尤其不必在元语言中逐个展开 $H,r$ 或 $\lambda_{r+2}$。
+\end{proof}
+
+
+\subsection{程序、附加前提和标准解释}
+
+\begin{cor}[单次门槛的最终支配]\label{growth:program}
+在 $\PA+\LT$ 中，若确定型递归程序 $g$ 有 $\THuge$ 中的全性证明，则 $g$ 总有定义，且
+\begin{equation}\label{growth:dom}
+ \exists k_0\ge1\ \forall k\ge k_0\qquad g(k)<q(k)-1<q(k).
+\end{equation}
+这一蕴涵对程序码和全性证明码统一成立。
+\end{cor}
+\begin{proof}
+固定确定型程序的编码。例如用带自增、判零减一分支和停机指令的寄存器程序，
+程序表头给出寄存器数 $r\ge1$，核对各寄存器编号、指令格式及跳转地址。
+从首条指令开始，以第一个寄存器作输入和输出，其余寄存器初值为零。
+令 $\operatorname{Run}(e,k,c,z)$ 检查程序 $e$ 从输入 $k$ 到输出 $z$ 的停机计算。
+计算码 $c$ 编入步数 $m$ 和依次排列的 $m+1$ 个配置，每个配置恰含指令位置及 $r$ 个寄存器值。
+给出初态，逐对核对非停机指令及其唯一下一配置，包括未写入的寄存器保持不变，最后核对停机指令和输出。
+为明确这个核验是有界的，对程序和配置都用第 \ref{sec:statement} 节的首尾表编码。
+给表码 $a$，取 $R=a+2$，用某个 $t<R^{L+1}$ 的各个 $R$ 进位存放由 $a$ 至零的尾表列，$L\le a$。
+第 $i$ 位为 $b_i$ 由 $t=dR^{i+1}+b_iR^i+r$ 检验，其中 $d\le t,\ b_i<R,\ r<R^i$。
+要求 $b_0=a,\ b_L=0$，逐个 $i<L$ 检验
+$b_i=2^{h_i}(2b_{i+1}+1)$，$h_i\le a$，这样就读出第 $i$ 项 $h_i$。
+尾表严格减小，故有此编码，且核验确定各项。对固定层数的嵌套表重复此法，
+即可有界地读取指令、配置及寄存器。每个分量小于其外层码，故核验成功蕴涵 $z<c$。
+对同一输入的两份成功记录，按两个步数的较小者归纳，解出的配置逐步相同。因非末项不能停机，二者同时结束，输出唯一。
+这些断言由 $\PA$ 对步数归纳。对其他确定型机器，可将单步计算所需的辅助记录一并编码，用同样的配置比较验证输出唯一。
+
+全性按 $\forall k\,\exists c\,\exists z\,\operatorname{Run}(\bar e,k,c,z)$ 的译句解释。
+在对象理论内将 $z$ 限制到 $z<c$，得到有界矩阵
+\[
+ \theta(e,k,c)\ \equiv\ \exists z<c\ \operatorname{Run}(e,k,c,z)
+\]
+的全性证明。添加核验式的上述推论及数码代入都是 $\PA$ 可验证的证明操作。
+由 \eqref{comparison:rfn}，每个输入都有成功记录，这也包括阈值以前的输入。
+再用定理 \ref{growth:main}，对所有充分大的 $k$ 可取 $c<q(k)-1$，
+于是 $g(k)=z<c<q(k)-1$。这里限制的是同一输入的一份完整计算记录。
+\end{proof}
+
+\begin{cor}\label{growth:extra}
+定理 \ref{growth:main} 和推论 \ref{growth:program} 还允许在相应对象理论中加入背景真算术 $\Pi^0_1$ 前提 $\Gamma$，
+并可同时加入 $\neg\LT$。$\Gamma$ 的证明检查按命题 \ref{lower:variants} 之前的约定。
+\end{cor}
+\begin{proof}
+将给定证明实际用到的附加真句写作
+$\forall\vec z_i\,\eta_i(\vec z_i)$（$i<r$）。
+在 $S+\neg\LT$ 上用演绎定理逐条消去这些真句前提，如 \eqref{lower:merge} 的证明，得到下列算术句的译证
+\[
+ \forall x\,\exists t\
+ \Bigl((\exists y<t\ \theta(\overline{\vec a},x,y))\ \lor\
+       \bigvee_{i<r}\exists\vec z_i<t\ \neg\eta_i(\vec z_i)\Bigr).
+\]
+这里元组中逐项以 $t$ 为界，各支取比所用全部见证都大的数作 $t$，
+空元组可取 $1$，空析取读作假。记此闭句为 $b$，它有一个有界矩阵。
+先由演绎定理得到 $S$ 对 $\neg\LT\to b$ 的译证，按 \eqref{comparison:pr}
+转至 $\TE$，再在 $\TE+\neg\LT$ 中推出 $b$ 的译句。
+由 \eqref{strength:1} 得 $\TE$ 对同一译句的证明。
+在背景算术中，真值检查排除了所有 $\neg\eta_i$ 分支。
+故对 $b$ 用 \eqref{comparison:rfn} 得每个输入的见证，用 \eqref{growth:bound}
+得最终可以取 $y<t<q(x)-1$。合并前提、改名、取有限最大值及排除各支都按表长归纳，
+适用于内部证明实际用到的任意长有限表。对计算记录的矩阵应用所得结论即可。
+\end{proof}
+
+\lead{量词的范围}
+在标准自然数中，只要 $\NN\models\LT$，以上内部定理就给出通常意义的最终逐点支配。
+由 \eqref{comparison:rfn}，也可假定 $\THuge$ 的算术 $\Sigma^0_1$ 反射在标准自然数中为真。
+这里没有从普通一致性推出 $\LT$。阈值允许随程序和证明改变，取任意大的常值程序就知道不能把阈值提到所有程序之前。
+
+定义 \ref{huge:def} 给每个外部固定的正整数一条公理。
+若换成第 \ref{sec:comparison} 节的 $T_{\rm H}^{\forall}$，即在理论内断言
+$\forall n\ge1\,\exists\kappa\,H(n,\kappa)$，该理论已经证明 $\LT$。
+从第一层起逐层计算首行周期，首次达到 $2^k$ 时输出该层数。
+给定层数时，引理 \ref{table} 的造表和验周期均为原始递归过程，可用计数循环实现。
+$\PA$ 对循环次数归纳，验证这个确定程序恰在存在合格层时停机且输出最小合格层。
+所以它在 $T_{\rm H}^{\forall}$ 中可证全。
+其值正是 $q(k)$，故对这个单句版本连严格小于 $q(k)$ 的结论都不能成立。
