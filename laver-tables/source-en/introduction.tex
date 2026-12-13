@@ -1,0 +1,163 @@
+\begin{abstract}
+Let $p_n$ be the period of the first row of the classical Laver table
+of size $2^n$. We prove in Peano arithmetic that unboundedness of
+the $p_n$ is equivalent to uniform arithmetic $\Sigma^0_1$ reflection
+for $\ZF$ with the Wholeness Axiom $\WA_0$. The same equivalence holds
+with choice and for $\ZFC$ with a separate axiom asserting the existence
+of an $n$-huge cardinal for each positive integer $n$. These theories
+prove the same arithmetic sentences. The reflection principle is also
+equivalent to consistency after adjoining all true arithmetic
+$\Pi^0_1$ sentences.
+
+Assume the periods are unbounded, and let $q(k)$ be the first level
+with $p_n\ge 2^k$. For every deterministic program provably total in
+any of these theories, all sufficiently large inputs $k$ admit a
+complete halting computation of code strictly below $q(k)-1$.
+The proof separates a finite interpretation, whose length bound needs
+no unboundedness assumption, from the construction of a single table
+in which the interpretation works simultaneously for all inputs up to $k$.
+\end{abstract}
+
+\section{Introduction}\label{intro}
+
+A row of a Laver table can be computed as soon as the rows below it
+are known. Yet a question about the first row leads to elementary
+embeddings of the universe. To state the question, write the elements
+of the table $A_n$ in the order $1,\ldots,2^n$, denoting the last
+element by $0$. Addition of indices is cyclic. The defining laws are
+\[
+ a*1=a+1,\qquad a*(b*c)=(a*b)*(a*c).
+\]
+For instance, the first row of $A_2$ reads $2,0,2,0$. The first
+return to zero occurs in column $2$, and the rest of the row repeats
+this block. In every $A_n$ the first return gives the least positive
+period $p_n$ of the cyclic first row. The period stays the same or
+doubles when we go up one level. We study the assertion
+\begin{equation}\label{main}
+ \LT\quad\equiv\quad \forall k\in\NN\ \exists n\ge1\ (p_n\ge 2^k).
+\end{equation}
+Whenever the minimum exists we write
+$q(k)=\min\{n\ge1:p_n\ge 2^k\}$.
+
+Laver obtained finite left-distributive algebras from elementary
+embeddings of a rank into itself \cite{laver}. Dougherty and Jech
+\cite{dj} related freeness in the inverse limit to an algebra of
+increasing functions on the natural numbers. Their work explains
+both the role of critical points and how to obtain finite conclusions
+from large cardinal hypotheses of finite order. The estimates of
+Dougherty \cite{dougherty1,dougherty2} show how rapidly the number
+of critical points can grow between two points of an orbit. We will
+need a version of this phenomenon that preserves a prescribed finite
+configuration. In the converse direction we draw on the use of
+columns and rejection tests in the work on finite-order arithmetic
+and Zermelo set theory in \cite{atlas}. The additional problem here
+is to represent the graph of an elementary map on a whole rank,
+including arguments that become available only after a code for the
+graph has been chosen.
+
+The set theory we use has a unary function symbol $j$. It expresses
+a nontrivial elementary embedding of the universe into itself.
+The scope of the schemes matters. Following the distinctions in
+\cite{corazza,hamkins,jeon}, we use bounded separation in the language
+with $j$, and restrict both replacement and the elementarity scheme
+to the pure language of membership. Write $W^-=\ZF+\WA_0$ for this
+theory and $W^+=\ZFC+\WA_0$ for its extension by choice. We will
+compare them with $\THuge$, which adds to $\ZFC$ one axiom for
+each $n\ge1$ asserting the existence of an $n$-huge cardinal.
+The critical point may vary with the axiom. Taranovsky
+\cite[Theorem 6.4 and the following note]{taranovsky} gave a
+conservativity comparison on the choice side using a cut in a
+nonstandard model. Jeon \cite[Question 7.3]{jeon} asked about
+equiconsistency with and without choice. We give proof transformations
+verified in arithmetic, including a transfer from choice to the
+choiceless theory. Even in the presence of
+choice it makes a difference whether the quantifier over $n$ belongs
+to the metatheory or to set theory itself.
+
+\begin{mainthm}\label{main:a}
+For $S,T$ among $W^-,W^+,\THuge$, Peano arithmetic proves that
+$S$ and $T$ have the same provability predicate on all codes of
+arithmetic sentences and that $\Con(S)\leftrightarrow\Con(T)$.
+It also proves
+\[
+ \LT\ \longleftrightarrow\ \RFN^{\rm arith}_{\Sigma^0_1}(S)
+ \ \longleftrightarrow\ \RFN^{\rm arith}_{\Pi^0_2}(S)
+ \ \longleftrightarrow\ \Con(S+\Gamma),
+\]
+where $\Gamma$ consists of the arithmetic $\Pi^0_1$ sentences true
+in the background arithmetic, interpreted in set theory.
+\end{mainthm}
+
+Here uniform reflection says that a proof of a numeral instance
+guarantees its truth, with a single quantifier over formula codes.
+The distinction between the two consistency assertions is essential.
+If $\PA+\Con(S)$ is consistent, it does not prove $\LT$.
+The full comparison in Theorem~\ref{comparison:all} includes four
+further presentations of the theory.
+
+\begin{mainthm}\label{main:b}
+Work in $\PA+\LT$. Let $S$ be one of the theories in Theorem~\ref{main:a}. Suppose $S$ proves
+$\forall x\,\exists\vec y\,\theta(\vec a,x,\vec y)$ in its arithmetic
+interpretation, where $\theta$ is bounded and the parameters are
+given by numerals. For every sufficiently large $k$, each $x\le k$
+has witnesses with every component strictly below $q(k)-1$.
+One may add $\neg\LT$, the premises $\Gamma$, or both to $S$.
+In particular, a deterministic program $g$ with a proof of totality
+has, on input $k$ itself, a complete successful computation of code
+$c$ satisfying
+\[
+                    g(k)<c<q(k)-1<q(k)
+\]
+for all sufficiently large $k$.
+\end{mainthm}
+
+The threshold may depend on the entire syntactic input, including
+the proof. All these data can be quantified over inside arithmetic.
+The assertion about eventual domination in the standard natural
+numbers is conditional on the truth of \eqref{main}.
+
+\subsection{How the two directions fit together}
+
+Our intermediate theory $\TE$ describes embeddings between two
+possibly different ranks, with a prescribed finite part of the
+critical orbit still in the domain. From such an embedding we retain
+only membership information visible below a chosen height. In a
+product of two such traces one can lower the target height of the
+left factor. Consequently the left-associated powers reach an
+identity after finitely many steps. They form exactly a classical
+table. The length of the original critical orbit now gives a lower
+bound for a period.
+
+For the reverse implication, fix a proof in $\TE$. We first ask how
+long a finite configuration of rows would have to be to supply
+witnesses for its conclusion. We call such a configuration a
+\emph{trial}. In a trial at level $s$ numbers appear successively,
+always with values below $s$. If there were arbitrarily long trials
+missing the required witnesses, we could keep a name for the offending
+input and decide successively more formulas about it. Every finite
+part of the resulting diagram would still occur in a failing trial.
+The diagram supports an interpretation of set theory in which the
+proof is sound. A bounded arithmetic fact about the named input
+could then be read back in a failing trial, a contradiction.
+
+Two features make this argument possible. First, a label chosen
+today must answer queries with arguments introduced later. We store
+two bits of information about its admissibility, and read its relation
+by comparing two short prefixes of an earlier edge with the new
+arguments. Second, the diagram need not give an externally well-founded
+model. We interpret sets by a definable quotient inside successive
+segments of the diagram. The next segment bounds the range required
+by replacement in the preceding one. We only have to code the graph
+of the embedding on a specified segment.
+
+The length argument in Sections~\ref{sec:trial}--\ref{sec:quotient}
+and the finite table arguments in Sections~\ref{sec:scale} and
+\ref{sec:square} use $\PA$ alone. Section~\ref{sec:size} invokes
+$\LT$ to choose the level and build the trial. Inserting low bits gives an exact change
+of scale in a finite table. We then double a list of entire rows,
+keeping their action on a base column fixed. This gives enough room
+for all inputs up to $k$ before the first level at which the period
+reaches $2^k$. The last part of the paper compares theories, including
+a local forcing argument for choice, and carries the bounds through
+the proof transformations.
+\tableofcontents

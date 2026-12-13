@@ -1,0 +1,143 @@
+\section{The comparison with finite orders of hugeness}\label{sec:huge}
+
+For this section work in $\ZFC$. We state the measure convention
+explicitly, since the order and the critical point both matter.
+
+\begin{defn}\label{huge:def}
+For $n\ge1$ let $H(n,\kappa)$ assert that there are uncountable
+cardinals $\kappa=\kappa_0<\cdots<\kappa_n=\tau$ and a proper
+$\kappa$-complete ultrafilter $U$ on $I=\Pow(\tau)$ satisfying
+\begin{equation}\label{concentration}
+ \{x\in I:\forall i<n\ \otp(x\cap\kappa_{i+1})=\kappa_i\}\in U .
+\end{equation}
+Require $U$ to be fine, so $\{x\in I:\alpha\in x\}\in U$ for every
+$\alpha<\tau$, and normal, so for every sequence $X_\alpha\in U$
+indexed by $\alpha<\tau$ we have
+$\{x\in I:\forall\alpha\in x\ (x\in X_\alpha)\}\in U$.
+Completeness concerns intersections of length strictly below
+$\kappa$. We use the measure characterization in
+\cite[\S1]{aspero-friedman}. Write
+\[
+ H(n)=\exists\kappa\,H(n,\kappa),\qquad
+ \THuge=\ZFC+\{H(\num n):n\ge1\}.
+\]
+\end{defn}
+
+\begin{prop}\label{prop:huge}
+$\ZFC$ proves the universal closures for $n,m\in\omega$ with $n\ge1$
+and for arbitrary $\kappa$ of
+\begin{equation}\label{huge:bounds}
+ E(n,\kappa)\ \Longrightarrow\ H(n,\kappa),\qquad
+ H(m+2,\kappa)\ \Longrightarrow\ E(m,\kappa).
+\end{equation}
+Consequently $\PA$ proves for every pure sentence code $b$ that
+$\prov_{\TE^+}(b)\leftrightarrow\prov_{\THuge}(b)$.
+\end{prop}
+\begin{proof}
+From $E(n,\kappa)$ take $\kappa_i=u_i$ and $\tau=u_n$.
+With choice the condition in Lemma~\ref{upper:layers} implies
+strong inaccessibility, since singularity gives a shorter cofinal
+sequence and a failure of the strong limit property gives a surjection
+from a lower power set. Put $s=e''\tau$. For $X\subseteq I$ put
+$X\in U$ if $s\in e(X)$. The relevant sets and sequences up to
+length $\tau$ are in the domain rank, whose limit height exceeds
+$\tau$. We have $s\in e(I)$. Images of complements give the
+ultrafilter property. Intersections of fewer than $\kappa$ sets
+are preserved term by term because the indices are fixed.
+The elements $e(\alpha)$ of $s$ give fineness, and checking the
+image of a diagonal intersection at those very elements proves
+normality. Finally $s\cap e(\kappa_{i+1})=e''\kappa_{i+1}$ has
+order type $\kappa_{i+1}=e(\kappa_i)$, giving \eqref{concentration}.
+
+Conversely, from $H(n,\kappa)$ take the ultrapower of
+$B=V_{\tau^+}$ by $U$, using all functions $I\to B$. For each
+formula the truth equivalence follows by induction on its code
+using set satisfaction. At an existential step choose witnesses
+on the set of indices where they exist, filling the other entries
+arbitrarily. The ultrapower is well founded, since otherwise one
+could choose a descending sequence and representatives, then
+intersect the countably many sets where consecutive membership
+relations hold. This would give an actual descending sequence.
+Collapse to a transitive $M$ and write $j:B\to M$ for the resulting
+embedding.
+
+Every function into $\beta<\kappa$ is constant on a set in $U$,
+by completeness applied to the complements of its fibers.
+Induction on $\beta$ therefore shows that $j$ fixes all ordinals
+below $\kappa$. For the class of the identity function we have
+\[
+ s=[x\mapsto x]=j''\tau,\qquad
+ j(\kappa_i)=\otp(s\cap j(\kappa_{i+1}))=\kappa_{i+1}\quad(i<n).
+\]
+Fineness gives one inclusion for $s$. If $[f]\in s$ differs from
+every $j(\alpha)$, the diagonal intersection of the sets
+$\{x\in I:f(x)\ne\alpha\}$ contradicts $f(x)\in x$ almost everywhere.
+Now use \eqref{concentration} and correctness of order types in
+the transitive collapse. In particular $\kappa$ is the critical
+point.
+
+We spell out the closure needed to turn the target into an actual
+rank. Given $\pair{a_\alpha:\alpha<\tau}$ in the universe with
+$a_\alpha=[f_\alpha]\in M$, choose the representatives simultaneously.
+The function sending $x$ to the function
+$\pair{f_\alpha(x):\alpha\in x}$ with domain $x$ has values in
+$B$ by regularity of $\tau^+$. Its class has domain $s$ and value
+$a_\alpha$ at $j(\alpha)$. In $M$ compose it with the increasing
+enumeration of $s$. Indeed $B$ contains an increasing enumeration of
+every subset of $\tau$ and its ordinal domain by the finite rank
+bound. Elementarity gives such an enumeration in $M$ for $s\subseteq
+j(\tau)$, and transitivity gives its true order type $\tau$.
+Composition and taking ranges also transfer from $B$. This recovers the given sequence in $M$.
+Thus every subset of $M$ of size at most $\tau$ belongs to $M$
+as well, by taking ranges and treating the empty set separately.
+
+The cardinal $\kappa$ is strongly inaccessible. A cofinal map
+from a smaller ordinal or a surjection from $\Pow(\beta)$,
+$\beta<\kappa$, onto $\kappa$ would have image under $j$ with
+unchanged domain and values. For the power set, each subset of
+$\beta$ is fixed and all are in $M$, giving exactly the same
+domain. Neither map could have the required range after taking
+images. Transfer inaccessibility successively to the $\kappa_i$.
+The source $B$ computes it correctly and $M$ cannot miss a failure
+of regularity or of the strong limit property at these cardinals.
+A short cofinal sequence or an injection into a smaller power set
+would belong to $M$ by the closure just proved. Hence $\tau$ is
+strongly inaccessible. By rank induction $V_\tau\subseteq M$,
+since $|V_\alpha|<\tau$ for every $\alpha<\tau$.
+
+For $n=m+2$ restrict $j$ to $V_{\kappa_{m+1}}$. Its target rank
+in $M$ is exactly $V_\tau$ in the universe. The critical sequence
+through $\kappa_m$ lies in the source, proving $E(m,\kappa)$.
+The two proofs of \eqref{huge:bounds} are uniform set-theoretic
+proofs about finite sequences and set satisfaction. In $\PA$
+replace each scheme line by the corresponding numeral instance,
+adjusting the order as indicated. This works for arbitrary pure
+conclusions.
+\end{proof}
+
+\subsection{What changes when the critical point may change}
+
+One fewer order suffices for a different conclusion. From $H(m+1)$
+use the same ultrapower and put $\rho=\kappa_m+\omega<\tau$.
+The graph of $j\upharpoonright V_\rho$ is in $M$ by closure,
+since the source has size below $\tau$ and its elements belong
+to $M$. The source rank is correct there and the target is
+$j(V_\rho)$. Applying $j$ to the formula for set satisfaction,
+with codes fixed and finite assignments mapped pointwise, verifies
+elementarity in $M$. The target height is below $j(\tau)$.
+Consequently $M$ has a witness to $E(m)$ with target height below
+$j(\tau)$. Reflect existence, without naming the critical point,
+to $B$. The reflected witness has target height below $\tau$ and
+belongs to $V_\tau$. Its correctness is absolute by the rank
+calculation in Lemma~\ref{upper:layers}. Thus $V_\tau$ satisfies
+$\ZFC+E(m)$ and the ground universe has $E(m)$ too.
+
+In the other direction the measure derived from $E(n)$ already
+belongs to $V_{e(u_n)}$. This last height is strongly inaccessible
+and the measure and all sequences testing its properties have
+rank bounded by $u_n$ plus a finite amount. Thus this rank satisfies
+$\ZFC+H(n)$. In the ambient theory, verifying proof lines by set satisfaction
+in each rank model gives consistency of the corresponding theory. By the second incompleteness theorem, if $\ZFC+E(m)$ is
+consistent it does not prove $H(m+1)$, and if $\ZFC+H(n)$ is
+consistent it does not prove $E(n)$. These fixed-order distinctions
+are compatible with the equivalence of the two schemes.

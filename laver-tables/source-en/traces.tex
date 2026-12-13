@@ -1,0 +1,206 @@
+\section{Reading a period from a critical orbit}\label{sec:upper}
+
+The first use of the embedding scheme takes place entirely in pure
+set theory. We will later need the last image point of the orbit,
+even though it need not be in the domain of the embedding.
+
+\begin{lemma}\label{upper:layers}
+In $\ZF$, let $e$ witness $E(m,\kappa)$ and put
+$u_{m+1}=e(u_m)$. The ordinals $u_0,\ldots,u_{m+1}$ are strictly
+increasing limits above $\omega$. For each of them, say $\delta$,
+and each $a<\delta$, there is no cofinal map $V_a\to\delta$.
+Each $V_\delta$ satisfies $\ZF$. Both inclusion and the restriction
+of $e$ are elementary between successive ranks on this list.
+\end{lemma}
+\begin{proof}
+Inside a rank of limit height the cumulative hierarchy up to any
+lower height is computed correctly. The sequence defining it has
+only a fixed finite overhead in rank. The same observation applies
+to satisfaction for a lower rank. Use functions with finite ordinal
+domain for assignments. Tuples from $V_a$, sets of such tuples and
+a table assigning a set of tuples to each subformula have rank below
+$a+\omega$ for $a>\omega$. Complements, intersections and projections
+give the same table inside and outside the limit rank. This checks
+each code, without requiring a truth predicate for the ambient
+universe. In particular $e(V_a)=V_{e(a)}$, and relativization gives
+elementarity of the restriction to $V_a$.
+
+The map fixes $\omega$ and each of its elements, preserves order and
+successor, and never decreases an ordinal. Thus its critical point
+$u_0$ is a limit above $\omega$. It fixes $V_{u_0}$ pointwise by
+rank induction. Indeed, once a rank is preserved and each of its
+points is fixed, membership in any subset of it is preserved point
+by point. Consequently $V_{u_0}\prec V_{u_1}$. A cofinal map
+$V_a\to u_0$ as in the statement would be in the domain of $e$.
+Its image would have the same domain and the same individual values
+but would have to be cofinal in $u_1$.
+
+The assertion excluding such maps is absolute at higher limit ranks,
+since any counterexample has only finite extra rank. This assertion,
+the limit property and the elementary inclusion transfer successively
+by $e$. For the last inclusion the two source parameters are
+$u_{m-1},u_m$ if $m>0$. The case $m=0$ was proved directly.
+Strict increase follows by applying $e$ to successive inequalities.
+
+The elementary set existence axioms hold by the limit height, and
+separation follows by taking a subset in the surrounding universe,
+using satisfaction for $V_\delta$. For replacement collect the
+unique values in the surrounding universe by that same satisfaction
+relation. Their ranks must be bounded below $\delta$. Otherwise
+extend the function assigning ranks to a suitable $V_a$ by zero
+off its original domain and obtain a forbidden cofinal map. Hence
+the collection belongs to $V_\delta$. The argument works uniformly
+for the codes of all scheme instances.
+\end{proof}
+
+\begin{prop}\label{upper:zf}
+There is a single proof
+\begin{equation}\label{upper:uniform}
+ \ZF\vdash\forall k\in\omega\,
+             (E(k+1)\longrightarrow\widehat{\sigma}(k)).
+\end{equation}
+\end{prop}
+\begin{proof}
+Fix the indicated witness and put $\gamma=u_{k+1}$,
+$\eta=u_{k+2}$, $D=V_\gamma\prec V_\eta$. We use elementary maps
+$F:V_\xi\to V_\theta$ between limit ranks with
+$\omega<\xi\le\theta$. Allow elementary inclusions, with
+$c(F)=\xi$. Otherwise require that the orbit starting at the least
+moved ordinal $c(F)$ reaches or passes $\xi$ in finitely many
+steps. This condition persists on restricting to a lower limit
+rank $V_\delta$ with target $V_{F(\delta)}$. Either the restriction
+is the identity on its domain, or the original orbit can be stopped
+at its first crossing of $\delta$.
+
+\emph{Traces.}
+Take $\xi=\gamma$ and $\theta\le\eta$. The map
+$J=e\upharpoonright D$ qualifies. Retain from each map the relation
+\[
+ T_F=\{(x,y)\in D^2:y\in F(x)\}.
+\]
+The first ordinal $\alpha$ on its diagonal is $c(F)$, with the
+default value $\gamma$ for an empty diagonal. For $R\subseteq D^2$
+write $R_\alpha=R\cap V_\alpha^2$. Define
+\begin{equation}\label{traceprod}
+          (T_F*R)_\alpha=F(R_\alpha)\cap V_\alpha^2
+                   \qquad(\alpha<\gamma).
+\end{equation}
+These sections agree on overlaps, since $F(V_\alpha)$ contains
+$V_\alpha$. Each membership test on the right uses just the trace
+at the argument $R_\alpha\in D$. The product therefore depends only
+on $T_F$, and the inclusion trace $I$ acts as a left identity.
+
+\emph{Lowering the target.}
+Suppose $T_F\ne I$. The last point before the orbit crosses
+$\gamma$ has image at least $\gamma$. We can take arbitrarily large
+limit $\delta<\gamma$ above that point, since the preceding lemma
+implies uncountable regularity. Thus $F(\delta)>\gamma$.
+For any second trace $T_G$, the restriction of $G$ to $V_\delta$
+belongs to $V_\eta$, since $G(\delta)<\eta$. There it witnesses
+the existence of an allowed map with source $V_\delta$ and trace
+$(T_G)_\delta$. The assertion includes the finite crossing condition
+or the inclusion alternative. Both parameters belong to $D$. By
+$D\prec V_\eta$ there is such a map
+$g:V_\delta\to V_\varepsilon$ with $\varepsilon<\gamma$.
+
+Apply $F$ to this small map and then restrict it to $D$.
+\[
+ K=F(g):V_{F(\delta)}\longrightarrow V_{F(\varepsilon)},\qquad
+ H=K\upharpoonright D:D\longrightarrow V_{K(\gamma)} .
+\]
+Here $K(\gamma)<F(\varepsilon)<\theta$. The trace equation for $g$
+transfers to $K$ and gives
+$T_H=F((T_G)_\delta)\cap D^2=T_F*T_G$. For the last equality restrict
+to each $V_\alpha^2$ with $\alpha<\delta$ and use compatibility.
+In fact for $\delta\le\alpha<\gamma$ the restriction of
+$F((T_G)_\alpha)$ to $V_{F(\delta)}^2$ is $F((T_G)_\delta)$.
+This proves closure and the strict decrease of the least possible
+target height for a nonidentity left factor.
+
+The small trace also determines $c(g)=\min(c(G),\delta)$.
+If $T_G=I$, the restriction of $K$ fixes $D$ pointwise. Hence
+$T_F*I=I$. Otherwise take $\delta>c(G)$ to get
+\[
+                      c(H)=\min\{F(c(G)),\gamma\}.
+\]
+
+\emph{Distributivity.}
+Given $\alpha<\gamma$ take $\delta$ large enough that
+$B=R_\alpha\in V_\delta$ and $\alpha<\delta$. The values $g(B)$
+and $G(B)$ agree on $V_\alpha^2$ by equality of the restricted
+traces. Using $K(F(B))=F(g(B))$ we get
+\[
+\begin{aligned}
+ (T_F*(T_G*R))_\alpha
+   &=F(g(B)\cap V_\alpha^2)\cap V_\alpha^2\\
+   &=K(F(B))\cap V_\alpha^2\\
+   &=(T_H*(T_F*R))_\alpha .
+\end{aligned}
+\]
+In the last step one can intersect $F(B)$ with $V_\alpha^2$
+before applying $K$, since $K(V_\alpha)\supseteq V_\alpha$.
+The identity left factor gives the law directly.
+
+\emph{The period.}
+The left-associated powers of $T_J$ must reach $I$. Otherwise their
+least target heights would descend indefinitely. Lemma~\ref{table}
+identifies the powers with $A_n$ for some $n\ge1$, with $T_J$
+at index $1$. Now start at $T_J$ and multiply on the \emph{left}
+by $T_J$ a further $k$ times. The critical points are
+$u_0,\ldots,u_k<\gamma$, so all the corresponding indices are
+nonzero. Their valuations start at zero and increase strictly under
+$J_1$. If $k>0$, the last input is divisible by $2^{k-1}$.
+Since the output is nonzero, the power of two $p_n$ cannot divide
+$2^{k-1}$, proving $p_n\ge2^k$. For $k=0$ only positivity is needed.
+\end{proof}
+
+\begin{lemma}\label{upper:translate}
+$\PA$ verifies a transformation of $\TE$ proofs into $W^-$ proofs
+preserving their pure conclusions.
+\end{lemma}
+\begin{proof}
+In $W^-$ use bounded separation on $X\times j(X)$ to obtain
+$j\upharpoonright X$. The two component variables can be bounded by
+$X$ and $j(X)$. If a set of rank $a$ is moved, some ordinal in
+$a+1$ is moved. Otherwise pure induction on rank with the set
+parameter $j\upharpoonright V_{a+1}$ proves that the given set is
+fixed. Bounded separation now yields a least moved ordinal $\kappa$.
+Use $j\upharpoonright\omega$ and pure induction to see that every
+natural number is fixed. Hence $\kappa>\omega$ is a limit and
+$j(\kappa)>\kappa$. Apply pure elementarity to the single formula
+for set satisfaction. Codes and the indices of assignments are fixed,
+so $j\upharpoonright V_\lambda$ is elementary for all codes at once.
+
+Given the input $m$, write down terms $\kappa_i=j^i(\kappa)$ up to
+$i=m+2$. Instantiate preservation of order and of limit ordinals
+at each step. Use $\lambda=\kappa_{m+1}$ and $\mu=\kappa_{m+2}$.
+Starting with the empty graph append the pairs
+$\pair{i,\kappa_i}$ through $i=m$. Each extension uses a fixed
+derivation verifying the new domain, preservation of the earlier
+values and the new recursion equation. This gives a proof of
+$E(\num m)$. Replacing each scheme line by this proof and adjusting
+earlier line references is primitive recursive. Induction on the
+number of steps and then on proof length verifies it in $\PA$.
+The induction producing the sequence of proofs takes place in
+arithmetic. No set of iterates of arbitrary length has been collected
+in $W^-$.
+\end{proof}
+
+\begin{prop}\label{prop:upper}
+$\PA$ proves both implications
+\[
+\begin{aligned}
+ \RFN^{\rm arith}_{\Sigma^0_1}(W^-)
+       &\longrightarrow \RFN^{\rm arith}_{\Sigma^0_1}(\TE),\\
+ \RFN^{\rm arith}_{\Sigma^0_1}(\TE)&\longrightarrow\LT .
+\end{aligned}
+\]
+\end{prop}
+\begin{proof}
+Use Lemma~\ref{upper:translate} for the first implication. For the
+second, instantiate the fixed proof of \eqref{upper:uniform} at the
+numeral for $k$, verify its successor and append the scheme axiom
+$E(\overline{k+1})$. This constructs a $\TE$ proof of the translation
+of $\sigma(\num k)$. Apply reflection and the evaluation equations
+for this fixed formula.
+\end{proof}

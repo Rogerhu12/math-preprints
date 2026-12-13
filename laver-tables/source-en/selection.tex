@@ -1,0 +1,257 @@
+\section{A structure from arbitrarily long failing trials}\label{sec:model}
+
+Keep the data of Theorem~\ref{finite:witness} fixed and assume its
+conclusion fails. At each length there is then a trial admitting
+some $x$ for which
+\begin{equation}\label{bad}
+            \neg\exists\vec y<s\quad
+                  \Tr_{\rm bd}(\theta,\vec a,x,\vec y).
+\end{equation}
+Introduce a bottom name $u$ for this input. Its actual numerical
+value may change from one trial to the next. Retaining the name
+will let us apply the given proof to the right input at the end.
+
+\subsection{Decisions with finite support}
+
+A condition consists of a finite list of names with sorts and a
+finite list of requirements. A realization of length $\ell\ge1$
+uses a failing trial of that length, with first two columns $U,T$.
+It assigns the names at $U$, with $u$ denoting $\beta(x)$, and
+has height sufficient for all tests and record constructions in the
+condition. We use three kinds of requirements.
+\begin{enumerate}
+\item Ordinary tests built from the cell, number, qualification and
+reading tests by \eqref{cmd}. Every name must be fully qualified.
+\item A pairing $(X,X')$ requires $PX=X'|_{T_0}$.
+\item A record requirement names the formula and parameters of
+\eqref{one:target}, the cells and the resulting label. It requires
+an earlier available edge $O\to PO$ with $PO\to U$. The parameters
+and cells $\vec p,d,c$ there are fully qualified, satisfy $d,Pd<c$,
+and extend to the specified values at $U$. The result at $U$ is
+$Z(\lambda,U_0)$. Distinct records can use distinct earlier edges.
+\end{enumerate}
+
+Call the condition open if it has a realization at every positive
+length. This is a fixed arithmetic predicate. The label domains are
+enumerated before evaluating formulas, the tests are evaluated by
+syntax recursion, and proposed records are located in those same
+domains. The initial condition names $\cc<\ddc$ with their pairing,
+the bottom cell, zero and $u$. We use the distinguished cells of
+the trial for these first two names. The bottom cell and bottom
+labels can be paired with themselves. This condition is open by
+assumption.
+
+Truncating the end of a realization preserves its requirements.
+We may also move its starting point forward, retaining a positive
+length. Extend the old names, use slot composition for each pairing,
+and compose the intervening edges for each old record. The trial's
+distinguished cells remain eligible and the input remains present.
+A simultaneous action $J$ preserves the trial and requirements as
+well, with shift $J\bat P$, transported earlier data and the same
+$s,x$. Indeed $J$ fixes $B$, and $\Fix(P,p_{\cc})$ transfers to
+$\Fix(J\bat P,Jp_{\cc})$. In both operations \eqref{bad} is unchanged.
+
+We now show that each of the following requests can be met by an
+open extension.
+\begin{enumerate}
+\item For any command $[z;\Delta]$ on named parameters, either add
+the command or introduce fresh names for $z$ and add all of
+$\Delta$. For a nonempty binding require that $\Delta$ include
+full qualification of the new names. For a numerical binding the
+bottom domain is understood, with a constant true qualification
+test of rank zero. If the witness extension fails at length $m$,
+take an old realization as long and high as needed. At column
+$m+1$, counting from zero, the command must hold. Otherwise the
+compression construction transports the first $m$ edges, including
+the old requirements, to a realization with the proposed witnesses.
+The retained length $m\ge1$ provides the pair needed for the old
+pairings. Truncating the beginning through $m+1$ edges leaves an
+arbitrarily long tail on which the command holds.
+\item Pair any name $X$ with a new name. At the next column use
+$PX$ for that name and discard the first edge. Covariance gives
+qualification, and the pairing at the new first edge follows from
+\eqref{slots}.
+\item Given the formula and the parameters for a record, wait until
+$d$ has a paired name $hd$ and the comparisons $d,hd<c$ have
+been obtained. Use the current first edge as the retained edge.
+The pairing ensures $Pd=hd$ as cells. Proposition~\ref{qualification}
+gives a uniform number of edges to discard before introducing the
+fully qualified record.
+\end{enumerate}
+
+Number the names and requests by natural numbers, allowing repeated
+parameters. At round $n$ inspect requests $0,\ldots,n$ in order and
+meet each ready, unprocessed request by the least coded legal open
+extension of the indicated kind. For a record request, readiness requires that
+the paired name and
+both comparison tests have already been added. The unbound requests
+for the rejections of these tests decide the comparisons. Openness need not
+be decidable. Induction in $\PA$ gives a unique finite history
+through each step, by least-number search for a fixed arithmetic
+predicate. Every request whose prerequisites are present is eventually
+met. No infinite sequence is being taken as a set parameter.
+
+Write $\Vdash A$ if the test $A$ has been added at some stage.
+Any internally finite list of selected requirements has common
+realizations of arbitrarily large length and height. Collect the
+stages and use their maximum. The first kind of request gives
+\begin{equation}\label{decision}
+ \Vdash[z;\Delta]\quad\longleftrightarrow\quad
+ \text{no tuple of names makes all members of $\Delta$ selected}.
+\end{equation}
+Indeed the alternatives cannot coexist, by the identity action in
+a common realization. This applies to the commands with qualified
+bindings just described and to all unbound commands. In particular
+exactly one of $A,KA$ is selected. Uniform finite consequences of
+selected tests are selected, since otherwise the rejection of the
+conclusion would pass along a sufficiently long common realization.
+Lemma~\ref{sign:dual} gives exactly one selected sign of every
+formula. Use its positive sign for satisfaction. Negation exchanges
+the signs. Applying \eqref{decision} twice to the positive sign in
+\eqref{signs} gives precisely conjunction and existential quantification.
+
+Every label has a name for its cell, any two cells have a common
+strict upper cell, and every number has a successor name. To see
+this, suppose the appropriate command denying a witness were selected.
+Carry it forward two edges. For the cell use the actual cell with
+eligibility from the label. For an upper cell use the construction
+after \eqref{elig}. For the successor use Lemma~\ref{short:edge}
+at the first column and the fact that the next starting time is
+above its last coordinate. The identity action now contradicts the
+command.
+
+\subsection{Equality and the elementary map}
+
+Identify cell names with selected equality. Common realizations
+give congruence and uniqueness of the cell of a label. For label
+names $x,y$ define $x\simeq y$ to require equal cells, numerical
+equality if that cell is bottom, and interchangeability in each of
+the three places of $R$. For example, the first condition on $R$ is
+\[
+             \forall a,b\,(R(x,a,b)\leftrightarrow R(y,a,b)).
+\]
+These conditions are formulas of the language already interpreted.
+They define an equivalence relation preserving every atom.
+Equal bottom values already give interchangeability, since in a
+common realization they are the very same label and opposite signs
+would close.
+
+Choose least numbered representatives to form $\HH$. Expand label
+equality in formulas by $\simeq$, and use the selected signs for
+the resulting formulas. This gives an arithmetic satisfaction
+predicate $\Sat_{\HH}$. Induction on codes shows that changing
+representatives leaves satisfaction invariant. At an existential
+step replace the witness by its representative. In the same
+induction, substitution is verified by updating the indicated
+assignment after renaming bound variables. Iterating the quantifier
+equations by induction on a block length gives the corresponding
+equations for lists of witnesses. These observations also apply to
+the relativizations and quotient interpretations used below.
+
+\begin{lemma}\label{model:h}
+Pairings induce an elementary self-embedding $h$ of $\HH$.
+It sends $\cc$ to $\ddc>\cc$ and fixes all cells and labels below
+$\cc$ pointwise. Every instance of \eqref{one:target} holds for
+a suitable $Z$ at $c$.
+\end{lemma}
+\begin{proof}
+Take the selected signs of a formula on a tuple and on a paired
+tuple, and all the pairings, into a single sufficiently long
+realization. Act on the original sign by $P$ and pass the other
+sign along the first edge. Their parameters now agree, so the
+signs cannot be opposite. Applying this to equality gives a
+well-defined injection, independent of the paired names, and
+applying it to arbitrary formulas gives elementarity.
+
+Coordinates of cells below $\cc$ are fixed by $\Fix(P,p_{\cc})$.
+For a label $X$ there Lemma~\ref{back:order} gives
+$PX\preceq X|_{T_0}$. Take a formula with arbitrary other parameters
+and pass its sign at the paired name to $T$. Monotonicity permits
+replacing that argument by the extension of $X$, leaving all other
+parameters unchanged. Thus the paired and original names cannot
+have opposite signs in that formula. The formula expressing
+equivalence to the original name proves that the label is fixed.
+
+Once $x,y$ have appeared, take a paired name for $x$. Put this
+pairing, the old record requirement and the two selected signs to
+be compared in a common realization. It supplies the retained edge
+$O\to PO$, the edge to the current $U$, and the full qualification
+of $Z$ there. We may take the synchronized tail as long as needed. At the second
+column the
+extended paired name is $Px$. Proposition~\ref{qualification}
+rules out opposite signs in the indicated range, and outside it
+the reading is constant. This proves \eqref{one:target}.
+\end{proof}
+
+Two consequences will be used repeatedly. For any positive cell $c$
+and any auxiliary formula $\psi$ with parameters, a label at $c$
+represents exactly the desired lower labels.
+\begin{equation}\label{sep:raw}
+       P_0(Z,y):=R(Z,0,y)\quad\longleftrightarrow\quad
+                               y<c\land\psi(y).
+\end{equation}
+Use $d=\bd$ and ignore the image argument. For a graph use equality
+in \eqref{one:target}. To restrict the graph to $x<d$, take $c$
+strictly above both $d,hd$ and require in addition $hx<hd$ in
+the formula on the image argument. Elementarity gives exactly
+the desired restriction.
+
+\subsection{Induction in the bottom cell}
+
+\begin{lemma}\label{arith}
+The bottom numbers satisfy induction with parameters for every
+auxiliary formula. Their arithmetic operations are total, and
+$B_\delta$ agrees with evaluation of $\delta$ in this arithmetic.
+Every internally finite list of selected signs of numerical atoms,
+including the predicates $B_\delta$, has a
+common numerical realization in a trial satisfying \eqref{bad}, with
+all named numbers strictly below that trial's level $s$.
+\end{lemma}
+\begin{proof}
+Let $a_i$ be the positive test for an auxiliary formula $A(i)$.
+If the base and induction step hold but $A(n)$ fails at a named
+number, \eqref{decision} selects the three tests
+\begin{equation}\label{step}
+        a_0,\qquad Ka_n,\qquad
+        [i,j;\operatorname{Succ}(i,j),a_i,Ka_j].
+\end{equation}
+Choose a common realization with first column $T$. In the rest
+of this paragraph $n$ means the actual value there. Put
+$r=\rk(a_i)+1$ and require $H-1\ge r+1$. The case $n=0$
+is an immediate contradiction. Otherwise use the $n$ short
+edges of Lemma~\ref{short:edge} starting at $T^-$. The full
+chain did not have to be chosen longer than $n$.
+
+Along these short edges carry the command and $a_0$ forward while
+lowering the subscript of the rejection by one at each step.
+Specifically, given $Ka_{i+1}$, test $Ka_i$ with its last coordinate
+enlarged from position $r$ to position $r+1$ of the current
+short column. Every action unsaturated there transports the whole
+command in \eqref{step} and $Ka_{i+1}$. Both numbers are present
+since they are at most $n$. Were $a_i$ true after the action, the
+identity instance would violate the transported command. The enlarged
+test therefore holds. The edge argument in Lemma~\ref{rules}
+passes it to the next short column at its ordinary rank. At the
+end $Ka_0$ conflicts with $a_0$. This proves induction.
+
+The common realization assertion follows by collecting stages.
+It gives the quantifier-free laws of discrete order, uniqueness of
+operation values and the recursion equations whenever the indicated
+values exist. Each nonzero number has a predecessor, since otherwise
+the command excluding one fails on the actual initial segment.
+Successor is total as proved above. For addition use induction on
+the second input. At zero the first input works, and a successor of
+the preceding sum satisfies the next addition atom by common
+realization. The same argument gives multiplication by using addition,
+and exponentiation by using multiplication.
+
+Finally induct on the bounded code $\delta$. Term values, atomic
+comparisons and Boolean steps are verified in one common realization.
+Suppose $B_{\exists i<t\,\psi(i)}$ holds and name the term value
+$w$. If there is no name $i<w$ satisfying $B_\psi$, the command
+excluding one is selected. Realize it with the positive predicate
+and all steps of the term evaluation. The actual witness is below
+$w$, hence present, and violates the command at the identity.
+The converse uses a common realization with a named witness.
+Bounded universals follow by duality.
+\end{proof}

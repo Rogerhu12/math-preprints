@@ -1,0 +1,275 @@
+\section{Arithmetic reflection and bounds on witnesses}\label{sec:strength}
+
+Let $\Gamma$ be the translations of the arithmetic $\Pi^0_1$
+sentences true in the background arithmetic. On a proof line invoking
+such a premise we include its original sentence code and check its
+truth by the universal block and bounded evaluation. This defines an
+arithmetic proof relation. We make no assumption that $\Gamma$ is
+recursively enumerable.
+
+\begin{theorem}\label{comparison:all}
+Let $S,T$ be any two theories on the following list.
+\[
+ W^-,\qquad W^{\cof},\qquad \TE,\qquad
+ W^+,\qquad W^{+,\cof},\qquad \TE^+,\qquad \THuge .
+\]
+Without any consistency assumption, $\PA$ proves
+\begin{align}
+ &\forall a\in\operatorname{ArSent}\quad
+      \bigl(\prov_S(\widehat a)\longleftrightarrow
+                      \prov_T(\widehat a)\bigr),\label{comparison:pr}\\
+ &\Con(S)\longleftrightarrow\Con(T),\label{comparison:con}\\
+ &\LT\longleftrightarrow\RFN^{\rm arith}_{\Sigma^0_1}(S)
+ \longleftrightarrow\RFN^{\rm arith}_{\Pi^0_2}(S)
+ \longleftrightarrow\Con(S+\Gamma).\label{comparison:rfn}
+\end{align}
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:transfer}, Corollary~\ref{lift:proof} and
+Proposition~\ref{prop:huge} connect the entire list, proving
+\eqref{comparison:pr}. Apply this to $0=1$, whose translation
+is provably equivalent to the chosen contradiction in each theory,
+to obtain \eqref{comparison:con}. In particular this gives the
+equiconsistency asked for in \cite[Question 7.3]{jeon}.
+Since \eqref{comparison:pr} applies to every closed numeral
+instance, Proposition~\ref{prop:upper} and Corollary~\ref{prop:lower}
+give the first equivalence in \eqref{comparison:rfn}.
+
+Given a proof of a universal-existential sentence in translation,
+take any list of numbers for its universal block. Generate proofs
+that their numerals belong to $\omega$, instantiate the universal
+quantifiers and apply existential reflection. Induction on the
+block length verifies the transformation. Conversely the universal
+block may be empty.
+
+If existential reflection fails, negate the false proved instance
+and put its negation into universal form. This is a true premise of
+$\Gamma$, giving a contradiction. Conversely suppose a contradiction
+proof uses the true premises
+$\forall\vec z_i\,\eta_i(\vec z_i)$ for $i<r$, with bounded
+matrices. Discharge the finite list by the deduction theorem.
+At generalization steps the discharged assumptions are closed.
+Rename bound variables apart and introduce zero for the variables
+unused by a given disjunct. This produces an $S$ proof of the
+translation of
+\[
+        \exists\vec z_0\cdots\exists\vec z_{r-1}\
+                          \bigvee_{i<r}\neg\eta_i(\vec z_i).
+\]
+For $r=0$ the empty disjunction is a fixed false bounded sentence.
+The partial truth equations exclude every disjunct, contradicting
+existential reflection. These last two transformations also apply
+when the recursive base theory is enlarged by a fixed axiom.
+\end{proof}
+
+\subsection{Discharging the negation of unboundedness}
+
+For every $S$ on the list we have
+\begin{equation}\label{neg}
+ \PA\vdash\forall b\in\operatorname{Sent}_{\Pi^0_2}\quad
+ \bigl(\prov_{S+\neg\LT}(\widehat b)
+                 \longleftrightarrow\prov_S(\widehat b)\bigr).
+\end{equation}
+Here and below an arithmetic premise adjoined to set theory stands
+for its translation. Write $\Box b$ for the arithmetic formula
+$\prov_S(\widehat b)$, using the numeral for the indicated code.
+We explain the syntactic transformation, since an appeal just to
+the truth of reflection would not remove the premise from a proof.
+
+From the left side obtain an $S$ proof of the translation of
+$\LT\lor b$. Translate the fixed arithmetic proof of
+\eqref{comparison:rfn} into $S$ and instantiate at the numeral for
+$b$. Generate, along the matrix and then the two quantifier blocks,
+the proof eliminating partial truth for this instance. It follows
+that $S$ proves the translation of
+$\LT\to(\Box b\to b)$. The two proofs combine to give a proof of
+$\Box b\to b$.
+
+Apply the following uniform version of the argument of \cite{loeb}.
+Let $\operatorname{Sub}(u,v,w)$ express that substituting the
+numeral for $v$ in the distinguished free place of formula $u$
+yields code $w$. Use the formula
+\[
+ H(u)=\bigl(\exists w\,(\operatorname{Sub}(u,u,w)
+                 \land\prov_S(\widehat w))\bigr)\to b .
+\]
+In this display $\widehat w$ inside a provability predicate denotes
+the code function for translation. Put $d=H(\cp H)$, where the
+argument is the numeral for the code. The computed substitution
+and uniqueness of its output give a proof of
+$d\leftrightarrow(\Box d\to b)$.
+
+We detail the uniform verification needed to iterate the box.
+For an arithmetic sentence code $t$ write $\Box t$ in the form
+$\exists p\,C_S(p,t)$. Include in $p$ the computation of the
+translation and the full accepting computation of the proof checker.
+The predicate $C_S$ can thus be a fixed bounded formula, since
+checking the steps of a supplied computation only requires bounded
+loops over its entries. Totality and uniqueness of the syntactic
+computations prove equivalence with the original presentation in
+$\PA$.
+
+For this checker $\PA$ proves the universal closure of
+\[
+ C_S(p,t)\ \longrightarrow\
+ \prov_S\bigl(\cp{\iota(C_S(\num p,\num t))}\bigr).
+\]
+To construct the proof, simultaneously generate derivations of
+true numeral instances and of negations of false ones for the
+subformulas of the fixed checker. For atomic formulas compute the
+terms using the recursion equations and verify the final comparison.
+Boolean steps combine the corresponding proofs by propositional
+logic. For a true bounded existential or a false bounded universal
+use one witness. For a true bounded universal with bound $b$,
+collect the proofs for $i<b$ by induction on the list length.
+Generate by successor induction a proof that every $x<\num b$ is
+one of the numerals $\num i$ for $i<b$, taking the empty disjunction
+to be false. Equality substitution and a case distinction give the
+bounded universal. The false existential is dual. These operations
+first produce arithmetic proofs, which are translated into $S$.
+All the inductions verifying the generators allow $p,t$ to vary.
+
+Append existential introduction on the certificate in the generated
+proof and quantify over $p$ in the verifying argument. This gives
+$\Box t\to\Box\Box t$ internally, with the second box applied to
+the code of the first assertion. Translate the verifying proof into
+$S$ and specialize at $d$.
+Concatenation and modus ponens give the distribution of the box
+over implication. Box the forward fixed-point implication. Using
+distribution twice and $\Box d\to\Box\Box d$ gives
+$\Box d\to\Box b$. With the proved implication $\Box b\to b$
+we get $\Box d\to b$, and the reverse fixed-point implication
+gives $d$. Verify this last proof to get $\Box d$, hence $b$.
+Each step is a construction on proofs in the arithmetic
+interpretation of $S$, verified in $\PA$ by induction on the
+corresponding finite codes. The converse in \eqref{neg} is inclusion.
+
+It follows that \eqref{comparison:rfn} holds also with
+$S+\neg\LT$ in place of $S$, including
+$\LT\to\Con(S+\neg\LT+\Gamma)$. Only the recursive theory $S$
+was used in the box argument.
+
+\subsection{Keeping all the inputs at once}
+
+\begin{theorem}\label{growth:main}
+Work in $\PA+\LT$. Let $S$ be any of the seven theories, and
+let $S'$ be obtained by adjoining either, both or neither of
+$\neg\LT$ and $\Gamma$. For every bounded matrix code $\theta$,
+parameter list $\vec a$ and proof code $d$, we have
+\begin{equation}\label{growth:bound}
+\begin{aligned}
+ &\Prf_{S'}\bigl(d,\cp{\iota(\forall x\,\exists\vec y\,
+                           \theta(\num{\vec a},x,\vec y))}\bigr)\\
+ &\quad\Longrightarrow\quad
+ \exists k_0\ge1\ \forall k\ge k_0\ \forall x\le k\
+       \exists\vec y<q(k)-1\quad\Tr_{\rm bd}(\theta,\vec a,x,\vec y).
+\end{aligned}
+\end{equation}
+The bound is componentwise. Variables may be unused, with evaluation
+restricted to the sublist indicated by the free-variable list.
+The threshold may depend on all the given data.
+\end{theorem}
+\begin{proof}
+Use the notation for the finite list of true premises in the proof
+of Theorem~\ref{comparison:all}. First discharge them. In
+$S+\neg\LT$ we obtain a proof of the translation of
+\[
+ \forall x\,\exists\vec y\,\exists\vec z_0\cdots\exists\vec z_{r-1}\
+ \left(\theta(\num{\vec a},x,\vec y)
+                    \lor\bigvee_{i<r}\neg\eta_i(\vec z_i)\right).
+\]
+Indeed in the original disjunct fill the counterexample variables
+by zeros. In a premise-failure disjunct use its counterexample
+tuple and fill the original witness variables and the other tuples
+by zeros. The premises are closed, so $x$ can be generalized.
+This is still a universal-existential sentence. Apply \eqref{neg}
+and \eqref{comparison:pr} to get a $\TE$ proof. Corollary~\ref{prop:lower}
+bounds every component of the combined existential block for all
+$x\le k$. Truth of the premises eliminates all the extra disjuncts
+by bounded evaluation, leaving the required witnesses.
+
+All the lists here may have internal lengths. Applying the proof
+constructions by induction along any finite batch permits the use
+of one common trial as in Corollary~\ref{prop:lower}. For existence
+at an arbitrary input use $k=\max(k_0,x)$. For the eventual bound
+on the original input take $x=k$.
+\end{proof}
+
+\begin{cor}\label{growth:program}
+In $\PA+\LT$, if $S'$ proves a deterministic program $g$ total,
+then the program is total and for every sufficiently large $k$
+there is a complete successful computation on that input with code
+$c$ such that
+\begin{equation}\label{strict}
+                         g(k)<c<q(k)-1<q(k).
+\end{equation}
+The assertion is uniform in the program, numerical parameters and
+proof code.
+\end{cor}
+\begin{proof}
+For definiteness use register programs with increment, conditional
+zero test with decrement and jump, and halt. The program header
+specifies the register count. The first register serves as input
+and output and all others start at zero. Include in $c$ the step
+count and the entire list of configurations, each containing the
+instruction address and all register values. The predicate
+$\operatorname{Run}(e,k,c,z)$ checks the program and address
+formats, the initial configuration, the length, each prescribed
+nonhalting step including all unchanged registers, and a final
+halt with output $z$.
+
+This is a bounded predicate. For example the successive tails of
+a list of code $a$ decrease strictly to zero. Their codes can be
+stored as digits in base $a+2$ in a number below $(a+2)^{a+1}$.
+Bounded division with remainder verifies the digits and each
+head-tail equation. Repeat this at the fixed nesting depth of the
+configuration format. Since components are strictly smaller than
+the containing nonempty list code, $z<c$. Two successful records
+agree step by step by induction up to the shorter length. No earlier
+configuration is a halt, so their lengths and outputs agree.
+
+Apply Theorem~\ref{growth:main} to the translation of
+$\forall k\,\exists c,z\,\operatorname{Run}(\num e,k,c,z)$
+with any parameters included in the program or supplied as numerals.
+The existence argument gives totality, and at $x=k$ the witness
+$c$ itself satisfies the strict upper bound. Auxiliary calculations
+for the steps of other deterministic machines may be included in
+the configuration records.
+\end{proof}
+
+\subsection{Consequences and limits of the comparison}
+
+In the standard natural numbers the conclusion on domination assumes
+$\NN\models\LT$, equivalently the corresponding reflection principle.
+Constant programs rule out a common threshold independent of the
+program and proof. Moreover $U_1$ proves $\LT$ by \eqref{huge:bounds}
+and \eqref{upper:uniform}. It therefore proves total the program
+searching successive tables for the first qualifying level. This
+program computes $q$ itself, so even an eventual strict bound by
+$q(k)$ fails for that theory.
+
+Put $A=\PA+\LT$ and $U=\ZF+\forall m\in\omega\,E(m)$.
+For a listed $S$, $A$ proves $\Con(S)$ by \eqref{comparison:rfn}.
+This sentence can be written as a $\Pi^0_1$ assertion excluding
+a successful contradiction-proof check, including its computation
+record. Hence in $A$ it is one of the true premises available in
+$S+\Gamma$. By consistency of the latter we have
+$\Con(S+\Con(S))$, and by the $\omega$ interpretation we obtain
+$\Con(\PA+\Con(S))$. Thus if $\PA+\Con(S)$ is consistent it cannot
+prove $\LT$, by the second incompleteness theorem. Consistency of
+$A$ suffices for this hypothesis. Likewise a consistent $S$ cannot
+prove $\LT$, since that would make it prove $\Con(S)$.
+
+For $V=U$ or $U_1$, a fixed proof of $\LT$ in $V$ and the arithmetic
+interpretation give $\PA\vdash\Con(V)\to\Con(A)$. If $A$ is
+consistent it therefore proves neither $\Con(V)$ nor uniform
+arithmetic $\Sigma^0_1$ reflection for $V$. In the other direction
+the latter reflection implies $\LT$ in $\PA$, by instantiating
+the internal universal axiom to recover the corresponding scheme
+and using \eqref{comparison:rfn}. Consequently, in the ordering
+by provable implication over $\PA$, with the weaker sentence
+written first, consistency of $A$ gives
+\[
+                \Con(S)<\LT<\RFN^{\rm arith}_{\Sigma^0_1}(V).
+\]
+Consistency is used here only to exclude the converse implications.

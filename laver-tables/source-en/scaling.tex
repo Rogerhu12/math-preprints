@@ -1,0 +1,119 @@
+\section{Square scaling}\label{sec:square}
+
+The insertion lemma controls a carry. We now arrange the carries
+so that a whole block of $N$ bit positions in an input is stretched
+to $N^2$ positions in the output.
+
+\begin{lemma}\label{scale}
+For $N=2^{2^m}$ and $l>N^2$ we have
+\[
+                       J_{2^N-2}(i)=Ni\qquad(0\le i\le N).
+\]
+\end{lemma}
+\begin{proof}
+It suffices to work at $l=N^2+1$, since all asserted valuations
+are below that level. In the induction on $m$ maintain also the
+availability of rows with triples
+\begin{equation}\label{triples}
+ N/2^{2^{j+1}}\ \longmapsto\ N/2^{2^j}\ \longmapsto\ N
+                         \qquad(0\le j<m).
+\end{equation}
+The list is empty for $m=0$. We first derive the scaling at a given
+stage from these triples, then produce those for the next stage.
+
+\emph{A bound for rows with a specified block.}
+Suppose $N\mid t$, $t+N\le l$, and
+\[
+       a\bmod 2^{t+N}=2^t x+2^t-1,\qquad 1\le x\le 2^N-2 .
+\]
+We prove by descending induction on $x$ that
+\begin{equation}\label{scale:bound}
+            a(N)\ge\min(l,t+N^2).
+\end{equation}
+We also prove that $a(N)=l$ if $t=0$ and
+$a\bmod 2^{N^2}>2^N$. We may assume throughout a step that
+$a(N)<l$.
+
+For $x=2^N-2$ the first two zero bits give $a(0)=t$ and
+$a(1)\ge t+N$. For $0\le i<N$ let $c_i=a*(2^i-1)$.
+The translation by $i$ on positions zero and one, using the identity
+for $i=0$, and \eqref{acteq} show that $J_{c_i}$ takes
+$a(0),a(1)$ to $a(i),a(i+1)$. Its unsaturated action is strictly
+increasing, so each of these gaps is at least $N$. This proves
+\eqref{scale:bound} in the initial case.
+
+If $t=0$ and $a(N)=N^2$, all the gaps are exactly $N$. Each
+$J_{c_i}$ maps $[0,N]$ onto $[iN,(i+1)N]$. For $1\le i<N$
+the number $c_i$ is odd by reduction modulo two. For any $j$
+in this image interval, bit $j$ of $c_i$ is zero and its projection
+at level $j+1$ is nonzero. That projection is an output of row
+$a$, so the projected index of $a$ is zero or strictly smaller.
+Thus bit $j$ of $a$ is also zero. The intervals cover all positions
+from $N$ through $N^2-1$, excluding the extra hypothesis. This
+proves the strengthened initial case.
+
+Now let $x<2^N-2$. We need a triple
+$w:\alpha\mapsto\beta\mapsto N$ satisfying
+\begin{equation}\label{crossing}
+                t<a(\alpha)<t+N\le a(\beta).
+\end{equation}
+If $a(1)\ge t+N$, the given block has exactly one zero bit,
+by Corollary~\ref{secondbit}. This bit cannot be the first position
+of the block, since that would give the excluded largest $x$.
+Thus $t<a(0)<t+N$. The row $2^N-3$ has critical point zero, first
+zero bit one and second zero bit $N$, giving the triple needed.
+If $a(1)<t+N$, then $a(1)>t$ and $a(N-1)\ge t+N$, since the
+low $t+N$ bits contain fewer than $N$ zeros. The intervals with
+first two endpoints in \eqref{triples} partition $[1,N/2]$
+in reverse index order. The intervals $[N-2b,N-b]$ from the proof
+of Lemma~\ref{shift} cover $[N/2,N-1]$. For $N=2$ the latter
+case cannot occur. Otherwise an interval crossing $t+N$ gives
+\eqref{crossing}.
+
+Put $K=a*w$. By \eqref{acteq}, $v_l(K)=a(\alpha)$ lies strictly
+between $t$ and $t+N$. Thus $K\bmod 2^{t+N}=2^t x'$ with $x'$
+positive and even. It is a nonzero output at that level, so
+$x'>x$ and $x'\le 2^N-2$. Apply the descending hypothesis to
+$a'=K+2^t-1$. When $t=0$ the extra hypothesis is inherited as
+well, since the projection of $K$ at level $N^2$ is a nonzero
+output there. Corollary~\ref{secondbit} now gives
+\[
+            a(N)=J_K(a(\beta))\ge J_K(t+N)\ge a'(N).
+\]
+This finishes the descent.
+
+\emph{Repeating bits.}
+Let $Y=2^N-1$ and let $F(z)$ repeat each of the low $N$ bits
+of $z$ exactly $N$ times. For $1\le z<Y$ put $t=Nv_N(z+1)$.
+The trailing ones in $z$ give
+\[
+ F(z)=C+2^t-1,\qquad F(z+1)=C+2^tY,\qquad 2^{t+N}\mid C .
+\]
+We claim $F(z)*u=C+2^t u$ for $1\le u\le Y$. For $u=1$ this
+is the first-column rule. In passing to $u\ge2$ the preceding
+value is $K=C+2^t(u-1)$. Apply the bound to $a'=K+2^t-1$ with
+$x=u-1$. If $t>0$, then $t\ge N$, so $a'(N)=l$. If $t=0$,
+then $C=F(z)>0$ is a multiple of $2^N$ with the lowest block
+zero, so $2^N<C+u-1<2^{N^2}$. The strengthened bound gives the
+same conclusion. By \eqref{add} the period of $K$ divides
+$2^{t+N}$ and $K*2^t=K+2^t$. As $2^{t+N}\mid C$, the recursion
+therefore gives
+\[
+                   K*(C+2^t)=K*2^t=K+2^t .
+\]
+
+Finally $(Y-1)*1=Y=F(1)$. Taking $u=Y$ in the claim and applying
+\eqref{tbl:row} successively gives $(Y-1)*z=F(z)$ through $z=Y$.
+The inputs $z=2^i$ give the required valuations for $i<N$.
+For the endpoint use $J_Y(0)=N$, $J_{Y-1}(0)=0$ and
+$(Y-1)*Y=2^{N^2}-1$ in \eqref{acteq}. They give
+$J_{Y-1}(N)=J_{2^{N^2}-1}(0)=N^2$.
+
+For the next scale $N^2$ lift the rows to the required higher
+level. The unsaturated triple values and the just proved scaling
+persist there. Transport all the old triples by the scaling action.
+This multiplies their entries by $N$. The one missing triple is
+$1\mapsto N\mapsto N^2$, given by the scaling row itself since
+$v_l(2^N-2)=1$. This includes the transition from the initial
+empty list and completes the induction.
+\end{proof}

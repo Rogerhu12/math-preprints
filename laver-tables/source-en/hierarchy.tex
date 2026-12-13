@@ -1,0 +1,72 @@
+\section{External orders, internal orders and one critical point}
+\label{sec:orders}
+
+The scheme $\THuge$ gives a proof access to the finitely many
+orders whose axioms occur in it. Consider the two single-sentence
+extensions
+\[
+\begin{aligned}
+ U_1&=\ZFC+\forall n\in\omega\,(n\ge1\to H(n)),\\
+ U_2&=\ZFC+\exists\kappa\,\forall n\in\omega\,(n\ge1\to H(n,\kappa)).
+\end{aligned}
+\]
+The second requires the same critical point, but the measures can
+depend on $n$. By \eqref{huge:bounds} one may equivalently use
+$E(m)$ and $E(m,\kappa)$ in the respective internal assertions,
+starting at $m=0$.
+
+\begin{prop}\label{comparison:three}
+For $(T,T')=(\THuge,U_1)$ and for $(T,T')=(U_1,U_2)$,
+\begin{equation}\label{comparison:truth}
+ T'\vdash\forall a\in\omega\
+ \bigl(\operatorname{ArSent}(a)\land\prov_T(\widehat a)
+                      \ \longrightarrow\ \Sat(\mathcal N,a)\bigr).
+\end{equation}
+If $T'$ is consistent, $\PA$ proves neither the implication from
+$\Con(T)$ to $\Con(T')$ nor the implication from uniform arithmetic
+$\Sigma^0_1$ reflection for $T$ to that for $T'$. Both reverse
+implications are provable in $\PA$.
+\end{prop}
+\begin{proof}
+In $U_1$ take any proof in $\THuge$, let $b$ be the largest order
+used and use $b=1$ if there is none. By $E(b)$ the strongly
+inaccessible rank $V_{e(u_b)}$ satisfies $\ZFC+H(b)$. For each
+smaller positive order the same embedding gives the corresponding
+measure there by the first half of Proposition~\ref{prop:huge}.
+This rank verifies the proof. Its arithmetic satisfaction agrees
+with that of the universe, proving the first instance.
+
+In $U_2$ fix the common $\kappa$. For arbitrary $b$ take
+$E(b+1,\kappa)$. The restriction from $V_{u_b+\omega}$ to
+$V_{u_{b+1}+\omega}$ has its graph in $V_{u_{b+2}}$ and witnesses
+$E(b)$ there. Since $V_\kappa\prec V_{u_{b+2}}$, reflect the
+existence assertion using only $b$ as parameter. This proves
+$V_\kappa\models E(b)$. Now the rank $V_\kappa$ is the same for
+all $b$ and has the ambient $\omega$. Thus it satisfies $U_1$.
+Verification of proofs in this rank gives the second instance.
+
+Replacing weaker axiom lines by the appropriate consequences of
+stronger axioms gives the two downward implications in arithmetic.
+By \eqref{comparison:truth} the theory $T'$ proves $\Con(T)$
+and uniform arithmetic $\Sigma^0_1$ reflection for $T$, since
+set satisfaction and partial truth agree on that class. Either
+proposed upward implication in $\PA$, interpreted in $T'$, would
+make $T'$ prove its own consistency. Apply the second incompleteness
+theorem.
+\end{proof}
+
+One can locate the extra induction needed on the Wholeness side
+quite precisely. In $W^-$, the assertion that a $j$-orbit of length
+$n+1$ starts at the critical point $\kappa$ is $\Sigma_1(j)$.
+Existentially quantify the sequence and auxiliary sets and check its
+entries by bounded ordered-pair formulas. The initial case and
+extension by one term are provable. If we allow induction for this
+one formula, there is an orbit through $m+2$ for every $m$. Once
+the sequence is a set, use the restriction of $j$ to a set containing
+its entries as a set parameter. Pure induction verifies increase and
+the limit property. The restrictions from Lemma~\ref{upper:translate}
+then give $\forall m\in\omega\,E(m)$. Separation for $\Sigma_1(j)$
+also suffices, by first separating the successful lengths on
+$\omega$ and then using pure induction. This explains why the
+numeral-by-numeral proof transformation in that lemma must be
+distinguished from induction on the orbit assertion itself.

@@ -1,0 +1,222 @@
+\section{From a proof with a cofinal orbit to a finite list of ranks}
+\label{sec:transfer}
+
+The following comparison will let us apply the finite witness
+theorem to the Wholeness Axiom. Write $W^{\cof}$ and
+$W^{+,\cof}$ for the extensions of $W^-$ and $W^+$ by the
+following cofinality assertion \cite{jeon,jm}. For every ordinal
+$\alpha$ there exist $n\in\omega$ and a sequence of ordinals
+$f$ of domain $n+1$ such that $f(0)$ is the least moved ordinal,
+$f(i+1)=j(f(i))$ for $i<n$, and $f(n)>\alpha$.
+This asserts the existence of a finite orbit long enough to pass
+a given ordinal. We do not include a separate assertion of existence
+for every internally specified length.
+
+\begin{theorem}\label{thm:transfer}
+$\PA$ proves the universal closure over arithmetic sentence codes $a$ of
+\[
+ \prov_{\TE}(\widehat a)\ \longleftrightarrow\
+ \prov_{W^-}(\widehat a)\ \longleftrightarrow\
+ \prov_{W^{\cof}}(\widehat a).
+\]
+The same holds with choice added throughout.
+\end{theorem}
+
+Lemma~\ref{upper:translate} and inclusion give two implications.
+For the remaining one we turn a proof into a tree whose height
+bounds the number of changes of rank that can occur while following
+a branch. We give details of this cut elimination \cite{gentzen} so that the argument
+applies to internal proof codes.
+
+\subsection{A finite elimination of cuts}
+
+A refutation starts with a list of formulas in negation normal form.
+Retain the list at each step. A conjunction adds both constituents,
+a disjunction branches by adding one constituent on each side, an
+existential adds an instance with a fresh variable, and a universal
+adds an instance with an admissible term. A leaf contains complementary
+literals. Treat equality as a relation, adjoining universal axioms
+for equivalence and congruence of all symbols. Substitution for
+general terms and formulas then follows by induction on syntax.
+
+\begin{lemma}\label{cut}
+$\PA$ verifies that from a proof of a closed formula one can obtain
+such a refutation of the closed axioms used together with the
+negation of the conclusion.
+\end{lemma}
+\begin{proof}
+Temporarily allow a cut, branching by adding a formula or its
+dual. A list containing dual formulas closes by induction on their
+construction. At a quantifier first introduce a fresh variable
+from the existential and use that variable in the universal.
+The negations of the propositional axioms close by decomposing the
+connectives down to complementary substituted formulas.
+Universal instantiation uses the same term on both sides.
+For the distribution axiom introduce a fresh witness to the
+failure of the universal conclusion and instantiate the universal
+premise there. The side condition leaves the antecedent unchanged.
+Modus ponens is simulated by cutting in the two premises, and
+generalization by a fresh variable in the negated conclusion.
+The line induction admits open intermediate conclusions. Rename the
+generalized variable in the earlier tree to the fresh one, which
+leaves the closed theory assumptions unchanged.
+Thus a refutation with cuts is built by induction on proof lines.
+
+The rank of a cut counts connectives and quantifiers. Consider
+one cut whose two subtrees have only lower cuts. We combine them
+using only lower cuts by induction on the sum of their heights.
+Weakening and substitution of a term for a free variable preserve
+height and the cut-rank bound after freshening eigenvariables.
+If one side of the cut is already in the common context, use the
+subtree with that side. A closed leaf either closes in the context
+or has the dual of the cut literal in the context, which is the
+same case.
+
+If a first rule in a subtree does not decompose the cut formula
+on that side, combine the opposite subtree with each child by the
+height induction and reapply the rule. This includes a lower cut.
+If both first rules decompose their cut formulas, first combine
+each child with the original opposite tree by the same height
+induction. This removes the retained copy of the cut formula in
+each child. For a conjunction $B\land C$ we now have three trees
+with additions $B,C$ together, the dual of $B$ alone, and the
+dual of $C$ alone. Two smaller cuts suffice. For a quantifier first rename the existential eigenvariable away
+from the whole opposite subtree and its instantiating term. Substitute
+that term for the eigenvariable and cut once on the instance.
+The dual cases interchange the sides. This proves the reduction.
+
+Induct on tree height to remove all cuts of maximal rank, and
+then on the rank bound. The inductions concern existence of finite
+coded output trees, for which full induction in $\PA$ suffices.
+\end{proof}
+
+\subsection{A truth test indexed by the depth of the tree}
+
+\begin{proof}[Proof of Theorem~\ref{thm:transfer}]
+Apply Lemma~\ref{cut} to a proof of $\widehat a$ in the cofinal
+theory. Let $h$ be the height in edges of the resulting tree and
+$d\ge1$ bound the nesting depth of $j$ in every term of the tree.
+In $\ZF$ take a witness to $E((h+1)d)$, including the extra image
+point of Lemma~\ref{upper:layers}, and put
+\[
+                   A_i=V_{u_{1+id}}\qquad(0\le i\le h+1).
+\]
+These ranks satisfy $\ZF$ and form an elementary chain. With choice
+their well-ordering witnesses also belong to the ranks by the
+finite extra rank of the graphs. Interpret $j$ in $V_\mu$ by
+extending $e$ arbitrarily to a total function, say with default
+value $\varnothing$. For arguments in $A_i$, $i\le h$, each
+term in the tree has value in $A_{i+1}$. Each application of $j$
+in it is within the original domain.
+
+For arbitrary assignments in this expanded structure define tests
+$L_i$ by syntax recursion. Let $L_{h+1}$ always hold. For $i\le h$
+use actual truth for literals and the usual rules for conjunction
+and disjunction, with
+\[
+\begin{aligned}
+ L_i(\exists x\,B)&\ \longleftrightarrow\
+                  \exists x\in A_{i+1}\ L_{i+1}(B),\\
+ L_i(\forall x\,B)&\ \longleftrightarrow\
+          \forall k\in[i,h]\ \forall x\in A_k\ L_k(B).
+\end{aligned}
+\]
+Assignments on the right are updated at $x$. Induction on formulas
+gives the substitution law for term values. It also gives
+$L_i\Rightarrow L_{i+1}$. Existential witnesses remain available,
+whereas a universal has fewer stages left to check.
+
+If all formulas at the root pass at stage zero, start with any
+assignment there in $A_0$. At a node of depth $i<h$ whose list
+passes at stage $i$ with parameters in $A_i$, select a child
+passing at stage $i+1$. For a disjunction take a true branch.
+For an existential assign the new variable its witness. For a
+universal use $k=i+1$ and the value of the instantiating term.
+Any extra free variables in the term can be assigned the empty
+set. The retained list passes by monotonicity. A leaf at depth
+at most $h$ cannot pass because its complementary literals are
+evaluated literally. We check that all root axioms pass.
+
+\emph{Pure formulas.}
+For parameters in $A_{i+1}$, truth of a pure formula there implies
+$L_i$. This follows by induction. At an existential keep its witness
+and use elementary inclusion into $A_{i+2}$ when another stage
+is needed. For a universal, for each $k\ge i$ use elementary
+inclusion into $A_{k+1}$ and instantiate at any element of $A_k$.
+The terminal stage is automatic. In particular pure axioms pass.
+In an elementarity axiom, after the universal parameters have been
+assigned at some stage $i$, they are all in $A_i$. The formula on
+these parameters there agrees with the same formula on their
+images in $V_{u_{2+id}}$ by restriction of $e$. Both can be read
+in $A_{i+1}$ by elementary inclusion. Treating the image terms
+as values, the pure-formula assertion applies to the needed
+polarities of the two formulas in the biconditional.
+
+\emph{Bounded formulas with $j$.}
+For parameters in $A_i$, truth in the expanded structure implies
+$L_i$ for a bounded formula. A witness belonging to the value of
+a bounding term lies in $A_{i+1}$ by transitivity. For a bounded
+universal at a later stage $k$, an argument in $A_k$ either
+satisfies the outside-bound literal or is a genuine instance, to
+which the induction hypothesis at $k$ applies. This also permits
+a leading block of unrestricted universal quantifiers when the
+bounded instances are true for every allowed assignment.
+For separation on $a_0\in A_i$ take the subset specified by actual
+satisfaction in the expanded set structure. It is in $A_i$ by its
+rank, hence is an available existential witness. The membership
+biconditional passes at every required later assignment by the
+bounded assertion. No collection of images for arbitrary formulas
+involving $j$ was used.
+
+\emph{The remaining axioms.}
+Actual equality gives congruence, and $u_0$ witnesses nontriviality.
+For cofinality at $\alpha\in A_i$ an ordinal, use the least moved
+ordinal $u_0$ and the witnesses
+\[
+                   n=1+id,\qquad f=u\upharpoonright(n+1).
+\]
+Since $1+id\le(h+1)d$, even the last required sequence is available.
+These witnesses belong to $A_{i+1}$ and $f(n)=u_{1+id}>\alpha$. The test
+for the first moved ordinal is bounded, as are the recursion and
+last-value tests on the sequence. One can name $\omega$ by an
+existential variable specified by its pure definition. All these
+witnesses remain available as the existential block is traversed,
+and reaching stage $h+1$ already suffices.
+
+It follows that the negation of $\widehat a$ cannot be true in
+$A_1$. Its arithmetic, including every finite assignment, is the
+ambient arithmetic. Thus we have $\Sat(\mathcal N,a)$, where
+$\mathcal N$ is the natural number structure. The argument just
+given is a fixed theorem of $\ZF$ about a coded tree, a sentence
+code and the required embedding, or of $\ZFC$ in the choice case.
+
+In $\PA$ construct the tree and a proof verifying the numerical
+checks on its code. Instantiate that fixed theorem and supply
+the single scheme axiom at order $(h+1)d$. Finally generate,
+along the syntax tree of $a$, a proof of equivalence between set
+satisfaction of its numeral code and $\widehat a$. Use the operation
+definitions for terms and the same $\omega$ at each quantifier.
+This is a transformation of proofs, with no truth predicate for
+unrestricted arithmetic in $\PA$. It gives the missing implication.
+\end{proof}
+
+\begin{cor}\label{choice:extend}
+Let $T_{\rm ext}^-$ be $\ZF$ with unboundedly many extendible
+cardinals. Here $\kappa$ is extendible if for every $\alpha>\kappa$
+there is an elementary $f:V_\alpha\to V_\beta$ with critical point
+$\kappa$ and $f(\kappa)>\alpha$. $\PA$ proves, universally over arithmetic sentence codes
+$a$,
+$\prov_{T_{\rm ext}^-}(\widehat a)\to\prov_{W^-}(\widehat a)$.
+The same implication holds with choice added to both sides.
+\end{cor}
+\begin{proof}
+Work in $\ZF+E(1)$. For $u_0<\alpha<u_1$ the restriction
+$e\upharpoonright V_\alpha:V_\alpha\to V_{e(\alpha)}$ belongs
+to $V_{u_2}$ and moves $u_0$ above $\alpha$. Reflect existence
+with parameters $u_0,\alpha$ to $V_{u_1}$. This says exactly that
+$u_0$ is extendible in that rank. For each $\beta<u_0$ reflect
+existence of an extendible above $\beta$ to $V_{u_0}$. This rank
+therefore verifies the given proof line by line. Eliminate arithmetic
+satisfaction as in the theorem and apply Lemma~\ref{upper:translate}.
+With choice the same ranks satisfy choice.
+\end{proof}

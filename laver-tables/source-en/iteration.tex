@@ -1,0 +1,366 @@
+\section{Unions in the tail and the final lift}\label{sec:lift}
+
+We describe the recursion in $U$ without parameters so that $j$
+will carry each sufficiently short initial segment to the
+corresponding longer one. At stage $\xi$ the ordinal $\gamma_\xi$
+is chosen in the ground model. The cardinal $d_\xi$ is computed
+in the $Q_\xi$ extension. The invariant is
+\begin{equation}\label{self:req}
+ Q_\xi\Vdash
+   d_\xi\ge\gamma_\xi,\quad d_\xi\text{ is an infinite regular
+   cardinal},\quad \DC_{<d_\xi}.
+\end{equation}
+Start with trivial $Q_0$ and $\gamma_0=d_0=\omega$.
+At a successor take the least $\nu>\gamma_\xi$ supplied by
+Lemma~\ref{self:jump} for $Q_\xi,\dot d_\xi$. Set
+\[
+ Q_{\xi+1}=Q_\xi*R(d_\xi,\nu),\qquad
+                         \gamma_{\xi+1}=d_{\xi+1}=\nu .
+\]
+In particular $Q_\xi\in V_{\gamma_{\xi+1}}$ and $d_\xi$ is forced
+below $\gamma_{\xi+1}$. At a limit $\rho$ put
+$\gamma_\rho=\sup_{\xi<\rho}\gamma_\xi$. If $\gamma_\rho$ is
+strongly inaccessible in the ground model, then $\gamma_\rho=\rho$
+by regularity and strict increase. Take a direct limit and put
+$d_\rho=\gamma_\rho$. Otherwise take an inverse limit and use
+$d_\rho=(\gamma_\rho^+)^{U[G_\rho]}$. We verify the limit clauses
+below.
+
+\subsection{Forcing conventions for the iteration}
+
+A condition lists its supported coordinates and names. Absent
+coordinates are empty functions, and the support must be bounded
+below each direct limit, including the length itself if it is a
+direct limit. At coordinate $\xi$ use all bounded names forced
+legal by the top condition. For instance the name level
+$\mathcal D_{\gamma_{\xi+1}+\omega+1}(Q_\xi)$ suffices for the
+graphs involved. A locally specified value can be made total by
+the default construction of the preceding section. For an ordinal
+$d_\rho$ specified uniquely in the extension, use pairs of canonical
+ordinal names with conditions forcing membership in it. The possible
+values form a bounded set since deciding conditions each give just
+one value. These choices make the recursion definable.
+
+Set $p\le t$ when at every coordinate $\xi$ the prefix
+$p\upharpoonright\xi$ forces $p(\xi)$ to extend $t(\xi)$.
+One may replace a prefix by a stronger one while keeping the rest
+of a condition. One may also put an empty prefix before any tail
+because the coordinate names were chosen globally legal.
+
+Suppose we have constructed $Q_\eta$ and verified \eqref{self:req}
+at all $\xi<\eta$. Fix $\alpha<\eta$. In a $Q_\alpha$ extension
+by $H$, take as tail conditions the ground tails on $[\alpha,\eta)$
+and put
+\[
+                  p\le_H t\quad\longleftrightarrow\quad
+              \exists s\in H\ (s\cup p\le s\cup t).
+\]
+Directedness of $H$ and replacement of a prefix prove transitivity.
+The splitting into a prefix and a constant name for a tail gives
+a dense embedding into the two-step forcing with this tail order,
+identifying mutually extending conditions only for forcing equivalence.
+We work with the preorder of concrete ground tails when deciding
+names and forming coordinate unions. Indeed one can strengthen
+to decide a tail since it belongs to a ground set. A ground
+comparison gives the forced comparison. Conversely, if a prefix
+forces the comparison of two fixed tails, a dense set of its
+strengthenings witnesses the comparison in the ground order. To
+check any intermediate coordinate below a proposed strengthening
+of the left condition, strengthen its prefix further to one of
+these witnesses. The resulting condition forces the required
+coordinate comparison. Density gives the comparison already at
+the original coordinate prefix. This also verifies the factorization
+at inverse limits.
+
+\begin{lemma}[Unions of directed families]\label{lift:union}
+Suppose $r\in Q_\alpha$ forces that $\dot D$ is a downward directed
+family of tails. Assume the union of the supports of all tails
+possibly in $\dot D$ below $r$ is legal. Assume also that for
+$\alpha\le\xi<\eta$, in every $Q_\xi$ extension containing $r$
+the set of values
+$\{p(\xi)^{G_\xi}:p\in D\}$ has cardinality below $d_\xi$.
+Then some ground tail $q$ is forced by $r$ to be a lower bound
+of $D$.
+\end{lemma}
+\begin{proof}
+Use the stated support. At $\xi$ take a bounded name for the union
+of the indicated values, with empty default if the data do not
+apply or the union is illegal. We prove simultaneously for all
+$s\le r$ in $Q_\alpha$ and all ground tails $p$ with
+$s\Vdash p\in\dot D$ that
+\begin{equation}\label{ground:comparison}
+ (s\cup q)\upharpoonright\xi\le(s\cup p)\upharpoonright\xi
+                      \qquad(\alpha\le\xi\le\eta).
+\end{equation}
+The initial comparison is equality. At a limit the already proved
+coordinate comparisons suffice, since the support is legal.
+
+For the successor step let $G_\xi$ contain
+$(r\cup q)\upharpoonright\xi$, and let $H$ be its prefix generic
+at $\alpha$. If $s\in H$ strengthens $r$, the same tail prefix of
+$q$ with $s$ substituted is in $G_\xi$. A common strengthening
+of the two original conditions extends that splice.
+For $t,p\in D$ with $t\le_H p$, strengthen the witnessing prefix
+inside $H$ to force $t\in\dot D$ and to extend $r$. By the
+induction hypothesis the corresponding prefix with tail $t$ is
+in $G_\xi$. The ground comparison witnessing $t\le_H p$ thus
+implies $t(\xi)^{G_\xi}$ extends $p(\xi)^{G_\xi}$.
+Directedness now gives pairwise compatibility of the coordinate
+values. Their size bound makes their union legal in the collapse.
+This proves the next coordinate of \eqref{ground:comparison}
+for every $s,p$ as stated. At $\eta$ each $p\in D$ has some
+$s\in H$ forcing its membership, so the ground comparisons witness
+$q\le_H p$. The argument never infers membership of a condition in
+a filter just from membership of its shorter projections.
+\end{proof}
+
+\subsection{Closure and the two kinds of limit}
+
+The tail after $\alpha$ is $<d_\alpha$-closed. To see this, take
+a descending sequence there, and choose $r\in H$ deciding its
+length $\mu$ and forcing $\mu<d_\alpha$ and descent. Its range is
+directed. At $\alpha$ the required size bound is immediate. For
+$\xi>\alpha$ it follows from $\mu<\gamma_{\alpha+1}\le d_\xi$.
+For a direct limit $\alpha<\rho\le\eta$, each possible sequence
+entry has bounded support below $\rho$. To bound them simultaneously
+use a ground function on $\mu\times Q_\alpha$. If a condition
+below $r$ decides the indicated entry, return the supremum of the
+successors of its support positions below $\rho$, otherwise return
+zero. Every possible entry is covered by a decision. Since
+$\mu<\rho$ and $Q_\alpha\in V_{\gamma_{\alpha+1}}\subseteq V_\rho$,
+strong inaccessibility in the ground universe bounds the range
+strictly below $\rho$. This uses no choice of deciding conditions.
+Lemma~\ref{lift:union} now proves closure. The tail therefore
+preserves $d_\alpha$ as regular, preserves $\DC_{<d_\alpha}$ and
+adds no shorter sequences of old elements.
+
+At a limit $\eta$ the regular cardinals and dependent choice obtained
+at successor stages persist by this closure. Thus $\gamma_\eta$ is
+still a cardinal and $\DC_{<\gamma_\eta}$ holds. If the limit is
+direct, for each $\mu<\eta$ choose a successor $\alpha<\eta$ with
+$\gamma_\alpha>\mu$. The small forcing $Q_\alpha$ preserves
+regularity of $\eta$, and its tail adds no ordinal sequence of
+length $\mu$. Hence $\eta$ remains regular.
+
+For an inverse limit the ground $\gamma_\eta$ is singular. Indeed
+a regular limit of the strongly inaccessible successor-stage heights
+would itself be strongly inaccessible in our sense. A cofinal image
+of a fixed lower $V_a$ would have order type that regular cardinal.
+Enumerating the image in order would give a surjection from $V_a$
+onto each sufficiently large intervening inaccessible cardinal,
+which is impossible. A short ground cofinal sequence still witnesses
+singularity in the extension. By the regularity of the first length
+at which dependent choice can fail, we get
+$\DC_{<\gamma_\eta^+}$. This successor cardinal is regular there.
+Otherwise a cofinal sequence of length at most $\gamma_\eta$
+would allow us, by the dependent choice just established, to choose
+surjections from $\gamma_\eta$ onto its nonzero terms. Combining
+them and using the square law would give a surjection onto
+$\gamma_\eta^+$. This proves \eqref{self:req} in the remaining
+case and justifies the recursion.
+
+\subsection{Stopping the iteration}
+
+Every club in $\Theta$ contains a strongly inaccessible cardinal.
+First consider a club $C$ in $\kappa_0$. The set $e(C)$ contains
+$e''C=C$ and is closed in $\kappa_1$, hence contains $\kappa_0$.
+This is a strongly inaccessible point in the target. Reflect the
+existence assertion to obtain such a point in $C$. Testing this
+property of a cardinal needs only finitely many additional ranks,
+including all subsets used as clubs and the maps testing strong
+inaccessibility. Transfer it successively to $\Theta$.
+
+In the ground universe take a strongly inaccessible $\delta<\Theta$
+such that
+\begin{equation}\label{closure:point}
+ \sup j''\Lambda<\delta,\qquad
+   \xi<\delta\ \Longrightarrow\
+                 \gamma_\xi<\delta\ \land\ Q_\xi\in V_\delta .
+\end{equation}
+Indeed the recursion inside the set $U$ defines in the ground
+universe the function
+$\xi\mapsto\max\{\gamma_\xi,\operatorname{rank}(Q_\xi)\}$
+on $\Theta$. Its closure points form a club. For unboundedness
+iterate strict bounds on initial-segment values countably many
+times and take a supremum, using regularity. Closedness follows
+by taking unions of initial segments. Intersect with the final
+segment given by the first inequality. For each $\kappa_i\le\Lambda$
+the same closure under the recursion follows from
+$V_{\kappa_i}\prec U$. Consequently for each of these heights
+$\zeta$, and for $\zeta=\delta$, we have $\gamma_\zeta=\zeta$
+and a direct limit
+\[
+                   Q_\zeta=\bigcup_{\xi<\zeta}Q_\xi
+                                    \subseteq V_\zeta .
+\]
+
+Let $G$ be $Q_\delta$-generic and $G_\xi$ its initial segments.
+Work for now over $U$. Each such $\zeta$ is regular in the full
+extension by the direct-limit argument and subsequent closure.
+
+\begin{lemma}[Stabilization]\label{stabilize}
+For every $a<\zeta$ there is a successor $\xi<\zeta$ such that
+\[
+             U[G]_a=U[G_\xi]_a,\qquad
+             U[G_\xi]\models |V_a|<d_\xi .
+\]
+\end{lemma}
+\begin{proof}
+Induct on $a$. The empty rank is immediate. Once a rank has
+stabilized with the size bound, all its subsets in the final
+extension were already present at that stage. Code a subset by its
+characteristic function on a well-ordered set of size below $d_\xi$
+and use tail closure. Thus the successor rank has stabilized too.
+Choose a later collapse whose column range includes this rank.
+It injects the rank into the cardinal used for the collapse, which
+is strictly smaller than the new successor-stage cardinal.
+
+At a limit $a$ take a common bound below $\zeta$ on the first
+witnessing stages for $b<a$. For precision, the ground model $U$
+can collect for the stages under consideration the sets of bounded
+names for the ranks, the names of $d_\xi$ and bounded names for
+possible injections. The latter are relations on a rank and an
+ordinal and need only finitely many extra ranks above the two.
+Evaluating these sets with the prefix generics defines the required
+tests in $U[G]$, so the function of least witnessing stages exists
+there. Regularity of $\zeta$ bounds it. At a stage beyond the bound
+the union of the lower ranks has stabilized. Collapse it at a later
+stage as in the successor step.
+\end{proof}
+
+In particular $U[G]_\delta\models\ZFC$. Each lower rank is well
+orderable and has size below the regular cardinal $\delta$.
+Separation is obtained by taking subsets and replacement by bounding
+the ranks of the image of a set of size below $\delta$. This argument
+using set satisfaction covers all scheme codes.
+
+\subsection{A condition capturing the image of the generic}
+
+For each $\theta<\Lambda$ we have $j(Q_\theta)=Q_{j(\theta)}$,
+compatibly with restriction of conditions. This follows from the
+parameter-free recursion and $V_\Lambda\prec U$. Thus
+$j''Q_\Lambda\subseteq Q_\delta$ and $j|_{Q_\Lambda}$ is a set in
+$U$. We do not use $j(Q_\Lambda)$, since the entire forcing need
+not belong to the domain rank.
+
+The conditions in $Q_{\kappa_0}$ are individually fixed. Therefore
+$j''G_{\kappa_0}\subseteq G_{\kappa_1}$ is forced by the top
+condition. At step $0\le i\le m$ put $\beta=\kappa_{i+1}$.
+Suppose $r\in Q_\beta$ forces $j''G_{\kappa_i}\subseteq G_\beta$.
+Let $\eta=\kappa_{i+2}$ if $i<m$, and $\eta=\delta$ if $i=m$.
+For $p\in G_\beta$ the prefix of $j(p)$ at $\beta$ is
+\[
+          j(p)\upharpoonright\beta
+                    =j(p\upharpoonright\kappa_i)\in G_\beta .
+\]
+These image conditions belong to $Q_\eta$ by the direct-limit
+description and \eqref{closure:point}. Let $D$ consist of their
+tails from $\beta$ onwards. They are directed for $\le_{G_\beta}$.
+For two source conditions take a common strengthening in the source
+filter. The prefix of its image belongs to $G_\beta$ and witnesses
+the two tail comparisons.
+
+We apply Lemma~\ref{lift:union} at $\alpha=\beta$. Its two bounds
+come from different arguments.
+\begin{enumerate}
+\item At any direct limit $\beta<\rho\le\eta$ each image support is
+bounded below $\rho$. The bounds for all $p\in Q_\beta$ are jointly
+bounded there, since $Q_\beta\subseteq V_\beta$ and $\rho$ is
+strongly inaccessible in the ground model. Use the ground map
+assigning the individual support bound to $p$.
+\item At a coordinate $\beta\le\xi<j(\theta)$ for some $\theta<\beta$,
+the name $j(p)(\xi)$ is determined by $p\upharpoonright\theta$.
+The set $Q_\theta\in V_\beta$ has size below $\beta$ in $U[G_\beta]$.
+Indeed choose $\nu+1<\beta$ with
+$\operatorname{rank}(Q_\theta)<\gamma_{\nu+1}$. The collapse at
+$\nu$ injects this old set into $d_\nu<\gamma_{\nu+1}<\beta$.
+The injection persists. Thus there are fewer than $d_\xi$ possible
+values of the coordinate in any further prefix extension, since
+$d_\xi\ge\beta$. If $\xi\ge\sup j''\beta$, every such coordinate
+is empty by bounded support of each $p$ at the direct limit
+$\beta$.
+\end{enumerate}
+No size bound on the whole family $D$ is needed. The lemma gives
+a tail $q$ so that $r\cup q$ forces
+$j''G_\beta\subseteq G_\eta$, using the prefix inclusion and the
+factorization. In the ground model make these $m+1$ finite
+extensions. We obtain a condition forcing
+\begin{equation}\label{master}
+                         j''G_\Lambda\subseteq G_\delta .
+\end{equation}
+
+\subsection{Lifting only at a stable stage}
+
+\begin{theorem}\label{lift:theorem}
+The following statement of pure set forcing is provable in $\ZF$.
+\begin{equation}\label{lift:forcing}
+\begin{split}
+ \forall m\in\omega\ \forall\kappa\ \bigl(E(m+1,\kappa)
+ \ \longrightarrow\ \exists P\,\exists p\in P\,\exists\delta\quad\\
+       p\Vdash_P V_{\check\delta}\models
+                    \ZFC+E(\check m,\check\kappa)\bigr).
+\end{split}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Below the condition of \eqref{master} put
+$\rho=\kappa_m+\omega<\Lambda$, so $j(\rho)=\Lambda+\omega<\delta$.
+Apply Lemma~\ref{stabilize} with $\zeta=\Lambda$, $a=\rho+1$,
+and choose a successor witness $\xi<\Lambda$.
+Since $Q_\xi\in V_\Lambda$ we have
+$V_\Lambda[G_\xi]=U[G_\xi]_\Lambda$. This source sees
+$|V_{\rho+1}|<d_\xi$, because $d_\xi=\gamma_\xi<\Lambda$ and the
+injection graph still has rank below $\Lambda$. By \eqref{master}
+the images of conditions in $G_\xi$ belong to $G_{j(\xi)}$.
+The name construction therefore lifts $j$ to
+\[
+                     V_\Lambda[G_\xi]\longrightarrow U[G_{j(\xi)}].
+\]
+Transfer the size assertion. The target sees
+$|V_{j(\rho)+1}|<d_{j(\xi)}$. On each side the remaining tail
+adds no subsets of any of the relevant lower ranks, since such
+subsets are coded by sequences shorter than the corresponding
+cardinal. Induction on rank, taking unions at limits, identifies
+both ranks with the full-extension ranks.
+
+Restrict the lifted map to height $\rho$. By transfer of the set
+satisfaction formula, all codes being fixed and assignments mapped
+pointwise, it is elementary into the rank of height $j(\rho)$.
+Its graph is a set by pairing name values with image name values
+as in \eqref{short:lift}. The required ground restriction is in
+$U$. Its action on ordinals is unchanged, so the critical point
+is $\kappa_0$ and the orbit through $\kappa_m$ is retained.
+The graph and this finite orbit have rank below $\delta$.
+
+Finally a generic over the whole ground universe is generic over
+$U$, and $Q_\delta\in U$ preserves correctness of ranks below
+$\Theta$ by the small-forcing calculation. The rank of height
+$\delta$ in the full extension therefore satisfies the assertion
+just proved over $U$, including $\ZFC$. This proves
+\eqref{lift:forcing}.
+\end{proof}
+
+\begin{cor}\label{lift:proof}
+$\PA$ proves, universally over arithmetic sentence codes $a$,
+$\prov_{\TE^+}(\widehat a)\leftrightarrow\prov_{\TE}(\widehat a)$.
+\end{cor}
+\begin{proof}
+For a proof on the left take the largest order $m$ used, or zero
+if none was used. In $\ZF+E(\overline{m+1})$ use
+Theorem~\ref{lift:theorem} and a proof that the supplied numeral
+code passes the syntactic checks. In the forced rank model truncate
+the sequence to obtain each required lower order. Verification of
+proof lines by set satisfaction shows that a condition forces
+$\Sat(\mathcal N,\num a)$. The arithmetic structure and its
+finite assignments do not change under set forcing. The ground
+satisfaction table satisfies the same recursion, hence by uniqueness
+the ground model already has this truth. Eliminate the satisfaction
+predicate for the given code as in Theorem~\ref{thm:transfer}.
+The other implication is inclusion.
+\end{proof}
+
+The extra order in Theorem~\ref{lift:theorem} has a logical purpose.
+If $\ZF+E(m)$ is consistent, it cannot prove the corresponding
+rank-model assertion using $E(m)$ alone at that order. Verification
+in the forced rank and invariance of arithmetic would give a proof
+of its own consistency.

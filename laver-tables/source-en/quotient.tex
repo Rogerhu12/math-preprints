@@ -1,0 +1,265 @@
+\section{Interpreting sets in adjacent segments}\label{sec:quotient}
+
+There are two distinct identifications in the construction. Passing
+to $\HH$ identified names that could be substituted in the auxiliary
+language. Now different labels may still encode the same set. We
+remove this ambiguity by matching their members recursively, using
+relations that can be coded before ordered pairs of sets are available.
+
+On the labels of $\HH$ put
+\[
+ x\mathrel{\epsilon}X\quad\longleftrightarrow\quad
+ P_0(X,x)\ \lor\
+ \bigl(\Cell(x)=\Cell(X)=\bd\ \land\ x<_{\rm num} X\bigr).
+\]
+Here $<_{\rm num}$ is numerical order on the bottom cell.
+Write $X^\circ$ for the row of $\epsilon$-members of $X$. In this
+section write $c_i=h^i\cc$ and $B_i=\{x:\Cell(x)<c_i\}$ for the
+successive label segments. The earlier base column plays no role here.
+The $c_i$ increase strictly, so the $B_i$ are nested. Each is
+transitive for $\epsilon$, since a member is in a lower cell or
+both labels are bottom. Comprehension \eqref{sep:raw} with the
+always true formula gives $U_0$ in cell $c_0$ whose row is $B_0$.
+With $U_i=h^iU_0$ we have $U_i\in B_{i+1}$ and $U_i^\circ=B_i$.
+
+\begin{lemma}\label{two:levels}
+For the language of equality, $\epsilon$ and $R$, both inclusion
+and $h$ are elementary from $B_i$ to $B_{i+1}$. If $s\in B_i$,
+each subclass of $s^\circ$ defined by an auxiliary formula with
+arbitrary parameters in $\HH$ is the exact row of some label in
+$B_i$. Each such relation on $s^\circ\times s^\circ$ is represented
+there by $R(Z,x,y)$ for some $Z\in B_i$.
+\end{lemma}
+\begin{proof}
+Relativize in $\Sat_{\HH}$ to cells below $c_i$.
+Elementarity of $h$ immediately gives the assertion for its
+restriction. Since it fixes $B_0$ pointwise, $B_0\prec B_1$.
+For each formula code, universally close the equivalence between
+the two relativizations for all assignments in $B_0$. Apply $h^i$
+to this statement with cutoffs $c_0,c_1$ to get the other inclusions.
+
+First take $s\in B_0$. To prove the existence of a code in $B_0$,
+apply $h$ to the proposed existence statement. It suffices to give a
+code in $B_1$ for the image parameters. The point $s$ is fixed.
+For a unary class use \eqref{sep:raw} at $c_0$ with the extra
+conjunct $x\mathrel{\epsilon}s$. This gives an exact row, since
+every member of $s$ is below $c_0$. For a binary relation take
+$d=\Cell(s)$ and $c=c_0$ in \eqref{one:target}. Then $hd=d$ and
+every $x\in s^\circ$ satisfies $hx=x$ and $\Cell(x)\le d$, including
+when $s$ is bottom. This realizes the given relation on the square.
+Reflect back, then universally quantify over $s$ and all the
+auxiliary parameters before applying $h^i$. The resulting assertion
+allows arbitrary parameters again at each level.
+\end{proof}
+
+\subsection{Well-founded representatives and bisimulation}
+
+Work inside $B_i$ in the indicated relational language. Any finite
+list of points has an exact row and is contained in a transitive
+row. For the former use comprehension at $c_i$ in the next segment
+and for the latter use $U_i$ there, then reflect existence by the
+elementary inclusion. Unions of finitely many rows and the row
+of members of members of a given row are obtained in the same way.
+A relation code consists of two variables $s,Z$ and stands for
+$R(Z,x,y)$ restricted to $s^\circ\times s^\circ$.
+Lemma~\ref{two:levels} supplies all definable relations on such a
+square. There is no use of internal ordered pairs at this stage.
+
+Define $W$ separately in each $B_i$ by the same formula
+\[
+ W(x)\ \longleftrightarrow\
+ \neg\exists s\bigl(x\in s^\circ\land
+        \forall v\in s^\circ\ \exists u\in s^\circ\
+                                 (u\mathrel{\epsilon}v)\bigr).
+\]
+Call a row witnessing failure a bad row. If $x$ lies in a bad row,
+one of its members lies in that same row. Conversely, if a member
+lies in a bad row, adjoining $x$ to it gives a bad row containing
+$x$. Consequently $W(x)$ holds precisely when all members of $x$
+satisfy $W$. Every nonempty definable class of $W$ points has an
+$\epsilon$-minimal point. Otherwise intersect it with a transitive
+row containing one of its points. The intersection is coded, and
+transitivity makes it a bad row.
+
+A coded relation is a bisimulation if for every related pair
+each member on either side has a related member on the other side,
+in the corresponding order. Write $x\sim y$ if some coded
+bisimulation contains $(x,y)$. The diagonal on a transitive row is
+a bisimulation. Inverses and composites preserve the matching
+property and are codable. For composition take a transitive row
+containing both domain labels, so it includes every point in their
+rows, and code the composite on its square. Hence $\sim$ is an
+equivalence relation. Moreover
+\begin{equation}\label{bisim}
+ x\sim y\quad\longleftrightarrow\quad
+ \{[v]:v\in x^\circ\}=\{[w]:w\in y^\circ\}.
+\end{equation}
+The forward implication follows by matching. For the converse take
+a common transitive row containing $x,y$. Restrict $\sim$ to its
+square and add the pair $(x,y)$. Every pair already in the
+restriction has matches there by transitivity. The hypothesis gives
+matches for the added pair. Code this definable bisimulation.
+
+The predicate $W$ is invariant under $\sim$. Otherwise take an
+$\epsilon$-minimal $W$ point having a non-$W$ equivalent. Its
+equivalent has a non-$W$ member. Matching supplies a member of
+the original point with the same defect, contradicting minimality.
+
+Interpret $N_i=W/{\sim}$ in $B_i$. Membership in $[x]$ means
+equivalence to a member of $x^\circ$. Translate equality by $\sim$
+and restrict quantifiers to $W$. Equation \eqref{bisim} gives
+extensionality and independence of representatives. The interpretation
+uses fixed formulas, so both inclusion and $h$ induce elementary maps
+$N_i\to N_{i+1}$. We identify old classes with their images under
+inclusion. Its range is transitive, since all members of an old
+representative are already present in the old segment. Least
+representatives can be used for external arithmetic coding. An
+internal definition always ranges over all appropriate representatives.
+
+\subsection{How the next segment bounds sets}
+
+\begin{lemma}\label{zf}
+Each $N_i$ satisfies all axiom codes of $\ZF$.
+\end{lemma}
+\begin{proof}
+The empty row, two-point rows and the row of members of members
+give empty set, pairing and union. Each satisfies $W$ by the
+member criterion. Separating on a row by the translated formula
+gives separation. For foundation take all $W$ representatives of
+members of a given nonempty set. An $\epsilon$-minimal one represents
+a member disjoint from that set. Indeed, a class in the intersection
+would have a representative in its row, which would belong to the
+same definable class of representatives.
+
+Inside $B_{i+1}$ restrict $U_i^\circ$ to points satisfying $W$
+there and take an exact row for this restriction. Its class $Y_i$
+in $N_{i+1}$ is a transitive set whose members are exactly the
+image of $N_i$. Here the two interpretations of $W$ and $\sim$
+agree on old arguments by elementary inclusion. As the old structure
+contains the empty set and is closed under successor, $Y_i$ is
+inductive. Existence of an inductive set reflects to $N_i$.
+
+Suppose a formula with parameters in $N_i$ defines a unique output
+for each input in $a\in N_i$. In $N_{i+1}$ this remains true.
+Every input is old by transitivity, and its old output still
+satisfies the formula. Uniqueness forces all the outputs to lie
+in $Y_i$. Separation on $Y_i$ now gives the range. Reflect its
+existence to $N_i$. This proves replacement for each formula code.
+
+For power set consider $[x]\in N_i$ and an arbitrary
+$[z]\subseteq[x]$ in $N_{i+1}$. On $x^\circ$ form the subclass
+\[
+ \{u\in x^\circ:\exists v\in z^\circ\
+                  (u\sim v\text{ as computed in }B_{i+1})\}.
+\]
+This is defined in $\HH$ with parameters including $c_{i+1},z$.
+By Lemma~\ref{two:levels} it has an exact row in $B_i$. The row
+satisfies $W$, and its class in the next structure is precisely
+$[z]$, by the subset hypothesis. Thus every such subset lies in
+$Y_i$. Separating all of them on $Y_i$ gives the power set, whose
+existence again reflects.
+\end{proof}
+
+\subsection{An embedding graph at a prescribed order}
+
+The construction of $Y_i$ is preserved by $h$, so $hY_i=Y_{i+1}$.
+Inside $N_{i+1}$ put $\kappa_i=Y_i\cap\Ord$. Then
+\begin{equation}\label{rankmodel}
+                         Y_i=V_{\kappa_i}.
+\end{equation}
+Indeed the ordinals of the transitive set $Y_i$ form an initial
+segment containing $\omega$ and closed under successor, by
+elementarity of the old structure. The rank of each old set is
+old, as is the cumulative rank at each old ordinal, since these
+objects are uniquely defined by pure formulas. This proves the two
+inclusions in \eqref{rankmodel}. Once established, the equality
+persists at all later levels. Also $Y_i\in Y_{i+1}$, so
+$\kappa_i<\kappa_{i+1}$ and $h\kappa_i=\kappa_{i+1}$. Every member
+of $Y_0$ is fixed.
+
+Fix any $m$ of the surrounding arithmetic. In $N_{m+3}$ we need a
+set function with domain $A=Y_{m+1}$ and codomain $A'=Y_{m+2}$.
+The map $h$ on classes is still external to this structure. We now
+make its exact graph a set. Take the record $Z$ of
+\eqref{one:target} for equality, using $d=c_{m+1}$, $c=c_{m+3}$.
+Use $Z$ only as an exterior parameter in comprehension at $c_{m+2}$.
+Collect the $p\in B_{m+2}$ satisfying
+\[
+\begin{split}
+ \exists x\in B_{m+1}\ \exists y\in B_{m+2}\ \bigl(&W(p)\land W(x)
+        \land W(y)\land R(Z,x,y)\\
+        &{}\land [p]=\pair{[x],[y]}\bigr).
+\end{split}
+\]
+Here $W$ is evaluated in $B_{m+2}$ and the last equality translates
+the Kuratowski pair $\{\{[x]\},\{[x],[y]\}\}$ in $N_{m+2}$.
+Pairing is available by Lemma~\ref{zf}. Every required pair has
+a representative there. Equivalent inputs have equivalent images,
+and we have collected all representatives of the pairs selected
+this way. The row belongs to $B_{m+3}$ and is a $W$ point. Its
+class is the desired function $f$.
+
+There is a further issue with asserting elementarity \emph{inside}
+$N_{m+3}$. A formula code there need not be a numeral from the
+surrounding arithmetic. The sets $\omega$ and $A^{<\omega}$ are
+already present in $N_{m+2}$, and their definitions give the same
+sets in the next structure by elementary inclusion. Transitivity
+therefore puts every relevant code $b$ and assignment $v$ in
+$N_{m+2}$. All natural numbers and all indices are fixed by $h$,
+since they belong to $Y_0$. Hence $h(v)=f\circ v$. Transfer the
+single formula for set satisfaction from $N_{m+2}$ once along
+inclusion and once along $h$. In $N_{m+3}$ we obtain
+\[
+        \satset(A,b,v)\ \longleftrightarrow\
+                        \satset(A',b,f\circ v).
+\]
+This proves internal elementarity for the full range of assignments.
+
+The least moved ordinal is $\kappa_0$. In the last structure start
+from the empty graph and successively append
+$\pair{i,\kappa_i}$ for $0\le i\le m$ using pairing and union.
+Induction in the surrounding arithmetic shows that the internal
+value of $\num i$ has exactly the preceding numeral values as
+members, so no internal index of the required sequence is missed.
+We have proved $E(\num m)$ there. Reflect this sentence by inclusion
+to $N_0$. The number of levels used depends on $m$. We have verified
+in $\PA$ every axiom code of $\TE$ in $N_0$, one order at a time.
+Induction on proof lines now gives soundness for any supplied proof.
+Logical axioms use substitution and the truth equations, generalization
+uses all updates of an assignment, and modus ponens preserves truth.
+
+\begin{proof}[Proof of Theorem~\ref{finite:witness}]
+It remains to identify the arithmetic just interpreted. The members
+of $\beta(n)$ are exactly the smaller bottom numbers. Apply strong
+induction from Lemma~\ref{arith} to the relativized formula $W$.
+Every bottom label satisfies $W$. Their classes are distinct since
+strict inequality gives membership and foundation forbids
+self-membership. Zero and successor give the empty set and set
+successor.
+
+There is an exact row of all bottom labels in $B_0$. Apply $h$ to
+the assertion that such a row exists in $B_0$. The resulting
+assertion in $B_1$ is witnessed by comprehension at $c_0$, since
+the bottom cell is fixed. Reflect back. The class of the row is
+inductive, and every inductive set contains all these classes by
+the same induction with parameters. Thus they give exactly
+$\omega^{N_0}$. Membership gives the numerical order. Induction
+on the second argument identifies addition, multiplication and
+exponentiation from their initial values and recursion equations.
+By induction on syntax, the interpreted bounded matrix agrees with
+$B_\theta$.
+
+Apply the conclusion of the supplied proof in $N_0$ to the
+number represented by the reserved name $u$. The block equations
+supply a list of bottom witness names. For each $a_i$ name zero
+and $a_i$ successive successors. External induction identifies
+the final name with the internal numeral. Hence the positive
+$B_\theta$ test is selected on these names, $u$ and the witnesses,
+omitting unused entries according to the free-variable list.
+Realize this test together with all the successor facts, zero, all
+witness names and, where needed, numerical equalities to the chosen
+representatives. In this single failing trial the parameter values
+are exactly $\vec a$, the input is its own offending $x$, and
+every witness has value below $s$. This contradicts \eqref{bad}
+and finishes the proof in $\PA$.
+\end{proof}

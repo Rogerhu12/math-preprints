@@ -1,0 +1,228 @@
+\section{Intervals and insertion of low bits}\label{sec:scale}
+
+To obtain a trial at an economical level we need an action which
+multiplies a whole interval of indices by the same factor. The next
+two sections prove the required part of the scaling phenomenon of
+\cite[Theorem 7.2]{dougherty2} directly in $\PA$. The first step
+is to understand how a short row changes when space is made for
+additional low bits.
+
+Here the table level is $l$. Write $\pi(a)$ for the period of row
+$a$, and abbreviate $J_a(i)$ to $a(i)$, reserving $a*i$ for a
+table entry. Residues in comparisons of row indices use the order
+$1,\ldots,2^l$, with zero last, unless explicitly taken as ordinary
+remainders. Bit positions start at zero. If $a(i)=j<l$, bit $j$
+of $a$ is zero. In fact at level $j+1$ the output is $2^j$, so
+the row index there is zero or strictly less than $2^j$.
+In particular $a(0)=v_l(a+1)$ is the first zero bit, defaulting
+to $l$. We write $w:\alpha\mapsto\beta\mapsto\gamma$ when $w$
+has critical point $\alpha$ and its next two orbit points are
+$\beta,\gamma$. By \eqref{acteq} applying $J$ to these three
+points gives the corresponding triple for $J\bat w$ whenever the
+images are unsaturated. We use row indices in this notation as well.
+
+\begin{lemma}[Translations]\label{shift}
+Let $d$ be a power of two, $d\mid t$, and $0<t\le l$.
+If $2^t\nmid a$, then
+\[
+                    a(t)\ge\min(l,t+d).
+\]
+If also $l>t+d$ and the ordinary remainder of $a$ modulo $2^{t+d}$
+is at least $2^t$, then $a(t)>t+d$. Moreover
+\[
+                  J_{2^t-1}(i)=t+i
+             \qquad(0\le i\le d,\quad t+i<l).
+\]
+\end{lemma}
+\begin{proof}
+Induct on the positive integer $t$, proving the bounds before the
+translation formula. It suffices to use the largest power of two
+$d$ dividing $t$. The weak bound for this $d$ gives even the
+strict bound needed for every smaller one when $l$ exceeds the
+smaller endpoint. Lift the row index to a higher level and project
+back if necessary, so we may prove the bounds at $l>t+d$.
+
+If $t>d$ and $2^{t-d}\nmid a$, then $2d\mid t-d$ and the earlier
+bound gives $a(t-d)\ge t+d$. Growth up to saturation proves both
+claims. Otherwise $a$ fixes all positions below $t-d$.
+
+We describe a partition of $[t-d,t-1]$ into intervals with shared
+endpoints $[\alpha,\beta]$, each having a row
+$w:\alpha\mapsto\beta\mapsto t$. There is no interval to construct
+when $d=1$. For $d>1$ first work on $[0,d-1]$. Use $[0,d/2]$
+and then the intervals
+\[
+               [d-2b,d-b]\qquad(b=d/4,d/8,\ldots,1)
+\]
+with the list empty if $d=2$. The initial triple comes from the
+translation by $d/2$. For the others transport
+$0\mapsto b\mapsto 2b$ by the translation by $d-2b$, available
+through $2b$ since $2b\mid d-2b$. If $t>d$, transport the entire
+list by the translation by $t-d$, available through $d$.
+Only smaller positive translation parameters have been used.
+
+Descend on the nonzero remainder of $a$ modulo $2^t$. If
+$a(t-d)\ge t$, increase up to saturation gives $a(t)\ge t+d$.
+Equality forces the consecutive images to fill $[t,t+d]$, so all
+these bits of $a$ are zero, excluding the hypothesis of the strict
+bound. In the other case $a(t-d)<t$ while $a(t-1)\ge t$, since
+the nonzero row at level $t$ has period at most $2^{t-1}$. This
+also handles the initial case $t=d=1$, when the other case cannot
+occur. Choose an interval in the partition with
+$a(\alpha)<t\le a(\beta)$. The row $a*w$ has valuation
+$a(\alpha)\in[t-d,t)$, using fixation below $t-d$. Its projection
+at level $t$ is a nonzero output and hence strictly larger than
+the projection of $a$. The output at level $t+d$ is likewise nonzero
+and strictly larger, so the extra hypothesis for the strict bound
+is preserved. Use the descending hypothesis and
+\[
+              a(t)=J_{a*w}(a(\beta))\ge J_{a*w}(t)
+\]
+to finish both bounds.
+
+For the translation work at level $t+d+1$ and put $D=2^t$.
+For $K=Dj$ with $0<j<2^d$ and $0<i<D$, the strict bound just
+proved gives $\pi(K+i)\mid D$. Starting with $K*1=K+1$, use
+$(K+i)*(K+1)=(K+i)*1$ to obtain $K*i=K+i$ up to $i=D$.
+Starting now with $(D-1)*1=D$, the recursion gives
+$(D-1)*j=Dj$ through $j=2^d$. Evaluate at $j=2^i$ and project
+or lift to the specified level. This completes the simultaneous
+induction.
+\end{proof}
+
+\subsection{The insertion formula}
+
+Suppose an index ends in $t$ ones. Its outputs are multiples of
+$D=2^t$, by projection to level $t$. The formula below replaces each
+output by a block of $D$ successive entries ending at that output.
+For example, at level four take $t=1$, $K=12$ and $a=13$. The
+period block $14,0$ of $a$ expands to $13,14,15,0$ for $K$.
+The delicate point is the passage from the end of one block to the
+beginning of the next.
+
+\begin{lemma}[Low-bit insertion]\label{insert}
+Let $N$ be a power of two dividing $t$, where $0\le t\le l$.
+Put $D=2^t$, let $D\mid K$, and suppose $a=K+D-1$ has period
+$r\le 2^N$. Then
+\begin{equation}\label{insert:eq}
+ K*(Dw+j)=F(Dw+j):=a*(w+1)-D+j
+       \qquad(0\le w<r,\quad 1\le j\le D).
+\end{equation}
+In particular $K*D=K+D$ and $\pi(K)=Dr$.
+\end{lemma}
+\begin{proof}
+All additions to indices are cyclic. When $t=0$, $a=K$ and the
+formula is the definition. When $K=0$ and $t>0$, we must have
+$l\le t+N$, since otherwise Lemma~\ref{shift} gives
+$J_{D-1}(N)<l$, contrary to $r\le2^N$. Projecting the last
+calculation of that lemma gives $(D-1)*j=Dj$ through
+$j=2^{l-t}$, as required for the identity row.
+
+Induct on the level, and at the same level descend on nonzero
+multiples $K$ of $D$. Now $D>1$, $t<l$ and $H=2^{l-1}$ is
+divisible by $D$. The $r$ distinct outputs of $a$ are multiples of
+$D$ and increase up to the final zero. Thus $Dr\le2^l$.
+The proposed $F$ is a strictly order-preserving injection from
+the table of size $Dr$ into the given table, with $F(0)=0$,
+$F(1)=K+1$. Extend it periodically in its argument.
+
+\emph{Projection.}
+The period $r_-$ of the projection of $a$ at level $l-1$ divides
+$r$. Reducing the proposed block formula modulo $H$ gives exactly
+the lower formula repeated with period $Dr_-$. The lower-level
+induction therefore yields
+\begin{equation}\label{insert:proj}
+                 F(j)\equiv K*j\pmod H\qquad\text{for all }j .
+\end{equation}
+In particular this gives $K*D\equiv K+D\pmod H$. We have yet to
+prove equality at the current level.
+
+\emph{A simultaneous descent.}
+For $i=Dr-1,\ldots,1$ prove that $F$ preserves the entire $i$th
+row, assuming this for larger rows and for zero. It suffices to prove
+\begin{equation}\label{ins:succ}
+                         F(i)*(K+1)=F(i+1).
+\end{equation}
+Indeed $\pi(F(i))\mid H$ since $F(i)$ is nonzero. Equation
+\eqref{insert:proj} and the homomorphism property of left translations
+then give
+\[
+\begin{aligned}
+ F(i)*F(j)&=F(i)*(K*j)=F(i+1)^{[j]}\\
+           &=F((i+1)^{[j]})=F(i*j).
+\end{aligned}
+\]
+The products inside $F$ are in the table of size $Dr$. The powers
+of $i+1$ only use larger rows or zero, so the penultimate equality
+uses only the descending hypothesis.
+
+If $D\nmid i$, we have $F(i+1)=F(i)+1$. The already preserved
+larger rows and zero send the entire power sequence of $i+1$ to
+that of $F(i)+1$. Injectivity and preservation of zero show that
+the two sequences first hit zero at the same time. Thus
+$\pi(F(i))=\pi(i)$, with the latter computed in the small table.
+Its level is $t+\log_2 r\le t+N$, so Lemma~\ref{shift} gives
+$\pi(i)\mid D$. Consequently $F(i)*(K+1)=F(i)*1$, proving
+\eqref{ins:succ} within a block.
+
+\emph{The carry.}
+Let $i=Dw$, where $1\le w<r$. Set
+\[
+             C=F(i)=a*w,\qquad K'=C*(K+1)-1 .
+\]
+The output $C$ is nonzero and exceeds $K$. Modulo $D$ its row
+is the identity, so $C*(K+1)$ is congruent to $1$ and is nonzero.
+It follows that $D\mid K'$ and $K'\ge C>K$.
+The lower-level congruence and the recursion imply
+\[
+ F(i+1)\equiv K*(i+1)\equiv C*(K+1)=K'+1\pmod H .
+\]
+Using the proposed formula for $F(i+1)$ gives
+$K'+D\equiv a*(w+1)\pmod H$.
+
+We check the period hypothesis for the larger multiple $K'$.
+The element $a*(w+1)$ generates a proper subalgebra of the
+$r$-element image of left translation by $a$. It is zero or larger
+than $a+1$, so its powers never reach $a+1$. By Lemma~\ref{table}
+the subalgebra size is a power of two and hence at most $r/2$.
+Projection cannot increase this size. Lifting the resulting generator
+to $K'+D$ can at most double it, by applying the period assertion
+to its predecessor row. Thus $\pi(K'+D-1)\le r$.
+
+Apply the descending hypothesis at $K'$ and use the composite
+left translation with index $K'$. We obtain
+\[
+ K'+D=K'*D=C*(K*D)=C*(K+D)=a*(w+1).
+\]
+The third equality uses only \eqref{insert:proj} and $\pi(C)\mid H$.
+The last is \eqref{tbl:row} for $a$. This proves \eqref{ins:succ}
+also at a carry. The descent is complete. Since $F$ is a homomorphism
+and takes $1$ to $K+1$, it agrees everywhere with the row of $K$.
+The first return is at $Dr$.
+\end{proof}
+
+\begin{cor}\label{secondbit}
+The position $a(1)$ is the second zero bit of $a$, or $l$ if
+there are fewer than two. More generally, for a power of two $N$
+with $N\mid t$, $t+N\le l$, $2^t\mid K$, put $a=K+2^t-1$ and
+$u=a(N)$. Then
+\begin{equation}\label{add}
+ u\ge t+N,\qquad J_K(t+N)\ge u,\qquad
+ K*2^t\equiv K+2^t\pmod{2^u}.
+\end{equation}
+\end{cor}
+\begin{proof}
+If the first two zero bits are $h<q$, project to level $q+1$.
+There $K=a+1=2^q-2^h$ and $K+2^h-1=2^q-1$ has period two.
+Indeed its first output is $2^q$ and the next is zero by projection
+and strict increase. Apply Lemma~\ref{insert} with $N=1,t=h$.
+It gives $\pi(K)=2^{h+1}$, so $a*2=K*K\ne0$. Thus $a(1)\le q$.
+It exceeds the first zero bit and must itself be a zero bit, proving
+the assertion, including the case of too few such bits.
+
+For \eqref{add}, $a(0)\ge t$ and growth gives $u\ge t+N$.
+At level $u$ the period of $a$ divides $2^N$. Lemma~\ref{insert}
+gives $\pi(K)\mid2^{t+N}$ there and the asserted entry in column
+$2^t$. Reading these statements at the original level proves the
+claim.
+\end{proof}

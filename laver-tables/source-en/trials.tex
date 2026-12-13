@@ -1,0 +1,219 @@
+\section{Finite trials}\label{sec:trial}
+
+We turn to the converse. In the next several sections all reasoning
+takes place in $\PA$. We do not assume that the periods are unbounded.
+A trial consists of a chain of increasing tuples of positions in a
+table, together with a single row acting as a shift along the chain.
+The level $s$ of the table bounds the numerical values that can
+appear in the trial. Its length measures how many times we can move
+to a later tuple while keeping information already obtained.
+
+\begin{theorem}[Finite witnesses]\label{finite:witness}
+$\PA$ proves the following assertion, uniformly in a bounded arithmetic
+matrix $\theta$, a parameter list $\vec a$ and a proof code. If the
+proof is a $\TE$ proof of
+$\iota(\forall x\,\exists\vec y\,\theta(\num{\vec a},x,\vec y))$,
+there is an $\ell\ge1$ such that every trial of length $\ell$ at any
+level $s$ satisfies
+\[
+           \exists\vec y<s\quad\Tr_{\rm bd}(\theta,\vec a,x,\vec y)
+\]
+for every input $x$ it admits. The bound is componentwise and the
+witness list may be empty.
+\end{theorem}
+
+The assertion makes sense even if some lengths admit no trials.
+Only in Section~\ref{sec:size} will we prove existence at the levels
+needed for Theorem~\ref{main:b}.
+
+\subsection{Columns and edges}
+
+Fix a table $A_s$. A column of height $H$ is a strictly increasing
+tuple $S=(S_0,\ldots,S_H)$ from $[0,s)$. Our base column $B$ is
+the first $H+1$ points of the orbit of the critical point of a
+nonidentity row, with $H\ge6$ and $B_H<s$. An edge $S\to T$
+requires $S_H<T_0$ and, for each $1\le r\le H$, a row $Q$ such that
+\begin{equation}\label{edge}
+ \Fix(Q,S_0),\qquad QS_i=T_i\ (0\le i<r),\qquad QT_{r-1}\le T_r .
+\end{equation}
+Different positions may use different rows. The last inequality
+leaves room for one more application of the witness. At position
+one, for example, $Q$ takes the starting point to $T_0$ and takes
+$T_0$ no farther than $T_1$.
+
+There are two ways of producing new edges. If $JT_H<s$, applying
+$J$ gives $JS\to JT$ with witnesses $J\bat Q$ by
+\eqref{acteq}--\eqref{fixeq}. Also, if $T\to V$, with witness $D$
+at position $r$, then $D$ fixes $S$ pointwise. The row $D\bat Q$
+maps the first $r$ entries of $S$ as required and fixes everything
+below $S_0$. For the final inequality use
+\[
+ (D\bat Q)V_{r-1}=DQT_{r-1}\le DT_r<DV_{r-1}\le V_r .
+\]
+The strict inequality follows from $T_r<V_{r-1}$ and the last
+bound. Thus edges compose.
+
+Call $T$ available if $B\to T$. Between available columns all
+witnesses belong to
+\[
+                \act=\{J:\Fix(J,B_H+1)\}.
+\]
+This set contains the identity and is closed under both operations
+on rows. Its members preserve $B$. In what follows all actions
+are by members of $\act$ unless we are constructing a trial or
+starting from $B$. Applying a row to a prefix requires only that the
+last position of that prefix have image strictly below $s$.
+
+\subsection{Cells and the range of numbers}
+
+Call $t=T_0$ the time of $T$. At time $t$ we have a bottom cell
+$\bd$ and positive cells
+\[
+ c=(p_c,A^c),\qquad B_H<p_c<a_c=A^c_0<\cdots<A^c_5<t .
+\]
+Put $\bd<c$ for every positive $c$, and for positive cells put
+$b<c$ if $A^b_5<p_c$. Write $\le$ for this strict order together
+with equality. The order need not compare all pairs. Rows act on
+the coordinates and fix the bottom cell. The bottom cell is always
+eligible. For a positive cell its eligibility at a column is the test
+\begin{equation}\label{elig}
+ E_c(T)\ \equiv\ \exists Q\in\act\
+ \bigl(\Fix(Q,a_c)\land\bigwedge_{i=0}^5 QA^c_i=T_i
+                         \land QT_5\le T_6\bigr).
+\end{equation}
+Acting by $J$ carries this test to the image test with witness
+$J\bat Q$. The two cutoffs $p_c<a_c$ serve different purposes.
+A row fixing everything below $a_c$ can move $a_c$ while leaving
+unchanged the range of cells below $c$.
+
+After two edges any two cells present at the beginning have a common
+strict upper cell that is eligible. Indeed, if $O\to U\to T$, take
+$p=O_0$ and $A=U_{\le5}$. The sixth witness of $U\to T$ verifies
+\eqref{elig}, and all the original cell coordinates lie below $p$.
+
+Write $T^-$ for $T$ with its last entry deleted. Let $e(n)$ be the
+least possible last coordinate of the endpoint of a chain of $n$
+edges of height $H-1$ starting at $B^-$. Allow all rows here. Set
+$e(n)=s$ when there is no such chain. A number $n$ is present at
+time $t$ if $e(n)<t$. Cutting off the last edge shows that the
+numbers present form an initial segment and that $n\le e(n)$ when
+$e(n)<s$. In particular the test is finite, since $n\ge s$ can be
+discarded. Zero is present at every available column. Row actions
+on numbers preserve their values.
+
+\begin{lemma}\label{short:edge}
+If $T$ is available and $e(n)<T_0$, there is a chain
+\[
+ T^-=Z^0\to\cdots\to Z^n,\qquad Z^n_{H-1}<T_H .
+\]
+Its witnesses belong to $\act$, and $e(n+1)<T_H$.
+\end{lemma}
+\begin{proof}
+Apply the position $H$ witness $Q$ of $B\to T$ to a chain realizing
+$e(n)$. The first column becomes $T^-$ and the last coordinate is
+$Qe(n)<QT_0\le QT_{H-1}\le T_H$. The transported witnesses fix
+everything below $T_0$ and in particular belong to $\act$.
+Prepend the truncated edge $B^-\to T^-$ to obtain the last assertion.
+\end{proof}
+
+\begin{defn}\label{trial}
+A trial of length $\ell\ge1$ consists of the data $s,H,B$ above
+with $H\ge\ell$, a chain $T^0\to\cdots\to T^\ell$ of available
+columns, a row $P\in\act$ and two positive cells $\cc,\ddc$ eligible
+at $T^0$, such that
+\[
+ PT^i=T^{i+1}\quad(0\le i<\ell),\qquad
+ \Fix(P,p_{\cc}),\qquad P\cc=\ddc>\cc .
+\]
+It admits $x$ if $e(x)<T^0_0$. We call a chain with the indicated
+action of $P$ synchronized.
+\end{defn}
+
+\subsection{Tests on prefixes}
+
+We need to retain some parameters unchanged as time advances and
+move others by rows. A parameter $X$ at time $t$ has a value
+$X_{v,J}$ at each slot $(v,J)$ with $Jt\le v<s$.
+Write $JX=X_{Jt,J}$ and $X|_v=X_{v,\id}$. We call the latter
+operation extension. Whenever the expressions are defined we require
+\begin{equation}\label{slots}
+ X_{t,\id}=X,\qquad (X_{v,J})_{w,K}=X_{w,KJ},\qquad
+ \Fix(J,t)\ \Longrightarrow\ X_{v,J}=X|_v .
+\end{equation}
+Cells and numbers have these properties. The next section constructs
+a third sort of parameter, called a label. We generally suppress
+extension to the time at which an expression is evaluated.
+
+A test of rank $r$ uses parameters at $T_0$ and just the prefix
+$T_{\le r}$. For this definition any strictly increasing prefix
+above $B_H$ and below $s$ is allowed. A true test must stay true
+under simultaneous action on the prefix and parameters
+(\emph{covariance}), and under increasing the last coordinate alone.
+At rank zero the latter operation extends the parameters. Comparisons
+of cells and numerical tests have rank zero. Eligibility has rank six,
+using the constant true test at the bottom.
+
+Given a finite list $\Delta(\vec p,z)$ of tests, let
+$r=1+\max_{A\in\Delta}\rk A$, using zero for the empty maximum.
+The following test is called a command.
+\begin{equation}\label{cmd}
+ [z;\Delta](\vec p;T)\ \equiv\
+ \forall J\in\act\ \bigl(JT_r<s\ \longrightarrow\
+       \neg\exists z\ \bigwedge_{A\in\Delta} A(J\vec p,z;JT)\bigr).
+\end{equation}
+Here $z$ is a tuple of fresh parameters at $JT_0$. Each premise
+uses its own prefix, and all required eligibility tests must be
+listed. With no new parameters write $[\Delta]$ and put $KA=[A]$.
+This is a rejection of $A$ under all permitted actions, a stronger
+test than failure of $A$ at the given prefix. Composition proves
+covariance of \eqref{cmd}, and raising its last coordinate only
+reduces the range of actions.
+
+Write $\Gamma\fa A$ if there are a number of edges and a minimum
+height such that on every sufficiently high available chain of that
+length, truth of $\Gamma$ at the start ensures truth of $A$ at the
+end, with parameters extended. For $A=\bot$ this means that no
+such chain starts with $\Gamma$. We say in this case that the
+premises close. The two bounds may depend on the syntactic data,
+but are uniform in the table, chain and parameter values.
+
+\begin{lemma}[Compression]\label{rules}
+Tests pass along edges. A command and an instance of all its premises
+close immediately. If $\Gamma,\Delta(z)\fa\bot$ costs $m$ edges
+and $z$ does not occur in $\Gamma$, then
+$\Gamma\fa[z;\Delta]$ costs at most $m+1$ edges.
+\end{lemma}
+\begin{proof}
+For a test of positive rank $r$ on $S\to T$ one may even start
+with its last coordinate enlarged to $w$ with $S_r\le w<T_0$.
+The position $r$ witness $Q$ takes the preceding entries to those
+of $T$ and satisfies $Qw<QT_0\le T_r$. It acts on the old parameters
+just by extension. Apply covariance and then increase the last
+coordinate. At rank zero use extension directly. The identity action
+proves immediate closure.
+
+Suppose the asserted command fails at $T^{m+1}$, say by $J,z$.
+Use the witness $Q$ at its rank $r$ for the composite edge
+$T^0\to T^{m+1}$. Since
+\[
+ JQT^m_H<JQT^{m+1}_0\le JT^{m+1}_r<s ,
+\]
+we can apply $JQ$ to the entire first $m$ edges. The first $r$
+entries of the new initial column coincide with those of
+$JT^{m+1}$. The old parameters agree by \eqref{slots}. All premises
+of the failed command have rank below $r$, so the very same $z$
+works on this new initial column. The transported chain contradicts
+the assumed closure.
+\end{proof}
+
+This proof also works in a family carrying extra data, provided
+that consecutive subchains may be retained and rows applied
+simultaneously to the chain and the data. The extra conditions must
+be independent of $z$. We will specify the retained data when we use
+this observation. Successive inferences add their edge counts.
+Parallel ones take the maximum, since tests persist. Heights are
+increased to cover every rank used. We will often \emph{branch} on
+$A,B$ when $KA,KB\fa\bot$. Indeed if adding either $A$ or $B$
+closes the current premises, compression supplies both $KA$ and
+$KB$. In particular branching on $A,KA$ is allowed, since $KA$
+conflicts with $KKA$.

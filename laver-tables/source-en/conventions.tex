@@ -1,0 +1,133 @@
+\section{Theories and arithmetic conventions}\label{sec:statement}
+
+\subsection{Two uses of elementarity}
+
+Our formulation of $\ZF$ has extensionality, empty set, pairing, union,
+power set, infinity, foundation, separation and functional replacement.
+Both schemes allow parameters. We take choice to say that every set
+can be well ordered. In $W^-$ and $W^+$ we add $\exists x\,(jx\ne x)$
+and the universal closures
+\[
+                 \phi(\vec x)\ \longleftrightarrow\ \phi(j\vec x)
+\]
+for every pure formula, that is, every formula of the language of
+membership. In addition we allow separation with parameters for
+bounded formulas of the expanded language. In such a formula a bound
+may be a term containing iterates of $j$ and must omit the variable
+being bound. There is no replacement scheme for formulas involving
+$j$. In particular, producing each of a sequence of finite proofs
+in this theory requires less than collecting the corresponding
+iterations of $j$ inside the theory.
+
+In the pure language let $E(m,\kappa)$ assert that there are limit
+ordinals $\omega<\lambda<\mu$ and an elementary embedding
+$e:V_\lambda\longrightarrow V_\mu$ whose least moved ordinal is
+$\kappa$, with a sequence
+\begin{equation}\label{orbit}
+ u_0=\kappa,\qquad u_{i+1}=e(u_i)\quad(i<m),\qquad
+ u_i<\lambda\quad(0\le i\le m).
+\end{equation}
+This time elementarity is a single assertion about a set function.
+It uses satisfaction for set structures and ranges over all formula
+codes with assignments of the appropriate lengths. Put
+\[
+ E(m)=\exists\kappa\,E(m,\kappa),\qquad
+ \TE=\ZF+\{E(\num m):m\in\NN\},\qquad \TE^+=\TE+\AC .
+\]
+There is a separate axiom at each order. In a pure formula, a numeral
+is specified by a formula defining the indicated finite ordinal.
+Start with the empty set and at each step bind the previous value $w$
+by a fresh variable and define its successor $v$ by
+$\forall z\,(z\in v\leftrightarrow z\in w\lor z=w)$.
+This convention makes the order recoverable from an axiom instance.
+
+\subsection{Working with proofs in arithmetic}
+
+We describe our conventions in some detail because later a proof,
+its conclusion, and the number of witnesses asked for may all have
+nonstandard codes. Write $\pair{x,y}=2^x(2y+1)$ for the code of a
+list with head $x$ and tail of code $y$. The empty list has code zero. In set-theoretic arguments the same
+brackets denote the Kuratowski ordered pair or, with an index range,
+an indexed family.
+Both fields of a nonempty list are strictly smaller than its code.
+Trees have a constructor number and a list of immediate constituents.
+Variables are numbered. We fix an order on the free variables and
+allow assignments padded through the largest index. An unused entry
+can be filled with zero in arithmetic or with any element in a
+nonempty domain. Renaming, substitution avoiding capture, dualization
+and relativization are recursions on finite trees.
+
+We write $\widehat a$ for the translation of an arithmetic formula
+into set theory. For longer arguments we also write $\iota(a)=\widehat a$.
+Its quantifiers range over $\omega$. Terms are
+evaluated by binding their values from the innermost operations
+outwards, using finite recursion graphs for successor, addition,
+multiplication and exponentiation. Pure $\ZF$ proves existence and
+uniqueness of these values. Pure separation on $\omega$ proves each
+translated induction axiom. These proofs can be generated from the
+given terms and formulas. Thus $\PA$ verifies the translation of
+arithmetic proofs line by line.
+
+Use a classical Hilbert calculus with propositional axioms
+\[
+\begin{gathered}
+ A\to(B\to A),\qquad (\neg B\to\neg A)\to(A\to B),\\
+ (A\to(B\to C))\to((A\to B)\to(A\to C)).
+\end{gathered}
+\]
+Use universal instantiation by a term free for the variable and
+$\forall v(A\to B)\to(A\to\forall v B)$ when $v$ is not free in $A$.
+Include reflexivity, substitution for equality and the closed
+nonlogical axioms. The rules are modus ponens and generalization.
+A proof line carries either its axiom template and generating data
+or the indices of earlier lines used by its rule. Write $\Prf_T(d,b)$
+for the check of this information with last line $b$, and
+$\prov_T(b)$ for $\exists d\,\Prf_T(d,b)$. We use
+$\neg\forall v\,(v=v)$ as the contradiction in $\Con(T)$.
+For the recursive theories used here the checks are primitive
+recursive. If necessary their computations can be supplied as
+additional finite records.
+
+We frequently collect finitely many witnesses in $\PA$ without
+requiring a decision procedure for the relation they satisfy.
+Induct on the length of the initial segment already collected.
+At the successor step append one witness. The same argument works
+if the next choice depends on the preceding list and the relation
+guarantees a continuation for every legal prefix. Thus we may take
+maxima of finitely many bounds, choose least representatives and
+concatenate internally finite lists of proofs.
+
+\subsection{Partial truth}
+
+For a bounded formula, compute terms first and record the evaluations
+of each subformula at every value below the relevant bound.
+Induction on the syntax tree, with induction on interval length at a
+bounded quantifier, proves existence and uniqueness of the answer in
+$\PA$. Denote this predicate by $\Tr_{\rm bd}$. For $\Sigma^0_1$
+and $\Pi^0_2$ use, respectively, an existential block and a universal
+block followed by an existential block in front of a bounded matrix.
+Empty blocks are allowed. Quantifying over lists of the indicated
+lengths gives $\Tr_\Delta$ for either class $\Delta$. We use the
+single arithmetic sentence
+\begin{equation}\label{reflection:def}
+\begin{split}
+ \RFN^{\rm arith}_\Delta(T)\ \equiv\ \forall b,\vec a,d\ \bigl(&
+ \operatorname{Form}_\Delta(b,|\vec a|)\ \land\
+ \Prf_T(d,\cp{\iota(b(\num{\vec a}))})\\
+ &\longrightarrow\Tr_\Delta(b,\vec a)\bigr).
+\end{split}
+\end{equation}
+Here the first predicate checks the syntax and the assignment length.
+Corner quotes with variable inputs stand for code construction.
+The quantifiers in \eqref{reflection:def} are internal. The proof
+that the partial truth predicate agrees with any one of its instances
+is generated recursively from the instance. This is quite different
+from using a truth predicate for arbitrary arithmetic formulas.
+
+Let $\sigma(k)$ denote the existential assertion about $n$ in
+\eqref{main}. Include the table as part of the witness, writing its
+entries in base $2^n+1$. The defining laws can be checked by bounded
+loops, and each positive candidate period smaller than $2^k$ can be
+excluded by a mismatch in one cycle. These are bounded tests in the
+language with exponentiation. In particular $\sigma$ has the required
+$\Sigma^0_1$ presentation.

@@ -1,0 +1,129 @@
+\section{Cyclic powers and the action of a row}\label{sec:tables}
+
+For an element $g$ of a left-distributive system let $g^{[1]}=g$ and
+$g^{[i+1]}=g^{[i]}*g$. We will use the same finite calculation both
+to construct tables and to recognize them inside an algebra of traces.
+For background on the monogenic case see \cite{drapal}.
+
+\begin{lemma}\label{table}
+Suppose $I*x=x$ and $x*I=I$. If the first occurrence of $I$ among
+the powers of $g$ is $g^{[t]}$, then $t=2^s$ and these $t$ powers,
+in order, form $A_s$. Conversely there is exactly one $A_s$ for
+every $s\ge0$. In each row the first positive column giving zero is
+its period, which divides the table size. Reduction modulo a smaller
+table size is a homomorphism. In one lift a period stays fixed or
+doubles.
+\end{lemma}
+
+\begin{proof}
+Write $x_i=g^{[i]}$. There can be no repetition before $x_t$, since
+right multiplication by $g$ would then give an earlier occurrence of
+$I$. After $x_t$ the sequence starts again. Left distributivity gives
+\begin{equation}\label{tbl:row}
+                    a*(b+1)=(a*b)*(a+1)
+\end{equation}
+in index notation. Indeed $x_i*x_1=x_{i+1}$, and if $x_i*x_j=x_c$
+then $x_i*x_{j+1}=x_c*x_{i+1}$. Descending induction on $i<t$
+now constructs its whole row. The first value has index $i+1$.
+Each later step uses a row with larger index, so the indices increase
+strictly until $t$ is reached. The identity row restarts the block.
+Since $x_i*x_t=I$, its length $d_i$ divides $t$ and is at most $t-i$.
+
+The same recursion is forced in a table of prescribed size. The zero
+row starts at $1$ and is the identity by \eqref{tbl:row}. In a
+nonzero row the last entry must be zero, since otherwise the next
+entry would be strictly larger than the first. Thus the recursion
+also proves uniqueness.
+
+We check that $t$ is a power of two by induction on $t$, the case
+$t=1$ being immediate. Left translation is a homomorphism, so the
+$i$th row is the sequence of powers of $x_{i+1}$. For $i<t$ its
+first hit on $I$ occurs earlier than $t$. Hence every $d_i$ is a
+power of two. Let $B$ be the largest power of two dividing $t$.
+If $B<t$, the odd quotient is at least three. Put $a=t-2B>0$.
+For $a<c<t$ we have $d_c\mid B\mid a$, whence
+$x_c*x_{a+1}=x_{c+1}$. The row of $x_a$ therefore runs through
+$x_{a+1},\ldots,x_t$ without skipping an index. This gives
+$d_a=2B$, impossible.
+
+For existence start with the one-element table and suppose a table
+of size $d$ has been constructed. At size $2d$ set the zero row
+equal to the identity and construct the other rows in descending
+order, starting in column zero with value zero and using
+\eqref{tbl:row}. Throughout a row, reduction modulo $d$ agrees with
+the old recursion, by induction on the rows and then on the columns.
+If the old period is $p$, the new entry in column $p$ is zero or $d$.
+In the second case there is no return before $2p$, since a return
+must project to zero. Strict increase forces the entry at $2p$ to
+be zero. Both possible periods divide $2d$, so the cyclic convention
+is respected.
+
+It remains to check distributivity. Cases with a zero variable follow
+from the zero row and column. Descend first on $a$, then on $b$, and
+ascend on $c$, starting at zero. We obtain
+\[
+\begin{aligned}
+ a*(b*(c+1))
+  &=(a*(b*c))*(a*(b+1))\\
+  &=((a*b)*(a*c))*((a*b)*(a+1))\\
+  &=(a*b)*(a*(c+1)).
+\end{aligned}
+\]
+The first line expands $b*(c+1)$ and uses that $b*c$ is zero or
+larger than $b$. The second uses the induction hypothesis at $c$
+and the row recursion. The last uses the already treated row $a*b$
+and the recursion once more.
+\end{proof}
+
+\subsection{Two operations on rows}
+
+At level $s$ let $v_s$ be the two-adic valuation truncated at $s$,
+with $v_s(0)=s$. A row with index $a$ acts on $\{0,\ldots,s\}$ by
+\[
+                       J_a(t)=v_s(a*2^t).
+\]
+At level $h\le s$ the output is zero exactly when that row's period
+divides the input. As the period is a power of two, this proves
+$v_s(a*y)=J_a(v_s(y))$. In particular $J_a(t)\ge t$. If
+$J_a(t)=h<s$, the period at level $h+1$ divides $2^{t+1}$ by
+Lemma~\ref{table}, so $J_a(t+1)>h$. We call the value $s$
+\emph{saturation}. Until saturation the action is strictly increasing.
+
+Write $\Fix(J,u)$ if $J$ fixes every $t<u$. The critical point
+$c_{J_a}$ is $v_s(a)$, with $s$ used for the identity. In fact the
+projection at level $v_s(a)$ is the identity row. If this level is
+below $s$, one level higher the row is nonzero and its period is at
+most half the size of the table. This proves the assertion and shows
+that $\Fix(J,u)$ is equivalent to $c_J\ge u$.
+
+We keep the row index even when working with its action. Define
+\[
+ J_a\bat J_b=J_{a*b},\qquad J_aJ_b=J_{a*(b+1)-1}.
+\]
+Juxtaposition means composition, with the right factor applied first.
+Indeed, on table elements the composite of two left translations is a
+homomorphism taking $1$ to $a*(b+1)$. The indicated left translation
+has the same value there, and $1$ generates the table. Distinct left
+translations have distinct values at $1$. This proves associativity
+at the level of row indices and identifies the zero row as the unit.
+The identities we use are
+\begin{align}
+ (J\bat K)J&=JK,& c_{J\bat K}&=Jc_K,\label{acteq}\\
+ \Fix(K,u)&\ \Longrightarrow\ \Fix(J\bat K,Ju),\label{fixeq}\\
+ (JK)\bat P&=J\bat(K\bat P)=(J\bat K)\bat(J\bat P).\label{rowid}
+\end{align}
+The first equation is distributivity on table elements. The critical
+point equation is the valuation calculation above, and implies
+\eqref{fixeq}. Applying the two descriptions of a composite to the
+index of $P$ gives \eqref{rowid}. Thus applying $J$ to an entire
+configuration replaces a row $K$ acting in it by $J\bat K$.
+
+All finite assertions here are provable in $\PA$. In $\PA+\LT$
+the first level with $1*2^t\ne0$ is $q(t+1)$. Its valuation there is
+$q(t+1)-1$, and every higher projection preserves that valuation.
+Consequently
+\begin{equation}\label{jstar}
+ j_*(t)=q(t+1)-1,\qquad J_1(t)=\min\{s,j_*(t)\}.
+\end{equation}
+By taking a level above the values being compared we see that $j_*$
+is strictly increasing. In particular $j_*(0)=1$ by $A_1,A_2$.

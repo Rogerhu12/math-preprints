@@ -1,0 +1,381 @@
+\section{Reading a relation on two short prefixes}\label{sec:reading}
+
+We now construct a label for \eqref{one:target}. The data from an
+early edge will determine all its later readings. The first two
+coordinates of a new query locate a copy of the old source, and the
+third bounds the part of the old target that may be used. We first
+define the readings, then supply the two bits required for admission
+to the label domain. Only after this will we verify the meaning of
+the readings along a synchronized chain.
+
+\subsection{The reading command}
+
+Choose
+\[
+ b=1+\max\{6,\rk KB^+,\rk KB^-\}
+\]
+and take height at least $b+1$ and at least every other rank used
+below. From an edge $O\to PO$ with row $P\in\act$ and parameters
+at $O$ satisfying $d,Pd<c$, retain
+\[
+ \lambda=(O_{\le b},(PO)_{\le b},P,\vec p,d,c),\qquad
+ r(\lambda)=(PO)_b .
+\]
+For $Lr(\lambda)<s$, apply $L$ to the prefixes and parameters and
+replace $P$ by $L\bat P$. This defines $L\lambda$. The identities
+\eqref{acteq} and \eqref{rowid} give composition. We include all
+such images as possible sources of records. They need only the
+indicated prefixes. In particular the remainder of an image column
+may have saturated.
+
+At $r(\lambda)<v<s$ the proposed record $Z(\lambda,v)$ is in cell
+$c$. Its $(w,L)$ value is $Z(L\lambda,w)$. On the prefix
+$t=(v,t_1,t_2)$ give $R^+,R^-$ the values false and true if
+$\Cell(x)\nleq d$ or $y\not<c$. Otherwise $R^\eps(Z,x,y;t)$ holds
+if there is a row $W\in\act$ with
+\begin{equation}\label{read}
+\begin{gathered}
+ \Fix(W,a_c),\qquad WO_0=v,\quad WO_1=t_1,\qquad
+ C=W(PO)_{\le b},\quad C_b<t_2,\\
+ u=((W\bat P)x,y),\\
+ {}[u_1,\ldots,u_6;\ \text{\eqref{cost}},\
+             (H_{u_i})_{1\le i\le6},\,KB^\eps(W\vec p,u_6)](C;t_2).
+\end{gathered}
+\end{equation}
+In the last line, $H$ on a pair means low qualification of both
+entries. The comparison starts at $u_0=u$. This starting pair is
+not itself tested for low qualification. The terminal bound in the
+command is $t_2$ for either sign. Explicitly, for every $J$ with
+$Jt_2<s$ we forbid six pairs at $JC_0$ satisfying the displayed
+comparisons starting at $Ju$, their low qualifications and the last
+rejection on $JC$. Each test uses just its own prefix. This is
+\eqref{cmd} with a common enlarged last coordinate, even when the
+ranks of the two signs differ.
+
+The parameters $W\vec p$ and $y$ are extended to $C_0$.
+Since $(W\bat P)WO_0=WPO_0$, the first argument starts at $v$
+and ends at $C_0$. Moreover $W$ fixes the coordinates of
+$\Cell(x)$ and $P\Cell(x)$, since $\Cell(x)\le d$ and $d,Pd<c$.
+Thus the first argument has cell $P\Cell(x)$.
+
+\begin{lemma}\label{read:test}
+These readings are rank two tests, increasing in both inputs.
+They satisfy \eqref{back}. If $L$ fixes everything below $v$,
+the data $\lambda$ and $L\lambda$ give identical readings at every
+common admissible time and in all subsequent slots.
+\end{lemma}
+\begin{proof}
+Increasing the starting pair can only decrease the collection of
+potential counterexamples to the command, by the first comparison
+$u\preceq u_1$. Raising $t_2$ preserves the witness. For covariance
+under $L$ use $L\bat W$. The new first argument agrees with the
+transported one because
+\[
+         ((L\bat W)\bat(L\bat P))L=L(W\bat P).
+\]
+The command itself is covariant by composition. To pass from a
+reading for $L\lambda$ to one for $\lambda$ when $\Fix(L,a_c)$,
+use $WL$ in place of $W$. The lower range is unchanged and
+$W\bat(L\bat P)=(WL)\bat P$. This proof works at any common
+admissible time, even when it is too early to come by transport
+from the proposed record at $v$.
+
+Now suppose $\Fix(L,v)$. The data below $v$ are fixed, so only the
+row index in $\lambda$ can change. At any time $v'$ of a possible
+reading, a candidate $W$ satisfies
+\[
+                  v'=WO_0<C_0=WPO_0<Wv .
+\]
+This remains true if $Wv=s$. The row $W\bat L$ fixes everything
+below $Wv$, so it acts trivially on labels at $v'$ and $C_0$ by
+\eqref{slots}. Hence
+\[
+\begin{aligned}
+ (W\bat(L\bat P))x
+   &=((W\bat L)\bat(W\bat P))((W\bat L)x)\\
+   &=(W\bat L)((W\bat P)x)=(W\bat P)x .
+\end{aligned}
+\]
+After a further action $J$ the two sources are related by
+$J(L\lambda)=(J\bat L)(J\lambda)$. The same reasoning uses
+$\Fix(J\bat L,Jv)$. If $Jv=s$, that row is the identity.
+Thus equality holds for the readings used in every later slot as
+well as for those at the present time.
+\end{proof}
+
+\subsection{Storing and recovering qualification}
+
+The criterion for being a legal label refers to clashes between
+readings on fully qualified inputs. It would be circular to assume
+our new record already satisfies it. We store evidence about clashes
+at earlier prefixes. In the following commands $[x,y<c;\ldots]$
+binds the two arguments and includes the lower-cell restrictions
+and $H_x,H_y$ among the premises. Suppress the record argument and set
+\[
+ L_0=[x,y<c;R^+,R^-],\qquad
+ D_1=KL_0,\qquad D_2=[x,y<c;KR^+,KR^-].
+\]
+Both $D_i$ have rank four, so their rejections need just six entries.
+Define the two bits of the record by
+\begin{equation}\label{store}
+\begin{split}
+ S_i(Z(\lambda,v))\ \longleftrightarrow\ \exists W\in\act\ \bigl(&
+ \Fix(W,a_c)\land r(\lambda)<WA^c_0\\
+ &{}\land WA^c_5<v\land D_i(Z;WA^c)\bigr).
+\end{split}
+\end{equation}
+The last test uses the readings for the same data at time $WA^c_0$.
+It makes no use of the bits being defined.
+
+If $\Fix(L,a_c)$, truth of $D_i$ for $L\lambda$ implies truth for
+$\lambda$ at the same common admissible prefix. Indeed, even after
+a further action $J$, the row $J\bat L$ fixes everything below
+$Ja_c$. The two ranges of lower inputs coincide. Apply the
+$W\mapsto WL$ argument of Lemma~\ref{read:test} at the time of
+the test. Each reading occurs inside two commands in $D_i$, so
+the two reversals preserve the direction of implication. This
+argument does not require a preimage for the earlier time.
+
+The bits persist under extension, and covariance uses $L\bat W$
+as the new witness. If $\Fix(L,v)$, the last part of
+Lemma~\ref{read:test} applies at the earlier times used in
+\eqref{store} and to every subsequent reading there. The bits
+therefore agree for the two sources, also in further slots.
+
+\begin{lemma}\label{extract}
+Suppose $E_c(T)$ and $r(\lambda)<T_0$. Then for $i=1,2$,
+\[
+ \begin{aligned}
+ D_i(Z;T),\quad T\to V&\quad\Longrightarrow\quad S_i(Z(\lambda,V_0)),\\
+ S_i(Z(\lambda,T_0))&\quad\Longrightarrow\quad \neg KD_i(Z;T).
+ \end{aligned}
+\]
+\end{lemma}
+\begin{proof}
+Let $Q$ witness eligibility. For the first assertion store with
+$W=Q$, since $QA^c_j=T_j$ through $j=5$ and $T_5<V_0$.
+For the second take a witness $W$ of \eqref{store}. Then
+\[
+                    QWA^c_5<QT_0\le QT_5\le T_6<s.
+\]
+Transport the stored test by $Q$ to $QWA^c$. The preceding
+implication for $D_i$ lets us change the source from $Q\lambda$
+back to $\lambda$. Put $I=Q\bat W$. It fixes everything below
+$Qa_c=T_0$, and $IT_j=QWA^c_j$ for $j\le5$. Thus the action of
+$I$ on the record gives just its extension, by the slot comparison
+already proved for its fields. This exhibits a failure of $KD_i$.
+\end{proof}
+
+\begin{prop}\label{record:legal}
+The proposed records occur in the original enumeration of labels.
+In a chain carrying their source data, $E_c,L_0,D_2$ give full
+qualification of the record after at most two more edges.
+\end{prop}
+\begin{proof}
+Suppose first that all three labels are fully qualified and the two
+readings hold. In the lower range the images of the two inputs
+contradict $L_0$ at every allowed action, so $D_1$ holds. If there
+is a successor, Lemma~\ref{extract} gives $S_1$ there, contradicting
+the transported $KS_1$. If both rejections hold, the same use of
+the two inputs gives $KD_2$, contradicting $S_2$ by the second
+part of that lemma. Outside the lower range the constant answers
+already satisfy both conditions.
+
+Now descend on $v$. The strict future slots already have legal label
+indices. Their composition follows from the action on source data.
+The bits and readings agree in fixed slots by the preceding
+calculations. More explicitly, equality of two records at a time is
+checked on the fields there and on the indices at strictly later
+times, where the induction hypothesis and removal of duplicates
+apply. Hence the self slots require no additional choice. This proves
+that all three tests of the enumeration hold.
+
+Finally $D_2$ stores $S_2$ in one edge. Since $L_0$ conflicts with
+$D_1$, one compression gives $KD_1$ in one edge. At that point
+$S_1$ is impossible by Lemma~\ref{extract}. A further compression
+gives $KS_1$. In these applications the source and the inequality
+$r(\lambda)<T_0$ persist under extension and simultaneous action.
+Eligibility passes along the edges, giving $G_Z$.
+\end{proof}
+
+\subsection{Comparison on a synchronized chain}
+
+There are two uses of the same calculation. When introducing a
+record we have a synchronized chain starting at $O$. When using it
+later we have retained only the source edge $O\to PO$, a possibly
+composite edge $PO\to U$, and a synchronized tail starting at $U$.
+There need be no specified intermediate iterates of $P$ between
+$PO$ and $U$.
+
+\begin{prop}\label{qualification}
+Given fully qualified $\vec p,d,c$ at $O$ with $d,Pd<c$, the
+record $Z$ is fully qualified after a uniformly bounded number of
+synchronized edges starting at $O$. For the reading assertion
+keep the same hypotheses at $O$. Between $O$ and $U$ we need only
+$O\to PO\to U$, with a synchronized tail starting at $U$.
+Assume full qualification of this record at $U$ and take fully
+qualified inputs $x,y$ there with $\Cell(x)\le d$ and $y<c$. The reading
+$R^\eps(Z,x,y)$ at $U$ and the sign
+$D_\varphi^{-\eps}(\vec p,Px,y)$ at $PU$ close in a uniformly
+bounded further segment.
+\end{prop}
+\begin{proof}
+Begin with $O\to PO\to U\to T=PU$ and keep the range
+restrictions on $x,y$. Initially require only low qualification of $x,y$ at $U$. At $T$ write $x'=Px$ and abbreviate
+$B^\eps(\vec p,x',y)$ and $R^\eps(Z,x,y)$ by $B^\eps$ and
+$R^\eps$. The label $x'$ is low-qualified by covariance and its
+cell lies below $c$. We prove two closures at $T$.
+\begin{equation}\label{two:clashes}
+ B^\eps,KR^\eps\fa\bot,\qquad
+ R^\eps,KB^\eps\fa\bot .
+\end{equation}
+Here the family of chains starting at $T$ carries the past
+$O\to PO\to U\to T$, the low-qualified inputs at $U$ and the
+pairing $x'=Px$ at $T$. On advancing the start, keep its immediate
+predecessor as the new $U$. Compose the edge from $PO$, and
+extend $x,y$ to this predecessor. By \eqref{slots} the image of
+the extended $x$ is the extension of $x'$. Under an action $J$
+all the earlier columns have images, and the new shift $J\bat P$
+satisfies $(J\bat P)J=JP$. Thus compression preserves the data
+in both closures. When we later abstract $x,y$ at $U$, only the
+earlier edge, the record source and the synchronized tail are
+retained, independently of these fresh inputs.
+
+\emph{From a guarded sign to a reading.}
+Take $T=T^0\to\cdots\to T^N\to F$, with $N$ as in \eqref{cost}.
+Use the position two witness $W$ for $O\to F$. It fixes everything
+below $O_0$, sends $O_0,O_1$ to $F_0,F_1$, and satisfies
+\[
+                     WT^N_H<WF_0\le WF_1\le F_2 .
+\]
+Thus $W$ is a candidate in \eqref{read} at $F$, including the
+bound on $C_b$. The parameters $\vec p$ are merely extended.
+Since $W$ fixes the cells of $x,y,x'$, Lemma~\ref{back:order} gives
+\[
+          Wx'=(W\bat P)Wx\preceq (W\bat P)x,\qquad Wy\preceq y .
+\]
+To specify the slots, $x$ starts at $U_0$ and is extended to
+$F_0=WO_0$ for the query. Put $D=W\bat P$. Then $DF_0=C_0$,
+$WU_0\ge F_0$ and $D(WU_0)=WT_0$. At time $WU_0$ compare
+$Wx\preceq x|_{WU_0}$. Applying $D$ gives, at $WT_0$,
+\[
+              Wx'\preceq D(x|_{WU_0})
+                  =\bigl(D(x|_{F_0})\bigr)|_{WT_0}.
+\]
+The last equality is the composition law \eqref{slots}.
+
+Suppose the command in \eqref{read} fails at $F$. Its witnessing
+action $J$ has $JF_2<s$, so the segment through $JWT^N$ exists.
+At $JWPO$ introduce the six counterexample pairs. Their comparisons,
+low qualifications and last rejection pass to $JWT$. There the
+transported pair $J(Wx',Wy)$ is low-qualified and has the guarded
+sign by covariance. Moreover
+\[
+                J(Wx',Wy)\preceq Ju\preceq u_1
+\]
+where the rightmost pair is extended from the failed command.
+Use the composite comparison as the first of the six in
+\eqref{cost}. The remaining $N$ edges now give a contradiction.
+This avoids any need to assume even low qualification of the starting
+pair in the command. Therefore $F$ has the reading, which conflicts
+with the rejection carried from $T$.
+
+\emph{From a reading to a guarded sign.}
+Here we exhibit a forbidden instance on short prefixes. Let $W$
+witness the reading at $T$, put $A=WO_{\le b}$ and
+$C=W(PO)_{\le b}$, and choose the position $b+1$ witness $Q$ of
+$O\to T$. Set
+\[
+ I=Q\bat W,\qquad J=Q\bat P,\qquad
+ M=I\bat J=Q\bat(W\bat P).
+\]
+We have $QC_b<QT_2\le QT_b\le T_{b+1}<s$. In particular $Q$
+is an allowed action in the reading command. Its parameters and
+starting pair are $I\vec p$ and $(M(Qx),Qy)$, since $IQ=QW$
+and $Q$ merely extends the original parameters.
+
+For $0\le i\le b$, use $QO_i=T_i$ to get
+\[
+ IT_i=QA_i,\qquad JT_i=QPO_i,\qquad M(QA_i)=QC_i .
+\]
+For $i=0,1$ we also have $QT_i=(Q\bat Q)T_i=QA_i$ since
+$WO_i=T_i$. Apply $I$ to the rejection $KB^\eps$ and pass it
+from $QA$ to $QC$. This gives $KB^\eps(I\vec p,Ix',Iy)$.
+Rank zero passes by extension. For a test of positive rank
+$1\le a\le b$ this passage uses the rank $a$
+argument of Lemma~\ref{rules} on the two prefixes. If $D$ witnesses
+position $a$ of $O\to PO$, the row $(QW)\bat D$ sends the first
+$a$ entries of $QA$ to those of $QC$, fixes everything below
+$QA_0$, and takes $(QC)_{a-1}$ at most to $(QC)_a$. These facts
+follow by applying $QW$ to the witness equations, all of whose
+required values are bounded by $QC_b$. We never need $QT_H<s$.
+
+At $QC$ use the seven pairs in the following array, one pair
+per column. In the third column we have $M(Ix)=I(Jx)$.
+\begin{equation}\label{six}
+\setlength{\arraycolsep}{3pt}
+\begin{array}{c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c}
+ M(Qx)&\preceq&Mx&\succeq&M(Ix)&\preceq&Jx&\succeq&Qx'&\preceq&x'&\succeq&Ix'\\
+ Qy&\preceq&y&\succeq&Iy&=&Iy&=&Iy&=&Iy&=&Iy
+\end{array}
+\end{equation}
+Before the action of $M$, the comparisons of $Qx,x,Ix$ and of
+$Qy,y,Iy$ are at $QA_0=QT_0$. The value $Jx$ starts at
+$QPO_0<QA_0$ and is extended when required. For the first two
+comparisons of the top row use Lemma~\ref{back:order} at $QA_0$
+and act by $M$, which takes this time to $QC_0$. The rows $Q,I$ fix the required cells,
+since $Q$ fixes everything below $O_0$ and $I$ fixes everything
+below $Qa_c=a_c$. The cell of $Jx$ is $P\Cell(x)$, as $Q$ fixes
+both source and target cells. Thus $I(Jx)\preceq Jx$ also follows.
+For the middle comparison observe that $Jx$ can be computed starting
+at $T_0$. We have $QU_0>T_0$ and $JQU_0=QT_0=QA_0$.
+Apply $J$ at $QU_0$ to $Qx\preceq x$. This gives
+$Qx'=JQx\preceq Jx$. The remaining comparisons follow directly
+from Lemma~\ref{back:order}.
+
+We still have to check low qualification in \eqref{six}. The rows
+$Q,I,Q\bat Q$ send the first two positions of $T$ to those of
+$QA$. The last row fixes everything below $T_0$, so we get the
+$Q$ and $I$ images and the unaltered extensions of $x,y,x'$.
+Acting by $M$ gives the first three entries of the first chain
+at $QC$. For $Jx$ we initially have low qualification at $QPO$.
+Let $D$ be the first witness of $PO\to T$. Then $Q\bat D$ fixes
+everything below $QPO_0$, takes the first entry to $QA_0$ and
+satisfies
+\[
+          (Q\bat D)QPO_1=QD(PO)_1<QDT_0\le QT_1=QA_1 .
+\]
+This passes low qualification to $QA$, and from there to $QC$.
+The two chains now end at the transported rejection. This contradicts
+the command and proves the second closure.
+
+\emph{Qualification and the asserted meaning.}
+Compression of \eqref{two:clashes} gives
+$KR^\eps\fa KB^\eps$ and $R^\eps\fa KKB^\eps$. If both rejections
+of the readings hold, the guarded rejections close. If both readings
+hold, branch on $B^+,B^-$. On either branch the guarded sign implies
+rejection of the opposite sign by complementarity and compression,
+contradicting the corresponding double rejection. Hence both kinds
+of clash close for low-qualified inputs at $U$, by first passing one
+edge to $T$. Outside the specified range the constant readings give
+the same conclusions.
+
+At the column immediately following $PO$ abstract the two fresh
+inputs in these closures. This supplies $L_0,D_2$. Eligibility of
+$c$ persists from $O$, so Proposition~\ref{record:legal} supplies
+full qualification. All costs are uniform. For example the first
+closure in \eqref{two:clashes} uses $N+1$ edges and the second uses
+none. Two rejections of readings therefore close from $T$ in
+$N+2+g$ edges, since the two inferences to guarded rejections
+run in parallel. For two readings, one edge gives the two double
+rejections. A branch with either guarded sign then closes in at
+most $g+1$ further edges. Compressing the branches and closing the
+two guarded rejections uses at most another $1+g$ edges. This
+total of $2g+3$ is at most $N+g+2$. Add one edge from $U$ to
+$T$, one for abstracting the inputs, two for storage and two from
+$O$ to $U$. Thus $N+g+8$ edges from $O$ suffice.
+
+Finally, for fully qualified inputs at any retained $U$, the cell guards hold at $T$ also for $Px,y$. The opposite
+formula sign gives $KB^\eps$ by \eqref{guard} and compression.
+This contradicts the reading by the second closure, as required.
+\end{proof}

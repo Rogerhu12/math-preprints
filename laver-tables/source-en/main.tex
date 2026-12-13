@@ -1,0 +1,89 @@
+% Compile in this directory with latexmk -pdf main.tex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=30mm,top=28mm,bottom=30mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[unicode,hidelinks,bookmarksnumbered=true,
+ pdftitle={Classical Laver tables and the Wholeness Axiom},
+ pdfsubject={Uniform arithmetic reflection and bounds on witnesses}]{hyperref}
+\usepackage{bookmark}
+\setlength{\emergencystretch}{2em}
+\linespread{1.08}
+\raggedbottom
+\clubpenalty=6000
+\widowpenalty=6000
+\displaywidowpenalty=6000
+\allowdisplaybreaks[1]
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{defn}[theorem]{Definition}
+\numberwithin{equation}{section}
+\newcommand{\PA}{\mathsf{PA}}
+\newcommand{\ZF}{\mathsf{ZF}}
+\newcommand{\ZFC}{\mathsf{ZFC}}
+\newcommand{\AC}{\mathsf{AC}}
+\newcommand{\DC}{\mathsf{DC}}
+\newcommand{\LT}{\mathrm{LT}}
+\newcommand{\WA}{\mathrm{WA}}
+\newcommand{\Con}{\operatorname{Con}}
+\newcommand{\Prf}{\operatorname{Prf}}
+\newcommand{\prov}{\operatorname{Pr}}
+\newcommand{\Sat}{\operatorname{Sat}}
+\newcommand{\satset}{\operatorname{Sat}_{\mathrm{set}}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\Ord}{\operatorname{Ord}}
+\newcommand{\otp}{\operatorname{otp}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\num}[1]{\overline{#1}}
+\newcommand{\cc}{\mathfrak c}
+\newcommand{\ddc}{\mathfrak d}
+\newcommand{\Cell}{\operatorname{cell}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\act}{\mathcal M}
+\newcommand{\fa}{\mathrel{\Rightarrow_{\mathrm{fin}}}}
+\newcommand{\bd}{\mathbf 0}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\pair}[1]{\langle #1\rangle}
+\newcommand{\cp}[1]{\ulcorner #1\urcorner}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\bat}{\mathrel{\triangleright}}
+\newcommand{\THuge}{T_{\mathrm H}}
+\newcommand{\TE}{T_E}
+\newcommand{\RFN}{\operatorname{RFN}}
+\newcommand{\cof}{\mathrm{cof}}
+\newcommand{\Pow}{\mathcal P}
+\title{Classical Laver tables and the Wholeness Axiom}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\input{introduction}
+\input{conventions}
+\input{tables}
+\input{traces}
+\input{trials}
+\input{labels}
+\input{reading}
+\input{selection}
+\input{quotient}
+\input{insertion}
+\input{scaling}
+\input{growth}
+\input{transfer}
+\input{measures}
+\input{choice}
+\input{iteration}
+\input{hierarchy}
+\input{reflection}
+\input{references}
+\end{document}

@@ -1,0 +1,199 @@
+\section{Recovering choice in a rank model}\label{sec:choice}
+
+We return to $\ZF$. Our aim is to force a rank satisfying
+$\ZFC+E(m,\kappa)$ from $E(m+1,\kappa)$. We will keep the original
+critical point. The construction uses a variant of Woodin's
+partial-function collapse and the direct and inverse limits discussed
+in \cite{woodin,abl,spoerl}. We give the local argument since we
+need to know exactly how many points of the critical sequence are
+used, and which part of the embedding can be lifted.
+
+Fix a witness $e$ to $E(m+1,\kappa)$ and write
+\[
+\begin{gathered}
+ \kappa_i=u_i,\qquad \Lambda=\kappa_{m+1},\qquad
+ \Theta=\kappa_{m+2}=e(\Lambda),\\
+ U=V_\Theta,\qquad j=e\upharpoonright V_\Lambda:V_\Lambda\to U .
+\end{gathered}
+\]
+In this and the following section call an uncountable cardinal $\delta$ strongly
+inaccessible if no $V_a$ with $a<\delta$ maps cofinally into
+$\delta$. This implies regularity and is the form needed without
+choice. Lemma~\ref{upper:layers} applies up to and including
+$\Theta$. In particular $\sup j''\Lambda<\Theta$ by regularity,
+and $j$ itself belongs to $U$, since the rank of each image is bounded
+by the image of an ordinal below $\Lambda$. We will first obtain
+a supply of stages at which dependent choice can be increased.
+We will then stop the iteration at a closure point and lift the
+map only where the two required ranks have stabilized.
+
+\subsection{Names, short sequences and collapse}
+
+We use set forcing, with stronger conditions smaller. Statements in
+generic extensions stand for assertions of the forcing relation.
+We use the forcing theorem in $\ZF$ for each fixed formula. In
+particular, below a condition forcing an existential statement,
+conditions forcing an instance with some name are dense. This
+follows from the negation and universal clauses of the forcing
+relation. We never select a single name for an arbitrary forced
+existential at the original condition. When codes vary in a set
+structure we apply forcing to the fixed formula $\satset$.
+Several elementary facts in the absence of choice will be useful.
+
+For a forcing $P$ let $\mathcal D_0(P)=\varnothing$, let
+$\mathcal D_{a+1}(P)=\Pow(\mathcal D_a(P)\times P)$, and take
+unions at limits. Every member of $V_a$ of an extension has a
+name in $\mathcal D_a(P)$. To see the successor step, given a name
+for a subset of the preceding rank, take all pairs of a lower name
+and a condition forcing that name to belong to the proposed set.
+The truth lemma and the preceding step identify its value. The
+same construction gives a uniform name for a uniquely specified
+value of bounded rank, using a successor name level above the rank bound if necessary
+and a default value off the condition
+where the specification is required. This uses no simultaneous
+choice of names for arbitrary existential assertions.
+
+If $P\in V_\delta$ for $\delta$ strongly inaccessible, the name
+levels for $a<\delta$ belong to $V_\delta$ by induction, using
+regularity to bound ranks at limits. Thus $V_\delta[G]=V[G]_\delta$.
+The cardinal $\delta$ remains strongly inaccessible. Otherwise a
+condition would force a cofinal map from some $V_a$ to $\delta$.
+For each pair of a condition below it and a name in
+$\mathcal D_a(P)$ read the decided ordinal value if there is one,
+and zero otherwise. Density of decisions would give a cofinal
+map from a set of rank below $\delta$ in the ground universe,
+a contradiction.
+
+If an elementary map takes each condition of a source generic into
+a target generic for the image forcing, send each name value to
+the value of the image name. This is well defined by transferring
+the forcing relation for equality. Truth and its negation transfer
+by the forcing theorem, giving an elementary lift. When the assertion
+to be transferred concerns all codes for a set structure, we apply
+this argument to the single formula for set satisfaction.
+
+Write $\DC_\eta$ for the assertion that every rule on a nonempty
+set giving a nonempty set of successors to every history of length
+less than $\eta$ has a legal sequence of length $\eta$. A first
+failure must occur at an infinite regular cardinal. Every legal history can be extended by one term, excluding all
+successor lengths, finite or infinite, as first failures. If a first failure
+were at a limit of smaller cofinality, split the length into
+successive intervals along a shorter cofinal sequence. Each history
+can be extended through the next interval by the corresponding
+shorter instance, and the shorter instance for the number of
+intervals chooses successive extensions. Their union gives the
+required sequence. This also rules out a noninitial limit ordinal
+as a first failure.
+
+Under $\DC_{<d}$, a $<d$-closed forcing adds no sequences of
+length less than $d$ of elements of a ground set and preserves
+$\DC_{<d}$. For the first assertion build a descending sequence
+deciding one entry at a time. At each limit take a lower bound
+before deciding the next entry, and take a final lower bound.
+For the second, start with names for the rule and its underlying
+set. At a step, strengthen to force an allowed successor represented
+by a name from the domain of the underlying set name. Such pairs
+of a condition and a name are dense as possibilities below a
+condition forcing the preceding history legal, by the truth lemma.
+Use the ground instance of dependent choice on these pairs, with
+arbitrary defaults on illegal histories. A final lower bound forces
+the resulting sequence to be legal. This argument also preserves
+regularity of $d$ when $d$ was regular.
+
+For an infinite regular cardinal $d$ and a strongly inaccessible
+$\nu>d$, let $R(d,\nu)$ consist of partial functions
+\[
+ t:d\times\nu\rightharpoonup V_\nu,\qquad
+       |\dom t|<d,\qquad t(u,v)\in V_{v+1}.
+\]
+Extension is strengthening. A well-orderable family of fewer than
+$d$ pairwise compatible conditions has a union which is a condition.
+The domains have a common ambient well-order, and the order type
+of each restricted well-order is below $d$. Regularity bounds these
+order types jointly. The square law for well-ordered infinite
+cardinals bounds the union, without choosing enumerations.
+In a generic extension every old $V_a$, $a<\nu$, injects into $d$.
+For each member of that rank it is dense to put it in a free position
+of column $a$. Use the least occurrence of each value.
+
+\subsection{Raising the length of dependent choice}
+
+\begin{lemma}\label{self:jump}
+In $U$, suppose $P$ forces that $\dot d$ is an infinite regular
+cardinal and that $\DC_{<\dot d}$ holds. There are arbitrarily
+large ground-model strongly inaccessible $\nu$ with
+$P,\dot d\in V_\nu$ such that $P$ forces $d<\nu$ and
+$P*R(d,\nu)$ forces regularity of $\nu$ and $\DC_{<\nu}$.
+The second forcing is computed in the first extension.
+\end{lemma}
+\begin{proof}
+By $V_{\kappa_0}\prec U$ it suffices to prove the assertion
+in $V_{\kappa_0}$. Fix the parameters and a proposed lower
+bound there. Write
+\[
+             \delta=\kappa_0,\qquad B=V_{\kappa_1},
+                    \qquad C=V_{\kappa_2}.
+\]
+We have $V_\delta\prec B\prec C$. The case $m=0$ is included,
+with $C=U$. We show in $B$ that $\nu=\delta$ works, then reflect
+existence to $V_\delta$.
+
+Let $H$ be $P$-generic. Both $P$ and its elements are fixed by
+$h=e\upharpoonright B$. This map lifts to $h_H:B[H]\to C[H]$,
+fixing $V_\delta[H]$ pointwise by low-rank names. In particular
+$d=\dot d^H<\delta$. In $C[H]$, split the columns at $\delta$.
+\[
+                   R(d,\kappa_1)=R(d,\delta)\times T .
+\]
+The first factor agrees with the one computed in $B[H]$.
+Every condition in it belongs to $V_\delta[H]$, since its column
+indices form a bounded subset of $\delta$ by regularity and the
+values have the indicated rank bounds. Thus the individual
+conditions are fixed, while the forcing as a whole maps to the
+product. For a product generic $g\times k$ we obtain
+\begin{equation}\label{short:lift}
+                  h^*:B[H][g]\longrightarrow C[H][g\times k].
+\end{equation}
+For every set $X$ on the left the restriction $h^*|_X$ is a set
+on the right. Initially $h\in C$ because
+$\sup h''\kappa_1<\kappa_2$. At either lift, pair the values of
+the names in the domain of a name for $X$ with the values of their
+image names and restrict the resulting relation to $X$. Equality
+of name values makes this a function. This explains why no extra
+rank above $C$ is needed.
+
+On the left $\delta$ is still regular. A cofinal sequence of
+length below $\delta$ would be sent to a sequence cofinal in
+$\kappa_1$ with the same length and the same entries. Closure gives
+$\DC_{<d}$. All ordinals below $\delta$ now inject into $d$ by
+the collapse. By the first-failure observation it remains to prove
+$\DC_d$.
+
+Fix on the left a rule on a set $X$. On the right $X$ can be
+well ordered. Indeed the domain of an $R(d,\delta)$-name for it
+belongs in $C[H]$ to some rank below $\kappa_1$. The larger collapse
+well orders that domain, so choose the earliest name for each
+value in $X$. Every sequence of length less than $d$ of elements
+of $X$ on the right is already on the left. To verify this, start
+in $C[H]$ with $\DC_{<d}$. Both factors are $<d$-closed, and
+after adjoining $g$ the old tail $T$ is still closed, since no new
+short sequences of its conditions were added. Adding $k$ therefore
+adds no such sequences of elements of $X$. Moreover
+\[
+                 B[H][g]=(C[H][g])_{\kappa_1}
+\]
+by the small-forcing calculation, and the sequences have rank
+below $\kappa_1$.
+
+On the right recursively take for $d$ steps the earliest value
+allowed by the \emph{original} rule. Every proper history belongs
+to the left structure, so the rule applies to it. Apply the set
+function $h^*|_X$ term by term to this sequence. Since $d<\delta$,
+the image of each proper history agrees with the corresponding
+prefix of the new sequence. Thus the new sequence obeys the image
+rule. Elementarity of \eqref{short:lift} gives a legal sequence on
+the left. Any condition purporting to force a failure there could
+be extended by the second generic in this argument, yielding the
+same contradiction. This proves the forcing assertion in $B$ and
+finishes the reflection.
+\end{proof}

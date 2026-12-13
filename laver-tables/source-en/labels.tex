@@ -1,0 +1,195 @@
+\section{Labels and the two signs of a formula}\label{sec:one}
+
+Here is the coding problem that determines the rest of the
+construction. We want a structure $\HH$ with cells, labels in
+cells, a ternary relation $R$ and an elementary self-embedding $h$.
+For a label $x$ write $x<c$ when $\Cell(x)<c$. Given a formula
+$\varphi(\vec p,u,y)$ and cells $d,hd<c$, we want a label $Z$ at
+$c$ such that, for \emph{all} labels $x,y$,
+\begin{equation}\label{one:target}
+ R(Z,x,y)\ \longleftrightarrow\
+ \Cell(x)\le d\ \land\ y<c\ \land\ \varphi(\vec p,hx,y).
+\end{equation}
+The map $h$ occurs here in the specification, outside the formula
+$\varphi$. Taking $d=\bd$, fixing $x$ to be zero and ignoring $hx$
+will give comprehension below $c$. Taking $\varphi$ to express
+equality will give a restriction of the graph of $h$.
+
+In a trial $P$ plays the role of $h$. The difficulty is that an
+argument $x$ supplied much later need not have been available, even
+as the image of another argument, when $Z$ was chosen. We first
+describe all allowable labels independently of $\varphi$. We then
+show that one of them can answer the required questions.
+
+\subsection{Enumerating labels}
+
+At the bottom cell the labels are precisely the numbers present,
+written $\beta(n)$ when their role as labels matters. Each label
+$X$ has two bits $S_1(X),S_2(X)$, regarded as rank zero tests,
+and two readings $R^\pm(X,x,y)$ of rank two. Outside the range
+$x,y<\Cell(X)$ the readings are respectively false and true.
+The bottom bits are false and true as well. Define the lists of tests
+\[
+ H_X=(KS_1(X),S_2(X)),\qquad
+ G_X=(H_X,E_{\Cell(X)}).
+\]
+We call these low and full qualification. Low qualification sees only
+the first two entries of a column. Full qualification also checks
+the cell. These two requirements are kept separate so that checking
+inputs in a lower cell will not repeatedly increase the rank of a
+reading.
+
+At a fixed time and cell we will compare labels by a preorder
+$\preceq$. For bottom labels it is numerical equality. In a positive
+cell, $X\preceq Y$ means that in every slot, including the present
+one, for every permissible prefix and pair of inputs, each reading
+of $X$ implies the reading of $Y$ of the same sign. This definition
+compares the readings, without comparing the two bits. By composition
+of slots the preorder persists under action and extension.
+
+Construct the domains in decreasing order of time. At a given time
+$t$ start with the bottom cell and proceed in increasing order of the
+last coordinate of positive cells. For a positive cell $c$ enumerate
+the following finite data.
+\begin{enumerate}
+\item Choose the two bits and a pair of truth tables indexed by
+$x,y<c$ and $t<t_1<t_2<s$. The latter are the current readings
+on $(t,t_1,t_2)$.
+\item For each slot $(v,J)$ with $v>t$ choose an already constructed
+label in cell $Jc$ at time $v$. A slot with $v=t$ has $Jt=t$, so
+$J$ fixes $[0,t]$ by strict increase up to $t$. Interpret such a
+slot as the candidate itself, without entering a self-reference in
+its data.
+\end{enumerate}
+Keep just the candidates satisfying the following tests.
+\begin{enumerate}
+\item The slots obey \eqref{slots}. The bits and the readings are
+tests of the indicated ranks. Both readings are increasing in each
+input for the preorder in its cell.
+\item For $\Fix(L,a_c)$ and $Lt\le v<s$, at the same time, prefix
+and inputs, require for either sign
+\begin{equation}\label{back}
+ R^\eps(X_{v,L},x,y)\ \longrightarrow\
+ R^\eps(X_{v,\id},x,y).
+\end{equation}
+The lower cells are the same on both sides since $Lp_c=p_c$.
+\item At every available column starting at $t$, whenever $X,x,y$
+are fully qualified, the two rejections $KR^+,KR^-$ cannot both
+hold. If the column has an available successor, the two readings
+$R^+,R^-$ cannot both hold either.
+\end{enumerate}
+Remove duplicates. All preorders needed for the input tests are
+already known at lower cells. Checking a rejection uses the candidate's
+own fields, lower cells, and values at strictly later times. Thus
+the recursion has no circular step. Finite products, enumeration of
+function tables and filtering suffice. Induction in the indicated
+order proves totality in $\PA$, without a bound on the size of these
+domains in terms of the numbers present at $t$.
+
+\begin{lemma}\label{back:order}
+If $L$ fixes the cell of $X$ and $Lt<s$, then
+$LX\preceq X|_{Lt}$.
+\end{lemma}
+\begin{proof}
+This is immediate for numbers. For a positive cell $c$, fixing $a_c$
+implies fixing everything below $a_c$. At any subsequent slot
+$(v,J)$ compare the two labels by applying \eqref{back} to $JX$
+with row $J\bat L$. This row fixes everything below $Ja_c$ and
+$(J\bat L)J=JL$. Since $v\ge JLt\ge Jt$, the two values are precisely
+the ones to be compared.
+\end{proof}
+
+\subsection{Interpreting formulas by tests}
+
+Our auxiliary language has sorts for cells and labels. It contains
+equality and order on cells, $\bd$, $\Cell$ and $R$. For the moment
+it has no equality on arbitrary labels. On bottom labels it has
+numerical equality, order, zero, and the graphs of successor,
+addition, multiplication and exponentiation. There is also one
+predicate $B_\delta$ for each bounded formula code $\delta$ of the
+original language of arithmetic. Numerical predicates are false on
+a tuple containing a nonbottom label. On bottom labels they use
+actual arithmetic, even if intermediate values exceed $s$. Thus
+$B_\delta$ does not evaluate formulas of the expanded language.
+The zero constant denotes $\beta(0)$.
+
+Associate to a formula $\varphi$ two tests $D_\varphi^+,D_\varphi^-$.
+For $R$ use the two readings. All other atoms use the actual answer
+and its negation. Negation exchanges signs. Conjunction and existential
+quantification use the same construction. If the constituent signs
+are $a_i,a'_i$, put
+\begin{equation}\label{signs}
+ D^+=K[z;G_z,(a_i)_i],\qquad
+ D^-=[z;G_z,(Ka'_i)_i].
+\end{equation}
+For conjunction take two constituents and omit $z,G_z$. For an
+existential quantifier take one constituent and bind $z$. Qualification
+of a cell variable is just $E_z$. A number variable is a bottom
+label, with automatic qualification. Other connectives can be expanded
+in these three. Both signs are increasing in each free label at fixed
+cell. For an atom this follows from the input test and the definition
+of the preorder on the recording label. In \eqref{signs} the old
+parameters pass through two reversals of implication.
+
+Call $a,a'$ complementary if both $a,a'\fa\bot$ and
+$Ka,Ka'\fa\bot$. This concerns sufficiently long chains. At a given column it is
+possible that neither sign holds.
+
+\begin{lemma}\label{sign:dual}
+With fully qualified parameters the signs of a formula of depth $e$
+are complementary, with a bound on the number of edges depending
+only on $e$.
+\end{lemma}
+\begin{proof}
+One edge suffices for atoms by the label tests. For ordinary atoms
+the answer is unchanged under permissible actions. Negation makes
+no change to a bound. Suppose the constituents have bound $m$.
+
+If both signs in \eqref{signs} hold, temporarily add the qualified
+input and all $a_i$. The conflict of $a_i$ with $a'_i$ gives
+$Ka'_i$ by compression. The instance contradicts $D^-$. Abstract
+the temporary premises by Lemma~\ref{rules}. The resulting command
+contradicts $D^+$.
+
+If both rejections hold, temporarily add the qualified input and
+all $Ka'_i$. Branch successively on $a_i,a'_i$, using closure of
+$Ka_i,Ka'_i$. A branch with $a'_i$ closes immediately. On the
+all-positive branch the command inside $D^+$ conflicts with its
+instance, so one compression gives $D^+$ and contradicts $KD^+$.
+Abstracting the temporary premises gives $D^-$, contrary to $KD^-$.
+There are at most two branches to decide successively. The rule of
+Lemma~\ref{rules} gives the common bound $4m+5$.
+\end{proof}
+
+\subsection{Arguments whose cells are not yet eligible}
+
+Let $u$ denote a pair of low-qualified labels, and let $E$ list the
+eligibility of their two cells. For fixed fully qualified parameters
+$\vec p$ define guarded signs of $\varphi(\vec p,u)$ by
+\begin{equation}\label{guard}
+             B^+=K[E,D_\varphi^+],\qquad
+             B^-=[E,KD_\varphi^-].
+\end{equation}
+Here $E$ is a list of tests, with no new variable bound. It is
+unrelated to the embedding axiom $E(m,\kappa)$. In the proof of
+Lemma~\ref{sign:dual} use $E$ in place of $G_z$. Every appeal to
+complementarity of the constituent then occurs under the temporary
+assumption $E$. Thus $B^\pm$ are complementary even before the cells
+are known to be eligible. With $E$ present, $B^\eps$ conflicts with
+$D_\varphi^{-\eps}$ by the same argument. Fix a common bound $g$
+for these closures, enlarging it if necessary.
+
+For low-qualified pairs $u\preceq v$, with the order taken
+componentwise, $KB^\eps(v)$ implies $KB^\eps(u)$ immediately.
+For the other direction assume $KB^\eps(u)$ and temporarily add
+$B^\eps(v)$. Complementarity and compression give $KB^{-\eps}(v)$,
+hence $KB^{-\eps}(u)$. This closes with the first premise.
+Compressing once more gives $KB^\eps(v)$ at a cost of at most
+$2g+2$ edges. In particular, if all seven pairs in
+\begin{equation}\label{cost}
+ u=u_0\preceq u_1\succeq u_2\preceq u_3
+             \succeq u_4\preceq u_5\succeq u_6
+\end{equation}
+are low-qualified, $B^\eps(u)$ and $KB^\eps(u_6)$ close within
+$N=6(2g+2)$ edges. The specific six comparisons will arise from
+moving the first argument through two different rows.

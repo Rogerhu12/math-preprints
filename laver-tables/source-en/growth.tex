@@ -1,0 +1,204 @@
+\section{A whole trial below one period threshold}\label{sec:size}
+
+We now assume $\LT$ and work in $\PA+\LT$. For a fixed trial
+length we first make a short synchronized chain. To make many
+numbers available at its start we will insert edges \emph{before}
+this chain. Each insertion moves the last coordinate higher. The
+scaling lemma lets us reserve enough positions for exponentially
+many insertions while keeping the whole trial below the single threshold $q(k)$.
+
+\begin{prop}\label{small}
+Given $\ell\ge1$ and $H\ge\max(6,\ell)$, for all sufficiently
+large $k$ there is a trial of length $\ell$ and height $H$ at a
+level $s\le q(k)-1$ admitting every $x\le k$.
+\end{prop}
+\begin{proof}
+The parameters controlling the fixed part of the construction are
+\[
+\begin{aligned}
+ u_0&=H+1,& u_j&=\sum_{i<j}u_i-1\quad(1\le j\le H),\\
+ \delta&=\sum_{j=0}^H u_j=1+H2^H,& f&=2+\ell,\qquad r=H+f\delta .
+\end{aligned}
+\]
+Indeed each partial sum is twice the preceding sum minus one.
+Let $\lambda_i=j_*^i(0)$, $b=\lambda_{r+\delta}$.
+Choose a scale $N=2^{2^m}\ge\max(4,b)$ and work at
+\begin{equation}\label{working}
+                         s=j_*(Nb)+1=q(Nb+1).
+\end{equation}
+Until the insertion of edges we allow all rows.
+
+\emph{A rescaled orbit.}
+Write $J=J_1$. Its orbit starts $0\mapsto1\mapsto2$ by direct
+calculation in $A_3$ and projection. For $0\le i<Nb$ put
+\[
+              Y_i=J\bat J_{2^i-1},\qquad U_i=Y_i\bat J.
+\]
+Here $Y_0$ is the identity. The row $Y_i$ fixes zero, and
+$Y_iJ=JJ_{2^i-1}$. Lemma~\ref{shift} through position one gives
+$Y_i(1)=j_*(i)$ and $Y_i(2)=j_*(i+1)$. Thus
+\[
+                  U_i:0\longmapsto j_*(i)\longmapsto j_*(i+1).
+\]
+These points are unsaturated by \eqref{working}. Between the two
+inputs $0$ and $j_*(i)$ strict increase gives
+$j_*(i+1)\ge2j_*(i)$. In particular $s>N^2$.
+
+Set $V=J\bat J_{2^N-2}$ and $K=V\bat J$. Since $c_V=J(1)=2$,
+$V$ fixes zero and one. By $KV=VJ$ and Lemma~\ref{scale},
+\[
+ \alpha_0=0,\qquad
+ \alpha_i=K^i(0)=V\lambda_i=j_*(N\lambda_{i-1})
+                           \quad(1\le i\le r+\delta+1).
+\]
+Indeed $\lambda_{i-1}\le b\le N$, so scaling applies there and
+the subsequent action of $J$ has input at most $Nb$. In particular
+$\alpha_1=1$, $\alpha_2=j_*(N)$ and
+$\alpha_{r+\delta+1}=s-1$. The critical point of $K$ is zero.
+
+\emph{Synchronization.}
+Take $B=(\alpha_0,\ldots,\alpha_H)$ and put
+\[
+ R_j=K^j\bat K,\qquad L=R_0^{u_0}\cdots R_H^{u_H},\qquad
+ L_j=R_0^{u_0}\cdots R_{j-1}^{u_{j-1}}.
+\]
+Powers in these expressions are compositions. Each $R_j$ fixes
+everything below $\alpha_j$ and advances $\alpha_i$ one place
+for $j\le i\le r+\delta$, by \eqref{acteq}. The factors of
+higher index act first, so $(LB)_i$ has orbit index
+$i+\sum_{a\le i}u_a$. In particular $(LB)_0=\alpha_{H+1}>B_H$.
+For $1\le j\le H$ we have
+\[
+\begin{aligned}
+ (LB)_i&=L_jB_i\quad(i<j),\\
+ (LB)_{j-1}&=\alpha_{j+u_j}=R_j^{u_j}B_j,\qquad
+ L_j(LB)_{j-1}=(LB)_j .
+\end{aligned}
+\]
+The middle equality is precisely the recursion for $u_j$.
+Hence $L_j$ witnesses the $j$th position of $B\to LB$.
+Repeated transport by $L$ gives
+$C_0\to\cdots\to C_f$ with $C_j=L^jB$. Each application advances
+the top by $\delta$, so the final top is $\alpha_r$. Put $P=L$,
+which fixes everything below $(C_0)_0$.
+
+Tentatively take $\cc=(B_0,(B_1,\ldots,B_6))$ and $\ddc=P\cc$.
+These tuples need not yet be positive cells over the base.
+The shifted product
+\[
+                 Q=R_1^{u_0-1}R_2^{u_1}\cdots R_6^{u_5}
+\]
+fixes everything below $B_1$ and satisfies
+$QB_{i+1}=(LB)_i$ for $0\le i\le5$. Indeed the displacement is
+$\sum_{a\le i}u_a-1$. If $e=\sum_{a\le5}u_a$, then
+$Q(LB)_5$ has orbit index $4+2e$, while $(LB)_6$ has index
+$6+e+u_6=5+2e$. Thus $Q$ verifies the eligibility equations
+for $\cc$ at $C_1$ and $P\bat Q$ verifies them for $\ddc$ at
+$C_2$. Only the location above the base and the restrictions on
+the acting rows remain to be arranged.
+
+\emph{Doubling entire rows.}
+To insert an edge it will suffice to have a row $A$ satisfying
+$AB=LB$ and advancing the current last point without saturation.
+We will preserve this equality for a list of rows while doubling
+the length of that list. Put
+\[
+                         X=K^r(K\bat K^{\delta-1}).
+\]
+The factor in parentheses fixes zero and takes $Kz$ to $K^\delta z$.
+Applying it to $0,1=K0,\alpha_2=K1$ gives, after the remaining
+factor,
+\[
+ X0=\alpha_r,\qquad X1=\alpha_{r+\delta}=L\alpha_r,\qquad
+ X\alpha_2=\alpha_{r+\delta+1}=s-1 .
+\]
+Transport $U_i$ for $0\le i<N$ by $X$. The resulting rows satisfy
+\[
+ w_i:\alpha_r\mapsto v_i\mapsto v_{i+1},\qquad
+ v_i=Xj_*(i),\quad v_0=L\alpha_r,\quad v_N=s-1 .
+\]
+The last equality ensures that none of the earlier values saturates.
+
+Starting with the one row $L$, construct a list of length $D=2^N$
+with
+\begin{equation}\label{line}
+ \alpha_r=t_0<\cdots<t_D=s-1,\qquad
+              A_jB=LB,\quad A_jt_j=t_{j+1}\quad(j<D).
+\end{equation}
+The initial list reaches $v_0$. If the current list reaches $v_i$,
+replace every row in a copy of it by $w_i\bat A_j$ and every point
+by its $w_i$ image. By \eqref{acteq} this copy starts at $v_i$
+and ends at $v_{i+1}$. All its points remain strictly increasing.
+Both $B$ and $LB$ are fixed pointwise by $w_i$, since their tops
+are below $\alpha_r$. Thus every new row still sends $B$ to $LB$.
+Append the copy. Each of the $N$ steps doubles the length, proving
+\eqref{line}. This is a use of the doubling argument of
+\cite[Lemmas 3--5]{dougherty1} in which the entire action on $B$
+is retained.
+
+\emph{Prepending edges.}
+At step $j$ the full chain starts at $B$ and has last coordinate
+$t_j$. Apply $A_j$ to it and prepend $B\to A_jB=LB$. The new
+top is $t_{j+1}<s$. Carry along the images of $C_i,\cc,\ddc$,
+and replace $P,Q$ and all edge witnesses by their images under
+$A_j\bat(\,\cdot\,)$. Equations \eqref{acteq}--\eqref{fixeq}
+preserve synchronization, the fixed initial intervals and the
+eligibility equations. In particular the original synchronized part
+is never required to start at the new base.
+
+Use the same letters for the transported data after all $D$ steps.
+There are now $D$ edges before $C_0$. Deleting the top coordinate
+of each column gives $e(D)\le(C_0)_{H-1}$. The first coordinates
+of $C_0$ and $C_1$ are above $B_H$, and the first seven entries
+of each give genuine positive cells $\cc<\ddc=P\cc$ at $C_2$.
+The row $P$ fixes everything below $(C_0)_0=p_{\cc}$, so it
+belongs to $\act$. The eligibility witnesses also belong to
+$\act$ by their fixed initial intervals. Eligibility of $\cc$ at
+$C_1$ passes to $C_2$, while $\ddc$ is eligible there directly.
+All columns after the base are available by transitivity.
+Thus $T^i=C_{2+i}$ for $0\le i\le\ell$ is a trial, and it admits
+every $x\le D$.
+
+\emph{Choosing the scale.}
+Let $N_0$ be the first allowed scale at least $\max(16,b)$.
+For $k\ge bN_0+2$ take the largest scale $N$ with $bN\le k-2$.
+The next scale is $N^2$, so
+\[
+          k-2<bN^2,\qquad k\le bN^2+2\le 2N^3\le2^N .
+\]
+The last inequality holds at $16$ and persists by induction.
+As $q$ increases strictly, \eqref{working} gives
+\[
+                      s=q(Nb+1)\le q(k-1)\le q(k)-1 .
+\]
+Hence the same trial covers the whole interval, including its
+endpoint.
+\end{proof}
+
+\begin{cor}\label{prop:lower}
+$\PA+\LT$ proves $\RFN^{\rm arith}_{\Sigma^0_1}(\TE)$ and, for
+all the data of Theorem~\ref{finite:witness}, proves
+\[
+ \exists k_0\ge1\ \forall k\ge k_0\ \forall x\le k\
+       \exists\vec y<q(k)-1\quad\Tr_{\rm bd}(\theta,\vec a,x,\vec y).
+\]
+An internally finite batch of proofs can use a common trial.
+\end{cor}
+\begin{proof}
+Take the length of Theorem~\ref{finite:witness}, set
+$H=\max(6,\ell)$ and apply Proposition~\ref{small}. For reflection,
+prefix the existential sentence by a vacuous universal quantifier
+and take $x=k=k_0$. The generalization and restriction to $\omega$
+are verified syntactically in $\PA$.
+
+For a batch, collect the lengths and take their maximum together
+with $1$. Cutting a trial back to a smaller positive length preserves
+its admitted inputs. In fact the construction works for $x\le2^N$
+with components below $q(Nb+1)$. Induction on the batch length and
+on the input interval collects the witnesses into a table. There
+is no corresponding estimate for the code of the table itself.
+One may also enlarge $b$, for example to
+$\lambda_{H+(4+2\ell)\delta+2}$. Then the last point in
+\eqref{line} is $\alpha_{r+\delta+1}\le s-1$, which suffices for
+every transport.
+\end{proof}
